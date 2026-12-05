@@ -61,7 +61,7 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
       assert.strictEqual(x.st.replace(/́/g, ''), x.w, id);
       assert.ok(x.tr && /[a-z]/i.test(x.tr.replace(/\([^)]*\)/g, '')), id + ': Uzbek translation');
       const set = EX[k][x.w];
-      assert.ok(set.length >= 2 && set.length <= 6 && set[0] && set[1], id + ': A1 and A2 sentences (B1–C2 optional)');
+      assert.ok(set.length === 6 && set.every(Boolean), id + ': A1–C2 sentences');
       assert.strictEqual(new Set(set.filter(Boolean)).size, set.filter(Boolean).length, id + ': the sentences differ');
       if(x.p === 'noun') assert.ok(['m','f','n','pl'].includes(x.g), id + ': gender');
       if(x.p === 'verb'){

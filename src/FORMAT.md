@@ -30,7 +30,7 @@ A word may appear in one topic only; `src/TOPICS.md` says which words belong whe
 | `tr`  | yes | Uzbek translation (Latin script, apostrophe `'` as in o'qimoq, g'isht, ma'no) |
 | `a2`  | yes | `["Russian A2 sentence.", "Uzbek translation."]` — ONE natural A2 sentence (about 6–12 words) that uses the word |
 | `a1`  | yes | `["Russian A1 sentence.", "Uzbek translation."]` — a very short A1 sentence (3–7 words) that uses the word |
-| `b1`, `b2`, `c1`, `c2` | not yet | the same shape: one B1 (~8–14 words), B2 (~12–18), C1 (~15–22) and C2 (~18–28 words) sentence; checked when present, shown by the B and C buttons |
+| `b1`, `b2`, `c1`, `c2` | yes | the same shape: one B1 (~8–14 words), B2 (~12–18), C1 (~15–22) and C2 (~18–28 words) sentence, each a different situation; shown by the B and C buttons |
 | `syn` | yes | array of Russian synonyms (dictionary form, no stress marks); `[]` if none |
 | `ant` | yes | array of Russian antonyms (dictionary form, no stress marks); `[]` if none |
 | `verb`| verbs | conjugation, see below |

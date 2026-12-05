@@ -19,6 +19,22 @@
       "a2": [
         "Алишер начал изучать программирование, когда ему было четырнадцать лет.",
         "Alisher o'n to'rt yoshida dasturlashni o'rgana boshlagan."
+      ],
+      "b1": [
+        "Если ты будешь изучать программирование каждый день, через год найдёшь хорошую работу.",
+        "Agar har kuni dasturlashni o'rgansang, bir yildan keyin yaxshi ish topasan."
+      ],
+      "b2": [
+        "Программирование, которое раньше считалось занятием для узкого круга специалистов, сегодня преподают даже в начальной школе.",
+        "Ilgari tor doiradagi mutaxassislar mashg'uloti hisoblangan dasturlash bugun hatto boshlang'ich maktabda ham o'qitilmoqda."
+      ],
+      "c1": [
+        "Программирование развивает не только техническое мышление, но и умение разбивать сложную задачу на последовательность простых и понятных шагов.",
+        "Dasturlash nafaqat texnik tafakkurni, balki murakkab masalani oddiy va tushunarli qadamlar ketma-ketligiga bo'la olish qobiliyatini ham rivojlantiradi."
+      ],
+      "c2": [
+        "Вопреки расхожему мнению, программирование куда ближе к ремеслу писателя, чем к механическому труду: хороший код, как и хорошая проза, должен быть ясным, точным и лишённым лишних слов.",
+        "Keng tarqalgan fikrga zid ravishda, dasturlash mexanik mehnatdan ko'ra yozuvchilik hunariga ancha yaqin: yaxshi kod, xuddi yaxshi nasr kabi, aniq, ravshan va ortiqcha so'zlardan xoli bo'lishi kerak."
       ]
     },
     {
@@ -36,6 +52,22 @@
       "a2": [
         "Если код написан аккуратно, его легко понять другим людям.",
         "Agar kod tartibli yozilgan bo'lsa, uni boshqalar oson tushunadi."
+      ],
+      "b1": [
+        "Тимлид сказал, что мой код работает, но его трудно читать.",
+        "Jamoa rahbari kodim ishlashini, lekin uni o'qish qiyinligini aytdi."
+      ],
+      "b2": [
+        "Код, написанный в спешке перед релизом, потом пришлось переписывать почти полностью.",
+        "Relizdan oldin shoshilib yozilgan kodni keyin deyarli butunlay qayta yozishga to'g'ri keldi."
+      ],
+      "c1": [
+        "Чистый и хорошо документированный код существенно облегчает работу новых сотрудников, благодаря чему компания экономит время и ресурсы.",
+        "Toza va yaxshi hujjatlashtirilgan kod yangi xodimlarning ishini sezilarli darajada yengillashtiradi, buning natijasida kompaniya vaqt va resurslarni tejaydi."
+      ],
+      "c2": [
+        "Унаследовав от предшественников запутанный код, в котором годами копились временные решения, команда была вынуждена разбирать его строку за строкой, словно археологи, расчищающие древний город.",
+        "O'tmishdoshlaridan yillar davomida vaqtinchalik yechimlar to'planib qolgan chigal kodni meros qilib olgan jamoa uni qadimiy shaharni tozalayotgan arxeologlar kabi satrma-satr tahlil qilishga majbur bo'ldi."
       ]
     },
     {
@@ -52,6 +84,22 @@
       "a2": [
         "Компания открыла исходный код программы, и теперь любой может его изучать.",
         "Kompaniya dasturning manba kodini ochdi va endi uni har kim o'rganishi mumkin."
+      ],
+      "b1": [
+        "Преподаватель попросил прислать исходный код проекта, чтобы проверить его.",
+        "O'qituvchi tekshirish uchun loyihaning manba kodini yuborishni so'radi."
+      ],
+      "b2": [
+        "Получив доступ к исходному коду, студенты смогли понять, как устроена популярная программа.",
+        "Manba kodiga kirish huquqini olgach, talabalar mashhur dastur qanday tuzilganini tushuna olishdi."
+      ],
+      "c1": [
+        "Открытый исходный код позволяет независимым специалистам проверять программы на наличие уязвимостей, что повышает доверие пользователей.",
+        "Ochiq manba kodi mustaqil mutaxassislarga dasturlarni zaifliklar mavjudligiga tekshirish imkonini beradi, bu esa foydalanuvchilarning ishonchini oshiradi."
+      ],
+      "c2": [
+        "Решение опубликовать исходный код, принятое руководством после долгих споров, превратило закрытый коммерческий продукт в живое сообщество, где тысячи добровольцев вносят свой вклад.",
+        "Rahbariyat uzoq bahslardan so'ng qabul qilgan manba kodini e'lon qilish qarori yopiq tijorat mahsulotini minglab ko'ngillilar o'z hissasini qo'shadigan jonli hamjamiyatga aylantirdi."
       ]
     },
     {
@@ -69,6 +117,22 @@
       "a2": [
         "Все данные клиентов мы храним на защищённом сервере.",
         "Mijozlarning barcha ma'lumotlarini himoyalangan serverda saqlaymiz."
+      ],
+      "b1": [
+        "Если ты не сохранишь данные, после перезагрузки всё пропадёт.",
+        "Agar ma'lumotlarni saqlamasang, qayta yuklashdan keyin hammasi yo'qoladi."
+      ],
+      "b2": [
+        "Собранные за несколько лет данные помогли компании понять, какие товары покупают чаще всего.",
+        "Bir necha yil davomida to'plangan ma'lumotlar kompaniyaga qaysi mahsulotlar ko'proq sotib olinishini tushunishga yordam berdi."
+      ],
+      "c1": [
+        "Защита персональных данных становится одной из ключевых задач для компаний, работающих с большим количеством клиентов.",
+        "Shaxsiy ma'lumotlarni himoya qilish ko'p sonli mijozlar bilan ishlaydigan kompaniyalar uchun asosiy vazifalardan biriga aylanmoqda."
+      ],
+      "c2": [
+        "Данные сами по себе ничего не говорят: лишь вдумчивый аналитик, задающий правильные вопросы, способен превратить бесконечные столбцы цифр в осмысленную историю.",
+        "Ma'lumotlar o'z-o'zidan hech narsa demaydi: faqat to'g'ri savollar beradigan mulohazali tahlilchigina cheksiz raqamlar ustunlarini mazmunli hikoyaga aylantira oladi."
       ]
     },
     {
@@ -85,6 +149,22 @@
       "a2": [
         "Вчера база данных работала медленно, потому что было много запросов.",
         "Kecha ma'lumotlar bazasi sekin ishladi, chunki so'rovlar ko'p edi."
+      ],
+      "b1": [
+        "Администратор сказал, что база данных будет недоступна до утра.",
+        "Administrator ma'lumotlar bazasi ertalabgacha ishlamasligini aytdi."
+      ],
+      "b2": [
+        "База данных, созданная для небольшого магазина, не выдержала нагрузки, когда число покупателей резко выросло.",
+        "Kichik do'kon uchun yaratilgan ma'lumotlar bazasi xaridorlar soni keskin oshganda yuklamaga bardosh bera olmadi."
+      ],
+      "c1": [
+        "Правильно спроектированная база данных обеспечивает не только быстрый доступ к информации, но и её целостность при одновременной работе множества пользователей.",
+        "To'g'ri loyihalashtirilgan ma'lumotlar bazasi nafaqat axborotga tezkor kirishni, balki ko'plab foydalanuvchilar bir vaqtda ishlaganda uning yaxlitligini ham ta'minlaydi."
+      ],
+      "c2": [
+        "Объединив разрозненные архивы в единую базу данных, исследователи впервые смогли увидеть картину целиком, и многие давние загадки неожиданно нашли простое объяснение.",
+        "Tarqoq arxivlarni yagona ma'lumotlar bazasiga birlashtirib, tadqiqotchilar ilk bor manzarani to'liq ko'ra olishdi va ko'plab eski jumboqlar kutilmaganda oddiy izohini topdi."
       ]
     },
     {
@@ -102,6 +182,22 @@
       "a2": [
         "Ночью мы перенесём сайт на новый сервер, который работает быстрее.",
         "Kechasi saytni tezroq ishlaydigan yangi serverga ko'chiramiz."
+      ],
+      "b1": [
+        "Сайт не открывался, потому что сервер перегрелся.",
+        "Sayt ochilmadi, chunki server qizib ketgan edi."
+      ],
+      "b2": [
+        "Если бы мы заранее купили второй сервер, сайт не упал бы во время распродажи.",
+        "Agar oldindan ikkinchi server sotib olganimizda, chegirmalar paytida sayt ishdan chiqmagan bo'lardi."
+      ],
+      "c1": [
+        "Размещение серверов в разных регионах позволяет компании обеспечивать стабильную работу сервиса даже в случае аварии в одном из дата-центров.",
+        "Serverlarni turli mintaqalarda joylashtirish kompaniyaga ma'lumotlar markazlaridan birida avariya yuz berganda ham xizmatning barqaror ishlashini ta'minlash imkonini beradi."
+      ],
+      "c2": [
+        "В подвале офиса, где круглые сутки гудели серверы, царила особая атмосфера: казалось, именно здесь, в мерцании крошечных лампочек, бьётся невидимое сердце всей компании.",
+        "Serverlar kecha-kunduz g'uvillab turadigan ofis yerto'lasida o'ziga xos muhit hukm surardi: go'yo aynan shu yerda, mitti chiroqchalarning miltillashida butun kompaniyaning ko'rinmas yuragi urayotgandek tuyulardi."
       ]
     },
     {
@@ -118,6 +214,22 @@
       "a2": [
         "Сейчас искусственный интеллект помогает врачам находить болезни раньше.",
         "Hozir sun'iy intellekt shifokorlarga kasalliklarni ertaroq aniqlashga yordam beradi."
+      ],
+      "b1": [
+        "Брат говорит, что искусственный интеллект помогает ему учить английский язык.",
+        "Akam sun'iy intellekt unga ingliz tilini o'rganishda yordam berishini aytadi."
+      ],
+      "b2": [
+        "Используя искусственный интеллект, врачи могут быстрее анализировать снимки и замечать проблемы на ранней стадии.",
+        "Sun'iy intellektdan foydalanib, shifokorlar suratlarni tezroq tahlil qilishlari va muammolarni erta bosqichda sezishlari mumkin."
+      ],
+      "c1": [
+        "Стремительное развитие искусственного интеллекта ставит перед обществом непростые вопросы, касающиеся ответственности, приватности и будущего многих профессий.",
+        "Sun'iy intellektning jadal rivojlanishi jamiyat oldiga mas'uliyat, shaxsiy daxlsizlik va ko'plab kasblarning kelajagiga oid murakkab savollarni qo'ymoqda."
+      ],
+      "c2": [
+        "Споры об искусственном интеллекте нередко сводятся к крайностям — от восторженных обещаний до апокалиптических прогнозов, — тогда как истина, по всей видимости, лежит где-то посередине.",
+        "Sun'iy intellekt haqidagi bahslar ko'pincha haddan oshishlarga — zavqli va'dalardan tortib qiyomat bashoratlarigacha — borib taqaladi, holbuki haqiqat, aftidan, qayerdadir o'rtada yotadi."
       ]
     },
     {
@@ -135,6 +247,22 @@
       "a2": [
         "Нигора попросила нейросеть перевести письмо на английский язык.",
         "Nigora neyron tarmoqdan xatni ingliz tiliga tarjima qilishni so'radi."
+      ],
+      "b1": [
+        "Дизайнер сказал, что использует нейросеть, чтобы быстрее делать эскизы.",
+        "Dizayner eskizlarni tezroq tayyorlash uchun neyron tarmoqdan foydalanishini aytdi."
+      ],
+      "b2": [
+        "Нейросеть, обученная на тысячах фотографий, научилась отличать здоровые растения от больных.",
+        "Minglab fotosuratlarda o'qitilgan neyron tarmoq sog'lom o'simliklarni kasallaridan ajratishni o'rgandi."
+      ],
+      "c1": [
+        "Хотя нейросети и демонстрируют впечатляющие результаты, их решения порой трудно объяснить, что вызывает обоснованные сомнения у специалистов.",
+        "Neyron tarmoqlar ta'sirli natijalar ko'rsatsa-da, ularning qarorlarini ba'zan izohlash qiyin, bu esa mutaxassislarda asosli shubhalar uyg'otadi."
+      ],
+      "c2": [
+        "Картина, созданная нейросетью, вызвала на выставке жаркую дискуссию: можно ли считать искусством произведение, за которым не стоит ни личный опыт, ни страдание, ни замысел художника?",
+        "Neyron tarmoq yaratgan rasm ko'rgazmada qizg'in munozaraga sabab bo'ldi: ortida na shaxsiy tajriba, na iztirob, na rassomning g'oyasi turmagan asarni san'at deb hisoblash mumkinmi?"
       ]
     },
     {
@@ -151,6 +279,22 @@
       "a2": [
         "Чтобы заниматься машинным обучением, нужно хорошо знать математику.",
         "Mashinali o'qitish bilan shug'ullanish uchun matematikani yaxshi bilish kerak."
+      ],
+      "b1": [
+        "Нигора выбрала курс по машинному обучению, потому что любит математику.",
+        "Nigora matematikani yaxshi ko'rgani uchun mashinali o'qitish kursini tanladi."
+      ],
+      "b2": [
+        "Применяя машинное обучение, банк научился быстрее замечать подозрительные операции с картами.",
+        "Mashinali o'qitishni qo'llab, bank kartalar bilan bog'liq shubhali operatsiyalarni tezroq aniqlashni o'rgandi."
+      ],
+      "c1": [
+        "Эффективность машинного обучения во многом зависит от качества исходных данных, поэтому их подготовка нередко занимает больше времени, чем само обучение модели.",
+        "Mashinali o'qitishning samaradorligi ko'p jihatdan dastlabki ma'lumotlar sifatiga bog'liq, shuning uchun ularni tayyorlash ko'pincha modelni o'qitishning o'zidan ko'proq vaqt oladi."
+      ],
+      "c2": [
+        "Машинное обучение, ещё недавно бывшее уделом узких академических кругов, незаметно проникло в повседневную жизнь, определяя, какие новости мы читаем и какие песни слушаем.",
+        "Yaqindagina tor akademik doiralarning nasibasi bo'lgan mashinali o'qitish kundalik hayotga sezdirmay kirib kelib, qaysi yangiliklarni o'qishimiz va qaysi qo'shiqlarni tinglashimizni belgilamoqda."
       ]
     },
     {
@@ -170,6 +314,22 @@
       "a2": [
         "Банк запустил чат-бот, который отвечает на вопросы клиентов круглосуточно.",
         "Bank mijozlar savollariga kecha-kunduz javob beradigan chat-bot ishga tushirdi."
+      ],
+      "b1": [
+        "Я написал в чат-бот банка, и он сразу ответил на мой вопрос.",
+        "Bankning chat-botiga yozdim va u darhol savolimga javob berdi."
+      ],
+      "b2": [
+        "Чат-бот, запущенный городской поликлиникой, помогает пациентам записываться к врачу без очередей.",
+        "Shahar poliklinikasi ishga tushirgan chat-bot bemorlarga navbatsiz shifokor qabuliga yozilishga yordam beradi."
+      ],
+      "c1": [
+        "Внедрение чат-бота позволило компании значительно сократить нагрузку на операторов, однако сложные вопросы по-прежнему требуют участия живого сотрудника.",
+        "Chat-botni joriy etish kompaniyaga operatorlar zimmasidagi yuklamani ancha kamaytirish imkonini berdi, biroq murakkab savollar hamon jonli xodimning ishtirokini talab qiladi."
+      ],
+      "c2": [
+        "Вежливый чат-бот, терпеливо повторявший одну и ту же заготовленную фразу, лишь сильнее раздражал клиента, которому нужен был не идеальный ответ, а простое человеческое участие.",
+        "Bitta tayyor iborani sabr bilan takrorlayotgan xushmuomala chat-bot mukammal javob emas, balki oddiy insoniy hamdardlik kerak bo'lgan mijozning g'ashini battar keltirardi."
       ]
     },
     {
@@ -189,6 +349,22 @@
       "a2": [
         "Я сделал простого бота для Телеграма, который присылает погоду.",
         "Telegram uchun ob-havoni yuboradigan oddiy bot yaratdim."
+      ],
+      "b1": [
+        "Мой друг сделал бота, который напоминает о днях рождения.",
+        "Do'stim tug'ilgan kunlarni eslatib turadigan bot yaratdi."
+      ],
+      "b2": [
+        "Боты, оставляющие одинаковые комментарии под каждым постом, сильно мешают нормальному общению в сети.",
+        "Har bir post ostida bir xil izohlar qoldiradigan botlar tarmoqda odatiy muloqotga jiddiy xalaqit beradi."
+      ],
+      "c1": [
+        "Отличить бота от реального пользователя становится всё труднее, поскольку современные программы умело имитируют человеческую манеру письма.",
+        "Botni haqiqiy foydalanuvchidan ajratish tobora qiyinlashmoqda, chunki zamonaviy dasturlar insonning yozish uslubini mohirona taqlid qiladi."
+      ],
+      "c2": [
+        "Скромный бот, написанный студентом за одни выходные ради шутки, неожиданно обрёл сотни тысяч пользователей и превратил своего автора в основателя небольшой, но вполне успешной компании.",
+        "Talaba bitta dam olish kunida hazil uchun yozgan kamtarona bot kutilmaganda yuz minglab foydalanuvchilarga ega bo'ldi va muallifini kichik, ammo ancha muvaffaqiyatli kompaniyaning asoschisiga aylantirdi."
       ]
     },
     {
@@ -208,6 +384,22 @@
       "a2": [
         "Наша компания ищет разработчика, который умеет делать мобильные приложения.",
         "Kompaniyamiz mobil ilovalar yarata oladigan dasturchini qidiryapti."
+      ],
+      "b1": [
+        "Фаррух работает разработчиком в компании, которая делает игры.",
+        "Farrux o'yinlar yaratadigan kompaniyada dasturchi bo'lib ishlaydi."
+      ],
+      "b2": [
+        "Разработчик, получивший жалобы от пользователей, исправил ошибку всего за один вечер.",
+        "Foydalanuvchilardan shikoyatlar olgan dasturchi xatoni bor-yo'g'i bir oqshomda tuzatdi."
+      ],
+      "c1": [
+        "Спрос на квалифицированных разработчиков остаётся высоким, вследствие чего компании конкурируют за специалистов, предлагая гибкий график и удалённую работу.",
+        "Malakali dasturchilarga talab yuqoriligicha qolmoqda, natijada kompaniyalar moslashuvchan ish jadvali va masofaviy ishni taklif qilib, mutaxassislar uchun raqobatlashmoqda."
+      ],
+      "c2": [
+        "Опытный разработчик знает, что самая элегантная программа — та, в которой нечего убрать, и потому порой гордится не написанными, а удалёнными строками кода.",
+        "Tajribali dasturchi eng nafis dastur — olib tashlash uchun hech narsa qolmagan dastur ekanini biladi va shuning uchun ba'zan yozgan emas, balki o'chirgan kod satrlari bilan faxrlanadi."
       ]
     },
     {
@@ -225,6 +417,22 @@
       "a2": [
         "Разработка нового приложения заняла больше времени, чем мы планировали.",
         "Yangi ilovani ishlab chiqish biz rejalashtirganimizdan ko'proq vaqt oldi."
+      ],
+      "b1": [
+        "Директор сказал, что разработка нового сайта займёт три месяца.",
+        "Direktor yangi saytni ishlab chiqish uch oy davom etishini aytdi."
+      ],
+      "b2": [
+        "Разработка приложения, начатая небольшой командой энтузиастов, со временем превратилась в крупный проект.",
+        "Kichik bir ishqibozlar jamoasi boshlagan ilovani ishlab chiqish vaqt o'tib yirik loyihaga aylandi."
+      ],
+      "c1": [
+        "Разработка программного обеспечения требует не только технических знаний, но и умения эффективно общаться с заказчиком, чтобы правильно понять его потребности.",
+        "Dasturiy ta'minotni ishlab chiqish nafaqat texnik bilimlarni, balki buyurtmachining ehtiyojlarini to'g'ri tushunish uchun u bilan samarali muloqot qila olishni ham talab qiladi."
+      ],
+      "c2": [
+        "Затянувшаяся на годы разработка, поглотившая немалые средства, завершилась выпуском продукта, который, увы, к моменту появления на рынке успел морально устареть.",
+        "Yillarga cho'zilgan va katta mablag'larni yutib yuborgan ishlab chiqish jarayoni afsuski, bozorga chiqqan paytiga kelib ma'naviy jihatdan eskirib ulgurgan mahsulotning chiqarilishi bilan yakunlandi."
       ]
     },
     {
@@ -242,6 +450,22 @@
       "a2": [
         "Хороший тестировщик должен быть внимательным и терпеливым.",
         "Yaxshi testlovchi diqqatli va sabrli bo'lishi kerak."
+      ],
+      "b1": [
+        "Тестировщик сказал, что кнопка не работает на старых телефонах.",
+        "Testlovchi tugma eski telefonlarda ishlamasligini aytdi."
+      ],
+      "b2": [
+        "Проверив приложение на десяти разных устройствах, тестировщик нашёл несколько серьёзных ошибок.",
+        "Ilovani o'nta turli qurilmada tekshirib, testlovchi bir nechta jiddiy xatolarni topdi."
+      ],
+      "c1": [
+        "Хороший тестировщик мыслит как пользователь, который совершает неожиданные действия, благодаря чему ему удаётся обнаружить ошибки, не замеченные разработчиками.",
+        "Yaxshi testlovchi kutilmagan harakatlar qiladigan foydalanuvchi kabi fikrlaydi, buning sharofati bilan u dasturchilar sezmagan xatolarni aniqlay oladi."
+      ],
+      "c2": [
+        "Тестировщика в команде шутливо называли профессиональным пессимистом: там, где другие видели готовый продукт, он неизменно находил десяток способов всё сломать.",
+        "Jamoada testlovchini hazillashib professional pessimist deb atashardi: boshqalar tayyor mahsulotni ko'rgan joyda u har doim hamma narsani buzishning o'nlab usullarini topardi."
       ]
     },
     {
@@ -259,6 +483,22 @@
       "a2": [
         "Перед релизом мы проведём тестирование на разных телефонах.",
         "Relizdan oldin turli telefonlarda testlash o'tkazamiz."
+      ],
+      "b1": [
+        "Мы не выпустим приложение, пока не закончится тестирование.",
+        "Testlash tugamaguncha ilovani chiqarmaymiz."
+      ],
+      "b2": [
+        "Автоматическое тестирование, внедрённое в прошлом году, помогло команде находить ошибки гораздо раньше.",
+        "O'tgan yili joriy etilgan avtomatik testlash jamoaga xatolarni ancha erta topishga yordam berdi."
+      ],
+      "c1": [
+        "Экономия на тестировании, как показывает практика, в итоге оборачивается значительно большими расходами на исправление ошибок после выпуска продукта.",
+        "Amaliyot ko'rsatishicha, testlashda tejash oxir-oqibat mahsulot chiqarilgandan keyin xatolarni tuzatish uchun ancha katta xarajatlarga aylanadi."
+      ],
+      "c2": [
+        "Тщательное тестирование подобно страховке, о ценности которой вспоминают лишь тогда, когда беда уже случилась и сэкономленные когда-то дни оборачиваются неделями авральной работы.",
+        "Puxta testlash sug'urtaga o'xshaydi, uning qadri faqat falokat yuz berib, bir vaqtlar tejalgan kunlar haftalab shoshilinch ishga aylanganda esga olinadi."
       ]
     },
     {
@@ -276,6 +516,22 @@
       "a2": [
         "Аналитика показала, что большинство пользователей заходят на сайт вечером.",
         "Tahlil ko'pchilik foydalanuvchilar saytga kechqurun kirishini ko'rsatdi."
+      ],
+      "b1": [
+        "Начальник попросил подготовить аналитику по продажам за последний месяц.",
+        "Boshliq so'nggi oy bo'yicha savdo tahlilini tayyorlashni so'radi."
+      ],
+      "b2": [
+        "Аналитика, собранная за полгода, показала, что большинство клиентов приходит через социальные сети.",
+        "Yarim yil davomida to'plangan tahlil mijozlarning ko'pchiligi ijtimoiy tarmoqlar orqali kelishini ko'rsatdi."
+      ],
+      "c1": [
+        "Грамотно выстроенная аналитика позволяет руководству принимать решения, опираясь на факты, а не на интуицию или личные предпочтения.",
+        "Savodli yo'lga qo'yilgan tahlil rahbariyatga sezgi yoki shaxsiy didga emas, balki faktlarga tayangan holda qaror qabul qilish imkonini beradi."
+      ],
+      "c2": [
+        "Увлёкшись аналитикой, руководство порой забывает, что за каждой цифрой стоит живой человек, чьи мотивы и сомнения не укладываются в аккуратные графики квартальных отчётов.",
+        "Tahlilga berilib ketgan rahbariyat ba'zan har bir raqam ortida niyat va shubhalari choraklik hisobotlarning tartibli grafiklariga sig'maydigan tirik inson turganini unutadi."
       ]
     },
     {
@@ -293,6 +549,22 @@
       "a2": [
         "Администратор поменял пароль, поэтому я не могу войти в систему.",
         "Administrator parolni o'zgartirdi, shuning uchun tizimga kira olmayapman."
+      ],
+      "b1": [
+        "Я написал администратору, потому что не могу войти в свою почту.",
+        "Pochtamga kira olmayotganim uchun administratorga yozdim."
+      ],
+      "b2": [
+        "Системный администратор, заметивший странную активность ночью, сразу отключил сервер от сети.",
+        "Tunda g'alati faollikni sezgan tizim administratori serverni darhol tarmoqdan uzib qo'ydi."
+      ],
+      "c1": [
+        "Работа администратора остаётся незаметной, пока всё функционирует исправно, однако именно от его квалификации зависит стабильность всей инфраструктуры.",
+        "Hamma narsa soz ishlab turgan paytda administratorning ishi ko'zga tashlanmaydi, biroq aynan uning malakasiga butun infratuzilmaning barqarorligi bog'liq."
+      ],
+      "c2": [
+        "Администратор, проработавший в компании почти два десятилетия, знал её сети лучше, чем собственный дом, и коллеги в шутку утверждали, что серверы слушаются только его голоса.",
+        "Kompaniyada qariyb yigirma yil ishlagan administrator uning tarmoqlarini o'z uyidan ham yaxshiroq bilardi va hamkasblar hazillashib serverlar faqat uning ovoziga bo'ysunadi deyishardi."
       ]
     },
     {
@@ -310,6 +582,22 @@
       "a2": [
         "Тимлид объяснил новую задачу и попросил закончить её к пятнице.",
         "Jamoa rahbari yangi vazifani tushuntirib, uni jumagacha tugatishni so'radi."
+      ],
+      "b1": [
+        "Тимлид сказал, что завтра у нас будет встреча с заказчиком.",
+        "Jamoa rahbari ertaga buyurtmachi bilan uchrashuvimiz bo'lishini aytdi."
+      ],
+      "b2": [
+        "Став тимлидом, Алишер понял, что теперь ему приходится больше общаться с людьми, чем писать код.",
+        "Jamoa rahbari bo'lgach, Alisher endi kod yozishdan ko'ra odamlar bilan ko'proq muloqot qilishga to'g'ri kelishini tushundi."
+      ],
+      "c1": [
+        "Хороший тимлид умеет распределять задачи с учётом сильных сторон каждого сотрудника, поддерживая в команде атмосферу доверия и взаимопомощи.",
+        "Yaxshi jamoa rahbari har bir xodimning kuchli tomonlarini hisobga olgan holda vazifalarni taqsimlay oladi va jamoada ishonch hamda o'zaro yordam muhitini saqlab turadi."
+      ],
+      "c2": [
+        "Новый тимлид, вместо того чтобы требовать отчётов, начал с простого вопроса — что мешает людям работать, — и уже через месяц команда, казалось бы погрязшая в рутине, заметно ожила.",
+        "Yangi jamoa rahbari hisobot talab qilish o'rniga oddiy savoldan — odamlarning ishlashiga nima xalaqit beryapti, degan savoldan boshladi va bir oy o'tib, go'yo kundalik ishlarga botib qolgan jamoa sezilarli darajada jonlandi."
       ]
     },
     {
@@ -327,6 +615,22 @@
       "a2": [
         "В нашем офисе только один айтишник, и он очень занят.",
         "Ofisimizda faqat bitta IT mutaxassisi bor va u juda band."
+      ],
+      "b1": [
+        "Мама думает, что я айтишник и поэтому могу починить любой телевизор.",
+        "Onam meni IT mutaxassisi bo'lganim uchun har qanday televizorni tuzata olaman deb o'ylaydi."
+      ],
+      "b2": [
+        "Айтишники, переехавшие работать в Ташкент, часто открывают здесь свои небольшие компании.",
+        "Toshkentga ishlash uchun ko'chib kelgan IT mutaxassislari ko'pincha bu yerda o'zlarining kichik kompaniyalarini ochishadi."
+      ],
+      "c1": [
+        "Сложившийся образ айтишника как замкнутого человека в свитере постепенно уходит в прошлое, поскольку профессия становится всё более разнообразной.",
+        "IT mutaxassisining sviter kiygan odamovi inson sifatidagi shakllangan obrazi asta-sekin o'tmishga aylanmoqda, chunki kasb tobora xilma-xil bo'lib bormoqda."
+      ],
+      "c2": [
+        "Единственный айтишник небольшой фирмы, он поневоле стал для коллег одновременно и спасателем, и психологом, и мастером на все руки, к которому бегут с любой бедой — от зависшего принтера до сломанного чайника.",
+        "Kichik firmaning yagona IT mutaxassisi bo'lgan u beixtiyor hamkasblari uchun bir vaqtning o'zida qutqaruvchi ham, psixolog ham, har ishning ustasi ham bo'lib qoldi, unga har qanday muammo bilan — qotib qolgan printerdan tortib singan choynakkacha — yugurib kelishadi."
       ]
     },
     {
@@ -344,6 +648,22 @@
       "a2": [
         "Хакеры пытались украсть данные, но защита сработала.",
         "Xakerlar ma'lumotlarni o'g'irlashga urinishdi, lekin himoya ishladi."
+      ],
+      "b1": [
+        "Специалисты сказали, что хакеры получили доступ только к старым письмам.",
+        "Mutaxassislar xakerlar faqat eski xatlarga kirish huquqini olishganini aytishdi."
+      ],
+      "b2": [
+        "Хакер, обнаруживший уязвимость в системе банка, сообщил о ней разработчикам и получил вознаграждение.",
+        "Bank tizimidagi zaiflikni aniqlagan xaker bu haqda dasturchilarga xabar berdi va mukofot oldi."
+      ],
+      "c1": [
+        "Многие компании сознательно приглашают так называемых этичных хакеров, чтобы те выявили слабые места в защите раньше злоумышленников.",
+        "Ko'plab kompaniyalar himoyadagi zaif joylarni jinoyatchilardan oldin aniqlashlari uchun ataylab axloqiy xakerlar deb ataluvchi mutaxassislarni taklif qilishadi."
+      ],
+      "c2": [
+        "Образ хакера, созданный кинематографом, — одинокий гений в капюшоне, за секунды взламывающий любую систему, — имеет мало общего с кропотливой и порой довольно скучной реальностью этой работы.",
+        "Kino san'ati yaratgan xaker obrazi — har qanday tizimni soniyalar ichida buzib kiradigan kapyushonli yolg'iz daho — bu ishning mashaqqatli va ba'zan ancha zerikarli haqiqatiga juda kam o'xshaydi."
       ]
     },
     {
@@ -361,6 +681,22 @@
       "a2": [
         "Этот алгоритм работает быстрее, если данные уже отсортированы.",
         "Agar ma'lumotlar allaqachon saralangan bo'lsa, bu algoritm tezroq ishlaydi."
+      ],
+      "b1": [
+        "Учитель объяснил алгоритм, который помогает быстро найти нужное число.",
+        "O'qituvchi kerakli sonni tez topishga yordam beradigan algoritmni tushuntirdi."
+      ],
+      "b2": [
+        "Алгоритм, предложенный студентом, оказался в два раза быстрее, чем тот, которым пользовалась компания.",
+        "Talaba taklif qilgan algoritm kompaniya foydalanib kelgan algoritmdan ikki baravar tezroq bo'lib chiqdi."
+      ],
+      "c1": [
+        "Алгоритмы социальных сетей, подбирающие контент на основе предпочтений пользователя, нередко замыкают его в информационном пузыре.",
+        "Foydalanuvchining afzalliklari asosida kontent tanlaydigan ijtimoiy tarmoq algoritmlari ko'pincha uni axborot pufagiga qamab qo'yadi."
+      ],
+      "c2": [
+        "У бабушки был свой безошибочный алгоритм приготовления плова, передававшийся из поколения в поколение, и ни одна кулинарная книга не могла сравниться с её точными, хотя нигде не записанными правилами.",
+        "Buvimning avloddan avlodga o'tib kelgan palov tayyorlashning o'z xatosiz algoritmi bor edi va hech bir pazandalik kitobi uning hech qayerda yozilmagan bo'lsa-da, aniq qoidalari bilan tenglasha olmasdi."
       ]
     },
     {
@@ -378,6 +714,22 @@
       "a2": [
         "Пользователи нашли баг, из-за которого приложение закрывалось.",
         "Foydalanuvchilar ilovaning yopilib qolishiga sabab bo'lgan xatoni topishdi."
+      ],
+      "b1": [
+        "Если ты найдёшь баг в нашей игре, напиши нам, пожалуйста.",
+        "Agar o'yinimizda bag topsang, iltimos, bizga yoz."
+      ],
+      "b2": [
+        "Баг, из-за которого пропадали сообщения, был обнаружен лишь спустя месяц после выхода обновления.",
+        "Xabarlar yo'qolib qolishiga sabab bo'lgan bag yangilanish chiqqanidan bir oy o'tibgina aniqlandi."
+      ],
+      "c1": [
+        "Некоторые компании выплачивают вознаграждение пользователям, сообщившим о серьёзном баге, поскольку это обходится дешевле, чем устранение последствий взлома.",
+        "Ba'zi kompaniyalar jiddiy bag haqida xabar bergan foydalanuvchilarga mukofot to'laydi, chunki bu buzib kirish oqibatlarini bartaraf etishdan arzonroq tushadi."
+      ],
+      "c2": [
+        "Крошечный баг, затаившийся в коде на долгие годы, проявился в самый неподходящий момент, напомнив разработчикам старую истину: не бывает программ без ошибок, бывают лишь ошибки, которые ещё не найдены.",
+        "Kodda uzoq yillar yashirinib yotgan mitti bag eng noqulay paytda o'zini namoyon qilib, dasturchilarga eski haqiqatni eslatdi: xatosiz dasturlar bo'lmaydi, faqat hali topilmagan xatolar bo'ladi."
       ]
     },
     {
@@ -395,6 +747,22 @@
       "a2": [
         "Из-за сбоя в системе банк не работал два часа.",
         "Tizimdagi nosozlik sababli bank ikki soat ishlamadi."
+      ],
+      "b1": [
+        "Из-за сбоя в сети я не смог отправить отчёт вовремя.",
+        "Tarmoqdagi nosozlik tufayli hisobotni o'z vaqtida yubora olmadim."
+      ],
+      "b2": [
+        "Сбой, произошедший во время обновления, оставил тысячи пользователей без доступа к приложению на целый день.",
+        "Yangilanish paytida yuz bergan nosozlik minglab foydalanuvchilarni butun kun davomida ilovaga kira olmay qoldirdi."
+      ],
+      "c1": [
+        "Вследствие технического сбоя в работе аэропорта десятки рейсов были задержаны, однако благодаря слаженным действиям персонала паники удалось избежать.",
+        "Aeroport ishidagi texnik nosozlik oqibatida o'nlab reyslar kechiktirildi, biroq xodimlarning hamjihat harakatlari tufayli vahimaning oldi olindi."
+      ],
+      "c2": [
+        "Привычный ритм его жизни дал сбой в тот день, когда, выйдя на пенсию, он вдруг обнаружил, что не знает, чем заполнить утро, которое раньше без остатка принадлежало работе.",
+        "Uning hayotining odatiy maromi nafaqaga chiqqan kuni buzildi, o'shanda u ilgari butunlay ishga tegishli bo'lgan tongni nima bilan to'ldirishni bilmasligini to'satdan angladi."
       ]
     },
     {
@@ -412,6 +780,22 @@
       "a2": [
         "Во время отладки я понял, что ошибка была в одной строке.",
         "Xatolarni tuzatish paytida xato bitta qatorda ekanini tushundim."
+      ],
+      "b1": [
+        "На отладку этой программы у меня ушла вся неделя.",
+        "Bu dasturning xatolarini tuzatishga butun haftam ketdi."
+      ],
+      "b2": [
+        "Отладка, которая сначала казалась простой задачей, затянулась на несколько дней из-за редкой ошибки.",
+        "Avvaliga oddiy vazifa bo'lib tuyulgan xatolarni tuzatish noyob xato tufayli bir necha kunga cho'zildi."
+      ],
+      "c1": [
+        "Отладка требует от программиста терпения и системного подхода, ведь причина ошибки зачастую скрывается совсем не там, где она проявляется.",
+        "Xatolarni tuzatish dasturchidan sabr va tizimli yondashuvni talab qiladi, chunki xatoning sababi ko'pincha u namoyon bo'lgan joyda emas, butunlay boshqa joyda yashiringan bo'ladi."
+      ],
+      "c2": [
+        "Многочасовая отладка напоминала детективное расследование: шаг за шагом отбрасывая ложные версии, программист наконец вышел на след ошибки, затаившейся в самом неожиданном месте.",
+        "Ko'p soatlik xatolarni tuzatish jarayoni detektiv tergovni eslatardi: soxta taxminlarni qadamma-qadam chetga surib, dasturchi nihoyat eng kutilmagan joyda yashiringan xatoning iziga tushdi."
       ]
     },
     {
@@ -429,6 +813,22 @@
       "a2": [
         "Эта функция считает сумму всех чисел в списке.",
         "Bu funksiya ro'yxatdagi barcha sonlar yig'indisini hisoblaydi."
+      ],
+      "b1": [
+        "Я написал функцию, которая проверяет, правильно ли введён номер телефона.",
+        "Telefon raqami to'g'ri kiritilganini tekshiradigan funksiya yozdim."
+      ],
+      "b2": [
+        "Новая функция, добавленная в приложение, позволяет переводить деньги друзьям по номеру телефона.",
+        "Ilovaga qo'shilgan yangi funksiya do'stlarga telefon raqami orqali pul o'tkazish imkonini beradi."
+      ],
+      "c1": [
+        "Разбиение программы на небольшие функции, каждая из которых решает одну задачу, значительно упрощает тестирование и дальнейшую поддержку кода.",
+        "Dasturni har biri bitta vazifani hal qiladigan kichik funksiyalarga bo'lish testlashni va kodni keyinchalik qo'llab-quvvatlashni sezilarli darajada soddalashtiradi."
+      ],
+      "c2": [
+        "Махалля в узбекском обществе выполняет функцию, которую трудно переоценить: она одновременно служит и опорой для нуждающихся, и хранительницей традиций, и площадкой для решения повседневных вопросов.",
+        "O'zbek jamiyatida mahalla qadrini ortiqcha baholab bo'lmaydigan vazifani bajaradi: u bir vaqtning o'zida muhtojlar uchun tayanch ham, an'analar posboni ham, kundalik masalalarni hal qilish maydoni ham bo'lib xizmat qiladi."
       ]
     },
     {
@@ -446,6 +846,22 @@
       "a2": [
         "Лучше давать переменной понятное имя, чем одну букву.",
         "O'zgaruvchiga bitta harf emas, tushunarli nom bergan yaxshiroq."
+      ],
+      "b1": [
+        "Если ты назовёшь переменную понятно, коллеги быстрее поймут твой код.",
+        "Agar o'zgaruvchiga tushunarli nom bersang, hamkasblaring kodingni tezroq tushunishadi."
+      ],
+      "b2": [
+        "Переменная, объявленная внутри функции, недоступна за её пределами, поэтому программа выдала ошибку.",
+        "Funksiya ichida e'lon qilingan o'zgaruvchidan uning tashqarisida foydalanib bo'lmaydi, shuning uchun dastur xato berdi."
+      ],
+      "c1": [
+        "Использование глобальных переменных, хотя и упрощает написание небольших программ, в крупных проектах нередко приводит к трудноуловимым ошибкам.",
+        "Global o'zgaruvchilardan foydalanish kichik dasturlarni yozishni osonlashtirsa-da, yirik loyihalarda ko'pincha ilg'ash qiyin bo'lgan xatolarga olib keladi."
+      ],
+      "c2": [
+        "В уравнении будущего компании оставалось слишком много неизвестных переменных — от поведения конкурентов до настроений рынка, — и никакой прогноз не мог дать руководству полной уверенности.",
+        "Kompaniya kelajagi tenglamasida juda ko'p noma'lum o'zgaruvchilar — raqobatchilarning xatti-harakatlaridan tortib bozor kayfiyatigacha — qolgan edi va hech qanday bashorat rahbariyatga to'liq ishonch bera olmasdi."
       ]
     },
     {
@@ -463,6 +879,22 @@
       "a2": [
         "Программа зависла, потому что цикл никогда не заканчивался.",
         "Dastur qotib qoldi, chunki sikl hech qachon tugamasdi."
+      ],
+      "b1": [
+        "Я использовал цикл, чтобы программа сама посчитала оценки всех студентов.",
+        "Dastur barcha talabalarning baholarini o'zi hisoblashi uchun sikldan foydalandim."
+      ],
+      "b2": [
+        "Заменив вложенный цикл более простым решением, разработчик ускорил работу программы в несколько раз.",
+        "Ichma-ich siklni soddaroq yechim bilan almashtirib, dasturchi dastur ishini bir necha baravar tezlashtirdi."
+      ],
+      "c1": [
+        "Бесконечный цикл, возникший из-за неверно заданного условия, привёл к тому, что сервер перестал отвечать на запросы пользователей.",
+        "Noto'g'ri berilgan shart tufayli yuzaga kelgan cheksiz sikl serverning foydalanuvchilar so'rovlariga javob bermay qo'yishiga olib keldi."
+      ],
+      "c2": [
+        "Писатель задумал цикл рассказов о жизни старой ташкентской махалли, в котором судьбы соседей, переплетаясь, складываются в единую картину ушедшей эпохи.",
+        "Yozuvchi eski Toshkent mahallasi hayoti haqida hikoyalar turkumini o'ylab topdi, unda qo'shnilarning taqdirlari bir-biriga chirmashib, o'tib ketgan davrning yagona manzarasini hosil qiladi."
       ]
     },
     {
@@ -480,6 +912,22 @@
       "a2": [
         "Сначала мы сохраним все имена в массив, а потом отсортируем его.",
         "Avval barcha ismlarni massivga saqlaymiz, keyin uni saralaymiz."
+      ],
+      "b1": [
+        "Программа сохраняет все оценки в массив, а потом считает среднее.",
+        "Dastur barcha baholarni massivga saqlaydi, keyin esa o'rtachasini hisoblaydi."
+      ],
+      "b2": [
+        "Отсортировав массив заранее, мы смогли значительно ускорить поиск нужных записей.",
+        "Massivni oldindan saralab, kerakli yozuvlarni qidirishni ancha tezlashtira oldik."
+      ],
+      "c1": [
+        "Обработка огромных массивов данных требует не только мощного оборудования, но и тщательно продуманных алгоритмов, минимизирующих лишние операции.",
+        "Ulkan ma'lumotlar massivlarini qayta ishlash nafaqat kuchli uskunalarni, balki ortiqcha amallarni kamaytiruvchi puxta o'ylangan algoritmlarni ham talab qiladi."
+      ],
+      "c2": [
+        "Исследователи, получившие доступ к колоссальному массиву оцифрованных писем девятнадцатого века, надеются по крупицам восстановить повседневную жизнь людей, о которых молчат учебники истории.",
+        "O'n to'qqizinchi asrning raqamlashtirilgan maktublaridan iborat ulkan massivga kirish huquqini olgan tadqiqotchilar tarix darsliklari sukut saqlaydigan odamlarning kundalik hayotini zarrama-zarra tiklashga umid qilishmoqda."
       ]
     },
     {
@@ -497,6 +945,22 @@
       "a2": [
         "Этот скрипт каждый вечер автоматически копирует файлы на сервер.",
         "Bu skript har kech fayllarni avtomatik ravishda serverga nusxalaydi."
+      ],
+      "b1": [
+        "Брат написал скрипт, который каждое утро присылает ему курс доллара.",
+        "Akam har tong unga dollar kursini yuboradigan skript yozdi."
+      ],
+      "b2": [
+        "Скрипт, запущенный по ошибке на рабочем сервере, удалил часть временных файлов, однако важные данные не пострадали.",
+        "Ish serverida xato bilan ishga tushirilgan skript vaqtinchalik fayllarning bir qismini o'chirib yubordi, biroq muhim ma'lumotlar zarar ko'rmadi."
+      ],
+      "c1": [
+        "Автоматизировав рутинные операции с помощью небольших скриптов, отдел сэкономил десятки часов в месяц и смог сосредоточиться на более сложных задачах.",
+        "Kichik skriptlar yordamida odatiy amallarni avtomatlashtirib, bo'lim oyiga o'nlab soatlarni tejadi va murakkabroq vazifalarga e'tibor qarata oldi."
+      ],
+      "c2": [
+        "Небрежно написанный скрипт, годами исправно выполнявший свою скромную работу, однажды стал причиной серьёзной аварии, и лишь тогда выяснилось, что никто в компании уже не помнит, как он устроен.",
+        "Yillar davomida o'zining kamtarona ishini soz bajarib kelgan beparvo yozilgan skript bir kuni jiddiy avariyaga sabab bo'ldi va faqat shundagina kompaniyada uning qanday tuzilganini hech kim eslamasligi ma'lum bo'ldi."
       ]
     },
     {
@@ -514,6 +978,22 @@
       "a2": [
         "Компилятор показал ошибку, потому что я забыл точку с запятой.",
         "Kompilyator xato ko'rsatdi, chunki nuqta-vergulni unutib qo'ygandim."
+      ],
+      "b1": [
+        "Компилятор не нашёл ошибок, но программа всё равно работает неправильно.",
+        "Kompilyator xato topmadi, lekin dastur baribir noto'g'ri ishlayapti."
+      ],
+      "b2": [
+        "Обновив компилятор до последней версии, команда заметила, что программа стала работать быстрее.",
+        "Kompilyatorni so'nggi versiyaga yangilab, jamoa dastur tezroq ishlay boshlaganini payqadi."
+      ],
+      "c1": [
+        "Современные компиляторы не только переводят код в машинные инструкции, но и оптимизируют его, нередко справляясь с этим лучше программиста.",
+        "Zamonaviy kompilyatorlar kodni nafaqat mashina buyruqlariga o'giradi, balki uni optimallashtiradi ham va ko'pincha buni dasturchidan yaxshiroq uddalaydi."
+      ],
+      "c2": [
+        "Сообщение компилятора, лаконичное и беспощадное, разрушило иллюзию завершённости: программа, над которой студент просидел всю ночь, не собиралась даже запускаться.",
+        "Kompilyatorning qisqa va shafqatsiz xabari tugallanganlik illyuziyasini barbod qildi: talaba butun tun ustida o'tirgan dastur hatto ishga tushishni ham xayoliga keltirmasdi."
       ]
     },
     {
@@ -531,6 +1011,22 @@
       "a2": [
         "Для нового проекта мы выбрали фреймворк, который проще изучить.",
         "Yangi loyiha uchun o'rganish osonroq bo'lgan freymvorkni tanladik."
+      ],
+      "b1": [
+        "Тимлид сказал, что мы будем использовать новый фреймворк для мобильного приложения.",
+        "Jamoa rahbari mobil ilova uchun yangi freymvorkdan foydalanishimizni aytdi."
+      ],
+      "b2": [
+        "Изучив популярный фреймворк, начинающий разработчик смог за месяц сделать свой первый сайт.",
+        "Mashhur freymvorkni o'rganib, yangi dasturchi bir oyda o'zining birinchi saytini yarata oldi."
+      ],
+      "c1": [
+        "Выбор фреймворка на раннем этапе проекта во многом определяет его дальнейшее развитие, поэтому к этому решению следует подходить особенно ответственно.",
+        "Loyihaning dastlabki bosqichida freymvork tanlash uning keyingi rivojlanishini ko'p jihatdan belgilaydi, shuning uchun bu qarorga alohida mas'uliyat bilan yondashish kerak."
+      ],
+      "c2": [
+        "Мода на фреймворки меняется с такой скоростью, что разработчики шутят: не успеешь освоить один, как сообщество уже провозглашает его устаревшим и восторгается новым.",
+        "Freymvorklar modasi shunday tezlikda o'zgaradiki, dasturchilar hazillashib aytishadi: bittasini o'zlashtirib ulgurmasingdan, hamjamiyat uni eskirgan deb e'lon qilib, yangisidan zavqlana boshlaydi."
       ]
     },
     {
@@ -548,6 +1044,22 @@
       "a2": [
         "Я написал отдельный модуль для работы с базой данных.",
         "Ma'lumotlar bazasi bilan ishlash uchun alohida modul yozdim."
+      ],
+      "b1": [
+        "Я не могу закончить проект, пока коллега не напишет модуль для оплаты.",
+        "Hamkasbim to'lov modulini yozmaguncha loyihani tugata olmayman."
+      ],
+      "b2": [
+        "Модуль, отвечающий за авторизацию, был полностью переписан после того, как в нём нашли уязвимость.",
+        "Avtorizatsiya uchun javob beradigan modul unda zaiflik topilgandan keyin to'liq qayta yozildi."
+      ],
+      "c1": [
+        "Разделение системы на независимые модули позволяет нескольким командам работать параллельно, не мешая друг другу и снижая риск конфликтов.",
+        "Tizimni mustaqil modullarga bo'lish bir nechta jamoaga bir-biriga xalaqit bermasdan va ziddiyatlar xavfini kamaytirgan holda parallel ishlash imkonini beradi."
+      ],
+      "c2": [
+        "Учебный курс был выстроен из коротких модулей, каждый из которых можно пройти за вечер, и именно эта гибкость позволила работающим взрослым наконец вернуться к учёбе.",
+        "O'quv kursi har birini bir oqshomda o'tish mumkin bo'lgan qisqa modullardan tuzilgan edi va aynan shu moslashuvchanlik ishlaydigan kattalarga nihoyat o'qishga qaytish imkonini berdi."
       ]
     },
     {
@@ -565,6 +1077,22 @@
       "a2": [
         "Все изменения нужно сохранять в общий репозиторий команды.",
         "Barcha o'zgarishlarni jamoaning umumiy repozitoriysiga saqlash kerak."
+      ],
+      "b1": [
+        "Отправь, пожалуйста, ссылку на репозиторий, чтобы я мог посмотреть код.",
+        "Iltimos, kodni ko'rishim uchun repozitoriy havolasini yubor."
+      ],
+      "b2": [
+        "Репозиторий, открытый для всех желающих, за год получил сотни предложений по улучшению от программистов из разных стран.",
+        "Barcha xohlovchilar uchun ochiq bo'lgan repozitoriy bir yil ichida turli mamlakatlardagi dasturchilardan yaxshilash bo'yicha yuzlab takliflar oldi."
+      ],
+      "c1": [
+        "Хранение кода в общем репозитории обеспечивает прозрачность разработки, поскольку каждое изменение фиксируется вместе с именем автора и комментарием.",
+        "Kodni umumiy repozitoriyda saqlash ishlab chiqishning shaffofligini ta'minlaydi, chunki har bir o'zgarish muallifning ismi va izoh bilan birga qayd etiladi."
+      ],
+      "c2": [
+        "История репозитория, хранящая каждую правку за последние десять лет, читалась как летопись проекта: в ней отражались и смелые замыслы, и поспешные исправления, и следы давно ушедших сотрудников.",
+        "So'nggi o'n yildagi har bir tuzatishni saqlab kelayotgan repozitoriy tarixi loyiha solnomasidek o'qilardi: unda dadil g'oyalar ham, shoshilinch tuzatishlar ham, allaqachon ketib qolgan xodimlarning izlari ham aks etgan edi."
       ]
     },
     {
@@ -582,6 +1110,22 @@
       "a2": [
         "Релиз перенесли на понедельник, потому что тестировщики нашли ошибки.",
         "Reliz dushanbaga ko'chirildi, chunki testlovchilar xatolar topishdi."
+      ],
+      "b1": [
+        "Если тестирование пройдёт хорошо, релиз будет в конце месяца.",
+        "Agar testlash yaxshi o'tsa, reliz oy oxirida bo'ladi."
+      ],
+      "b2": [
+        "Релиз, которого пользователи ждали почти год, принёс много новых функций, но и несколько неприятных ошибок.",
+        "Foydalanuvchilar qariyb bir yil kutgan reliz ko'plab yangi funksiyalar, ammo bir nechta noxush xatolarni ham olib keldi."
+      ],
+      "c1": [
+        "Частые небольшие релизы, в отличие от редких крупных обновлений, позволяют быстрее получать обратную связь и снижают риск серьёзных сбоев.",
+        "Kamdan-kam bo'ladigan yirik yangilanishlardan farqli o'laroq, tez-tez chiqariladigan kichik relizlar fikr-mulohazalarni tezroq olish imkonini beradi va jiddiy nosozliklar xavfini kamaytiradi."
+      ],
+      "c2": [
+        "Ночь перед релизом в их команде давно превратилась в своеобразный ритуал: остывший чай, коробки из-под пиццы и та особая смесь усталости и азарта, которую понимают лишь те, кто сам через это прошёл.",
+        "Ularning jamoasida reliz oldidan tun allaqachon o'ziga xos marosimga aylangan edi: sovib qolgan choy, pitsa qutilari va faqat buni o'zi boshidan kechirganlargina tushunadigan charchoq va hayajonning o'sha alohida qorishmasi."
       ]
     },
     {
@@ -599,6 +1143,22 @@
       "a2": [
         "Без хорошей документации новому сотруднику трудно понять проект.",
         "Yaxshi hujjatlarsiz yangi xodimga loyihani tushunish qiyin."
+      ],
+      "b1": [
+        "Прежде чем задавать вопросы, прочитай документацию, которую мы написали для новичков.",
+        "Savol berishdan oldin biz yangi kelganlar uchun yozgan hujjatlarni o'qib chiq."
+      ],
+      "b2": [
+        "Документация, не обновлявшаяся несколько лет, только запутала нового сотрудника, вместо того чтобы помочь ему.",
+        "Bir necha yildan beri yangilanmagan hujjatlar yangi xodimga yordam berish o'rniga uni battar chalkashtirib yubordi."
+      ],
+      "c1": [
+        "Подробная и актуальная документация, хотя её создание и требует времени, в долгосрочной перспективе существенно снижает затраты на поддержку проекта.",
+        "Batafsil va dolzarb hujjatlar, ularni yaratish vaqt talab qilsa-da, uzoq muddatli istiqbolda loyihani qo'llab-quvvatlash xarajatlarini sezilarli darajada kamaytiradi."
+      ],
+      "c2": [
+        "Разработчики любят шутить, что документация — как зубная щётка: все согласны, что она необходима, но мало кто пользуется ею так регулярно, как следовало бы.",
+        "Dasturchilar hujjatlar tish cho'tkasiga o'xshaydi, deb hazillashishni yaxshi ko'rishadi: hamma uning zarurligiga qo'shiladi, lekin kamdan-kam odam undan kerakli darajada muntazam foydalanadi."
       ]
     },
     {
@@ -616,6 +1176,22 @@
       "a2": [
         "Новый интерфейс приложения стал удобнее для пожилых людей.",
         "Ilovaning yangi interfeysi keksa odamlar uchun qulayroq bo'ldi."
+      ],
+      "b1": [
+        "Дедушка сказал, что интерфейс нового банкомата слишком сложный для него.",
+        "Bobom yangi bankomatning interfeysi u uchun juda murakkabligini aytdi."
+      ],
+      "b2": [
+        "Интерфейс, переведённый на узбекский язык, сделал приложение доступным для гораздо большего числа людей.",
+        "O'zbek tiliga tarjima qilingan interfeys ilovani ancha ko'p odamlar uchun qulay qildi."
+      ],
+      "c1": [
+        "Продуманный интерфейс учитывает потребности людей с ограниченными возможностями, благодаря чему сервисом могут полноценно пользоваться все категории граждан.",
+        "Puxta o'ylangan interfeys imkoniyati cheklangan insonlarning ehtiyojlarini hisobga oladi, buning tufayli xizmatdan fuqarolarning barcha toifalari to'laqonli foydalana oladi."
+      ],
+      "c2": [
+        "Лучший интерфейс, как говорят дизайнеры, — тот, которого пользователь не замечает: он не отвлекает внимания на себя, а незаметно ведёт человека к цели, словно хорошо воспитанный проводник.",
+        "Dizaynerlar aytishicha, eng yaxshi interfeys — foydalanuvchi sezmaydigan interfeysdir: u e'tiborni o'ziga tortmaydi, balki yaxshi tarbiya ko'rgan yo'lboshchi kabi insonni sezdirmay maqsad sari yetaklaydi."
       ]
     },
     {
@@ -633,6 +1209,22 @@
       "a2": [
         "Я забыл свой логин, поэтому написал в службу поддержки.",
         "Loginimni unutib qo'ydim, shuning uchun qo'llab-quvvatlash xizmatiga yozdim."
+      ],
+      "b1": [
+        "Если ты забыл логин, нажми на ссылку под формой входа.",
+        "Agar loginingni unutgan bo'lsang, kirish shakli ostidagi havolani bos."
+      ],
+      "b2": [
+        "Используя один и тот же логин и пароль на разных сайтах, люди сильно рискуют своими данными.",
+        "Turli saytlarda bir xil login va paroldan foydalanib, odamlar o'z ma'lumotlarini katta xavf ostiga qo'yishadi."
+      ],
+      "c1": [
+        "Служба поддержки, получив запрос на восстановление логина, обязана убедиться, что обращается именно владелец аккаунта, а не злоумышленник.",
+        "Login tiklash so'rovini olgan qo'llab-quvvatlash xizmati murojaat qilayotgan shaxs jinoyatchi emas, aynan akkaunt egasi ekaniga ishonch hosil qilishi shart."
+      ],
+      "c2": [
+        "Перебирая в памяти десятки логинов, придуманных за годы жизни в интернете, он с горькой иронией подумал, что помнит их лучше, чем дни рождения собственных племянников.",
+        "Internetdagi yillar davomida o'ylab topgan o'nlab loginlarini xotirasida birma-bir eslar ekan, u ularni o'z jiyanlarining tug'ilgan kunlaridan ham yaxshiroq eslashini achchiq kinoya bilan o'yladi."
       ]
     },
     {
@@ -650,6 +1242,22 @@
       "a2": [
         "Мы хотели купить короткий домен, но он уже был занят.",
         "Qisqa domen sotib olmoqchi edik, lekin u allaqachon band edi."
+      ],
+      "b1": [
+        "Мы выбрали домен, который легко запомнить даже пожилым клиентам.",
+        "Biz hatto keksa mijozlar ham oson eslab qoladigan domen tanladik."
+      ],
+      "b2": [
+        "Забыв вовремя продлить домен, компания на несколько дней лишилась своего сайта.",
+        "Domenni o'z vaqtida uzaytirishni unutib, kompaniya bir necha kunga o'z saytidan mahrum bo'ldi."
+      ],
+      "c1": [
+        "Короткий и запоминающийся домен, особенно в популярной зоне, может стоить значительных денег, поскольку напрямую влияет на узнаваемость бренда.",
+        "Qisqa va esda qolarli domen, ayniqsa mashhur zonada, katta pul turishi mumkin, chunki u brendning taniluvchanligiga bevosita ta'sir qiladi."
+      ],
+      "c2": [
+        "Мошенники регистрируют домены, отличающиеся от адресов известных банков всего одной буквой, рассчитывая на невнимательность пользователей, которые в спешке не замечают подмены.",
+        "Firibgarlar mashhur banklar manzillaridan bor-yo'g'i bitta harf bilan farq qiladigan domenlarni ro'yxatdan o'tkazib, shoshib almashtirishni sezmaydigan foydalanuvchilarning e'tiborsizligiga umid qilishadi."
       ]
     },
     {
@@ -667,6 +1275,22 @@
       "a2": [
         "Мы сменили хостинг, потому что старый был слишком медленным.",
         "Xostingni almashtirdik, chunki eskisi juda sekin edi."
+      ],
+      "b1": [
+        "Я заплатил за хостинг на год вперёд, потому что так дешевле.",
+        "Xosting uchun bir yil oldindan to'ladim, chunki shunday arzonroq."
+      ],
+      "b2": [
+        "Хостинг, выбранный из-за низкой цены, не справился с наплывом посетителей, и сайт работал с перебоями.",
+        "Arzon narxi uchun tanlangan xosting tashrif buyuruvchilar oqimini uddalay olmadi va sayt uzilishlar bilan ishladi."
+      ],
+      "c1": [
+        "При выборе хостинга следует учитывать не только стоимость, но и надёжность провайдера, качество технической поддержки и расположение серверов.",
+        "Xosting tanlashda nafaqat narxni, balki provayderning ishonchliligini, texnik yordam sifatini va serverlarning joylashuvini ham hisobga olish kerak."
+      ],
+      "c2": [
+        "Сэкономив на хостинге, небольшой интернет-магазин в итоге потерял гораздо больше: в разгар праздничных продаж сайт лёг, и покупатели, не задумываясь, ушли к конкурентам.",
+        "Xostingda tejagan kichik internet-do'kon oxir-oqibat ancha ko'proq narsani yo'qotdi: bayram savdolarining qizg'in pallasida sayt ishdan chiqdi va xaridorlar o'ylab o'tirmasdan raqobatchilarga o'tib ketishdi."
       ]
     },
     {
@@ -684,6 +1308,22 @@
       "a2": [
         "В облачном хранилище можно бесплатно хранить до пяти гигабайт.",
         "Bulutli omborda besh gigabaytgacha bepul saqlash mumkin."
+      ],
+      "b1": [
+        "Я храню все семейные фотографии в облачном хранилище, чтобы не потерять их.",
+        "Barcha oilaviy suratlarimni yo'qotmaslik uchun bulutli omborda saqlayman."
+      ],
+      "b2": [
+        "Хранилище, рассчитанное на несколько лет работы, заполнилось уже через полгода из-за видеозаписей.",
+        "Bir necha yillik ishga mo'ljallangan ombor video yozuvlar tufayli yarim yildayoq to'lib qoldi."
+      ],
+      "c1": [
+        "Перенос данных в облачное хранилище снижает расходы на собственное оборудование, однако делает компанию зависимой от надёжности внешнего поставщика.",
+        "Ma'lumotlarni bulutli omborga ko'chirish o'z uskunalariga sarflanadigan xarajatlarni kamaytiradi, biroq kompaniyani tashqi yetkazib beruvchining ishonchliligiga qaram qilib qo'yadi."
+      ],
+      "c2": [
+        "Человеческая память — ненадёжное хранилище: она не только теряет подробности, но и незаметно дорисовывает их, так что самые яркие воспоминания порой оказываются наименее точными.",
+        "Inson xotirasi — ishonchsiz ombor: u nafaqat tafsilotlarni yo'qotadi, balki ularni sezdirmay to'ldirib ham qo'yadi, shuning uchun eng yorqin xotiralar ba'zan eng noaniq bo'lib chiqadi."
       ]
     },
     {
@@ -701,6 +1341,22 @@
       "a2": [
         "На этой платформе студенты могут учиться онлайн в любое время.",
         "Bu platformada talabalar istalgan vaqtda onlayn o'qishlari mumkin."
+      ],
+      "b1": [
+        "Наш университет перешёл на новую платформу, где можно сдавать задания онлайн.",
+        "Universitetimiz topshiriqlarni onlayn topshirish mumkin bo'lgan yangi platformaga o'tdi."
+      ],
+      "b2": [
+        "Платформа, созданная для местных фермеров, помогает им продавать овощи напрямую покупателям в городе.",
+        "Mahalliy fermerlar uchun yaratilgan platforma ularga sabzavotlarni shahardagi xaridorlarga to'g'ridan-to'g'ri sotishga yordam beradi."
+      ],
+      "c1": [
+        "Крупные цифровые платформы, объединяющие миллионы продавцов и покупателей, оказывают всё большее влияние на правила торговли и условия конкуренции.",
+        "Millionlab sotuvchi va xaridorlarni birlashtiruvchi yirik raqamli platformalar savdo qoidalari va raqobat shartlariga tobora katta ta'sir ko'rsatmoqda."
+      ],
+      "c2": [
+        "Задуманная как скромная платформа для обмена конспектами, она постепенно превратилась в полноценную образовательную экосистему, о масштабах которой основатели не смели и мечтать.",
+        "Konspektlar almashish uchun kamtarona platforma sifatida o'ylab topilgan u asta-sekin asoschilari orzu qilishga ham jur'at eta olmagan miqyosdagi to'laqonli ta'lim ekotizimiga aylandi."
       ]
     },
     {
@@ -718,6 +1374,22 @@
       "a2": [
         "После обновления система стала работать быстрее и стабильнее.",
         "Yangilanishdan keyin tizim tezroq va barqarorroq ishlay boshladi."
+      ],
+      "b1": [
+        "Новая система учёта, которую установили в офисе, работает медленнее старой.",
+        "Ofisga o'rnatilgan yangi hisob tizimi eskisidan sekinroq ishlaydi."
+      ],
+      "b2": [
+        "Система, разработанная для онлайн-записи к врачу, позволила сократить очереди в поликлинике почти вдвое.",
+        "Shifokorga onlayn yozilish uchun ishlab chiqilgan tizim poliklinikadagi navbatlarni qariyb ikki baravar qisqartirish imkonini berdi."
+      ],
+      "c1": [
+        "Внедрение единой системы электронного документооборота, несмотря на первоначальное сопротивление сотрудников, существенно ускорило согласование решений.",
+        "Yagona elektron hujjat aylanishi tizimini joriy etish xodimlarning dastlabki qarshiligiga qaramay, qarorlarni kelishishni sezilarli darajada tezlashtirdi."
+      ],
+      "c2": [
+        "Любая сложная система, будь то городской транспорт или огромная корпоративная сеть, уязвима прежде всего в тех местах, где её создатели были уверены, что ничего не может пойти не так.",
+        "Har qanday murakkab tizim, xoh u shahar transporti bo'lsin, xoh ulkan korporativ tarmoq, eng avvalo uning yaratuvchilari hech narsa noto'g'ri ketmaydi deb ishongan joylarda zaif bo'ladi."
       ]
     },
     {
@@ -734,6 +1406,22 @@
       "a2": [
         "Перед установкой программы проверь, какая у тебя операционная система.",
         "Dasturni o'rnatishdan oldin qanday operatsion tiziming borligini tekshir."
+      ],
+      "b1": [
+        "Если ты обновишь операционную систему, телефон будет работать быстрее.",
+        "Agar operatsion tizimni yangilasang, telefon tezroq ishlaydi."
+      ],
+      "b2": [
+        "Операционная система, установленная на старом ноутбуке, больше не получает обновлений безопасности, поэтому его лучше заменить.",
+        "Eski noutbukka o'rnatilgan operatsion tizim endi xavfsizlik yangilanishlarini olmaydi, shuning uchun uni almashtirgan ma'qul."
+      ],
+      "c1": [
+        "Выбор операционной системы для корпоративных компьютеров определяется не только удобством, но и совместимостью с используемым в компании программным обеспечением.",
+        "Korporativ kompyuterlar uchun operatsion tizim tanlash nafaqat qulaylik, balki kompaniyada ishlatiladigan dasturiy ta'minot bilan mosligi bilan ham belgilanadi."
+      ],
+      "c2": [
+        "Споры о том, какая операционная система лучше, порой ведутся с таким жаром, будто речь идёт не о программах, а о вере, хотя большинству пользователей, по правде говоря, безразлично, что именно работает внутри их компьютера.",
+        "Qaysi operatsion tizim yaxshiroq ekani haqidagi bahslar ba'zan shunday qizg'inlik bilan olib boriladiki, go'yo gap dasturlar haqida emas, e'tiqod haqida ketayotgandek, holbuki rostini aytganda, foydalanuvchilarning ko'pchiligiga kompyuteri ichida aynan nima ishlayotgani farqsiz."
       ]
     },
     {
@@ -751,6 +1439,22 @@
       "a2": [
         "Для новых игр нужна мощная видеокарта, а она стоит дорого.",
         "Yangi o'yinlar uchun kuchli videokarta kerak, u esa qimmat turadi."
+      ],
+      "b1": [
+        "Брат копит деньги на видеокарту, потому что хочет играть в новые игры.",
+        "Akam yangi o'yinlarni o'ynamoqchi bo'lgani uchun videokartaga pul yig'yapti."
+      ],
+      "b2": [
+        "Видеокарта, купленная для игр, неожиданно пригодилась Алишеру, когда он начал заниматься монтажом видео.",
+        "O'yinlar uchun sotib olingan videokarta Alisher video montaj bilan shug'ullana boshlaganida kutilmaganda asqotdi."
+      ],
+      "c1": [
+        "Современные видеокарты используются не только для компьютерных игр, но и для обучения нейросетей, вследствие чего спрос на них значительно вырос.",
+        "Zamonaviy videokartalar nafaqat kompyuter o'yinlari, balki neyron tarmoqlarni o'qitish uchun ham ishlatiladi, natijada ularga bo'lgan talab sezilarli darajada oshdi."
+      ],
+      "c2": [
+        "Ещё недавно видеокарта была скромной деталью, интересной лишь заядлым игрокам, а теперь её мощность обсуждают на совещаниях крупных корпораций, словно стратегический ресурс.",
+        "Yaqindagina videokarta faqat ashaddiy o'yinchilarni qiziqtiradigan kamtarona detal edi, endi esa uning quvvati yirik korporatsiyalarning yig'ilishlarida go'yo strategik resursdek muhokama qilinmoqda."
       ]
     },
     {
@@ -768,6 +1472,22 @@
       "a2": [
         "Новый чип в телефоне тратит меньше энергии, чем старый.",
         "Telefondagi yangi chip eskisiga qaraganda kamroq energiya sarflaydi."
+      ],
+      "b1": [
+        "В новой банковской карте есть чип, который защищает её от подделки.",
+        "Yangi bank kartasida uni qalbakilashtirishdan himoya qiladigan chip bor."
+      ],
+      "b2": [
+        "Чип, установленный в ошейник собаки, помог хозяевам быстро найти её, когда она убежала из дома.",
+        "It bo'yinbog'iga o'rnatilgan chip u uydan qochib ketganda egalariga uni tezda topishga yordam berdi."
+      ],
+      "c1": [
+        "Производство современных чипов требует сложнейших технологий и огромных инвестиций, поэтому лишь немногие компании в мире способны выпускать их в больших объёмах.",
+        "Zamonaviy chiplarni ishlab chiqarish o'ta murakkab texnologiyalar va ulkan sarmoyalarni talab qiladi, shuning uchun dunyoda faqat kamdan-kam kompaniyalar ularni katta hajmda chiqara oladi."
+      ],
+      "c2": [
+        "Крошечный чип размером с ноготь вмещает в себя миллиарды элементов, и эта почти невообразимая миниатюризация стала одним из самых впечатляющих достижений инженерной мысли.",
+        "Tirnoqdek keladigan mitti chip o'zida milliardlab elementlarni jamlaydi va bu deyarli tasavvur qilib bo'lmaydigan kichiklashtirish muhandislik tafakkurining eng ta'sirli yutuqlaridan biriga aylandi."
       ]
     },
     {
@@ -785,6 +1505,22 @@
       "a2": [
         "Если увеличить фото, можно увидеть каждый пиксель.",
         "Agar suratni kattalashtirsang, har bir pikselni ko'rish mumkin."
+      ],
+      "b1": [
+        "Дизайнер сказал, что логотип нужно сдвинуть на один пиксель влево.",
+        "Dizayner logotipni bir piksel chapga surish kerakligini aytdi."
+      ],
+      "b2": [
+        "Увеличив старую фотографию, мы увидели только размытые пиксели вместо лица прадедушки.",
+        "Eski suratni kattalashtirib, katta bobomizning yuzi o'rniga faqat xira piksellarni ko'rdik."
+      ],
+      "c1": [
+        "Плотность пикселей на экране смартфона настолько высока, что человеческий глаз не способен различить отдельные точки даже при внимательном рассмотрении.",
+        "Smartfon ekranidagi piksellar zichligi shunchalik yuqoriki, inson ko'zi hatto diqqat bilan qaraganda ham alohida nuqtalarni ajrata olmaydi."
+      ],
+      "c2": [
+        "Художник, создающий картины из крупных пикселей, намеренно отсылает зрителя к эстетике первых видеоигр, превращая ностальгию целого поколения в полноценный художественный язык.",
+        "Yirik piksellardan rasmlar yaratadigan rassom tomoshabinni ataylab ilk videoo'yinlar estetikasiga yo'naltirib, butun bir avlodning sog'inchini to'laqonli badiiy tilga aylantiradi."
       ]
     },
     {
@@ -802,6 +1538,22 @@
       "a2": [
         "Графика в этой игре лучше, чем в прошлой части.",
         "Bu o'yindagi grafika oldingi qismidagidan yaxshiroq."
+      ],
+      "b1": [
+        "Мне нравится эта игра, хотя графика в ней не очень хорошая.",
+        "Grafikasi unchalik yaxshi bo'lmasa ham, bu o'yin menga yoqadi."
+      ],
+      "b2": [
+        "Компьютерная графика, использованная в фильме, выглядела настолько реалистично, что зрители не отличали её от настоящих съёмок.",
+        "Filmda ishlatilgan kompyuter grafikasi shunchalik real ko'rinardiki, tomoshabinlar uni haqiqiy suratga olishdan ajrata olishmadi."
+      ],
+      "c1": [
+        "Стремление к максимально реалистичной графике нередко оборачивается для разработчиков игр огромными затратами, которые не всегда окупаются.",
+        "Iloji boricha real grafikaga intilish ko'pincha o'yin ishlab chiquvchilari uchun har doim ham o'zini oqlamaydigan ulkan xarajatlarga aylanadi."
+      ],
+      "c2": [
+        "Скромная, почти схематичная графика этой небольшой игры не помешала ей тронуть миллионы игроков, ведь, как оказалось, воображение способно дорисовать то, на что не хватило бюджета.",
+        "Bu kichik o'yinning kamtarona, deyarli sxematik grafikasi uning millionlab o'yinchilarning qalbiga yetib borishiga to'sqinlik qilmadi, chunki ma'lum bo'lishicha, tasavvur byudjet yetmagan narsani to'ldirib chizishga qodir."
       ]
     },
     {
@@ -819,6 +1571,22 @@
       "a2": [
         "Почта не отправила письмо, потому что файл весил больше двадцати мегабайт.",
         "Pochta xatni yubormadi, chunki fayl yigirma megabaytdan og'irroq edi."
+      ],
+      "b1": [
+        "Фотография весит пять мегабайт, поэтому сайт не разрешает её загрузить.",
+        "Surat besh megabayt bo'lgani uchun sayt uni yuklashga ruxsat bermayapti."
+      ],
+      "b2": [
+        "Сжав презентацию до нескольких мегабайт, Нигора смогла отправить её коллегам по почте.",
+        "Taqdimotni bir necha megabaytgacha siqib, Nigora uni hamkasblariga pochta orqali yubora oldi."
+      ],
+      "c1": [
+        "Если когда-то несколько мегабайт казались огромным объёмом памяти, то сегодня этого едва хватает для одной фотографии, сделанной на смартфон.",
+        "Bir vaqtlar bir necha megabayt ulkan xotira hajmi bo'lib tuyulgan bo'lsa, bugun bu smartfonda olingan bitta suratga zo'rg'a yetadi."
+      ],
+      "c2": [
+        "Отец с улыбкой вспоминает, как в студенчестве переписывал мегабайты данных на десятки дискет, бережно подписывая каждую, словно драгоценный манускрипт.",
+        "Otam talabalik yillarida megabaytlab ma'lumotlarni o'nlab disketalarga ko'chirib, har birini qimmatbaho qo'lyozmadek ehtiyotkorlik bilan imzolab qo'yganini tabassum bilan eslaydi."
       ]
     },
     {
@@ -836,6 +1604,22 @@
       "a2": [
         "На телефоне осталось всего два гигабайта, поэтому я удалил старые видео.",
         "Telefonda atigi ikki gigabayt qoldi, shuning uchun eski videolarni o'chirdim."
+      ],
+      "b1": [
+        "Мне нужен тариф, в котором больше гигабайтов интернета.",
+        "Menga ko'proq gigabayt internet bor tarif kerak."
+      ],
+      "b2": [
+        "Потратив все гигабайты за первую неделю месяца, Фаррух был вынужден искать бесплатный вай-фай в кафе.",
+        "Oyning birinchi haftasidayoq barcha gigabaytlarni sarflab qo'ygan Farrux kafelarda bepul vay-fay qidirishga majbur bo'ldi."
+      ],
+      "c1": [
+        "Объём данных, создаваемых человечеством, растёт настолько быстро, что привычные гигабайты давно уступили место куда более крупным единицам измерения.",
+        "Insoniyat yaratayotgan ma'lumotlar hajmi shunchalik tez o'smoqdaki, odatiy gigabaytlar allaqachon ancha yirikroq o'lchov birliklariga o'rin bo'shatib bergan."
+      ],
+      "c2": [
+        "Гигабайты фотографий, скопившиеся в телефоне за годы, хранят столько мгновений, что их владелец, пожалуй, никогда не найдёт времени пересмотреть даже малую часть.",
+        "Yillar davomida telefonda to'planib qolgan gigabaytlab suratlar shunchalik ko'p lahzalarni saqlaydiki, ularning egasi, ehtimol, hatto kichik bir qismini ham qayta ko'rishga hech qachon vaqt topa olmaydi."
       ]
     },
     {
@@ -853,6 +1637,22 @@
       "a2": [
         "После взлома компания сразу попросила всех сменить пароли.",
         "Buzib kirishdan keyin kompaniya darhol hammadan parollarni almashtirishni so'radi."
+      ],
+      "b1": [
+        "После взлома аккаунта я поменял все пароли и включил защиту.",
+        "Akkauntim buzib kirilgandan keyin barcha parollarni almashtirdim va himoyani yoqdim."
+      ],
+      "b2": [
+        "Взлом, обнаруженный слишком поздно, позволил мошенникам несколько недель читать переписку сотрудников.",
+        "Juda kech aniqlangan buzib kirish firibgarlarga bir necha hafta davomida xodimlarning yozishmalarini o'qish imkonini berdi."
+      ],
+      "c1": [
+        "Большинство взломов, как показывают расследования, становятся возможными не из-за сложных технических уязвимостей, а из-за элементарной небрежности пользователей.",
+        "Tergovlar ko'rsatishicha, buzib kirishlarning aksariyati murakkab texnik zaifliklar tufayli emas, balki foydalanuvchilarning oddiy beparvoligi tufayli sodir bo'ladi."
+      ],
+      "c2": [
+        "Взлом крупной компании, ставший достоянием общественности, ударил не столько по её финансам, сколько по репутации, восстановление которой, как известно, требует куда больше времени, чем её утрата.",
+        "Ommaga ma'lum bo'lib qolgan yirik kompaniyaga buzib kirish uning moliyasiga emas, ko'proq obro'siga zarba berdi, ma'lumki, obro'ni tiklash uni yo'qotishdan ancha ko'p vaqt talab qiladi."
       ]
     },
     {
@@ -870,6 +1670,22 @@
       "a2": [
         "Благодаря шифрованию никто не сможет прочитать ваши сообщения.",
         "Shifrlash tufayli hech kim xabarlaringizni o'qiy olmaydi."
+      ],
+      "b1": [
+        "Программист объяснил, что шифрование нужно, чтобы чужие люди не прочитали наши письма.",
+        "Dasturchi begona odamlar xatlarimizni o'qimasligi uchun shifrlash kerakligini tushuntirdi."
+      ],
+      "b2": [
+        "Шифрование, применяемое в современных мессенджерах, делает переписку недоступной даже для самих компаний-разработчиков.",
+        "Zamonaviy messenjerlarda qo'llaniladigan shifrlash yozishmalarni hatto ishlab chiquvchi kompaniyalarning o'zlari uchun ham yopiq qiladi."
+      ],
+      "c1": [
+        "Надёжное шифрование является основой безопасности онлайн-платежей, поскольку без него данные банковских карт могли бы быть перехвачены злоумышленниками.",
+        "Ishonchli shifrlash onlayn to'lovlar xavfsizligining asosi hisoblanadi, chunki usiz bank kartalari ma'lumotlarini jinoyatchilar qo'lga kiritishi mumkin edi."
+      ],
+      "c2": [
+        "История шифрования, уходящая корнями в глубокую древность, — это вечное соревнование между теми, кто прячет тайны, и теми, кто стремится их разгадать.",
+        "Ildizlari qadim zamonlarga borib taqaladigan shifrlash tarixi sirlarni yashiradiganlar bilan ularni ochishga intiladiganlar o'rtasidagi abadiy musobaqadir."
       ]
     },
     {
@@ -887,6 +1703,22 @@
       "a2": [
         "В университете Нигора будет изучать кибербезопасность.",
         "Universitetda Nigora kiberxavfsizlikni o'rganadi."
+      ],
+      "b1": [
+        "Наша компания пригласила специалиста, чтобы он рассказал о кибербезопасности.",
+        "Kompaniyamiz kiberxavfsizlik haqida so'zlab berishi uchun mutaxassisni taklif qildi."
+      ],
+      "b2": [
+        "Кибербезопасность, которой раньше уделяли мало внимания, теперь стала одним из главных приоритетов банков.",
+        "Ilgari kam e'tibor berilgan kiberxavfsizlik endi banklarning asosiy ustuvor yo'nalishlaridan biriga aylandi."
+      ],
+      "c1": [
+        "Обеспечение кибербезопасности невозможно без обучения персонала, ведь даже самая совершенная защита бессильна, если сотрудник откроет подозрительное письмо.",
+        "Xodimlarni o'qitmasdan kiberxavfsizlikni ta'minlash mumkin emas, chunki agar xodim shubhali xatni ochsa, hatto eng mukammal himoya ham ojiz qoladi."
+      ],
+      "c2": [
+        "Кибербезопасность напоминает охрану крепости с тысячей ворот: защитникам нужно уследить за каждым входом, тогда как нападающему достаточно найти одну-единственную незапертую калитку.",
+        "Kiberxavfsizlik ming darvozali qal'ani qo'riqlashni eslatadi: himoyachilar har bir kirish joyini kuzatib borishlari kerak, hujumchiga esa bitta yagona qulflanmagan eshikchani topish kifoya."
       ]
     },
     {
@@ -905,6 +1737,22 @@
       "a2": [
         "Хорошо, что у меня была резервная копия, когда сломался ноутбук.",
         "Noutbuk buzilganda zaxira nusxam borligi yaxshi bo'ldi."
+      ],
+      "b1": [
+        "Я делаю резервную копию телефона каждую неделю, чтобы не потерять фотографии.",
+        "Suratlarni yo'qotmaslik uchun har hafta telefonimning zaxira nusxasini olaman."
+      ],
+      "b2": [
+        "Если бы бухгалтер не сделал резервную копию, все отчёты за год пропали бы после поломки компьютера.",
+        "Agar buxgalter zaxira nusxa olmaganida, kompyuter buzilgandan keyin yil bo'yi qilingan barcha hisobotlar yo'qolib ketgan bo'lardi."
+      ],
+      "c1": [
+        "Регулярное создание резервных копий, хранящихся в разных местах, считается одной из базовых мер защиты от потери данных и атак программ-вымогателей.",
+        "Turli joylarda saqlanadigan zaxira nusxalarni muntazam yaratish ma'lumotlarni yo'qotish va tovlamachi dasturlar hujumlaridan himoyalanishning asosiy choralaridan biri hisoblanadi."
+      ],
+      "c2": [
+        "О резервной копии, как о зонтике, вспоминают обычно тогда, когда уже промокли до нитки, и лишь горький опыт приучает человека к этой скучной, но спасительной привычке.",
+        "Zaxira nusxa haqida, xuddi soyabon kabi, odatda allaqachon shalabbo bo'lib ivib bo'lganda eslashadi va faqat achchiq tajribagina insonni bu zerikarli, ammo najotbaxsh odatga o'rgatadi."
       ]
     },
     {
@@ -924,6 +1772,22 @@
       "a2": [
         "Если бы мы не сделали бэкап, все фотографии пропали бы.",
         "Agar bekap qilmaganimizda, barcha suratlar yo'qolib ketardi."
+      ],
+      "b1": [
+        "Админ сказал, что бэкап базы данных делается каждую ночь автоматически.",
+        "Admin ma'lumotlar bazasining bekapi har tun avtomatik ravishda olinishini aytdi."
+      ],
+      "b2": [
+        "Восстановив данные из вчерашнего бэкапа, команда потеряла всего несколько часов работы.",
+        "Kechagi bekapdan ma'lumotlarni tiklab, jamoa bor-yo'g'i bir necha soatlik ishni yo'qotdi."
+      ],
+      "c1": [
+        "Наличие бэкапа само по себе ещё не гарантирует безопасности, поэтому специалисты рекомендуют регулярно проверять, можно ли из него действительно восстановить систему.",
+        "Bekap mavjudligi o'z-o'zidan xavfsizlikni kafolatlamaydi, shuning uchun mutaxassislar undan tizimni haqiqatan ham tiklash mumkinligini muntazam tekshirib turishni tavsiya qilishadi."
+      ],
+      "c2": [
+        "Когда после аварии выяснилось, что последний рабочий бэкап был сделан полгода назад, в офисе воцарилась тишина, которую каждый сотрудник впоследствии вспоминал с содроганием.",
+        "Avariyadan so'ng oxirgi ishlaydigan bekap yarim yil oldin olingani ma'lum bo'lganda, ofisda shunday sukunat cho'kdiki, uni har bir xodim keyinchalik titrab eslardi."
       ]
     },
     {
@@ -941,6 +1805,22 @@
       "a2": [
         "Синхронизация не закончилась, потому что пропал интернет.",
         "Internet uzilib qolgani uchun sinxronlash tugamadi."
+      ],
+      "b1": [
+        "Если включить синхронизацию, заметки появятся и на телефоне, и на компьютере.",
+        "Agar sinxronlashni yoqsang, qaydlar ham telefonda, ham kompyuterda paydo bo'ladi."
+      ],
+      "b2": [
+        "Синхронизация, прерванная из-за плохого интернета, привела к тому, что часть файлов оказалась повреждена.",
+        "Yomon internet tufayli uzilib qolgan sinxronlash fayllarning bir qismi shikastlanishiga olib keldi."
+      ],
+      "c1": [
+        "Автоматическая синхронизация данных между устройствами, безусловно, удобна, однако она требует внимательного отношения к настройкам конфиденциальности.",
+        "Qurilmalar o'rtasida ma'lumotlarni avtomatik sinxronlash, shubhasiz, qulay, biroq u maxfiylik sozlamalariga diqqat bilan munosabatda bo'lishni talab qiladi."
+      ],
+      "c2": [
+        "Слаженность их движений на сцене поражала: казалось, синхронизация танцоров достигается не долгими репетициями, а каким-то невидимым общим дыханием.",
+        "Ularning sahnadagi harakatlari uyg'unligi hayratlanarli edi: go'yo raqqoslarning sinxronligiga uzoq mashg'ulotlar bilan emas, balki qandaydir ko'rinmas umumiy nafas bilan erishilayotgandek tuyulardi."
       ]
     },
     {
@@ -958,6 +1838,22 @@
       "a2": [
         "После перезагрузки компьютер снова начал работать нормально.",
         "Qayta yuklashdan keyin kompyuter yana normal ishlay boshladi."
+      ],
+      "b1": [
+        "Компьютер попросил перезагрузку, чтобы закончить установку обновления.",
+        "Kompyuter yangilanishni o'rnatishni tugatish uchun qayta yuklashni so'radi."
+      ],
+      "b2": [
+        "Перезагрузка, которую мы откладывали несколько дней, наконец решила проблему с медленным интернетом.",
+        "Bir necha kun kechiktirib kelgan qayta yuklashimiz nihoyat sekin internet muammosini hal qildi."
+      ],
+      "c1": [
+        "Плановая перезагрузка серверов проводится ночью, когда нагрузка минимальна, благодаря чему большинство пользователей даже не замечают перерыва в работе.",
+        "Serverlarni rejali qayta yuklash yuklama eng kam bo'lgan tunda o'tkaziladi, buning tufayli ko'pchilik foydalanuvchilar ish tanaffusini hatto sezmaydi ham."
+      ],
+      "c2": [
+        "После тяжёлого года отпуск в горах стал для него настоящей перезагрузкой: вернувшись, он словно заново увидел и свою работу, и людей вокруг, и собственные цели.",
+        "Og'ir yildan keyin tog'lardagi ta'til u uchun chinakam qayta yuklanishga aylandi: qaytgach, u go'yo o'z ishini ham, atrofidagi odamlarni ham, o'z maqsadlarini ham yangidan ko'rdi."
       ]
     },
     {
@@ -975,6 +1871,22 @@
       "a2": [
         "Это расширение блокирует рекламу, и страницы открываются быстрее.",
         "Bu kengaytma reklamani bloklaydi va sahifalar tezroq ochiladi."
+      ],
+      "b1": [
+        "Коллега посоветовал мне расширение, которое переводит страницы на узбекский.",
+        "Hamkasbim menga sahifalarni o'zbek tiliga tarjima qiladigan kengaytmani tavsiya qildi."
+      ],
+      "b2": [
+        "Установив подозрительное расширение для браузера, пользователь случайно открыл мошенникам доступ к своим паролям.",
+        "Brauzer uchun shubhali kengaytmani o'rnatib, foydalanuvchi tasodifan firibgarlarga o'z parollariga yo'l ochib berdi."
+      ],
+      "c1": [
+        "Расширения, существенно увеличивающие функциональность браузера, вместе с тем могут замедлять его работу и создавать угрозу безопасности.",
+        "Brauzerning funksionalligini sezilarli darajada oshiradigan kengaytmalar ayni paytda uning ishini sekinlashtirishi va xavfsizlikka tahdid solishi mumkin."
+      ],
+      "c2": [
+        "Расширение компании на рынки соседних стран, начатое с осторожных пробных шагов, через несколько лет превратило скромный ташкентский стартап в заметного регионального игрока.",
+        "Kompaniyaning qo'shni mamlakatlar bozorlariga kengayishi ehtiyotkor sinov qadamlaridan boshlanib, bir necha yildan so'ng kamtarona toshkentlik startapni sezilarli mintaqaviy ishtirokchiga aylantirdi."
       ]
     },
     {
@@ -992,6 +1904,22 @@
       "a2": [
         "Каждую минуту сервер получает тысячи запросов от пользователей.",
         "Server har daqiqada foydalanuvchilardan minglab so'rovlar oladi."
+      ],
+      "b1": [
+        "Я отправил запрос в службу поддержки, но ответа пока нет.",
+        "Qo'llab-quvvatlash xizmatiga so'rov yubordim, lekin hali javob yo'q."
+      ],
+      "b2": [
+        "Запросы, поступающие от пользователей в часы пик, сервер обрабатывает с заметной задержкой.",
+        "Tig'iz soatlarda foydalanuvchilardan kelayotgan so'rovlarni server sezilarli kechikish bilan qayta ishlaydi."
+      ],
+      "c1": [
+        "Неоптимизированный запрос к базе данных, выполнявшийся при каждом открытии страницы, оказался главной причиной медленной работы сайта.",
+        "Har safar sahifa ochilganda bajariladigan optimallashtirilmagan ma'lumotlar bazasi so'rovi saytning sekin ishlashining asosiy sababi bo'lib chiqdi."
+      ],
+      "c2": [
+        "Анализ поисковых запросов за год позволяет увидеть, о чём люди тревожились, чему радовались и о чём втайне мечтали, — своего рода коллективный дневник целого общества.",
+        "Bir yillik qidiruv so'rovlarini tahlil qilish odamlar nimadan xavotirlangani, nimadan quvongani va nimani yashirincha orzu qilganini ko'rish imkonini beradi — bu butun bir jamiyatning o'ziga xos jamoaviy kundaligidir."
       ]
     },
     {
@@ -1009,6 +1937,22 @@
       "a2": [
         "После оптимизации сайт стал загружаться в два раза быстрее.",
         "Optimallashtirishdan keyin sayt ikki baravar tezroq yuklanadigan bo'ldi."
+      ],
+      "b1": [
+        "Начальник сказал, что оптимизация сайта должна закончиться до запуска рекламы.",
+        "Boshliq saytni optimallashtirish reklama boshlanishidan oldin tugashi kerakligini aytdi."
+      ],
+      "b2": [
+        "Оптимизация, проведённая молодым программистом, сократила время загрузки приложения почти в три раза.",
+        "Yosh dasturchi o'tkazgan optimallashtirish ilovaning yuklanish vaqtini qariyb uch baravar qisqartirdi."
+      ],
+      "c1": [
+        "Преждевременная оптимизация, как предупреждают опытные разработчики, нередко усложняет код, не принося заметного выигрыша в производительности.",
+        "Tajribali dasturchilar ogohlantirishicha, muddatidan oldingi optimallashtirish ko'pincha unumdorlikda sezilarli yutuq keltirmasdan kodni murakkablashtiradi."
+      ],
+      "c2": [
+        "Под благозвучным словом «оптимизация» руководство нередко скрывает обычное сокращение расходов, и сотрудники давно научились читать между строк подобных объявлений.",
+        "Rahbariyat «optimallashtirish» degan yoqimli so'z ostida ko'pincha oddiy xarajatlarni qisqartirishni yashiradi va xodimlar bunday e'lonlarning satrlari orasini o'qishni allaqachon o'rganib olishgan."
       ]
     },
     {
@@ -1026,6 +1970,22 @@
       "a2": [
         "Мы купили лицензионный софт, потому что бесплатный нам не подошёл.",
         "Litsenziyali dasturiy ta'minot sotib oldik, chunki bepuli bizga to'g'ri kelmadi."
+      ],
+      "b1": [
+        "Если ты установишь этот софт, компьютер будет работать медленнее.",
+        "Agar bu dasturiy ta'minotni o'rnatsang, kompyuter sekinroq ishlaydi."
+      ],
+      "b2": [
+        "Софт, скачанный с непроверенного сайта, оказался заражён вирусом, и ноутбук пришлось отдать в ремонт.",
+        "Tekshirilmagan saytdan yuklab olingan dasturiy ta'minot virus bilan zararlangan bo'lib chiqdi va noutbukni ta'mirga berishga to'g'ri keldi."
+      ],
+      "c1": [
+        "Переход государственных учреждений на отечественный софт, по мнению экспертов, способствует развитию местной ИТ-отрасли, хотя и требует значительного времени.",
+        "Mutaxassislar fikricha, davlat muassasalarining mahalliy dasturiy ta'minotga o'tishi, garchi ko'p vaqt talab qilsa-da, mahalliy IT sohasining rivojlanishiga ko'maklashadi."
+      ],
+      "c2": [
+        "Устаревший софт, на котором годами держалась вся бухгалтерия завода, напоминал старый дом с бесчисленными пристройками: жить в нём было неудобно, но и снести его никто не решался.",
+        "Zavodning butun buxgalteriyasi yillar davomida tayanib kelgan eskirgan dasturiy ta'minot son-sanoqsiz qo'shimcha imoratlari bo'lgan eski uyni eslatardi: unda yashash noqulay edi, ammo uni buzishga ham hech kim jur'at etmasdi."
       ]
     },
     {
@@ -1042,6 +2002,22 @@
       "a2": [
         "Программная ошибка была исправлена в последнем обновлении.",
         "Dasturiy xato oxirgi yangilanishda tuzatildi."
+      ],
+      "b1": [
+        "Мой брат работает в компании, которая делает программные продукты для банков.",
+        "Akam banklar uchun dasturiy mahsulotlar yaratadigan kompaniyada ishlaydi."
+      ],
+      "b2": [
+        "Программное обеспечение, закупленное для школ, оказалось слишком сложным для учителей, поэтому для них организовали курсы.",
+        "Maktablar uchun sotib olingan dasturiy ta'minot o'qituvchilar uchun juda murakkab bo'lib chiqdi, shuning uchun ular uchun kurslar tashkil qilindi."
+      ],
+      "c1": [
+        "Программные решения, адаптированные к потребностям малого бизнеса, позволяют предпринимателям вести учёт без найма дополнительных сотрудников.",
+        "Kichik biznes ehtiyojlariga moslashtirilgan dasturiy yechimlar tadbirkorlarga qo'shimcha xodimlar yollamasdan hisob yuritish imkonini beradi."
+      ],
+      "c2": [
+        "В своей программной статье молодой министр изложил видение реформы образования, и, хотя многие пункты вызвали споры, никто не отрицал смелости поставленных целей.",
+        "Yosh vazir o'zining dasturiy maqolasida ta'lim islohotiga oid qarashlarini bayon qildi va garchi ko'plab bandlar bahs-munozaralarga sabab bo'lgan bo'lsa-da, hech kim qo'yilgan maqsadlarning dadilligini inkor etmadi."
       ]
     },
     {
@@ -1058,6 +2034,22 @@
       "a2": [
         "Если появилась сетевая ошибка, проверь кабель и роутер.",
         "Agar tarmoq xatosi chiqsa, kabel va routerni tekshir."
+      ],
+      "b1": [
+        "Принтер не печатает, потому что сетевой кабель выпал из розетки.",
+        "Printer chop etmayapti, chunki tarmoq kabeli rozetkadan chiqib ketgan."
+      ],
+      "b2": [
+        "Сетевой администратор, проверив оборудование, выяснил, что интернет пропадал из-за старого роутера.",
+        "Uskunalarni tekshirgan tarmoq administratori internet eski router tufayli uzilib qolganini aniqladi."
+      ],
+      "c1": [
+        "Сетевые атаки, направленные на перегрузку серверов, способны на несколько часов парализовать работу даже крупных интернет-сервисов.",
+        "Serverlarni ortiqcha yuklashga qaratilgan tarmoq hujumlari hatto yirik internet-xizmatlarning ishini ham bir necha soatga falaj qilib qo'yishi mumkin."
+      ],
+      "c2": [
+        "Небольшая семейная пекарня, не поддавшаяся давлению крупных сетевых магазинов, сумела сохранить верных покупателей, которые ценили не скидки, а вкус хлеба, знакомый с детства.",
+        "Yirik tarmoq do'konlari bosimiga berilmagan kichik oilaviy novvoyxona chegirmalarni emas, balki bolalikdan tanish non ta'mini qadrlaydigan sodiq xaridorlarini saqlab qola oldi."
       ]
     },
     {
@@ -1076,6 +2068,22 @@
       "a2": [
         "Сначала я проверяю сайт на локальном компьютере, а потом загружаю на сервер.",
         "Avval saytni lokal kompyuterda tekshiraman, keyin serverga yuklayman."
+      ],
+      "b1": [
+        "В офисе есть локальная сеть, через которую мы обмениваемся файлами.",
+        "Ofisda biz fayllar almashadigan lokal tarmoq bor."
+      ],
+      "b2": [
+        "Сохранив документы только на локальном диске, Дилноза потеряла их, когда ноутбук сломался.",
+        "Hujjatlarni faqat lokal diskda saqlagan Dilnoza noutbuk buzilganda ularni yo'qotib qo'ydi."
+      ],
+      "c1": [
+        "Обработка данных на локальном устройстве, без отправки их в облако, позволяет лучше защитить конфиденциальность пользователей.",
+        "Ma'lumotlarni bulutga yubormasdan lokal qurilmada qayta ishlash foydalanuvchilarning maxfiyligini yaxshiroq himoya qilish imkonini beradi."
+      ],
+      "c2": [
+        "То, что поначалу казалось локальным сбоем в одном районе, за считанные часы переросло в масштабную проблему, затронувшую связь во всём регионе.",
+        "Avvaliga bitta tumandagi mahalliy nosozlik bo'lib tuyulgan narsa bir necha soat ichida butun mintaqadagi aloqaga ta'sir qilgan keng ko'lamli muammoga aylandi."
       ]
     },
     {
@@ -1111,6 +2119,22 @@
       "a2": [
         "Сестра научилась программировать на онлайн-курсах за полгода.",
         "Singlim yarim yilda onlayn kurslarda dasturlashni o'rganib oldi."
+      ],
+      "b1": [
+        "Я хочу научиться программировать, чтобы сделать свою игру.",
+        "O'z o'yinimni yaratish uchun dasturlashni o'rganmoqchiman."
+      ],
+      "b2": [
+        "Программируя по вечерам после основной работы, Фаррух за два года сменил профессию.",
+        "Asosiy ishdan keyin kechqurunlari dasturlash bilan shug'ullanib, Farrux ikki yilda kasbini o'zgartirdi."
+      ],
+      "c1": [
+        "Умение программировать, по мнению многих экспертов, со временем станет такой же базовой грамотностью, как чтение и письмо.",
+        "Ko'plab mutaxassislar fikricha, dasturlay olish vaqt o'tib o'qish va yozish kabi asosiy savodxonlikka aylanadi."
+      ],
+      "c2": [
+        "Он программировал с упоением художника, для которого важен не столько результат, сколько сам процесс поиска того единственного решения, где всё становится на свои места.",
+        "U natijadan ko'ra hamma narsa o'z o'rniga tushadigan o'sha yagona yechimni izlash jarayonining o'zi muhimroq bo'lgan rassom zavqi bilan dasturlardi."
       ]
     },
     {
@@ -1146,6 +2170,22 @@
       "a2": [
         "Мы хотим запрограммировать робота, чтобы он сам убирал комнату.",
         "Robotni xonani o'zi yig'ishtiradigan qilib dasturlab qo'ymoqchimiz."
+      ],
+      "b1": [
+        "Я запрограммировал кондиционер, чтобы он включался за час до моего прихода.",
+        "Konditsionerni men kelishimdan bir soat oldin yoqiladigan qilib dasturlab qo'ydim."
+      ],
+      "b2": [
+        "Запрограммировав робота на конкурс, школьники долго проверяли, как он проходит лабиринт.",
+        "Robotni tanlov uchun dasturlab, o'quvchilar uning labirintdan qanday o'tishini uzoq tekshirishdi."
+      ],
+      "c1": [
+        "Запрограммировать машину так, чтобы она принимала этически верные решения в непредвиденных ситуациях, остаётся одной из сложнейших задач инженеров.",
+        "Mashinani kutilmagan vaziyatlarda axloqiy jihatdan to'g'ri qarorlar qabul qiladigan qilib dasturlash muhandislarning eng murakkab vazifalaridan biri bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Иногда кажется, что общество словно запрограммировало нас на бесконечную спешку, и нужно немалое мужество, чтобы остановиться и спросить себя, куда, собственно, мы так торопимся.",
+        "Ba'zan jamiyat bizni go'yo cheksiz shoshqaloqlikka dasturlab qo'ygandek tuyuladi va to'xtab, o'zingdan aslida qayerga bunchalik shoshilayotganimizni so'rash uchun katta jasorat kerak."
       ]
     },
     {
@@ -1181,6 +2221,22 @@
       "a2": [
         "Наша команда уже год разрабатывает приложение для заказа такси.",
         "Jamoamiz bir yildan beri taksi chaqirish ilovasini ishlab chiqyapti."
+      ],
+      "b1": [
+        "Наша команда разрабатывает приложение, которое поможет студентам искать работу.",
+        "Jamoamiz talabalarga ish topishda yordam beradigan ilovani ishlab chiqmoqda."
+      ],
+      "b2": [
+        "Разрабатывая новую версию сайта, дизайнеры учли все пожелания, которые оставили пользователи.",
+        "Saytning yangi versiyasini ishlab chiqar ekan, dizaynerlar foydalanuvchilar qoldirgan barcha istaklarni hisobga olishdi."
+      ],
+      "c1": [
+        "Компании, разрабатывающие медицинское программное обеспечение, обязаны соблюдать строгие требования к надёжности и защите данных пациентов.",
+        "Tibbiy dasturiy ta'minot ishlab chiqadigan kompaniyalar ishonchlilik va bemorlar ma'lumotlarini himoya qilishga oid qat'iy talablarga rioya qilishlari shart."
+      ],
+      "c2": [
+        "Разрабатывая продукт в отрыве от реальных пользователей, команда рискует создать безупречное с технической точки зрения решение проблемы, которой на самом деле ни у кого нет.",
+        "Mahsulotni haqiqiy foydalanuvchilardan ajralgan holda ishlab chiqib, jamoa aslida hech kimda yo'q bo'lgan muammoning texnik jihatdan benuqson yechimini yaratish xavfiga duch keladi."
       ]
     },
     {
@@ -1216,6 +2272,22 @@
       "a2": [
         "Студенты разработали сайт для школы, где учились раньше.",
         "Talabalar ilgari o'qigan maktablari uchun sayt ishlab chiqishdi."
+      ],
+      "b1": [
+        "Студенты разработали приложение, которое показывает расписание автобусов в Самарканде.",
+        "Talabalar Samarqanddagi avtobuslar jadvalini ko'rsatadigan ilova ishlab chiqishdi."
+      ],
+      "b2": [
+        "Разработав удобную систему онлайн-заказов, небольшое кафе увеличило число клиентов вдвое.",
+        "Qulay onlayn buyurtma tizimini ishlab chiqib, kichik kafe mijozlar sonini ikki baravar oshirdi."
+      ],
+      "c1": [
+        "Чтобы разработать по-настоящему удобный сервис, необходимо не только владеть технологиями, но и глубоко понимать повседневные трудности будущих пользователей.",
+        "Chinakam qulay xizmatni ishlab chiqish uchun nafaqat texnologiyalarni egallash, balki bo'lajak foydalanuvchilarning kundalik qiyinchiliklarini chuqur tushunish ham zarur."
+      ],
+      "c2": [
+        "Разработанная в стенах провинциального университета методика, поначалу встреченная коллегами со снисходительной улыбкой, со временем была принята ведущими научными центрами.",
+        "Viloyat universiteti devorlari ichida ishlab chiqilgan, dastlab hamkasblar tomonidan kamsituvchi tabassum bilan kutib olingan uslub vaqt o'tib yetakchi ilmiy markazlar tomonidan qabul qilindi."
       ]
     },
     {
@@ -1251,6 +2323,22 @@
       "a2": [
         "Мы будем тестировать новую версию всю следующую неделю.",
         "Yangi versiyani kelasi hafta davomida test qilamiz."
+      ],
+      "b1": [
+        "Мы тестируем приложение на старых телефонах, потому что многие клиенты ими пользуются.",
+        "Ilovani eski telefonlarda test qilyapmiz, chunki ko'plab mijozlar ulardan foydalanadi."
+      ],
+      "b2": [
+        "Тестируя новую функцию, команда обнаружила, что она плохо работает при медленном интернете.",
+        "Yangi funksiyani test qilar ekan, jamoa u sekin internetda yomon ishlashini aniqladi."
+      ],
+      "c1": [
+        "Тестировать программу следует не только в идеальных условиях, но и в ситуациях, когда пользователь совершает ошибки или действует непредсказуемо.",
+        "Dasturni nafaqat ideal sharoitlarda, balki foydalanuvchi xato qiladigan yoki oldindan aytib bo'lmaydigan harakat qiladigan vaziyatlarda ham sinab ko'rish kerak."
+      ],
+      "c2": [
+        "Жизнь, словно строгий экзаменатор, раз за разом тестирует наши убеждения на прочность, и лишь те из них, что выдержали испытание, становятся по-настоящему нашими.",
+        "Hayot go'yo qattiqqo'l imtihonchidek e'tiqodlarimizni qayta-qayta mustahkamlikka sinaydi va ulardan faqat sinovga bardosh berganlarigina chinakam bizniki bo'ladi."
       ]
     },
     {
@@ -1286,6 +2374,22 @@
       "a2": [
         "Перед тем как отправить код, нужно его протестировать.",
         "Kodni yuborishdan oldin uni test qilib ko'rish kerak."
+      ],
+      "b1": [
+        "Прежде чем покупать программу, я хочу протестировать бесплатную версию.",
+        "Dasturni sotib olishdan oldin uning bepul versiyasini sinab ko'rmoqchiman."
+      ],
+      "b2": [
+        "Протестировав приложение на группе пожилых людей, разработчики сделали кнопки крупнее и понятнее.",
+        "Ilovani keksa odamlar guruhida sinab ko'rib, dasturchilar tugmalarni kattaroq va tushunarliroq qilishdi."
+      ],
+      "c1": [
+        "Перед массовым запуском сервис было решено протестировать в одном городе, что позволило выявить слабые места без серьёзного ущерба для репутации.",
+        "Ommaviy ishga tushirishdan oldin xizmatni bitta shaharda sinab ko'rishga qaror qilindi, bu esa obro'ga jiddiy zarar yetkazmasdan zaif joylarni aniqlash imkonini berdi."
+      ],
+      "c2": [
+        "Прежде чем вложить все сбережения в собственное дело, Нигора решила протестировать идею на небольшом рынке выходного дня, и этот скромный эксперимент уберёг её от дорогостоящей ошибки.",
+        "Butun jamg'armasini o'z biznesiga tikishdan oldin Nigora g'oyasini dam olish kunlaridagi kichik bozorda sinab ko'rishga qaror qildi va bu kamtarona tajriba uni qimmatga tushadigan xatodan asrab qoldi."
       ]
     },
     {
@@ -1321,6 +2425,22 @@
       "a2": [
         "Мне не удалось отладить программу вчера, поэтому продолжу сегодня.",
         "Kecha dasturning xatolarini tuzata olmadim, shuning uchun bugun davom ettiraman."
+      ],
+      "b1": [
+        "Если ты не отладишь программу до вечера, мы перенесём релиз.",
+        "Agar dasturning xatolarini kechgacha tuzatmasang, relizni ko'chiramiz."
+      ],
+      "b2": [
+        "Отладив модуль оплаты, программист наконец смог показать заказчику рабочую версию магазина.",
+        "To'lov modulining xatolarini tuzatib, dasturchi nihoyat buyurtmachiga do'konning ishlaydigan versiyasini ko'rsata oldi."
+      ],
+      "c1": [
+        "Отладить распределённую систему значительно сложнее, чем обычную программу, поскольку ошибки в ней нередко возникают лишь при определённом стечении обстоятельств.",
+        "Taqsimlangan tizimning xatolarini tuzatish oddiy dasturnikidan ancha qiyin, chunki undagi xatolar ko'pincha faqat muayyan holatlar mos kelib qolgandagina yuzaga keladi."
+      ],
+      "c2": [
+        "Новому директору потребовался почти год, чтобы отладить работу завода, где годами копились нестыковки между цехами, и наладить то, что прежде держалось лишь на энтузиазме отдельных людей.",
+        "Yangi direktorga sexlar o'rtasida yillar davomida nomuvofiqliklar to'planib qolgan zavod ishini sozlash va ilgari faqat ayrim odamlarning g'ayrati hisobiga turgan narsani yo'lga qo'yish uchun qariyb bir yil kerak bo'ldi."
       ]
     },
     {
@@ -1356,6 +2476,22 @@
       "a2": [
         "Перед переустановкой системы я скопировал все документы на флешку.",
         "Tizimni qayta o'rnatishdan oldin barcha hujjatlarni fleshkaga nusxalab oldim."
+      ],
+      "b1": [
+        "Скопируй, пожалуйста, ссылку и отправь её мне в чат.",
+        "Iltimos, havolani nusxalab, menga chatga yubor."
+      ],
+      "b2": [
+        "Скопировав чужой код без разрешения, студент нарушил правила университета и получил серьёзное предупреждение.",
+        "Birovning kodini ruxsatsiz ko'chirib olib, talaba universitet qoidalarini buzdi va jiddiy ogohlantirish oldi."
+      ],
+      "c1": [
+        "Скопировать внешний вид успешного приложения нетрудно, однако воспроизвести продуманную логику и качество сервиса удаётся далеко не всем конкурентам.",
+        "Muvaffaqiyatli ilovaning tashqi ko'rinishidan nusxa olish qiyin emas, biroq uning puxta o'ylangan mantiqi va xizmat sifatini takrorlash hamma raqobatchilarga ham nasib etavermaydi."
+      ],
+      "c2": [
+        "Можно скопировать чужие методы, стиль и даже манеру говорить, но невозможно скопировать тот внутренний огонь, который заставляет человека годами работать над делом, не ожидая награды.",
+        "Birovning usullari, uslubi va hatto gapirish odatidan ham nusxa olish mumkin, ammo insonni mukofot kutmasdan yillab bir ish ustida mehnat qilishga undaydigan o'sha ichki olovdan nusxa olib bo'lmaydi."
       ]
     },
     {
@@ -1391,6 +2527,22 @@
       "a2": [
         "Если пароль простой, аккаунт легко взломать.",
         "Agar parol oddiy bo'lsa, akkauntni buzib kirish oson."
+      ],
+      "b1": [
+        "Кто-то взломал страницу нашей школы и разместил там рекламу.",
+        "Kimdir maktabimiz sahifasini buzib kirib, u yerga reklama joylashtirdi."
+      ],
+      "b2": [
+        "Взломав почту бухгалтера, мошенники отправили поставщикам письма с поддельными реквизитами.",
+        "Buxgalterning pochtasini buzib kirib, firibgarlar yetkazib beruvchilarga soxta rekvizitlar bilan xatlar yuborishdi."
+      ],
+      "c1": [
+        "Взломать систему, защищённую двухфакторной аутентификацией, гораздо труднее, поэтому специалисты настоятельно рекомендуют включать её для всех важных аккаунтов.",
+        "Ikki bosqichli autentifikatsiya bilan himoyalangan tizimni buzib kirish ancha qiyin, shuning uchun mutaxassislar uni barcha muhim akkauntlar uchun yoqishni qat'iy tavsiya qilishadi."
+      ],
+      "c2": [
+        "Злоумышленникам не понадобилось взламывать сложную защиту: достаточно было вежливого телефонного звонка, чтобы доверчивый сотрудник сам продиктовал им пароль, — урок, который компания запомнила надолго.",
+        "Jinoyatchilarga murakkab himoyani buzib kirish kerak bo'lmadi: ishonuvchan xodim parolni o'zi aytib berishi uchun xushmuomala telefon qo'ng'irog'i kifoya qildi — bu kompaniya uzoq vaqt eslab qolgan saboq bo'ldi."
       ]
     },
     {
@@ -1426,6 +2578,22 @@
       "a2": [
         "Важные файлы лучше зашифровать, прежде чем отправлять их по почте.",
         "Muhim fayllarni pochta orqali yuborishdan oldin shifrlagan yaxshiroq."
+      ],
+      "b1": [
+        "Перед отправкой отчёта я зашифровал файл, потому что там личные данные клиентов.",
+        "Hisobotni yuborishdan oldin faylni shifrladim, chunki unda mijozlarning shaxsiy ma'lumotlari bor."
+      ],
+      "b2": [
+        "Зашифровав диск ноутбука, Алишер мог не волноваться, что кто-то прочитает его документы в случае кражи.",
+        "Noutbuk diskini shifrlab qo'ygan Alisher o'g'irlik bo'lgan taqdirda kimdir hujjatlarini o'qib qo'yishidan xavotirlanmasa ham bo'lardi."
+      ],
+      "c1": [
+        "Программы-вымогатели зашифровывают файлы на компьютере жертвы, после чего злоумышленники требуют деньги за ключ, однако даже оплата не гарантирует восстановления данных.",
+        "Tovlamachi dasturlar jabrlanuvchining kompyuteridagi fayllarni shifrlab qo'yadi, shundan so'ng jinoyatchilar kalit uchun pul talab qiladi, biroq hatto to'lov ham ma'lumotlarning tiklanishini kafolatlamaydi."
+      ],
+      "c2": [
+        "Поэт словно зашифровал в своих стихах историю несчастной любви, и лишь спустя десятилетия исследователи, сопоставив письма и даты, сумели прочесть то, что он так тщательно скрывал.",
+        "Shoir go'yo she'rlariga baxtsiz muhabbat tarixini shifrlab qo'ygan edi va faqat o'n yilliklar o'tib tadqiqotchilar maktublar va sanalarni solishtirib, u shunchalik sinchkovlik bilan yashirgan narsani o'qiy olishdi."
       ]
     },
     {
@@ -1461,6 +2629,22 @@
       "a2": [
         "Нам нужно оптимизировать базу данных, потому что она работает медленно.",
         "Ma'lumotlar bazasini optimallashtirishimiz kerak, chunki u sekin ishlayapti."
+      ],
+      "b1": [
+        "Нам нужно оптимизировать картинки на сайте, чтобы страницы открывались быстрее.",
+        "Sahifalar tezroq ochilishi uchun saytdagi rasmlarni optimallashtirishimiz kerak."
+      ],
+      "b2": [
+        "Оптимизировав маршруты доставки, компания стала тратить меньше топлива и привозить заказы быстрее.",
+        "Yetkazib berish yo'nalishlarini optimallashtirib, kompaniya kamroq yoqilg'i sarflay boshladi va buyurtmalarni tezroq yetkazadigan bo'ldi."
+      ],
+      "c1": [
+        "Стремясь оптимизировать расходы, руководство решило перевести часть сотрудников на удалённую работу, что, вопреки опасениям, не снизило производительность.",
+        "Xarajatlarni optimallashtirishga intilib, rahbariyat xodimlarning bir qismini masofaviy ishga o'tkazishga qaror qildi, bu esa xavotirlarga zid ravishda unumdorlikni pasaytirmadi."
+      ],
+      "c2": [
+        "Пытаясь оптимизировать каждую минуту своего дня, он в конце концов обнаружил, что в безупречно выстроенном расписании не осталось места ни для случайных встреч, ни для простой человеческой радости.",
+        "Kunining har bir daqiqasini optimallashtirishga urinib, u oxir-oqibat benuqson tuzilgan jadvalda na tasodifiy uchrashuvlarga, na oddiy insoniy quvonchga joy qolmaganini angladi."
       ]
     }
   ],

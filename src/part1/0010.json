@@ -19,6 +19,22 @@
       "a2": [
         "Вчера я ходил в магазин, но забыл купить хлеб.",
         "Kecha do'konga bordim, lekin non sotib olishni unutibman."
+      ],
+      "b1": [
+        "Новый магазин, который открылся рядом с нашим домом, работает до полуночи.",
+        "Uyimiz yonida ochilgan yangi do'kon yarim tungacha ishlaydi."
+      ],
+      "b2": [
+        "Многие небольшие магазины, не выдержав конкуренции с супермаркетами, были вынуждены закрыться.",
+        "Supermarketlar bilan raqobatga bardosh bera olmagan ko'plab kichik do'konlar yopilishga majbur bo'ldi."
+      ],
+      "c1": [
+        "Интернет-магазины, предлагающие доставку в течение дня, постепенно меняют привычки покупателей даже в небольших городах.",
+        "Kun davomida yetkazib berishni taklif qiladigan internet-do'konlar hatto kichik shaharlarda ham xaridorlarning odatlarini asta-sekin o'zgartirmoqda."
+      ],
+      "c2": [
+        "Крошечный магазин старых книг, затерянный в переулках старого города, был для местных студентов чем-то вроде клуба, где за чашкой чая рождались споры и дружбы.",
+        "Eski shahar tor ko'chalarida yashiringan kichkina eski kitoblar do'koni mahalliy talabalar uchun bir piyola choy ustida bahslar va do'stliklar tug'iladigan klubga o'xshash joy edi."
       ]
     },
     {
@@ -36,6 +52,22 @@
       "a2": [
         "Я коплю деньги, потому что хочу купить новый телефон.",
         "Men pul yig'yapman, chunki yangi telefon sotib olmoqchiman."
+      ],
+      "b1": [
+        "Если у меня будут деньги, летом я поеду учиться в Сеул.",
+        "Agar pulim bo'lsa, yozda Seulga o'qishga boraman."
+      ],
+      "b2": [
+        "Многие молодые люди, получив первую зарплату, тратят все деньги, не думая о будущем.",
+        "Ko'plab yoshlar birinchi maoshini olib, kelajakni o'ylamay barcha pulni sarflab yuborishadi."
+      ],
+      "c1": [
+        "Финансовая грамотность, которой в школах уделяется всё больше внимания, учит детей разумно распоряжаться деньгами с ранних лет.",
+        "Maktablarda tobora ko'proq e'tibor qaratilayotgan moliyaviy savodxonlik bolalarni yoshligidan pulni oqilona tasarruf qilishga o'rgatadi."
+      ],
+      "c2": [
+        "Он рано понял, что деньги — лишь средство, а не цель, и потому, разбогатев, тратил их не на роскошь, а на стипендии для одарённых детей из своего кишлака.",
+        "U pul faqat vosita ekanini, maqsad emasligini erta tushundi va shuning uchun boyib ketgach, uni hashamatga emas, balki o'z qishlog'idagi iqtidorli bolalar uchun stipendiyalarga sarfladi."
       ]
     },
     {
@@ -53,6 +85,22 @@
       "a2": [
         "На базаре цены ниже, чем в супермаркете.",
         "Bozorda narxlar supermarketdagidan pastroq."
+      ],
+      "b1": [
+        "Продавец сказал, что цена на этот телефон скоро снизится.",
+        "Sotuvchi bu telefonning narxi tez orada tushishini aytdi."
+      ],
+      "b2": [
+        "Цены на овощи, резко выросшие весной, снизились только после сбора нового урожая.",
+        "Bahorda keskin oshgan sabzavot narxlari faqat yangi hosil yig'ilgandan keyin pasaydi."
+      ],
+      "c1": [
+        "Соотношение цены и качества остаётся для большинства покупателей решающим фактором при выборе бытовой техники.",
+        "Narx va sifat nisbati ko'pchilik xaridorlar uchun maishiy texnikani tanlashda hal qiluvchi omil bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Победа досталась команде дорогой ценой: несколько ключевых игроков получили травмы, и тренеру предстояло перестроить состав накануне решающего матча.",
+        "G'alaba jamoaga qimmatga tushdi: bir nechta asosiy o'yinchilar jarohat oldi va murabbiy hal qiluvchi o'yin arafasida tarkibni qayta tuzishi kerak edi."
       ]
     },
     {
@@ -72,6 +120,22 @@
       "a2": [
         "В субботу мы с мамой поедем на рынок за овощами.",
         "Shanba kuni onam bilan bozorga sabzavot olgani boramiz."
+      ],
+      "b1": [
+        "На рынке можно торговаться, а в супермаркете цены всегда одинаковые.",
+        "Bozorda savdolashish mumkin, supermarketda esa narxlar doim bir xil."
+      ],
+      "b2": [
+        "Старый рынок, отремонтированный в прошлом году, стал популярным местом и среди туристов.",
+        "O'tgan yili ta'mirlangan eski bozor sayyohlar orasida ham mashhur joyga aylandi."
+      ],
+      "c1": [
+        "Выход на зарубежный рынок потребовал от компании не только сертификации продукции, но и полной перестройки системы логистики.",
+        "Xorijiy bozorga chiqish kompaniyadan nafaqat mahsulotni sertifikatlashni, balki logistika tizimini butunlay qayta qurishni ham talab qildi."
+      ],
+      "c2": [
+        "Восточный рынок с его гомоном, пряными ароматами и бесконечным торгом — это не просто место покупок, а целый театр, где каждый продавец играет свою роль.",
+        "Shovqini, ziravorlar hidi va cheksiz savdolashuvi bilan sharq bozori shunchaki xarid joyi emas, balki har bir sotuvchi o'z rolini o'ynaydigan butun bir teatrdir."
       ]
     },
     {
@@ -89,6 +153,22 @@
       "a2": [
         "Перед поездкой нужно положить в сумку тёплую одежду.",
         "Safardan oldin sumkaga issiq kiyim solish kerak."
+      ],
+      "b1": [
+        "Я отдаю старую одежду, которая мне мала, младшему брату.",
+        "Menga kichik bo'lib qolgan eski kiyimlarni ukamga beraman."
+      ],
+      "b2": [
+        "Одежда из натуральных тканей, хотя и стоит дороже, лучше подходит для жаркого климата.",
+        "Tabiiy matolardan tikilgan kiyim qimmatroq bo'lsa-da, issiq iqlim uchun ko'proq mos keladi."
+      ],
+      "c1": [
+        "Производители одежды всё чаще используют переработанные материалы, стремясь сократить ущерб, наносимый окружающей среде.",
+        "Kiyim ishlab chiqaruvchilar atrof-muhitga yetkaziladigan zararni kamaytirishga intilib, qayta ishlangan materiallardan tobora ko'proq foydalanishmoqda."
+      ],
+      "c2": [
+        "Национальная одежда, бережно хранимая в сундуках и передаваемая из поколения в поколение, говорит об истории семьи больше, чем иные архивные документы.",
+        "Sandiqlarda avaylab saqlanib, avloddan avlodga o'tib kelayotgan milliy kiyim oila tarixi haqida ba'zi arxiv hujjatlaridan ko'ra ko'proq so'zlaydi."
       ]
     },
     {
@@ -106,6 +186,22 @@
       "a2": [
         "Нигора купила платье, которое увидела в витрине.",
         "Nigora vitrinada ko'rgan ko'ylagini sotib oldi."
+      ],
+      "b1": [
+        "Это платье мне очень понравилось, но оно было слишком дорогое.",
+        "Bu ko'ylak menga juda yoqdi, lekin u haddan tashqari qimmat edi."
+      ],
+      "b2": [
+        "Свадебное платье, сшитое из атласа, невеста заказала у известной мастерицы из Маргилана.",
+        "Kelin atlasdan tikilgan to'y ko'ylagini Marg'ilonlik mashhur hunarmand ayolga buyurtma qildi."
+      ],
+      "c1": [
+        "Коллекция платьев, вдохновлённая традиционными узорами, получила высокую оценку на международной неделе моды.",
+        "An'anaviy naqshlardan ilhomlangan ko'ylaklar to'plami xalqaro moda haftaligida yuqori baho oldi."
+      ],
+      "c2": [
+        "Выцветшее ситцевое платье, в котором бабушка встретила деда, хранилось в семье как реликвия, напоминая о временах, когда счастье умещалось в самых простых вещах.",
+        "Buvim bobomni uchratgan o'sha rangi o'chgan chit ko'ylak oilada baxt eng oddiy narsalarga sig'adigan zamonlarni eslatib, muqaddas yodgorlik sifatida saqlanardi."
       ]
     },
     {
@@ -123,6 +219,22 @@
       "a2": [
         "Завтра у меня собеседование, поэтому я погладил белую рубашку.",
         "Ertaga suhbatim bor, shuning uchun oq ko'ylagimni dazmolladim."
+      ],
+      "b1": [
+        "Я пролил кофе на рубашку, поэтому мне пришлось вернуться домой.",
+        "Ko'ylagimga qahva to'kib yubordim, shuning uchun uyga qaytishimga to'g'ri keldi."
+      ],
+      "b2": [
+        "Рубашки из хлопка, произведённого в Узбекистане, пользуются спросом и за рубежом.",
+        "O'zbekistonda yetishtirilgan paxtadan tikilgan ko'ylaklar chet elda ham talabgir."
+      ],
+      "c1": [
+        "Строгий дресс-код компании, требующий от сотрудников носить рубашку с галстуком, был отменён после опроса персонала.",
+        "Xodimlardan galstukli ko'ylak kiyishni talab qilgan kompaniyaning qat'iy kiyinish qoidasi xodimlar o'rtasidagi so'rovnomadan keyin bekor qilindi."
+      ],
+      "c2": [
+        "Он был из тех, кто готов отдать последнюю рубашку, и именно поэтому, когда беда пришла в его дом, на помощь сбежалась вся махалля.",
+        "U oxirgi ko'ylagini ham berishga tayyor odamlardan edi, aynan shuning uchun uning uyiga kulfat kelganda, butun mahalla yordamga yugurib keldi."
       ]
     },
     {
@@ -142,6 +254,22 @@
       "a2": [
         "Эти брюки слишком длинные, их нужно укоротить.",
         "Bu shim juda uzun, uni kaltalashtirish kerak."
+      ],
+      "b1": [
+        "Я купил брюки, но дома увидел, что они мне велики.",
+        "Shim sotib oldim, lekin uyda u menga katta ekanini ko'rdim."
+      ],
+      "b2": [
+        "Брюки, сшитые на заказ, сидят гораздо лучше, чем купленные в магазине.",
+        "Buyurtma bilan tikilgan shim do'kondan olinganiga qaraganda ancha yaxshi o'tiradi."
+      ],
+      "c1": [
+        "В начале прошлого века женщины, носившие брюки, вызывали у окружающих недоумение, тогда как сегодня это совершенно обычное явление.",
+        "O'tgan asr boshida shim kiygan ayollar atrofdagilarda hayrat uyg'otardi, bugun esa bu mutlaqo oddiy holat."
+      ],
+      "c2": [
+        "Отутюженные до острой стрелки брюки и начищенные туфли были для отца не прихотью, а выражением уважения к людям, с которыми ему предстояло встретиться.",
+        "O'tkir chiziq bilan dazmollangan shim va yaltiratilgan tufli otam uchun injiqlik emas, balki u uchrashadigan odamlarga hurmat ifodasi edi."
       ]
     },
     {
@@ -159,6 +287,22 @@
       "a2": [
         "Перед тем как войти в дом, гости снимают обувь.",
         "Uyga kirishdan oldin mehmonlar poyabzalini yechishadi."
+      ],
+      "b1": [
+        "Я всегда покупаю обувь вечером, потому что тогда ноги немного больше.",
+        "Men doim poyabzalni kechqurun sotib olaman, chunki o'shanda oyoqlar biroz kattaroq bo'ladi."
+      ],
+      "b2": [
+        "Неудобная обувь, которую носят целый день, может вызвать серьёзные проблемы со спиной.",
+        "Kun bo'yi kiyiladigan noqulay poyabzal bel bilan bog'liq jiddiy muammolarga sabab bo'lishi mumkin."
+      ],
+      "c1": [
+        "Местная фабрика, специализирующаяся на производстве кожаной обуви, за последние годы значительно расширила экспорт в соседние страны.",
+        "Charm poyabzal ishlab chiqarishga ixtisoslashgan mahalliy fabrika so'nggi yillarda qo'shni mamlakatlarga eksportni sezilarli kengaytirdi."
+      ],
+      "c2": [
+        "Аккуратно выстроенная у порога обувь гостей красноречиво свидетельствовала о том, что в доме идёт большое застолье, хотя из-за двери не доносилось ни звука.",
+        "Ostona oldida tartib bilan terilgan mehmonlarning poyabzallari eshik ortidan birorta tovush eshitilmasa ham, uyda katta ziyofat bo'layotganidan yaqqol dalolat berardi."
       ]
     },
     {
@@ -176,6 +320,22 @@
       "a2": [
         "Я купил куртку на распродаже в два раза дешевле.",
         "Kurtkani arzon sotuvda ikki baravar arzonroqqa sotib oldim."
+      ],
+      "b1": [
+        "Если ты пойдёшь в горы, возьми куртку, потому что вечером там холодно.",
+        "Agar tog'ga borsang, kurtka ol, chunki kechqurun u yerda sovuq bo'ladi."
+      ],
+      "b2": [
+        "Куртка с капюшоном, купленная прошлой осенью, отлично защищает и от ветра, и от дождя.",
+        "O'tgan kuzda sotib olingan kapyushonli kurtka shamoldan ham, yomg'irdan ham juda yaxshi himoya qiladi."
+      ],
+      "c1": [
+        "Мембранные куртки, пропускающие пар, но задерживающие влагу, стали незаменимыми для туристов и альпинистов.",
+        "Bug'ni o'tkazib, namlikni ushlab qoladigan membranali kurtkalar sayyohlar va alpinistlar uchun ajralmas bo'lib qoldi."
+      ],
+      "c2": [
+        "Потёртая кожаная куртка, с которой он не расставался со студенческих лет, давно утратила вид, но хранила столько воспоминаний, что выбросить её казалось предательством.",
+        "Talabalik yillaridan beri ajralmagan eskirgan charm kurtka allaqachon ko'rinishini yo'qotgan, lekin shunchalik ko'p xotiralarni saqlardiki, uni tashlab yuborish xiyonatdek tuyulardi."
       ]
     },
     {
@@ -213,6 +373,22 @@
       "a2": [
         "Обычно мы покупаем фрукты на базаре, а хлеб в магазине.",
         "Odatda mevani bozordan, nonni esa do'kondan sotib olamiz."
+      ],
+      "b1": [
+        "Я обычно покупаю продукты в субботу, когда у меня есть свободное время.",
+        "Men odatda bo'sh vaqtim bo'lgan shanba kuni oziq-ovqat sotib olaman."
+      ],
+      "b2": [
+        "Покупая товары в интернете, важно читать отзывы других покупателей.",
+        "Internetdan tovar sotib olayotganda boshqa xaridorlarning sharhlarini o'qish muhim."
+      ],
+      "c1": [
+        "Всё больше семей предпочитают покупать продукты у фермеров напрямую, считая их более свежими и экологически чистыми.",
+        "Tobora ko'proq oilalar oziq-ovqatni fermerlardan to'g'ridan-to'g'ri sotib olishni afzal ko'rishadi, ularni yangiroq va ekologik toza deb hisoblashadi."
+      ],
+      "c2": [
+        "Маркетологи давно знают, что люди покупают не столько вещи, сколько эмоции и образ жизни, который эти вещи обещают, и умело на этом играют.",
+        "Marketologlar odamlar narsalardan ko'ra ko'proq hissiyotlar va bu narsalar va'da qiladigan turmush tarzini sotib olishlarini allaqachon bilishadi va bundan mohirona foydalanishadi."
       ]
     },
     {
@@ -250,6 +426,22 @@
       "a2": [
         "На этом рынке продают самую вкусную самсу в городе.",
         "Bu bozorda shahardagi eng mazali somsani sotishadi."
+      ],
+      "b1": [
+        "В этом киоске продают газеты, журналы и карты для телефона.",
+        "Bu kioskda gazeta, jurnal va telefon kartalari sotiladi."
+      ],
+      "b2": [
+        "Фермеры, продающие продукты без посредников, получают за свой труд гораздо больше.",
+        "Mahsulotni vositachilarsiz sotadigan fermerlar mehnati uchun ancha ko'proq daromad olishadi."
+      ],
+      "c1": [
+        "Мастера Риштана продают свою керамику не только на местных базарах, но и через международные интернет-площадки.",
+        "Rishton ustalari o'z kulolchilik buyumlarini nafaqat mahalliy bozorlarda, balki xalqaro internet-maydonchalar orqali ham sotishadi."
+      ],
+      "c2": [
+        "Хороший продавец продаёт не товар, а доверие: покупатель, однажды почувствовавший честное отношение, будет возвращаться снова и снова, даже если рядом дешевле.",
+        "Yaxshi sotuvchi tovarni emas, ishonchni sotadi: bir marta halol munosabatni his qilgan xaridor yonida arzonroq bo'lsa ham, qayta-qayta qaytib keladi."
       ]
     },
     {
@@ -285,6 +477,22 @@
       "a2": [
         "В этом кафе можно платить картой или наличными.",
         "Bu kafeda karta yoki naqd pul bilan to'lash mumkin."
+      ],
+      "b1": [
+        "Каждый месяц я плачу за квартиру, свет и интернет через приложение.",
+        "Har oy kvartira, svet va internet uchun ilova orqali to'layman."
+      ],
+      "b2": [
+        "Платя за покупки телефоном, многие перестали носить с собой наличные.",
+        "Xaridlar uchun telefon orqali to'lab, ko'pchilik o'zi bilan naqd pul olib yurishni to'xtatdi."
+      ],
+      "c1": [
+        "Работодатель обязан своевременно платить сотрудникам зарплату, а также перечислять налоги и взносы в установленные сроки.",
+        "Ish beruvchi xodimlarga o'z vaqtida maosh to'lashi, shuningdek soliq va badallarni belgilangan muddatlarda o'tkazishi shart."
+      ],
+      "c2": [
+        "За свою принципиальность ему не раз приходилось платить карьерой, однако, оглядываясь назад, он ни о чём не жалел и считал эту цену справедливой.",
+        "O'z prinsipialligi uchun unga bir necha bor martabasi bilan to'lashga to'g'ri keldi, biroq ortga nazar tashlab, u hech narsadan afsuslanmas va bu narxni adolatli deb hisoblardi."
       ]
     },
     {
@@ -320,6 +528,22 @@
       "a2": [
         "Эта куртка стоила дороже, чем я думал.",
         "Bu kurtka men o'ylaganimdan qimmatroq turardi."
+      ],
+      "b1": [
+        "Билет на поезд до Бухары стоит дешевле, чем на самолёт.",
+        "Buxorogacha poyezd chiptasi samolyotnikidan arzonroq turadi."
+      ],
+      "b2": [
+        "Ремонт старой машины стоил бы почти столько же, сколько покупка новой.",
+        "Eski mashinani ta'mirlash deyarli yangisini sotib olish bilan barobar turardi."
+      ],
+      "c1": [
+        "Хотя изделия ручной работы стоят значительно дороже фабричных, спрос на них среди иностранных туристов неизменно остаётся высоким.",
+        "Qo'lda yasalgan buyumlar fabrika mahsulotlaridan ancha qimmat tursa-da, xorijlik sayyohlar orasida ularga talab doimo yuqoriligicha qolmoqda."
+      ],
+      "c2": [
+        "Сколько бессонных ночей и сомнений стоила ему эта книга, знали лишь самые близкие, и потому её успех они восприняли как заслуженную награду.",
+        "Bu kitob unga qancha uyqusiz tunlar va shubhalar evaziga tushganini faqat eng yaqinlari bilishardi, shuning uchun uning muvaffaqiyatini munosib mukofot deb qabul qilishdi."
       ]
     },
     {
@@ -357,6 +581,22 @@
       "a2": [
         "Когда идёт дождь, я всегда надеваю плащ.",
         "Yomg'ir yog'ganda doim plash kiyaman."
+      ],
+      "b1": [
+        "Когда я еду на велосипеде, я всегда надеваю шлем.",
+        "Velosipedda yurganimda doim dubulg'a kiyaman."
+      ],
+      "b2": [
+        "Надевая костюм на собеседование, Фаррух волновался больше, чем перед экзаменом.",
+        "Suhbatga kostyum kiyar ekan, Farrux imtihon oldidagidan ham ko'proq hayajonlanardi."
+      ],
+      "c1": [
+        "Перед входом в лабораторию сотрудники обязаны надевать защитные халаты, перчатки и очки, что строго контролируется службой безопасности.",
+        "Laboratoriyaga kirishdan oldin xodimlar himoya xalatlari, qo'lqop va ko'zoynak kiyishlari shart, bu xavfsizlik xizmati tomonidan qat'iy nazorat qilinadi."
+      ],
+      "c2": [
+        "Каждое утро, надевая выглаженный китель, старый капитан словно надевал и прежнюю выправку, и никто из соседей не догадывался, сколько ему на самом деле лет.",
+        "Har kuni ertalab dazmollangan kitelini kiyar ekan, keksa kapitan go'yo avvalgi qaddi-qomatini ham kiyib olardi va qo'shnilardan hech biri uning aslida necha yoshdaligini sezmasdi."
       ]
     },
     {
@@ -392,6 +632,22 @@
       "a2": [
         "Сестра примеряла платья два часа, но ничего не купила.",
         "Opam ikki soat ko'ylak kiyib ko'rdi, lekin hech narsa sotib olmadi."
+      ],
+      "b1": [
+        "Я не люблю примерять одежду в магазине, потому что там всегда очередь.",
+        "Do'konda kiyim kiyib ko'rishni yoqtirmayman, chunki u yerda doim navbat bo'ladi."
+      ],
+      "b2": [
+        "Примеряя очки разных форм, Дилноза никак не могла решить, какие ей идут больше.",
+        "Turli shakldagi ko'zoynaklarni taqib ko'rar ekan, Dilnoza qaysi biri o'ziga ko'proq yarashishini sira hal qila olmasdi."
+      ],
+      "c1": [
+        "Благодаря технологии виртуальной примерки покупатели могут примерять одежду онлайн, не выходя из дома.",
+        "Virtual kiyib ko'rish texnologiyasi tufayli xaridorlar uydan chiqmasdan kiyimni onlayn kiyib ko'rishlari mumkin."
+      ],
+      "c2": [
+        "Актриса долго примеряла на себя роль, словно новое платье, пытаясь понять, сумеет ли она прожить на сцене чужую судьбу, не утратив собственного голоса.",
+        "Aktrisa rolni xuddi yangi ko'ylakdek uzoq vaqt o'ziga kiyib ko'rib, sahnada o'z ovozini yo'qotmay birovning taqdirini yashay olishini tushunishga urinardi."
       ]
     },
     {
@@ -410,6 +666,22 @@
       "a2": [
         "Мы не купили этот диван, потому что он был слишком дорогой.",
         "Bu divanni sotib olmadik, chunki u juda qimmat edi."
+      ],
+      "b1": [
+        "Мы выбрали не самый дорогой отель, но он был чистый и удобный.",
+        "Eng qimmat mehmonxonani tanlamadik, lekin u toza va qulay edi."
+      ],
+      "b2": [
+        "Дорогие бренды, несмотря на высокие цены, по-прежнему привлекают покупателей своим престижем.",
+        "Qimmat brendlar yuqori narxlarga qaramay, hamon o'z obro'si bilan xaridorlarni jalb qilmoqda."
+      ],
+      "c1": [
+        "Дорогое оборудование, закупленное больницей, позволило проводить сложные операции, ради которых раньше пациентам приходилось ехать за границу.",
+        "Shifoxona tomonidan sotib olingan qimmat uskunalar ilgari bemorlar chet elga borishga majbur bo'lgan murakkab operatsiyalarni o'tkazish imkonini berdi."
+      ],
+      "c2": [
+        "Скромный медный самовар не был дорогим в денежном смысле, но для семьи он значил больше любых драгоценностей, ведь вокруг него собиралось уже четвёртое поколение.",
+        "Kamtarona mis samovar pul jihatidan qimmat emas edi, lekin oila uchun u har qanday javohirdan ko'proq ahamiyatga ega edi, axir uning atrofida allaqachon to'rtinchi avlod yig'ilardi."
       ]
     },
     {
@@ -428,6 +700,22 @@
       "a2": [
         "Я нашёл дешёвый магазин, где можно купить хорошую обувь.",
         "Yaxshi poyabzal sotib olish mumkin bo'lgan arzon do'kon topdim."
+      ],
+      "b1": [
+        "Я купил дешёвые наушники, но через неделю они сломались.",
+        "Arzon quloqchin sotib oldim, lekin bir haftadan keyin buzilib qoldi."
+      ],
+      "b2": [
+        "Дешёвые товары низкого качества, как правило, в итоге обходятся покупателю дороже.",
+        "Sifatsiz arzon tovarlar odatda oxir-oqibat xaridorga qimmatroqqa tushadi."
+      ],
+      "c1": [
+        "Появление дешёвых авиабилетов сделало путешествия доступными для студентов и семей со средним достатком.",
+        "Arzon aviachiptalarning paydo bo'lishi sayohatlarni talabalar va o'rtacha daromadli oilalar uchun ham ochiq qildi."
+      ],
+      "c2": [
+        "Погоня за дешёвой популярностью, по мнению критика, губит немало талантливых авторов, которые жертвуют глубиной ради сиюминутного успеха.",
+        "Tanqidchining fikricha, arzon shuhrat ortidan quvish o'tkinchi muvaffaqiyat uchun chuqurlikni qurbon qiladigan ko'plab iqtidorli mualliflarni barbod qiladi."
       ]
     },
     {
@@ -446,6 +734,22 @@
       "a2": [
         "К празднику мама сшила мне новое платье.",
         "Bayramga onam menga yangi ko'ylak tikib berdi."
+      ],
+      "b1": [
+        "Мой друг сказал, что новый торговый центр откроется в следующем месяце.",
+        "Do'stim yangi savdo markazi keyingi oy ochilishini aytdi."
+      ],
+      "b2": [
+        "Новые технологии, внедрённые на фабрике, позволили увеличить производство одежды вдвое.",
+        "Fabrikaga joriy etilgan yangi texnologiyalar kiyim ishlab chiqarishni ikki baravar oshirish imkonini berdi."
+      ],
+      "c1": [
+        "Новая коллекция дизайнера, сочетающая традиционный икат с современным кроем, вызвала живой интерес у зарубежных байеров.",
+        "An'anaviy ikatni zamonaviy bichim bilan uyg'unlashtirgan dizaynerning yangi to'plami xorijiy xaridorlarda katta qiziqish uyg'otdi."
+      ],
+      "c2": [
+        "Переезд в новый город поначалу казался ей бегством от прошлого, но со временем она поняла, что это было скорее возвращение к самой себе.",
+        "Yangi shaharga ko'chish dastlab unga o'tmishdan qochishdek tuyuldi, ammo vaqt o'tib u bu ko'proq o'ziga qaytish bo'lganini tushundi."
       ]
     },
     {
@@ -462,6 +766,22 @@
       "a2": [
         "Скажите, пожалуйста, сколько стоят эти яблоки за килограмм?",
         "Ayting-chi, bu olmalarning bir kilogrammi qancha turadi?"
+      ],
+      "b1": [
+        "Я не помню, сколько я заплатил за эти кроссовки.",
+        "Bu krossovkalarga qancha to'laganimni eslay olmayman."
+      ],
+      "b2": [
+        "Сколько бы вы ни торговались, этот продавец не уступит ни одного сума.",
+        "Qancha savdolashmang, bu sotuvchi bir so'm ham tushmaydi."
+      ],
+      "c1": [
+        "Сколько средств потребуется на реконструкцию рынка, пока неизвестно, поскольку проектная документация ещё не утверждена.",
+        "Bozorni rekonstruksiya qilish uchun qancha mablag' kerak bo'lishi hozircha noma'lum, chunki loyiha hujjatlari hali tasdiqlanmagan."
+      ],
+      "c2": [
+        "Сколько раз он давал себе слово не покупать ненужных вещей, и сколько раз, проходя мимо антикварной лавки, нарушал его с лёгким сердцем.",
+        "U necha marta keraksiz narsalarni sotib olmaslikka o'ziga so'z bergan va necha marta antikvar do'kon yonidan o'tib, uni yengil ko'ngil bilan buzgan edi."
       ]
     },
     {
@@ -479,6 +799,22 @@
       "a2": [
         "После покупки нового холодильника у нас не осталось денег.",
         "Yangi muzlatgich xarididan keyin pulimiz qolmadi."
+      ],
+      "b1": [
+        "Мы положили все покупки в багажник и поехали домой.",
+        "Barcha xaridlarni yukxonaga solib, uyga jo'nadik."
+      ],
+      "b2": [
+        "Крупные покупки, такие как квартира или машина, лучше планировать заранее, откладывая деньги каждый месяц.",
+        "Kvartira yoki mashina kabi yirik xaridlarni har oy pul yig'ib, oldindan rejalashtirgan ma'qul."
+      ],
+      "c1": [
+        "Импульсивные покупки, совершаемые под влиянием рекламы, нередко становятся причиной финансовых трудностей у молодых семей.",
+        "Reklama ta'sirida qilinadigan o'ylamay qilingan xaridlar ko'pincha yosh oilalarda moliyaviy qiyinchiliklarga sabab bo'ladi."
+      ],
+      "c2": [
+        "Старинный ковёр, приобретённый почти случайно на базаре в Бухаре, оказался самой удачной покупкой в его жизни, ведь эксперты признали в нём работу редкого мастера.",
+        "Buxoro bozorida deyarli tasodifan sotib olingan qadimiy gilam uning hayotidagi eng omadli xarid bo'lib chiqdi, chunki mutaxassislar unda noyob ustaning ishini tan olishdi."
       ]
     },
     {
@@ -496,6 +832,22 @@
       "a2": [
         "Перед кассой стояла длинная очередь, и мы долго ждали.",
         "Kassa oldida uzun navbat bor edi va biz uzoq kutdik."
+      ],
+      "b1": [
+        "Когда я подошёл к кассе, я понял, что забыл кошелёк дома.",
+        "Kassaga yaqinlashganimda, hamyonimni uyda unutib qoldirganimni tushundim."
+      ],
+      "b2": [
+        "Кассы самообслуживания, установленные в супермаркете, заметно сократили очереди.",
+        "Supermarketda o'rnatilgan o'z-o'ziga xizmat ko'rsatish kassalari navbatlarni sezilarli qisqartirdi."
+      ],
+      "c1": [
+        "Билетные кассы театра, открывшиеся в девять утра, уже к полудню сообщили, что все места на премьеру распроданы.",
+        "Ertalab soat to'qqizda ochilgan teatr chipta kassalari tushgacha premyeraga barcha joylar sotib bo'linganini e'lon qildi."
+      ],
+      "c2": [
+        "Фильм, снятый с весьма скромным бюджетом, неожиданно собрал в прокате солидную кассу, опровергнув уверенность продюсеров в том, что без звёзд зритель не придёт.",
+        "Juda kamtarona byudjet bilan suratga olingan film kutilmaganda prokatda katta daromad to'pladi va prodyuserlarning yulduzlarsiz tomoshabin kelmaydi, degan ishonchini rad etdi."
       ]
     },
     {
@@ -513,6 +865,22 @@
       "a2": [
         "Сохраните чек, если захотите вернуть товар.",
         "Agar tovarni qaytarmoqchi bo'lsangiz, chekni saqlab qo'ying."
+      ],
+      "b1": [
+        "Кассир дал мне чек, но я выбросил его, потому что он был не нужен.",
+        "Kassir menga chek berdi, lekin keraksiz bo'lgani uchun uni tashlab yubordim."
+      ],
+      "b2": [
+        "Электронные чеки, приходящие на телефон, постепенно заменяют бумажные.",
+        "Telefonga keladigan elektron cheklar asta-sekin qog'oz cheklar o'rnini egallamoqda."
+      ],
+      "c1": [
+        "При отсутствии чека магазин вправе отказать в возврате товара, хотя закон допускает и другие способы подтвердить покупку.",
+        "Chek bo'lmaganda do'kon tovarni qaytarib olishni rad etishga haqli, garchi qonun xaridni tasdiqlashning boshqa usullariga ham yo'l qo'ysa-da."
+      ],
+      "c2": [
+        "Пересчитав чеки, скопившиеся за месяц в ящике стола, Алишер с удивлением обнаружил, что львиная доля семейного бюджета уходит на мелочи, которых он даже не помнил.",
+        "Bir oy davomida stol tortmasida to'planib qolgan cheklarni sanab chiqib, Alisher oilaviy byudjetning katta qismi o'zi hatto eslamaydigan mayda-chuydalarga ketayotganini hayrat bilan aniqladi."
       ]
     },
     {
@@ -530,6 +898,22 @@
       "a2": [
         "Студентам в этом магазине дают скидку десять процентов.",
         "Bu do'konda talabalarga o'n foiz chegirma berishadi."
+      ],
+      "b1": [
+        "Если вы купите две рубашки, мы сделаем вам скидку на третью.",
+        "Agar ikkita ko'ylak sotib olsangiz, uchinchisiga chegirma qilamiz."
+      ],
+      "b2": [
+        "Сезонные скидки, достигающие пятидесяти процентов, привлекают в торговые центры толпы покупателей.",
+        "Ellik foizgacha yetadigan mavsumiy chegirmalar savdo markazlariga xaridorlar olomonini jalb qiladi."
+      ],
+      "c1": [
+        "Постоянным клиентам магазин предоставляет накопительную скидку, размер которой зависит от общей суммы покупок за год.",
+        "Do'kon doimiy mijozlarga yig'iladigan chegirma beradi, uning miqdori bir yil davomidagi xaridlarning umumiy summasiga bog'liq."
+      ],
+      "c2": [
+        "Учитывая, что автор писал роман в восемнадцать лет, критики готовы были сделать скидку на некоторую наивность сюжета, однако зрелость языка поразила даже самых строгих из них.",
+        "Muallif romanni o'n sakkiz yoshida yozganini hisobga olib, tanqidchilar syujetning biroz soddaligiga ko'z yumishga tayyor edilar, biroq tilning yetukligi hatto eng qattiqqo'llarini ham hayratda qoldirdi."
       ]
     },
     {
@@ -547,6 +931,22 @@
       "a2": [
         "Я забыл сумку в автобусе, но водитель её вернул.",
         "Sumkamni avtobusda unutib qoldirdim, lekin haydovchi uni qaytarib berdi."
+      ],
+      "b1": [
+        "Я всегда ношу с собой сумку, в которой лежат книги и вода.",
+        "Men doim o'zim bilan ichida kitoblar va suv bo'lgan sumka olib yuraman."
+      ],
+      "b2": [
+        "Тканевые сумки, которые можно использовать много раз, постепенно вытесняют пластиковые пакеты.",
+        "Ko'p marta ishlatish mumkin bo'lgan mato sumkalar asta-sekin plastik paketlarni siqib chiqarmoqda."
+      ],
+      "c1": [
+        "Кожаные сумки ручной работы, изготовленные бухарскими мастерами, пользуются неизменным спросом у иностранных гостей.",
+        "Buxorolik ustalar tomonidan qo'lda tayyorlangan charm sumkalar xorijlik mehmonlar orasida doimiy talabga ega."
+      ],
+      "c2": [
+        "Из бездонной маминой сумки, казалось, можно было извлечь что угодно — от пластыря до конфеты, — и мы, дети, были уверены, что в ней скрыта настоящая магия.",
+        "Onamning tubsiz sumkasidan go'yo istalgan narsani — plastirdan tortib konfetgacha — chiqarib olish mumkin edi, va biz, bolalar, unda haqiqiy sehr yashiringaniga ishonardik."
       ]
     },
     {
@@ -564,6 +964,22 @@
       "a2": [
         "Эта юбка мне нравится больше, чем та синяя.",
         "Bu yubka menga anavi ko'k yubkadan ko'proq yoqadi."
+      ],
+      "b1": [
+        "Сестра купила длинную юбку, которую будет носить в университет.",
+        "Opam universitetga kiyib yuradigan uzun yubka sotib oldi."
+      ],
+      "b2": [
+        "Юбки из плотной ткани, сшитые по старым выкройкам, снова вошли в моду.",
+        "Eski andozalar bo'yicha qalin matodan tikilgan yubkalar yana modaga kirdi."
+      ],
+      "c1": [
+        "Школьная форма, включающая для девочек юбку тёмного цвета и белую блузку, была введена по решению родительского комитета.",
+        "Qizlar uchun to'q rangli yubka va oq bluzkani o'z ichiga olgan maktab formasi ota-onalar qo'mitasi qarori bilan joriy etildi."
+      ],
+      "c2": [
+        "Длина юбки, за последнее столетие менявшаяся десятки раз, служит для историков моды своеобразным барометром общественных настроений и представлений о приличиях.",
+        "So'nggi yuz yil ichida o'nlab marta o'zgargan yubka uzunligi moda tarixchilari uchun ijtimoiy kayfiyat va odob haqidagi tasavvurlarning o'ziga xos barometri bo'lib xizmat qiladi."
       ]
     },
     {
@@ -581,6 +997,22 @@
       "a2": [
         "Бабушка связала мне тёплый свитер на день рождения.",
         "Buvim tug'ilgan kunimga issiq sviter to'qib berdi."
+      ],
+      "b1": [
+        "Этот свитер такой тёплый, что зимой я ношу его без куртки.",
+        "Bu sviter shunchalik issiqki, qishda uni kurtkasiz kiyaman."
+      ],
+      "b2": [
+        "Свитер, постиранный в горячей воде, сел на два размера, и его пришлось отдать младшему брату.",
+        "Issiq suvda yuvilgan sviter ikki o'lchamga kichrayib qoldi va uni ukamga berishga to'g'ri keldi."
+      ],
+      "c1": [
+        "Свитеры из верблюжьей шерсти, производимые небольшими мастерскими, ценятся за исключительную теплоту и долговечность.",
+        "Kichik ustaxonalarda ishlab chiqariladigan tuya junidan to'qilgan sviterlar o'ta issiqligi va chidamliligi uchun qadrlanadi."
+      ],
+      "c2": [
+        "Колючий свитер, связанный бабушкой из грубой овечьей шерсти, в детстве казался ему наказанием, но теперь, спустя годы, он отдал бы многое, чтобы снова его надеть.",
+        "Buvisi dag'al qo'y junidan to'qigan tikanakdek sanchiladigan sviter bolaligida unga jazodek tuyulardi, ammo endi, yillar o'tib, uni yana kiyish uchun ko'p narsasini bergan bo'lardi."
       ]
     },
     {
@@ -598,6 +1030,22 @@
       "a2": [
         "Мне нужно новое пальто, потому что старое уже порвалось.",
         "Menga yangi palto kerak, chunki eskisi yirtilib ketdi."
+      ],
+      "b1": [
+        "Я повесил пальто в шкаф, потому что на улице стало теплее.",
+        "Ko'chada iliqroq bo'lib qolgani uchun paltoni shkafga osib qo'ydim."
+      ],
+      "b2": [
+        "Классическое пальто хорошего качества, хотя и стоит недёшево, может прослужить больше десяти лет.",
+        "Yaxshi sifatli klassik palto arzon bo'lmasa-da, o'n yildan ortiq xizmat qilishi mumkin."
+      ],
+      "c1": [
+        "Пальто, сшитое из кашемира местной выделки, было представлено на выставке как пример успешного сочетания традиций и современного дизайна.",
+        "Mahalliy ishlov berilgan kashemirdan tikilgan palto ko'rgazmada an'analar va zamonaviy dizaynning muvaffaqiyatli uyg'unligi namunasi sifatida taqdim etildi."
+      ],
+      "c2": [
+        "В поношенном драповом пальто с поднятым воротником он стоял на перроне, похожий на героя старого фильма, и терпеливо ждал поезда, который, как он знал, опоздает.",
+        "Yoqasi ko'tarilgan eskirgan drap paltoda u eski film qahramoniga o'xshab perronda turar va kechikishini bilgan poyezdni sabr bilan kutardi."
       ]
     },
     {
@@ -615,6 +1063,22 @@
       "a2": [
         "Если ты не наденешь шапку, ты можешь простудиться.",
         "Agar shapka kiymasang, shamollab qolishing mumkin."
+      ],
+      "b1": [
+        "Мальчик потерял шапку, когда играл в снежки с друзьями.",
+        "Bola do'stlari bilan qorbo'ron o'ynayotganda shapkasini yo'qotib qo'ydi."
+      ],
+      "b2": [
+        "Шапка, связанная из мягкой шерсти, защищает голову от холода лучше, чем капюшон.",
+        "Yumshoq jundan to'qilgan shapka boshni kapyushondan yaxshiroq sovuqdan himoya qiladi."
+      ],
+      "c1": [
+        "Врачи напоминают, что в морозную погоду значительная часть тепла теряется через голову, поэтому шапку не стоит считать лишь модным аксессуаром.",
+        "Shifokorlar ayozli havoda issiqlikning katta qismi bosh orqali yo'qolishini eslatishadi, shuning uchun shapkani faqat moda aksessuari deb hisoblamaslik kerak."
+      ],
+      "c2": [
+        "Он вошёл в комнату, на ходу стряхивая снег с меховой шапки, и вместе с ним в дом ворвались морозная свежесть и весёлый шум улицы.",
+        "U mo'ynali shapkasidagi qorni qoqib, xonaga kirdi va u bilan birga uyga ayozli salqinlik hamda ko'chaning quvnoq shovqini yopirilib kirdi."
       ]
     },
     {
@@ -632,6 +1096,22 @@
       "a2": [
         "Мама подарила папе шерстяной шарф, который купила в Самарканде.",
         "Onam dadamga Samarqanddan olgan jun sharfni sovg'a qildi."
+      ],
+      "b1": [
+        "Нигора связала мужу длинный шарф, чтобы ему было тепло на работе.",
+        "Nigora eriga ishda issiq bo'lishi uchun uzun sharf to'qib berdi."
+      ],
+      "b2": [
+        "Шёлковые шарфы, расписанные вручную, стали популярным сувениром среди туристов.",
+        "Qo'lda bo'yalgan ipak sharflar sayyohlar orasida mashhur esdalik sovg'asiga aylandi."
+      ],
+      "c1": [
+        "Болельщики, размахивающие шарфами с цветами любимой команды, заполнили трибуны задолго до начала финального матча.",
+        "Sevimli jamoasi ranglaridagi sharflarni silkitayotgan muxlislar final o'yini boshlanishidan ancha oldin tribunalarni to'ldirishdi."
+      ],
+      "c2": [
+        "Небрежно наброшенный на плечи кашемировый шарф придавал её строгому облику ту лёгкость, которая отличает истинное чувство стиля от простого следования моде.",
+        "Yelkasiga beparvo tashlangan kashemir sharf uning jiddiy qiyofasiga chinakam did tuyg'usini modaga oddiy ergashishdan ajratib turadigan o'sha yengillikni bag'ishlardi."
       ]
     },
     {
@@ -649,6 +1129,22 @@
       "a2": [
         "Я потерял перчатки в метро, поэтому купил новые.",
         "Qo'lqoplarimni metroda yo'qotib qo'ydim, shuning uchun yangisini oldim."
+      ],
+      "b1": [
+        "Я надел перчатки, потому что руки замёрзли на ветру.",
+        "Shamolda qo'llarim muzlab qolgani uchun qo'lqop kiydim."
+      ],
+      "b2": [
+        "Резиновые перчатки, которые надевают при уборке, защищают кожу рук от химических средств.",
+        "Tozalashda kiyiladigan rezina qo'lqoplar qo'l terisini kimyoviy vositalardan himoya qiladi."
+      ],
+      "c1": [
+        "Хирург, сменив перчатки, приступил ко второй операции, хотя позади была уже двенадцатичасовая смена.",
+        "Qo'lqoplarini almashtirgan jarroh ortda o'n ikki soatlik smena qolgan bo'lsa ham, ikkinchi operatsiyaga kirishdi."
+      ],
+      "c2": [
+        "Привычка менять убеждения, как перчатки, сделала его удобным собеседником для всех, но настоящим другом — ни для кого.",
+        "E'tiqodlarini qo'lqopdek almashtirish odati uni hamma uchun qulay suhbatdoshga, lekin hech kim uchun haqiqiy do'stga aylantirmadi."
       ]
     },
     {
@@ -666,6 +1162,22 @@
       "a2": [
         "Возьми с собой больше носков, потому что в горах сыро.",
         "O'zing bilan ko'proq paypoq ol, chunki tog'larda nam bo'ladi."
+      ],
+      "b1": [
+        "Я не могу найти пару к этому носку, хотя искал везде.",
+        "Hamma joyni qidirgan bo'lsam ham, bu paypoqning juftini topa olmayapman."
+      ],
+      "b2": [
+        "Шерстяные носки, связанные вручную, бабушка каждую зиму дарит всем внукам.",
+        "Buvim har qishda barcha nevaralariga qo'lda to'qilgan jun paypoq sovg'a qiladi."
+      ],
+      "c1": [
+        "Компрессионные носки, рекомендуемые врачами при длительных перелётах, снижают риск образования тромбов.",
+        "Shifokorlar uzoq parvozlarda tavsiya qiladigan kompression paypoqlar tromb hosil bo'lish xavfini kamaytiradi."
+      ],
+      "c2": [
+        "Разноцветные носки, которые молодой профессор демонстративно надевал на официальные заседания, были его тихим, но настойчивым протестом против академической чопорности.",
+        "Yosh professor rasmiy majlislarga ataylab kiyib keladigan rang-barang paypoqlar uning akademik takallufga qarshi jimgina, ammo qat'iy noroziligi edi."
       ]
     },
     {
@@ -683,6 +1195,22 @@
       "a2": [
         "Зимой нужны тёплые ботинки, которые не промокают.",
         "Qishda suv o'tkazmaydigan issiq botinkalar kerak."
+      ],
+      "b1": [
+        "Мне нужно почистить ботинки, потому что завтра у меня важная встреча.",
+        "Botinkalarimni tozalashim kerak, chunki ertaga muhim uchrashuvim bor."
+      ],
+      "b2": [
+        "Ботинки, купленные на распродаже, натёрли мне ноги уже в первый день.",
+        "Chegirmali savdoda sotib olingan botinkalar birinchi kuniyoq oyog'imni ishqalab yubordi."
+      ],
+      "c1": [
+        "Рабочие ботинки с металлическим носком, обязательные на стройке, защищают ноги от травм при падении тяжёлых предметов.",
+        "Qurilishda majburiy bo'lgan temir tumshuqli ish botinkalari og'ir narsalar tushganda oyoqlarni jarohatdan himoya qiladi."
+      ],
+      "c2": [
+        "Стоптанные армейские ботинки, прошедшие с ним сотни километров горных троп, стояли в прихожей как немой упрёк каждому, кто жаловался на усталость.",
+        "U bilan yuzlab kilometr tog' so'qmoqlarini bosib o'tgan yeyilib ketgan armiya botinkalari dahlizda charchoqdan noligan har bir kishiga so'zsiz ta'na bo'lib turardi."
       ]
     },
     {
@@ -700,6 +1228,22 @@
       "a2": [
         "На свадьбу сестра надела новые туфли на высоком каблуке.",
         "To'yga opam baland poshnali yangi tuflisini kiydi."
+      ],
+      "b1": [
+        "Я надела новые туфли на выпускной, но к концу вечера ноги очень устали.",
+        "Bitiruv kechasiga yangi tufli kiydim, lekin kechaning oxiriga kelib oyoqlarim juda charchadi."
+      ],
+      "b2": [
+        "Туфли из натуральной кожи, если за ними правильно ухаживать, служат много лет.",
+        "Tabiiy charmdan tikilgan tuflilar, agar to'g'ri parvarish qilinsa, ko'p yillar xizmat qiladi."
+      ],
+      "c1": [
+        "Дизайнер, создающий туфли ручной работы, принимает заказы лишь по предварительной записи, так как изготовление одной пары занимает несколько недель.",
+        "Qo'lda tufli yaratadigan dizayner buyurtmalarni faqat oldindan yozilish orqali qabul qiladi, chunki bir juftini tayyorlash bir necha hafta vaqt oladi."
+      ],
+      "c2": [
+        "Её лакированные туфли звонко стучали по мраморному полу пустого вестибюля, и этот одинокий звук, казалось, подчёркивал торжественность и тревожность момента.",
+        "Uning lak tuflilari bo'm-bo'sh vestibyulning marmar polida jarangdor taqillar va bu yolg'iz tovush go'yo lahzaning tantanavorligi va xavotirini bo'rttirib ko'rsatardi."
       ]
     },
     {
@@ -717,6 +1261,22 @@
       "a2": [
         "Для бега лучше купить удобные кроссовки, а не кеды.",
         "Yugurish uchun kedlar emas, qulay krossovkalar sotib olgan ma'qul."
+      ],
+      "b1": [
+        "Я хочу купить кроссовки, в которых удобно бегать по утрам.",
+        "Ertalablari yugurish qulay bo'lgan krossovka sotib olmoqchiman."
+      ],
+      "b2": [
+        "Кроссовки известных брендов, выпущенные ограниченным тиражом, перепродаются коллекционерами в несколько раз дороже.",
+        "Cheklangan miqdorda chiqarilgan mashhur brendlarning krossovkalari kolleksionerlar tomonidan bir necha baravar qimmatroq qayta sotiladi."
+      ],
+      "c1": [
+        "Производители спортивной обуви тратят значительные средства на исследования, стремясь создать кроссовки, снижающие нагрузку на суставы.",
+        "Sport poyabzali ishlab chiqaruvchilar bo'g'imlarga tushadigan yuklamani kamaytiradigan krossovkalar yaratishga intilib, tadqiqotlarga katta mablag' sarflashadi."
+      ],
+      "c2": [
+        "Кроссовки, некогда предназначавшиеся исключительно для спорта, превратились в символ целой субкультуры и проникли даже в гардероб респектабельных бизнесменов.",
+        "Bir vaqtlar faqat sport uchun mo'ljallangan krossovkalar butun bir subkultura ramziga aylanib, hatto obro'li ishbilarmonlarning kiyim javoniga ham kirib bordi."
       ]
     },
     {
@@ -734,6 +1294,22 @@
       "a2": [
         "На свадьбу брата Алишер купил тёмный костюм.",
         "Alisher akasining to'yi uchun to'q rangli kostyum sotib oldi."
+      ],
+      "b1": [
+        "На выпускной вечер Фаррух взял костюм у старшего брата.",
+        "Bitiruv kechasiga Farrux kostyumni akasidan oldi."
+      ],
+      "b2": [
+        "Костюм, сшитый на заказ у опытного портного, сидит на фигуре идеально.",
+        "Tajribali tikuvchiga buyurtma qilib tiktirilgan kostyum qomatga juda yaxshi o'tiradi."
+      ],
+      "c1": [
+        "Сценические костюмы для спектакля, созданные по эскизам известного художника, были выполнены с поразительной исторической точностью.",
+        "Mashhur rassomning eskizlari asosida yaratilgan spektakl uchun sahna kostyumlari hayratlanarli tarixiy aniqlik bilan tayyorlangan edi."
+      ],
+      "c2": [
+        "Безупречно сидящий тёмный костюм был для него своего рода бронёй: облачившись в него, он чувствовал себя увереннее перед любыми переговорами, как бы трудны они ни были.",
+        "Benuqson o'tiradigan to'q rangli kostyum u uchun o'ziga xos zirh edi: uni kiyib olgach, u har qanday muzokaralar oldidan, ular qanchalik qiyin bo'lmasin, o'zini ishonchliroq his qilardi."
       ]
     },
     {
@@ -751,6 +1327,22 @@
       "a2": [
         "Я ношу джинсы каждый день, потому что они удобные.",
         "Men har kuni jinsi shim kiyaman, chunki u qulay."
+      ],
+      "b1": [
+        "Я порвал джинсы, когда упал с велосипеда.",
+        "Velosipeddan yiqilganimda jinsi shimimni yirtib oldim."
+      ],
+      "b2": [
+        "Джинсы, когда-то считавшиеся рабочей одеждой, сегодня носят люди всех возрастов.",
+        "Bir paytlar ish kiyimi hisoblangan jinsi shimni bugun barcha yoshdagi odamlar kiyishadi."
+      ],
+      "c1": [
+        "Производство джинсов требует огромного количества воды, поэтому экологи призывают покупателей носить их дольше и реже стирать.",
+        "Jinsi shim ishlab chiqarish juda ko'p suv talab qiladi, shuning uchun ekologlar xaridorlarni ularni uzoqroq kiyish va kamroq yuvishga chaqirishadi."
+      ],
+      "c2": [
+        "Появившись на заседании совета директоров в потёртых джинсах, основатель компании дал понять, что намерен ломать не только дресс-код, но и устоявшиеся правила игры.",
+        "Direktorlar kengashi majlisiga eskirgan jinsi shimda kelgan kompaniya asoschisi nafaqat kiyinish qoidasini, balki o'rnashib qolgan o'yin qoidalarini ham buzish niyatida ekanini anglatdi."
       ]
     },
     {
@@ -768,6 +1360,22 @@
       "a2": [
         "Летом в такую жару лучше носить лёгкую футболку.",
         "Yozda bunday issiqda yengil futbolka kiygan ma'qul."
+      ],
+      "b1": [
+        "Мне подарили футболку с логотипом любимой футбольной команды.",
+        "Menga sevimli futbol jamoasining logotipi tushirilgan futbolka sovg'a qilishdi."
+      ],
+      "b2": [
+        "Футболки из органического хлопка, хотя и стоят дороже, меньше вредят окружающей среде.",
+        "Organik paxtadan tikilgan futbolkalar qimmatroq tursa-da, atrof-muhitga kamroq zarar yetkazadi."
+      ],
+      "c1": [
+        "Участникам благотворительного забега выдали одинаковые футболки, средства от продажи которых были направлены на лечение детей.",
+        "Xayriya yugurishi ishtirokchilariga bir xil futbolkalar berildi, ularni sotishdan tushgan mablag' bolalarni davolashga yo'naltirildi."
+      ],
+      "c2": [
+        "Выцветшая футболка с названием давно распавшейся рок-группы была для него чем-то вроде паспорта, удостоверявшего принадлежность к поколению, которое когда-то верило, что музыка изменит мир.",
+        "Allaqachon tarqalib ketgan rok-guruh nomi yozilgan rangi o'chgan futbolka u uchun bir paytlar musiqa dunyoni o'zgartirishiga ishongan avlodga mansubligini tasdiqlovchi pasportga o'xshash narsa edi."
       ]
     },
     {
@@ -785,6 +1393,22 @@
       "a2": [
         "Дедушка не может читать газету, если не наденет очки.",
         "Bobom ko'zoynak taqmasa, gazeta o'qiy olmaydi."
+      ],
+      "b1": [
+        "Я не могу найти очки, хотя только что положил их на стол.",
+        "Hozirgina stolga qo'ygan bo'lsam ham, ko'zoynagimni topa olmayapman."
+      ],
+      "b2": [
+        "Солнцезащитные очки, купленные на рынке, могут не защищать глаза от ультрафиолета.",
+        "Bozordan sotib olingan quyoshdan himoyalovchi ko'zoynaklar ko'zni ultrabinafsha nurlardan himoya qilmasligi mumkin."
+      ],
+      "c1": [
+        "Офтальмологи отмечают, что из-за долгой работы за компьютером очки приходится носить всё большему числу молодых людей.",
+        "Oftalmologlar kompyuterda uzoq ishlash tufayli tobora ko'proq yoshlar ko'zoynak taqishga majbur bo'layotganini qayd etishadi."
+      ],
+      "c2": [
+        "Смотреть на мир сквозь розовые очки, по мнению её отца, было непозволительной роскошью, однако именно её неистребимый оптимизм не раз спасал семью в трудные годы.",
+        "Otasining fikricha, dunyoga pushti ko'zoynak orqali qarash yo'l qo'yib bo'lmas hashamat edi, biroq aynan uning so'nmas optimizmi oilani og'ir yillarda bir necha bor qutqargan edi."
       ]
     },
     {
@@ -802,6 +1426,22 @@
       "a2": [
         "Брюки мне большие, поэтому я ношу их с ремнём.",
         "Shim menga katta, shuning uchun uni kamar bilan kiyaman."
+      ],
+      "b1": [
+        "Я купил кожаный ремень, который подходит к моим новым туфлям.",
+        "Yangi tuflilarimga mos keladigan charm kamar sotib oldim."
+      ],
+      "b2": [
+        "Ремень, подаренный отцом на окончание школы, Алишер носит уже десять лет, и он почти не износился.",
+        "Alisher maktabni bitirganda otasi sovg'a qilgan kamarni o'n yildan beri taqib yuradi, u esa deyarli eskirmadi."
+      ],
+      "c1": [
+        "Кожаные ремни с серебряными пряжками, изготовленные местными ювелирами, традиционно входят в состав мужского свадебного наряда.",
+        "Mahalliy zargarlar tayyorlagan kumush to'qali charm kamarlar an'anaviy ravishda erkaklar to'y libosi tarkibiga kiradi."
+      ],
+      "c2": [
+        "После потери работы семье пришлось затянуть ремень потуже, но, как ни странно, именно в тот год они стали ближе друг к другу, чем когда-либо прежде.",
+        "Ishdan ayrilgandan keyin oila belni mahkamroq bog'lashga majbur bo'ldi, lekin g'alati tomoni shundaki, aynan o'sha yili ular bir-biriga har qachongidan ham yaqinroq bo'lishdi."
       ]
     },
     {
@@ -819,6 +1459,22 @@
       "a2": [
         "Папа долго выбирал галстук, который подходит к костюму.",
         "Dadam kostyumga mos keladigan galstukni uzoq tanladi."
+      ],
+      "b1": [
+        "Папа научил меня завязывать галстук перед моим первым собеседованием.",
+        "Dadam birinchi ish suhbatimdan oldin menga galstuk bog'lashni o'rgatdi."
+      ],
+      "b2": [
+        "Галстуки ярких цветов, ещё недавно считавшиеся неуместными в офисе, теперь носят многие менеджеры.",
+        "Yaqindagina ofisda o'rinsiz hisoblangan yorqin rangli galstuklarni endi ko'plab menejerlar taqishadi."
+      ],
+      "c1": [
+        "Отказ от обязательного галстука в летние месяцы, предложенный ради экономии на кондиционировании, был с энтузиазмом поддержан сотрудниками.",
+        "Konditsionerga sarflanadigan xarajatni tejash maqsadida taklif qilingan yoz oylarida galstuk taqish majburiyatidan voz kechish xodimlar tomonidan ishtiyoq bilan qo'llab-quvvatlandi."
+      ],
+      "c2": [
+        "Небрежно ослабленный галстук и расстёгнутый воротник выдавали в нём человека, который только что вышел из изнурительных переговоров и ещё не решил, считать ли их итог победой.",
+        "Beparvo bo'shatilgan galstuk va yechilgan yoqa unda hozirgina toliqtiruvchi muzokaralardan chiqqan va ularning natijasini g'alaba deb hisoblash yoki yo'qligini hali hal qilmagan odamni fosh qilardi."
       ]
     },
     {
@@ -836,6 +1492,22 @@
       "a2": [
         "Я всегда беру с собой пакет, когда иду на базар.",
         "Bozorga borganimda doim o'zim bilan paket olaman."
+      ],
+      "b1": [
+        "Продавец спросил, нужен ли мне пакет, и я сказал, что у меня есть сумка.",
+        "Sotuvchi menga paket kerakmi deb so'radi, men esa sumkam borligini aytdim."
+      ],
+      "b2": [
+        "Во многих странах пластиковые пакеты стали платными, чтобы уменьшить загрязнение природы.",
+        "Ko'plab mamlakatlarda tabiat ifloslanishini kamaytirish uchun plastik paketlar pulli qilindi."
+      ],
+      "c1": [
+        "Туроператор предложил пакет услуг, включающий перелёт, проживание и экскурсии, что оказалось значительно выгоднее, чем бронировать всё по отдельности.",
+        "Turoperator parvoz, yashash va ekskursiyalarni o'z ichiga olgan xizmatlar paketini taklif qildi, bu esa hammasini alohida bron qilishdan ancha foydaliroq bo'ldi."
+      ],
+      "c2": [
+        "Старушка бережно разглаживала каждый полиэтиленовый пакет и складывала его в ящик, следуя привычке, сохранившейся с тех времён, когда ничто в хозяйстве не выбрасывалось.",
+        "Kampir har bir polietilen paketni ehtiyotkorlik bilan tekislab, tortmaga taxlab qo'yardi, bu odat ro'zg'orda hech narsa tashlab yuborilmagan zamonlardan qolgan edi."
       ]
     },
     {
@@ -853,6 +1525,22 @@
       "a2": [
         "Продавец забыл дать мне сдачу, и я вернулся в магазин.",
         "Sotuvchi menga qaytim berishni unutdi va men do'konga qaytib bordim."
+      ],
+      "b1": [
+        "Я дал продавцу большую купюру, но у него не было сдачи.",
+        "Sotuvchiga katta pul berdim, lekin unda qaytim yo'q edi."
+      ],
+      "b2": [
+        "Пересчитав сдачу, я заметил, что кассир по ошибке дал мне лишние деньги.",
+        "Qaytimni sanab chiqib, kassir xato qilib menga ortiqcha pul berganini payqadim."
+      ],
+      "c1": [
+        "Таксист, отказавшийся брать чаевые, вернул всю сдачу до последнего сума, чем приятно удивил иностранных пассажиров.",
+        "Choychaqa olishdan bosh tortgan taksichi qaytimni oxirgi so'migacha qaytarib berib, chet ellik yo'lovchilarni yoqimli hayratga soldi."
+      ],
+      "c2": [
+        "Мальчишка, торговавший газетами на углу, отсчитывал сдачу с такой серьёзностью, словно вёл дела крупного банка, и прохожие невольно улыбались его деловитости.",
+        "Burchakda gazeta sotayotgan bola qaytimni go'yo yirik bankning ishlarini yuritayotgandek jiddiyat bilan sanab berar, o'tkinchilar esa uning ishbilarmonligiga beixtiyor jilmayishardi."
       ]
     },
     {
@@ -870,6 +1558,22 @@
       "a2": [
         "Перед праздником в магазинах всегда много покупателей.",
         "Bayram oldidan do'konlarda doim xaridorlar ko'p bo'ladi."
+      ],
+      "b1": [
+        "Продавщица улыбнулась покупателю и предложила ему чай.",
+        "Sotuvchi ayol xaridorga jilmayib, unga choy taklif qildi."
+      ],
+      "b2": [
+        "Покупатели, недовольные качеством товара, могут оставить жалобу на сайте магазина.",
+        "Tovar sifatidan norozi xaridorlar do'kon saytida shikoyat qoldirishlari mumkin."
+      ],
+      "c1": [
+        "Чтобы удержать постоянных покупателей, сеть супермаркетов внедрила программу лояльности с персональными предложениями.",
+        "Doimiy xaridorlarni ushlab qolish uchun supermarketlar tarmog'i shaxsiy takliflarga ega sodiqlik dasturini joriy qildi."
+      ],
+      "c2": [
+        "Опытный торговец с первого взгляда отличал праздного зеваку от настоящего покупателя и никогда не тратил красноречия понапрасну.",
+        "Tajribali savdogar bekorchi tomoshabinni haqiqiy xaridordan bir qarashdayoq ajratar va hech qachon notiqligini behuda sarflamasdi."
       ]
     },
     {
@@ -887,6 +1591,22 @@
       "a2": [
         "Мне нужны сапоги, которые подойдут для дождя и снега.",
         "Menga yomg'ir va qorga yaraydigan etik kerak."
+      ],
+      "b1": [
+        "Я купила сапоги, которые не промокают, потому что у нас часто идёт дождь.",
+        "Ho'l bo'lmaydigan etik sotib oldim, chunki bizda tez-tez yomg'ir yog'adi."
+      ],
+      "b2": [
+        "Резиновые сапоги, без которых не обойтись на огороде, дедушка всегда оставляет у двери.",
+        "Bobom tomorqada ularsiz ish bitmaydigan rezina etiklarni doim eshik oldida qoldiradi."
+      ],
+      "c1": [
+        "Мастер, изготавливающий традиционные кожаные сапоги-ичиги, остался едва ли не последним хранителем этого ремесла в городе.",
+        "An'anaviy charm mahsi tikadigan usta shaharda bu hunarning deyarli oxirgi vorisi bo'lib qoldi."
+      ],
+      "c2": [
+        "Сапоги, начищенные до зеркального блеска, и безупречная выправка выдавали в незнакомце бывшего военного, хотя сам он предпочитал о прошлом не распространяться.",
+        "Ko'zgudek yaltiratilgan etiklar va benuqson qaddi-qomat notanish odamda sobiq harbiyni fosh qilardi, garchi uning o'zi o'tmishi haqida gapirishni yoqtirmasa-da."
       ]
     },
     {
@@ -904,6 +1624,22 @@
       "a2": [
         "В офисе было жарко, и я снял пиджак.",
         "Ofisda issiq edi va men pidjakimni yechdim."
+      ],
+      "b1": [
+        "Я забыл пиджак в ресторане и вернулся за ним на следующий день.",
+        "Pidjagimni restoranda unutib qoldirdim va ertasi kuni uning uchun qaytib bordim."
+      ],
+      "b2": [
+        "Пиджак, накинутый поверх футболки, делает образ одновременно строгим и непринуждённым.",
+        "Futbolka ustidan yelkaga tashlangan pidjak qiyofani bir vaqtning o'zida jiddiy va erkin qiladi."
+      ],
+      "c1": [
+        "Учитывая неформальный характер мероприятия, организаторы попросили гостей прийти без пиджаков и галстуков.",
+        "Tadbirning norasmiy xususiyatini hisobga olib, tashkilotchilar mehmonlardan pidjak va galstuksiz kelishlarini so'rashdi."
+      ],
+      "c2": [
+        "Сняв пиджак и закатав рукава, директор сел за стол вместе с рабочими, и этот простой жест сделал для примирения больше, чем все предыдущие официальные заявления.",
+        "Pidjagini yechib, yenglarini shimarib olgan direktor ishchilar bilan birga stolga o'tirdi va bu oddiy ishora yarashuv uchun avvalgi barcha rasmiy bayonotlardan ko'ra ko'proq ish qildi."
       ]
     },
     {
@@ -939,6 +1675,22 @@
       "a2": [
         "В этом магазине можно менять товар в течение двух недель.",
         "Bu do'konda tovarni ikki hafta davomida almashtirish mumkin."
+      ],
+      "b1": [
+        "Если размер не подойдёт, магазин бесплатно меняет обувь в течение месяца.",
+        "Agar o'lcham to'g'ri kelmasa, do'kon bir oy davomida poyabzalni bepul almashtiradi."
+      ],
+      "b2": [
+        "Многие магазины соглашаются менять одежду, только если на ней сохранились ярлыки и упаковка не повреждена.",
+        "Ko'plab do'konlar kiyimni faqat uning yorliqlari saqlanib qolgan va qadog'i shikastlanmagan bo'lsagina almashtirishga rozi bo'ladi."
+      ],
+      "c1": [
+        "Магазин обязан менять товар ненадлежащего качества, даже если упаковка была вскрыта, что многие покупатели не знают.",
+        "Do'kon sifatsiz tovarni, hatto qadog'i ochilgan bo'lsa ham, almashtirishi shart, buni ko'plab xaridorlar bilishmaydi."
+      ],
+      "c2": [
+        "Мода меняет свои предпочтения так стремительно, что вещь, ещё вчера считавшаяся обязательной в гардеробе, сегодня вызывает лишь снисходительную улыбку.",
+        "Moda o'z afzalliklarini shunchalik tez almashtiradiki, kechagina kiyim javonida bo'lishi shart hisoblangan narsa bugun faqat kamsituvchi tabassum uyg'otadi."
       ]
     },
     {
@@ -955,6 +1707,22 @@
       "a2": [
         "Молодёжь в Ташкенте любит носить модную одежду.",
         "Toshkentdagi yoshlar urfdagi kiyim kiyishni yaxshi ko'radi."
+      ],
+      "b1": [
+        "Моя сестра всегда знает, какой цвет будет модным в этом сезоне.",
+        "Opam bu mavsumda qaysi rang urfda bo'lishini doim biladi."
+      ],
+      "b2": [
+        "Модные кафе, открывшиеся в старом квартале, привлекают молодёжь со всего города.",
+        "Eski mavzeda ochilgan zamonaviy kafelar butun shahardan yoshlarni jalb qilmoqda."
+      ],
+      "c1": [
+        "Модные тенденции, распространяющиеся через социальные сети, сменяются так быстро, что производители едва успевают на них реагировать.",
+        "Ijtimoiy tarmoqlar orqali tarqaladigan moda yo'nalishlari shunchalik tez almashadiki, ishlab chiqaruvchilar ularga zo'rg'a javob berishga ulgurishadi."
+      ],
+      "c2": [
+        "Он с иронией относился к модным теориям, которые каждые несколько лет объявлялись революционными, и предпочитал проверенные временем методы, за что прослыл консерватором.",
+        "U har bir necha yilda inqilobiy deb e'lon qilinadigan urfdagi nazariyalarga kinoya bilan qarar va vaqt sinovidan o'tgan usullarni afzal ko'rardi, shuning uchun konservator deb nom chiqardi."
       ]
     },
     {
@@ -973,6 +1741,22 @@
       "a2": [
         "В центре города всё дорого, поэтому мы ходим на рынок.",
         "Shahar markazida hamma narsa qimmat, shuning uchun biz bozorga boramiz."
+      ],
+      "b1": [
+        "Ремонт телефона стоил так дорого, что я решил купить новый.",
+        "Telefonni ta'mirlash shunchalik qimmat turdiki, yangisini sotib olishga qaror qildim."
+      ],
+      "b2": [
+        "Обедать каждый день в ресторане слишком дорого, поэтому многие сотрудники приносят еду из дома.",
+        "Har kuni restoranda tushlik qilish juda qimmat, shuning uchun ko'plab xodimlar uydan ovqat olib kelishadi."
+      ],
+      "c1": [
+        "Хотя экологически чистые продукты стоят дорого, растущий спрос на них свидетельствует о смене приоритетов у городских жителей.",
+        "Ekologik toza mahsulotlar qimmat tursa-da, ularga bo'lgan talabning o'sishi shaharliklarning ustuvorliklari o'zgarganidan dalolat beradi."
+      ],
+      "c2": [
+        "Ошибка, допущенная на раннем этапе проекта, обошлась компании очень дорого: исправлять её пришлось почти год, а репутация восстанавливалась ещё дольше.",
+        "Loyihaning dastlabki bosqichida yo'l qo'yilgan xato kompaniyaga juda qimmatga tushdi: uni tuzatishga deyarli bir yil kerak bo'ldi, obro' esa bundan ham uzoqroq tiklandi."
       ]
     },
     {
@@ -991,6 +1775,22 @@
       "a2": [
         "Осенью на базаре можно дёшево купить виноград и дыни.",
         "Kuzda bozorda uzum va qovunni arzonga sotib olish mumkin."
+      ],
+      "b1": [
+        "Я купил этот стол дёшево, потому что продавец переезжал в другой город.",
+        "Bu stolni arzonga sotib oldim, chunki sotuvchi boshqa shaharga ko'chayotgan edi."
+      ],
+      "b2": [
+        "В конце сезона одежду можно купить очень дёшево, так как магазины освобождают склады.",
+        "Mavsum oxirida kiyimni juda arzonga sotib olish mumkin, chunki do'konlar omborlarni bo'shatishadi."
+      ],
+      "c1": [
+        "Продавая продукцию слишком дёшево, небольшие производители рискуют не покрыть даже собственных расходов на сырьё и доставку.",
+        "Mahsulotni haddan tashqari arzon sotib, kichik ishlab chiqaruvchilar hatto xom ashyo va yetkazib berish xarajatlarini ham qoplay olmaslik xavfiga duch kelishadi."
+      ],
+      "c2": [
+        "Он отделался дёшево, ведь за такую дерзость в прежние времена его бы попросту уволили, а теперь дело ограничилось строгим выговором и неловким разговором.",
+        "U arzon qutuldi, chunki ilgarigi zamonlarda bunday surbetlik uchun uni shunchaki ishdan bo'shatishardi, endi esa ish qattiq hayfsan va noqulay suhbat bilan cheklandi."
       ]
     },
     {
@@ -1028,6 +1828,22 @@
       "a2": [
         "Завтра я куплю маме подарок на день рождения.",
         "Ertaga onamga tug'ilgan kuniga sovg'a sotib olaman."
+      ],
+      "b1": [
+        "Если я сдам все экзамены, родители обещали купить мне ноутбук.",
+        "Agar barcha imtihonlarni topshirsam, ota-onam menga noutbuk sotib olib berishni va'da qilishdi."
+      ],
+      "b2": [
+        "Купив квартиру в ипотеку, молодая семья была вынуждена отказаться от многих привычных расходов.",
+        "Ipotekaga kvartira sotib olgan yosh oila ko'plab odatiy xarajatlardan voz kechishga majbur bo'ldi."
+      ],
+      "c1": [
+        "Музей сумел купить на аукционе редкую рукопись благодаря пожертвованиям, собранным меценатами и простыми гражданами.",
+        "Muzey homiylar va oddiy fuqarolar to'plagan xayriya mablag'lari tufayli kim oshdi savdosida noyob qo'lyozmani sotib olishga muvaffaq bo'ldi."
+      ],
+      "c2": [
+        "Его искренность невозможно было купить ни за какие деньги, и именно поэтому к его мнению прислушивались даже те, кто с ним категорически не соглашался.",
+        "Uning samimiyligini hech qanday pulga sotib olib bo'lmasdi, aynan shuning uchun uning fikriga hatto u bilan mutlaqo kelishmaydiganlar ham quloq solishardi."
       ]
     },
     {
@@ -1065,6 +1881,22 @@
       "a2": [
         "Сосед хочет продать машину, потому что купил новую.",
         "Qo'shnimiz mashinasini sotmoqchi, chunki yangisini sotib oldi."
+      ],
+      "b1": [
+        "Мы решили продать старый диван, потому что купили новый.",
+        "Yangisini sotib olganimiz uchun eski divanni sotishga qaror qildik."
+      ],
+      "b2": [
+        "Продав урожай дынь на рынке, фермер смог заплатить за новый трактор.",
+        "Qovun hosilini bozorda sotib, fermer yangi traktor uchun pul to'lay oldi."
+      ],
+      "c1": [
+        "Художнику удалось продать всю коллекцию в первый же день выставки, что свидетельствует о растущем интересе к современному искусству.",
+        "Rassom ko'rgazmaning birinchi kuniyoq butun kolleksiyasini sotishga muvaffaq bo'ldi, bu zamonaviy san'atga qiziqish ortib borayotganidan dalolat beradi."
+      ],
+      "c2": [
+        "Умение красиво продать идею, по словам опытного предпринимателя, ценится инвесторами порой выше, чем сама идея, и молодым стартаперам стоит учиться этому с первых шагов.",
+        "Tajribali tadbirkorning so'zlariga ko'ra, g'oyani chiroyli sota olish investorlar tomonidan ba'zan g'oyaning o'zidan ham yuqoriroq baholanadi, yosh startapchilar buni ilk qadamlardanoq o'rganishlari kerak."
       ]
     },
     {
@@ -1102,6 +1934,22 @@
       "a2": [
         "Я забыл кошелёк дома, и за обед заплатил мой друг.",
         "Hamyonimni uyda unutib qoldirdim va tushlik uchun do'stim to'ladi."
+      ],
+      "b1": [
+        "Я заплатил за курсы английского языка сразу за три месяца.",
+        "Ingliz tili kurslari uchun birdaniga uch oyga to'ladim."
+      ],
+      "b2": [
+        "Заплатив штраф за неправильную парковку, водитель пообещал себе быть внимательнее.",
+        "Noto'g'ri to'xtash uchun jarima to'lagan haydovchi o'ziga ehtiyotkorroq bo'lishga va'da berdi."
+      ],
+      "c1": [
+        "Компании пришлось заплатить крупную компенсацию клиентам, пострадавшим от утечки персональных данных.",
+        "Kompaniya shaxsiy ma'lumotlar sizib chiqishidan zarar ko'rgan mijozlarga katta kompensatsiya to'lashga majbur bo'ldi."
+      ],
+      "c2": [
+        "За минуту славы на телевидении ему пришлось заплатить годами насмешек, и он не раз признавался, что охотно вернул бы всё назад.",
+        "Televideniyedagi bir daqiqalik shuhrat uchun u yillab masxara bilan to'lashga majbur bo'ldi va hammasini ortga qaytarishga rozi bo'lishini bir necha bor tan oldi."
       ]
     },
     {
@@ -1137,6 +1985,22 @@
       "a2": [
         "На праздник мальчик надел национальный костюм и тюбетейку.",
         "Bayramga bola milliy kostyum va do'ppi kiydi."
+      ],
+      "b1": [
+        "Я не знаю, что надеть на свадьбу друга, которая будет в субботу.",
+        "Shanba kuni bo'ladigan do'stimning to'yiga nima kiyishni bilmayman."
+      ],
+      "b2": [
+        "Надев национальный костюм, артисты ансамбля вышли на сцену под бурные аплодисменты.",
+        "Milliy liboslarni kiyib, ansambl artistlari qizg'in olqishlar ostida sahnaga chiqishdi."
+      ],
+      "c1": [
+        "Перед посещением мечети туристов просят надеть одежду, закрывающую плечи и колени, а женщинам — покрыть голову платком.",
+        "Masjidga kirishdan oldin sayyohlardan yelka va tizzalarni yopadigan kiyim kiyishlari, ayollardan esa boshlarini ro'mol bilan o'rashlari so'raladi."
+      ],
+      "c2": [
+        "Надеть маску невозмутимости ему удалось лишь ценой огромного усилия, ведь новость, которую он только что услышал, перевернула все его планы.",
+        "U hozirgina eshitgan xabar barcha rejalarini ostin-ustun qilgani uchun xotirjamlik niqobini kiyib olishga faqat ulkan kuch sarflab erisha oldi."
       ]
     },
     {
@@ -1172,6 +2036,22 @@
       "a2": [
         "Можно примерить эту куртку на размер больше?",
         "Bu kurtkaning bir o'lcham kattasini kiyib ko'rsam bo'ladimi?"
+      ],
+      "b1": [
+        "Продавщица предложила мне примерить платье на размер меньше.",
+        "Sotuvchi ayol menga bir o'lcham kichikroq ko'ylakni kiyib ko'rishni taklif qildi."
+      ],
+      "b2": [
+        "Примерив несколько пар обуви, Фаррух выбрал самые простые, но удобные ботинки.",
+        "Bir necha juft poyabzalni kiyib ko'rib, Farrux eng oddiy, lekin qulay botinkani tanladi."
+      ],
+      "c1": [
+        "Невеста приехала в ателье, чтобы примерить свадебное платье, над которым портниха работала почти два месяца.",
+        "Kelin tikuvchi ayol deyarli ikki oy ustida ishlagan to'y ko'ylagini kiyib ko'rish uchun atelyega keldi."
+      ],
+      "c2": [
+        "Прежде чем дать согласие, она попыталась мысленно примерить на себя жизнь в чужой стране, вдали от родных, и поняла, что не готова к такой цене.",
+        "Rozilik berishdan oldin u begona yurtda, yaqinlaridan uzoqda yashashni xayolan o'ziga kiyib ko'rishga urindi va bunday narxga tayyor emasligini tushundi."
       ]
     },
     {
@@ -1207,6 +2087,22 @@
       "a2": [
         "Раньше я носил очки, а теперь ношу линзы.",
         "Ilgari ko'zoynak taqib yurardim, endi esa linza taqaman."
+      ],
+      "b1": [
+        "В нашей школе ученики должны носить форму каждый день.",
+        "Maktabimizda o'quvchilar har kuni forma kiyib yurishlari kerak."
+      ],
+      "b2": [
+        "Носимые устройства, такие как умные часы, помогают людям следить за своим здоровьем.",
+        "Aqlli soat kabi taqib yuriladigan qurilmalar odamlarga o'z sog'lig'ini kuzatib borishga yordam beradi."
+      ],
+      "c1": [
+        "Пожилые жители кишлака до сих пор носят традиционные халаты и тюбетейки, сохраняя обычаи, унаследованные от предков.",
+        "Qishloqning keksa aholisi ajdodlaridan meros qolgan urf-odatlarni saqlab, hanuzgacha an'anaviy to'n va do'ppi kiyib yurishadi."
+      ],
+      "c2": [
+        "Он носил свою седину с достоинством человека, которому нечего скрывать, и даже не помышлял о том, чтобы молодиться в угоду чужим ожиданиям.",
+        "U oqargan sochlarini yashiradigan hech narsasi yo'q odamning qadr-qimmati bilan ko'tarib yurar va boshqalarning kutishlariga moslashib, o'zini yosh ko'rsatishni xayoliga ham keltirmasdi."
       ]
     },
     {
@@ -1242,6 +2138,22 @@
       "a2": [
         "Я пришёл с работы, переоделся и пошёл в спортзал.",
         "Ishdan keldim, kiyimimni almashtirdim va sport zaliga bordim."
+      ],
+      "b1": [
+        "Мне нужно переодеться, потому что я весь мокрый после дождя.",
+        "Kiyimimni almashtirishim kerak, chunki yomg'irdan keyin butunlay ho'lman."
+      ],
+      "b2": [
+        "Переодевшись в спортивную форму, ученики вышли на стадион для урока физкультуры.",
+        "Sport formasini kiyib olgan o'quvchilar jismoniy tarbiya darsi uchun stadionga chiqishdi."
+      ],
+      "c1": [
+        "Сотрудники пищевого производства обязаны переодеться в специальную одежду, прежде чем войти в цех.",
+        "Oziq-ovqat ishlab chiqarish xodimlari sexga kirishdan oldin maxsus kiyimga kiyinib olishlari shart."
+      ],
+      "c2": [
+        "Едва успев переодеться после долгого перелёта, он уже сидел на совещании, и лишь покрасневшие глаза выдавали, что за последние сутки ему не удалось сомкнуть их ни на минуту.",
+        "Uzoq parvozdan keyin kiyimini almashtirishga zo'rg'a ulgurib, u allaqachon majlisda o'tirardi va faqat qizargan ko'zlari so'nggi sutkada bir daqiqa ham mijja qoqmaganini fosh qilardi."
       ]
     },
     {
@@ -1277,6 +2189,22 @@
       "a2": [
         "Сын обувается очень медленно, поэтому мы часто опаздываем.",
         "O'g'lim poyabzalini juda sekin kiyadi, shuning uchun tez-tez kechikamiz."
+      ],
+      "b1": [
+        "Пока я обуваюсь, вызови, пожалуйста, такси.",
+        "Men poyabzal kiyayotganimda, iltimos, taksi chaqir."
+      ],
+      "b2": [
+        "Обуваясь в прихожей, дедушка всегда пользуется длинной ложкой для обуви.",
+        "Dahlizda poyabzal kiyayotganda bobom doim uzun poyabzal qoshig'idan foydalanadi."
+      ],
+      "c1": [
+        "Детей в детском саду учат самостоятельно обуваться и завязывать шнурки, что развивает мелкую моторику и уверенность в себе.",
+        "Bog'chada bolalarni mustaqil poyabzal kiyish va bog'ichlarni bog'lashga o'rgatishadi, bu esa mayda motorika va o'ziga ishonchni rivojlantiradi."
+      ],
+      "c2": [
+        "Он обувался нарочито медленно, словно давая хозяевам последнюю возможность удержать его, но в доме царило молчание, и ему ничего не оставалось, как уйти.",
+        "U go'yo mezbonlarga uni ushlab qolish uchun so'nggi imkoniyat bergandek ataylab sekin poyabzal kiyardi, lekin uyda sukunat hukm surar va unga ketishdan boshqa chora qolmadi."
       ]
     },
     {
@@ -1312,6 +2240,22 @@
       "a2": [
         "Мне нужно было быстро обуться, потому что такси уже ждало.",
         "Tezda poyabzal kiyishim kerak edi, chunki taksi allaqachon kutib turardi."
+      ],
+      "b1": [
+        "Прежде чем выйти в сад, обуйся, потому что там много колючек.",
+        "Bog'ga chiqishdan oldin poyabzal kiy, chunki u yerda tikan ko'p."
+      ],
+      "b2": [
+        "Обувшись в тяжёлые горные ботинки, туристы начали подъём к перевалу.",
+        "Og'ir tog' botinkalarini kiyib olgan sayyohlar dovonga ko'tarilishni boshlashdi."
+      ],
+      "c1": [
+        "Услышав сигнал пожарной тревоги, жильцы выбегали из подъезда, не успев даже обуться, однако, к счастью, тревога оказалась учебной.",
+        "Yong'in signalini eshitib, aholi hatto poyabzal kiyishga ham ulgurmay podyezddan yugurib chiqishdi, biroq baxtga yarasha, xavf o'quv mashg'uloti bo'lib chiqdi."
+      ],
+      "c2": [
+        "Не дав себе труда обуться как следует, он сунул ноги в стоптанные калоши и выбежал во двор, где, судя по крикам, происходило нечто из ряда вон выходящее.",
+        "Yaxshilab poyabzal kiyishga ham urinmay, u oyoqlarini yeyilgan kalishlarga suqdi-da, qichqiriqlardan kelib chiqib, nimadir favqulodda voqea yuz berayotgan hovliga yugurib chiqdi."
       ]
     },
     {
@@ -1329,6 +2273,22 @@
       "a2": [
         "В примерочную была очередь, поэтому я купил брюки без примерки.",
         "Kiyib ko'rish xonasiga navbat bor edi, shuning uchun shimni kiyib ko'rmay sotib oldim."
+      ],
+      "b1": [
+        "Девушка зашла в примерочную с тремя платьями и вышла с одним.",
+        "Qiz kiyib ko'rish xonasiga uchta ko'ylak bilan kirib, bittasi bilan chiqdi."
+      ],
+      "b2": [
+        "Примерочные в этом магазине такие тесные, что в них трудно повернуться.",
+        "Bu do'kondagi kiyib ko'rish xonalari shunchalik torki, ularda burilish qiyin."
+      ],
+      "c1": [
+        "Чтобы сократить очереди, магазин оборудовал дополнительные примерочные и установил в них зеркала с подсветкой.",
+        "Navbatlarni qisqartirish uchun do'kon qo'shimcha kiyib ko'rish xonalarini jihozladi va ularga yoritgichli ko'zgular o'rnatdi."
+      ],
+      "c2": [
+        "Стоя перед зеркалом примерочной в очередном платье, она вдруг поймала себя на мысли, что ищет не наряд, а другую себя, — и от этого открытия ей стало одновременно смешно и грустно.",
+        "Kiyib ko'rish xonasining ko'zgusi oldida navbatdagi ko'ylakda turib, u birdan libos emas, boshqa o'zini qidirayotgani haqidagi fikrga keldi — va bu kashfiyotdan unga bir vaqtning o'zida ham kulgili, ham g'amgin bo'ldi."
       ]
     },
     {
@@ -1346,6 +2306,22 @@
       "a2": [
         "Продавщица помогла мне выбрать подарок для жены.",
         "Sotuvchi ayol menga xotinim uchun sovg'a tanlashga yordam berdi."
+      ],
+      "b1": [
+        "Продавщица сказала, что эти туфли привезут только в следующую среду.",
+        "Sotuvchi ayol bu tuflilarni faqat keyingi chorshanba olib kelishlarini aytdi."
+      ],
+      "b2": [
+        "Продавщица, работающая в этом магазине уже двадцать лет, знает почти всех покупателей по имени.",
+        "Bu do'konda yigirma yildan beri ishlayotgan sotuvchi ayol deyarli barcha xaridorlarni ismidan biladi."
+      ],
+      "c1": [
+        "Вежливая продавщица, терпеливо отвечавшая на все вопросы, в итоге убедила нас купить более дорогую, но качественную модель.",
+        "Barcha savollarga sabr bilan javob bergan xushmuomala sotuvchi ayol oxir-oqibat bizni qimmatroq, lekin sifatli modelni sotib olishga ko'ndirdi."
+      ],
+      "c2": [
+        "Пожилая продавщица из хлебного ларька, знавшая наперечёт всех обитателей квартала, была неиссякаемым источником новостей, которые по скорости распространения не уступали любому телеграм-каналу.",
+        "Mavzening barcha aholisini birma-bir biladigan non rastasidagi keksa sotuvchi ayol tarqalish tezligi bo'yicha har qanday telegram-kanaldan qolishmaydigan yangiliklarning bitmas-tuganmas manbai edi."
       ]
     },
     {
@@ -1363,6 +2339,22 @@
       "a2": [
         "Мы долго стояли у витрины и смотрели на новые телефоны.",
         "Biz vitrina oldida uzoq turib, yangi telefonlarni tomosha qildik."
+      ],
+      "b1": [
+        "В витрине кондитерской стояли торты, которые выглядели очень вкусно.",
+        "Qandolatxona vitrinasida juda mazali ko'rinadigan tortlar turardi."
+      ],
+      "b2": [
+        "Перед праздником витрины магазинов украшают гирляндами и яркими огнями.",
+        "Bayram oldidan do'kon vitrinalari gulchambarlar va yorqin chiroqlar bilan bezatiladi."
+      ],
+      "c1": [
+        "Оформление витрин, превратившееся в самостоятельное искусство, нередко определяет, зайдёт ли прохожий в магазин или пройдёт мимо.",
+        "Mustaqil san'atga aylangan vitrinalarni bezash ko'pincha o'tkinchi do'konga kiradimi yoki yonidan o'tib ketadimi, shuni belgilaydi."
+      ],
+      "c2": [
+        "Новый торговый квартал задумывался как витрина современного города, однако за его блестящими фасадами горожане так и не нашли той живой атмосферы, которой славился старый базар.",
+        "Yangi savdo mavzesi zamonaviy shaharning vitrinasi sifatida o'ylab topilgan edi, biroq shaharliklar uning yaltiroq peshtoqlari ortida eski bozor mashhur bo'lgan o'sha jonli muhitni topa olmadilar."
       ]
     },
     {
@@ -1380,6 +2372,22 @@
       "a2": [
         "В прихожей не было вешалки, и я положил пальто на стул.",
         "Dahlizda ilgich yo'q edi va men paltoni stulga qo'ydim."
+      ],
+      "b1": [
+        "Повесь, пожалуйста, рубашку на вешалку, чтобы она не помялась.",
+        "Iltimos, ko'ylakni g'ijimlanmasligi uchun ilgichga ilib qo'y."
+      ],
+      "b2": [
+        "Деревянные вешалки, хотя и занимают больше места, лучше сохраняют форму пиджаков.",
+        "Yog'och ilgichlar ko'proq joy egallasa-da, pidjaklar shaklini yaxshiroq saqlaydi."
+      ],
+      "c1": [
+        "В гардеробе театра не хватило вешалок для всех зрителей, и часть верхней одежды пришлось складывать на стулья.",
+        "Teatr kiyim javonida barcha tomoshabinlar uchun ilgichlar yetmadi va ustki kiyimlarning bir qismini stullarga taxlashga to'g'ri keldi."
+      ],
+      "c2": [
+        "Говорят, что театр начинается с вешалки, и новый директор, видимо, воспринял эту фразу буквально, начав реформы с капитального ремонта гардероба и фойе.",
+        "Teatr kiyim ilgichidan boshlanadi, deyishadi, yangi direktor esa bu iborani so'zma-so'z qabul qilgan ko'rinadi, chunki islohotlarni kiyim javoni va foyeni kapital ta'mirlashdan boshladi."
       ]
     },
     {
@@ -1397,6 +2405,22 @@
       "a2": [
         "На работу Нигора надела белую блузку и чёрную юбку.",
         "Nigora ishga oq bluzka va qora yubka kiydi."
+      ],
+      "b1": [
+        "Я купила блузку, которая хорошо подходит к моей синей юбке.",
+        "Ko'k yubkamga yaxshi mos keladigan bluzka sotib oldim."
+      ],
+      "b2": [
+        "Шёлковые блузки, расшитые вручную, продаются на ярмарке народных промыслов.",
+        "Qo'lda kashta tikilgan ipak bluzkalar xalq hunarmandchiligi yarmarkasida sotiladi."
+      ],
+      "c1": [
+        "Белая блузка, давно ставшая классикой делового гардероба, сочетается практически с любыми брюками и юбками.",
+        "Allaqachon ishbilarmon kiyim javonining klassikasiga aylangan oq bluzka deyarli har qanday shim va yubkalar bilan uyg'unlashadi."
+      ],
+      "c2": [
+        "Строгая белая блузка с высоким воротником, в которой учительница приходила на каждый урок, запомнилась ученикам не меньше, чем её безупречное знание литературы.",
+        "O'qituvchi har bir darsga kiyib keladigan baland yoqali jiddiy oq bluzka o'quvchilar xotirasida uning adabiyotni benuqson bilishidan kam qolmadi."
       ]
     },
     {
@@ -1414,6 +2438,22 @@
       "a2": [
         "В спортзале он занимается в майке и шортах.",
         "U sport zalida mayka va shortikda shug'ullanadi."
+      ],
+      "b1": [
+        "Летом дома я хожу в майке и шортах, потому что очень жарко.",
+        "Yozda uyda mayka va shortikda yuraman, chunki juda issiq."
+      ],
+      "b2": [
+        "Майки из дышащей ткани, которые носят спортсмены, быстро сохнут и не натирают кожу.",
+        "Sportchilar kiyadigan havo o'tkazuvchi matodan tikilgan maykalar tez quriydi va terini ishqalamaydi."
+      ],
+      "c1": [
+        "Майка лидера, вручаемая велогонщику, лидирующему в общем зачёте, традиционно отличается ярким цветом.",
+        "Umumiy hisobda peshqadam bo'lgan velopoygachiga topshiriladigan yetakchi maykasi an'anaviy ravishda yorqin rangi bilan ajralib turadi."
+      ],
+      "c2": [
+        "В выцветшей майке и с полотенцем на плече старик невозмутимо поливал огород, нисколько не смущаясь любопытных взглядов туристов, фотографировавших его через забор.",
+        "Rangi o'chgan mayka kiyib, yelkasiga sochiq tashlagan chol devor osha uni suratga olayotgan sayyohlarning qiziquvchan nigohlaridan sira tortinmay, xotirjam tomorqasini sug'orardi."
       ]
     },
     {
@@ -1431,6 +2471,22 @@
       "a2": [
         "Летом мальчики бегают во дворе в шортах и футболках.",
         "Yozda bolalar hovlida shortik va futbolkada yugurib yurishadi."
+      ],
+      "b1": [
+        "Если завтра будет жарко, я надену шорты и кепку.",
+        "Agar ertaga issiq bo'lsa, shortik va kepka kiyaman."
+      ],
+      "b2": [
+        "В некоторых музеях посетителей в шортах не пускают внутрь, поэтому лучше заранее узнать правила.",
+        "Ba'zi muzeylarga shortikdagi tashrif buyuruvchilarni ichkariga kiritishmaydi, shuning uchun qoidalarni oldindan bilib olgan ma'qul."
+      ],
+      "c1": [
+        "Несмотря на сорокаградусную жару, мужчины в старых кварталах редко появляются на улице в шортах, следуя сложившимся представлениям о приличиях.",
+        "Qirq darajalik jaziramaga qaramay, eski mavzelardagi erkaklar shakllangan odob tushunchalariga amal qilib, ko'chaga kamdan-kam shortikda chiqishadi."
+      ],
+      "c2": [
+        "Профессор, явившийся на летнюю школу в шортах и сандалиях, поначалу озадачил студентов, но уже после первой лекции никто не сомневался в масштабе его эрудиции.",
+        "Yozgi maktabga shortik va sandalda kelgan professor dastlab talabalarni hayron qoldirdi, lekin birinchi ma'ruzadan keyinoq hech kim uning bilimdonligi ko'lamiga shubha qilmadi."
       ]
     },
     {
@@ -1448,6 +2504,22 @@
       "a2": [
         "Вечером стало прохладно, и мама дала мне свою кофту.",
         "Kechqurun salqin bo'ldi va onam menga o'z koftasini berdi."
+      ],
+      "b1": [
+        "Возьми кофту, потому что в кинотеатре всегда холодно.",
+        "Kofta ol, chunki kinoteatrda doim sovuq bo'ladi."
+      ],
+      "b2": [
+        "Вязаная кофта, которую мама носит уже много лет, до сих пор выглядит как новая.",
+        "Onam ko'p yillardan beri kiyib yurgan to'qilgan kofta hanuzgacha yangidek ko'rinadi."
+      ],
+      "c1": [
+        "Лёгкая кофта на пуговицах незаменима в межсезонье, когда утром прохладно, а днём уже по-летнему тепло.",
+        "Tugmali yengil kofta mavsumlar oralig'ida, ertalab salqin, kunduzi esa yozdagidek iliq bo'lgan paytda ajralmas kiyimdir."
+      ],
+      "c2": [
+        "Накинув на плечи старую бабушкину кофту, пахнущую нафталином и сушёной мятой, она вдруг ощутила себя маленькой девочкой, которую никто и никогда не даст в обиду.",
+        "Naftalin va quritilgan yalpiz hidi anqib turgan buvisining eski koftasini yelkasiga tashlab, u birdan o'zini hech kim va hech qachon xafa qildirmaydigan kichkina qizaloqdek his qildi."
       ]
     },
     {
@@ -1465,6 +2537,22 @@
       "a2": [
         "Под пиджак папа надел тёплый жилет, потому что было холодно.",
         "Sovuq bo'lgani uchun dadam pidjak tagidan issiq jilet kiydi."
+      ],
+      "b1": [
+        "Под пиджак я надел жилет, потому что в зале было прохладно.",
+        "Zalda salqin bo'lgani uchun pidjak tagidan jilet kiydim."
+      ],
+      "b2": [
+        "Спасательные жилеты, выданные всем пассажирам лодки, оказались совсем не лишними.",
+        "Qayiqning barcha yo'lovchilariga berilgan qutqaruv jiletlari aslo ortiqcha bo'lmadi."
+      ],
+      "c1": [
+        "Светоотражающий жилет, обязательный для дорожных рабочих, делает их заметными для водителей даже в тёмное время суток.",
+        "Yo'l ishchilari uchun majburiy bo'lgan nur qaytaruvchi jilet ularni hatto sutkaning qorong'i vaqtida ham haydovchilarga ko'rinadigan qiladi."
+      ],
+      "c2": [
+        "Бархатный жилет, расшитый золотой нитью, дополнял праздничный наряд жениха, и старшие гости одобрительно кивали, узнавая в нём работу известной в округе мастерицы.",
+        "Tilla ip bilan kashta tikilgan baxmal nimcha kuyovning bayram libosini to'ldirar, keksa mehmonlar unda atrofda mashhur hunarmand ayolning ishini tanib, ma'qullab bosh irg'ashardi."
       ]
     },
     {
@@ -1482,6 +2570,22 @@
       "a2": [
         "Осенью, когда часто идёт дождь, я ношу плащ.",
         "Kuzda tez-tez yomg'ir yog'ganda men plash kiyaman."
+      ],
+      "b1": [
+        "Я купил лёгкий плащ, который можно носить весной и осенью.",
+        "Bahor va kuzda kiyish mumkin bo'lgan yengil plash sotib oldim."
+      ],
+      "b2": [
+        "Плащ, забытый кем-то в автобусе, водитель отнёс в бюро находок.",
+        "Kimdir avtobusda unutib qoldirgan plashni haydovchi topilmalar byurosiga olib bordi."
+      ],
+      "c1": [
+        "Классический бежевый плащ, впервые созданный для военных, со временем стал неотъемлемой частью гардероба горожан во многих странах.",
+        "Dastlab harbiylar uchun yaratilgan klassik och jigarrang plash vaqt o'tishi bilan ko'plab mamlakatlarda shaharliklar kiyim javonining ajralmas qismiga aylandi."
+      ],
+      "c2": [
+        "Фигура в длинном тёмном плаще, мелькнувшая в конце переулка, заставила героя романа ускорить шаг, хотя он и сам не смог бы объяснить, что именно его встревожило.",
+        "Tor ko'cha oxirida lip etib ko'ringan uzun qora plashdagi qiyofa roman qahramonini qadamini tezlatishga majbur qildi, garchi uni aynan nima xavotirga solganini o'zi ham tushuntirib bera olmasa-da."
       ]
     },
     {
@@ -1499,6 +2603,22 @@
       "a2": [
         "В Москве зимой многие женщины ходят в шубах.",
         "Moskvada qishda ko'p ayollar po'stin kiyib yurishadi."
+      ],
+      "b1": [
+        "Бабушка носит шубу, которую ей подарил дедушка много лет назад.",
+        "Buvim ko'p yillar oldin bobom sovg'a qilgan po'stinni kiyib yuradi."
+      ],
+      "b2": [
+        "Шубы из искусственного меха, которые выглядят почти как натуральные, становятся всё популярнее.",
+        "Deyarli tabiiysiga o'xshaydigan sun'iy mo'ynali po'stinlar tobora ommalashib bormoqda."
+      ],
+      "c1": [
+        "Отказ ряда известных модных домов от натурального меха заметно изменил отношение покупателей к шубам как к символу престижа.",
+        "Bir qator mashhur moda uylarining tabiiy mo'ynadan voz kechishi xaridorlarning po'stinga obro' ramzi sifatidagi munosabatini sezilarli o'zgartirdi."
+      ],
+      "c2": [
+        "Закутавшись в старую шубу, доставшуюся ей ещё от матери, она сидела у окна и смотрела, как метель заметает следы саней, увозивших гостей в ночь.",
+        "Onasidan qolgan eski po'stinga o'ranib olib, u deraza yonida o'tirar va qor bo'roni mehmonlarni tunga olib ketayotgan chanalar izlarini qanday ko'mib tashlayotganini kuzatardi."
       ]
     },
     {
@@ -1516,6 +2636,22 @@
       "a2": [
         "Для поездки на море я положил в сумку трусы и футболки.",
         "Dengizga sayohat uchun sumkaga trusi va futbolkalar soldim."
+      ],
+      "b1": [
+        "Мама купила сыну несколько пар трусов и носков перед летним лагерем.",
+        "Onam yozgi oromgoh oldidan o'g'liga bir necha juft trusi va paypoq sotib oldi."
+      ],
+      "b2": [
+        "Плавательные трусы, купленные специально для бассейна, быстро сохнут после тренировки.",
+        "Maxsus basseyn uchun sotib olingan suzish trusilari mashg'ulotdan keyin tez quriydi."
+      ],
+      "c1": [
+        "Детские трусы из хлопка, по рекомендации педиатров, предпочтительнее синтетических, поскольку не вызывают раздражения кожи.",
+        "Pediatrlarning tavsiyasiga ko'ra, paxtadan tikilgan bolalar trusilari sintetiklaridan afzalroq, chunki terini qichishtirmaydi."
+      ],
+      "c2": [
+        "В рассказе мальчишки, оставшиеся после купания в одних трусах, обнаруживают, что их одежду унесло течением, и вынуждены пробираться домой огородами, сгорая от стыда.",
+        "Hikoyada cho'milgandan keyin faqat trusida qolgan bolalar kiyimlarini oqim olib ketganini bilib, uyatdan yonib, tomorqalar orqali uyga yashirincha borishga majbur bo'lishadi."
       ]
     },
     {
@@ -1533,6 +2669,22 @@
       "a2": [
         "Мама постирала бельё и повесила его сушиться на балконе.",
         "Onam kirlarni yuvib, balkonga quritishga osdi."
+      ],
+      "b1": [
+        "В выходные я стираю постельное бельё и глажу рубашки на неделю.",
+        "Dam olish kunlari choyshablarni yuvaman va hafta uchun ko'ylaklarni dazmollayman."
+      ],
+      "b2": [
+        "Постельное бельё из натурального хлопка, произведённое в Узбекистане, экспортируется во многие страны.",
+        "O'zbekistonda ishlab chiqarilgan tabiiy paxtadan tikilgan choyshab-ko'rpa jildlari ko'plab mamlakatlarga eksport qilinadi."
+      ],
+      "c1": [
+        "Гостиницы, заботящиеся об экологии, предлагают гостям менять бельё не ежедневно, а по запросу, что позволяет экономить воду и моющие средства.",
+        "Ekologiya haqida qayg'uradigan mehmonxonalar mehmonlarga choyshablarni har kuni emas, so'rov bo'yicha almashtirishni taklif qiladi, bu esa suv va yuvish vositalarini tejash imkonini beradi."
+      ],
+      "c2": [
+        "Развешанное во дворах бельё, полощущееся на ветру между домами, придавало старому кварталу ту неповторимую домашнюю живописность, которую тщетно пытаются воссоздать декораторы.",
+        "Uylar orasida shamolda hilpirab turgan hovlilarga osilgan kir-chir eski mavzega bezakchilar behuda qayta yaratishga urinadigan o'sha takrorlanmas uy go'zalligini bag'ishlardi."
       ]
     },
     {
@@ -1550,6 +2702,22 @@
       "a2": [
         "Дети надели пижамы, почистили зубы и легли спать.",
         "Bolalar pijama kiyib, tishlarini tozalab, uxlashga yotishdi."
+      ],
+      "b1": [
+        "Я так устал, что заснул, не успев надеть пижаму.",
+        "Shunchalik charchadimki, pijama kiyishga ham ulgurmay uxlab qoldim."
+      ],
+      "b2": [
+        "Тёплые фланелевые пижамы, подаренные детям на Новый год, пришлись им как раз впору.",
+        "Yangi yilda bolalarga sovg'a qilingan issiq flanel pijamalar ularga aynan mos keldi."
+      ],
+      "c1": [
+        "Во время удалённой работы некоторые сотрудники проводили весь день в пижаме, что, по мнению психологов, негативно сказывалось на их продуктивности.",
+        "Masofaviy ish paytida ba'zi xodimlar kun bo'yi pijamada yurishgan, psixologlarning fikricha, bu ularning samaradorligiga salbiy ta'sir ko'rsatgan."
+      ],
+      "c2": [
+        "Выбежав на балкон прямо в пижаме, чтобы увидеть первый снег, профессор на мгновение забыл о своей репутации человека сдержанного и сухого.",
+        "Birinchi qorni ko'rish uchun to'g'ri pijamada balkonga yugurib chiqqan professor bir lahzaga vazmin va quruq odam sifatidagi obro'sini unutib qo'ydi."
       ]
     },
     {
@@ -1567,6 +2735,22 @@
       "a2": [
         "Дедушка подарил мне узбекский халат, который сшила его сестра.",
         "Bobom menga singlisi tikkan o'zbek to'nini sovg'a qildi."
+      ],
+      "b1": [
+        "В гостинице нам дали мягкие халаты и тапочки.",
+        "Mehmonxonada bizga yumshoq xalat va shippaklar berishdi."
+      ],
+      "b2": [
+        "Белый халат, который носят врачи, у многих людей ассоциируется с больницей и тревогой.",
+        "Shifokorlar kiyadigan oq xalat ko'p odamlarda kasalxona va xavotir bilan bog'lanadi."
+      ],
+      "c1": [
+        "Стёганые халаты-чапаны, расшитые традиционными узорами, преподносятся почётным гостям как знак особого уважения.",
+        "An'anaviy naqshlar bilan kashta tikilgan qavima to'n-chopon hurmatli mehmonlarga alohida hurmat belgisi sifatida kiydiriladi."
+      ],
+      "c2": [
+        "Дед, облачённый в полосатый халат и белую чалму, восседал во главе дастархана с таким достоинством, что даже самые шумные внуки невольно понижали голос.",
+        "Yo'l-yo'l to'n kiyib, oq salla o'ragan bobo dasturxon to'rida shunday viqor bilan o'tirardiki, hatto eng shovqinli nevaralar ham beixtiyor ovozlarini pasaytirishardi."
       ]
     },
     {
@@ -1584,6 +2768,22 @@
       "a2": [
         "Зимой девочки ходят в школу в тёплых колготках.",
         "Qishda qizlar maktabga issiq kolgotkada borishadi."
+      ],
+      "b1": [
+        "Я порвала колготки, когда выходила из машины, и пришлось купить новые.",
+        "Mashinadan tushayotganimda kolgotkamni yirtib oldim va yangisini sotib olishga to'g'ri keldi."
+      ],
+      "b2": [
+        "Плотные колготки, которые надевают зимой, защищают ноги от холода лучше, чем тонкие.",
+        "Qishda kiyiladigan qalin kolgotkalar oyoqlarni yupqalaridan yaxshiroq sovuqdan himoya qiladi."
+      ],
+      "c1": [
+        "Компрессионные колготки, назначаемые врачами при варикозе, следует подбирать строго по размеру, иначе они не принесут пользы.",
+        "Shifokorlar varikozda buyuradigan kompression kolgotkalarni qat'iy o'lchamga qarab tanlash kerak, aks holda ular foyda keltirmaydi."
+      ],
+      "c2": [
+        "Маленькая балерина в белых колготках и пышной пачке так серьёзно выполняла каждое движение, что зрители, поначалу улыбавшиеся, к концу танца замерли в восхищении.",
+        "Oq kolgotka va hashamatli yubkacha kiygan kichkina balerina har bir harakatni shunchalik jiddiy bajarardiki, dastlab jilmayib turgan tomoshabinlar raqs oxiriga kelib hayratdan qotib qolishdi."
       ]
     },
     {
@@ -1601,6 +2801,22 @@
       "a2": [
         "Когда гости пришли, мы дали им тапочки.",
         "Mehmonlar kelganda biz ularga shippak berdik."
+      ],
+      "b1": [
+        "Дома мы всегда ходим в тапочках, потому что пол холодный.",
+        "Uyda doim shippakda yuramiz, chunki pol sovuq."
+      ],
+      "b2": [
+        "Одноразовые тапочки, которые выдают в отелях, гости часто забирают с собой.",
+        "Mehmonxonalarda beriladigan bir martalik shippaklarni mehmonlar ko'pincha o'zlari bilan olib ketishadi."
+      ],
+      "c1": [
+        "Посетителей музея-квартиры просят надевать войлочные тапочки поверх обуви, чтобы не повредить старинный паркет.",
+        "Muzey-kvartiraga tashrif buyuruvchilardan qadimiy parketga zarar yetkazmaslik uchun poyabzal ustidan kigiz shippak kiyish so'raladi."
+      ],
+      "c2": [
+        "Стоптанные домашние тапочки отца, по-прежнему стоявшие у порога спустя год после его отъезда, были для матери чем-то вроде обещания, что он обязательно вернётся.",
+        "Otasi ketganidan bir yil o'tib ham ostona oldida turgan uning yeyilgan uy shippaklari ona uchun u albatta qaytib kelishiga berilgan va'daga o'xshash narsa edi."
       ]
     },
     {
@@ -1618,6 +2834,22 @@
       "a2": [
         "Я купил сандалии, чтобы летом ходить по городу.",
         "Yozda shahar bo'ylab yurish uchun sandal sotib oldim."
+      ],
+      "b1": [
+        "Летом я ношу сандалии, потому что в них ногам не жарко.",
+        "Yozda sandal kiyaman, chunki ularda oyoqlarim issiqlamaydi."
+      ],
+      "b2": [
+        "Кожаные сандалии, купленные на рынке в Хиве, прослужили мне три лета подряд.",
+        "Xivadagi bozordan sotib olingan charm sandallar menga uch yoz ketma-ket xizmat qildi."
+      ],
+      "c1": [
+        "Археологи обнаружили в древнем захоронении хорошо сохранившиеся сандалии, сплетённые из растительных волокон.",
+        "Arxeologlar qadimiy qabrdan o'simlik tolalaridan to'qilgan yaxshi saqlangan sandallarni topishdi."
+      ],
+      "c2": [
+        "Странник в стоптанных сандалиях и выгоревшем на солнце плаще, казалось, пришёл из другой эпохи, и дети ходили за ним по пятам, ожидая чуда.",
+        "Yeyilgan sandal va quyoshda rangi o'chgan plash kiygan sayyoh go'yo boshqa davrdan kelgandek tuyular, bolalar esa mo'jiza kutib, uning izidan qolmay ergashib yurishardi."
       ]
     },
     {
@@ -1635,6 +2867,22 @@
       "a2": [
         "Летом на солнце лучше носить кепку или шляпу.",
         "Yozda quyoshda kepka yoki shlyapa kiygan ma'qul."
+      ],
+      "b1": [
+        "Я забыл кепку дома, и у меня заболела голова от солнца.",
+        "Kepkamni uyda unutib qoldirdim va quyoshdan boshim og'rib qoldi."
+      ],
+      "b2": [
+        "Кепки с логотипом команды, продававшиеся у стадиона, разобрали ещё до начала матча.",
+        "Stadion yonida sotilgan jamoa logotipli kepkalar o'yin boshlanmasdanoq sotilib ketdi."
+      ],
+      "c1": [
+        "Врачи настоятельно рекомендуют детям носить кепку или панаму в летние месяцы, поскольку солнечный удар может иметь серьёзные последствия.",
+        "Shifokorlar bolalarga yoz oylarida kepka yoki panama kiyishni qat'iy tavsiya qilishadi, chunki quyosh urishi jiddiy oqibatlarga olib kelishi mumkin."
+      ],
+      "c2": [
+        "Надвинув кепку на самые глаза, водитель старенького грузовика молча курил у обочины, и по его лицу невозможно было понять, ждёт ли он кого-то или просто отдыхает.",
+        "Kepkasini ko'zigacha bostirib olgan eski yuk mashinasi haydovchisi yo'l chetida jimgina chekar va uning yuzidan kimnidir kutayaptimi yoki shunchaki dam olyaptimi, tushunib bo'lmasdi."
       ]
     },
     {
@@ -1652,6 +2900,22 @@
       "a2": [
         "Ветер сорвал с меня шляпу, и я бежал за ней по улице.",
         "Shamol boshimdan shlyapamni uchirib ketdi va men ko'chada uning ortidan yugurdim."
+      ],
+      "b1": [
+        "Я купила соломенную шляпу, чтобы носить её на пляже.",
+        "Plyajda kiyish uchun somon shlyapa sotib oldim."
+      ],
+      "b2": [
+        "Широкополые шляпы, защищающие лицо от солнца, особенно популярны у туристов в жарких странах.",
+        "Yuzni quyoshdan himoya qiladigan keng soyabonli shlyapalar issiq mamlakatlarda sayyohlar orasida ayniqsa mashhur."
+      ],
+      "c1": [
+        "Фетровая шляпа, бывшая в середине прошлого века обязательной частью мужского костюма, сегодня воспринимается скорее как стильный аксессуар.",
+        "O'tgan asr o'rtalarida erkaklar kostyumining majburiy qismi bo'lgan fetr shlyapa bugun ko'proq zamonaviy aksessuar sifatida qabul qilinadi."
+      ],
+      "c2": [
+        "Галантно приподняв шляпу при встрече с соседкой, старый учитель словно возвращал улице ту неторопливую учтивость, которая давно ушла из повседневной жизни.",
+        "Qo'shni ayol bilan uchrashganda shlyapasini nazokat bilan ko'targan keksa o'qituvchi go'yo ko'chaga kundalik hayotdan allaqachon ketib qolgan o'sha shoshilmas xushmuomalalikni qaytarardi."
       ]
     },
     {
@@ -1669,6 +2933,22 @@
       "a2": [
         "Бабушка подарила невесте красивый шёлковый платок.",
         "Buvim kelinga chiroyli ipak ro'mol sovg'a qildi."
+      ],
+      "b1": [
+        "Бабушка всегда носит в кармане платок, чтобы вытирать внукам носы.",
+        "Buvim nevaralarining burnini artish uchun doim cho'ntagida ro'molcha olib yuradi."
+      ],
+      "b2": [
+        "Шёлковые платки, вытканные в Маргилане, ценятся за яркие узоры и тонкую работу.",
+        "Marg'ilonda to'qilgan ipak ro'mollar yorqin naqshlari va nozik ishlovi uchun qadrlanadi."
+      ],
+      "c1": [
+        "Традиция дарить невесте шёлковый платок, существующая во многих регионах, символизирует пожелание счастливой и чистой семейной жизни.",
+        "Ko'plab hududlarda mavjud bo'lgan kelinga ipak ro'mol sovg'a qilish an'anasi baxtli va pokiza oilaviy hayot tilagini ramziy ifodalaydi."
+      ],
+      "c2": [
+        "Пёстрый платок, наброшенный на плечи, был единственным ярким пятном в её строгом облике, и именно он почему-то врезался в память всем, кто видел её в тот вечер.",
+        "Yelkasiga tashlangan ola-bula ro'mol uning jiddiy qiyofasidagi yagona yorqin dog' edi va negadir aynan u o'sha oqshom uni ko'rgan har bir kishining xotirasiga muhrlanib qoldi."
       ]
     },
     {
@@ -1686,6 +2966,22 @@
       "a2": [
         "Возьми зонт, потому что синоптики обещают дождь.",
         "Soyabon ol, chunki sinoptiklar yomg'ir va'da qilishyapti."
+      ],
+      "b1": [
+        "Я оставил зонт в кафе и понял это только тогда, когда пошёл дождь.",
+        "Soyabonni kafeda qoldirib ketdim va buni faqat yomg'ir yog'a boshlaganda tushundim."
+      ],
+      "b2": [
+        "Складные зонты, которые помещаются в сумку, удобны, но часто ломаются от сильного ветра.",
+        "Sumkaga sig'adigan yig'ma soyabonlar qulay, lekin kuchli shamoldan tez-tez sinib qoladi."
+      ],
+      "c1": [
+        "Пляжные зонты, расставленные вдоль берега водохранилища, создают отдыхающим тень в самые жаркие часы дня.",
+        "Suv ombori qirg'og'i bo'ylab o'rnatilgan plyaj soyabonlari dam oluvchilarga kunning eng issiq soatlarida soya yaratib beradi."
+      ],
+      "c2": [
+        "Под огромным чёрным зонтом, который он галантно держал над спутницей, сам он почти целиком промок, но, судя по его счастливому лицу, нисколько об этом не жалел.",
+        "Hamrohi ustida nazokat bilan tutib turgan ulkan qora soyabon ostida uning o'zi deyarli butunlay ho'l bo'lib ketdi, lekin baxtiyor yuziga qaraganda, bundan sira afsuslanmasdi."
       ]
     },
     {
@@ -1703,6 +2999,22 @@
       "a2": [
         "Я положил телефон в карман и забыл о нём.",
         "Telefonni cho'ntagimga solib, u haqida unutib qo'ydim."
+      ],
+      "b1": [
+        "Я нашёл в кармане старой куртки деньги, о которых совсем забыл.",
+        "Eski kurtkamning cho'ntagidan butunlay unutib yuborgan pulimni topib oldim."
+      ],
+      "b2": [
+        "Брюки с глубокими карманами, удобные для путешествий, стали хитом продаж этого сезона.",
+        "Sayohatlar uchun qulay bo'lgan chuqur cho'ntakli shimlar bu mavsumning eng ko'p sotilgan mahsulotiga aylandi."
+      ],
+      "c1": [
+        "Карманные кражи, участившиеся в общественном транспорте, заставили полицию усилить патрулирование в часы пик.",
+        "Jamoat transportida ko'payib ketgan cho'ntakkesarlik politsiyani tig'iz soatlarda patrullikni kuchaytirishga majbur qildi."
+      ],
+      "c2": [
+        "Новая квартира в центре оказалась ему не по карману, и, скрепя сердце, он остался в старом районе, о чём впоследствии ни разу не пожалел.",
+        "Markazdagi yangi kvartira uning cho'ntagiga to'g'ri kelmadi va u istar-istamas eski tumanda qoldi, keyinchalik bundan birorta ham afsuslanmadi."
       ]
     },
     {
@@ -1720,6 +3032,22 @@
       "a2": [
         "Мне не нравится эта рубашка, потому что у неё узкий воротник.",
         "Bu ko'ylak menga yoqmaydi, chunki uning yoqasi tor."
+      ],
+      "b1": [
+        "Я поднял воротник куртки, потому что дул холодный ветер.",
+        "Sovuq shamol esayotgani uchun kurtkamning yoqasini ko'tardim."
+      ],
+      "b2": [
+        "Рубашки с жёстким воротником, которые носят с галстуком, нужно гладить особенно аккуратно.",
+        "Galstuk bilan kiyiladigan qattiq yoqali ko'ylaklarni ayniqsa ehtiyotkorlik bilan dazmollash kerak."
+      ],
+      "c1": [
+        "Меховой воротник, пришитый к зимнему пальто, не только согревает, но и придаёт ему более нарядный вид.",
+        "Qishki paltoga tikilgan mo'ynali yoqa nafaqat isitadi, balki unga yanada bayramona ko'rinish ham bag'ishlaydi."
+      ],
+      "c2": [
+        "Кружевной воротник, бережно перешитый с маминого платья на её собственное, был для невесты тихим напоминанием о том, что мама в этот день незримо стоит рядом.",
+        "Onasining ko'ylagidan avaylab o'zinikiga ko'chirib tikilgan to'r yoqa kelin uchun onasi bu kunda ko'rinmas holda yonida turganini jimgina eslatib turardi."
       ]
     },
     {
@@ -1737,6 +3065,22 @@
       "a2": [
         "Пиджак хороший, но рукава немного короче, чем нужно.",
         "Pidjak yaxshi, lekin yenglari kerakligidan biroz kaltaroq."
+      ],
+      "b1": [
+        "Пиджак мне подходит, но рукава нужно немного укоротить.",
+        "Pidjak menga to'g'ri keladi, lekin yenglarini biroz qisqartirish kerak."
+      ],
+      "b2": [
+        "Рубашки с длинными рукавами, сшитые из льна, отлично защищают от солнца в жару.",
+        "Zig'irpoyadan tikilgan uzun yengli ko'ylaklar jaziramada quyoshdan juda yaxshi himoya qiladi."
+      ],
+      "c1": [
+        "Закатав рукава, волонтёры принялись разбирать завалы, оставшиеся после наводнения, и к вечеру улица была почти расчищена.",
+        "Yenglarini shimarib, ko'ngillilar toshqindan keyin qolgan to'siqlarni olib tashlashga kirishishdi va kechga yaqin ko'cha deyarli tozalandi."
+      ],
+      "c2": [
+        "Отчёт был составлен спустя рукава, и проверяющие, обнаружив в нём десятки ошибок, потребовали переделать всю работу в течение недели.",
+        "Hisobot pala-partish tuzilgan edi va tekshiruvchilar unda o'nlab xatolarni aniqlab, butun ishni bir hafta ichida qayta qilishni talab qilishdi."
       ]
     },
     {
@@ -1754,6 +3098,22 @@
       "a2": [
         "Пошёл дождь, и я надел капюшон, потому что не было зонта.",
         "Yomg'ir yog'a boshladi va soyabonim yo'qligi uchun kapyushonni kiydim."
+      ],
+      "b1": [
+        "Я надел капюшон, чтобы снег не падал мне на голову.",
+        "Boshimga qor tushmasligi uchun kapyushon kiydim."
+      ],
+      "b2": [
+        "Куртка со съёмным капюшоном удобна тем, что её можно носить в любую погоду.",
+        "Yechib olinadigan kapyushonli kurtka har qanday ob-havoda kiyish mumkinligi bilan qulay."
+      ],
+      "c1": [
+        "Камеры видеонаблюдения зафиксировали человека в капюшоне, однако разглядеть его лицо из-за плохого освещения не удалось.",
+        "Kuzatuv kameralari kapyushonli odamni qayd etdi, biroq yoritish yomonligi tufayli uning yuzini ko'rib bo'lmadi."
+      ],
+      "c2": [
+        "Натянув капюшон так низко, что из-под него виднелся лишь кончик носа, подросток брёл по улице, всем своим видом показывая, что мир взрослых ему глубоко безразличен.",
+        "Kapyushonni shunchalik pastga tortib olgan o'smir, ostidan faqat burnining uchi ko'rinib turar, butun qiyofasi bilan kattalar dunyosi unga mutlaqo befarq ekanini ko'rsatib, ko'cha bo'ylab sudralib borardi."
       ]
     },
     {
@@ -1771,6 +3131,22 @@
       "a2": [
         "На высоких каблуках трудно ходить весь день.",
         "Baland poshnada kun bo'yi yurish qiyin."
+      ],
+      "b1": [
+        "У меня сломался каблук, поэтому я пошла в мастерскую.",
+        "Poshnam sinib qoldi, shuning uchun ustaxonaga bordim."
+      ],
+      "b2": [
+        "Туфли на устойчивом каблуке, в отличие от шпилек, можно носить весь рабочий день.",
+        "Barqaror poshnali tuflilarni, ingichka poshnalidan farqli o'laroq, butun ish kuni davomida kiyish mumkin."
+      ],
+      "c1": [
+        "Ортопеды предупреждают, что постоянное ношение обуви на высоком каблуке со временем приводит к проблемам с позвоночником и суставами.",
+        "Ortopedlar baland poshnali poyabzalni doimiy kiyish vaqt o'tishi bilan umurtqa pog'onasi va bo'g'imlar bilan bog'liq muammolarga olib kelishini ogohlantirishadi."
+      ],
+      "c2": [
+        "Все в доме знали, что отец, при всей своей внешней суровости, давно находится под каблуком у матери, и лишь он один упорно делал вид, что это не так.",
+        "Uyda hamma otasi tashqi qattiqqo'lligiga qaramay, allaqachon onasining qo'l ostida ekanini bilardi va faqat uning o'zi bunday emasdek o'zini qat'iyat bilan ko'rsatardi."
       ]
     },
     {
@@ -1788,6 +3164,22 @@
       "a2": [
         "Мальчик упал, потому что не завязал шнурки.",
         "Bola yiqilib tushdi, chunki bog'ichlarini bog'lamagan edi."
+      ],
+      "b1": [
+        "Остановись на минуту, я завяжу шнурок, а то упаду.",
+        "Bir daqiqa to'xta, bog'ichimni bog'lab olay, bo'lmasa yiqilaman."
+      ],
+      "b2": [
+        "Шнурки, порвавшиеся прямо перед забегом, спортсмен заменил запасными, которые всегда носит с собой.",
+        "Yugurish oldidan uzilib qolgan bog'ichlarni sportchi doim o'zi bilan olib yuradigan zaxira bog'ichlarga almashtirdi."
+      ],
+      "c1": [
+        "Многие производители детской обуви отказываются от шнурков в пользу липучек, учитывая, что малышам трудно справляться с узлами.",
+        "Ko'plab bolalar poyabzali ishlab chiqaruvchilar kichkintoylarga tugunlarni bog'lash qiyinligini hisobga olib, bog'ichlardan voz kechib, yopishqoq bog'lagichlarni afzal ko'rishmoqda."
+      ],
+      "c2": [
+        "Перед выходом на сцену пианист трижды проверил, крепко ли завязаны шнурки, — нелепый ритуал, который, как он признавался, успокаивал его лучше любых дыхательных упражнений.",
+        "Sahnaga chiqishdan oldin pianinochi bog'ichlari mahkam bog'langanini uch marta tekshirdi — u tan olganidek, bu bema'ni odat uni har qanday nafas mashqlaridan yaxshiroq tinchlantirardi."
       ]
     },
     {
@@ -1805,6 +3197,22 @@
       "a2": [
         "Если товар плохой, его можно вернуть в течение двух недель.",
         "Agar tovar sifatsiz bo'lsa, uni ikki hafta ichida qaytarish mumkin."
+      ],
+      "b1": [
+        "Если товар вам не подошёл, вы можете вернуть его в течение двух недель.",
+        "Agar tovar sizga to'g'ri kelmasa, uni ikki hafta ichida qaytarishingiz mumkin."
+      ],
+      "b2": [
+        "Товары местного производства, хотя и уступают импортным в дизайне, часто превосходят их по качеству.",
+        "Mahalliy ishlab chiqarilgan tovarlar dizayn bo'yicha import tovarlardan qolishsa-da, sifat jihatidan ko'pincha ulardan ustun turadi."
+      ],
+      "c1": [
+        "Маркировка товаров, ставшая обязательной с прошлого года, позволяет покупателям проверить подлинность продукции с помощью смартфона.",
+        "O'tgan yildan majburiy bo'lgan tovarlarni markirovka qilish xaridorlarga smartfon yordamida mahsulotning haqiqiyligini tekshirish imkonini beradi."
+      ],
+      "c2": [
+        "Караваны, шедшие по Великому шёлковому пути, везли не только товары, но и идеи, ремёсла и легенды, которые переплетались в оазисах подобно нитям драгоценной ткани.",
+        "Buyuk ipak yo'li bo'ylab yurgan karvonlar nafaqat tovarlarni, balki vohalarda qimmatbaho mato iplaridek bir-biriga chirmashgan g'oyalar, hunarlar va afsonalarni ham olib borardi."
       ]
     },
     {
@@ -1822,6 +3230,22 @@
       "a2": [
         "Детская одежда продаётся в отделе на третьем этаже.",
         "Bolalar kiyimi uchinchi qavatdagi bo'limda sotiladi."
+      ],
+      "b1": [
+        "Я работаю в отделе, который занимается продажами в интернете.",
+        "Men internet orqali savdo bilan shug'ullanadigan bo'limda ishlayman."
+      ],
+      "b2": [
+        "Отдел детских игрушек, расположенный на первом этаже, всегда полон родителей с детьми.",
+        "Birinchi qavatda joylashgan bolalar o'yinchoqlari bo'limi doim bolali ota-onalar bilan to'la bo'ladi."
+      ],
+      "c1": [
+        "В связи с расширением ассортимента руководство универмага приняло решение открыть отдел товаров ручной работы от местных ремесленников.",
+        "Assortimentning kengayishi munosabati bilan univermag rahbariyati mahalliy hunarmandlarning qo'lda yasalgan mahsulotlari bo'limini ochishga qaror qildi."
+      ],
+      "c2": [
+        "Бесконечно блуждая между отделами огромного торгового центра в поисках нужного магазина, он с тоской вспоминал маленькую лавку на углу, где хозяин знал его вкусы лучше, чем он сам.",
+        "Kerakli do'konni izlab, ulkan savdo markazining bo'limlari orasida cheksiz kezar ekan, u egasi uning didini o'zidan ham yaxshiroq biladigan burchakdagi kichik do'konni sog'inch bilan eslardi."
       ]
     },
     {
@@ -1839,6 +3263,22 @@
       "a2": [
         "В универмаге можно купить всё: одежду, обувь и посуду.",
         "Univermagda hamma narsani sotib olish mumkin: kiyim, poyabzal va idish-tovoq."
+      ],
+      "b1": [
+        "Мы с мамой пошли в универмаг, чтобы купить подарок папе.",
+        "Onam bilan dadamga sovg'a sotib olish uchun univermagga bordik."
+      ],
+      "b2": [
+        "Старый универмаг, построенный ещё в прошлом веке, после реконструкции превратился в современный торговый центр.",
+        "O'tgan asrda qurilgan eski univermag rekonstruksiyadan keyin zamonaviy savdo markaziga aylandi."
+      ],
+      "c1": [
+        "Центральный универмаг, некогда бывший главным местом покупок для всего города, постепенно утратил популярность с появлением крупных торговых комплексов.",
+        "Bir paytlar butun shahar uchun asosiy xarid joyi bo'lgan markaziy univermag yirik savdo majmualari paydo bo'lishi bilan asta-sekin mashhurligini yo'qotdi."
+      ],
+      "c2": [
+        "Для нескольких поколений горожан поход в универмаг накануне праздников был целым ритуалом, сочетавшим в себе радость ожидания, долгие очереди и неизбежные семейные споры о покупках.",
+        "Bir necha avlod shaharliklar uchun bayramlar arafasida univermagga borish kutish quvonchi, uzun navbatlar va xaridlar haqidagi muqarrar oilaviy bahslarni o'zida mujassam etgan butun bir marosim edi."
       ]
     },
     {
@@ -1856,6 +3296,22 @@
       "a2": [
         "Я жду распродажу, чтобы купить зимнюю куртку дешевле.",
         "Qishki kurtkani arzonroq sotib olish uchun chegirmali savdoni kutyapman."
+      ],
+      "b1": [
+        "Я купил эти ботинки на распродаже за половину цены.",
+        "Bu botinkalarni chegirmali savdoda yarim narxga sotib oldim."
+      ],
+      "b2": [
+        "Новогодняя распродажа, начавшаяся в полночь, собрала у дверей магазина огромную очередь.",
+        "Yarim tunda boshlangan yangi yil chegirmali savdosi do'kon eshiklari oldida ulkan navbat to'pladi."
+      ],
+      "c1": [
+        "Психологи отмечают, что во время распродаж покупатели нередко приобретают ненужные вещи, поддаваясь ощущению выгоды и ограниченности предложения.",
+        "Psixologlar chegirmali savdolar paytida xaridorlar foyda va taklif cheklanganligi hissiga berilib, ko'pincha keraksiz narsalar sotib olishlarini qayd etishadi."
+      ],
+      "c2": [
+        "Объявление о распродаже имущества разорившейся фабрики собрало в цеху самых разных людей — от расчётливых перекупщиков до бывших рабочих, пришедших попрощаться со станками.",
+        "Kasodga uchragan fabrika mol-mulkini sotish haqidagi e'lon sexga turli-tuman odamlarni — hisob-kitobli chayqovchilardan tortib dastgohlar bilan xayrlashgani kelgan sobiq ishchilargacha — to'pladi."
       ]
     },
     {
@@ -1873,6 +3329,22 @@
       "a2": [
         "На ценнике была одна цена, а на кассе другая.",
         "Narx yorlig'ida bir narx, kassada esa boshqa narx bor edi."
+      ],
+      "b1": [
+        "Я снял ценник с подарка, чтобы друг не узнал, сколько он стоил.",
+        "Do'stim qancha turganini bilmasligi uchun sovg'adan narx yorlig'ini olib tashladim."
+      ],
+      "b2": [
+        "Ценники, на которых указана старая цена, вводят покупателей в заблуждение.",
+        "Eski narx ko'rsatilgan narx yorliqlari xaridorlarni chalg'itadi."
+      ],
+      "c1": [
+        "Электронные ценники, которые обновляются автоматически, позволяют супермаркетам оперативно менять цены без участия сотрудников.",
+        "Avtomatik yangilanadigan elektron narx yorliqlari supermarketlarga xodimlar ishtirokisiz narxlarni tezkor o'zgartirish imkonini beradi."
+      ],
+      "c2": [
+        "Взглянув на ценник, прикреплённый к скромному на вид шарфу, она едва не рассмеялась вслух, однако продавщица с невозмутимым видом пояснила, что это ручная работа редкой мастерицы.",
+        "Ko'rinishidan oddiy sharfga ilingan narx yorlig'iga qarab, u ovoz chiqarib kulib yuborishiga sal qoldi, biroq sotuvchi ayol xotirjam qiyofada bu noyob hunarmand ayolning qo'l ishi ekanini tushuntirdi."
       ]
     },
     {
@@ -1892,6 +3364,22 @@
       "a2": [
         "К этому платью нужен узкий пояс, который подходит по цвету.",
         "Bu ko'ylakka rangiga mos keladigan ingichka belbog' kerak."
+      ],
+      "b1": [
+        "Девочка завязала на платье красный пояс, который подарила ей тётя.",
+        "Qizcha ko'ylagiga xolasi sovg'a qilgan qizil belbog'ni bog'ladi."
+      ],
+      "b2": [
+        "Пояс, вышитый золотыми нитями, был важной частью традиционного мужского наряда.",
+        "Tilla iplar bilan kashta tikilgan belbog' an'anaviy erkaklar libosining muhim qismi edi."
+      ],
+      "c1": [
+        "Чёрный пояс по карате, полученный после многих лет упорных тренировок, стал для Фарруха подтверждением того, что упорство важнее таланта.",
+        "Ko'p yillik qat'iy mashg'ulotlardan keyin olingan karate bo'yicha qora belbog' Farrux uchun qat'iyat iste'doddan muhimroq ekanining isboti bo'ldi."
+      ],
+      "c2": [
+        "Старинный серебряный пояс, переходивший в семье от матери к старшей дочери, хранил на своих пластинах следы прикосновений многих поколений женщин.",
+        "Oilada onadan katta qizga o'tib kelgan qadimiy kumush kamar o'z plastinalarida ko'plab avlod ayollari qo'l tegizgan izlarni saqlardi."
       ]
     },
     {
@@ -1909,6 +3397,22 @@
       "a2": [
         "Малыш играл в снегу, и его варежки стали мокрыми.",
         "Kichkintoy qorda o'ynadi va uning qo'lqoplari ho'l bo'lib qoldi."
+      ],
+      "b1": [
+        "Малыш снял варежки, чтобы слепить снежок, и у него замёрзли руки.",
+        "Kichkintoy qor koptok yasash uchun qo'lqoplarini yechdi va qo'llari muzlab qoldi."
+      ],
+      "b2": [
+        "Варежки, связанные бабушкой из овечьей шерсти, греют лучше любых магазинных перчаток.",
+        "Buvim qo'y junidan to'qigan qo'lqoplar har qanday do'kon qo'lqoplaridan yaxshiroq isitadi."
+      ],
+      "c1": [
+        "Варежки, пришитые к рукавам детской куртки на резинке, решают извечную проблему родителей, чьи дети постоянно теряют их на прогулке.",
+        "Bolalar kurtkasi yengiga rezinka bilan tikib qo'yilgan qo'lqoplar farzandlari sayrda ularni doim yo'qotib qo'yadigan ota-onalarning azaliy muammosini hal qiladi."
+      ],
+      "c2": [
+        "Пара ярко-красных варежек, забытая кем-то на скамейке в заснеженном парке, выглядела так трогательно, что прохожие бережно повесили её на ветку, чтобы хозяин смог её найти.",
+        "Qor bosgan bog'dagi o'rindiqda kimdir unutib qoldirgan bir juft qip-qizil qo'lqop shunchalik ta'sirli ko'rinardiki, o'tkinchilar egasi topa olishi uchun uni avaylab shoxga ilib qo'yishdi."
       ]
     },
     {
@@ -1926,6 +3430,22 @@
       "a2": [
         "Перед поездкой на Иссык-Куль Нигора купила новый купальник.",
         "Issiqko'lga sayohatdan oldin Nigora yangi suzish kiyimi sotib oldi."
+      ],
+      "b1": [
+        "Я забыла купальник дома, поэтому не смогла поплавать в бассейне.",
+        "Suzish kiyimimni uyda unutib qoldirdim, shuning uchun basseynda suza olmadim."
+      ],
+      "b2": [
+        "Спортивные купальники, предназначенные для тренировок, сделаны из ткани, устойчивой к хлорке.",
+        "Mashg'ulotlar uchun mo'ljallangan sport suzish kiyimlari xlorga chidamli matodan tikilgan."
+      ],
+      "c1": [
+        "Гимнастки выступали в купальниках, украшенных тысячами страз, и каждое движение под светом прожекторов превращалось в игру бликов.",
+        "Gimnastikachi qizlar minglab toshchalar bilan bezatilgan sport kiyimlarida chiqish qilishdi va projektorlar nurida har bir harakat yaltiroq jilolar o'yiniga aylanardi."
+      ],
+      "c2": [
+        "Пожелтевшая фотография, на которой бабушка в старомодном купальнике смеётся на фоне моря, открыла внукам совсем иную сторону её характера, о которой они прежде и не догадывались.",
+        "Buvisi eskicha suzish kiyimida dengiz fonida kulib turgan sarg'aygan surat nevaralariga uning fe'lining ilgari xayollariga ham kelmagan butunlay boshqa tomonini ochib berdi."
       ]
     },
     {
@@ -1943,6 +3463,22 @@
       "a2": [
         "Мне больше нравятся кеды, чем туфли, потому что они удобнее.",
         "Menga tuflidan ko'ra kedlar ko'proq yoqadi, chunki ular qulayroq."
+      ],
+      "b1": [
+        "Я надел старые кеды, потому что мы пошли играть в футбол во дворе.",
+        "Hovlida futbol o'ynagani borganimiz uchun eski kedlarimni kiydim."
+      ],
+      "b2": [
+        "Белые кеды, ставшие модными несколько лет назад, теперь носят даже с деловыми костюмами.",
+        "Bir necha yil oldin modaga kirgan oq kedlarni endi hatto ishbilarmon kostyumlar bilan ham kiyishadi."
+      ],
+      "c1": [
+        "Кеды на тонкой подошве, несмотря на свою популярность, мало подходят для длительных прогулок, поскольку не обеспечивают поддержки стопы.",
+        "Ingichka tagcharmli kedlar mashhurligiga qaramay, uzoq sayrlar uchun unchalik mos emas, chunki oyoq kaftini qo'llab-quvvatlamaydi."
+      ],
+      "c2": [
+        "Пожилой художник в разноцветных кедах и мятой рубашке совсем не походил на академика, однако именно его работы считались жемчужиной национальной коллекции.",
+        "Rang-barang ked va g'ijim ko'ylak kiygan keksa rassom akademikka sira o'xshamasdi, biroq aynan uning asarlari milliy kolleksiyaning gavhari hisoblanardi."
       ]
     },
     {
@@ -1961,6 +3497,22 @@
       "a2": [
         "Я ищу мужской подарок для папы, но не знаю, что выбрать.",
         "Dadam uchun erkaklarga mos sovg'a qidiryapman, lekin nima tanlashni bilmayman."
+      ],
+      "b1": [
+        "Мужской отдел находится на втором этаже, рядом с отделом обуви.",
+        "Erkaklar bo'limi ikkinchi qavatda, poyabzal bo'limi yonida joylashgan."
+      ],
+      "b2": [
+        "Мужской парикмахер, работающий в нашей махалле, знает все новости района.",
+        "Mahallamizda ishlaydigan erkaklar sartaroshi tumandagi barcha yangiliklarni biladi."
+      ],
+      "c1": [
+        "Рынок мужской косметики, ещё недавно считавшийся узким, за последние годы вырос в несколько раз благодаря изменению представлений об уходе за собой.",
+        "Yaqindagina tor hisoblangan erkaklar kosmetikasi bozori o'ziga qarash haqidagi tasavvurlar o'zgargani tufayli so'nggi yillarda bir necha baravar o'sdi."
+      ],
+      "c2": [
+        "Мужской хор, исполнявший старинные песни без сопровождения, звучал так мощно и слаженно, что, казалось, своды древнего медресе вибрировали вместе с голосами.",
+        "Qadimiy qo'shiqlarni jo'rsiz ijro etgan erkaklar xori shunchalik kuchli va hamohang yangradiki, go'yo qadimiy madrasa gumbazlari ham ovozlar bilan birga titrayotgandek edi."
       ]
     },
     {
@@ -1979,6 +3531,22 @@
       "a2": [
         "В женском отделе сегодня большие скидки на платья.",
         "Bugun ayollar bo'limida ko'ylaklarga katta chegirmalar bor."
+      ],
+      "b1": [
+        "Сестра работает в магазине, где продают женскую одежду и сумки.",
+        "Opam ayollar kiyimi va sumkalari sotiladigan do'konda ishlaydi."
+      ],
+      "b2": [
+        "Женская сборная по волейболу, выигравшая турнир, вернулась домой под аплодисменты болельщиков.",
+        "Turnirda g'olib chiqqan voleybol bo'yicha ayollar terma jamoasi muxlislarning olqishlari ostida uyga qaytdi."
+      ],
+      "c1": [
+        "Женские ремесленные кооперативы, создаваемые в сельских районах, дают мастерицам возможность продавать изделия без посредников.",
+        "Qishloq hududlarida tashkil etilayotgan ayollar hunarmandchilik kooperativlari hunarmand ayollarga mahsulotlarini vositachilarsiz sotish imkonini beradi."
+      ],
+      "c2": [
+        "Женская линия семьи, по преданию, хранила рецепт особого праздничного плова, передаваемый от матери к дочери шёпотом, словно величайшая тайна рода.",
+        "Rivoyatga ko'ra, oilaning ayollar avlodi onadan qizga go'yo urug'ning eng buyuk siridek pichirlab o'tkaziladigan maxsus bayram palovi retseptini saqlab kelgan."
       ]
     },
     {
@@ -1995,6 +3563,22 @@
       "a2": [
         "Мы купили сыну детский велосипед, о котором он давно мечтал.",
         "O'g'limizga u ancha vaqtdan beri orzu qilgan bolalar velosipedini sotib oldik."
+      ],
+      "b1": [
+        "Мы купили детское кресло для машины, потому что сыну уже год.",
+        "O'g'limiz bir yoshga to'lgani uchun mashinaga bolalar o'rindig'ini sotib oldik."
+      ],
+      "b2": [
+        "Детская одежда, из которой малыши быстро вырастают, часто передаётся младшим родственникам.",
+        "Kichkintoylar tez o'sib, kichik bo'lib qoladigan bolalar kiyimlari ko'pincha kichik qarindoshlarga o'tkaziladi."
+      ],
+      "c1": [
+        "Детская площадка, построенная на средства жителей махалли, стала любимым местом встреч не только для детей, но и для их родителей.",
+        "Mahalla aholisining mablag'lari hisobiga qurilgan bolalar maydonchasi nafaqat bolalar, balki ularning ota-onalari uchun ham sevimli uchrashuv joyiga aylandi."
+      ],
+      "c2": [
+        "В его рассуждениях о жизни, при всей их кажущейся зрелости, сквозила почти детская наивность, которая обезоруживала собеседников и делала спор с ним невозможным.",
+        "Uning hayot haqidagi mulohazalarida, ko'rinishdagi barcha yetukligiga qaramay, suhbatdoshlarni qurolsizlantiradigan va u bilan bahslashishni imkonsiz qiladigan deyarli bolalarcha soddalik sezilib turardi."
       ]
     },
     {
@@ -2011,6 +3595,22 @@
       "a2": [
         "Шерстяные носки, которые связала бабушка, очень тёплые.",
         "Buvim to'qigan jun paypoqlar juda issiq."
+      ],
+      "b1": [
+        "Мама положила в мой чемодан шерстяной свитер, потому что в горах холодно.",
+        "Onam chamadonimga jun sviter solib qo'ydi, chunki tog'larda sovuq."
+      ],
+      "b2": [
+        "Шерстяные вещи, постиранные в горячей воде, садятся и теряют форму.",
+        "Issiq suvda yuvilgan jun buyumlar kichrayib, shaklini yo'qotadi."
+      ],
+      "c1": [
+        "Шерстяные ковры, вытканные вручную по старинным технологиям, ценятся коллекционерами за долговечность и естественные красители.",
+        "Qadimiy texnologiyalar bo'yicha qo'lda to'qilgan jun gilamlar kolleksionerlar tomonidan chidamliligi va tabiiy bo'yoqlari uchun qadrlanadi."
+      ],
+      "c2": [
+        "Колючее шерстяное одеяло, которым его укрыла хозяйка горной хижины, показалось замёрзшему путнику роскошнее любой гостиничной перины.",
+        "Tog' kulbasi bekasi uning ustiga yopgan sanchiluvchi jun ko'rpa muzlab qolgan yo'lovchiga har qanday mehmonxona par to'shagidan ham hashamatliroq tuyuldi."
       ]
     },
     {
@@ -2027,6 +3627,22 @@
       "a2": [
         "На пляже Алишер был в полосатой футболке и шортах.",
         "Plyajda Alisher yo'l-yo'l futbolka va shortikda edi."
+      ],
+      "b1": [
+        "Я купил полосатый шарф, который подходит к моему пальто.",
+        "Paltomga mos keladigan yo'l-yo'l sharf sotib oldim."
+      ],
+      "b2": [
+        "Полосатые ткани, популярные в морском стиле, снова появились в коллекциях дизайнеров.",
+        "Dengiz uslubida mashhur bo'lgan yo'l-yo'l matolar yana dizaynerlar to'plamlarida paydo bo'ldi."
+      ],
+      "c1": [
+        "Полосатые халаты из адраса, традиционной ткани Ферганской долины, стали популярны и среди молодёжи благодаря современным дизайнерам.",
+        "Farg'ona vodiysining an'anaviy matosi bo'lgan adrasdan tikilgan yo'l-yo'l to'nlar zamonaviy dizaynerlar tufayli yoshlar orasida ham mashhur bo'ldi."
+      ],
+      "c2": [
+        "Полосатый кот, развалившийся на тёплом подоконнике лавки, был, по словам хозяина, главным продавцом заведения, ведь половина покупателей заходила лишь затем, чтобы его погладить.",
+        "Do'konning iliq deraza tokchasida cho'zilib yotgan yo'l-yo'l mushuk egasining so'zlariga ko'ra, muassasaning asosiy sotuvchisi edi, chunki xaridorlarning yarmi faqat uni silash uchun kirardi."
       ]
     },
     {
@@ -2043,6 +3659,22 @@
       "a2": [
         "Обувной магазин закрылся, поэтому мы пошли в универмаг.",
         "Poyabzal do'koni yopilgan edi, shuning uchun univermagga bordik."
+      ],
+      "b1": [
+        "Я отнёс сапоги в обувную мастерскую, потому что у них сломалась молния.",
+        "Etiklarimning zamogi buzilgani uchun ularni poyabzal ustaxonasiga olib bordim."
+      ],
+      "b2": [
+        "Обувные магазины, расположенные на этой улице, предлагают товары на любой вкус и кошелёк.",
+        "Bu ko'chada joylashgan poyabzal do'konlari har qanday did va hamyonga mos tovarlarni taklif qiladi."
+      ],
+      "c1": [
+        "Обувная фабрика, открытая в районном центре, обеспечила работой несколько сотен жителей окрестных сёл.",
+        "Tuman markazida ochilgan poyabzal fabrikasi atrofdagi qishloqlarning bir necha yuz aholisini ish bilan ta'minladi."
+      ],
+      "c2": [
+        "В крошечной обувной мастерской, пропахшей кожей и клеем, старый мастер с одинаковым тщанием чинил и детские сандалии, и дорогие итальянские туфли.",
+        "Charm va yelim hidi anqib turgan kichkina poyabzal ustaxonasida keksa usta bolalar sandallarini ham, qimmatbaho italyan tuflilarini ham bir xil sinchkovlik bilan tuzatardi."
       ]
     }
   ],

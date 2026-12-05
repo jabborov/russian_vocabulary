@@ -6,7 +6,7 @@ For each word you get:
 - the Russian word with its stress mark (e.g. *молоко́*)
 - part of speech and grammar: gender of nouns, aspect and aspect pair of verbs
 - an Uzbek translation
-- an **A1** and an **A2** example sentence, each with its Uzbek translation (the A1/A2 button chooses which one is shown)
+- six example sentences (**A1, A2, B1, B2, C1, C2**), each with its Uzbek translation (the A, B and C buttons choose which are shown)
 - synonyms and opposites, where they exist
 - for verbs: **present, past and future** forms, each with its Uzbek translation
 
@@ -19,7 +19,7 @@ For each word you get:
 - 🔄 **Synonyms and opposites:** e.g. *дорогой → дешёвый*, *покупать → продавать*. Turn them on or off with the **⇄ Synonyms** button.
 - 🔎 **Synonym details:** every synonym and opposite has a dotted underline and can be clicked. Words that are in a topic keep the normal colour; words that are not in any topic are green and come from the synonym dictionary (`extra/`). Clicking one opens a popup with all the word's synonyms and opposites: stress, part of speech, Uzbek translation and, for topic words, the example sentence of the chosen level with its Uzbek translation (the clicked word is highlighted).
 - 🇺🇿 **Uzbek translation:** every word is translated into Uzbek.
-- 📈 **CEFR level:** every word has a short **A1** sentence (present/past, simple grammar) and a longer **A2** sentence (past and future tenses, cases, simple clauses). The level button in the top bar shows the current level (**A1** by default); clicking it switches between A1 and A2. The choice is saved and shared by the topic pages, the Today list, the Random word card and the synonym popup.
+- 📈 **CEFR level:** every word has one example sentence per level, from a very short **A1** sentence to a near-native **C2** sentence. Three buttons in the top bar toggle them: **A** shows/hides A1 + A2, **B** shows/hides B1 + B2, **C** shows/hides C1 + C2 (any combination; only **A** is on by default, and with all off the examples are hidden). The choice is saved and shared by the topic pages, the Today list, the Random word card and the synonym popup.
 - 🌐 **Translate:** shows the Uzbek translation under each example sentence. Turn it on or off with the **文 Translate** button.
 - ★ **Today:** press **☆ Today** on a word card to add it to today's review list. The **★ Today** button on the main page shows the list, with **Clear** and **Copy URL** (a link that opens the same list on another device).
 - ⤓ **Last word:** press **⤓ Last word** on a word card to mark that word (e.g. where you stopped). The **⤓ Last word** button on the main page opens that topic and scrolls to the word.
@@ -35,11 +35,11 @@ All settings are saved in the browser under `ru-vocab-*` keys, so they do not mi
 
 | Part | Topics | Words | Example sentences |
 |---|---|---|---|
-| Part 1 | **104** | **10,525** | **21,050** |
+| Part 1 | **104** | **10,525** | **63,150** |
 | Part 2 | 0 | 0 | 0 |
-| **Total** | **104** | **10,525** | **21,050** |
+| **Total** | **104** | **10,525** | **63,150** |
 
-Example sentences = the A1 and A2 sentences (two per word), each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
+Example sentences = the A1, A2, B1, B2, C1 and C2 sentences (six per word), each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
 
 | # | Topic | Uzbek | Words |
 |---|---|---|---|
@@ -157,7 +157,7 @@ After editing, run:
 python3 build.py
 ```
 
-`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the A1 and A2 sentences, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and rewrites the data files listed under *Project structure*. Do not edit those files (or the data blocks of `verbs.js` and `synonyms.js`) by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
+`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the six example sentences A1–C2, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and rewrites the data files listed under *Project structure*. Do not edit those files (or the data blocks of `verbs.js` and `synonyms.js`) by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
 
 ## Project structure
 
@@ -166,12 +166,12 @@ russian_vocabulary/
 ├── index.html             # Home page: topic list, search (Part 1 + Part 2), Part 1/2 and Random buttons
 ├── topic.html             # Topic page: all words of one topic
 ├── data_part1.js          # Part 1 words: word, stress, part of speech, gender, Uzbek translation
-├── examples_part1.js      # Part 1 example sentences (A1, A2)
+├── examples_part1.js      # Part 1 example sentences (A1–C2)
 ├── data.js                # Part 2 words (empty for now)
 ├── examples.js            # Part 2 example sentences (empty for now)
 ├── verbs.js               # Verb forms: present, past and future with Uzbek translations; gender and aspect notes
 ├── tr-loader.js           # Loads one topic's Uzbek translations only when needed
-├── translations/          # Uzbek translations of the A1 and A2 example sentences, one file per topic
+├── translations/          # Uzbek translations of the A1–C2 example sentences, one file per topic
 │   └── part1/             # 0001.js … 0104.js
 ├── synonyms.js            # Synonyms and opposites
 ├── random.js              # Random word feature

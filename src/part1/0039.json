@@ -19,6 +19,22 @@
       "a2": [
         "В центре Ташкента построили новое здание, где будет библиотека.",
         "Toshkent markazida kutubxona bo'ladigan yangi bino qurildi."
+      ],
+      "b1": [
+        "Здание, в котором я работаю, находится рядом с метро.",
+        "Men ishlaydigan bino metro yonida joylashgan."
+      ],
+      "b2": [
+        "Старое здание вокзала, построенное в прошлом веке, решили превратить в музей.",
+        "O'tgan asrda qurilgan eski vokzal binosini muzeyga aylantirishga qaror qilishdi."
+      ],
+      "c1": [
+        "Несмотря на солидный возраст, здание сохранило свой первоначальный облик благодаря бережному отношению горожан.",
+        "Yoshi ancha katta bo'lishiga qaramay, bino shahar aholisining ehtiyotkor munosabati tufayli o'zining dastlabki qiyofasini saqlab qolgan."
+      ],
+      "c2": [
+        "Каждое здание старого города, словно страница летописи, хранит следы эпох, сменявших друг друга на протяжении столетий.",
+        "Eski shahardagi har bir bino, xuddi solnomaning bir sahifasidek, asrlar davomida bir-birini almashtirgan davrlarning izlarini saqlaydi."
       ]
     },
     {
@@ -36,6 +52,22 @@
       "a2": [
         "В субботу мы ходили в исторический музей и видели старые монеты.",
         "Shanba kuni tarix muzeyiga borib, eski tangalarni ko'rdik."
+      ],
+      "b1": [
+        "Если будет дождь, мы пойдём в музей вместо прогулки.",
+        "Agar yomg'ir yog'sa, sayr o'rniga muzeyga boramiz."
+      ],
+      "b2": [
+        "Посетив этот музей, многие туристы начинают иначе смотреть на историю региона.",
+        "Bu muzeyga tashrif buyurgach, ko'plab sayyohlar mintaqa tarixiga boshqacha qaray boshlaydi."
+      ],
+      "c1": [
+        "Современный музей уже не ограничивается хранением экспонатов: он становится площадкой для дискуссий и образовательных проектов.",
+        "Zamonaviy muzey endi faqat eksponatlarni saqlash bilan cheklanmaydi: u munozaralar va ta'lim loyihalari uchun maydonga aylanmoqda."
+      ],
+      "c2": [
+        "Хороший музей не навязывает посетителю готовых выводов, а бережно подводит его к самостоятельному осмыслению прошлого.",
+        "Yaxshi muzey tashrif buyuruvchiga tayyor xulosalarni majburlamaydi, balki uni o'tmishni mustaqil anglashga ehtiyotkorlik bilan yetaklaydi."
       ]
     },
     {
@@ -53,6 +85,22 @@
       "a2": [
         "Когда мы были в Бухаре, мы посетили старую мечеть Калян.",
         "Buxoroda bo'lganimizda qadimiy Kalon masjidiga bordik."
+      ],
+      "b1": [
+        "Мой дедушка сказал, что эту мечеть построили, когда он был ребёнком.",
+        "Bobom bu masjid u bolaligida qurilganini aytdi."
+      ],
+      "b2": [
+        "Мечеть, отреставрированная по старым чертежам, привлекает и верующих, и любителей архитектуры.",
+        "Eski chizmalar asosida ta'mirlangan masjid ham dindorlarni, ham me'morchilik ixlosmandlarini o'ziga jalb qiladi."
+      ],
+      "c1": [
+        "Главная мечеть города, расположенная на возвышенности, видна практически из любого района благодаря своим высоким минаретам.",
+        "Tepalikda joylashgan shaharning bosh masjidi baland minoralari tufayli deyarli har qanday tumandan ko'rinadi."
+      ],
+      "c2": [
+        "В предрассветной тишине старая мечеть казалась вырезанной из камня самой вечностью, неподвластной суете проходящих веков.",
+        "Tong oldidagi sukunatda eski masjid o'tib borayotgan asrlar g'ala-g'ovuriga bo'ysunmaydigan abadiyatning o'zi toshdan yo'nib yasagandek tuyulardi."
       ]
     },
     {
@@ -70,6 +118,22 @@
       "a2": [
         "Рядом с нашим домом есть старая церковь, которую недавно отремонтировали.",
         "Uyimiz yonida yaqinda ta'mirlangan eski cherkov bor."
+      ],
+      "b1": [
+        "Мы зашли в церковь, чтобы посмотреть на старые иконы.",
+        "Eski ikonalarni ko'rish uchun cherkovga kirdik."
+      ],
+      "b2": [
+        "Деревянная церковь, построенная без единого гвоздя, считается одной из достопримечательностей района.",
+        "Birorta ham mixsiz qurilgan yog'och cherkov tumanning diqqatga sazovor joylaridan biri hisoblanadi."
+      ],
+      "c1": [
+        "Небольшая церковь на окраине, долгое время стоявшая заброшенной, была восстановлена силами местных жителей.",
+        "Uzoq vaqt qarovsiz turgan chekkadagi kichik cherkov mahalliy aholi kuchi bilan qayta tiklandi."
+      ],
+      "c2": [
+        "Белоснежная церковь, отражённая в неподвижной глади озера, казалась художнику воплощением той тихой гармонии, которую он искал всю жизнь.",
+        "Ko'lning sokin yuzasida aks etgan oppoq cherkov rassomga butun umri davomida izlagan o'sha osuda uyg'unlikning timsoli bo'lib tuyuldi."
       ]
     },
     {
@@ -87,6 +151,22 @@
       "a2": [
         "Туристы долго фотографировали древний храм на горе.",
         "Sayyohlar tog'dagi qadimiy ibodatxonani uzoq suratga olishdi."
+      ],
+      "b1": [
+        "Гид рассказал, что этот храм стоит здесь больше тысячи лет.",
+        "Gid bu ibodatxona bu yerda ming yildan ortiq vaqtdan beri turganini aytib berdi."
+      ],
+      "b2": [
+        "Археологи, раскопав древний храм, нашли там предметы, которые использовались во время обрядов.",
+        "Arxeologlar qadimiy ibodatxonani qazib ochib, u yerda marosimlarda ishlatilgan buyumlarni topishdi."
+      ],
+      "c1": [
+        "Буддийский храм, обнаруженный на юге страны, свидетельствует о богатом культурном прошлом этих земель.",
+        "Mamlakat janubida topilgan buddaviylik ibodatxonasi bu yerlarning boy madaniy o'tmishidan dalolat beradi."
+      ],
+      "c2": [
+        "Для учёного библиотека была подлинным храмом знания, где каждый том хранил голос давно ушедшего собеседника.",
+        "Olim uchun kutubxona chinakam ilm ibodatxonasi edi, unda har bir jild allaqachon dunyodan o'tgan suhbatdoshning ovozini saqlardi."
       ]
     },
     {
@@ -104,6 +184,22 @@
       "a2": [
         "В этом медресе раньше учились студенты из разных стран.",
         "Ilgari bu madrasada turli mamlakatlardan kelgan talabalar o'qigan."
+      ],
+      "b1": [
+        "Если у тебя есть время, обязательно посмотри медресе на площади Регистан.",
+        "Agar vaqting bo'lsa, Registon maydonidagi madrasalarni albatta ko'r."
+      ],
+      "b2": [
+        "Медресе, в котором раньше изучали математику и астрономию, сейчас используется как культурный центр.",
+        "Ilgari matematika va astronomiya o'rganilgan madrasa hozir madaniyat markazi sifatida foydalanilmoqda."
+      ],
+      "c1": [
+        "Средневековое медресе было не только учебным заведением, но и центром научной жизни, привлекавшим учёных со всего Востока.",
+        "O'rta asrlardagi madrasa nafaqat o'quv yurti, balki butun Sharqdan olimlarni jalb etgan ilmiy hayot markazi ham edi."
+      ],
+      "c2": [
+        "Ансамбль из трёх медресе, обрамляющих площадь, производит впечатление застывшей музыки, в которой каждая арка звучит в унисон с соседней.",
+        "Maydonni o'rab turgan uchta madrasadan iborat majmua qotib qolgan musiqa taassurotini beradi, unda har bir ravoq qo'shnisi bilan hamohang yangraydi."
       ]
     },
     {
@@ -121,6 +217,22 @@
       "a2": [
         "С минарета Калян можно увидеть весь старый город.",
         "Kalon minorasidan butun eski shaharni ko'rish mumkin."
+      ],
+      "b1": [
+        "Мы долго поднимались по узкой лестнице, которая ведёт на вершину минарета.",
+        "Minoraning tepasiga olib boradigan tor zinapoyadan uzoq ko'tarildik."
+      ],
+      "b2": [
+        "Минарет, слегка наклонившийся за века, тем не менее остаётся устойчивым и безопасным.",
+        "Asrlar davomida biroz qiyshaygan minora shunga qaramay mustahkam va xavfsiz bo'lib qolmoqda."
+      ],
+      "c1": [
+        "Благодаря уникальной кладке минарет выдержал множество землетрясений, не получив серьёзных повреждений.",
+        "Noyob g'isht terilishi tufayli minora jiddiy shikastlanmasdan ko'plab zilzilalarga bardosh berdi."
+      ],
+      "c2": [
+        "Устремлённый в небо минарет веками служил путникам ориентиром, подобно маяку, указывающему дорогу кораблям в бескрайнем море песков.",
+        "Osmonga intilgan minora asrlar davomida, cheksiz qum dengizida kemalarga yo'l ko'rsatuvchi mayoqdek, yo'lovchilar uchun mo'ljal bo'lib xizmat qilgan."
       ]
     },
     {
@@ -138,6 +250,22 @@
       "a2": [
         "Голубой купол медресе красиво блестит на солнце, особенно утром.",
         "Madrasaning havorang gumbazi quyoshda, ayniqsa ertalab, chiroyli yaltiraydi."
+      ],
+      "b1": [
+        "Когда мы вошли внутрь, все сразу посмотрели на расписной купол.",
+        "Ichkariga kirganimizda hamma darhol naqshinkor gumbazga qaradi."
+      ],
+      "b2": [
+        "Купол, покрытый бирюзовой плиткой, был восстановлен мастерами, использовавшими старинные технологии.",
+        "Feruza rang koshinlar bilan qoplangan gumbaz qadimiy usullardan foydalangan ustalar tomonidan qayta tiklandi."
+      ],
+      "c1": [
+        "Вследствие сильного ветра часть плитки на куполе отвалилась, поэтому реставраторам пришлось срочно приступить к работе.",
+        "Kuchli shamol oqibatida gumbazdagi koshinlarning bir qismi ko'chib tushdi, shu sababli restavratorlar zudlik bilan ishga kirishishlariga to'g'ri keldi."
+      ],
+      "c2": [
+        "Над городом раскинулся бездонный звёздный купол, и казалось, что сама ночь склонилась над древними улицами, прислушиваясь к их тишине.",
+        "Shahar uzra tubsiz yulduzli gumbaz yoyilgan edi va go'yo tunning o'zi qadimiy ko'chalar sukunatiga quloq solib, ular ustiga engashgandek tuyulardi."
       ]
     },
     {
@@ -155,6 +283,22 @@
       "a2": [
         "В Самарканде мы посетили мавзолей Гур-Эмир, который очень красивый.",
         "Samarqandda juda chiroyli Go'ri Amir maqbarasini ziyorat qildik."
+      ],
+      "b1": [
+        "Экскурсовод сказал, что в этом мавзолее похоронен известный учёный.",
+        "Ekskursovod bu maqbarada mashhur olim dafn etilganini aytdi."
+      ],
+      "b2": [
+        "Мавзолей, украшенный тонкой резьбой по дереву, считается одним из лучших образцов местного зодчества.",
+        "Nozik yog'och o'ymakorligi bilan bezatilgan maqbara mahalliy me'morchilikning eng yaxshi namunalaridan biri hisoblanadi."
+      ],
+      "c1": [
+        "Хотя мавзолей неоднократно перестраивался, исследователям удалось установить, как он выглядел в первоначальном виде.",
+        "Maqbara bir necha bor qayta qurilgan bo'lsa-da, tadqiqotchilar uning dastlabki ko'rinishini aniqlashga muvaffaq bo'lishdi."
+      ],
+      "c2": [
+        "Скромный кирпичный мавзолей, лишённый пышных украшений, поражает зрителя совершенством пропорций, доказывая, что подлинная красота не нуждается в излишествах.",
+        "Dabdabali bezaklardan xoli kamtarona g'isht maqbara mutanosiblikning mukammalligi bilan tomoshabinni hayratga soladi va haqiqiy go'zallik ortiqchalikka muhtoj emasligini isbotlaydi."
       ]
     },
     {
@@ -172,6 +316,22 @@
       "a2": [
         "Старая крепость в Хиве стоит здесь уже несколько веков.",
         "Xivadagi eski qal'a bu yerda bir necha asrdan beri turibdi."
+      ],
+      "b1": [
+        "Мы поднялись на стены крепости, чтобы сделать красивые фотографии.",
+        "Chiroyli suratlar olish uchun qal'a devorlariga chiqdik."
+      ],
+      "b2": [
+        "Крепость, окружённая глубоким рвом, долгое время защищала город от врагов.",
+        "Chuqur xandaq bilan o'ralgan qal'a uzoq vaqt shaharni dushmanlardan himoya qilgan."
+      ],
+      "c1": [
+        "Оказавшись внутри крепости, посетители могут проследить, как менялась жизнь её обитателей на протяжении веков.",
+        "Qal'a ichiga kirgan tashrif buyuruvchilar uning aholisi hayoti asrlar davomida qanday o'zgarganini kuzatishlari mumkin."
+      ],
+      "c2": [
+        "Для неё родной дом всегда оставался неприступной крепостью, за стенами которой не страшны были никакие житейские бури.",
+        "U uchun ota uyi doimo yengilmas qal'a bo'lib qolgan, uning devorlari ortida hech qanday hayotiy bo'ronlar qo'rqinchli emas edi."
       ]
     },
     {
@@ -189,6 +349,22 @@
       "a2": [
         "Экскурсовод рассказал нам историю дворца, где жил хан.",
         "Ekskursiya rahbari bizga xon yashagan saroy tarixini aytib berdi."
+      ],
+      "b1": [
+        "Дворец, который мы видели вчера, был намного больше, чем я думал.",
+        "Kecha ko'rgan saroyimiz men o'ylagandan ancha katta edi."
+      ],
+      "b2": [
+        "Дворец бракосочетания был полностью отремонтирован, поэтому теперь там проводят больше свадеб.",
+        "Nikoh saroyi to'liq ta'mirlandi, shuning uchun endi u yerda ko'proq to'ylar o'tkazilmoqda."
+      ],
+      "c1": [
+        "Летний дворец правителя, расположенный за городскими стенами, поражает гостей сочетанием восточных и европейских мотивов.",
+        "Shahar devorlaridan tashqarida joylashgan hukmdorning yozgi saroyi mehmonlarni sharq va yevropa naqshlarining uyg'unligi bilan hayratga soladi."
+      ],
+      "c2": [
+        "Роскошный дворец, некогда служивший символом могущества династии, со временем превратился в немое напоминание о бренности земной власти.",
+        "Bir vaqtlar sulola qudratining ramzi bo'lib xizmat qilgan hashamatli saroy vaqt o'tishi bilan dunyoviy hokimiyatning o'tkinchiligi haqidagi soqov eslatmaga aylandi."
       ]
     },
     {
@@ -206,6 +382,22 @@
       "a2": [
         "Мы поднялись на башню, чтобы посмотреть на город сверху.",
         "Shaharga tepadan qarash uchun minoraga chiqdik."
+      ],
+      "b1": [
+        "Часы на башне показывают неправильное время уже неделю.",
+        "Minoradagi soat bir haftadan beri noto'g'ri vaqtni ko'rsatmoqda."
+      ],
+      "b2": [
+        "Если бы башню не укрепили вовремя, она могла бы разрушиться после землетрясения.",
+        "Agar minora o'z vaqtida mustahkamlanmaganida, zilziladan keyin qulashi mumkin edi."
+      ],
+      "c1": [
+        "Сторожевая башня, возведённая на перекрёстке торговых путей, позволяла заранее замечать приближающиеся караваны.",
+        "Savdo yo'llari chorrahasida qurilgan qorovul minorasi yaqinlashib kelayotgan karvonlarni oldindan payqash imkonini bergan."
+      ],
+      "c2": [
+        "Учёный, по словам коллег, давно заперся в башне из слоновой кости и перестал замечать, чем живут обычные люди за её стенами.",
+        "Hamkasblarining so'zlariga ko'ra, olim allaqachon fil suyagidan qurilgan minoraga qamalib olgan va uning devorlari ortida oddiy odamlar nima bilan yashayotganini payqamay qo'ygan."
       ]
     },
     {
@@ -223,6 +415,22 @@
       "a2": [
         "Встретимся у памятника Навои в центре города в пять часов.",
         "Soat beshda shahar markazidagi Navoiy haykali yonida uchrashamiz."
+      ],
+      "b1": [
+        "Около памятника всегда много туристов, которые делают фотографии.",
+        "Haykal yonida doim surat oladigan sayyohlar ko'p bo'ladi."
+      ],
+      "b2": [
+        "Памятник, установленный в честь известного поэта, стал любимым местом встреч молодёжи.",
+        "Mashhur shoir sharafiga o'rnatilgan haykal yoshlarning sevimli uchrashuv joyiga aylandi."
+      ],
+      "c1": [
+        "Этот комплекс признан памятником архитектуры, вследствие чего любые изменения его облика требуют специального разрешения.",
+        "Bu majmua me'moriy yodgorlik deb tan olingan, shu sababli uning ko'rinishidagi har qanday o'zgarish maxsus ruxsatni talab qiladi."
+      ],
+      "c2": [
+        "Лучшим памятником великому писателю стали не бронзовые статуи на площадях, а книги, которые до сих пор читают и перечитывают новые поколения.",
+        "Buyuk yozuvchiga eng yaxshi yodgorlik maydonlardagi bronza haykallar emas, balki hozirgacha yangi avlodlar o'qib, qayta o'qiyotgan kitoblar bo'ldi."
       ]
     },
     {
@@ -240,6 +448,22 @@
       "a2": [
         "Летом дети любят играть около фонтана, потому что там прохладно.",
         "Yozda bolalar favvora yonida o'ynashni yaxshi ko'radi, chunki u yer salqin."
+      ],
+      "b1": [
+        "Вечером фонтан включают, и он светится разными цветами.",
+        "Kechqurun favvora yoqiladi va u turli ranglarda yonib turadi."
+      ],
+      "b2": [
+        "Фонтан, построенный в центре площади, не только украшает город, но и освежает воздух в жару.",
+        "Maydon markazida qurilgan favvora nafaqat shaharni bezaydi, balki jaziramada havoni ham salqinlashtiradi."
+      ],
+      "c1": [
+        "Ввиду экономии воды городские власти решили, что фонтаны будут работать только в вечерние часы.",
+        "Suvni tejash maqsadida shahar ma'muriyati favvoralar faqat kechki soatlarda ishlashiga qaror qildi."
+      ],
+      "c2": [
+        "Из уст оратора лился неиссякаемый фонтан красноречия, однако за изящными фразами слушатели так и не смогли уловить ни одной конкретной мысли.",
+        "Notiqning og'zidan so'z san'atining tuganmas favvorasi oqardi, biroq tinglovchilar nafis iboralar ortidan birorta ham aniq fikrni ilg'ay olishmadi."
       ]
     },
     {
@@ -257,6 +481,22 @@
       "a2": [
         "Студенты часто готовятся к экзаменам в университетской библиотеке.",
         "Talabalar ko'pincha imtihonlarga universitet kutubxonasida tayyorlanadi."
+      ],
+      "b1": [
+        "Я взял в библиотеке книгу, которую мне посоветовал учитель.",
+        "Kutubxonadan o'qituvchim maslahat bergan kitobni oldim."
+      ],
+      "b2": [
+        "Многие библиотеки, перейдя на электронные каталоги, стали удобнее для читателей.",
+        "Ko'plab kutubxonalar elektron kataloglarga o'tib, o'quvchilar uchun qulayroq bo'ldi."
+      ],
+      "c1": [
+        "Городская библиотека, несмотря на развитие интернета, по-прежнему остаётся важным центром культурной жизни района.",
+        "Shahar kutubxonasi internet rivojlanishiga qaramay, hamon tuman madaniy hayotining muhim markazi bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Домашняя библиотека профессора, собранная за полвека скитаний по букинистическим лавкам, могла бы стать предметом зависти любого университета.",
+        "Professorning yarim asr davomida eski kitob do'konlarini kezib yig'gan uy kutubxonasi har qanday universitetning havasini keltirishi mumkin edi."
       ]
     },
     {
@@ -274,6 +514,22 @@
       "a2": [
         "Вчера вечером мы долго гуляли в парке и ели мороженое.",
         "Kecha kechqurun parkda uzoq sayr qilib, muzqaymoq yedik."
+      ],
+      "b1": [
+        "Если завтра будет хорошая погода, мы устроим пикник в парке.",
+        "Agar ertaga havo yaxshi bo'lsa, bog'da piknik uyushtiramiz."
+      ],
+      "b2": [
+        "Парк, который раньше был заброшен, после реконструкции стал любимым местом семейного отдыха.",
+        "Ilgari qarovsiz qolgan bog' qayta qurilgandan so'ng oilaviy dam olishning sevimli joyiga aylandi."
+      ],
+      "c1": [
+        "Городские парки играют ключевую роль в улучшении экологической обстановки, поэтому их сокращение вызывает обеспокоенность жителей.",
+        "Shahar bog'lari ekologik vaziyatni yaxshilashda muhim rol o'ynaydi, shu sababli ularning qisqarishi aholining xavotiriga sabab bo'lmoqda."
+      ],
+      "c2": [
+        "Осенний парк, утопающий в золоте опавших листьев, располагал к неспешным размышлениям о том, как быстротечно всё в этом мире.",
+        "To'kilgan barglar oltiniga cho'mgan kuzgi bog' bu dunyoda hamma narsa naqadar o'tkinchi ekani haqida shoshilmasdan o'ylashga undardi."
       ]
     },
     {
@@ -291,6 +547,22 @@
       "a2": [
         "В обеденный перерыв я сижу в сквере, который рядом с офисом.",
         "Tushlik tanaffusida ofis yonidagi xiyobonda o'tiraman."
+      ],
+      "b1": [
+        "Мы договорились встретиться в сквере после уроков.",
+        "Darslardan keyin xiyobonda uchrashishga kelishib oldik."
+      ],
+      "b2": [
+        "Жители добились того, чтобы на месте парковки разбили небольшой сквер с цветами.",
+        "Aholi avtoturargoh o'rnida gulli kichik xiyobon barpo etilishiga erishdi."
+      ],
+      "c1": [
+        "Уютный сквер, затерянный среди многоэтажек, служит для местных жителей настоящим островком тишины.",
+        "Ko'p qavatli uylar orasida yashiringan shinam xiyobon mahalliy aholi uchun haqiqiy sokinlik orolchasi bo'lib xizmat qiladi."
+      ],
+      "c2": [
+        "По вечерам в сквере собирались пожилые шахматисты, и их неторопливые партии, казалось, отсчитывали время иначе, чем часы на соседней башне.",
+        "Kechqurunlari xiyobonda keksa shaxmatchilar to'planishardi va ularning shoshilmas o'yinlari go'yo vaqtni qo'shni minoradagi soatdan boshqacha sanardi."
       ]
     },
     {
@@ -308,6 +580,22 @@
       "a2": [
         "Вечером мы гуляли по набережной и смотрели на реку.",
         "Kechqurun sohil bo'yida sayr qilib, daryoga qaradik."
+      ],
+      "b1": [
+        "Новая набережная мне нравится больше, чем старая, потому что там много деревьев.",
+        "Yangi sohil bo'yi menga eskisidan ko'ra ko'proq yoqadi, chunki u yerda daraxtlar ko'p."
+      ],
+      "b2": [
+        "После того как набережную реконструировали, там появились велодорожки и летние кафе.",
+        "Sohil bo'yi qayta qurilgandan keyin u yerda velosiped yo'laklari va yozgi kafelar paydo bo'ldi."
+      ],
+      "c1": [
+        "Набережная, протянувшаяся вдоль канала на несколько километров, стала излюбленным местом для вечерних пробежек.",
+        "Kanal bo'ylab bir necha kilometrga cho'zilgan sohil bo'yi kechki yugurishlar uchun sevimli joyga aylandi."
+      ],
+      "c2": [
+        "Пустынная набережная, освещённая редкими фонарями, отражалась в чёрной воде так зыбко, будто весь город был лишь миражом, готовым растаять с первым лучом солнца.",
+        "Siyrak fonarlar yoritgan huvillagan sohil bo'yi qora suvda shunchalik beqaror aks etardiki, go'yo butun shahar quyoshning ilk nuri bilan erib ketishga tayyor sarob edi."
       ]
     },
     {
@@ -325,6 +613,22 @@
       "a2": [
         "В новом кинотеатре удобные кресла и большой экран.",
         "Yangi kinoteatrda qulay o'rindiqlar va katta ekran bor."
+      ],
+      "b1": [
+        "Я позвонил другу и сказал, что жду его около кинотеатра.",
+        "Do'stimga qo'ng'iroq qilib, uni kinoteatr yonida kutayotganimni aytdim."
+      ],
+      "b2": [
+        "Кинотеатр, работавший в нашем районе много лет, закрылся, поскольку люди стали смотреть фильмы дома.",
+        "Tumanimizda ko'p yillar ishlagan kinoteatr yopildi, chunki odamlar filmlarni uyda ko'radigan bo'lishdi."
+      ],
+      "c1": [
+        "Небольшой кинотеатр, специализирующийся на авторском кино, сумел сохранить постоянную аудиторию, несмотря на конкуренцию со стороны онлайн-сервисов.",
+        "Mualliflik kinosiga ixtisoslashgan kichik kinoteatr onlayn xizmatlar raqobatiga qaramay doimiy tomoshabinlarini saqlab qolishga muvaffaq bo'ldi."
+      ],
+      "c2": [
+        "Старый кинотеатр с потёртыми бархатными креслами пробуждал в зрителях ностальгию по тем временам, когда поход в кино был настоящим событием.",
+        "Eskirgan baxmal o'rindiqli qadimgi kinoteatr tomoshabinlarda kinoga borish haqiqiy voqea bo'lgan o'sha zamonlarga sog'inch uyg'otardi."
       ]
     },
     {
@@ -342,6 +646,22 @@
       "a2": [
         "В галерее открылась выставка молодых узбекских художников.",
         "Galereyada yosh o'zbek rassomlarining ko'rgazmasi ochildi."
+      ],
+      "b1": [
+        "Нигора хочет, чтобы её картины показали в известной галерее.",
+        "Nigora rasmlarining mashhur galereyada ko'rsatilishini xohlaydi."
+      ],
+      "b2": [
+        "Галерея, открывшаяся в прошлом году, уже провела несколько успешных выставок современного искусства.",
+        "O'tgan yili ochilgan galereya allaqachon zamonaviy san'atning bir nechta muvaffaqiyatli ko'rgazmalarini o'tkazdi."
+      ],
+      "c1": [
+        "Частная галерея, поддерживающая начинающих художников, предоставляет им возможность заявить о себе без значительных затрат.",
+        "Yosh rassomlarni qo'llab-quvvatlaydigan xususiy galereya ularga katta xarajatlarsiz o'zlarini tanitish imkonini beradi."
+      ],
+      "c2": [
+        "Роман представляет собой целую галерею человеческих типов, каждый из которых выписан с такой точностью, что читатель невольно узнаёт в них своих знакомых.",
+        "Roman inson tiplarining butun bir galereyasidan iborat bo'lib, ularning har biri shunchalik aniq tasvirlanganki, o'quvchi beixtiyor ularda o'z tanishlarini taniydi."
       ]
     },
     {
@@ -359,6 +679,22 @@
       "a2": [
         "В воскресенье мы повезём детей в зоопарк смотреть на слонов.",
         "Yakshanba kuni bolalarni fillarni ko'rish uchun hayvonot bog'iga olib boramiz."
+      ],
+      "b1": [
+        "В зоопарке появился маленький жираф, и все хотят его увидеть.",
+        "Hayvonot bog'ida kichkina jirafa paydo bo'ldi va hamma uni ko'rishni xohlaydi."
+      ],
+      "b2": [
+        "Современный зоопарк должен не просто показывать животных, но и заботиться о сохранении редких видов.",
+        "Zamonaviy hayvonot bog'i shunchaki hayvonlarni ko'rsatibgina qolmay, noyob turlarni saqlab qolish haqida ham qayg'urishi kerak."
+      ],
+      "c1": [
+        "Благодаря новой программе зоопарк перешёл к просторным вольерам, максимально приближенным к естественной среде обитания животных.",
+        "Yangi dastur tufayli hayvonot bog'i hayvonlarning tabiiy yashash muhitiga imkon qadar yaqin bo'lgan keng qo'ralarga o'tdi."
+      ],
+      "c2": [
+        "Когда в квартире одновременно оказались трое детей, две собаки и попугай, бабушка со вздохом заметила, что у неё теперь настоящий зоопарк.",
+        "Xonadonda bir vaqtning o'zida uchta bola, ikkita it va to'tiqush paydo bo'lganda, buvi xo'rsinib, endi uyida haqiqiy hayvonot bog'i borligini aytdi."
       ]
     },
     {
@@ -376,6 +712,22 @@
       "a2": [
         "Когда я был маленьким, папа часто водил меня в цирк.",
         "Kichikligimda dadam meni tez-tez sirkka olib borardi."
+      ],
+      "b1": [
+        "Билеты в цирк закончились, поэтому мы пойдём туда в следующую субботу.",
+        "Sirkka chiptalar tugab qoldi, shuning uchun u yerga kelasi shanba boramiz."
+      ],
+      "b2": [
+        "Цирк, отказавшийся от выступлений с дикими животными, сделал ставку на акробатов и клоунов.",
+        "Yovvoyi hayvonlar ishtirokidagi chiqishlardan voz kechgan sirk akrobatlar va masxarabozlarga tayandi."
+      ],
+      "c1": [
+        "Цирковое искусство требует многолетней подготовки, поэтому артисты цирка нередко начинают тренироваться с раннего детства.",
+        "Sirk san'ati ko'p yillik tayyorgarlikni talab qiladi, shuning uchun sirk artistlari ko'pincha erta bolalikdan mashq qila boshlaydi."
+      ],
+      "c2": [
+        "Обсуждение, которое должно было быть серьёзным, превратилось в настоящий цирк: участники перебивали друг друга и спорили о мелочах.",
+        "Jiddiy bo'lishi kerak bo'lgan muhokama haqiqiy sirkka aylandi: ishtirokchilar bir-birining gapini bo'lib, mayda-chuyda narsalar ustida bahslashishdi."
       ]
     },
     {
@@ -393,6 +745,22 @@
       "a2": [
         "Каждое утро я отвожу дочку в детский сад, а потом еду на работу.",
         "Har kuni ertalab qizimni bolalar bog'chasiga olib boraman, keyin ishga ketaman."
+      ],
+      "b1": [
+        "Мы выбрали детский сад, который находится рядом с нашей работой.",
+        "Ishxonamiz yaqinida joylashgan bolalar bog'chasini tanladik."
+      ],
+      "b2": [
+        "Детский сад, оборудованный современными игровыми комнатами, помогает детям быстрее адаптироваться к коллективу.",
+        "Zamonaviy o'yin xonalari bilan jihozlangan bolalar bog'chasi bolalarning jamoaga tezroq moslashishiga yordam beradi."
+      ],
+      "c1": [
+        "Нехватка мест в государственных детских садах вынуждает многих родителей обращаться в частные учреждения.",
+        "Davlat bolalar bog'chalarida joy yetishmasligi ko'plab ota-onalarni xususiy muassasalarga murojaat qilishga majbur qilmoqda."
+      ],
+      "c2": [
+        "Наблюдая за тем, как взрослые коллеги ссорятся из-за кресла у окна, начальник с иронией заметил, что попал не в офис, а в детский сад.",
+        "Katta yoshli hamkasblarning deraza yonidagi kreslo uchun janjallashayotganini kuzatar ekan, boshliq kinoya bilan o'zini ofisga emas, bolalar bog'chasiga tushib qolganini aytdi."
       ]
     },
     {
@@ -410,6 +778,22 @@
       "a2": [
         "В первый год учёбы я жил в общежитии с двумя друзьями.",
         "O'qishning birinchi yilida ikki do'stim bilan yotoqxonada yashadim."
+      ],
+      "b1": [
+        "Фаррух сказал, что в общежитии нельзя готовить в комнатах.",
+        "Farrux yotoqxonada xonalarda ovqat pishirish mumkin emasligini aytdi."
+      ],
+      "b2": [
+        "Получив место в общежитии, первокурсники могут сэкономить деньги, которые иначе ушли бы на аренду.",
+        "Yotoqxonadan joy olgan birinchi kurs talabalari aks holda ijaraga ketadigan pulni tejashlari mumkin."
+      ],
+      "c1": [
+        "Университет приступил к строительству нового общежития, поскольку старое уже не отвечает современным требованиям комфорта.",
+        "Universitet yangi yotoqxona qurilishiga kirishdi, chunki eskisi endi zamonaviy qulaylik talablariga javob bermaydi."
+      ],
+      "c2": [
+        "Годы, проведённые в шумном общежитии, где делили последний кусок хлеба и спорили до рассвета, он впоследствии называл лучшей школой жизни.",
+        "Oxirgi burda nonni baham ko'rib, tong otguncha bahslashgan shovqinli yotoqxonada o'tkazgan yillarini u keyinchalik eng yaxshi hayot maktabi deb atardi."
       ]
     },
     {
@@ -427,6 +811,22 @@
       "a2": [
         "Новое здание мэрии построили на главной площади города.",
         "Shahar hokimiyatining yangi binosi shaharning bosh maydonida qurildi."
+      ],
+      "b1": [
+        "Чтобы получить разрешение на праздник во дворе, нужно написать заявление в мэрию.",
+        "Hovlida bayram o'tkazishga ruxsat olish uchun shahar hokimiyatiga ariza yozish kerak."
+      ],
+      "b2": [
+        "Мэрия, получив множество жалоб от жителей, пообещала отремонтировать дороги до конца лета.",
+        "Aholidan ko'plab shikoyatlar olgan shahar hokimiyati yoz oxirigacha yo'llarni ta'mirlashga va'da berdi."
+      ],
+      "c1": [
+        "По инициативе мэрии в городе была запущена программа озеленения, направленная на создание новых зон отдыха.",
+        "Shahar hokimiyati tashabbusi bilan shaharda yangi dam olish hududlarini yaratishga qaratilgan ko'kalamzorlashtirish dasturi ishga tushirildi."
+      ],
+      "c2": [
+        "Открытые слушания в мэрии, задуманные как диалог с горожанами, на деле стали скорее формальностью, нежели подлинным инструментом участия.",
+        "Shahar aholisi bilan muloqot sifatida o'ylab topilgan hokimiyatdagi ochiq tinglovlar amalda haqiqiy ishtirok vositasidan ko'ra ko'proq rasmiyatchilikka aylandi."
       ]
     },
     {
@@ -444,6 +844,22 @@
       "a2": [
         "Мой брат работает в суде, поэтому он хорошо знает законы.",
         "Akam sudda ishlaydi, shuning uchun qonunlarni yaxshi biladi."
+      ],
+      "b1": [
+        "Соседи не смогли договориться и решили обратиться в суд.",
+        "Qo'shnilar kelisha olmadi va sudga murojaat qilishga qaror qilishdi."
+      ],
+      "b2": [
+        "Суд, рассмотрев все документы, признал, что компания должна вернуть клиенту деньги.",
+        "Sud barcha hujjatlarni ko'rib chiqib, kompaniya mijozga pulni qaytarishi kerakligini tan oldi."
+      ],
+      "c1": [
+        "Новое здание суда спроектировано так, чтобы обеспечить открытость процессов и удобство для всех участников.",
+        "Sudning yangi binosi jarayonlarning ochiqligi va barcha ishtirokchilar uchun qulaylikni ta'minlaydigan qilib loyihalangan."
+      ],
+      "c2": [
+        "Писатель понимал, что окончательный суд над его книгой вынесут не критики, а время, беспристрастное и неумолимое.",
+        "Yozuvchi kitobi ustidan yakuniy hukmni tanqidchilar emas, balki xolis va shafqatsiz vaqt chiqarishini tushunardi."
       ]
     },
     {
@@ -461,6 +877,22 @@
       "a2": [
         "Чтобы получить визу, мне нужно пойти в посольство в понедельник.",
         "Viza olish uchun dushanba kuni elchixonaga borishim kerak."
+      ],
+      "b1": [
+        "В посольстве мне сказали, что виза будет готова через неделю.",
+        "Elchixonada menga viza bir haftadan keyin tayyor bo'lishini aytishdi."
+      ],
+      "b2": [
+        "Посольство, организовав вечер национальной кухни, познакомило гостей с традициями своей страны.",
+        "Elchixona milliy taomlar kechasini tashkil etib, mehmonlarni o'z mamlakati an'analari bilan tanishtirdi."
+      ],
+      "c1": [
+        "В случае утраты паспорта за границей гражданину следует незамедлительно обратиться в посольство своей страны.",
+        "Chet elda pasport yo'qolgan taqdirda fuqaro zudlik bilan o'z mamlakati elchixonasiga murojaat qilishi lozim."
+      ],
+      "c2": [
+        "Особняк, в котором ныне располагается посольство, когда-то принадлежал богатому купцу, и в его стенах до сих пор ощущается дух ушедшей эпохи.",
+        "Hozir elchixona joylashgan qasr bir vaqtlar boy savdogarga tegishli bo'lgan va uning devorlarida hamon o'tgan davr ruhi sezilib turadi."
       ]
     },
     {
@@ -478,6 +910,22 @@
       "a2": [
         "В супермаркете продукты дороже, чем на базаре, но это удобнее.",
         "Supermarketda mahsulotlar bozordagidan qimmatroq, lekin bu qulayroq."
+      ],
+      "b1": [
+        "Если пойдёшь в супермаркет, купи, пожалуйста, молоко и хлеб.",
+        "Agar supermarketga borsang, iltimos, sut va non olib kel."
+      ],
+      "b2": [
+        "Открыв супермаркет рядом с нашим домом, компания сделала жизнь жителей района гораздо удобнее.",
+        "Uyimiz yonida supermarket ochib, kompaniya tuman aholisining hayotini ancha qulay qildi."
+      ],
+      "c1": [
+        "Крупные супермаркеты, предлагая широкий ассортимент по сниженным ценам, постепенно вытесняют небольшие семейные магазины.",
+        "Arzonlashtirilgan narxlarda keng assortiment taklif qilayotgan yirik supermarketlar kichik oilaviy do'konlarni asta-sekin siqib chiqarmoqda."
+      ],
+      "c2": [
+        "Блуждая между бесконечными полками супермаркета, она вдруг поймала себя на мысли, что изобилие выбора не столько радует, сколько утомляет.",
+        "Supermarketning cheksiz javonlari orasida kezib yurib, u birdan tanlov ko'pligi quvontirishdan ko'ra ko'proq charchatishini angladi."
       ]
     },
     {
@@ -495,6 +943,22 @@
       "a2": [
         "В выходные в торговом центре всегда очень много людей.",
         "Dam olish kunlari savdo markazida doim odam juda ko'p bo'ladi."
+      ],
+      "b1": [
+        "Дилноза купила платье в торговом центре, который открылся на прошлой неделе.",
+        "Dilnoza o'tgan hafta ochilgan savdo markazidan ko'ylak sotib oldi."
+      ],
+      "b2": [
+        "Торговый центр, построенный на окраине, привлекает покупателей бесплатной парковкой и кинотеатром.",
+        "Shahar chekkasida qurilgan savdo markazi xaridorlarni bepul avtoturargoh va kinoteatr bilan o'ziga jalb qiladi."
+      ],
+      "c1": [
+        "Для многих подростков торговый центр стал не столько местом покупок, сколько пространством для общения и досуга.",
+        "Ko'plab o'smirlar uchun savdo markazi xarid qilish joyidan ko'ra ko'proq muloqot va hordiq maskaniga aylandi."
+      ],
+      "c2": [
+        "Сверкающий стеклом торговый центр, выросший на месте старого рынка, стал символом перемен, которые одних горожан радуют, а других заставляют тосковать о прошлом.",
+        "Eski bozor o'rnida qad rostlagan oynalari yaltirab turgan savdo markazi shahar aholisining bir qismini quvontiradigan, boshqalarini esa o'tmishni sog'inishga majbur qiladigan o'zgarishlar ramziga aylandi."
       ]
     },
     {
@@ -512,6 +976,22 @@
       "a2": [
         "Вчера я ходил в парикмахерскую, которая недавно открылась у нас.",
         "Kecha bizda yaqinda ochilgan sartaroshxonaga bordim."
+      ],
+      "b1": [
+        "В парикмахерской была очередь, поэтому я решил прийти завтра.",
+        "Sartaroshxonada navbat bor edi, shuning uchun ertaga kelishga qaror qildim."
+      ],
+      "b2": [
+        "Записавшись в парикмахерскую через приложение, можно не тратить время на ожидание.",
+        "Ilova orqali sartaroshxonaga yozilib, kutishga vaqt sarflamaslik mumkin."
+      ],
+      "c1": [
+        "Небольшая парикмахерская на углу, существующая уже несколько десятилетий, давно стала своеобразным клубом для жителей квартала.",
+        "Bir necha o'n yillardan beri mavjud bo'lgan burchakdagi kichik sartaroshxona allaqachon mavze aholisi uchun o'ziga xos klubga aylangan."
+      ],
+      "c2": [
+        "В старой парикмахерской, пропахшей одеколоном, новости района обсуждались с такой обстоятельностью, что ей могла бы позавидовать любая газета.",
+        "Odekolon hidi singib ketgan eski sartaroshxonada tuman yangiliklari shunchalik batafsil muhokama qilinardiki, bunga har qanday gazeta havas qilishi mumkin edi."
       ]
     },
     {
@@ -529,6 +1009,22 @@
       "a2": [
         "Я купил воду и карту города в киоске около вокзала.",
         "Vokzal yonidagi kioskdan suv va shahar xaritasini sotib oldim."
+      ],
+      "b1": [
+        "Киоск, где я всегда покупаю газеты, сегодня почему-то закрыт.",
+        "Men doim gazeta sotib oladigan kiosk bugun negadir yopiq."
+      ],
+      "b2": [
+        "Многие газетные киоски, не выдержав конкуренции с интернетом, были закрыты или стали продавать кофе.",
+        "Internet bilan raqobatga bardosh bera olmagan ko'plab gazeta kiosklari yopildi yoki qahva sotishga o'tdi."
+      ],
+      "c1": [
+        "По решению городских властей устаревшие киоски заменили на современные павильоны, выполненные в едином архитектурном стиле.",
+        "Shahar ma'muriyati qaroriga ko'ra eskirgan kiosklar yagona me'moriy uslubda bajarilgan zamonaviy pavilonlar bilan almashtirildi."
+      ],
+      "c2": [
+        "Неприметный киоск у остановки, где пожилая продавщица десятилетиями торговала журналами, был для целого района своего рода информационным центром.",
+        "Keksa sotuvchi ayol o'n yillar davomida jurnal sotgan bekat yonidagi ko'zga tashlanmaydigan kiosk butun bir tuman uchun o'ziga xos axborot markazi edi."
       ]
     },
     {
@@ -546,6 +1042,22 @@
       "a2": [
         "Из окна небоскрёба весь Ташкент выглядит совсем маленьким.",
         "Osmono'par bino derazasidan butun Toshkent juda kichkina ko'rinadi."
+      ],
+      "b1": [
+        "Мой брат работает в небоскрёбе, где офис находится на тридцатом этаже.",
+        "Akam osmono'par binoda ishlaydi, uning ofisi o'ttizinchi qavatda joylashgan."
+      ],
+      "b2": [
+        "Строительство небоскрёбов в сейсмических зонах требует особых технологий, которые делают здания устойчивыми.",
+        "Seysmik hududlarda osmono'par binolar qurish ularni mustahkam qiladigan maxsus texnologiyalarni talab qiladi."
+      ],
+      "c1": [
+        "Хотя небоскрёбы позволяют экономить городскую землю, их чрезмерное количество может нарушить исторический облик города.",
+        "Osmono'par binolar shahar yerini tejash imkonini bersa-da, ularning haddan tashqari ko'pligi shaharning tarixiy qiyofasini buzishi mumkin."
+      ],
+      "c2": [
+        "Стеклянные небоскрёбы делового квартала, холодно отражающие закатное небо, казались памятниками эпохи, в которой время стало самой дорогой валютой.",
+        "Ishbilarmonlar mavzesining kun botishidagi osmonni sovuq aks ettiruvchi shisha osmono'par binolari vaqt eng qimmat valyutaga aylangan davrning yodgorliklaridek tuyulardi."
       ]
     },
     {
@@ -563,6 +1075,22 @@
       "a2": [
         "Каждую весну мы ездим на кладбище, чтобы навестить могилу дедушки.",
         "Har bahorda bobomning qabrini ziyorat qilish uchun qabristonga boramiz."
+      ],
+      "b1": [
+        "Перед праздником мы ездили на кладбище, чтобы убрать могилы родственников.",
+        "Bayram oldidan qarindoshlarimizning qabrlarini tozalash uchun qabristonga bordik."
+      ],
+      "b2": [
+        "Старое кладбище, где похоронены известные поэты и учёные, стало местом, которое посещают туристы.",
+        "Mashhur shoir va olimlar dafn etilgan eski qabriston sayyohlar tashrif buyuradigan joyga aylandi."
+      ],
+      "c1": [
+        "Историки, изучая надписи на надгробиях старого кладбища, смогли восстановить имена многих забытых жителей города.",
+        "Tarixchilar eski qabristondagi qabr toshlaridagi yozuvlarni o'rganib, shaharning ko'plab unutilgan aholisi ismlarini tiklay olishdi."
+      ],
+      "c2": [
+        "Во дворе фабрики громоздилось настоящее кладбище старой техники, ржавые остовы которой молча свидетельствовали о закате целой отрасли.",
+        "Fabrika hovlisida eski texnikaning haqiqiy qabristoni uyilib yotar, ularning zanglagan skeletlari butun bir sohaning so'nishidan jimgina guvohlik berardi."
       ]
     },
     {
@@ -580,6 +1108,22 @@
       "a2": [
         "В нашем дворе растёт большое дерево, под которым отдыхают соседи.",
         "Hovlimizda katta daraxt o'sadi, uning tagida qo'shnilar dam oladi."
+      ],
+      "b1": [
+        "Летом вся семья ужинает во дворе, потому что там прохладно.",
+        "Yozda butun oila hovlida kechki ovqat qiladi, chunki u yer salqin."
+      ],
+      "b2": [
+        "Двор, засаженный виноградом и гранатами, превращался летом в уютное место для семейных встреч.",
+        "Uzum va anor ekilgan hovli yozda oilaviy uchrashuvlar uchun shinam joyga aylanardi."
+      ],
+      "c1": [
+        "Традиционный узбекский дом строился вокруг внутреннего двора, служившего центром семейной жизни и защищавшего от посторонних глаз.",
+        "An'anaviy o'zbek uyi oilaviy hayot markazi bo'lib xizmat qilgan va begona ko'zlardan himoya qilgan ichki hovli atrofida qurilardi."
+      ],
+      "c2": [
+        "В детстве наш двор казался целой вселенной, где каждый угол таил загадку, а каждое лето обещало приключения, о которых потом вспоминают всю жизнь.",
+        "Bolaligimizda hovlimiz butun bir olamdek tuyulardi, unda har bir burchak sir yashirar, har bir yoz esa keyin butun umr eslanadigan sarguzashtlarni va'da qilardi."
       ]
     },
     {
@@ -597,6 +1141,22 @@
       "a2": [
         "Я забыл ключ от подъезда и долго ждал соседей на улице.",
         "Podyezd kalitini unutib, ko'chada qo'shnilarni uzoq kutdim."
+      ],
+      "b1": [
+        "В нашем подъезде поставили новую дверь, которая открывается специальным ключом.",
+        "Podyezdimizga maxsus kalit bilan ochiladigan yangi eshik o'rnatishdi."
+      ],
+      "b2": [
+        "Жильцы, собрав деньги, сами покрасили стены в подъезде и поставили цветы на подоконниках.",
+        "Uy aholisi pul yig'ib, podyezd devorlarini o'zlari bo'yashdi va deraza tokchalariga gullar qo'yishdi."
+      ],
+      "c1": [
+        "Чистота в подъезде во многом зависит от ответственности самих жителей, а не только от работы управляющей компании.",
+        "Podyezddagi tozalik ko'p jihatdan boshqaruv kompaniyasining ishigagina emas, balki aholining o'z mas'uliyatiga ham bog'liq."
+      ],
+      "c2": [
+        "Тёмный подъезд старого дома, пахнущий сыростью и чужими обедами, хранил столько историй, что его стены могли бы стать соавторами не одного романа.",
+        "Namlik va begona tushliklar hidi anqib turgan eski uyning qorong'i podyezdi shunchalik ko'p voqealarni saqlardiki, uning devorlari bitta emas, bir nechta romanning hammuallifi bo'lishi mumkin edi."
       ]
     },
     {
@@ -614,6 +1174,22 @@
       "a2": [
         "Старые вещи и велосипеды мы храним в подвале.",
         "Eski buyumlar va velosipedlarni yerto'lada saqlaymiz."
+      ],
+      "b1": [
+        "Папа сказал, что зимой картошку лучше хранить в подвале.",
+        "Dadam qishda kartoshkani yerto'lada saqlash yaxshiroq ekanini aytdi."
+      ],
+      "b2": [
+        "Подвал, затопленный после сильного дождя, пришлось осушать несколько дней.",
+        "Kuchli yomg'irdan keyin suv bosgan yerto'lani bir necha kun quritishga to'g'ri keldi."
+      ],
+      "c1": [
+        "Молодые предприниматели переоборудовали заброшенный подвал в уютную кофейню, сохранив при этом старинную кирпичную кладку.",
+        "Yosh tadbirkorlar tashlandiq yerto'lani qadimiy g'isht terilishini saqlab qolgan holda shinam qahvaxonaga aylantirishdi."
+      ],
+      "c2": [
+        "Создавалось впечатление, что все неудобные вопросы руководство предпочитало прятать в подвал, надеясь, что о них со временем забудут.",
+        "Rahbariyat barcha noqulay savollarni vaqt o'tib unutilib ketar degan umidda yerto'laga yashirishni afzal ko'rayotgandek taassurot paydo bo'lardi."
       ]
     },
     {
@@ -633,6 +1209,22 @@
       "a2": [
         "Вход в музей бесплатный для студентов и детей.",
         "Talabalar va bolalar uchun muzeyga kirish bepul."
+      ],
+      "b1": [
+        "Главный вход сегодня закрыт, поэтому заходите, пожалуйста, с другой стороны.",
+        "Asosiy kirish bugun yopiq, shuning uchun iltimos, boshqa tomondan kiring."
+      ],
+      "b2": [
+        "При входе в здание каждый посетитель должен показать пропуск охраннику.",
+        "Binoga kirishda har bir tashrif buyuruvchi qo'riqchiga ruxsatnomasini ko'rsatishi kerak."
+      ],
+      "c1": [
+        "Для удобства людей с ограниченными возможностями у входа в музей установили пандус и автоматические двери.",
+        "Imkoniyati cheklangan odamlar qulayligi uchun muzeyga kirish joyida pandus va avtomatik eshiklar o'rnatildi."
+      ],
+      "c2": [
+        "Скромный, почти незаметный вход в мастерскую никак не предвещал того великолепия, которое открывалось глазам гостя, стоило ему переступить порог.",
+        "Ustaxonaga kamtarona, deyarli ko'rinmaydigan kirish joyi mehmon ostonadan hatlashi bilanoq ko'z oldida namoyon bo'ladigan ajoyiblikdan aslo darak bermasdi."
       ]
     },
     {
@@ -652,6 +1244,22 @@
       "a2": [
         "Извините, вы не знаете, где выход к станции метро?",
         "Kechirasiz, metro bekatiga chiqish qayerda ekanini bilmaysizmi?"
+      ],
+      "b1": [
+        "Когда фильм закончился, все люди одновременно пошли к выходу.",
+        "Film tugagach, hamma odamlar bir vaqtda chiqish tomon yurishdi."
+      ],
+      "b2": [
+        "Запасной выход, обозначенный зелёной табличкой, должен быть всегда свободен.",
+        "Yashil lavha bilan belgilangan zaxira chiqish yo'li doimo bo'sh bo'lishi kerak."
+      ],
+      "c1": [
+        "Оказавшись в сложной ситуации, руководство компании долго искало выход, который устроил бы и сотрудников, и инвесторов.",
+        "Murakkab vaziyatga tushib qolgan kompaniya rahbariyati ham xodimlarni, ham investorlarni qanoatlantiradigan chiqish yo'lini uzoq izladi."
+      ],
+      "c2": [
+        "Порой самый очевидный выход из лабиринта сомнений лежит на поверхности, но мы упорно его не замечаем, ослеплённые собственными страхами.",
+        "Ba'zan shubhalar labirintidan eng aniq chiqish yo'li ko'z oldimizda turadi, ammo biz o'z qo'rquvlarimizdan ko'r bo'lib, uni qaysarlik bilan payqamaymiz."
       ]
     },
     {
@@ -669,6 +1277,22 @@
       "a2": [
         "Когда мы приехали, ворота были закрыты, и нам пришлось ждать.",
         "Biz kelganimizda darvoza yopiq edi va kutishga to'g'ri keldi."
+      ],
+      "b1": [
+        "Открой, пожалуйста, ворота, потому что папа сейчас приедет на машине.",
+        "Iltimos, darvozani och, chunki dadam hozir mashinada keladi."
+      ],
+      "b2": [
+        "Резные деревянные ворота, сделанные местным мастером, украшают вход во двор уже много лет.",
+        "Mahalliy usta yasagan o'ymakor yog'och darvoza ko'p yillardan beri hovliga kirish joyini bezab turibdi."
+      ],
+      "c1": [
+        "Городские ворота, через которые когда-то входили караваны, ныне служат своеобразными символическими воротами в старый город.",
+        "Bir vaqtlar karvonlar kirib kelgan shahar darvozalari bugungi kunda eski shaharga o'ziga xos ramziy darvoza vazifasini o'tamoqda."
+      ],
+      "c2": [
+        "Вратарь, отразив решающий удар в последнюю минуту, буквально закрыл ворота на замок и стал героем вечера.",
+        "So'nggi daqiqada hal qiluvchi zarbani qaytargan darvozabon darvozani tom ma'noda qulflab qo'ydi va kechaning qahramoniga aylandi."
       ]
     },
     {
@@ -686,6 +1310,22 @@
       "a2": [
         "Бабушка любит сидеть на скамейке у подъезда и говорить с соседками.",
         "Buvim podyezd oldidagi o'rindiqda o'tirib, qo'shni ayollar bilan suhbatlashishni yaxshi ko'radi."
+      ],
+      "b1": [
+        "Мы сели на скамейку в тени, потому что было очень жарко.",
+        "Juda issiq bo'lgani uchun soyadagi o'rindiqqa o'tirdik."
+      ],
+      "b2": [
+        "Скамейки, установленные вдоль аллеи, позволили пожилым людям отдыхать во время прогулок.",
+        "Xiyobon bo'ylab o'rnatilgan o'rindiqlar keksa odamlarga sayr paytida dam olish imkonini berdi."
+      ],
+      "c1": [
+        "Талантливый нападающий провёл большую часть сезона на скамейке запасных, вследствие чего потерял спортивную форму.",
+        "Iqtidorli hujumchi mavsumning katta qismini zaxira o'rindig'ida o'tkazdi, natijada sport shaklini yo'qotdi."
+      ],
+      "c2": [
+        "Старая скамейка у пруда, на которой они когда-то познакомились, спустя полвека по-прежнему ждала их каждое воскресное утро.",
+        "Ular bir vaqtlar tanishgan hovuz bo'yidagi eski o'rindiq yarim asr o'tib ham har yakshanba ertalab ularni avvalgidek kutib turardi."
       ]
     },
     {
@@ -703,6 +1343,22 @@
       "a2": [
         "В нашем районе открыли новую школу и большой магазин.",
         "Tumanimizda yangi maktab va katta do'kon ochildi."
+      ],
+      "b1": [
+        "Мы переехали в район, где много парков и мало машин.",
+        "Biz parklar ko'p va mashinalar kam bo'lgan tumanga ko'chib o'tdik."
+      ],
+      "b2": [
+        "Район, который раньше считался окраиной, благодаря новой линии метро стал популярным среди молодых семей.",
+        "Ilgari chekka hisoblangan tuman yangi metro liniyasi tufayli yosh oilalar orasida mashhur bo'ldi."
+      ],
+      "c1": [
+        "Развитие инфраструктуры в спальных районах позволяет жителям решать бытовые вопросы, не выезжая в центр города.",
+        "Turar-joy tumanlaridagi infratuzilmaning rivojlanishi aholiga shahar markaziga chiqmasdan maishiy masalalarni hal qilish imkonini beradi."
+      ],
+      "c2": [
+        "Каждый район старого Ташкента когда-то славился своими ремёслами, и отголоски этой славы до сих пор слышны в названиях улиц и махаллей.",
+        "Eski Toshkentning har bir tumani bir vaqtlar o'z hunarlari bilan mashhur bo'lgan va bu shuhratning aks-sadosi hamon ko'cha va mahallalar nomlarida eshitilib turadi."
       ]
     },
     {
@@ -720,6 +1376,22 @@
       "a2": [
         "Этот квартал построили недавно, поэтому здесь все дома новые.",
         "Bu kvartal yaqinda qurilgan, shuning uchun bu yerdagi barcha uylar yangi."
+      ],
+      "b1": [
+        "Наш квартал стал тише, после того как закрыли старую фабрику.",
+        "Eski fabrika yopilgandan keyin mavzeimiz tinchroq bo'lib qoldi."
+      ],
+      "b2": [
+        "Новый жилой квартал, построенный с учётом потребностей семей, включает школу, поликлинику и спортивные площадки.",
+        "Oilalar ehtiyojlarini hisobga olgan holda qurilgan yangi turar-joy mavzesi maktab, poliklinika va sport maydonchalarini o'z ichiga oladi."
+      ],
+      "c1": [
+        "По итогам третьего квартала компания отчиталась о значительном росте продаж, что превзошло ожидания аналитиков.",
+        "Uchinchi chorak yakunlariga ko'ra kompaniya sotuvlarning sezilarli o'sishi haqida hisobot berdi, bu tahlilchilarning kutganidan oshib ketdi."
+      ],
+      "c2": [
+        "Узкие улочки старинного квартала, петляющие между глиняными стенами, словно нарочно запутывают приезжего, чтобы он подольше задержался в этом лабиринте прошлого.",
+        "Loy devorlar orasida ilonizi bo'lib ketgan qadimiy mavzening tor ko'chalari go'yo musofirni bu o'tmish labirintida uzoqroq qolsin deb ataylab adashtiradi."
       ]
     },
     {
@@ -737,6 +1409,22 @@
       "a2": [
         "Мы сделали ремонт в квартире, и теперь она стала светлее.",
         "Kvartirada ta'mir qildik va endi u yorug'roq bo'lib qoldi."
+      ],
+      "b1": [
+        "Если мы сделаем ремонт летом, то к осени квартира будет готова.",
+        "Agar ta'mirni yozda qilsak, kuzgacha kvartira tayyor bo'ladi."
+      ],
+      "b2": [
+        "Ремонт дороги, начатый весной, затянулся, поэтому водителям приходится ездить в объезд.",
+        "Bahorda boshlangan yo'l ta'miri cho'zilib ketdi, shuning uchun haydovchilar aylanma yo'ldan yurishga majbur."
+      ],
+      "c1": [
+        "Капитальный ремонт школы, проведённый за счёт местного бюджета, позволил значительно улучшить условия обучения.",
+        "Mahalliy byudjet hisobidan o'tkazilgan maktabning kapital ta'miri o'qish sharoitlarini sezilarli darajada yaxshilash imkonini berdi."
+      ],
+      "c2": [
+        "Говорят, что ремонт невозможно закончить, его можно лишь прекратить, и наша многолетняя эпопея с квартирой стала лучшим тому подтверждением.",
+        "Ta'mirni tugatib bo'lmaydi, uni faqat to'xtatish mumkin, deyishadi va kvartiramiz bilan bog'liq ko'p yillik dostonimiz buning eng yaxshi isboti bo'ldi."
       ]
     },
     {
@@ -754,6 +1442,22 @@
       "a2": [
         "Из-за стройки рядом с домом мы не можем спать утром.",
         "Uy yonidagi qurilish sababli ertalab uxlay olmaymiz."
+      ],
+      "b1": [
+        "Мой дядя работает на стройке, где строят новую школу.",
+        "Amakim yangi maktab qurilayotgan qurilishda ishlaydi."
+      ],
+      "b2": [
+        "Стройка, которая шла несколько лет, наконец закончилась, и жители получили ключи от квартир.",
+        "Bir necha yil davom etgan qurilish nihoyat tugadi va aholi kvartiralar kalitlarini oldi."
+      ],
+      "c1": [
+        "Вследствие нарушения правил безопасности стройка была временно приостановлена до завершения проверки.",
+        "Xavfsizlik qoidalari buzilgani oqibatida qurilish tekshiruv tugagunga qadar vaqtincha to'xtatildi."
+      ],
+      "c2": [
+        "Весь город превратился в одну огромную стройку, и горожане, пробираясь между кранами и заборами, гадали, каким он предстанет перед ними через несколько лет.",
+        "Butun shahar bitta ulkan qurilish maydoniga aylandi va shahar aholisi kranlar va to'siqlar orasidan o'tib borar ekan, bir necha yildan keyin u qanday qiyofada namoyon bo'lishini taxmin qilishardi."
       ]
     },
     {
@@ -770,6 +1474,22 @@
       "a2": [
         "Наш офис находится на центральной улице, недалеко от метро.",
         "Ofisimiz metrodan uzoq bo'lmagan markaziy ko'chada joylashgan."
+      ],
+      "b1": [
+        "Мы остановились в гостинице, которая находится недалеко от центрального рынка.",
+        "Markaziy bozordan uncha uzoq bo'lmagan mehmonxonada to'xtadik."
+      ],
+      "b2": [
+        "Центральный парк, отремонтированный к празднику, снова открыли для посетителей.",
+        "Bayramga qadar ta'mirlangan markaziy bog' tashrif buyuruvchilar uchun qayta ochildi."
+      ],
+      "c1": [
+        "Центральная часть города, отличающаяся плотной исторической застройкой, закрыта для грузового транспорта в дневное время.",
+        "Zich tarixiy imoratlari bilan ajralib turadigan shaharning markaziy qismi kunduzi yuk transporti uchun yopiq."
+      ],
+      "c2": [
+        "Тема памяти занимает центральное место в творчестве писателя, пронизывая все его романы, словно невидимая нить, связывающая разрозненные судьбы героев.",
+        "Xotira mavzusi yozuvchi ijodida markaziy o'rinni egallaydi va qahramonlarning tarqoq taqdirlarini bog'lab turuvchi ko'rinmas ip kabi uning barcha romanlaridan o'tadi."
       ]
     },
     {
@@ -786,6 +1506,22 @@
       "a2": [
         "Раньше здесь был сад, а теперь стоят многоэтажные дома.",
         "Ilgari bu yerda bog' bor edi, endi esa ko'p qavatli uylar turibdi."
+      ],
+      "b1": [
+        "В многоэтажном доме, где живёт моя тётя, недавно поставили новый лифт.",
+        "Xolam yashaydigan ko'p qavatli uyga yaqinda yangi lift o'rnatishdi."
+      ],
+      "b2": [
+        "Многоэтажные дома, построенные на месте старых садов, изменили облик всего района.",
+        "Eski bog'lar o'rnida qurilgan ko'p qavatli uylar butun tumanning qiyofasini o'zgartirdi."
+      ],
+      "c1": [
+        "Многоэтажная парковка, возведённая рядом с вокзалом, позволила частично решить проблему нехватки мест для автомобилей.",
+        "Vokzal yonida qurilgan ko'p qavatli avtoturargoh mashinalar uchun joy yetishmasligi muammosini qisman hal qilish imkonini berdi."
+      ],
+      "c2": [
+        "Плотная многоэтажная застройка, лишённая дворов и зелени, порождает у жителей ощущение тесноты, которое не компенсируют никакие удобства.",
+        "Hovli va ko'katlardan mahrum zich ko'p qavatli imoratlar aholida hech qanday qulayliklar o'rnini to'ldira olmaydigan siqilish hissini uyg'otadi."
       ]
     },
     {
@@ -804,6 +1540,22 @@
       "a2": [
         "В Бухаре мы жили в старинном доме, который превратили в гостиницу.",
         "Buxoroda mehmonxonaga aylantirilgan qadimiy uyda yashadik."
+      ],
+      "b1": [
+        "Бабушка подарила мне старинное кольцо, которое досталось ей от матери.",
+        "Buvim menga onasidan qolgan qadimiy uzukni sovg'a qildi."
+      ],
+      "b2": [
+        "Старинные ковры, сотканные вручную, ценятся коллекционерами гораздо выше современных.",
+        "Qo'lda to'qilgan qadimiy gilamlar kolleksionerlar tomonidan zamonaviylaridan ancha yuqori baholanadi."
+      ],
+      "c1": [
+        "Старинный обычай встречать гостей хлебом и чаем сохранился в махаллях, несмотря на стремительный ритм современной жизни.",
+        "Mehmonlarni non va choy bilan kutib olishdek qadimiy odat zamonaviy hayotning shiddatli sur'atiga qaramay mahallalarda saqlanib qolgan."
+      ],
+      "c2": [
+        "Звуки старинной мелодии, доносившиеся из распахнутого окна, на мгновение перенесли прохожих в ту эпоху, когда время текло медленнее и мягче.",
+        "Ochiq derazadan kelayotgan qadimiy kuy sadolari o'tkinchilarni bir lahzaga vaqt sekinroq va mayinroq oqqan o'sha davrga olib ketdi."
       ]
     },
     {
@@ -820,6 +1572,22 @@
       "a2": [
         "Мой друг переехал в соседний город, но мы часто видимся.",
         "Do'stim qo'shni shaharga ko'chib ketdi, lekin tez-tez ko'rishib turamiz."
+      ],
+      "b1": [
+        "Девочка из соседней квартиры попросила помочь ей с домашним заданием.",
+        "Qo'shni kvartiradagi qizcha uy vazifasiga yordam berishni so'radi."
+      ],
+      "b2": [
+        "Жители соседних сёл, объединившись, построили новую дорогу к районному центру.",
+        "Qo'shni qishloqlar aholisi birlashib, tuman markaziga yangi yo'l qurishdi."
+      ],
+      "c1": [
+        "Сотрудничество с соседними странами в области водных ресурсов приобретает особое значение для всего региона.",
+        "Suv resurslari sohasida qo'shni mamlakatlar bilan hamkorlik butun mintaqa uchun alohida ahamiyat kasb etmoqda."
+      ],
+      "c2": [
+        "Из соседней комнаты доносились приглушённые голоса, и он, сам того не желая, стал невольным свидетелем разговора, изменившего всю его дальнейшую жизнь.",
+        "Qo'shni xonadan bo'g'iq ovozlar eshitilardi va u o'zi istamagan holda keyingi butun hayotini o'zgartirib yuborgan suhbatning beixtiyor guvohiga aylandi."
       ]
     },
     {
@@ -881,6 +1649,22 @@
       "a2": [
         "Гостиница располагалась недалеко от вокзала, поэтому мы пошли пешком.",
         "Mehmonxona vokzaldan uncha uzoq bo'lmagan joyda joylashgan edi, shuning uchun piyoda bordik."
+      ],
+      "b1": [
+        "Наш новый офис будет располагаться на пятом этаже бизнес-центра.",
+        "Yangi ofisimiz biznes markazning beshinchi qavatida joylashadi."
+      ],
+      "b2": [
+        "Гости, расположившись на топчане под деревом, с удовольствием пили зелёный чай.",
+        "Daraxt ostidagi so'rida joylashib olgan mehmonlar maza qilib ko'k choy ichishdi."
+      ],
+      "c1": [
+        "Исторический центр города располагается на холме, что в прошлом обеспечивало ему естественную защиту от нападений.",
+        "Shaharning tarixiy markazi tepalikda joylashgan bo'lib, bu o'tmishda unga hujumlardan tabiiy himoya bergan."
+      ],
+      "c2": [
+        "Древнее поселение располагалось на пересечении караванных путей, и именно это выгодное положение предопределило его стремительный расцвет и столь же стремительный упадок.",
+        "Qadimiy manzilgoh karvon yo'llari kesishgan joyda joylashgan edi va aynan shu qulay joylashuv uning shiddatli gullab-yashnashini va xuddi shunday tez inqirozini oldindan belgilab berdi."
       ]
     },
     {
@@ -918,6 +1702,22 @@
       "a2": [
         "Новый торговый центр открывается в следующем месяце.",
         "Yangi savdo markazi kelasi oy ochiladi."
+      ],
+      "b1": [
+        "Окно в моей комнате плохо открывается, поэтому я позвал мастера.",
+        "Xonamdagi deraza yaxshi ochilmaydi, shuning uchun ustani chaqirdim."
+      ],
+      "b2": [
+        "Новый филиал банка, оснащённый современными терминалами, будет открываться на час раньше остальных отделений.",
+        "Zamonaviy terminallar bilan jihozlangan bankning yangi filiali boshqa bo'limlardan bir soat oldin ochiladi."
+      ],
+      "c1": [
+        "С выходом на международный рынок перед компанией открываются новые возможности, требующие, однако, серьёзных инвестиций.",
+        "Xalqaro bozorga chiqish bilan kompaniya oldida yangi imkoniyatlar ochilmoqda, biroq ular jiddiy sarmoya talab qiladi."
+      ],
+      "c2": [
+        "В те годы, когда в городе один за другим открывались частные театры и галереи, казалось, что культурная жизнь наконец пробудилась от долгой спячки.",
+        "Shaharda xususiy teatrlar va galereyalar birin-ketin ochilayotgan o'sha yillarda madaniy hayot nihoyat uzoq uyqudan uyg'ongandek tuyulardi."
       ]
     },
     {
@@ -955,6 +1755,22 @@
       "a2": [
         "Поторопись, потому что аптека закрывается через десять минут.",
         "Shoshil, chunki dorixona o'n daqiqadan keyin yopiladi."
+      ],
+      "b1": [
+        "Дверь плохо закрывается, поэтому зимой в комнате холодно.",
+        "Eshik yaxshi yopilmaydi, shuning uchun qishda xona sovuq bo'ladi."
+      ],
+      "b2": [
+        "Многие небольшие кафе, не выдержав роста аренды, были вынуждены закрываться одно за другим.",
+        "Ijara narxining oshishiga bardosh bera olmagan ko'plab kichik kafelar birin-ketin yopilishga majbur bo'ldi."
+      ],
+      "c1": [
+        "Столкнувшись с критикой, некоторые люди склонны закрываться и избегать общения, вместо того чтобы спокойно обсудить проблему.",
+        "Tanqidga duch kelgan ba'zi odamlar muammoni xotirjam muhokama qilish o'rniga o'zlarini yopib olishga va muloqotdan qochishga moyil bo'ladilar."
+      ],
+      "c2": [
+        "Глядя, как одна за другой закрываются старые лавки ремесленников, жители квартала с грустью понимали, что вместе с ними уходит целый уклад жизни.",
+        "Hunarmandlarning eski do'konlari birin-ketin yopilayotganini ko'rib, mavze aholisi ular bilan birga butun bir turmush tarzi ham ketayotganini qayg'u bilan anglashardi."
       ]
     },
     {
@@ -990,6 +1806,22 @@
       "a2": [
         "Когда будешь рядом, заходи к нам на чай.",
         "Yaqin atrofda bo'lganingda bizga choyga kirib o't."
+      ],
+      "b1": [
+        "По дороге домой я всегда захожу в булочную, чтобы купить свежий хлеб.",
+        "Uyga ketayotib, yangi non olish uchun doim non do'koniga kiraman."
+      ],
+      "b2": [
+        "Заходя в чужой дом, в Узбекистане принято снимать обувь у порога.",
+        "O'zbekistonda birovning uyiga kirayotganda poyabzalni ostonada yechish odat tusiga kirgan."
+      ],
+      "c1": [
+        "Туристам, заходящим в мавзолей, рекомендуется соблюдать тишину и не фотографировать со вспышкой из уважения к памяти похороненных.",
+        "Maqbaraga kirayotgan sayyohlarga dafn etilganlar xotirasiga hurmat yuzasidan sukunat saqlash va chaqnoq bilan suratga olmaslik tavsiya etiladi."
+      ],
+      "c2": [
+        "Спор заходил всё дальше, и вскоре стало ясно, что собеседники давно перестали обсуждать суть дела и лишь стремятся оставить последнее слово за собой.",
+        "Bahs tobora chuqurlashib borardi va tez orada suhbatdoshlar allaqachon masala mohiyatini muhokama qilishni bas qilib, faqat so'nggi so'zni o'zlarida qoldirishga intilayotganlari ayon bo'ldi."
       ]
     },
     {
@@ -1025,6 +1857,22 @@
       "a2": [
         "По пятницам дедушка ходит в мечеть, чтобы молиться.",
         "Juma kunlari bobom namoz o'qish uchun masjidga boradi."
+      ],
+      "b1": [
+        "Бабушка сказала, что каждый вечер молится за здоровье всей семьи.",
+        "Buvim har kuni kechqurun butun oilaning sog'lig'i uchun duo qilishini aytdi."
+      ],
+      "b2": [
+        "Люди, пришедшие в мечеть в пятницу, молились так тихо, что был слышен шум листвы во дворе.",
+        "Juma kuni masjidga kelgan odamlar shunchalik jimgina ibodat qilishardiki, hovlidagi barglarning shitirlashi eshitilardi."
+      ],
+      "c1": [
+        "Паломники, преодолев долгий путь, молились у стен древнего мавзолея, надеясь обрести душевный покой.",
+        "Uzoq yo'lni bosib o'tgan ziyoratchilar ruhiy xotirjamlik topish umidida qadimiy maqbara devorlari yonida ibodat qilishdi."
+      ],
+      "c2": [
+        "Болельщики, затаив дыхание, буквально молились на своего вратаря, который в тот вечер творил на поле настоящие чудеса.",
+        "Nafasini ichiga yutgan muxlislar o'sha kechasi maydonda haqiqiy mo'jizalar yaratgan darvozabonlariga tom ma'noda sig'inishardi."
       ]
     },
     {
@@ -1044,6 +1892,22 @@
       "a2": [
         "На Чорсу-базаре можно купить свежие фрукты дешевле, чем в магазине.",
         "Chorsu bozorida yangi mevalarni do'kondagidan arzonroq sotib olish mumkin."
+      ],
+      "b1": [
+        "Мама сказала, что на базаре помидоры сегодня дешевле, чем вчера.",
+        "Onam bugun bozorda pomidor kechagidan arzonroq ekanini aytdi."
+      ],
+      "b2": [
+        "Восточный базар, наполненный запахами специй и свежего хлеба, производит на туристов незабываемое впечатление.",
+        "Ziravorlar va yangi non hidiga to'la sharq bozori sayyohlarda unutilmas taassurot qoldiradi."
+      ],
+      "c1": [
+        "Базар в Средней Азии издавна был не только местом торговли, но и центром общественной жизни, где обменивались новостями.",
+        "O'rta Osiyoda bozor qadimdan nafaqat savdo joyi, balki yangiliklar almashiladigan ijtimoiy hayot markazi ham bo'lgan."
+      ],
+      "c2": [
+        "Собрание быстро превратилось в настоящий базар: все говорили одновременно, и председателю пришлось несколько раз стучать по столу, чтобы восстановить порядок.",
+        "Yig'ilish tezda haqiqiy bozorga aylandi: hamma bir vaqtda gapirar, rais tartibni tiklash uchun bir necha marta stolni taqillatishga majbur bo'ldi."
       ]
     },
     {
@@ -1061,6 +1925,22 @@
       "a2": [
         "Я потерял паспорт и пошёл в полицейский участок, чтобы написать заявление.",
         "Pasportimni yo'qotib, ariza yozish uchun politsiya bo'limiga bordim."
+      ],
+      "b1": [
+        "Если найдёшь чужой кошелёк, отнеси его в полицейский участок.",
+        "Agar birovning hamyonini topsang, uni politsiya bo'limiga olib bor."
+      ],
+      "b2": [
+        "Полицейский участок, открытый в новом районе, помог значительно уменьшить количество краж.",
+        "Yangi tumanda ochilgan politsiya bo'limi o'g'irliklar sonini sezilarli darajada kamaytirishga yordam berdi."
+      ],
+      "c1": [
+        "Обратившись в полицейский участок, пострадавший должен подробно описать обстоятельства происшествия и указать возможных свидетелей.",
+        "Politsiya bo'limiga murojaat qilgan jabrlanuvchi hodisa holatlarini batafsil bayon qilishi va ehtimoliy guvohlarni ko'rsatishi kerak."
+      ],
+      "c2": [
+        "В тесном полицейском участке, пропахшем крепким кофе и бумажной пылью, молодой следователь впервые ощутил, насколько далека реальная работа от героических фильмов.",
+        "Achchiq qahva va qog'oz changi hidi anqib turgan tor politsiya bo'limida yosh tergovchi ilk bor haqiqiy ish qahramonona filmlardan qanchalik uzoq ekanini his qildi."
       ]
     },
     {
@@ -1078,6 +1958,22 @@
       "a2": [
         "Пожарная часть находится близко, поэтому машина приехала быстро.",
         "O't o'chirish qismi yaqin joylashgan, shuning uchun mashina tez yetib keldi."
+      ],
+      "b1": [
+        "Школьники ходили на экскурсию в пожарную часть и сидели в настоящей пожарной машине.",
+        "O'quvchilar o't o'chirish qismiga ekskursiyaga borishdi va haqiqiy o't o'chirish mashinasida o'tirishdi."
+      ],
+      "b2": [
+        "Пожарная часть, построенная в новом районе, позволила сократить время прибытия спасателей.",
+        "Yangi tumanda qurilgan o't o'chirish qismi qutqaruvchilarning yetib kelish vaqtini qisqartirish imkonini berdi."
+      ],
+      "c1": [
+        "Сотрудники пожарной части регулярно проводят учения в школах, обучая детей правилам поведения при возгорании.",
+        "O't o'chirish qismi xodimlari maktablarda muntazam mashg'ulotlar o'tkazib, bolalarga yong'in chiqqanda o'zini tutish qoidalarini o'rgatadi."
+      ],
+      "c2": [
+        "Старая пожарная часть с каланчой, некогда возвышавшейся над всем городом, давно утратила своё назначение, но по-прежнему остаётся одной из самых узнаваемых построек.",
+        "Bir vaqtlar butun shahar uzra qad ko'targan kuzatuv minorali eski o't o'chirish qismi allaqachon o'z vazifasini yo'qotgan, ammo hamon eng taniqli binolardan biri bo'lib qolmoqda."
       ]
     },
     {
@@ -1095,6 +1991,22 @@
       "a2": [
         "Самый большой собор города построили больше ста лет назад.",
         "Shahardagi eng katta sobor yuz yildan ko'proq vaqt oldin qurilgan."
+      ],
+      "b1": [
+        "Мы не смогли зайти в собор, потому что там шла служба.",
+        "Soborga kira olmadik, chunki u yerda ibodat ketayotgan edi."
+      ],
+      "b2": [
+        "Собор, строившийся почти сто лет, сочетает в себе черты нескольких архитектурных стилей.",
+        "Qariyb yuz yil davomida qurilgan sobor bir nechta me'moriy uslublarning xususiyatlarini o'zida mujassam etgan."
+      ],
+      "c1": [
+        "Готический собор, поражающий воображение высотой сводов, стал главной достопримечательностью города и визитной карточкой всей страны.",
+        "Gumbazlarining balandligi bilan hayratga soluvchi gotika uslubidagi sobor shaharning asosiy diqqatga sazovor joyi va butun mamlakatning tashrif qog'ozi bo'ldi."
+      ],
+      "c2": [
+        "Под величественными сводами собора, где звук органа словно растворялся в полумраке, даже самые шумные туристы невольно переходили на шёпот.",
+        "Organ sadosi go'yo g'ira-shiralikda erib ketadigan soborning salobatli gumbazlari ostida hatto eng shovqinli sayyohlar ham beixtiyor shivirlab gapira boshlashardi."
       ]
     },
     {
@@ -1112,6 +2024,22 @@
       "a2": [
         "В планетарии дети узнали много интересного о звёздах.",
         "Planetariyda bolalar yulduzlar haqida ko'p qiziqarli narsalarni bilib olishdi."
+      ],
+      "b1": [
+        "В планетарии нам показали, как выглядит небо в разные времена года.",
+        "Planetariyda bizga yilning turli fasllarida osmon qanday ko'rinishini ko'rsatishdi."
+      ],
+      "b2": [
+        "Посетив планетарий, мой сын решил, что хочет стать астрономом, когда вырастет.",
+        "Planetariyga borganidan keyin o'g'lim katta bo'lganda astronom bo'lishga qaror qildi."
+      ],
+      "c1": [
+        "Обновлённый планетарий, оснащённый современным цифровым оборудованием, позволяет зрителям совершить виртуальное путешествие по Солнечной системе.",
+        "Zamonaviy raqamli uskunalar bilan jihozlangan yangilangan planetariy tomoshabinlarga Quyosh tizimi bo'ylab virtual sayohat qilish imkonini beradi."
+      ],
+      "c2": [
+        "Лёжа в кресле под тёмным куполом планетария, он впервые по-настоящему ощутил ничтожность человеческих забот перед бесконечностью мироздания.",
+        "Planetariyning qorong'i gumbazi ostida kresloda yotar ekan, u ilk bor olamning cheksizligi oldida inson tashvishlari naqadar arzimas ekanini chin dildan his qildi."
       ]
     },
     {
@@ -1129,6 +2057,22 @@
       "a2": [
         "В выставочном зале сейчас можно посмотреть картины известных художников.",
         "Ko'rgazma zalida hozir mashhur rassomlarning rasmlarini ko'rish mumkin."
+      ],
+      "b1": [
+        "В выставочном зале нельзя фотографировать, поэтому я оставил телефон в сумке.",
+        "Ko'rgazma zalida suratga olish mumkin emas, shuning uchun telefonimni sumkada qoldirdim."
+      ],
+      "b2": [
+        "Выставочный зал, расположенный на первом этаже музея, используется для временных экспозиций.",
+        "Muzeyning birinchi qavatida joylashgan ko'rgazma zali vaqtinchalik ekspozitsiyalar uchun foydalaniladi."
+      ],
+      "c1": [
+        "Просторный выставочный зал, оборудованный системой контроля влажности, позволяет экспонировать даже самые хрупкие рукописи.",
+        "Namlikni nazorat qilish tizimi bilan jihozlangan keng ko'rgazma zali hatto eng nozik qo'lyozmalarni ham namoyish etish imkonini beradi."
+      ],
+      "c2": [
+        "Пустой выставочный зал за час до открытия казался затаившим дыхание: картины словно ждали первых зрителей, чтобы наконец заговорить с ними.",
+        "Ochilishdan bir soat oldin bo'sh ko'rgazma zali nafasini ichiga yutgandek tuyulardi: rasmlar go'yo nihoyat ular bilan gaplashish uchun ilk tomoshabinlarni kutayotgandek edi."
       ]
     },
     {
@@ -1146,6 +2090,22 @@
       "a2": [
         "Новый концертный зал был полон, когда выступал известный певец.",
         "Mashhur xonanda chiqish qilganda yangi konsert zali to'la edi."
+      ],
+      "b1": [
+        "Мы купили билеты в концертный зал, где в субботу будет выступать оркестр.",
+        "Shanba kuni orkestr chiqish qiladigan konsert zaliga chipta sotib oldik."
+      ],
+      "b2": [
+        "Концертный зал, построенный с учётом законов акустики, считается одним из лучших в стране.",
+        "Akustika qonunlarini hisobga olgan holda qurilgan konsert zali mamlakatdagi eng yaxshilaridan biri hisoblanadi."
+      ],
+      "c1": [
+        "Благодаря продуманной акустике нового концертного зала даже зрители последних рядов слышат каждую ноту.",
+        "Yangi konsert zalining puxta o'ylangan akustikasi tufayli hatto oxirgi qatorlardagi tomoshabinlar ham har bir notani eshitadi."
+      ],
+      "c2": [
+        "Когда стихли последние аккорды, переполненный концертный зал на несколько секунд погрузился в звенящую тишину, прежде чем взорваться бурей аплодисментов.",
+        "So'nggi akkordlar tingach, odam liq to'la konsert zali olqishlar bo'roniga aylanib ketishidan oldin bir necha soniya jarangdor sukunatga cho'mdi."
       ]
     },
     {
@@ -1163,6 +2123,22 @@
       "a2": [
         "В субботу в филармонии будет концерт классической музыки.",
         "Shanba kuni filarmoniyada mumtoz musiqa konserti bo'ladi."
+      ],
+      "b1": [
+        "Учительница музыки посоветовала нам сходить в филармонию на концерт.",
+        "Musiqa o'qituvchisi bizga filarmoniyaga konsertga borishni maslahat berdi."
+      ],
+      "b2": [
+        "Филармония, стремясь привлечь молодёжь, стала проводить концерты современной музыки.",
+        "Yoshlarni jalb qilishga intilayotgan filarmoniya zamonaviy musiqa konsertlarini o'tkaza boshladi."
+      ],
+      "c1": [
+        "Сезон в филармонии открылся выступлением приглашённого дирижёра, чья интерпретация классики вызвала оживлённые споры среди критиков.",
+        "Filarmoniyadagi mavsum taklif etilgan dirijyorning chiqishi bilan ochildi, uning klassikani talqin qilishi tanqidchilar orasida qizg'in bahslarga sabab bo'ldi."
+      ],
+      "c2": [
+        "Для старой учительницы ежемесячный поход в филармонию был не развлечением, а своего рода ритуалом, возвращавшим её в мир, где красота ещё имела значение.",
+        "Keksa o'qituvchi ayol uchun har oy filarmoniyaga borish ko'ngilochar emas, balki uni go'zallik hali ahamiyatga ega bo'lgan olamga qaytaradigan o'ziga xos marosim edi."
       ]
     },
     {
@@ -1180,6 +2156,22 @@
       "a2": [
         "После школы Нигора хочет поступить в консерваторию и учиться играть на рояле.",
         "Maktabdan keyin Nigora konservatoriyaga kirib, royal chalishni o'rganmoqchi."
+      ],
+      "b1": [
+        "Мой друг поступил в консерваторию, потому что мечтает стать пианистом.",
+        "Do'stim pianinochi bo'lishni orzu qilgani uchun konservatoriyaga o'qishga kirdi."
+      ],
+      "b2": [
+        "Окончив консерваторию с отличием, Алишер получил приглашение играть в национальном оркестре.",
+        "Konservatoriyani imtiyozli diplom bilan tamomlagach, Alisher milliy orkestrda chalishga taklif oldi."
+      ],
+      "c1": [
+        "Поступление в консерваторию требует не только природного таланта, но и многолетней упорной подготовки под руководством опытных педагогов.",
+        "Konservatoriyaga kirish nafaqat tug'ma iste'dodni, balki tajribali pedagoglar rahbarligida ko'p yillik qat'iyatli tayyorgarlikni ham talab qiladi."
+      ],
+      "c2": [
+        "Из окон консерватории днём и ночью доносились обрывки гамм и арпеджио, сливавшиеся в причудливую симфонию, которую не смог бы сочинить ни один композитор.",
+        "Konservatoriya derazalaridan kechayu kunduz gamma va arpedjio parchalari eshitilib turar, ular birorta ham bastakor yarata olmaydigan g'aroyib simfoniyaga qo'shilib ketardi."
       ]
     },
     {
@@ -1197,6 +2189,22 @@
       "a2": [
         "Так как у нас сломалась стиральная машина, мы ходим в прачечную.",
         "Kir yuvish mashinamiz buzilgani uchun kir yuvish xonasiga qatnaymiz."
+      ],
+      "b1": [
+        "В нашем общежитии есть прачечная, где можно постирать одежду за небольшие деньги.",
+        "Yotoqxonamizda oz pulga kiyim yuvish mumkin bo'lgan kir yuvish xonasi bor."
+      ],
+      "b2": [
+        "Прачечная самообслуживания, открывшаяся рядом с университетом, пользуется большой популярностью у студентов.",
+        "Universitet yonida ochilgan o'z-o'ziga xizmat ko'rsatuvchi kir yuvish xonasi talabalar orasida katta mashhurlikka ega."
+      ],
+      "c1": [
+        "Гостиница заключила договор с промышленной прачечной, что позволило ей сократить расходы и повысить качество обслуживания.",
+        "Mehmonxona sanoat kir yuvish korxonasi bilan shartnoma tuzdi, bu unga xarajatlarni qisqartirish va xizmat sifatini oshirish imkonini berdi."
+      ],
+      "c2": [
+        "В душной прачечной, где мерно гудели барабаны машин, люди из самых разных миров на час становились соседями, коротая время за случайными разговорами.",
+        "Mashinalarning barabanlari bir maromda g'uvillab turgan dim kir yuvish xonasida turli olamlardan kelgan odamlar bir soatga qo'shniga aylanib, tasodifiy suhbatlar bilan vaqt o'tkazishardi."
       ]
     },
     {
@@ -1214,6 +2222,22 @@
       "a2": [
         "Мне нужно забрать костюм из химчистки до свадьбы друга.",
         "Do'stimning to'yigacha kostyumimni kimyoviy tozalashdan olib kelishim kerak."
+      ],
+      "b1": [
+        "Я отдал пальто в химчистку, потому что на нём было пятно от кофе.",
+        "Paltoda qahva dog'i bo'lgani uchun uni kimyoviy tozalashga berdim."
+      ],
+      "b2": [
+        "Химчистка, которая работает без выходных, очень удобна для людей, занятых всю неделю.",
+        "Dam olish kunisiz ishlaydigan kimyoviy tozalash xizmati butun hafta band bo'lgan odamlar uchun juda qulay."
+      ],
+      "c1": [
+        "Сотрудники химчистки предупредили, что изделия из натурального шёлка требуют особой обработки, поэтому срок выполнения заказа увеличивается.",
+        "Kimyoviy tozalash xodimlari tabiiy ipakdan tikilgan buyumlar alohida ishlov talab qilishini, shu sababli buyurtmani bajarish muddati uzayishini ogohlantirishdi."
+      ],
+      "c2": [
+        "Забирая из химчистки отцовский костюм, который тот надевал лишь по большим праздникам, она вдруг ощутила, как тесно вещи бывают связаны с памятью.",
+        "Otasi faqat katta bayramlarda kiyadigan kostyumni kimyoviy tozalashdan olib ketayotib, u birdan buyumlar xotira bilan naqadar chambarchas bog'liq bo'lishini his qildi."
       ]
     },
     {
@@ -1233,6 +2257,22 @@
       "a2": [
         "Каждое утро папа покупает горячий хлеб в булочной на углу.",
         "Har kuni ertalab dadam burchakdagi non do'konidan issiq non sotib oladi."
+      ],
+      "b1": [
+        "Булочная, в которой продают самые вкусные лепёшки, находится рядом со школой.",
+        "Eng mazali nonlar sotiladigan non do'koni maktab yonida joylashgan."
+      ],
+      "b2": [
+        "Открыв булочную в спальном районе, молодая пара быстро завоевала любовь соседей.",
+        "Turar-joy tumanida non do'koni ochib, yosh juftlik tezda qo'shnilarning mehrini qozondi."
+      ],
+      "c1": [
+        "Семейная булочная, передаваемая из поколения в поколение, сохраняет старинные рецепты, несмотря на соблазн перейти на промышленные технологии.",
+        "Avloddan avlodga o'tib kelayotgan oilaviy non do'koni sanoat texnologiyalariga o'tish vasvasasiga qaramay qadimiy retseptlarni saqlab kelmoqda."
+      ],
+      "c2": [
+        "Запах свежей выпечки, плывший из маленькой булочной на углу, был для всей улицы своеобразным будильником, возвещавшим о начале нового дня.",
+        "Burchakdagi kichik non do'konidan taralayotgan yangi pishiriq hidi butun ko'cha uchun yangi kun boshlanganidan darak beruvchi o'ziga xos budilnik edi."
       ]
     },
     {
@@ -1250,6 +2290,22 @@
       "a2": [
         "После реставрации фасад старого театра стал намного красивее.",
         "Restavratsiyadan keyin eski teatrning fasadi ancha chiroyli bo'lib qoldi."
+      ],
+      "b1": [
+        "Фасад нашего дома покрасили в светлый цвет, и теперь он выглядит как новый.",
+        "Uyimizning old tomonini och rangga bo'yashdi va endi u yangidek ko'rinadi."
+      ],
+      "b2": [
+        "Фасад театра, украшенный лепниной и колоннами, был отреставрирован по старым фотографиям.",
+        "Gilkor bezaklar va ustunlar bilan bezatilgan teatr fasadi eski fotosuratlar asosida qayta tiklandi."
+      ],
+      "c1": [
+        "Согласно новым правилам, владельцы зданий в историческом центре обязаны согласовывать любые изменения фасада с городской комиссией.",
+        "Yangi qoidalarga ko'ra, tarixiy markazdagi bino egalari fasaddagi har qanday o'zgarishni shahar komissiyasi bilan kelishib olishlari shart."
+      ],
+      "c2": [
+        "За блестящим фасадом благополучной семьи, которым восхищались соседи, скрывались давние обиды и недосказанность, копившиеся годами.",
+        "Qo'shnilar havas qiladigan farovon oilaning yaltiroq tashqi ko'rinishi ortida yillar davomida to'planib qolgan eski gina va aytilmagan gaplar yashiringan edi."
       ]
     },
     {
@@ -1267,6 +2323,22 @@
       "a2": [
         "Мы сфотографировались около высоких белых колонн театра.",
         "Teatrning baland oq ustunlari yonida suratga tushdik."
+      ],
+      "b1": [
+        "Я спрятался за колонной, чтобы друзья меня не увидели.",
+        "Do'stlarim meni ko'rmasligi uchun ustun ortiga yashirindim."
+      ],
+      "b2": [
+        "Деревянные колонны айвана, вырезанные вручную, держат крышу уже больше двухсот лет.",
+        "Qo'lda o'yib ishlangan ayvonning yog'och ustunlari ikki yuz yildan ortiq vaqtdan beri tomni ushlab turibdi."
+      ],
+      "c1": [
+        "Резные колонны пятничной мечети в Хиве, отличающиеся друг от друга орнаментом, представляют огромную ценность для исследователей.",
+        "Xivadagi juma masjidining naqshlari bilan bir-biridan farq qiluvchi o'ymakor ustunlari tadqiqotchilar uchun ulkan qadriyat hisoblanadi."
+      ],
+      "c2": [
+        "Праздничная колонна участников, растянувшаяся на несколько кварталов, медленно двигалась к площади под звуки карнаев и сурнаев.",
+        "Bir necha mavzega cho'zilgan ishtirokchilarning bayramona kolonnasi karnay-surnay sadolari ostida maydon tomon sekin harakatlanardi."
       ]
     },
     {
@@ -1284,6 +2356,22 @@
       "a2": [
         "Чтобы попасть во двор, нужно пройти через старую арку.",
         "Hovliga kirish uchun eski ravoqdan o'tish kerak."
+      ],
+      "b1": [
+        "Если пройти через эту арку, вы попадёте прямо на главную улицу.",
+        "Agar bu ravoqdan o'tsangiz, to'g'ri bosh ko'chaga chiqasiz."
+      ],
+      "b2": [
+        "Арка, соединяющая два старых дома, стала любимым местом для свадебных фотографий.",
+        "Ikki eski uyni tutashtirib turgan ravoq to'y suratlari uchun sevimli joyga aylandi."
+      ],
+      "c1": [
+        "Монументальная арка, возведённая в честь знаменательного события, со временем превратилась в один из символов столицы.",
+        "Muhim voqea sharafiga qurilgan ulug'vor ark vaqt o'tishi bilan poytaxt ramzlaridan biriga aylandi."
+      ],
+      "c2": [
+        "Сквозь полукруглую арку старинного портала открывался вид на залитый солнцем двор, и казалось, что это не проход, а рама, в которую вставлена живая картина.",
+        "Qadimiy peshtoqning yarim doira ravog'i orqali quyosh nuriga cho'mgan hovli ko'rinardi va go'yo bu o'tish joyi emas, balki jonli surat solingan ramkadek tuyulardi."
       ]
     },
     {
@@ -1301,6 +2389,22 @@
       "a2": [
         "Вокруг школы построили новую ограду, чтобы дети были в безопасности.",
         "Bolalar xavfsiz bo'lishi uchun maktab atrofida yangi panjara qurildi."
+      ],
+      "b1": [
+        "Мяч перелетел через ограду, и нам пришлось просить соседа его вернуть.",
+        "To'p panjaradan oshib o'tib ketdi va qo'shnidan uni qaytarib berishni so'rashga majbur bo'ldik."
+      ],
+      "b2": [
+        "Чугунная ограда, окружающая старый парк, была отреставрирована мастерами местного завода.",
+        "Eski bog'ni o'rab turgan cho'yan panjara mahalliy zavod ustalari tomonidan ta'mirlandi."
+      ],
+      "c1": [
+        "Высокая ограда, отделяющая резиденцию от улицы, была заменена на прозрачную, что сделало территорию более открытой для горожан.",
+        "Qarorgohni ko'chadan ajratib turgan baland devor shaffof to'siq bilan almashtirildi, bu hududni shahar aholisi uchun ochiqroq qildi."
+      ],
+      "c2": [
+        "Покосившаяся деревянная ограда, увитая диким виноградом, отделяла заброшенный сад от дороги, словно граница между суетным настоящим и задумчивым прошлым.",
+        "Yovvoyi tok o'ralib olgan qiyshiq yog'och to'siq tashlandiq bog'ni yo'ldan ajratib turardi, go'yo u shovqinli hozirgi zamon bilan o'ychan o'tmish o'rtasidagi chegara edi."
       ]
     },
     {
@@ -1318,6 +2422,22 @@
       "a2": [
         "Когда мы переехали, около дома ещё не было детской площадки.",
         "Biz ko'chib kelganimizda uy yonida hali bolalar maydonchasi yo'q edi."
+      ],
+      "b1": [
+        "Пока дети играли на детской площадке, мамы разговаривали на скамейке.",
+        "Bolalar bolalar maydonchasida o'ynab yurganida, onalar o'rindiqda suhbatlashishdi."
+      ],
+      "b2": [
+        "Детская площадка, построенная на деньги жителей, стала гордостью всего двора.",
+        "Aholining puli hisobiga qurilgan bolalar maydonchasi butun hovlining faxriga aylandi."
+      ],
+      "c1": [
+        "Проектируя детские площадки, архитекторы всё чаще учитывают потребности детей с ограниченными возможностями.",
+        "Bolalar maydonchalarini loyihalashda me'morlar imkoniyati cheklangan bolalarning ehtiyojlarini tobora ko'proq hisobga olmoqda."
+      ],
+      "c2": [
+        "Опустевшая к вечеру детская площадка с неподвижными качелями навевала лёгкую грусть, будто вместе с детским смехом из двора ушла и сама жизнь.",
+        "Kechga yaqin huvillab qolgan, arg'imchoqlari qimirlamay turgan bolalar maydonchasi yengil g'am uyg'otardi, go'yo bolalar kulgisi bilan birga hovlidan hayotning o'zi ham ketib qolgandek edi."
       ]
     },
     {
@@ -1335,6 +2455,22 @@
       "a2": [
         "Туристы приезжают в Самарканд, чтобы увидеть его знаменитую архитектуру.",
         "Sayyohlar Samarqandga uning mashhur me'morchiligini ko'rish uchun kelishadi."
+      ],
+      "b1": [
+        "Мой брат изучает архитектуру, потому что хочет строить красивые здания.",
+        "Akam me'morchilikni o'rganadi, chunki chiroyli binolar qurishni xohlaydi."
+      ],
+      "b2": [
+        "Архитектура Хивы, сохранившаяся почти без изменений, позволяет почувствовать атмосферу прошлых веков.",
+        "Deyarli o'zgarishsiz saqlanib qolgan Xiva me'morchiligi o'tgan asrlar muhitini his qilish imkonini beradi."
+      ],
+      "c1": [
+        "Современная архитектура стремится к гармоничному сочетанию функциональности, экологичности и уважения к историческому контексту.",
+        "Zamonaviy arxitektura funksionallik, ekologik tozalik va tarixiy muhitga hurmatni uyg'un birlashtirishga intiladi."
+      ],
+      "c2": [
+        "Архитектура романа выстроена настолько продуманно, что каждая, казалось бы, случайная деталь в итоге оказывается несущей опорой всего повествования.",
+        "Romanning arxitekturasi shunchalik puxta qurilganki, tasodifiydek tuyulgan har bir detal oxir-oqibat butun hikoyaning tayanch ustuni bo'lib chiqadi."
       ]
     },
     {
@@ -1352,6 +2488,22 @@
       "a2": [
         "Это сооружение построили больше пятисот лет назад.",
         "Bu inshoot besh yuz yildan ko'proq vaqt oldin qurilgan."
+      ],
+      "b1": [
+        "Это сооружение построили для того, чтобы хранить воду для города.",
+        "Bu inshoot shahar uchun suv saqlash maqsadida qurilgan."
+      ],
+      "b2": [
+        "Сооружение, возведённое без современной техники, до сих пор удивляет инженеров своей прочностью.",
+        "Zamonaviy texnikasiz qurilgan inshoot hozirgacha muhandislarni mustahkamligi bilan hayratga solmoqda."
+      ],
+      "c1": [
+        "Гидротехнические сооружения, созданные несколько веков назад, свидетельствуют о высоком уровне инженерной мысли древних мастеров.",
+        "Bir necha asr oldin yaratilgan gidrotexnik inshootlar qadimgi ustalarning muhandislik tafakkuri yuqori darajada bo'lganidan dalolat beradi."
+      ],
+      "c2": [
+        "Величественное сооружение, задуманное как символ вечности, уже через полвека пришло в запустение, напоминая о том, сколь недолговечны человеческие амбиции.",
+        "Abadiylik ramzi sifatida o'ylab topilgan ulug'vor inshoot yarim asr o'tmay xarobaga aylanib, inson shuhratparastligi naqadar qisqa umrli ekanini eslatdi."
       ]
     },
     {
@@ -1368,6 +2520,22 @@
       "a2": [
         "Дедушка построил кирпичный дом своими руками, когда был молодым.",
         "Bobom yoshligida g'ishtli uyni o'z qo'li bilan qurgan."
+      ],
+      "b1": [
+        "Мы живём в старом кирпичном доме, где зимой тепло, а летом прохладно.",
+        "Biz qishda iliq, yozda salqin bo'ladigan eski g'isht uyda yashaymiz."
+      ],
+      "b2": [
+        "Кирпичный завод, построенный недалеко от города, обеспечивает материалами почти все местные стройки.",
+        "Shahar yaqinida qurilgan g'isht zavodi deyarli barcha mahalliy qurilishlarni materiallar bilan ta'minlaydi."
+      ],
+      "c1": [
+        "Кирпичная кладка, выполненная в технике узорного орнамента, придаёт средневековым постройкам Бухары неповторимый облик.",
+        "Naqshli bezak uslubida bajarilgan g'isht terimi Buxoroning o'rta asr binolariga betakror qiyofa bag'ishlaydi."
+      ],
+      "c2": [
+        "Под лучами закатного солнца кирпичные стены старого города наливались тёплым медовым светом, и казалось, будто они хранят в себе жар минувших столетий.",
+        "Botayotgan quyosh nurlari ostida eski shaharning g'isht devorlari iliq asal rangli nurga to'lardi va go'yo ular o'tgan asrlarning taftini o'zida saqlayotgandek tuyulardi."
       ]
     },
     {
@@ -1403,6 +2571,22 @@
       "a2": [
         "За два дня мы успели осмотреть все главные места Бухары.",
         "Ikki kunda Buxoroning barcha asosiy joylarini ko'rib chiqishga ulgurdik."
+      ],
+      "b1": [
+        "Перед покупкой квартиры мы хотим осмотреть её вместе с опытным строителем.",
+        "Kvartirani sotib olishdan oldin uni tajribali quruvchi bilan birga ko'zdan kechirmoqchimiz."
+      ],
+      "b2": [
+        "Осмотрев старый город, туристы отправились обедать в чайхану, где им подали плов.",
+        "Eski shaharni tomosha qilib bo'lgach, sayyohlar tushlik qilish uchun choyxonaga borishdi, u yerda ularga palov tortishdi."
+      ],
+      "c1": [
+        "Комиссия, прибывшая для того чтобы осмотреть повреждённое здание, пришла к выводу, что его необходимо срочно укрепить.",
+        "Shikastlangan binoni ko'zdan kechirish uchun kelgan komissiya uni zudlik bilan mustahkamlash zarur degan xulosaga keldi."
+      ],
+      "c2": [
+        "Он неспешно осмотрел комнату, в которой прошло его детство, и с удивлением обнаружил, что память сохранила её куда просторнее, чем она была на самом деле.",
+        "U bolaligi o'tgan xonani shoshilmasdan ko'zdan kechirdi va xotirasi uni aslidagidan ancha kengroq saqlab qolganini hayrat bilan payqadi."
       ]
     },
     {
@@ -1420,6 +2604,22 @@
       "a2": [
         "Я не сразу нашёл кафе, потому что у него маленькая вывеска.",
         "Kafeni darhol topmadim, chunki uning peshlavhasi kichkina."
+      ],
+      "b1": [
+        "На новой вывеске написали название кафе на узбекском и русском языках.",
+        "Yangi peshlavhaga kafening nomini o'zbek va rus tillarida yozishdi."
+      ],
+      "b2": [
+        "Яркие вывески, установленные без разрешения, портят вид исторической улицы, поэтому их решили убрать.",
+        "Ruxsatsiz o'rnatilgan yorqin peshlavhalar tarixiy ko'chaning ko'rinishini buzadi, shuning uchun ularni olib tashlashga qaror qilishdi."
+      ],
+      "c1": [
+        "Городские власти утвердили единые требования к вывескам, стремясь сохранить гармоничный облик центральных улиц.",
+        "Shahar ma'muriyati markaziy ko'chalarning uyg'un qiyofasini saqlab qolishga intilib, peshlavhalarga yagona talablarni tasdiqladi."
+      ],
+      "c2": [
+        "За громкой вывеской «инновационного проекта» нередко скрывается всё та же старая идея, лишь слегка подкрашенная модными словами.",
+        "\"Innovatsion loyiha\" degan baland ovozli peshlavha ortida ko'pincha moda so'zlar bilan biroz bo'yab qo'yilgan o'sha eski g'oya yashiringan bo'ladi."
       ]
     },
     {
@@ -1437,6 +2637,22 @@
       "a2": [
         "Обсерватория Улугбека — одно из самых интересных мест в Самарканде.",
         "Ulug'bek rasadxonasi Samarqanddagi eng qiziqarli joylardan biri."
+      ],
+      "b1": [
+        "Учитель рассказал нам, что Улугбек построил обсерваторию, чтобы изучать звёзды.",
+        "O'qituvchi bizga Ulug'bek yulduzlarni o'rganish uchun rasadxona qurganini aytib berdi."
+      ],
+      "b2": [
+        "Обсерватория, расположенная высоко в горах, позволяет учёным наблюдать за небом без городского света.",
+        "Tog'larda baland joyda joylashgan rasadxona olimlarga shahar chiroqlarisiz osmonni kuzatish imkonini beradi."
+      ],
+      "c1": [
+        "Средневековая обсерватория, созданная в Самарканде, стала одним из крупнейших научных центров своего времени.",
+        "Samarqandda barpo etilgan o'rta asr rasadxonasi o'z davrining eng yirik ilmiy markazlaridan biriga aylandi."
+      ],
+      "c2": [
+        "От некогда грандиозной обсерватории остался лишь фрагмент огромного секстанта, уходящий глубоко в землю, но и он красноречиво говорит о дерзости научной мысли той эпохи.",
+        "Bir vaqtlar ulkan bo'lgan rasadxonadan yerga chuqur kirib boradigan ulkan sekstantning faqat bir bo'lagi qolgan, ammo u ham o'sha davr ilmiy tafakkurining jasoratidan yorqin so'zlaydi."
       ]
     },
     {
@@ -1454,6 +2670,22 @@
       "a2": [
         "Раньше наша дочь ходила на танцы в дом культуры.",
         "Ilgari qizimiz madaniyat uyiga raqsga qatnardi."
+      ],
+      "b1": [
+        "В доме культуры начали работать бесплатные кружки для детей.",
+        "Madaniyat uyida bolalar uchun bepul to'garaklar ishlay boshladi."
+      ],
+      "b2": [
+        "Дом культуры, отремонтированный после долгого перерыва, снова собирает жителей на концерты и праздники.",
+        "Uzoq tanaffusdan so'ng ta'mirlangan madaniyat uyi aholini yana konsert va bayramlarga yig'moqda."
+      ],
+      "c1": [
+        "В небольших городах дом культуры нередко остаётся единственным местом, где молодёжь может заниматься творчеством.",
+        "Kichik shaharlarda madaniyat uyi ko'pincha yoshlar ijod bilan shug'ullanishi mumkin bo'lgan yagona joy bo'lib qoladi."
+      ],
+      "c2": [
+        "Старый дом культуры с облупившимися колоннами помнил и шумные выпускные вечера, и первые робкие свидания, и танцы, на которых знакомились целые поколения.",
+        "Ustunlarining bo'yog'i ko'chgan eski madaniyat uyi shovqinli bitiruv kechalarini ham, ilk tortinchoq uchrashuvlarni ham, butun avlodlar tanishgan raqs kechalarini ham eslardi."
       ]
     },
     {
@@ -1471,6 +2703,22 @@
       "a2": [
         "Весной в ботаническом саду цветут тюльпаны, и там очень красиво.",
         "Bahorda botanika bog'ida lolalar gullaydi va u yer juda chiroyli bo'ladi."
+      ],
+      "b1": [
+        "В ботаническом саду я впервые увидел дерево, которое растёт в Африке.",
+        "Botanika bog'ida Afrikada o'sadigan daraxtni ilk bor ko'rdim."
+      ],
+      "b2": [
+        "Ботанический сад, где собраны растения со всего мира, часто используется студентами для научных исследований.",
+        "Butun dunyodan o'simliklar to'plangan botanika bog'idan talabalar ko'pincha ilmiy tadqiqotlar uchun foydalanadi."
+      ],
+      "c1": [
+        "Ботанический сад выполняет важную природоохранную функцию, сохраняя редкие и исчезающие виды растений.",
+        "Botanika bog'i noyob va yo'qolib borayotgan o'simlik turlarini saqlab, muhim tabiatni muhofaza qilish vazifasini bajaradi."
+      ],
+      "c2": [
+        "Бродя по тенистым аллеям ботанического сада, где воздух был напоён ароматом цветущих магнолий, она впервые за долгие месяцы почувствовала, как отступает тревога.",
+        "Gullagan magnoliyalar xushbo'yligiga to'lgan botanika bog'ining soya-salqin xiyobonlarida kezar ekan, u uzoq oylardan beri ilk bor xavotir chekinayotganini his qildi."
       ]
     },
     {
@@ -1488,6 +2736,22 @@
       "a2": [
         "Если завтра будет жарко, мы пойдём в аквапарк с детьми.",
         "Agar ertaga issiq bo'lsa, bolalar bilan akvaparkka boramiz."
+      ],
+      "b1": [
+        "Мы купили семейный билет в аквапарк, потому что так дешевле.",
+        "Akvaparkka oilaviy chipta sotib oldik, chunki shunday arzonroq."
+      ],
+      "b2": [
+        "Аквапарк, открывшийся в начале лета, стал главным местом отдыха для детей во время каникул.",
+        "Yoz boshida ochilgan akvapark ta'til paytida bolalar uchun asosiy dam olish maskaniga aylandi."
+      ],
+      "c1": [
+        "Строительство аквапарка в засушливом регионе вызвало дискуссию о рациональном использовании водных ресурсов.",
+        "Qurg'oqchil mintaqada akvapark qurilishi suv resurslaridan oqilona foydalanish haqida munozaraga sabab bo'ldi."
+      ],
+      "c2": [
+        "Пока взрослые лениво дремали в шезлонгах, дети с восторженным визгом носились по горкам аквапарка, словно задавшись целью исчерпать за один день весь запас летнего счастья.",
+        "Kattalar shezlonglarda erinib mudrab yotganida, bolalar go'yo bir kunda butun yozgi baxt zaxirasini tugatishni maqsad qilgandek, akvapark tepaliklarida zavq bilan chinqirib yugurishardi."
       ]
     },
     {
@@ -1505,6 +2769,22 @@
       "a2": [
         "На день рождения сына мы ездили в новый парк развлечений.",
         "O'g'limizning tug'ilgan kunida yangi attraksionlar bog'iga bordik."
+      ],
+      "b1": [
+        "Если ты сдашь экзамены хорошо, мы пойдём в парк развлечений.",
+        "Agar imtihonlarni yaxshi topshirsang, attraksionlar bog'iga boramiz."
+      ],
+      "b2": [
+        "Парк развлечений, построенный за городом, привлекает не только детей, но и взрослых.",
+        "Shahar tashqarisida qurilgan attraksionlar bog'i nafaqat bolalarni, balki kattalarni ham o'ziga jalb qiladi."
+      ],
+      "c1": [
+        "Владельцы парка развлечений, стремясь обеспечить безопасность посетителей, регулярно проводят техническую проверку всех аттракционов.",
+        "Attraksionlar bog'i egalari tashrif buyuruvchilar xavfsizligini ta'minlashga intilib, barcha attraksionlarni muntazam texnik tekshiruvdan o'tkazadi."
+      ],
+      "c2": [
+        "Заброшенный парк развлечений с застывшими каруселями и выцветшими афишами производил жутковатое впечатление, будто веселье покинуло его внезапно и навсегда.",
+        "Qotib qolgan karusellari va rangi o'chgan e'lonlari bilan tashlandiq attraksionlar bog'i dahshatli taassurot qoldirardi, go'yo xursandchilik uni to'satdan va butunlay tark etgandek edi."
       ]
     },
     {
@@ -1522,6 +2802,22 @@
       "a2": [
         "Брат испугался и не захотел кататься на этом аттракционе.",
         "Ukam qo'rqib ketdi va bu attraksionda uchishni xohlamadi."
+      ],
+      "b1": [
+        "Самый страшный аттракцион в парке закрыли, потому что он сломался.",
+        "Bog'dagi eng qo'rqinchli attraksion buzilib qolgani uchun yopildi."
+      ],
+      "b2": [
+        "Новый аттракцион, на котором можно почувствовать себя космонавтом, пользуется огромной популярностью у школьников.",
+        "O'zini kosmonavtdek his qilish mumkin bo'lgan yangi attraksion maktab o'quvchilari orasida juda mashhur."
+      ],
+      "c1": [
+        "Перед запуском каждый аттракцион проходит обязательную сертификацию, подтверждающую его соответствие стандартам безопасности.",
+        "Ishga tushirilishidan oldin har bir attraksion uning xavfsizlik standartlariga muvofiqligini tasdiqlovchi majburiy sertifikatlashdan o'tadi."
+      ],
+      "c2": [
+        "Пресс-конференция, задуманная как серьёзный разговор о реформе, превратилась в аттракцион неслыханной щедрости: обещания раздавались направо и налево.",
+        "Islohot haqida jiddiy suhbat sifatida rejalashtirilgan matbuot anjumani misli ko'rilmagan saxiylik attraksioniga aylandi: va'dalar o'ngu so'lga ulashildi."
       ]
     },
     {
@@ -1539,6 +2835,22 @@
       "a2": [
         "С колеса обозрения мы увидели весь город и горы вдали.",
         "Charxpalakdan butun shaharni va uzoqdagi tog'larni ko'rdik."
+      ],
+      "b1": [
+        "Нигора боится высоты, поэтому не захотела кататься на колесе обозрения.",
+        "Nigora balandlikdan qo'rqadi, shuning uchun charxpalakda uchishni xohlamadi."
+      ],
+      "b2": [
+        "Колесо обозрения, установленное на берегу озера, особенно красиво выглядит вечером, когда включают подсветку.",
+        "Ko'l bo'yida o'rnatilgan charxpalak kechqurun yoritish yoqilganda ayniqsa chiroyli ko'rinadi."
+      ],
+      "c1": [
+        "Гигантское колесо обозрения, ставшее новой достопримечательностью столицы, позволяет увидеть город с высоты птичьего полёта.",
+        "Poytaxtning yangi diqqatga sazovor joyiga aylangan ulkan charxpalak shaharni qush parvozi balandligidan ko'rish imkonini beradi."
+      ],
+      "c2": [
+        "Медленно поднимаясь на колесе обозрения над сияющим ночным городом, они молчали, понимая, что подобные мгновения не нуждаются в словах.",
+        "Charxpalakda tungi yorqin shahar uzra sekin ko'tarilar ekan, ular bunday lahzalar so'zga muhtoj emasligini tushunib, jim turishardi."
       ]
     },
     {
@@ -1556,6 +2868,22 @@
       "a2": [
         "Каток в торговом центре работает даже летом.",
         "Savdo markazidagi muz maydoni hatto yozda ham ishlaydi."
+      ],
+      "b1": [
+        "Зимой во дворе мы сделали маленький каток, и все дети катались там до вечера.",
+        "Qishda hovlida kichik muz maydoni qildik va hamma bolalar kechgacha u yerda uchishdi."
+      ],
+      "b2": [
+        "Каток, открытый круглый год, позволяет фигуристам тренироваться даже в летнюю жару.",
+        "Yil bo'yi ochiq bo'lgan muz maydoni figurachilarga hatto yozgi jaziramada ham mashq qilish imkonini beradi."
+      ],
+      "c1": [
+        "Благодаря строительству крытых катков в южных регионах страны начали развиваться зимние виды спорта.",
+        "Yopiq muz maydonlari qurilishi tufayli mamlakatning janubiy hududlarida qishki sport turlari rivojlana boshladi."
+      ],
+      "c2": [
+        "Реформа прошлась по отрасли как асфальтовый каток, не оставив шанса ни устаревшим предприятиям, ни тем, кто пытался их спасти.",
+        "Islohot sohadan xuddi asfalt katogidek o'tib, eskirgan korxonalarga ham, ularni qutqarishga uringanlarga ham imkon qoldirmadi."
       ]
     },
     {
@@ -1573,6 +2901,22 @@
       "a2": [
         "Наша компания переехала в новый бизнес-центр рядом с метро.",
         "Kompaniyamiz metro yonidagi yangi biznes markazga ko'chib o'tdi."
+      ],
+      "b1": [
+        "В бизнес-центре, где работает Фаррух, есть хорошее кафе для сотрудников.",
+        "Farrux ishlaydigan biznes markazda xodimlar uchun yaxshi kafe bor."
+      ],
+      "b2": [
+        "Бизнес-центр, построенный рядом со станцией метро, быстро заполнился арендаторами.",
+        "Metro bekati yonida qurilgan biznes markaz tezda ijarachilar bilan to'ldi."
+      ],
+      "c1": [
+        "Современные бизнес-центры класса А оснащаются энергосберегающими системами, что позволяет арендаторам существенно снизить расходы.",
+        "A toifali zamonaviy biznes markazlar energiya tejaydigan tizimlar bilan jihozlanadi, bu ijarachilarga xarajatlarni sezilarli darajada kamaytirish imkonini beradi."
+      ],
+      "c2": [
+        "Безликие стеклянные бизнес-центры, выросшие вдоль проспекта, словно соревновались друг с другом в высоте, начисто лишив улицу её былого уюта.",
+        "Shoh ko'cha bo'ylab qad ko'targan o'ziga xosligi yo'q shisha biznes markazlar go'yo balandlikda bir-biri bilan bellashib, ko'chani avvalgi shinamligidan butunlay mahrum qildi."
       ]
     },
     {
@@ -1590,6 +2934,22 @@
       "a2": [
         "Все государственные учреждения в субботу и воскресенье не работают.",
         "Barcha davlat muassasalari shanba va yakshanba kunlari ishlamaydi."
+      ],
+      "b1": [
+        "Брат работает в учреждении, которое помогает людям найти работу.",
+        "Akam odamlarga ish topishda yordam beradigan muassasada ishlaydi."
+      ],
+      "b2": [
+        "Многие государственные учреждения, перейдя на электронный документооборот, стали работать быстрее.",
+        "Ko'plab davlat muassasalari elektron hujjat aylanishiga o'tib, tezroq ishlay boshladi."
+      ],
+      "c1": [
+        "Медицинские учреждения региона, получив новое оборудование, смогли значительно расширить спектр оказываемых услуг.",
+        "Mintaqadagi tibbiyot muassasalari yangi uskunalar olib, ko'rsatiladigan xizmatlar doirasini sezilarli darajada kengaytira oldi."
+      ],
+      "c2": [
+        "Бюрократическое учреждение, в котором он провёл полжизни, представлялось ему огромным механизмом, где каждый винтик давно забыл, ради чего вращается.",
+        "U umrining yarmini o'tkazgan byurokratik muassasa unga har bir vint allaqachon nima uchun aylanayotganini unutib qo'ygan ulkan mexanizmdek tuyulardi."
       ]
     },
     {
@@ -1607,6 +2967,22 @@
       "a2": [
         "Гости ждали нас в холле, пока мы спускались с пятого этажа.",
         "Biz beshinchi qavatdan tushayotganimizda mehmonlar xollda kutib turishdi."
+      ],
+      "b1": [
+        "Я подожду тебя в холле, пока ты разговариваешь с директором.",
+        "Sen direktor bilan gaplashayotganingda men seni xollda kutib turaman."
+      ],
+      "b2": [
+        "Просторный холл гостиницы, украшенный национальной керамикой, сразу создаёт у гостей приятное впечатление.",
+        "Milliy kulolchilik buyumlari bilan bezatilgan mehmonxonaning keng xolli mehmonlarda darhol yoqimli taassurot uyg'otadi."
+      ],
+      "c1": [
+        "В холле театра была организована небольшая выставка, посвящённая истории постановок, что позволило зрителям с пользой провести антракт.",
+        "Teatr xollida spektakllar tarixiga bag'ishlangan kichik ko'rgazma tashkil etildi, bu tomoshabinlarga tanaffusni foydali o'tkazish imkonini berdi."
+      ],
+      "c2": [
+        "Мраморный холл старинного банка, гулкий и холодный, внушал посетителям почтительную робость, словно напоминая, что деньги здесь принимают всерьёз.",
+        "Qadimiy bankning aks-sado beruvchi va sovuq marmar xolli tashrif buyuruvchilarda hurmatli tortinchoqlik uyg'otardi, go'yo bu yerda pulga jiddiy qarashlarini eslatgandek."
       ]
     },
     {
@@ -1624,6 +3000,22 @@
       "a2": [
         "В День памяти многие люди приходят к мемориалу с цветами.",
         "Xotira kunida ko'p odamlar memorialga gullar bilan kelishadi."
+      ],
+      "b1": [
+        "Каждый год ветераны и школьники собираются у мемориала, чтобы почтить память героев.",
+        "Har yili faxriylar va maktab o'quvchilari qahramonlar xotirasini yod etish uchun memorial yonida to'planishadi."
+      ],
+      "b2": [
+        "Мемориал, созданный по проекту молодого архитектора, отличается простотой и сдержанностью форм.",
+        "Yosh me'mor loyihasi asosida yaratilgan memorial shakllarining soddaligi va vazminligi bilan ajralib turadi."
+      ],
+      "c1": [
+        "Мемориальный комплекс, включающий музей и парк, призван сохранить память о трагических событиях для будущих поколений, а сам мемориал стал местом тихих раздумий.",
+        "Muzey va bog'ni o'z ichiga olgan memorial majmua fojiali voqealar xotirasini kelajak avlodlar uchun saqlashga mo'ljallangan, memorialning o'zi esa sokin mulohazalar joyiga aylandi."
+      ],
+      "c2": [
+        "Строгий мемориал без пафосных надписей говорил с посетителями на языке тишины, и это молчание оказывалось красноречивее любых речей.",
+        "Dabdabali yozuvlarsiz qat'iy memorial tashrif buyuruvchilar bilan sukunat tilida gaplashardi va bu jimlik har qanday nutqdan ko'ra ta'sirliroq bo'lib chiqardi."
       ]
     },
     {
@@ -1641,6 +3033,22 @@
       "a2": [
         "Когда дочке было пять лет, мы часто ходили в кукольный театр.",
         "Qizim besh yoshligida qo'g'irchoq teatriga tez-tez borardik."
+      ],
+      "b1": [
+        "В кукольном театре показывают новую сказку, на которую мы хотим сводить детей.",
+        "Qo'g'irchoq teatrida yangi ertak ko'rsatilmoqda, biz bolalarni unga olib bormoqchimiz."
+      ],
+      "b2": [
+        "Кукольный театр, гастролирующий по сёлам, дарит детям радость, которой им часто не хватает.",
+        "Qishloqlar bo'ylab gastrol qilayotgan qo'g'irchoq teatri bolalarga ular ko'pincha yetishmaydigan quvonchni ulashmoqda."
+      ],
+      "c1": [
+        "Современный кукольный театр давно вышел за рамки детских спектаклей и обращается к серьёзным темам, интересным взрослой аудитории.",
+        "Zamonaviy qo'g'irchoq teatri allaqachon bolalar spektakllari doirasidan chiqib, katta yoshli tomoshabinlar uchun qiziqarli jiddiy mavzularga murojaat qilmoqda."
+      ],
+      "c2": [
+        "Наблюдая за переговорами, журналист не мог отделаться от ощущения, что перед ним разыгрывается кукольный театр, где за каждым участником скрывается невидимый кукловод.",
+        "Muzokaralarni kuzatar ekan, jurnalist ko'z oldida har bir ishtirokchi ortida ko'rinmas qo'g'irchoqboz yashiringan qo'g'irchoq teatri o'ynalayotgandek tuyg'udan xalos bo'la olmadi."
       ]
     },
     {
@@ -1658,6 +3066,22 @@
       "a2": [
         "Вся махалля помогала нам готовить плов на свадьбу брата.",
         "Akamning to'yiga osh tayyorlashda butun mahalla bizga yordam berdi."
+      ],
+      "b1": [
+        "Когда у соседей родился ребёнок, вся махалля пришла их поздравить.",
+        "Qo'shnilarning farzandi tug'ilganda, butun mahalla ularni tabriklashga keldi."
+      ],
+      "b2": [
+        "Махалля, объединяющая несколько улиц, помогает жителям решать бытовые проблемы и организовывать праздники.",
+        "Bir nechta ko'chani birlashtiruvchi mahalla aholiga maishiy muammolarni hal qilish va bayramlarni tashkil etishda yordam beradi."
+      ],
+      "c1": [
+        "Махалля как институт самоуправления играет важную роль в поддержке малообеспеченных семей и сохранении национальных традиций.",
+        "Mahalla o'zini o'zi boshqarish instituti sifatida kam ta'minlangan oilalarni qo'llab-quvvatlash va milliy an'analarni saqlashda muhim rol o'ynaydi."
+      ],
+      "c2": [
+        "В старой махалле, где все знали друг друга по именам, ни одна радость и ни одна беда не оставались частным делом одной семьи.",
+        "Hamma bir-birini ismi bilan taniydigan eski mahallada hech bir quvonch ham, hech bir qayg'u ham bir oilaning shaxsiy ishi bo'lib qolmasdi."
       ]
     },
     {
@@ -1675,6 +3099,22 @@
       "a2": [
         "Раньше купцы останавливались в караван-сарае, а теперь там музей.",
         "Ilgari savdogarlar karvonsaroyda to'xtashgan, endi esa u yerda muzey."
+      ],
+      "b1": [
+        "Гид объяснил, что в караван-сарае купцы отдыхали и кормили верблюдов.",
+        "Gid karvonsaroyda savdogarlar dam olishganini va tuyalarini boqishganini tushuntirdi."
+      ],
+      "b2": [
+        "Караван-сарай, стоявший на Великом шёлковом пути, был отреставрирован и превращён в гостиницу.",
+        "Buyuk Ipak yo'lida joylashgan karvonsaroy ta'mirlanib, mehmonxonaga aylantirildi."
+      ],
+      "c1": [
+        "Караван-сараи, располагавшиеся на расстоянии дневного перехода друг от друга, обеспечивали безопасность и отдых торговцев.",
+        "Bir-biridan bir kunlik yo'l masofasida joylashgan karvonsaroylar savdogarlarning xavfsizligi va dam olishini ta'minlagan."
+      ],
+      "c2": [
+        "В прохладных стенах караван-сарая, где некогда звучала речь на десятках языков, и сегодня словно слышится отголосок тех встреч, что сплетали воедино Восток и Запад.",
+        "Bir vaqtlar o'nlab tillarda so'zlashilgan karvonsaroyning salqin devorlari ichida bugun ham Sharq va G'arbni bir-biriga bog'lagan o'sha uchrashuvlarning aks-sadosi eshitilib turgandek."
       ]
     },
     {
@@ -1692,6 +3132,22 @@
       "a2": [
         "Ташкентская телебашня — одна из самых высоких в Центральной Азии.",
         "Toshkent teleminorasi Markaziy Osiyodagi eng balandlaridan biri."
+      ],
+      "b1": [
+        "Если подняться на телебашню, можно увидеть весь город и горы.",
+        "Agar teleminoraga ko'tarilsangiz, butun shahar va tog'larni ko'rish mumkin."
+      ],
+      "b2": [
+        "Телебашня, построенная с учётом высокой сейсмичности района, выдерживает сильные землетрясения.",
+        "Hududning yuqori seysmikligini hisobga olgan holda qurilgan teleminora kuchli zilzilalarga bardosh beradi."
+      ],
+      "c1": [
+        "Ресторан на смотровой площадке телебашни, медленно вращающийся вокруг своей оси, предлагает гостям панорамный вид на столицу.",
+        "Teleminoraning kuzatuv maydonchasidagi o'z o'qi atrofida sekin aylanadigan restoran mehmonlarga poytaxtning panoramali manzarasini taqdim etadi."
+      ],
+      "c2": [
+        "Сияющая огнями телебашня, возвышавшаяся над ночным городом, напоминала гигантскую иглу, которой кто-то пытался пришить небо к земле.",
+        "Tungi shahar uzra qad ko'targan chiroqlar bilan nur sochib turgan teleminora kimdir osmonni yerga tikib qo'ymoqchi bo'lgan ulkan ignani eslatardi."
       ]
     },
     {
@@ -1729,6 +3185,22 @@
       "a2": [
         "Старый кинотеатр снесут, а на его месте построят парк.",
         "Eski kinoteatrni buzib tashlashadi va uning o'rnida park qurishadi."
+      ],
+      "b1": [
+        "Жители не хотят, чтобы старый рынок снесли, потому что он им очень нравится.",
+        "Aholi eski bozorning buzib tashlanishini xohlamaydi, chunki u ularga juda yoqadi."
+      ],
+      "b2": [
+        "Если бы старый дом не снесли, его можно было бы превратить в музей.",
+        "Agar eski uy buzib tashlanmaganida, uni muzeyga aylantirish mumkin bo'lar edi."
+      ],
+      "c1": [
+        "Решение снести аварийные постройки было принято после тщательной экспертизы, подтвердившей угрозу для жизни жильцов.",
+        "Avariya holatidagi imoratlarni buzib tashlash to'g'risidagi qaror yashovchilar hayotiga xavf borligini tasdiqlagan puxta ekspertizadan so'ng qabul qilindi."
+      ],
+      "c2": [
+        "Снеся целый квартал глинобитных домов ради нового проспекта, город приобрёл простор, но безвозвратно утратил частицу своей души.",
+        "Yangi shoh ko'cha uchun butun bir mavzedagi loysuvoq uylarni buzib tashlab, shahar kenglikka ega bo'ldi, ammo qalbining bir bo'lagini butunlay yo'qotdi."
       ]
     },
     {
@@ -1746,6 +3218,22 @@
       "a2": [
         "После реставрации старое медресе снова открыли для туристов.",
         "Restavratsiyadan keyin eski madrasa sayyohlar uchun yana ochildi."
+      ],
+      "b1": [
+        "Реставрация картины заняла почти год, но теперь она выглядит как новая.",
+        "Rasmni ta'mirlash qariyb bir yil davom etdi, ammo endi u yangidek ko'rinadi."
+      ],
+      "b2": [
+        "Реставрация медресе, проведённая с использованием традиционных материалов, вернула зданию первоначальный облик.",
+        "An'anaviy materiallardan foydalanib o'tkazilgan madrasa restavratsiyasi binoga dastlabki qiyofasini qaytardi."
+      ],
+      "c1": [
+        "Неудачная реставрация, выполненная без участия специалистов, нанесла памятнику больше вреда, чем столетия разрушения.",
+        "Mutaxassislar ishtirokisiz bajarilgan muvaffaqiyatsiz restavratsiya yodgorlikka asrlar davomidagi yemirilishdan ham ko'proq zarar yetkazdi."
+      ],
+      "c2": [
+        "Подлинная реставрация, по убеждению мастера, требует не столько технического умения, сколько смирения перед замыслом создателя, которого уже давно нет в живых.",
+        "Ustaning ishonchiga ko'ra, haqiqiy restavratsiya texnik mahoratdan ko'ra ko'proq allaqachon hayotdan ko'z yumgan yaratuvchining g'oyasi oldida kamtarlikni talab qiladi."
       ]
     },
     {
@@ -1762,6 +3250,22 @@
       "a2": [
         "Хива — это настоящий архитектурный музей под открытым небом.",
         "Xiva ochiq osmon ostidagi haqiqiy me'moriy muzeydir."
+      ],
+      "b1": [
+        "Моя сестра учится в архитектурном институте и много рисует.",
+        "Opam arxitektura institutida o'qiydi va ko'p rasm chizadi."
+      ],
+      "b2": [
+        "Архитектурный конкурс, объявленный мэрией, привлёк участников из многих стран.",
+        "Shahar hokimiyati e'lon qilgan me'moriy tanlov ko'plab mamlakatlardan ishtirokchilarni jalb qildi."
+      ],
+      "c1": [
+        "Архитектурный ансамбль площади, сложившийся на протяжении нескольких веков, поражает удивительной цельностью и гармонией.",
+        "Bir necha asr davomida shakllangan maydonning me'moriy ansambli hayratlanarli yaxlitligi va uyg'unligi bilan kishini lol qoldiradi."
+      ],
+      "c2": [
+        "Архитектурный облик города, словно палимпсест, хранит следы разных эпох, где поверх древних построек проступают черты последующих времён.",
+        "Shaharning me'moriy qiyofasi xuddi palimpsest kabi turli davrlarning izlarini saqlaydi, unda qadimiy imoratlar ustidan keyingi zamonlarning belgilari ko'rinib turadi."
       ]
     },
     {
@@ -1780,6 +3284,22 @@
       "a2": [
         "Раньше в нашем районе были только одноэтажные дома с садами.",
         "Ilgari tumanimizda faqat bog'li bir qavatli uylar bor edi."
+      ],
+      "b1": [
+        "Мои родители живут в одноэтажном доме, у которого есть большой сад.",
+        "Ota-onam katta bog'i bor bir qavatli uyda yashashadi."
+      ],
+      "b2": [
+        "Одноэтажные дома, построенные из глины, хорошо сохраняют прохладу даже в сильную жару.",
+        "Loydan qurilgan bir qavatli uylar hatto kuchli jaziramada ham salqinni yaxshi saqlaydi."
+      ],
+      "c1": [
+        "Одноэтажная застройка пригородов, несмотря на кажущийся простор, требует значительных затрат на прокладку коммуникаций.",
+        "Shahar atrofidagi bir qavatli imoratlar ko'rinishidagi kenglikka qaramay, kommunikatsiyalarni o'tkazish uchun katta xarajatlarni talab qiladi."
+      ],
+      "c2": [
+        "Тихие одноэтажные улочки окраины, где за каждым дувалом прятался свой маленький мир, казались островком прошлого, чудом уцелевшим посреди наступающего мегаполиса.",
+        "Har bir devor ortida o'zining kichik olami yashiringan chekkadagi sokin bir qavatli ko'chalar bostirib kelayotgan megapolis o'rtasida mo'jiza tufayli saqlanib qolgan o'tmish orolchasidek tuyulardi."
       ]
     },
     {
@@ -1797,6 +3317,22 @@
       "a2": [
         "Вчера во дворце спорта прошли соревнования по борьбе.",
         "Kecha sport saroyida kurash bo'yicha musobaqalar bo'lib o'tdi."
+      ],
+      "b1": [
+        "Билеты на матч во дворце спорта закончились за один день.",
+        "Sport saroyidagi o'yinga chiptalar bir kunda tugab qoldi."
+      ],
+      "b2": [
+        "Дворец спорта, вмещающий несколько тысяч зрителей, используется также для концертов и выставок.",
+        "Bir necha ming tomoshabinni sig'diradigan sport saroyi konsertlar va ko'rgazmalar uchun ham foydalaniladi."
+      ],
+      "c1": [
+        "Реконструкция дворца спорта, приуроченная к международному турниру, позволила привести его в соответствие с олимпийскими стандартами.",
+        "Xalqaro turnirga bag'ishlab o'tkazilgan sport saroyini qayta qurish uni olimpiya standartlariga moslashtirish imkonini berdi."
+      ],
+      "c2": [
+        "Когда в переполненном дворце спорта прозвучал финальный свисток, рёв трибун был таким оглушительным, что, казалось, задрожали сами стены.",
+        "Odam liq to'la sport saroyida yakuniy hushtak chalinganda, tribunalarning na'rasi shunchalik quloqni qomatga keltiruvchi ediki, go'yo devorlarning o'zi titrab ketgandek tuyuldi."
       ]
     },
     {
@@ -1816,6 +3352,22 @@
       "a2": [
         "Мы живём на двадцатом этаже высотки, поэтому у нас красивый вид.",
         "Biz baland binoning yigirmanchi qavatida yashaymiz, shuning uchun manzaramiz chiroyli."
+      ],
+      "b1": [
+        "Друзья купили квартиру в новой высотке, откуда видно весь город.",
+        "Do'stlar butun shahar ko'rinib turadigan yangi baland binodan kvartira sotib olishdi."
+      ],
+      "b2": [
+        "Высотки, выросшие на месте старых домов, изменили привычный вид улицы до неузнаваемости.",
+        "Eski uylar o'rnida qad ko'targan baland binolar ko'chaning odatiy ko'rinishini tanib bo'lmas darajada o'zgartirib yubordi."
+      ],
+      "c1": [
+        "Строительство высоток в историческом центре вызывает споры, поскольку они нарушают сложившийся силуэт города.",
+        "Tarixiy markazda baland binolar qurilishi bahslarga sabab bo'lmoqda, chunki ular shaharning shakllangan siluetini buzadi."
+      ],
+      "c2": [
+        "С балкона высотки ночной город казался рассыпанной по чёрному бархату россыпью драгоценностей, и трудно было поверить, что внизу кипит обычная будничная суета.",
+        "Baland bino balkonidan tungi shahar qora baxmal ustiga sochilgan qimmatbaho toshlardek tuyulardi va pastda oddiy kundalik tashvishlar qaynayotganiga ishonish qiyin edi."
       ]
     },
     {
@@ -1833,6 +3385,22 @@
       "a2": [
         "Шпиль этой башни виден из любой части города.",
         "Bu minoraning shpili shaharning istalgan qismidan ko'rinadi."
+      ],
+      "b1": [
+        "На шпиле здания висит флаг, который видно издалека.",
+        "Binoning shpilida uzoqdan ko'rinib turadigan bayroq hilpiraydi."
+      ],
+      "b2": [
+        "Шпиль, повреждённый во время урагана, был заменён на новый, покрытый тонким слоем золота.",
+        "Dovul paytida shikastlangan shpil yupqa oltin qatlami bilan qoplangan yangisiga almashtirildi."
+      ],
+      "c1": [
+        "Позолоченный шпиль, венчающий здание вокзала, стал своеобразным ориентиром для приезжающих в город путешественников.",
+        "Vokzal binosiga toj bo'lib turgan zarhal shpil shaharga keladigan sayohatchilar uchun o'ziga xos mo'ljalga aylandi."
+      ],
+      "c2": [
+        "Тонкий шпиль собора, пронзающий низкие осенние облака, казался последней нитью, связывающей погружённый в туман город с невидимым небом.",
+        "Pastak kuzgi bulutlarni teshib o'tgan soborning ingichka shpili tumanga cho'mgan shaharni ko'rinmas osmon bilan bog'lab turgan so'nggi ipdek tuyulardi."
       ]
     },
     {
@@ -1850,6 +3418,22 @@
       "a2": [
         "Когда ему срочно нужны были деньги, он отнёс часы в ломбард.",
         "Unga shoshilinch pul kerak bo'lganda soatini lombardga olib bordi."
+      ],
+      "b1": [
+        "Он сказал, что никогда не будет носить вещи в ломбард.",
+        "U hech qachon buyumlarni lombardga olib bormasligini aytdi."
+      ],
+      "b2": [
+        "Оставив кольцо в ломбарде, она пообещала себе выкупить его, как только получит зарплату.",
+        "Uzukni lombardga qo'yib, u maosh olishi bilanoq uni qaytarib sotib olishga o'ziga va'da berdi."
+      ],
+      "c1": [
+        "Деятельность ломбардов регулируется законом, который устанавливает предельные проценты и сроки хранения заложенных вещей.",
+        "Lombardlar faoliyati garovga qo'yilgan buyumlarning eng yuqori foizlari va saqlash muddatlarini belgilaydigan qonun bilan tartibga solinadi."
+      ],
+      "c2": [
+        "Витрина ломбарда, заставленная чужими часами, кольцами и фотоаппаратами, была своего рода летописью человеческих невзгод, о которых предпочитают молчать.",
+        "Begona soatlar, uzuklar va fotoapparatlar bilan to'ldirilgan lombard vitrinasi odamlar indamay qolishni afzal ko'radigan inson musibatlarining o'ziga xos solnomasi edi."
       ]
     },
     {
@@ -1867,6 +3451,22 @@
       "a2": [
         "На выставке мы зашли в павильон, где показывали новые машины.",
         "Ko'rgazmada yangi mashinalar namoyish qilinayotgan pavilonga kirdik."
+      ],
+      "b1": [
+        "Мы спрятались от дождя в небольшом павильоне в парке.",
+        "Yomg'irdan bog'dagi kichik pavilonda yashirindik."
+      ],
+      "b2": [
+        "Павильон Узбекистана, оформленный в национальном стиле, стал одним из самых посещаемых на выставке.",
+        "Milliy uslubda bezatilgan O'zbekiston paviloni ko'rgazmadagi eng ko'p tashrif buyurilganlaridan biri bo'ldi."
+      ],
+      "c1": [
+        "Съёмочный павильон, оборудованный по последнему слову техники, позволяет создавать сложные декорации без выезда на натуру.",
+        "Eng so'nggi texnika bilan jihozlangan suratga olish paviloni tabiatga chiqmasdan murakkab dekoratsiyalar yaratish imkonini beradi."
+      ],
+      "c2": [
+        "Ажурный павильон, возведённый для всемирной выставки как временное сооружение, неожиданно пережил своих создателей и стал символом целой эпохи.",
+        "Jahon ko'rgazmasi uchun vaqtinchalik inshoot sifatida qurilgan naqshinkor pavilon kutilmaganda o'z yaratuvchilaridan uzoq yashadi va butun bir davrning ramziga aylandi."
       ]
     },
     {
@@ -1884,6 +3484,22 @@
       "a2": [
         "Когда клоуны вышли на арену, все дети начали смеяться.",
         "Masxarabozlar arenaga chiqqanda hamma bolalar kula boshlashdi."
+      ],
+      "b1": [
+        "Когда на арену вышли акробаты, зрители начали громко аплодировать.",
+        "Akrobatlar arenaga chiqqanda, tomoshabinlar qattiq qarsak chala boshlashdi."
+      ],
+      "b2": [
+        "Арена, построенная для чемпионата, после его завершения стала использоваться для концертов.",
+        "Chempionat uchun qurilgan arena u tugagandan keyin konsertlar uchun foydalanila boshlandi."
+      ],
+      "c1": [
+        "Древнеримская арена, сохранившаяся до наших дней, и сегодня принимает зрителей во время оперных фестивалей.",
+        "Bugungi kungacha saqlanib qolgan qadimgi Rim arenasi hozir ham opera festivallari paytida tomoshabinlarni qabul qiladi."
+      ],
+      "c2": [
+        "Выйдя на международную арену, молодая компания быстро убедилась, что прежние методы, приносившие успех дома, здесь совершенно бесполезны.",
+        "Xalqaro maydonga chiqqan yosh kompaniya uyda muvaffaqiyat keltirgan avvalgi usullar bu yerda mutlaqo foydasiz ekaniga tezda amin bo'ldi."
       ]
     },
     {
@@ -1901,6 +3517,22 @@
       "a2": [
         "Студенты ездили на экскурсию в телецентр и видели, как снимают новости.",
         "Talabalar telemarkazga ekskursiyaga borib, yangiliklar qanday suratga olinishini ko'rishdi."
+      ],
+      "b1": [
+        "Мой друг работает оператором в телецентре и снимает новости.",
+        "Do'stim telemarkazda operator bo'lib ishlaydi va yangiliklarni suratga oladi."
+      ],
+      "b2": [
+        "Телецентр, оснащённый новыми студиями, теперь может вести прямые трансляции в высоком качестве.",
+        "Yangi studiyalar bilan jihozlangan telemarkaz endi yuqori sifatda to'g'ridan-to'g'ri efirlar olib borishi mumkin."
+      ],
+      "c1": [
+        "Региональный телецентр, расширив сетку вещания, начал выпускать программы на нескольких языках, учитывая многонациональный состав населения.",
+        "Mintaqaviy telemarkaz efir to'rini kengaytirib, aholining ko'p millatli tarkibini hisobga olgan holda bir nechta tilda dasturlar chiqara boshladi."
+      ],
+      "c2": [
+        "В коридорах телецентра, где за час до эфира царила почти военная суматоха, никто не догадывался, что именно этот выпуск войдёт в историю канала.",
+        "Efirdan bir soat oldin deyarli harbiylarcha shoshqaloqlik hukm surgan telemarkaz yo'laklarida hech kim aynan shu son kanal tarixiga kirishini xayoliga ham keltirmasdi."
       ]
     },
     {
@@ -1918,6 +3550,22 @@
       "a2": [
         "В новом спортивном комплексе есть бассейн, тренажёрный зал и каток.",
         "Yangi sport majmuasida suzish havzasi, trenajyor zali va muz maydoni bor."
+      ],
+      "b1": [
+        "Я хожу в спортивный комплекс три раза в неделю, чтобы плавать в бассейне.",
+        "Basseynda suzish uchun haftasiga uch marta sport majmuasiga boraman."
+      ],
+      "b2": [
+        "Спортивный комплекс, построенный в нашем районе, позволил детям заниматься спортом бесплатно.",
+        "Tumanimizda qurilgan sport majmuasi bolalarga bepul sport bilan shug'ullanish imkonini berdi."
+      ],
+      "c1": [
+        "Новый спортивный комплекс, отвечающий международным требованиям, сможет принимать соревнования самого высокого уровня.",
+        "Xalqaro talablarga javob beradigan yangi sport majmuasi eng yuqori darajadagi musobaqalarni qabul qila oladi."
+      ],
+      "c2": [
+        "Спортивный комплекс, задуманный как символ здорового образа жизни, со временем превратился в настоящий центр притяжения, где пересекались судьбы спортсменов, тренеров и болельщиков.",
+        "Sog'lom turmush tarzi ramzi sifatida o'ylab topilgan sport majmuasi vaqt o'tishi bilan sportchilar, murabbiylar va muxlislar taqdirlari kesishadigan haqiqiy diqqat markaziga aylandi."
       ]
     }
   ],

@@ -21,6 +21,22 @@
       "a2": [
         "Самарканд — один из самых старых городов, которые я видел.",
         "Samarqand men ko'rgan eng qadimiy shaharlardan biri."
+      ],
+      "b1": [
+        "Мне кажется, что вечером город выглядит гораздо красивее, чем днём.",
+        "Menimcha, kechqurun shahar kunduzgidan ancha chiroyliroq ko'rinadi."
+      ],
+      "b2": [
+        "Несмотря на быстрый рост, город сохранил свои старинные кварталы и уютные дворики.",
+        "Tez o'sishiga qaramay, shahar o'zining qadimiy mahallalari va shinam hovlilarini saqlab qoldi."
+      ],
+      "c1": [
+        "Хотя город заметно изменился за последние годы, многие жители по-прежнему ценят его неторопливый ритм.",
+        "Shahar so'nggi yillarda sezilarli darajada o'zgargan bo'lsa-da, ko'plab aholi hamon uning shoshilmas ritmini qadrlaydi."
+      ],
+      "c2": [
+        "Город, словно живой организм, постоянно обновляется, и всё же в его старых улочках слышится дыхание прошедших веков.",
+        "Shahar xuddi tirik organizm kabi doimo yangilanib turadi, shunga qaramay uning eski ko'chalarida o'tgan asrlarning nafasi sezilib turadi."
       ]
     },
     {
@@ -38,6 +54,22 @@
       "a2": [
         "На нашей улице открыли новое кафе, где готовят вкусный плов.",
         "Ko'chamizda mazali palov tayyorlanadigan yangi kafe ochildi."
+      ],
+      "b1": [
+        "Улица, на которой я вырос, теперь совсем не похожа на прежнюю.",
+        "Men o'sgan ko'cha endi avvalgisiga umuman o'xshamaydi."
+      ],
+      "b2": [
+        "Отремонтировав главную улицу, власти города сделали её удобной и для пешеходов, и для велосипедистов.",
+        "Bosh ko'chani ta'mirlab, shahar hokimiyati uni piyodalar uchun ham, velosipedchilar uchun ham qulay qildi."
+      ],
+      "c1": [
+        "Благодаря продуманному освещению и широким тротуарам эта улица превратилась в любимое место вечерних прогулок горожан.",
+        "O'ylangan yoritish va keng trotuarlar tufayli bu ko'cha shaharliklarning kechki sayr qiladigan sevimli joyiga aylandi."
+      ],
+      "c2": [
+        "Каждая улица старого квартала хранит свою историю, и, неспешно бродя по ним, начинаешь понимать, из чего на самом деле соткан характер города.",
+        "Eski mahallaning har bir ko'chasi o'z tarixini saqlaydi va ular bo'ylab shoshilmay kezar ekansan, shahar fe'l-atvori aslida nimadan to'qilganini tushuna boshlaysan."
       ]
     },
     {
@@ -55,6 +87,22 @@
       "a2": [
         "Я ждал автобус на остановке двадцать минут, но он не пришёл.",
         "Bekatda avtobusni yigirma daqiqa kutdim, lekin u kelmadi."
+      ],
+      "b1": [
+        "Если остановку перенесут, мне придётся ходить до неё дольше.",
+        "Agar bekatni boshqa joyga ko'chirishsa, unga borishim uchun ko'proq yurishimga to'g'ri keladi."
+      ],
+      "b2": [
+        "Новая остановка, оборудованная навесом и электронным табло, сразу понравилась жителям района.",
+        "Soyabon va elektron tablo bilan jihozlangan yangi bekat tuman aholisiga darhol yoqib qoldi."
+      ],
+      "c1": [
+        "Хотя остановка находится всего в двух шагах от дома, в часы пик дождаться на ней свободного автобуса почти невозможно.",
+        "Bekat uydan atigi ikki qadam narida bo'lsa-da, tig'iz paytlarda u yerda bo'sh avtobusni kutib olish deyarli imkonsiz."
+      ],
+      "c2": [
+        "Остановка на углу, где по утрам собираются студенты, рабочие и пенсионеры, давно стала своеобразным клубом, в котором обсуждаются все новости махалли.",
+        "Ertalablari talabalar, ishchilar va nafaqaxo'rlar to'planadigan burchakdagi bekat allaqachon mahallaning barcha yangiliklari muhokama qilinadigan o'ziga xos klubga aylangan."
       ]
     },
     {
@@ -72,6 +120,22 @@
       "a2": [
         "Если ты опоздаешь на автобус, следующий будет только через час.",
         "Agar avtobusga kechiksang, keyingisi faqat bir soatdan keyin bo'ladi."
+      ],
+      "b1": [
+        "Водитель сказал, что автобус сегодня пойдёт по другому маршруту.",
+        "Haydovchi bugun avtobus boshqa yo'nalish bo'yicha yurishini aytdi."
+      ],
+      "b2": [
+        "Если бы автобусы ходили по расписанию, многие горожане отказались бы от личных машин.",
+        "Agar avtobuslar jadval bo'yicha qatnaganida edi, ko'plab shaharliklar shaxsiy mashinalaridan voz kechgan bo'lardi."
+      ],
+      "c1": [
+        "Переход на электрические автобусы, хотя и потребовал значительных вложений, заметно снизил уровень шума на центральных улицах.",
+        "Elektr avtobuslarga o'tish katta sarmoya talab qilgan bo'lsa-da, markaziy ko'chalardagi shovqin darajasini sezilarli darajada pasaytirdi."
+      ],
+      "c2": [
+        "Старенький автобус, дребезжа на каждой кочке, неторопливо карабкался по горному серпантину, а пассажиры, казалось, давно смирились с его упрямым характером.",
+        "Eski avtobus har bir notekislikda shaqillab, tog'dagi ilon izi yo'ldan shoshilmay o'rmalab chiqardi, yo'lovchilar esa go'yo uning qaysar fe'liga allaqachon ko'nikib qolgandek edi."
       ]
     },
     {
@@ -89,6 +153,22 @@
       "a2": [
         "В Ташкенте на метро можно доехать до центра быстрее, чем на машине.",
         "Toshkentda metroda markazga mashinadagidan tezroq yetib borish mumkin."
+      ],
+      "b1": [
+        "Я предпочитаю метро, потому что там не бывает пробок.",
+        "Men metroni afzal ko'raman, chunki u yerda tirbandlik bo'lmaydi."
+      ],
+      "b2": [
+        "Станции ташкентского метро, украшенные мозаикой и мрамором, нередко сравнивают с подземными музеями.",
+        "Mozaika va marmar bilan bezatilgan Toshkent metrosi bekatlarini ko'pincha yer osti muzeylariga qiyoslashadi."
+      ],
+      "c1": [
+        "Расширение сети метро, несомненно, повлияло на развитие окраин, которые прежде считались малопривлекательными для жизни.",
+        "Metro tarmog'ining kengayishi, shubhasiz, ilgari yashash uchun unchalik jozibador hisoblanmagan chekka hududlarning rivojlanishiga ta'sir ko'rsatdi."
+      ],
+      "c2": [
+        "Спускаясь в метро, человек будто попадает в иной мир, где время подчиняется ритму поездов, а шум города уступает место мерному гулу тоннелей.",
+        "Metroga tushgan odam go'yo vaqt poyezdlar ritmiga bo'ysunadigan, shahar shovqini esa tonnellarning bir maromdagi g'uvullashiga o'rin bo'shatadigan boshqa olamga tushib qoladi."
       ]
     },
     {
@@ -108,6 +188,22 @@
       "a2": [
         "Мы поехали в горы на машине, потому что так удобнее.",
         "Tog'ga mashinada bordik, chunki shunday qulayroq."
+      ],
+      "b1": [
+        "Мы хотим купить машину, которая не будет тратить много бензина.",
+        "Biz ko'p benzin sarflamaydigan mashina sotib olmoqchimiz."
+      ],
+      "b2": [
+        "Оставив машину на парковке у торгового центра, мы отправились гулять по набережной.",
+        "Mashinani savdo markazi yonidagi to'xtash joyida qoldirib, biz sohil bo'ylab sayr qilgani jo'nadik."
+      ],
+      "c1": [
+        "Для многих семей машина по-прежнему остаётся не столько роскошью, сколько необходимостью, особенно если они живут за городом.",
+        "Ko'plab oilalar uchun mashina hamon hashamatdan ko'ra ko'proq zaruratligicha qolmoqda, ayniqsa ular shahar tashqarisida yashasa."
+      ],
+      "c2": [
+        "В эпоху, когда машина превратилась в символ статуса, отказ от неё ради велосипеда воспринимается окружающими то как чудачество, то как смелый вызов привычкам.",
+        "Mashina maqom ramziga aylangan bir davrda undan velosiped uchun voz kechish atrofdagilar tomonidan goh g'alatilik, goh odatlarga dadil da'vat sifatida qabul qilinadi."
       ]
     },
     {
@@ -125,6 +221,22 @@
       "a2": [
         "Скоростной поезд довезёт нас до Бухары за четыре часа.",
         "Tezyurar poyezd bizni Buxoroga to'rt soatda yetkazadi."
+      ],
+      "b1": [
+        "Я люблю ездить на поезде, потому что можно смотреть в окно.",
+        "Men poyezdda yurishni yaxshi ko'raman, chunki derazadan tashqariga qarab ketish mumkin."
+      ],
+      "b2": [
+        "Поезд, отправившийся из Ташкента утром, прибыл в Самарканд точно по расписанию.",
+        "Ertalab Toshkentdan jo'nagan poyezd Samarqandga aynan jadval bo'yicha yetib keldi."
+      ],
+      "c1": [
+        "Появление скоростных поездов существенно сократило время в пути, вследствие чего поездки между городами стали гораздо популярнее.",
+        "Tezyurar poyezdlarning paydo bo'lishi yo'l vaqtini ancha qisqartirdi, natijada shaharlar o'rtasidagi safarlar ancha ommabop bo'ldi."
+      ],
+      "c2": [
+        "Ночной поезд, мерно покачиваясь, уносил нас всё дальше в степь, и под стук колёс разговоры случайных попутчиков постепенно становились откровеннее.",
+        "Tungi poyezd bir maromda chayqalib, bizni dasht ichkarisiga tobora uzoqroq olib ketardi, g'ildiraklar taqillashi ostida tasodifiy hamrohlarning suhbatlari asta-sekin samimiyroq bo'lib borardi."
       ]
     },
     {
@@ -142,6 +254,22 @@
       "a2": [
         "Мы приехали на вокзал рано, поэтому успели выпить чаю.",
         "Vokzalga erta keldik, shuning uchun choy ichishga ulgurdik."
+      ],
+      "b1": [
+        "Брат обещал, что встретит нас на вокзале с цветами.",
+        "Akam bizni vokzalda gullar bilan kutib olishini va'da qildi."
+      ],
+      "b2": [
+        "После реконструкции вокзал стал современным: здесь появились удобные залы ожидания и кафе.",
+        "Qayta qurilgandan so'ng vokzal zamonaviy bo'ldi: bu yerda qulay kutish zallari va kafelar paydo bo'ldi."
+      ],
+      "c1": [
+        "Вокзал, будучи воротами города, во многом формирует первое впечатление приезжих, поэтому его облику уделяют особое внимание.",
+        "Vokzal shaharning darvozasi bo'lgani uchun mehmonlarning birinchi taassurotini ko'p jihatdan shakllantiradi, shuning uchun uning ko'rinishiga alohida e'tibor qaratiladi."
+      ],
+      "c2": [
+        "Вокзал во все времена был местом встреч и расставаний, и, пожалуй, нигде больше человеческие чувства не проявляются столь открыто и искренне.",
+        "Vokzal har doim uchrashuv va ayriliq joyi bo'lib kelgan va, ehtimol, boshqa hech qayerda insoniy tuyg'ular bunchalik ochiq va samimiy namoyon bo'lmaydi."
       ]
     },
     {
@@ -159,6 +287,22 @@
       "a2": [
         "Было уже поздно, поэтому мы решили вызвать такси.",
         "Allaqachon kech bo'lgan edi, shuning uchun taksi chaqirishga qaror qildik."
+      ],
+      "b1": [
+        "Если бы не такси, мы бы точно опоздали на самолёт.",
+        "Agar taksi bo'lmaganda, biz samolyotga albatta kechikkan bo'lardik."
+      ],
+      "b2": [
+        "С появлением мобильных приложений заказать такси стало проще, а цены — прозрачнее.",
+        "Mobil ilovalar paydo bo'lishi bilan taksi chaqirish osonlashdi, narxlar esa shaffofroq bo'ldi."
+      ],
+      "c1": [
+        "Несмотря на то что такси обходится дороже общественного транспорта, многие выбирают его ради комфорта и экономии времени.",
+        "Taksi jamoat transportidan qimmatroqqa tushishiga qaramay, ko'pchilik qulaylik va vaqtni tejash uchun uni tanlaydi."
+      ],
+      "c2": [
+        "Сидя в такси, застрявшем в вечерней пробке, Нигора с иронией подумала, что пешком она давно бы уже добралась до дома.",
+        "Kechki tirbandlikda qolib ketgan taksida o'tirgan Nigora piyoda yurganida allaqachon uyga yetib olgan bo'lishini kinoya bilan o'ylab qo'ydi."
       ]
     },
     {
@@ -176,6 +320,22 @@
       "a2": [
         "Я купил билет на поезд заранее, потому что летом мало мест.",
         "Poyezdga chiptani oldindan sotib oldim, chunki yozda joy kam bo'ladi."
+      ],
+      "b1": [
+        "Кассир сказал, что билетов на вечерний поезд уже нет.",
+        "Kassir kechki poyezdga chiptalar qolmaganini aytdi."
+      ],
+      "b2": [
+        "Купив билет через интернет, Фаррух избежал длинной очереди в кассу вокзала.",
+        "Chiptani internet orqali sotib olib, Farrux vokzal kassasidagi uzun navbatdan qutulib qoldi."
+      ],
+      "c1": [
+        "Введение электронного билета позволило не только сократить расходы на печать, но и значительно ускорить посадку пассажиров.",
+        "Elektron chiptaning joriy etilishi nafaqat chop etish xarajatlarini qisqartirish, balki yo'lovchilarni chiqarishni ham ancha tezlashtirish imkonini berdi."
+      ],
+      "c2": [
+        "Старый билет на поезд, случайно найденный в книге, вдруг вернул ему воспоминания о той поездке, которая когда-то перевернула всю его жизнь.",
+        "Kitob ichidan tasodifan topilgan eski poyezd chiptasi unga bir paytlar butun hayotini o'zgartirib yuborgan o'sha safar xotiralarini birdan qaytardi."
       ]
     },
     {
@@ -211,6 +371,22 @@
       "a2": [
         "До парка идти десять минут, поэтому мы не будем брать такси.",
         "Bog'gacha o'n daqiqa piyoda yurish kerak, shuning uchun taksi olmaymiz."
+      ],
+      "b1": [
+        "Если ты будешь идти так медленно, мы опоздаем в кино.",
+        "Agar sen shunday sekin yursang, kinoga kechikamiz."
+      ],
+      "b2": [
+        "Идя по набережной, мы заметили, что город за последние годы стал намного чище.",
+        "Sohil bo'ylab ketayotib, shahar so'nggi yillarda ancha toza bo'lib qolganini payqadik."
+      ],
+      "c1": [
+        "Идти против течения бывает непросто, однако именно такие решения нередко приводят к самым значимым переменам.",
+        "Oqimga qarshi borish oson emas, biroq aynan shunday qarorlar ko'pincha eng muhim o'zgarishlarga olib keladi."
+      ],
+      "c2": [
+        "Он шёл по ночному городу без всякой цели, и с каждым шагом тревожные мысли отступали, словно растворяясь в тёплом свете фонарей.",
+        "U tungi shahar bo'ylab hech qanday maqsadsiz borardi va har bir qadam bilan xavotirli o'ylar go'yo fonarlarning iliq nurida erib ketayotgandek chekinardi."
       ]
     },
     {
@@ -246,6 +422,22 @@
       "a2": [
         "Завтра нам нужно ехать в аэропорт очень рано утром.",
         "Ertaga aeroportga ertalab juda barvaqt borishimiz kerak."
+      ],
+      "b1": [
+        "Мы решили ехать на дачу в пятницу вечером, чтобы не стоять в пробках.",
+        "Tirbandlikda qolmaslik uchun dala hovliga juma kuni kechqurun borishga qaror qildik."
+      ],
+      "b2": [
+        "Если бы нам не нужно было ехать через весь город, мы бы приходили на работу вовремя.",
+        "Agar butun shahar bo'ylab borishimizga to'g'ri kelmaganida edi, ishga o'z vaqtida kelgan bo'lardik."
+      ],
+      "c1": [
+        "Ехать в горы зимой, не проверив прогноз погоды и состояние дорог, было бы крайне неосмотрительно.",
+        "Qishda ob-havo prognozi va yo'llar holatini tekshirmasdan tog'ga borish o'ta ehtiyotsizlik bo'lardi."
+      ],
+      "c2": [
+        "Мы ехали по бескрайней степи уже несколько часов, и однообразный пейзаж за окном убаюкивал не хуже самой нежной колыбельной.",
+        "Biz cheksiz dasht bo'ylab bir necha soatdan beri ketayotgan edik, derazadan ko'rinayotgan bir xil manzara esa eng mayin allalardan qolishmay uxlatardi."
       ]
     },
     {
@@ -281,6 +473,22 @@
       "a2": [
         "Мы будем ждать вас у входа в метро в шесть часов.",
         "Sizni soat oltida metro kirish joyida kutamiz."
+      ],
+      "b1": [
+        "Я не люблю ждать, поэтому всегда прихожу точно вовремя.",
+        "Men kutishni yoqtirmayman, shuning uchun doim aynan o'z vaqtida kelaman."
+      ],
+      "b2": [
+        "Устав ждать автобус под дождём, мы всё-таки вызвали такси.",
+        "Yomg'ir ostida avtobus kutishdan charchab, oxiri taksi chaqirdik."
+      ],
+      "c1": [
+        "Жители окраин годами ждали, когда к их району проведут линию метро, и наконец их терпение было вознаграждено.",
+        "Chekka hududlar aholisi yillar davomida tumanlariga metro liniyasi tortilishini kutishdi va nihoyat ularning sabri mukofotlandi."
+      ],
+      "c2": [
+        "Ждать у моря погоды, как говорится, бессмысленно: если хочешь перемен в своём районе, нужно самому браться за дело.",
+        "Aytishlaricha, qo'l qovushtirib kutib o'tirish befoyda: agar tumaningizda o'zgarish bo'lishini istasangiz, ishga o'zingiz kirishishingiz kerak."
       ]
     },
     {
@@ -318,6 +526,22 @@
       "a2": [
         "Не нужно садиться в такси, если вы не знаете цену заранее.",
         "Agar narxini oldindan bilmasangiz, taksiga o'tirmaslik kerak."
+      ],
+      "b1": [
+        "Бабушка всегда говорит, что садиться в автобус надо через переднюю дверь.",
+        "Buvim doim avtobusga oldingi eshikdan chiqish kerakligini aytadi."
+      ],
+      "b2": [
+        "Садясь в незнакомое такси поздно вечером, лучше сообщить номер машины родственникам.",
+        "Kech kechqurun notanish taksiga o'tirayotganda mashina raqamini qarindoshlarga xabar qilgan ma'qul."
+      ],
+      "c1": [
+        "Садиться за руль в состоянии сильной усталости не менее опасно, чем нарушать скоростной режим, хотя многие водители это недооценивают.",
+        "Qattiq charchagan holda rulga o'tirish tezlik rejimini buzishdan kam xavfli emas, garchi ko'plab haydovchilar buni yetarlicha baholamasalar ham."
+      ],
+      "c2": [
+        "Садясь в вагон, он невольно оглянулся на перрон, будто надеялся в последний миг увидеть знакомое лицо среди спешащей толпы.",
+        "Vagonga chiqayotib, u beixtiyor perronga o'girildi, go'yo shoshayotgan olomon orasida so'nggi lahzada tanish chehrani ko'rishga umid qilgandek."
       ]
     },
     {
@@ -355,6 +579,22 @@
       "a2": [
         "Мне нужно выходить на следующей остановке, пропустите, пожалуйста.",
         "Keyingi bekatda tushishim kerak, iltimos, yo'l bering."
+      ],
+      "b1": [
+        "Когда я выходил из метро, мне позвонила Дилноза.",
+        "Metrodan chiqayotganimda menga Dilnoza qo'ng'iroq qildi."
+      ],
+      "b2": [
+        "Выходя из автобуса, пассажир забыл на сиденье сумку, и водитель передал её в бюро находок.",
+        "Avtobusdan tushayotganda yo'lovchi o'rindiqda sumkasini unutib qoldirdi, haydovchi esa uni topilmalar byurosiga topshirdi."
+      ],
+      "c1": [
+        "Выходить из дома в такой ливень, не имея на то веской причины, по меньшей мере неразумно.",
+        "Bunday jalada jiddiy sababsiz uydan chiqish, eng kamida, aqlsizlikdir."
+      ],
+      "c2": [
+        "Выходить за рамки привычного маршрута иногда полезно: именно так открываешь в родном городе тихие дворики, о существовании которых и не подозревал.",
+        "Odatiy yo'nalish doirasidan chiqib turish ba'zan foydali: aynan shunda ona shahringizda mavjudligidan bexabar bo'lgan sokin hovlilarni kashf etasiz."
       ]
     },
     {
@@ -373,6 +613,22 @@
       "a2": [
         "Проспект стал шире, и теперь пробок стало меньше.",
         "Prospekt kengroq bo'ldi va endi tirbandliklar kamaydi."
+      ],
+      "b1": [
+        "Мне нравится этот проспект, потому что он широкий и зелёный.",
+        "Menga bu prospekt yoqadi, chunki u keng va yam-yashil."
+      ],
+      "b2": [
+        "Широкие тротуары, построенные по новому проекту, сделали прогулки по центру гораздо приятнее.",
+        "Yangi loyiha bo'yicha qurilgan keng trotuarlar markaz bo'ylab sayr qilishni ancha yoqimli qildi."
+      ],
+      "c1": [
+        "Проект реконструкции получил широкую поддержку горожан, поскольку учитывал интересы как водителей, так и пешеходов.",
+        "Qayta qurish loyihasi shaharliklarning keng qo'llab-quvvatlashiga sazovor bo'ldi, chunki u haydovchilarning ham, piyodalarning ham manfaatlarini hisobga olgan edi."
+      ],
+      "c2": [
+        "Широкие бульвары, задуманные когда-то как парадные артерии города, сегодня всё чаще превращаются в пространства для неспешного общения и отдыха.",
+        "Bir vaqtlar shaharning tantanavor tomirlari sifatida o'ylab topilgan keng bulvarlar bugungi kunda tobora ko'proq shoshilmay suhbatlashish va dam olish maskanlariga aylanmoqda."
       ]
     },
     {
@@ -391,6 +647,22 @@
       "a2": [
         "Мы переехали, потому что наша старая улица была очень шумной.",
         "Biz ko'chib o'tdik, chunki eski ko'chamiz juda shovqinli edi."
+      ],
+      "b1": [
+        "Я бы не хотел жить в таком шумном районе, как наш центр.",
+        "Men bizning markazimizdek shovqinli tumanda yashashni istamagan bo'lardim."
+      ],
+      "b2": [
+        "Шумные улицы рядом с рынком, однако, привлекают туристов своей яркой атмосферой.",
+        "Biroq bozor yonidagi shovqinli ko'chalar sayyohlarni o'zining yorqin muhiti bilan jalb qiladi."
+      ],
+      "c1": [
+        "Хотя жизнь в шумном мегаполисе утомляет, многие не готовы променять её на спокойствие провинции из-за широких возможностей.",
+        "Shovqinli megapolisdagi hayot charchatsa-da, ko'pchilik keng imkoniyatlar tufayli uni viloyatning osoyishtaligiga almashtirishga tayyor emas."
+      ],
+      "c2": [
+        "Шумный восточный базар, где торговцы наперебой расхваливают свой товар, а воздух пропитан ароматом специй, способен очаровать даже самого искушённого путешественника.",
+        "Savdogarlar bir-biridan o'zib mollarini maqtaydigan, havo esa ziravorlar hidiga to'yingan shovqinli sharq bozori eng tajribali sayyohni ham maftun eta oladi."
       ]
     },
     {
@@ -409,6 +681,22 @@
       "a2": [
         "Самый быстрый способ доехать до центра — это метро.",
         "Markazga yetib borishning eng tez usuli bu metro."
+      ],
+      "b1": [
+        "Нам нужен быстрый ответ, потому что билеты скоро закончатся.",
+        "Bizga tez javob kerak, chunki chiptalar tez orada tugab qoladi."
+      ],
+      "b2": [
+        "Быстрый рост числа автомобилей привёл к тому, что пробки стали обычным явлением.",
+        "Avtomobillar sonining tez o'sishi tirbandliklarning odatiy holga aylanishiga olib keldi."
+      ],
+      "c1": [
+        "Быстрый темп городской жизни, при всех его преимуществах, нередко становится причиной хронической усталости и стресса.",
+        "Shahar hayotining tez sur'ati, barcha afzalliklariga qaramay, ko'pincha surunkali charchoq va stressga sabab bo'ladi."
+      ],
+      "c2": [
+        "В погоне за быстрым результатом градостроители порой забывают, что по-настоящему удобный город складывается десятилетиями, а не за один сезон.",
+        "Tez natijaga intilib, shaharsozlar ba'zan chinakam qulay shahar bir mavsumda emas, o'n yilliklar davomida shakllanishini unutib qo'yishadi."
       ]
     },
     {
@@ -427,6 +715,22 @@
       "a2": [
         "Когда увидите большой банк, поверните направо и идите прямо.",
         "Katta bankni ko'rganingizda o'ngga buriling va to'g'ri yuring."
+      ],
+      "b1": [
+        "Прохожий объяснил, что после аптеки надо повернуть направо.",
+        "O'tkinchi dorixonadan keyin o'ngga burilish kerakligini tushuntirdi."
+      ],
+      "b2": [
+        "Повернув направо у фонтана, вы окажетесь прямо перед входом в музей.",
+        "Favvora yonidan o'ngga burilsangiz, to'g'ri muzey kirish eshigi oldida bo'lasiz."
+      ],
+      "c1": [
+        "Навигатор настойчиво предлагал свернуть направо, однако водитель, хорошо зная район, выбрал более короткий путь.",
+        "Navigator qat'iyat bilan o'ngga burilishni taklif qilardi, biroq tumanni yaxshi biladigan haydovchi qisqaroq yo'lni tanladi."
+      ],
+      "c2": [
+        "Стоя на развилке, он долго колебался, свернуть ли направо, к шумной набережной, или налево, в тишину старых переулков, где прошло его детство.",
+        "Ayrilishda turib, u o'ngga, shovqinli sohil tomonga burilishnimi yoki chapga, bolaligi o'tgan eski tor ko'chalar sukunatiga burilishnimi uzoq ikkilandi."
       ]
     },
     {
@@ -445,6 +749,22 @@
       "a2": [
         "Наша школа находится далеко от дома, поэтому я езжу на автобусе.",
         "Maktabimiz uydan uzoqda joylashgan, shuning uchun avtobusda qatnayman."
+      ],
+      "b1": [
+        "Я не знал, что твой новый офис так далеко от метро.",
+        "Yangi ofising metrodan bunchalik uzoqda ekanini bilmagan edim."
+      ],
+      "b2": [
+        "Живя далеко от центра, Алишер тратит на дорогу почти два часа в день.",
+        "Markazdan uzoqda yashagani uchun Alisher yo'lga kuniga qariyb ikki soat sarflaydi."
+      ],
+      "c1": [
+        "Последствия этого решения могут оказаться куда серьёзнее, и, если не принять меры, ситуация зайдёт слишком далеко.",
+        "Bu qarorning oqibatlari ancha jiddiyroq bo'lishi mumkin va choralar ko'rilmasa, vaziyat juda uzoqqa borib qoladi."
+      ],
+      "c2": [
+        "Далеко за городом, где кончается асфальт и начинаются бескрайние хлопковые поля, время словно замедляет свой бег.",
+        "Shahardan ancha uzoqda, asfalt tugab, cheksiz paxta dalalari boshlanadigan joyda vaqt go'yo o'z yugurishini sekinlashtiradi."
       ]
     },
     {
@@ -462,6 +782,22 @@
       "a2": [
         "Дорога в горы была длинной, но очень красивой.",
         "Tog'ga boradigan yo'l uzun, lekin juda chiroyli edi."
+      ],
+      "b1": [
+        "Дорога, по которой мы ехали, была узкой, но очень живописной.",
+        "Biz ketayotgan yo'l tor, lekin juda manzarali edi."
+      ],
+      "b2": [
+        "Новая дорога, соединившая два района, значительно сократила время в пути.",
+        "Ikki tumanni bog'lagan yangi yo'l yo'lda o'tadigan vaqtni ancha qisqartirdi."
+      ],
+      "c1": [
+        "Строительство кольцевой дороги, хотя и затянулось, в итоге позволило разгрузить центр от транзитного транспорта.",
+        "Halqa yo'lning qurilishi cho'zilib ketgan bo'lsa-da, oxir-oqibat markazni tranzit transportdan bo'shatish imkonini berdi."
+      ],
+      "c2": [
+        "Перед ним открывалась дорога, полная неизвестности, но именно эта неопределённость манила его сильнее любых гарантий спокойной жизни.",
+        "Uning oldida noma'lumlikka to'la yo'l ochilib turardi, ammo aynan shu noaniqlik uni osoyishta hayotning har qanday kafolatidan kuchliroq o'ziga tortardi."
       ]
     },
     {
@@ -479,6 +815,22 @@
       "a2": [
         "Новый мост через реку построили в прошлом году.",
         "Daryo ustidagi yangi ko'prikni o'tgan yili qurishdi."
+      ],
+      "b1": [
+        "Говорят, что этот мост построили больше ста лет назад.",
+        "Aytishlaricha, bu ko'prik yuz yildan ko'proq vaqt oldin qurilgan."
+      ],
+      "b2": [
+        "Мост, закрытый на ремонт, снова открыли для движения, однако только для легковых машин.",
+        "Ta'mirlash uchun yopilgan ko'prik yana harakat uchun ochildi, biroq faqat yengil mashinalar uchun."
+      ],
+      "c1": [
+        "Пешеходный мост через канал, спроектированный молодыми архитекторами, стал не только удобным переходом, но и новой достопримечательностью.",
+        "Yosh me'morlar loyihalashtirgan kanal ustidagi piyodalar ko'prigi nafaqat qulay o'tish joyi, balki yangi diqqatga sazovor joyga ham aylandi."
+      ],
+      "c2": [
+        "Культура, по выражению одного писателя, — это мост между поколениями, и разрушить его гораздо легче, чем потом восстановить.",
+        "Bir yozuvchining iborasi bilan aytganda, madaniyat — avlodlar o'rtasidagi ko'prik, uni buzish esa keyin tiklashdan ancha osonroq."
       ]
     },
     {
@@ -496,6 +848,22 @@
       "a2": [
         "На этом перекрёстке часто бывают пробки, особенно утром.",
         "Bu chorrahada, ayniqsa ertalab, tez-tez tirbandlik bo'ladi."
+      ],
+      "b1": [
+        "На перекрёстке, который рядом со школой, недавно поставили светофор.",
+        "Maktab yonidagi chorrahaga yaqinda svetofor o'rnatishdi."
+      ],
+      "b2": [
+        "Подъезжая к перекрёстку, водитель обязан снизить скорость и пропустить пешеходов.",
+        "Chorrahaga yaqinlashayotganda haydovchi tezlikni pasaytirishi va piyodalarni o'tkazib yuborishi shart."
+      ],
+      "c1": [
+        "Перестройка этого перекрёстка в кольцевую развязку, вопреки опасениям, заметно уменьшила число аварий.",
+        "Bu chorrahaning aylanma yo'lga qayta qurilishi xavotirlarga qaramay avariyalar sonini sezilarli darajada kamaytirdi."
+      ],
+      "c2": [
+        "Город стоит на перекрёстке древних торговых путей, и это наследие до сих пор ощущается в смешении языков, кухонь и обычаев.",
+        "Shahar qadimiy savdo yo'llarining chorrahasida joylashgan va bu meros hozirgacha tillar, oshxonalar va urf-odatlarning qorishuvida sezilib turadi."
       ]
     },
     {
@@ -513,6 +881,22 @@
       "a2": [
         "Нельзя переходить улицу, когда на светофоре красный свет.",
         "Svetoforda qizil chiroq yonganda ko'chani kesib o'tish mumkin emas."
+      ],
+      "b1": [
+        "Я остановился, потому что на светофоре загорелся жёлтый свет.",
+        "Men to'xtadim, chunki svetoforda sariq chiroq yondi."
+      ],
+      "b2": [
+        "Светофоры, работающие по умной системе, подстраиваются под поток машин и сокращают время ожидания.",
+        "Aqlli tizim asosida ishlaydigan svetoforlar mashinalar oqimiga moslashadi va kutish vaqtini qisqartiradi."
+      ],
+      "c1": [
+        "Из-за отключения электричества светофоры в центре перестали работать, вследствие чего движение пришлось регулировать вручную.",
+        "Elektr o'chib qolgani sababli markazdagi svetoforlar ishlamay qoldi, natijada harakatni qo'lda boshqarishga to'g'ri keldi."
+      ],
+      "c2": [
+        "Мигающий в ночной пустоте светофор, которому некого было останавливать, казался ей точным символом её собственной бессонницы.",
+        "Tungi bo'shliqda to'xtatadigan hech kimi bo'lmagan holda miltillayotgan svetofor unga o'z uyqusizligining aniq ramzidek tuyuldi."
       ]
     },
     {
@@ -530,6 +914,22 @@
       "a2": [
         "На главной площади города вечером всегда много людей.",
         "Shaharning bosh maydonida kechqurun doim odam ko'p bo'ladi."
+      ],
+      "b1": [
+        "Мы договорились встретиться на площади, где стоит большой фонтан.",
+        "Biz katta favvora turgan maydonda uchrashishga kelishdik."
+      ],
+      "b2": [
+        "Площадь Регистан, окружённая тремя медресе, поражает туристов своей красотой и гармонией.",
+        "Uchta madrasa bilan o'ralgan Registon maydoni sayyohlarni o'zining go'zalligi va uyg'unligi bilan hayratga soladi."
+      ],
+      "c1": [
+        "Превращение площади в пешеходную зону, несмотря на первоначальное недовольство водителей, оживило окружающие кварталы.",
+        "Maydonning piyodalar hududiga aylantirilishi haydovchilarning dastlabki noroziligiga qaramay atrofdagi mahallalarni jonlantirdi."
+      ],
+      "c2": [
+        "Главная площадь, веками служившая местом торговли, празднеств и народных собраний, по сей день остаётся подлинным сердцем городской жизни.",
+        "Asrlar davomida savdo, bayramlar va xalq yig'inlari joyi bo'lib xizmat qilgan bosh maydon hozirgacha shahar hayotining haqiqiy yuragi bo'lib qolmoqda."
       ]
     },
     {
@@ -547,6 +947,22 @@
       "a2": [
         "Мы гуляли по проспекту и смотрели на красивые здания.",
         "Biz prospekt bo'ylab sayr qilib, chiroyli binolarni tomosha qildik."
+      ],
+      "b1": [
+        "Если ты пойдёшь по проспекту прямо, то увидишь театр.",
+        "Agar prospekt bo'ylab to'g'ri yursang, teatrni ko'rasan."
+      ],
+      "b2": [
+        "Проспект, расширенный в прошлом году, теперь считается одной из самых удобных магистралей города.",
+        "O'tgan yili kengaytirilgan prospekt endi shaharning eng qulay magistrallaridan biri hisoblanadi."
+      ],
+      "c1": [
+        "Озеленение главного проспекта, хотя и обошлось городу недёшево, существенно улучшило микроклимат в центре.",
+        "Bosh prospektni ko'kalamzorlashtirish shaharga arzonga tushmagan bo'lsa-da, markazdagi mikroiqlimni ancha yaxshiladi."
+      ],
+      "c2": [
+        "Вечерний проспект, залитый огнями витрин и фар, напоминал сверкающую реку, по которой неспешно плыли нарядные толпы гуляющих.",
+        "Vitrinalar va faralar chiroqlariga cho'mgan kechki prospekt ustidan sayr qiluvchilarning bashang olomoni shoshilmay suzib borayotgan yaltiroq daryoni eslatardi."
       ]
     },
     {
@@ -564,6 +980,22 @@
       "a2": [
         "Раньше в Ташкенте ходил трамвай, но теперь его нет.",
         "Ilgari Toshkentda tramvay qatnardi, lekin endi u yo'q."
+      ],
+      "b1": [
+        "Дедушка рассказывал, что в молодости каждый день ездил на трамвае.",
+        "Bobom yoshligida har kuni tramvayda qatnaganini aytib berardi."
+      ],
+      "b2": [
+        "Во многих европейских городах трамвай, считавшийся устаревшим, снова стал популярным видом транспорта.",
+        "Ko'plab Yevropa shaharlarida eskirgan deb hisoblangan tramvay yana ommabop transport turiga aylandi."
+      ],
+      "c1": [
+        "Сторонники возрождения трамвая утверждают, что он экологичнее автобусов и способен перевозить значительно больше пассажиров.",
+        "Tramvayni qayta tiklash tarafdorlari u avtobuslarga qaraganda ekologik tozaroq ekanini va ancha ko'p yo'lovchi tashiy olishini ta'kidlashadi."
+      ],
+      "c2": [
+        "Звон старого трамвая, когда-то будивший целые кварталы по утрам, живёт теперь лишь в воспоминаниях старожилов и на пожелтевших фотографиях.",
+        "Bir vaqtlar ertalablari butun mahallalarni uyg'otgan eski tramvay qo'ng'irog'ining ovozi endi faqat keksa aholining xotiralarida va sarg'aygan suratlarda yashaydi."
       ]
     },
     {
@@ -581,6 +1013,22 @@
       "a2": [
         "Троллейбус ехал медленно, поэтому я опоздал на урок.",
         "Trolleybus sekin yurdi, shuning uchun darsga kechikdim."
+      ],
+      "b1": [
+        "Я сел не в тот троллейбус и приехал в другой район.",
+        "Men boshqa trolleybusga chiqib qolib, boshqa tumanga borib qoldim."
+      ],
+      "b2": [
+        "Троллейбусы, работающие на электричестве, не загрязняют воздух, поэтому их ценят защитники природы.",
+        "Elektr bilan ishlaydigan trolleybuslar havoni ifloslantirmaydi, shuning uchun tabiatni himoya qiluvchilar ularni qadrlashadi."
+      ],
+      "c1": [
+        "Хотя троллейбус зависит от контактной сети и уступает автобусу в манёвренности, он по-прежнему остаётся экологичным видом транспорта.",
+        "Trolleybus kontakt tarmog'iga bog'liq va manyovrlilikda avtobusdan qolishsa-da, u hamon ekologik toza transport turi bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Неторопливый троллейбус, чьи рога то и дело соскакивали с проводов, был для нас, школьников, неисчерпаемым источником веселья и опозданий.",
+        "Shoxlari tez-tez simlardan sakrab chiqib ketadigan shoshilmas trolleybus biz, maktab o'quvchilari uchun bitmas-tuganmas kulgi va kechikishlar manbai edi."
       ]
     },
     {
@@ -598,6 +1046,22 @@
       "a2": [
         "Летом я езжу на работу на велосипеде, а зимой на метро.",
         "Yozda ishga velosipedda boraman, qishda esa metroda."
+      ],
+      "b1": [
+        "Я решил купить велосипед, чтобы ездить в парк по выходным.",
+        "Dam olish kunlari bog'ga borish uchun velosiped sotib olishga qaror qildim."
+      ],
+      "b2": [
+        "Пересев с машины на велосипед, Фаррух не только сэкономил деньги, но и заметно укрепил здоровье.",
+        "Mashinadan velosipedga o'tib, Farrux nafaqat pul tejadi, balki sog'lig'ini ham sezilarli darajada mustahkamladi."
+      ],
+      "c1": [
+        "Городской прокат велосипедов, запущенный в качестве эксперимента, оказался настолько востребованным, что его решили расширить на все районы.",
+        "Tajriba sifatida ishga tushirilgan shahar velosiped ijarasi shunchalik talabgir bo'lib chiqdiki, uni barcha tumanlarga kengaytirishga qaror qilishdi."
+      ],
+      "c2": [
+        "Изобретать велосипед, как известно, незачем: многие решения для удобного города давно найдены, и остаётся лишь грамотно применить их на практике.",
+        "Ma'lumki, velosipedni qayta kashf qilishning hojati yo'q: qulay shahar uchun ko'plab yechimlar allaqachon topilgan, faqat ularni amalda to'g'ri qo'llash qoladi."
       ]
     },
     {
@@ -615,6 +1079,22 @@
       "a2": [
         "Водитель попросил пассажиров пройти в конец автобуса.",
         "Haydovchi yo'lovchilardan avtobusning orqa qismiga o'tishlarini so'radi."
+      ],
+      "b1": [
+        "Один пассажир спросил, когда автобус приедет на вокзал.",
+        "Bir yo'lovchi avtobus vokzalga qachon yetib borishini so'radi."
+      ],
+      "b2": [
+        "Пассажиров, ожидавших задержанный рейс, бесплатно накормили обедом в кафе аэропорта.",
+        "Kechiktirilgan reysni kutayotgan yo'lovchilarni aeroport kafesida bepul tushlik bilan siylashdi."
+      ],
+      "c1": [
+        "Перевозчик обязан обеспечивать безопасность каждого пассажира, вне зависимости от длины маршрута и стоимости билета.",
+        "Tashuvchi yo'nalish uzunligi va chipta narxidan qat'i nazar har bir yo'lovchining xavfsizligini ta'minlashi shart."
+      ],
+      "c2": [
+        "В жизни он предпочитал оставаться пассажиром, наблюдая за событиями из окна, тогда как его брат всегда стремился сидеть за рулём собственной судьбы.",
+        "Hayotda u voqealarni derazadan kuzatib, yo'lovchi bo'lib qolishni afzal ko'rardi, akasi esa doimo o'z taqdirining rulida o'tirishga intilardi."
       ]
     },
     {
@@ -632,6 +1112,22 @@
       "a2": [
         "Не оставляйте машину на тротуаре, потому что там ходят люди.",
         "Mashinani trotuarda qoldirmang, chunki u yerda odamlar yuradi."
+      ],
+      "b1": [
+        "Зимой тротуар был скользким, поэтому я шёл очень осторожно.",
+        "Qishda trotuar sirpanchiq edi, shuning uchun men juda ehtiyotkorlik bilan yurdim."
+      ],
+      "b2": [
+        "Тротуары, заставленные припаркованными машинами, вынуждают пешеходов выходить на проезжую часть.",
+        "To'xtab turgan mashinalar bilan to'ldirilgan trotuarlar piyodalarni qatnov qismiga chiqishga majbur qiladi."
+      ],
+      "c1": [
+        "Расширение тротуаров за счёт полос для автомобилей вызвало споры, однако в итоге улица стала безопаснее и оживлённее.",
+        "Trotuarlarni avtomobil yo'laklari hisobiga kengaytirish bahslarga sabab bo'ldi, biroq natijada ko'cha xavfsizroq va gavjumroq bo'ldi."
+      ],
+      "c2": [
+        "Мокрый после дождя тротуар отражал огни витрин, и казалось, что под ногами раскинулся второй, перевёрнутый город, живущий своей призрачной жизнью.",
+        "Yomg'irdan keyin ho'l bo'lgan trotuar vitrinalar chiroqlarini aks ettirardi va oyoq ostida o'zining arvohsimon hayoti bilan yashaydigan ikkinchi, teskari shahar yoyilib yotgandek tuyulardi."
       ]
     },
     {
@@ -649,6 +1145,22 @@
       "a2": [
         "Мы опоздали на свадьбу, потому что стояли в большой пробке.",
         "Katta tirbandlikda turib qolganimiz uchun to'yga kechikdik."
+      ],
+      "b1": [
+        "Если бы не пробка, мы бы приехали на час раньше.",
+        "Agar tirbandlik bo'lmaganida, biz bir soat oldin yetib kelgan bo'lardik."
+      ],
+      "b2": [
+        "Пробки в часы пик, вызванные ростом числа машин, стали одной из главных проблем города.",
+        "Mashinalar sonining o'sishi natijasida tig'iz paytlarda yuzaga keladigan tirbandliklar shaharning asosiy muammolaridan biriga aylandi."
+      ],
+      "c1": [
+        "Чтобы сократить многочасовые пробки, власти предлагают развивать общественный транспорт, а не бесконечно расширять дороги.",
+        "Ko'p soatlik tirbandliklarni kamaytirish uchun hokimiyat yo'llarni cheksiz kengaytirish emas, balki jamoat transportini rivojlantirishni taklif qilmoqda."
+      ],
+      "c2": [
+        "Застряв в очередной пробке, водители, казалось, смирились с неизбежным: кто-то слушал аудиокнигу, кто-то звонил родным, а кто-то просто философски смотрел в окно.",
+        "Navbatdagi tirbandlikda qolib ketgan haydovchilar go'yo muqarrarlikka ko'nikkandek edi: kimdir audiokitob tinglar, kimdir yaqinlariga qo'ng'iroq qilar, kimdir esa shunchaki falsafiy qiyofada derazadan qarab o'tirardi."
       ]
     },
     {
@@ -666,6 +1178,22 @@
       "a2": [
         "В центре города много музеев, кафе и красивых парков.",
         "Shahar markazida ko'plab muzeylar, kafelar va chiroyli bog'lar bor."
+      ],
+      "b1": [
+        "Мы сняли квартиру в центре, чтобы всё было рядом.",
+        "Hamma narsa yaqin bo'lishi uchun biz markazdan kvartira ijaraga oldik."
+      ],
+      "b2": [
+        "Исторический центр, отреставрированный к празднику, привлёк в город тысячи туристов.",
+        "Bayramga qadar ta'mirlangan tarixiy markaz shaharga minglab sayyohlarni jalb qildi."
+      ],
+      "c1": [
+        "Вынос офисов из центра на окраины, по мнению экспертов, мог бы существенно снизить нагрузку на транспортную систему.",
+        "Mutaxassislarning fikricha, ofislarni markazdan chekka hududlarga ko'chirish transport tizimiga tushadigan yukni ancha kamaytirishi mumkin edi."
+      ],
+      "c2": [
+        "Оказавшись в центре всеобщего внимания, молодой архитектор не растерялся и с поразительной убедительностью изложил своё видение будущего города.",
+        "Hammaning diqqat markazida qolgan yosh me'mor sarosimaga tushmadi va shaharning kelajagi haqidagi qarashini hayratlanarli darajada ishonarli bayon qildi."
       ]
     },
     {
@@ -683,6 +1211,22 @@
       "a2": [
         "В нашем районе транспорт ходит редко, особенно вечером.",
         "Bizning tumanda transport, ayniqsa kechqurun, kam qatnaydi."
+      ],
+      "b1": [
+        "Я думаю, что транспорт в нашем городе стал лучше, чем раньше.",
+        "Menimcha, shahrimizdagi transport avvalgidan yaxshiroq bo'ldi."
+      ],
+      "b2": [
+        "Если бы транспорт ходил и ночью, молодым людям было бы проще возвращаться домой.",
+        "Agar transport tunda ham qatnaganida, yoshlarga uyga qaytish osonroq bo'lardi."
+      ],
+      "c1": [
+        "Развитие экологичного транспорта рассматривается как одно из ключевых направлений, позволяющих снизить загрязнение воздуха в крупных городах.",
+        "Ekologik toza transportni rivojlantirish yirik shaharlarda havo ifloslanishini kamaytirish imkonini beruvchi asosiy yo'nalishlardan biri sifatida ko'rib chiqilmoqda."
+      ],
+      "c2": [
+        "Транспорт — это кровеносная система города, и стоит лишь одному звену дать сбой, как последствия мгновенно ощущают на себе тысячи людей.",
+        "Transport — shaharning qon aylanish tizimi, uning birgina bo'g'ini ishdan chiqishi bilanoq oqibatlarini minglab odamlar darhol o'z boshidan kechiradi."
       ]
     },
     {
@@ -700,6 +1244,22 @@
       "a2": [
         "Лучше перейти дорогу через подземный переход, так безопаснее.",
         "Yo'lni yer osti o'tish joyidan kesib o'tgan yaxshiroq, shunday xavfsizroq."
+      ],
+      "b1": [
+        "Около школы сделали новый переход, чтобы детям было безопаснее.",
+        "Bolalar uchun xavfsizroq bo'lishi uchun maktab yonida yangi o'tish joyi qilishdi."
+      ],
+      "b2": [
+        "В подземном переходе, отремонтированном недавно, появились лифты для людей с колясками.",
+        "Yaqinda ta'mirlangan yer osti o'tish joyida aravachali odamlar uchun liftlar paydo bo'ldi."
+      ],
+      "c1": [
+        "Отсутствие безопасного перехода через оживлённую магистраль долго оставалось болезненной темой для жителей района.",
+        "Gavjum magistral orqali xavfsiz o'tish joyining yo'qligi uzoq vaqt tuman aholisi uchun og'riqli mavzu bo'lib qoldi."
+      ],
+      "c2": [
+        "Переход от традиционного уклада к ритму мегаполиса дался старшему поколению нелегко, хотя внешне эти перемены выглядели вполне естественными.",
+        "An'anaviy turmush tarzidan megapolis ritmiga o'tish keksa avlodga oson kechmadi, garchi tashqi tomondan bu o'zgarishlar ancha tabiiy ko'rinsa ham."
       ]
     },
     {
@@ -717,6 +1277,22 @@
       "a2": [
         "На какой станции мне нужно выйти, чтобы попасть на базар?",
         "Bozorga borish uchun qaysi bekatda tushishim kerak?"
+      ],
+      "b1": [
+        "Новую станцию метро, которую строили два года, наконец открыли.",
+        "Ikki yil qurilgan yangi metro bekati nihoyat ochildi."
+      ],
+      "b2": [
+        "Каждая станция ташкентского метро, оформленная в своём стиле, отражает определённую тему.",
+        "Toshkent metrosining o'z uslubida bezatilgan har bir bekati muayyan mavzuni aks ettiradi."
+      ],
+      "c1": [
+        "Строительство станции, вопреки прогнозам скептиков, было завершено в срок, что заметно облегчило жизнь жителям окраины.",
+        "Skeptiklarning bashoratlariga qaramay bekat qurilishi o'z vaqtida yakunlandi, bu esa chekka hudud aholisining hayotini ancha yengillashtirdi."
+      ],
+      "c2": [
+        "Маленькая станция посреди степи, где поезд стоял всего две минуты, на долгие годы стала для него символом той тишины, по которой он тосковал в шумной столице.",
+        "Dasht o'rtasidagi poyezd atigi ikki daqiqa to'xtaydigan kichkina stansiya uzoq yillar davomida u shovqinli poytaxtda sog'ingan o'sha sukunat ramziga aylandi."
       ]
     },
     {
@@ -734,6 +1310,22 @@
       "a2": [
         "Маршрутка дешевле такси, но в ней часто нет свободных мест.",
         "Marshrutka taksidan arzonroq, lekin unda ko'pincha bo'sh joy bo'lmaydi."
+      ],
+      "b1": [
+        "Маршрутка, на которой я езжу, идёт прямо до университета.",
+        "Men qatnaydigan marshrutka to'g'ri universitetgacha boradi."
+      ],
+      "b2": [
+        "Маршрутки, хотя и неудобны, остаются для многих единственным способом добраться до пригорода.",
+        "Marshrutkalar noqulay bo'lsa-da, ko'pchilik uchun shahar atrofiga yetib olishning yagona usuli bo'lib qolmoqda."
+      ],
+      "c1": [
+        "Постепенная замена маршруток вместительными автобусами вызвала неоднозначную реакцию: одни приветствуют комфорт, другие жалуются на редкие рейсы.",
+        "Marshrutkalarning asta-sekin sig'imli avtobuslar bilan almashtirilishi turli munosabat uyg'otdi: kimdir qulaylikni olqishlaydi, kimdir esa reyslarning siyrakligidan nolishadi."
+      ],
+      "c2": [
+        "Тесная маршрутка, в которой незнакомые люди передают друг другу деньги за проезд, — это, пожалуй, лучшая школа доверия и взаимовыручки в городе.",
+        "Notanish odamlar bir-biriga yo'l haqini uzatadigan tor marshrutka, ehtimol, shahardagi ishonch va o'zaro yordamning eng yaxshi maktabidir."
       ]
     },
     {
@@ -769,6 +1361,22 @@
       "a2": [
         "Раньше я ездил на работу на машине, а теперь езжу на метро.",
         "Ilgari ishga mashinada qatnardim, endi esa metroda qatnayman."
+      ],
+      "b1": [
+        "Летом мы часто ездим к бабушке в деревню, где очень красиво.",
+        "Yozda biz ko'pincha juda chiroyli bo'lgan qishloqqa, buvimiznikiga borib turamiz."
+      ],
+      "b2": [
+        "Ездя на работу на метро, Дилноза успевает прочитать несколько книг в месяц.",
+        "Ishga metroda qatnab, Dilnoza oyiga bir nechta kitob o'qishga ulguradi."
+      ],
+      "c1": [
+        "Ездить за рулём по незнакомому городу, не зная местных правил и привычек водителей, довольно рискованно.",
+        "Mahalliy qoidalar va haydovchilar odatlarini bilmay turib notanish shaharda rulda yurish ancha xavfli."
+      ],
+      "c2": [
+        "Всю жизнь он ездил по одному и тому же маршруту, и лишь выйдя на пенсию, впервые позволил себе свернуть с привычной колеи и отправиться куда глаза глядят.",
+        "Butun umri davomida u bir xil yo'nalishda qatnadi va faqat nafaqaga chiqqandan keyingina birinchi marta odatiy izdan chiqib, ko'zi qayerga qarasa, o'sha yoqqa yo'l olishga o'ziga ruxsat berdi."
       ]
     },
     {
@@ -804,6 +1412,22 @@
       "a2": [
         "Здесь нельзя поворачивать налево, нужно ехать дальше.",
         "Bu yerda chapga burilish mumkin emas, oldinga yurish kerak."
+      ],
+      "b1": [
+        "Инструктор сказал, что перед тем как поворачивать, надо включить поворотник.",
+        "Instruktor burilishdan oldin burilish chirog'ini yoqish kerakligini aytdi."
+      ],
+      "b2": [
+        "Поворачивая налево, водитель не заметил велосипедиста, однако, к счастью, всё обошлось.",
+        "Chapga burilayotib haydovchi velosipedchini payqamadi, biroq baxtimizga hammasi yaxshi tugadi."
+      ],
+      "c1": [
+        "На этом участке запрещено поворачивать налево, поскольку поток встречных машин слишком плотный и обзор ограничен.",
+        "Bu qismda chapga burilish taqiqlangan, chunki qarama-qarshi mashinalar oqimi juda zich va ko'rinish cheklangan."
+      ],
+      "c2": [
+        "Поворачивать назад, пройдя большую часть пути, ему казалось малодушием, и он упрямо продолжал двигаться вперёд, вопреки всем доводам рассудка.",
+        "Yo'lning katta qismini bosib o'tgach, ortga burilish unga qo'rqoqlikdek tuyulardi va u aql-idrokning barcha dalillariga qaramay o'jarlik bilan oldinga harakatlanishda davom etdi."
       ]
     },
     {
@@ -839,6 +1463,22 @@
       "a2": [
         "Мама всегда говорит детям, что улицу нужно переходить на зелёный свет.",
         "Onam bolalarga ko'chani yashil chiroqda kesib o'tish kerakligini doim aytadi."
+      ],
+      "b1": [
+        "Когда я переходил улицу, у меня зазвонил телефон.",
+        "Ko'chani kesib o'tayotganimda telefonim jiringladi."
+      ],
+      "b2": [
+        "Переходя дорогу, нельзя смотреть в телефон, ведь водитель может вас не заметить.",
+        "Yo'lni kesib o'tayotganda telefonga qarash mumkin emas, axir haydovchi sizni payqamasligi mumkin."
+      ],
+      "c1": [
+        "Пешеходы, привыкшие переходить улицу в неположенном месте, нередко объясняют это тем, что ближайший переход слишком далеко.",
+        "Ko'chani belgilanmagan joydan kesib o'tishga odatlangan piyodalar ko'pincha buni eng yaqin o'tish joyi juda uzoqda ekanligi bilan izohlashadi."
+      ],
+      "c2": [
+        "Переходить на красный, по его словам, — всё равно что испытывать судьбу ради нескольких сэкономленных секунд, цена которых может оказаться непомерной.",
+        "Uning so'zlariga ko'ra, qizil chiroqda o'tish — bir necha soniyani tejash uchun taqdirni sinashdek gap, ularning bahosi esa haddan tashqari qimmatga tushishi mumkin."
       ]
     },
     {
@@ -874,6 +1514,22 @@
       "a2": [
         "Этот автобус не останавливается у музея, вам нужен другой.",
         "Bu avtobus muzey oldida to'xtamaydi, sizga boshqasi kerak."
+      ],
+      "b1": [
+        "Мне сказали, что экспресс не останавливается на маленьких станциях.",
+        "Menga ekspress kichik bekatlarda to'xtamasligini aytishdi."
+      ],
+      "b2": [
+        "Останавливаясь у каждого светофора, мы ехали до центра почти целый час.",
+        "Har bir svetofor oldida to'xtab, markazgacha deyarli bir soat yo'l bosdik."
+      ],
+      "c1": [
+        "Останавливаться на обочине скоростной трассы разрешается лишь в случае крайней необходимости, например при поломке автомобиля.",
+        "Tezyurar trassa chetida to'xtashga faqat o'ta zarur hollarda, masalan, avtomobil buzilib qolganda ruxsat etiladi."
+      ],
+      "c2": [
+        "Не останавливаясь на достигнутом, команда проектировщиков взялась за ещё более смелую задачу — превратить заброшенную промзону в живой городской квартал.",
+        "Erishilgan natija bilan cheklanib qolmay, loyihachilar jamoasi yanada dadil vazifaga — tashlandiq sanoat hududini jonli shahar mahallasiga aylantirishga kirishdi."
       ]
     },
     {
@@ -909,6 +1565,22 @@
       "a2": [
         "Мой брат научился водить машину, когда ему было восемнадцать лет.",
         "Akam o'n sakkiz yoshida mashina haydashni o'rgandi."
+      ],
+      "b1": [
+        "Я хочу научиться водить машину, чтобы возить родителей на дачу.",
+        "Ota-onamni dala hovliga olib borish uchun mashina haydashni o'rganmoqchiman."
+      ],
+      "b2": [
+        "Водя машину в большом городе, приходится постоянно следить за пешеходами и мотоциклистами.",
+        "Katta shaharda mashina haydaganda doimo piyodalar va mototsiklchilarni kuzatib turishga to'g'ri keladi."
+      ],
+      "c1": [
+        "Водить автомобиль уверенно и вместе с тем аккуратно — навык, который приобретается лишь годами практики.",
+        "Avtomobilni ishonch bilan va shu bilan birga ehtiyotkorlik bilan haydash faqat yillar davomidagi amaliyot orqali egallanadigan ko'nikmadir."
+      ],
+      "c2": [
+        "Отец, водивший грузовики по горным дорогам больше тридцати лет, говорил, что дорога, как и жизнь, не прощает самонадеянности.",
+        "O'ttiz yildan ortiq tog' yo'llarida yuk mashinalarini haydagan otam yo'l ham, hayot kabi, o'ziga haddan tashqari ishonishni kechirmasligini aytardi."
       ]
     },
     {
@@ -944,6 +1616,22 @@
       "a2": [
         "Чтобы доехать до вокзала, нам нужно пересаживаться на другую линию.",
         "Vokzalga yetib borish uchun boshqa liniyaga o'tishimiz kerak."
+      ],
+      "b1": [
+        "Мне не нравится этот маршрут, потому что приходится два раза пересаживаться.",
+        "Menga bu yo'nalish yoqmaydi, chunki ikki marta boshqa transportga o'tishga to'g'ri keladi."
+      ],
+      "b2": [
+        "Пересаживаясь с метро на автобус, пассажиры теперь платят меньше благодаря единому тарифу.",
+        "Metrodan avtobusga o'tayotganda yo'lovchilar yagona tarif tufayli endi kamroq to'lashadi."
+      ],
+      "c1": [
+        "Многие водители готовы пересаживаться на общественный транспорт, однако лишь при условии, что он станет надёжным и регулярным.",
+        "Ko'plab haydovchilar jamoat transportiga o'tishga tayyor, biroq faqat u ishonchli va muntazam bo'lishi sharti bilan."
+      ],
+      "c2": [
+        "Пересаживаться с одного поезда на другой посреди ночи на глухом полустанке — испытание, после которого любые неудобства городской жизни кажутся пустяками.",
+        "Yarim tunda xilvat kichik bekatda bir poyezddan boshqasiga o'tish shunday sinovki, undan keyin shahar hayotining har qanday noqulayliklari arzimas bo'lib tuyuladi."
       ]
     },
     {
@@ -962,6 +1650,22 @@
       "a2": [
         "В старом городе улицы такие узкие, что машины там не ездят.",
         "Eski shaharda ko'chalar shunchalik torki, u yerda mashinalar yurmaydi."
+      ],
+      "b1": [
+        "Улица была такой узкой, что две машины не могли разъехаться.",
+        "Ko'cha shunchalik tor ediki, ikki mashina bir-biridan o'tib keta olmasdi."
+      ],
+      "b2": [
+        "Узкие улочки старой Бухары, петляющие между глиняными домами, хранят атмосферу прошлых веков.",
+        "Loy uylar orasida aylanib o'tadigan eski Buxoroning tor ko'chalari o'tgan asrlar muhitini saqlab kelmoqda."
+      ],
+      "c1": [
+        "Этот вопрос долгое время обсуждался лишь в узком кругу специалистов, хотя напрямую касается каждого горожанина.",
+        "Bu masala uzoq vaqt faqat mutaxassislarning tor doirasida muhokama qilindi, garchi u har bir shaharlikka bevosita taalluqli bo'lsa ham."
+      ],
+      "c2": [
+        "Узкий взгляд на город как на систему дорог для машин постепенно уступает место пониманию того, что прежде всего он создаётся для людей.",
+        "Shaharga mashinalar uchun yo'llar tizimi sifatida tor qarash asta-sekin u eng avvalo odamlar uchun yaratilishini tushunishga o'rin bo'shatmoqda."
       ]
     },
     {
@@ -980,6 +1684,22 @@
       "a2": [
         "Этот поезд медленнее, но билет на него стоит дешевле.",
         "Bu poyezd sekinroq, lekin unga chipta arzonroq turadi."
+      ],
+      "b1": [
+        "Интернет в поезде был таким медленным, что я не смог посмотреть фильм.",
+        "Poyezddagi internet shunchalik sekin ediki, film ko'ra olmadim."
+      ],
+      "b2": [
+        "Медленные изменения в транспортной системе, однако, постепенно начинают приносить заметные результаты.",
+        "Biroq transport tizimidagi sekin o'zgarishlar asta-sekin sezilarli natijalar bera boshlamoqda."
+      ],
+      "c1": [
+        "Медленный туризм, предполагающий неторопливое знакомство с местом, набирает популярность среди тех, кто устал от суеты.",
+        "Joy bilan shoshilmay tanishishni nazarda tutuvchi sekin turizm shovqin-suron va shoshqaloqlikdan charchaganlar orasida ommalashib bormoqda."
+      ],
+      "c2": [
+        "Медленное, почти незаметное угасание старого квартала, из которого одна за другой уезжали семьи, наполняло его сердце тихой, щемящей грустью.",
+        "Oilalar birin-ketin ko'chib ketayotgan eski mahallaning sekin, deyarli sezilmas so'nishi uning qalbini sokin, o'rtovchi g'amga to'ldirardi."
       ]
     },
     {
@@ -996,6 +1716,22 @@
       "a2": [
         "Городской парк закрыли на ремонт, и мы пошли в другой.",
         "Shahar bog'i ta'mirga yopildi va biz boshqasiga bordik."
+      ],
+      "b1": [
+        "Я думаю, что городская жизнь интереснее, чем жизнь в деревне.",
+        "Menimcha, shahar hayoti qishloq hayotidan qiziqroq."
+      ],
+      "b2": [
+        "Городская библиотека, открывшаяся после ремонта, стала популярным местом встреч молодёжи.",
+        "Ta'mirdan keyin ochilgan shahar kutubxonasi yoshlar uchrashadigan ommabop joyga aylandi."
+      ],
+      "c1": [
+        "Городская среда, по мнению урбанистов, должна формироваться с учётом потребностей детей, пожилых людей и людей с ограниченными возможностями.",
+        "Urbanistlarning fikricha, shahar muhiti bolalar, keksalar va imkoniyati cheklangan insonlarning ehtiyojlarini hisobga olgan holda shakllanishi kerak."
+      ],
+      "c2": [
+        "Городской фольклор, рождающийся в маршрутках, на рынках и во дворах, порой точнее любых социологических исследований передаёт настроение эпохи.",
+        "Marshrutkalarda, bozorlarda va hovlilarda tug'iladigan shahar folklori ba'zan har qanday sotsiologik tadqiqotlardan ham aniqroq davr kayfiyatini ifodalaydi."
       ]
     },
     {
@@ -1012,6 +1748,22 @@
       "a2": [
         "Идите прямо до светофора, а потом поверните налево.",
         "Svetoforgacha to'g'ri yuring, keyin chapga buriling."
+      ],
+      "b1": [
+        "Полицейский сказал, что нам нужно ехать прямо до конца проспекта.",
+        "Politsiyachi bizga prospekt oxirigacha to'g'ri borish kerakligini aytdi."
+      ],
+      "b2": [
+        "Пройдя прямо около двухсот метров, вы увидите здание музея с голубым куполом.",
+        "Taxminan ikki yuz metr to'g'ri yurganingizdan so'ng, moviy gumbazli muzey binosini ko'rasiz."
+      ],
+      "c1": [
+        "Руководитель проекта прямо заявил, что без дополнительного финансирования реконструкцию завершить в срок не удастся.",
+        "Loyiha rahbari qo'shimcha moliyalashtirishsiz qayta qurishni o'z vaqtida yakunlab bo'lmasligini to'g'ridan-to'g'ri ma'lum qildi."
+      ],
+      "c2": [
+        "Он всегда говорил прямо, не прибегая к дипломатическим уловкам, и потому одни его искренне уважали, а другие откровенно побаивались.",
+        "U doim hech qanday diplomatik hiylalarga murojaat qilmay to'g'ridan-to'g'ri gapirardi, shuning uchun kimdir uni chin dildan hurmat qilar, kimdir esa ochiqdan-ochiq cho'chirdi."
       ]
     },
     {
@@ -1030,6 +1782,22 @@
       "a2": [
         "Если повернёте налево, вы увидите аптеку рядом с банком.",
         "Chapga burilsangiz, bank yonidagi dorixonani ko'rasiz."
+      ],
+      "b1": [
+        "Если ты повернёшь налево, то сразу увидишь наш дом.",
+        "Agar chapga burilsang, darhol bizning uyimizni ko'rasan."
+      ],
+      "b2": [
+        "Свернув налево у старой мечети, мы неожиданно оказались на тихой улице с чайханой.",
+        "Eski masjid yonidan chapga burilib, kutilmaganda choyxonasi bor sokin ko'chaga chiqib qoldik."
+      ],
+      "c1": [
+        "Поскольку поворот налево на этом перекрёстке запрещён, водителям приходится делать крюк в несколько кварталов.",
+        "Bu chorrahada chapga burilish taqiqlangani sababli haydovchilar bir necha mavze aylanib o'tishga majbur bo'ladi."
+      ],
+      "c2": [
+        "Указатель, предлагавший свернуть налево, был так искусно спрятан за ветвями чинары, что о его существовании знали, кажется, только местные таксисты.",
+        "Chapga burilishni taklif qiluvchi ko'rsatkich chinor shoxlari ortiga shu qadar ustalik bilan yashiringan ediki, uning borligini, shekilli, faqat mahalliy taksistlar bilardi."
       ]
     },
     {
@@ -1048,6 +1816,22 @@
       "a2": [
         "Мы купили квартиру близко к метро, чтобы быстро ездить на работу.",
         "Ishga tez borib kelish uchun metroga yaqin kvartira sotib oldik."
+      ],
+      "b1": [
+        "Я рад, что новая школа находится близко к нашему дому.",
+        "Yangi maktab uyimizga yaqin joylashganidan xursandman."
+      ],
+      "b2": [
+        "Жить близко к работе выгодно: экономишь не только деньги, но и драгоценное время.",
+        "Ishga yaqin yashash foydali: nafaqat pulni, balki qimmatli vaqtni ham tejaysan."
+      ],
+      "c1": [
+        "Он принял эту проблему слишком близко к сердцу, хотя коллеги уверяли, что ситуацию легко исправить.",
+        "U bu muammoni haddan tashqari yuragiga yaqin oldi, garchi hamkasblari vaziyatni osongina tuzatish mumkinligiga ishontirishgan bo'lsa ham."
+      ],
+      "c2": [
+        "Горы подступали к городу так близко, что в ясные дни казалось, будто их заснеженные вершины можно коснуться рукой прямо с балкона.",
+        "Tog'lar shaharga shunchalik yaqin kelgan ediki, ochiq kunlarda ularning qorli cho'qqilariga to'g'ri balkondan qo'l tekkizish mumkindek tuyulardi."
       ]
     },
     {
@@ -1064,6 +1848,22 @@
       "a2": [
         "Погода была хорошая, поэтому мы пошли домой пешком.",
         "Havo yaxshi edi, shuning uchun uyga piyoda ketdik."
+      ],
+      "b1": [
+        "Я хожу на работу пешком, потому что это полезно для здоровья.",
+        "Men ishga piyoda boraman, chunki bu sog'liq uchun foydali."
+      ],
+      "b2": [
+        "Пройдя пешком весь старый город, туристы устали, но остались очень довольны экскурсией.",
+        "Butun eski shaharni piyoda aylanib chiqqan sayyohlar charchashdi, lekin ekskursiyadan juda mamnun bo'lishdi."
+      ],
+      "c1": [
+        "Врачи настоятельно рекомендуют ходить пешком не менее получаса в день, поскольку это снижает риск многих заболеваний.",
+        "Shifokorlar kuniga kamida yarim soat piyoda yurishni qat'iy tavsiya qilishadi, chunki bu ko'plab kasalliklar xavfini kamaytiradi."
+      ],
+      "c2": [
+        "Лишь обойдя город пешком, заглядывая в каждый дворик и вслушиваясь в разговоры прохожих, можно по-настоящему почувствовать его душу.",
+        "Shaharni piyoda aylanib, har bir hovliga mo'ralab, o'tkinchilarning suhbatlariga quloq solibgina uning ruhini chinakamiga his qilish mumkin."
       ]
     },
     {
@@ -1081,6 +1881,22 @@
       "a2": [
         "Кафе находится в маленьком переулке, который трудно найти.",
         "Kafe topish qiyin bo'lgan kichik tor ko'chada joylashgan."
+      ],
+      "b1": [
+        "Мы свернули в переулок, потому что там было меньше машин.",
+        "Biz tor ko'chaga burildik, chunki u yerda mashinalar kamroq edi."
+      ],
+      "b2": [
+        "В тихом переулке, спрятанном за шумным проспектом, недавно открылась уютная книжная лавка.",
+        "Shovqinli prospekt ortiga yashiringan sokin tor ko'chada yaqinda shinam kitob do'koni ochildi."
+      ],
+      "c1": [
+        "Старые переулки, сохранившие первоначальную планировку, представляют особую ценность для историков архитектуры.",
+        "Dastlabki rejasini saqlab qolgan eski tor ko'chalar me'morchilik tarixchilari uchun alohida qimmatga ega."
+      ],
+      "c2": [
+        "Блуждая по лабиринту кривых переулков, где за каждым поворотом скрывалась то крошечная мечеть, то мастерская гончара, мы совершенно потеряли счёт времени.",
+        "Har bir burilish ortida goh kichkina masjid, goh kulolning ustaxonasi yashiringan egri-bugri tor ko'chalar labirintida kezib, vaqt hisobini butunlay yo'qotdik."
       ]
     },
     {
@@ -1098,6 +1914,22 @@
       "a2": [
         "Вечером мы гуляли по бульвару и ели мороженое.",
         "Kechqurun xiyobon bo'ylab sayr qilib, muzqaymoq yedik."
+      ],
+      "b1": [
+        "По вечерам на бульваре играют музыканты, и там всегда весело.",
+        "Kechqurunlari bulvarda sozandalar chalishadi va u yerda doim quvnoq bo'ladi."
+      ],
+      "b2": [
+        "Бульвар, засаженный чинарами, летом спасает горожан от жары своей густой тенью.",
+        "Chinorlar ekilgan bulvar yozda o'zining quyuq soyasi bilan shaharliklarni jaziramadan qutqaradi."
+      ],
+      "c1": [
+        "Реконструкция бульвара, проведённая с учётом мнения жителей, превратила его в полноценное общественное пространство.",
+        "Aholining fikri inobatga olingan holda o'tkazilgan bulvarni qayta qurish uni to'laqonli jamoat maskaniga aylantirdi."
+      ],
+      "c2": [
+        "Осенний бульвар, усыпанный золотыми листьями, неизменно пробуждал в нём лёгкую меланхолию, сродни той, что охватывает при чтении старых писем.",
+        "Oltin barglar to'kilgan kuzgi bulvar unda doimo eski xatlarni o'qiyotganda qamrab oladigan holatga o'xshash yengil g'amginlik uyg'otardi."
       ]
     },
     {
@@ -1115,6 +1947,22 @@
       "a2": [
         "В этом году проезд в метро стал дороже, чем в прошлом.",
         "Bu yil metroda yo'l haqi o'tgan yilgidan qimmatroq bo'ldi."
+      ],
+      "b1": [
+        "Студенты платят за проезд в метро меньше, чем другие пассажиры.",
+        "Talabalar metroda yo'l haqi uchun boshqa yo'lovchilarga qaraganda kamroq to'lashadi."
+      ],
+      "b2": [
+        "Оплатив проезд банковской картой, пассажир может сразу пройти через турникет.",
+        "Yo'l haqini bank kartasi bilan to'lab, yo'lovchi darhol turniketdan o'tishi mumkin."
+      ],
+      "c1": [
+        "Повышение стоимости проезда, объяснённое ростом расходов на топливо, вызвало оживлённую дискуссию в социальных сетях.",
+        "Yoqilg'i xarajatlarining o'sishi bilan izohlangan yo'l haqi narxining oshishi ijtimoiy tarmoqlarda qizg'in muhokamaga sabab bo'ldi."
+      ],
+      "c2": [
+        "Узкий проезд между домами, заставленный машинами жильцов, превращал каждый приезд скорой помощи в настоящее испытание для водителя.",
+        "Aholining mashinalari bilan to'lib ketgan uylar orasidagi tor o'tish joyi tez yordamning har bir kelishini haydovchi uchun haqiqiy sinovga aylantirardi."
       ]
     },
     {
@@ -1132,6 +1980,22 @@
       "a2": [
         "Кондуктор попросил меня заплатить за проезд, когда я сел в автобус.",
         "Avtobusga chiqqanimda konduktor mendan yo'l haqini to'lashimni so'radi."
+      ],
+      "b1": [
+        "Раньше в каждом автобусе работал кондуктор, который продавал билеты.",
+        "Ilgari har bir avtobusda chipta sotadigan konduktor ishlardi."
+      ],
+      "b2": [
+        "Кондуктор, заметив пожилую женщину с тяжёлыми сумками, помог ей подняться в автобус.",
+        "Og'ir sumkali keksa ayolni ko'rgan konduktor unga avtobusga chiqishga yordam berdi."
+      ],
+      "c1": [
+        "С внедрением электронной оплаты профессия кондуктора постепенно уходит в прошлое, хотя в некоторых городах она ещё сохраняется.",
+        "Elektron to'lovning joriy etilishi bilan konduktor kasbi asta-sekin o'tmishga aylanib bormoqda, garchi ba'zi shaharlarda u hali ham saqlanib qolgan bo'lsa-da."
+      ],
+      "c2": [
+        "Строгий, но добродушный кондуктор знал всех постоянных пассажиров по именам и, казалось, был осведомлён о жизни района лучше любого участкового.",
+        "Qattiqqo'l, ammo xushfe'l konduktor barcha doimiy yo'lovchilarni ismlari bilan bilar va, go'yo, tuman hayotidan har qanday uchastka noziridan yaxshiroq xabardor edi."
       ]
     },
     {
@@ -1149,6 +2013,22 @@
       "a2": [
         "Контролёр оштрафовал пассажира, потому что у него не было билета.",
         "Nazoratchi yo'lovchini jarimaga tortdi, chunki uning chiptasi yo'q edi."
+      ],
+      "b1": [
+        "Когда в вагон вошёл контролёр, я быстро нашёл свой билет.",
+        "Vagonga nazoratchi kirganida, men chiptamni tezda topdim."
+      ],
+      "b2": [
+        "Контролёры, проверяющие билеты в электричках, стали появляться значительно чаще.",
+        "Elektr poyezdlarda chiptalarni tekshiradigan nazoratchilar ancha tez-tez paydo bo'la boshladi."
+      ],
+      "c1": [
+        "Хотя работа контролёра часто вызывает недовольство пассажиров, без неё перевозчик неизбежно терял бы значительную часть доходов.",
+        "Nazoratchining ishi ko'pincha yo'lovchilarning noroziligiga sabab bo'lsa-da, usiz tashuvchi muqarrar ravishda daromadining katta qismini yo'qotgan bo'lardi."
+      ],
+      "c2": [
+        "Внутренний контролёр, живущий в каждом из нас, порой оказывается куда строже любого инспектора, не позволяя забыть даже о самой незначительной оплошности.",
+        "Har birimizning ichimizda yashaydigan ichki nazoratchi ba'zan har qanday inspektordan ham qattiqqo'lroq bo'lib, eng arzimas xatoni ham unutishga yo'l qo'ymaydi."
       ]
     },
     {
@@ -1166,6 +2046,22 @@
       "a2": [
         "Я купил проездной на месяц, потому что так выгоднее.",
         "Bir oylik yo'l chiptasi sotib oldim, chunki shunday foydaliroq."
+      ],
+      "b1": [
+        "Я потерял проездной, поэтому сегодня пришлось покупать билеты.",
+        "Yo'l chiptamni yo'qotib qo'ydim, shuning uchun bugun chiptalar sotib olishga to'g'ri keldi."
+      ],
+      "b2": [
+        "Купив проездной на месяц, студенты экономят значительную часть своей стипендии.",
+        "Bir oylik yo'l chiptasini sotib olib, talabalar stipendiyasining katta qismini tejashadi."
+      ],
+      "c1": [
+        "Введение единого проездного, действующего во всех видах транспорта, заметно упростило жизнь тем, кто ездит с пересадками.",
+        "Barcha transport turlarida amal qiladigan yagona yo'l chiptasining joriy etilishi boshqa transportga o'tib qatnaydiganlarning hayotini ancha osonlashtirdi."
+      ],
+      "c2": [
+        "Потёртый проездной, бережно хранимый в старом кошельке, напоминал ему о студенческих годах, когда весь город казался распахнутой настежь книгой.",
+        "Eski hamyonda avaylab saqlanayotgan titilib ketgan yo'l chiptasi unga butun shahar keng ochilgan kitobdek tuyulgan talabalik yillarini eslatardi."
       ]
     },
     {
@@ -1183,6 +2079,22 @@
       "a2": [
         "Я посмотрел на схему метро и понял, где нужно выходить.",
         "Metro sxemasiga qarab, qayerda tushish kerakligini tushundim."
+      ],
+      "b1": [
+        "Я сфотографировал схему метро, чтобы не заблудиться в городе.",
+        "Shaharda adashib qolmaslik uchun metro sxemasini suratga oldim."
+      ],
+      "b2": [
+        "Схема движения, изменённая на время ремонта, сначала запутала даже опытных водителей.",
+        "Ta'mir davriga o'zgartirilgan harakat sxemasi dastlab hatto tajribali haydovchilarni ham chalkashtirib yubordi."
+      ],
+      "c1": [
+        "Новая схема организации движения, разработанная с применением компьютерного моделирования, позволила значительно разгрузить центр.",
+        "Kompyuter modellashtirish yordamida ishlab chiqilgan harakatni tashkil etishning yangi sxemasi markazdagi yukni ancha kamaytirish imkonini berdi."
+      ],
+      "c2": [
+        "Реальная жизнь, как правило, не укладывается ни в одну схему, и именно поэтому самые продуманные планы градостроителей нередко приходится переписывать на ходу.",
+        "Haqiqiy hayot, odatda, hech qanday sxemaga sig'maydi va aynan shuning uchun shaharsozlarning eng puxta rejalarini ham ko'pincha harakat davomida qayta yozishga to'g'ri keladi."
       ]
     },
     {
@@ -1200,6 +2112,22 @@
       "a2": [
         "Без пересадки до аэропорта доехать нельзя, нужно сменить автобус.",
         "Aeroportgacha boshqa transportga o'tmasdan borib bo'lmaydi, avtobusni almashtirish kerak."
+      ],
+      "b1": [
+        "Если ехать с пересадкой, дорога займёт больше времени.",
+        "Agar boshqa transportga o'tib borilsa, yo'l ko'proq vaqt oladi."
+      ],
+      "b2": [
+        "Пересадка на кольцевую линию, построенная недавно, значительно облегчила поездки между районами.",
+        "Yaqinda qurilgan halqa liniyasiga o'tish yo'li tumanlar orasidagi qatnovni ancha yengillashtirdi."
+      ],
+      "c1": [
+        "Удобство пересадки между разными видами транспорта, по мнению специалистов, во многом определяет привлекательность всей системы.",
+        "Mutaxassislarning fikricha, turli transport turlari o'rtasida o'tishning qulayligi butun tizimning jozibadorligini ko'p jihatdan belgilaydi."
+      ],
+      "c2": [
+        "Долгая пересадка в незнакомом аэропорту, которая поначалу казалась досадной помехой, неожиданно подарила ей встречу, изменившую всю её дальнейшую судьбу.",
+        "Notanish aeroportda uzoq kutib boshqa reysga o'tish dastlab zerikarli to'siqdek tuyulgan bo'lsa-da, kutilmaganda unga keyingi butun taqdirini o'zgartirgan uchrashuvni hadya etdi."
       ]
     },
     {
@@ -1217,6 +2145,22 @@
       "a2": [
         "Эскалатор не работал, поэтому мы поднимались пешком.",
         "Eskalator ishlamadi, shuning uchun piyoda ko'tarildik."
+      ],
+      "b1": [
+        "На эскалаторе нужно стоять справа, чтобы люди могли проходить.",
+        "Eskalatorda odamlar o'ta olishi uchun o'ng tomonda turish kerak."
+      ],
+      "b2": [
+        "Эскалаторы, установленные на новой станции, работают тише и экономят электроэнергию.",
+        "Yangi bekatda o'rnatilgan eskalatorlar shovqinsizroq ishlaydi va elektr energiyasini tejaydi."
+      ],
+      "c1": [
+        "Поломка эскалатора на глубокой станции в час пик неизбежно приводит к скоплению пассажиров, поэтому техники дежурят здесь круглосуточно.",
+        "Chuqur bekatda tig'iz paytda eskalatorning buzilishi muqarrar ravishda yo'lovchilarning to'planib qolishiga olib keladi, shuning uchun texniklar bu yerda kecha-yu kunduz navbatchilik qilishadi."
+      ],
+      "c2": [
+        "Бесконечный эскалатор, медленно уносивший людей в глубину, казался ему метафорой карьеры, на которой стоит лишь замешкаться, как тебя обгоняют более расторопные.",
+        "Odamlarni sekin chuqurlikka olib tushayotgan cheksiz eskalator unga martaba metaforasidek tuyulardi: unda biroz ikkilansang bas, chaqqonroqlar seni quvib o'tib ketadi."
       ]
     },
     {
@@ -1234,6 +2178,22 @@
       "a2": [
         "Я приложил карту к турникету, но он не открылся.",
         "Kartani turniketga tekkizdim, lekin u ochilmadi."
+      ],
+      "b1": [
+        "Мой проездной не работал, и турникет меня не пропустил.",
+        "Yo'l chiptam ishlamadi va turniket meni o'tkazmadi."
+      ],
+      "b2": [
+        "Турникеты, поддерживающие оплату телефоном, значительно ускорили вход в метро в часы пик.",
+        "Telefon orqali to'lovni qo'llab-quvvatlaydigan turniketlar tig'iz paytlarda metroga kirishni ancha tezlashtirdi."
+      ],
+      "c1": [
+        "Установка турникетов с системой распознавания лиц, несмотря на очевидное удобство, вызвала дискуссию о защите личных данных.",
+        "Yuzni tanish tizimiga ega turniketlarning o'rnatilishi aniq qulayligiga qaramay shaxsiy ma'lumotlarni himoya qilish haqida bahs-munozaraga sabab bo'ldi."
+      ],
+      "c2": [
+        "Пройдя через турникет, он словно переступил невидимую границу, за которой остались утренние заботы, и растворился в многоголосом потоке подземного города.",
+        "Turniketdan o'tib, u go'yo ortida ertalabki tashvishlar qolgan ko'rinmas chegaradan hatlab o'tdi va yer osti shahrining ko'p ovozli oqimiga singib ketdi."
       ]
     },
     {
@@ -1253,6 +2213,22 @@
       "a2": [
         "Самый короткий путь до вокзала идёт через парк.",
         "Vokzalgacha eng qisqa yo'l bog' orqali o'tadi."
+      ],
+      "b1": [
+        "Нам сказали, что этот путь короче, но он оказался очень трудным.",
+        "Bizga bu yo'l qisqaroq ekanini aytishdi, lekin u juda qiyin bo'lib chiqdi."
+      ],
+      "b2": [
+        "Выбрав путь через горы, путешественники увидели удивительные пейзажи, однако потратили лишний день.",
+        "Tog'lar orqali o'tadigan yo'lni tanlab, sayohatchilar ajoyib manzaralarni ko'rishdi, biroq ortiqcha bir kun sarflashdi."
+      ],
+      "c1": [
+        "Поиск оптимального пути решения транспортной проблемы требует учёта не только экономических, но и социальных факторов.",
+        "Transport muammosini hal qilishning maqbul yo'lini izlash nafaqat iqtisodiy, balki ijtimoiy omillarni ham hisobga olishni talab qiladi."
+      ],
+      "c2": [
+        "Путь к мастерству, как известно, лежит через бесчисленные ошибки, и тот, кто боится оступиться, рискует так и не сделать ни одного значимого шага.",
+        "Ma'lumki, mahoratga olib boradigan yo'l son-sanoqsiz xatolar orqali o'tadi va qoqilishdan qo'rqqan kishi birorta ham muhim qadam tashlamay qolish xavfiga duch keladi."
       ]
     },
     {
@@ -1270,6 +2246,22 @@
       "a2": [
         "Водитель остановился, потому что пешеход переходил дорогу.",
         "Haydovchi to'xtadi, chunki piyoda yo'lni kesib o'tayotgan edi."
+      ],
+      "b1": [
+        "Водитель должен пропустить пешехода, если тот стоит у перехода.",
+        "Agar piyoda o'tish joyi oldida tursa, haydovchi uni o'tkazib yuborishi kerak."
+      ],
+      "b2": [
+        "Пешеходы, переходящие дорогу в неположенном месте, рискуют не только жизнью, но и штрафом.",
+        "Yo'lni belgilanmagan joydan kesib o'tayotgan piyodalar nafaqat hayotini, balki jarimani ham xavf ostiga qo'yadi."
+      ],
+      "c1": [
+        "Современная концепция городского планирования отдаёт приоритет пешеходу, а не автомобилю, что отражается в расширении пешеходных зон.",
+        "Zamonaviy shaharsozlik konsepsiyasi avtomobilga emas, piyodaga ustuvorlik beradi, bu esa piyodalar hududlarining kengayishida aks etadi."
+      ],
+      "c2": [
+        "Город, в котором пешеход чувствует себя незваным гостем, протискивающимся между машинами, вряд ли можно назвать удобным, сколь бы современным он ни казался.",
+        "Piyoda o'zini mashinalar orasidan siqilib o'tayotgan chaqirilmagan mehmondek his qiladigan shaharni, u qanchalik zamonaviy ko'rinmasin, qulay deb atash qiyin."
       ]
     },
     {
@@ -1287,6 +2279,22 @@
       "a2": [
         "Машины должны останавливаться, когда человек стоит у зебры.",
         "Odam zebra oldida turganda mashinalar to'xtashi kerak."
+      ],
+      "b1": [
+        "Мама сказала сыну, что переходить дорогу можно только по зебре.",
+        "Onasi o'g'liga yo'ldan faqat \"zebra\" orqali o'tish mumkinligini aytdi."
+      ],
+      "b2": [
+        "Зебру, стёртую за зиму, перекрасили, и теперь водители издалека видят переход.",
+        "Qish davomida o'chib ketgan \"zebra\"ni qayta bo'yashdi va endi haydovchilar o'tish joyini uzoqdan ko'rishadi."
+      ],
+      "c1": [
+        "Даже на зебре пешеходу не стоит терять бдительность, поскольку далеко не все водители соблюдают правила.",
+        "Hatto \"zebra\"da ham piyoda hushyorlikni yo'qotmasligi kerak, chunki hamma haydovchilar ham qoidalarga rioya qilavermaydi."
+      ],
+      "c2": [
+        "Яркая зебра у школы, украшенная детскими рисунками, неожиданно стала не только мерой безопасности, но и символом заботы всей махалли о своих детях.",
+        "Bolalar rasmlari bilan bezatilgan maktab yonidagi yorqin \"zebra\" kutilmaganda nafaqat xavfsizlik chorasi, balki butun mahallaning o'z farzandlariga g'amxo'rligi ramziga ham aylandi."
       ]
     },
     {
@@ -1304,6 +2312,22 @@
       "a2": [
         "Мы заблудились, потому что не увидели указатель на дороге.",
         "Yo'ldagi ko'rsatkichni ko'rmaganimiz uchun adashib qoldik."
+      ],
+      "b1": [
+        "Без указателя мы бы не нашли этот маленький музей.",
+        "Ko'rsatkichsiz bu kichkina muzeyni topa olmagan bo'lardik."
+      ],
+      "b2": [
+        "Указатели на трёх языках, установленные в центре, помогают туристам легко ориентироваться в городе.",
+        "Markazda o'rnatilgan uch tildagi ko'rsatkichlar sayyohlarga shaharda oson mo'ljal olishga yordam beradi."
+      ],
+      "c1": [
+        "Отсутствие понятных указателей на развязке, вопреки ожиданиям проектировщиков, стало причиной многочисленных ошибок водителей.",
+        "Loyihachilarning kutganlariga qaramay, yo'l ayrilishida tushunarli ko'rsatkichlarning yo'qligi haydovchilarning ko'plab xatolariga sabab bo'ldi."
+      ],
+      "c2": [
+        "Совесть, подобно дорожному указателю, не заставляет нас идти в нужном направлении, а лишь тихо подсказывает путь тем, кто готов к нему прислушаться.",
+        "Vijdon yo'l ko'rsatkichi kabi bizni to'g'ri yo'nalishda yurishga majburlamaydi, balki unga quloq solishga tayyor bo'lganlarga yo'lni ohista ko'rsatib turadi."
       ]
     },
     {
@@ -1323,6 +2347,22 @@
       "a2": [
         "На окраине города квартиры дешевле, но ехать до центра долго.",
         "Shahar chekkasida kvartiralar arzonroq, lekin markazgacha borish uzoq."
+      ],
+      "b1": [
+        "Мы переехали на окраину, потому что там больше зелени и тишины.",
+        "Biz shahar chekkasiga ko'chib o'tdik, chunki u yerda ko'kalamzor va sokinlik ko'proq."
+      ],
+      "b2": [
+        "Окраины, застроенные новыми жилыми комплексами, постепенно превращаются в самостоятельные районы.",
+        "Yangi turar-joy majmualari bilan qurilgan chekka hududlar asta-sekin mustaqil tumanlarga aylanmoqda."
+      ],
+      "c1": [
+        "Развитие инфраструктуры на окраине, включая школы и поликлиники, позволяет жителям реже ездить в перегруженный центр.",
+        "Chekka hududda maktablar va poliklinikalarni o'z ichiga olgan infratuzilmaning rivojlanishi aholiga gavjum markazga kamroq qatnash imkonini beradi."
+      ],
+      "c2": [
+        "На самой окраине города, там, где многоэтажки нехотя уступают место садам и арыкам, ещё сохранилась та неспешная жизнь, о которой горожане давно лишь мечтают.",
+        "Shaharning eng chekkasida, ko'p qavatli uylar istamaygina bog'lar va ariqlarga o'rin bo'shatadigan joyda, shaharliklar allaqachon faqat orzu qiladigan o'sha shoshilmas hayot hali ham saqlanib qolgan."
       ]
     },
     {
@@ -1340,6 +2380,22 @@
       "a2": [
         "Многие люди живут в пригороде, а работают в Ташкенте.",
         "Ko'p odamlar shahar atrofida yashaydi, Toshkentda esa ishlaydi."
+      ],
+      "b1": [
+        "Многие семьи переезжают в пригород, чтобы жить в своём доме.",
+        "Ko'plab oilalar o'z uyida yashash uchun shahar atrofiga ko'chib o'tishadi."
+      ],
+      "b2": [
+        "Пригороды, соединённые с городом электричками, становятся всё популярнее среди молодых семей.",
+        "Shahar bilan elektr poyezdlar orqali bog'langan shahar atrofi hududlari yosh oilalar orasida tobora ommabop bo'lib bormoqda."
+      ],
+      "c1": [
+        "Стремительный рост пригородов, не подкреплённый развитием транспорта, неизбежно оборачивается ежедневными многокилометровыми пробками на въезде в город.",
+        "Transport rivojlanishi bilan qo'llab-quvvatlanmagan shahar atrofining jadal o'sishi muqarrar ravishda shaharga kiraverishda har kungi ko'p kilometrli tirbandliklarga aylanadi."
+      ],
+      "c2": [
+        "Тихий пригород, где по утрам слышно лишь пение птиц и далёкий гудок электрички, был для него тем самым компромиссом между суетой столицы и деревенским уединением.",
+        "Ertalablari faqat qushlar sayrashi va elektr poyezdning olisdagi gudogi eshitiladigan sokin shahar atrofi u uchun poytaxt shovqini va qishloq xilvatligi o'rtasidagi aynan o'sha murosa edi."
       ]
     },
     {
@@ -1357,6 +2413,22 @@
       "a2": [
         "Жители нашего дома решили вместе посадить деревья во дворе.",
         "Uyimiz aholisi hovliga birgalikda daraxt ekishga qaror qilishdi."
+      ],
+      "b1": [
+        "Жители нашего района попросили построить новую детскую площадку.",
+        "Tumanimiz aholisi yangi bolalar maydonchasini qurishni so'rashdi."
+      ],
+      "b2": [
+        "Жители махалли, собравшись на хашар, за один день очистили берег арыка от мусора.",
+        "Hasharga to'plangan mahalla aholisi bir kunda ariq bo'yini axlatdan tozalashdi."
+      ],
+      "c1": [
+        "Мнение жителей, по словам архитекторов, учитывалось на каждом этапе проектирования, благодаря чему парк сразу стал любимым местом отдыха.",
+        "Me'morlarning so'zlariga ko'ra, aholining fikri loyihalashning har bir bosqichida hisobga olingan, shu tufayli bog' darhol sevimli dam olish maskaniga aylandi."
+      ],
+      "c2": [
+        "Коренные жители старого города, помнящие каждую трещину на стенах родных домов, с тревогой и надеждой наблюдают за переменами, стремительно меняющими привычный облик кварталов.",
+        "Ona uylari devorlaridagi har bir yoriqni eslaydigan eski shaharning tub aholisi mahallalarning odatiy qiyofasini shiddat bilan o'zgartirayotgan o'zgarishlarni xavotir va umid bilan kuzatmoqda."
       ]
     },
     {
@@ -1374,6 +2446,22 @@
       "a2": [
         "Многие горожане по выходным уезжают за город на дачу.",
         "Ko'plab shaharliklar dam olish kunlari shahar tashqarisidagi dala hovliga ketishadi."
+      ],
+      "b1": [
+        "Многие горожане говорят, что в центре стало слишком много машин.",
+        "Ko'plab shaharliklar markazda mashinalar haddan tashqari ko'payib ketganini aytishadi."
+      ],
+      "b2": [
+        "Горожане, уставшие от шума и пыли, всё чаще проводят выходные за городом.",
+        "Shovqin va changdan charchagan shaharliklar dam olish kunlarini tobora ko'proq shahar tashqarisida o'tkazishmoqda."
+      ],
+      "c1": [
+        "Активное участие горожан в обсуждении новых проектов свидетельствует о растущей гражданской ответственности и интересе к судьбе города.",
+        "Shaharliklarning yangi loyihalarni muhokama qilishdagi faol ishtiroki fuqarolik mas'uliyatining o'sib borayotganidan va shahar taqdiriga qiziqishdan dalolat beradi."
+      ],
+      "c2": [
+        "Типичный горожанин, вечно спешащий и уткнувшийся в экран телефона, порой даже не замечает, как над крышами разгорается удивительный закат.",
+        "Doim shoshayotgan va telefon ekraniga tikilib qolgan odatiy shaharlik ba'zan tomlar ustida ajoyib shafaq qanday yonayotganini ham payqamaydi."
       ]
     },
     {
@@ -1391,6 +2479,22 @@
       "a2": [
         "Жить в мегаполисе интересно, но там слишком много машин.",
         "Megapolisda yashash qiziq, lekin u yerda mashinalar juda ko'p."
+      ],
+      "b1": [
+        "Я вырос в маленьком городе, поэтому мегаполис сначала меня пугал.",
+        "Men kichik shaharda o'sganman, shuning uchun megapolis dastlab meni qo'rqitardi."
+      ],
+      "b2": [
+        "Мегаполисы, притягивающие миллионы людей, сталкиваются с проблемами транспорта, жилья и экологии.",
+        "Millionlab odamlarni o'ziga tortadigan megapolislar transport, uy-joy va ekologiya muammolariga duch kelmoqda."
+      ],
+      "c1": [
+        "Жизнь в мегаполисе открывает широкие профессиональные возможности, однако требует умения сохранять внутреннее равновесие среди постоянной суеты.",
+        "Megapolisdagi hayot keng kasbiy imkoniyatlar ochadi, biroq doimiy shovqin-suron orasida ichki muvozanatni saqlay bilishni talab qiladi."
+      ],
+      "c2": [
+        "Ночной мегаполис, раскинувшийся до самого горизонта мерцающим ковром огней, производил на неё одновременно завораживающее и подавляющее впечатление.",
+        "Ufqqacha miltillovchi chiroqlar gilami bo'lib yoyilgan tungi megapolis unda bir vaqtning o'zida sehrlovchi va ezuvchi taassurot qoldirardi."
       ]
     },
     {
@@ -1408,6 +2512,22 @@
       "a2": [
         "Сын попросил на день рождения электрический самокат.",
         "O'g'lim tug'ilgan kuniga elektr samokat so'radi."
+      ],
+      "b1": [
+        "Брат купил самокат, чтобы быстрее добираться до университета.",
+        "Akam universitetga tezroq yetib olish uchun samokat sotib oldi."
+      ],
+      "b2": [
+        "Электрические самокаты, взятые в аренду через приложение, нередко оставляют прямо посреди тротуара.",
+        "Ilova orqali ijaraga olingan elektr samokatlarni ko'pincha to'g'ri trotuar o'rtasida qoldirib ketishadi."
+      ],
+      "c1": [
+        "Стремительное распространение самокатов поставило перед властями непростую задачу: как обеспечить безопасность пешеходов, не ограничивая новый вид транспорта.",
+        "Samokatlarning jadal tarqalishi hokimiyat oldiga murakkab vazifani qo'ydi: yangi transport turini cheklamasdan piyodalar xavfsizligini qanday ta'minlash kerak."
+      ],
+      "c2": [
+        "Мальчишка на стареньком самокате, лихо лавирующий между прохожими, напомнил ей о собственном детстве, когда весь мир умещался в пределах родного двора.",
+        "Eski samokatda o'tkinchilar orasidan chaqqonlik bilan aylanib o'tayotgan bolakay unga butun dunyo ona hovlisi doirasiga sig'ib ketgan o'z bolaligini eslatdi."
       ]
     },
     {
@@ -1425,6 +2545,22 @@
       "a2": [
         "В час пик лучше ехать на метро, потому что на дорогах пробки.",
         "Tig'iz paytda metroda borgan yaxshiroq, chunki yo'llarda tirbandlik bo'ladi."
+      ],
+      "b1": [
+        "Я стараюсь не ездить на метро в час пик, потому что там очень тесно.",
+        "Men tig'iz paytda metroda yurmaslikka harakat qilaman, chunki u yerda juda siqilish bo'ladi."
+      ],
+      "b2": [
+        "Если бы офисы начинали работу в разное время, в час пик на дорогах было бы гораздо свободнее.",
+        "Agar ofislar ishni turli vaqtda boshlaganida, tig'iz paytda yo'llarda ancha bo'sh bo'lardi."
+      ],
+      "c1": [
+        "В час пик интервал между поездами сокращается до двух минут, что, однако, не всегда спасает от давки на пересадочных станциях.",
+        "Tig'iz paytda poyezdlar orasidagi interval ikki daqiqagacha qisqaradi, biroq bu har doim ham o'tish bekatlaridagi tiqilinchdan qutqarmaydi."
+      ],
+      "c2": [
+        "В час пик город превращается в гигантский муравейник, где каждый, казалось бы, движется хаотично, но в итоге все неизменно добираются туда, куда им нужно.",
+        "Tig'iz paytda shahar ulkan chumoli iniga aylanadi: unda har kim go'yo tartibsiz harakatlanadi, ammo oxir-oqibat hamma o'ziga kerakli joyga muqarrar yetib boradi."
       ]
     },
     {
@@ -1442,6 +2578,22 @@
       "a2": [
         "На концерте была такая толпа, что я потерял друга.",
         "Konsertda shunday olomon bor ediki, do'stimni yo'qotib qo'ydim."
+      ],
+      "b1": [
+        "Я потерял брата в толпе, но потом мы встретились у фонтана.",
+        "Akamni olomon ichida yo'qotib qo'ydim, lekin keyin favvora yonida uchrashdik."
+      ],
+      "b2": [
+        "Толпа болельщиков, вышедшая на улицы после победы, праздновала до самого утра.",
+        "G'alabadan keyin ko'chalarga chiqqan muxlislar olomoni tong otguncha bayram qildi."
+      ],
+      "c1": [
+        "Чтобы избежать давки, организаторы праздника заранее продумали маршруты движения толпы и разместили дополнительные выходы.",
+        "Tiqilinchning oldini olish uchun bayram tashkilotchilari olomon harakatlanadigan yo'nalishlarni oldindan o'ylab chiqishdi va qo'shimcha chiqish joylarini joylashtirishdi."
+      ],
+      "c2": [
+        "Он никогда не стремился выделиться из толпы, предпочитая оставаться незаметным наблюдателем, и, быть может, именно поэтому видел то, чего не замечали другие.",
+        "U hech qachon olomondan ajralib turishga intilmas, ko'zga tashlanmaydigan kuzatuvchi bo'lib qolishni afzal ko'rardi va, ehtimol, aynan shuning uchun boshqalar payqamagan narsalarni ko'rardi."
       ]
     },
     {
@@ -1477,6 +2629,22 @@
       "a2": [
         "Скажите, пожалуйста, как быстрее доехать до Чорсу?",
         "Ayting-chi, iltimos, Chorsuga qanday qilib tezroq yetib borsa bo'ladi?"
+      ],
+      "b1": [
+        "Я не знаю, как доехать до нового стадиона на автобусе.",
+        "Yangi stadiongacha avtobusda qanday borishni bilmayman."
+      ],
+      "b2": [
+        "Доехав до конечной станции, мы пересели на автобус и отправились в горы.",
+        "Oxirgi bekatgacha yetib borgach, avtobusga o'tib, tog'larga yo'l oldik."
+      ],
+      "c1": [
+        "Благодаря новой скоростной линии доехать из пригорода до центра теперь можно за двадцать минут вместо прежнего часа.",
+        "Yangi tezyurar liniya tufayli shahar atrofidan markazgacha endi avvalgi bir soat o'rniga yigirma daqiqada yetib borish mumkin."
+      ],
+      "c2": [
+        "Доехать до той далёкой горной деревни, затерянной среди ущелий, было непросто, но открывшийся с перевала вид с лихвой окупил все тяготы пути.",
+        "Daralar orasida yo'qolib ketgan o'sha olis tog' qishlog'igacha yetib borish oson emas edi, ammo dovondan ochilgan manzara yo'lning barcha mashaqqatlarini ortig'i bilan qopladi."
       ]
     },
     {
@@ -1512,6 +2680,22 @@
       "a2": [
         "Обычно я доезжаю до работы за полчаса, но сегодня была пробка.",
         "Odatda ishga yarim soatda yetib boraman, lekin bugun tirbandlik bo'ldi."
+      ],
+      "b1": [
+        "Раньше я доезжал до работы за час, а теперь за двадцать минут.",
+        "Ilgari men ishga bir soatda yetib borardim, endi esa yigirma daqiqada."
+      ],
+      "b2": [
+        "Доезжая до вокзала, мы каждый раз проезжаем мимо красивого старинного парка.",
+        "Vokzalgacha borar ekanmiz, har safar chiroyli qadimiy bog' yonidan o'tamiz."
+      ],
+      "c1": [
+        "Хотя новая трасса значительно сокращает расстояние, многие водители по привычке доезжают до аэропорта старой дорогой.",
+        "Yangi trassa masofani ancha qisqartirsa-da, ko'plab haydovchilar odatga ko'ra aeroportga eski yo'ldan yetib borishadi."
+      ],
+      "c2": [
+        "Письма из столицы доезжали до той глухой деревни с таким опозданием, что новости, которые в них сообщались, успевали стать почти историей.",
+        "Poytaxtdan kelgan xatlar o'sha chekka qishloqqa shunchalik kechikib yetib borardiki, ularda xabar qilingan yangiliklar deyarli tarixga aylanib ulgurardi."
       ]
     },
     {
@@ -1547,6 +2731,22 @@
       "a2": [
         "Мы смогли добраться до гостиницы только поздно ночью.",
         "Mehmonxonaga faqat kechasi kech yetib ola oldik."
+      ],
+      "b1": [
+        "Позвони мне, когда доберёшься до гостиницы, хорошо?",
+        "Mehmonxonaga yetib olganingda menga qo'ng'iroq qil, xo'pmi?"
+      ],
+      "b2": [
+        "Добравшись до вершины после долгого подъёма, туристы увидели весь город как на ладони.",
+        "Uzoq ko'tarilishdan so'ng cho'qqiga yetib olgan sayyohlar butun shaharni kaftdagidek ko'rishdi."
+      ],
+      "c1": [
+        "Чтобы добраться до сути проблемы, комиссии пришлось изучить сотни жалоб и обращений горожан.",
+        "Muammoning mohiyatiga yetib borish uchun komissiyaga shaharliklarning yuzlab shikoyat va murojaatlarini o'rganishga to'g'ri keldi."
+      ],
+      "c2": [
+        "Добраться до правды в этой запутанной истории, где каждый участник излагал события по-своему, оказалось сложнее, чем пройти через горы в разгар зимы.",
+        "Har bir ishtirokchi voqealarni o'zicha bayon qilgan bu chalkash voqeada haqiqatga yetib borish qish chillasida tog'lardan o'tishdan ham qiyinroq bo'lib chiqdi."
       ]
     },
     {
@@ -1582,6 +2782,22 @@
       "a2": [
         "До университета мне приходится добираться на двух автобусах.",
         "Universitetga ikkita avtobusda yetib olishimga to'g'ri keladi."
+      ],
+      "b1": [
+        "Как ты обычно добираешься до школы, когда идёт дождь?",
+        "Yomg'ir yog'ganda odatda maktabga qanday yetib olasan?"
+      ],
+      "b2": [
+        "Добираясь до работы на велосипеде, Алишер экономит деньги и одновременно занимается спортом.",
+        "Ishga velosipedda yetib olib, Alisher pul tejaydi va bir vaqtning o'zida sport bilan shug'ullanadi."
+      ],
+      "c1": [
+        "Жителям отдалённых сёл приходится добираться до районной больницы несколько часов, что делает своевременную медицинскую помощь труднодоступной.",
+        "Olis qishloqlar aholisi tuman shifoxonasigacha bir necha soat yo'l bosib yetib borishiga to'g'ri keladi, bu esa o'z vaqtidagi tibbiy yordamni qiyin qiladi."
+      ],
+      "c2": [
+        "Слухи в маленьком городке добирались до каждого дома быстрее любого курьера, и к вечеру о случившемся знали даже те, кто весь день не выходил на улицу.",
+        "Kichik shaharchada mish-mishlar har bir uyga har qanday kuryerdan ham tezroq yetib borar va kechga borib bo'lib o'tgan voqeadan hatto kun bo'yi ko'chaga chiqmaganlar ham xabardor bo'lardi."
       ]
     },
     {
@@ -1617,6 +2833,22 @@
       "a2": [
         "В старом городе Бухары легко заблудиться, если нет карты.",
         "Xaritasiz Buxoroning eski shahrida adashib qolish oson."
+      ],
+      "b1": [
+        "Я боялся заблудиться, поэтому скачал карту города на телефон.",
+        "Adashib qolishdan qo'rqib, shahar xaritasini telefonimga yuklab oldim."
+      ],
+      "b2": [
+        "Заблудившись в лабиринте старого базара, туристы попросили помощи у продавца сухофруктов.",
+        "Eski bozor labirintida adashib qolgan sayyohlar quruq meva sotuvchisidan yordam so'rashdi."
+      ],
+      "c1": [
+        "Даже имея под рукой навигатор, в незнакомом районе легко заблудиться, если сигнал пропадает среди высоких зданий.",
+        "Qo'lda navigator bo'lsa ham, baland binolar orasida signal yo'qolib qolsa, notanish tumanda adashib qolish oson."
+      ],
+      "c2": [
+        "Заблудиться в чужом городе порой полезнее, чем следовать путеводителю: именно случайные повороты дарят самые неожиданные открытия и встречи.",
+        "Begona shaharda adashib qolish ba'zan yo'lko'rsatkich kitobga amal qilishdan ham foydaliroq: aynan tasodifiy burilishlar eng kutilmagan kashfiyotlar va uchrashuvlarni hadya etadi."
       ]
     },
     {
@@ -1652,6 +2884,22 @@
       "a2": [
         "Скажите, пожалуйста, как проехать к театру на машине?",
         "Ayting-chi, iltimos, teatrga mashinada qanday o'tib borsa bo'ladi?"
+      ],
+      "b1": [
+        "Я так увлёкся книгой, что проехал свою станцию.",
+        "Kitobga shunchalik berilib ketdimki, o'z bekatimdan o'tib ketibman."
+      ],
+      "b2": [
+        "Проехав несколько километров по пыльной дороге, мы наконец увидели указатель на кишлак.",
+        "Changli yo'l bo'ylab bir necha kilometr yurgach, nihoyat qishloqqa ko'rsatkichni ko'rdik."
+      ],
+      "c1": [
+        "Из-за ремонта проехать по центральной улице невозможно, поэтому водителям рекомендуют заранее выбирать объездные маршруты.",
+        "Ta'mir sababli markaziy ko'chadan o'tib bo'lmaydi, shuning uchun haydovchilarga aylanma yo'nalishlarni oldindan tanlash tavsiya etiladi."
+      ],
+      "c2": [
+        "Проехав полстраны в поисках места, где можно было бы начать жизнь с чистого листа, он неожиданно понял, что искомое всё это время ждало его дома.",
+        "Hayotni yangi sahifadan boshlash mumkin bo'lgan joyni izlab mamlakatning yarmini bosib o'tgach, u kutilmaganda izlagan narsasi butun shu vaqt davomida uni uyda kutib turganini angladi."
       ]
     },
     {
@@ -1687,6 +2935,22 @@
       "a2": [
         "Таксист забыл повернуть, и нам пришлось ехать обратно.",
         "Taksi haydovchisi burilishni unutdi va biz orqaga qaytishga majbur bo'ldik."
+      ],
+      "b1": [
+        "Навигатор сказал, что через сто метров нужно повернуть налево.",
+        "Navigator yuz metrdan keyin chapga burilish kerakligini aytdi."
+      ],
+      "b2": [
+        "Повернув за угол, мы неожиданно оказались на шумной площади, полной музыкантов и торговцев.",
+        "Burchakdan burilib, kutilmaganda sozandalar va savdogarlarga to'la shovqinli maydonga chiqib qoldik."
+      ],
+      "c1": [
+        "Своевременно повернуть руль водителю помогла лишь быстрая реакция, иначе столкновения с грузовиком избежать бы не удалось.",
+        "Haydovchiga rulni o'z vaqtida burishga faqat tezkor reaksiya yordam berdi, aks holda yuk mashinasi bilan to'qnashuvning oldini olib bo'lmasdi."
+      ],
+      "c2": [
+        "Повернуть время вспять, увы, никому не дано, однако сохранить память о прошлом, бережно реставрируя старые кварталы, вполне в наших силах.",
+        "Afsuski, vaqtni ortga burish hech kimga nasib etmagan, biroq eski mahallalarni avaylab ta'mirlab, o'tmish xotirasini saqlab qolish bizning qo'limizdan keladi."
       ]
     },
     {
@@ -1722,6 +2986,22 @@
       "a2": [
         "Чтобы попасть в парк, нужно перейти через мост.",
         "Bog'ga kirish uchun ko'prikdan o'tish kerak."
+      ],
+      "b1": [
+        "Нам нужно перейти на другую сторону, потому что там остановка.",
+        "Biz narigi tomonga o'tishimiz kerak, chunki bekat o'sha yerda."
+      ],
+      "b2": [
+        "Перейдя дорогу по подземному переходу, мы вышли прямо к входу в зоопарк.",
+        "Yo'lni yer osti o'tish joyi orqali kesib o'tib, to'g'ri hayvonot bog'i kirish joyiga chiqdik."
+      ],
+      "c1": [
+        "Решив перейти на удалённую работу, многие сотрудники обнаружили, что больше не тратят по два часа в день на дорогу.",
+        "Masofaviy ishga o'tishga qaror qilib, ko'plab xodimlar endi yo'lga kuniga ikki soatdan sarflamayotganlarini payqashdi."
+      ],
+      "c2": [
+        "Перейти от слов к делу оказалось куда сложнее, чем представлялось на этапе обсуждения, когда смелые идеи рождались легко и, казалось, ничего не стоили.",
+        "So'zdan ishga o'tish muhokama bosqichida tasavvur qilinganidan ancha qiyinroq bo'lib chiqdi, o'shanda dadil g'oyalar oson tug'ilar va go'yo hech narsaga arzimasdi."
       ]
     },
     {
@@ -1757,6 +3037,22 @@
       "a2": [
         "Попросите водителя остановиться у аптеки, мне нужно купить лекарство.",
         "Haydovchidan dorixona oldida to'xtashini so'rang, dori sotib olishim kerak."
+      ],
+      "b1": [
+        "Мы решили остановиться у кафе, чтобы выпить чаю и отдохнуть.",
+        "Choy ichib dam olish uchun kafe yonida to'xtashga qaror qildik."
+      ],
+      "b2": [
+        "Остановившись в небольшой гостинице, путешественники отправились осматривать старый город.",
+        "Kichik mehmonxonaga joylashib, sayohatchilar eski shaharni tomosha qilishga yo'l olishdi."
+      ],
+      "c1": [
+        "Комиссия остановилась на варианте с подземной парковкой, поскольку он позволял сохранить сквер и одновременно решить проблему мест.",
+        "Komissiya yer osti to'xtash joyi variantida to'xtaldi, chunki u xiyobonni saqlab qolish va bir vaqtning o'zida joylar muammosini hal qilish imkonini berardi."
+      ],
+      "c2": [
+        "Время в этом горном кишлаке словно остановилось: те же глиняные дувалы, те же арыки и та же неторопливая беседа стариков в тени старого тута.",
+        "Bu tog' qishlog'ida vaqt go'yo to'xtab qolgandek edi: o'sha loy devorlar, o'sha ariqlar va keksa tut soyasidagi chollarning o'sha shoshilmas suhbati."
       ]
     },
     {
@@ -1792,6 +3088,22 @@
       "a2": [
         "Такси подъедет через пять минут, так что одевайся быстрее.",
         "Taksi besh daqiqadan keyin yetib keladi, shuning uchun tezroq kiyin."
+      ],
+      "b1": [
+        "Я позвоню тебе, когда подъеду к твоему дому.",
+        "Uyingga yetib kelganimda senga qo'ng'iroq qilaman."
+      ],
+      "b2": [
+        "Подъехав к театру за пять минут до начала, мы еле успели сдать пальто в гардероб.",
+        "Teatrga boshlanishdan besh daqiqa oldin yetib kelib, paltolarimizni kiyim ilgichga zo'rg'a topshirishga ulgurdik."
+      ],
+      "c1": [
+        "Чтобы подъехать к зданию вплотную, необходимо получить специальное разрешение, так как территория вокруг него считается пешеходной.",
+        "Binoning yoniga yaqin borib to'xtash uchun maxsus ruxsatnoma olish zarur, chunki uning atrofidagi hudud piyodalar zonasi hisoblanadi."
+      ],
+      "c2": [
+        "Когда к дому наконец подъехала машина с долгожданными гостями, вся махалля, казалось, высыпала на улицу, чтобы разделить радость встречи.",
+        "Uyga nihoyat uzoq kutilgan mehmonlar tushgan mashina yetib kelganida, go'yo butun mahalla uchrashuv quvonchini baham ko'rish uchun ko'chaga to'kilib chiqdi."
       ]
     },
     {
@@ -1827,6 +3139,22 @@
       "a2": [
         "В автобусе молодые люди должны уступать место пожилым.",
         "Avtobusda yoshlar keksalarga joy bo'shatib berishlari kerak."
+      ],
+      "b1": [
+        "Учитель говорит, что уступать место старшим — это вежливо.",
+        "O'qituvchi kattalarga joy bo'shatib berish odob ekanini aytadi."
+      ],
+      "b2": [
+        "Уступая дорогу машинам скорой помощи, водители помогают спасти чью-то жизнь.",
+        "Tez yordam mashinalariga yo'l berib, haydovchilar kimningdir hayotini saqlab qolishga yordam berishadi."
+      ],
+      "c1": [
+        "Новые районы по качеству инфраструктуры ничуть не уступают центру, благодаря чему спрос на жильё там стабильно растёт.",
+        "Yangi tumanlar infratuzilma sifati bo'yicha markazdan aslo qolishmaydi, shu tufayli u yerda uy-joyga talab barqaror o'sib bormoqda."
+      ],
+      "c2": [
+        "Умение вовремя уступать, не поступаясь при этом главным, он считал высшим проявлением мудрости, которой так часто не хватает в спорах о будущем города.",
+        "U o'z vaqtida yon berishni, ammo bunda asosiy narsadan voz kechmaslikni shahar kelajagi haqidagi bahslarda juda ko'p yetishmaydigan donolikning oliy ko'rinishi deb hisoblardi."
       ]
     },
     {
@@ -1862,6 +3190,22 @@
       "a2": [
         "Мальчик встал, чтобы уступить место женщине с ребёнком.",
         "Bola bolali ayolga joy bo'shatib berish uchun o'rnidan turdi."
+      ],
+      "b1": [
+        "Фаррух уступил место беременной женщине, и она его поблагодарила.",
+        "Farrux homilador ayolga joy bo'shatib berdi va u unga minnatdorchilik bildirdi."
+      ],
+      "b2": [
+        "Уступив дорогу пешеходу, водитель терпеливо дождался, пока тот перейдёт улицу.",
+        "Piyodaga yo'l berib, haydovchi u ko'chani kesib o'tguncha sabr bilan kutib turdi."
+      ],
+      "c1": [
+        "После долгих переговоров застройщику пришлось уступить требованиям жителей и сохранить старый сквер рядом с домами.",
+        "Uzoq muzokaralardan so'ng quruvchi aholining talablariga yon berishga va uylar yonidagi eski xiyobonni saqlab qolishga majbur bo'ldi."
+      ],
+      "c2": [
+        "Старинные чайханы, некогда служившие центром общественной жизни, постепенно уступили место модным кофейням, хотя дух неспешной беседы в них отчасти сохранился.",
+        "Bir vaqtlar ijtimoiy hayot markazi bo'lgan qadimiy choyxonalar asta-sekin zamonaviy qahvaxonalarga o'rin bo'shatib berdi, garchi ularda shoshilmas suhbat ruhi qisman saqlanib qolgan bo'lsa ham."
       ]
     },
     {
@@ -1897,6 +3241,22 @@
       "a2": [
         "В субботу мы хотим поехать в Самарканд на скоростном поезде.",
         "Shanba kuni tezyurar poyezdda Samarqandga bormoqchimiz."
+      ],
+      "b1": [
+        "Если будет хорошая погода, мы поедем на озеро в воскресенье.",
+        "Agar havo yaxshi bo'lsa, yakshanba kuni ko'lga boramiz."
+      ],
+      "b2": [
+        "Поехав в Хиву на поезде, а не на самолёте, мы увидели пустыню во всей её красоте.",
+        "Xivaga samolyotda emas, poyezdda borib, cho'lni butun go'zalligi bilan ko'rdik."
+      ],
+      "c1": [
+        "Решение поехать учиться за границу далось Дилнозе нелегко, однако возможность получить уникальный опыт перевесила все сомнения.",
+        "Chet elga o'qishga borish qarori Dilnozaga oson kechmadi, biroq noyob tajriba orttirish imkoniyati barcha shubhalardan ustun keldi."
+      ],
+      "c2": [
+        "Поехать бы сейчас куда-нибудь, где нет ни дедлайнов, ни уведомлений, — мечтательно произнёс он, глядя, как за окном офиса медленно гаснет осенний день.",
+        "Hozir hech qanday muddatlar ham, bildirishnomalar ham bo'lmagan biror joyga borib kelsaydim, — dedi u orzumand ohangda, ofis derazasi ortida kuzgi kun sekin so'nayotganiga qarab."
       ]
     },
     {
@@ -1932,6 +3292,22 @@
       "a2": [
         "Я забыл сойти на своей остановке и уехал далеко.",
         "O'z bekatimda tushishni unutib, uzoqqa ketib qoldim."
+      ],
+      "b1": [
+        "Я спросил водителя, где лучше сойти, чтобы попасть к музею.",
+        "Muzeyga borish uchun qayerda tushgan ma'qul ekanini haydovchidan so'radim."
+      ],
+      "b2": [
+        "Сойдя с поезда на маленькой станции, мы сразу почувствовали запах цветущих абрикосов.",
+        "Kichkina bekatda poyezddan tushib, darhol gullagan o'riklarning hidini sezdik."
+      ],
+      "c1": [
+        "Пассажирам, желающим сойти на промежуточной станции, рекомендуется заранее подойти к выходу, поскольку стоянка длится всего минуту.",
+        "Oraliq bekatda tushmoqchi bo'lgan yo'lovchilarga chiqish joyiga oldindan yaqinlashish tavsiya etiladi, chunki to'xtash atigi bir daqiqa davom etadi."
+      ],
+      "c2": [
+        "Сойти с выбранного пути, когда цель уже почти достигнута, способен лишь тот, кто вдруг осознал, что всё это время стремился вовсе не к тому, о чём мечтал.",
+        "Maqsadga deyarli erishilgan paytda tanlangan yo'ldan chiqib ketishga faqat butun shu vaqt davomida aslida o'zi orzu qilgan narsaga emas, butunlay boshqa narsaga intilganini birdan anglagan kishigina qodir."
       ]
     },
     {
@@ -1967,6 +3343,22 @@
       "a2": [
         "Нам пришлось пройти пять километров, потому что автобусов не было.",
         "Avtobuslar bo'lmagani uchun besh kilometr piyoda yurishga to'g'ri keldi."
+      ],
+      "b1": [
+        "Извините, вы не подскажете, как пройти к ближайшей аптеке?",
+        "Kechirasiz, eng yaqin dorixonaga qanday borishni aytib yubormaysizmi?"
+      ],
+      "b2": [
+        "Пройдя через весь парк, мы вышли к реке, где люди катались на лодках.",
+        "Butun bog'ni kesib o'tib, odamlar qayiqda sayr qilayotgan daryo bo'yiga chiqdik."
+      ],
+      "c1": [
+        "Проект реконструкции должен пройти общественные слушания, прежде чем городские власти примут окончательное решение.",
+        "Shahar hokimiyati yakuniy qaror qabul qilishidan oldin qayta qurish loyihasi jamoatchilik muhokamasidan o'tishi kerak."
+      ],
+      "c2": [
+        "Пройти мимо чужой беды, сделав вид, что ничего не заметил, — пожалуй, самое лёгкое, что может сделать человек, и вместе с тем самое горькое для его совести.",
+        "O'zgalarning dardini ko'rmagandek bo'lib yonidan o'tib ketish — ehtimol, inson qila oladigan eng oson ish va shu bilan birga uning vijdoni uchun eng achchiq ishdir."
       ]
     },
     {
@@ -2002,6 +3394,22 @@
       "a2": [
         "Сосед предложил подвезти меня до работы, потому что шёл дождь.",
         "Yomg'ir yog'ayotgani uchun qo'shnim meni ishgacha eltib qo'yishni taklif qildi."
+      ],
+      "b1": [
+        "Ты не мог бы подвезти меня до вокзала, если тебе по пути?",
+        "Agar yo'lingga to'g'ri kelsa, meni vokzalgacha eltib qo'ya olmaysanmi?"
+      ],
+      "b2": [
+        "Подвезя коллегу до дома, Алишер заехал в магазин за продуктами.",
+        "Hamkasbini uyigacha eltib qo'ygach, Alisher oziq-ovqat uchun do'konga kirib o'tdi."
+      ],
+      "c1": [
+        "Соседи договорились по очереди подвозить детей в школу, что позволило сократить и расходы на бензин, и количество машин у ворот.",
+        "Qo'shnilar bolalarni maktabga navbat bilan eltib qo'yishga kelishib olishdi, bu esa benzin xarajatlarini ham, darvoza oldidagi mashinalar sonini ham kamaytirish imkonini berdi."
+      ],
+      "c2": [
+        "Незнакомый водитель, вызвавшийся подвезти промокшего до нитки путника, всю дорогу молчал, но на прощание сказал фразу, которую тот вспоминал потом долгие годы.",
+        "Ip-ivigacha ho'l bo'lgan yo'lovchini eltib qo'yishga o'zi taklif qilgan notanish haydovchi butun yo'l jim keldi, ammo xayrlashayotib u keyin uzoq yillar eslab yurgan bir gapni aytdi."
       ]
     },
     {
@@ -2018,6 +3426,22 @@
       "a2": [
         "Общественный транспорт в Ташкенте стал удобнее и современнее.",
         "Toshkentda jamoat transporti qulayroq va zamonaviyroq bo'ldi."
+      ],
+      "b1": [
+        "Я думаю, что общественный транспорт должен работать до полуночи.",
+        "Menimcha, jamoat transporti yarim tungacha ishlashi kerak."
+      ],
+      "b2": [
+        "Общественное мнение, высказанное на встречах с жителями, повлияло на окончательный проект парка.",
+        "Aholi bilan uchrashuvlarda bildirilgan jamoatchilik fikri bog'ning yakuniy loyihasiga ta'sir ko'rsatdi."
+      ],
+      "c1": [
+        "Качественные общественные пространства, будь то парки или площади, способствуют укреплению связей между жителями района.",
+        "Bog'lar yoki maydonlar bo'ladimi, sifatli jamoat maskanlari tuman aholisi o'rtasidagi aloqalarni mustahkamlashga yordam beradi."
+      ],
+      "c2": [
+        "Общественный договор, на котором держится жизнь большого города, во многом основан на негласных правилах: уступить место, не шуметь ночью, придержать дверь идущему следом.",
+        "Katta shahar hayoti tayanadigan ijtimoiy kelishuv ko'p jihatdan yozilmagan qoidalarga asoslanadi: joy bo'shatib berish, tunda shovqin qilmaslik, ortdan kelayotganga eshikni ushlab turish."
       ]
     },
     {
@@ -2034,6 +3458,22 @@
       "a2": [
         "В центре построили новый подземный переход для пешеходов.",
         "Markazda piyodalar uchun yangi yer osti o'tish joyi qurishdi."
+      ],
+      "b1": [
+        "Под площадью есть подземный торговый центр, где можно купить всё.",
+        "Maydon ostida hamma narsani sotib olish mumkin bo'lgan yer osti savdo markazi bor."
+      ],
+      "b2": [
+        "Подземные воды, поднявшиеся после сильных дождей, затопили подвалы нескольких домов.",
+        "Kuchli yomg'irlardan keyin ko'tarilgan yer osti suvlari bir nechta uyning yerto'lalarini suv bosdi."
+      ],
+      "c1": [
+        "Строительство подземной парковки в историческом центре потребовало особой осторожности, поскольку рядом находятся памятники архитектуры.",
+        "Tarixiy markazda yer osti to'xtash joyini qurish alohida ehtiyotkorlikni talab qildi, chunki yaqin atrofda me'moriy yodgorliklar joylashgan."
+      ],
+      "c2": [
+        "Подземный город с его бесконечными тоннелями, кабелями и трубами — это невидимая изнанка мегаполиса, без которой вся его блестящая поверхность мгновенно бы рухнула.",
+        "Cheksiz tonnellari, kabellari va quvurlari bilan yer osti shahri megapolisning ko'rinmas teskari tomoni bo'lib, usiz uning butun yaltiroq yuzasi bir zumda qulab tushgan bo'lardi."
       ]
     },
     {
@@ -2050,6 +3490,22 @@
       "a2": [
         "По пешеходной улице можно гулять без машин весь вечер.",
         "Piyodalar ko'chasida kechqurun bo'yi mashinalarsiz sayr qilish mumkin."
+      ],
+      "b1": [
+        "В выходные эту улицу делают пешеходной, и там гуляют семьи с детьми.",
+        "Dam olish kunlari bu ko'chani piyodalar uchun ajratishadi va u yerda bolali oilalar sayr qilishadi."
+      ],
+      "b2": [
+        "Пешеходный мост, построенный над шоссе, позволил школьникам безопасно добираться до занятий.",
+        "Shosse ustida qurilgan piyodalar ko'prigi o'quvchilarga darslarga xavfsiz yetib olish imkonini berdi."
+      ],
+      "c1": [
+        "Создание пешеходной зоны в историческом центре, вопреки опасениям предпринимателей, привело к росту посещаемости магазинов и кафе.",
+        "Tarixiy markazda piyodalar hududining yaratilishi tadbirkorlarning xavotirlariga qaramay do'konlar va kafelarga tashrif buyuruvchilar sonining o'sishiga olib keldi."
+      ],
+      "c2": [
+        "Пешеходная улица, по которой ещё недавно с рёвом неслись машины, превратилась в живую сцену, где уличные музыканты и художники соседствуют с неспешными прохожими.",
+        "Yaqindagina mashinalar guvillab o'tadigan piyodalar ko'chasi ko'cha sozandalari va rassomlari shoshilmas o'tkinchilar bilan yonma-yon bo'ladigan jonli sahnaga aylandi."
       ]
     },
     {
@@ -2066,6 +3522,22 @@
       "a2": [
         "Ближайший банкомат находится в магазине, который за углом.",
         "Eng yaqin bankomat burchakdagi do'konda joylashgan."
+      ],
+      "b1": [
+        "В ближайшие выходные мы хотим поехать в горы с друзьями.",
+        "Yaqin dam olish kunlarida do'stlar bilan tog'ga bormoqchimiz."
+      ],
+      "b2": [
+        "Ближайшая станция метро, открытая в прошлом месяце, находится всего в пяти минутах ходьбы.",
+        "O'tgan oy ochilgan eng yaqin metro bekati atigi besh daqiqalik piyoda masofada joylashgan."
+      ],
+      "c1": [
+        "В ближайшей перспективе власти планируют обновить весь парк автобусов, отдав предпочтение моделям с низким уровнем выбросов.",
+        "Yaqin istiqbolda hokimiyat chiqindi chiqarish darajasi past modellarga ustunlik berib, butun avtobuslar parkini yangilashni rejalashtirmoqda."
+      ],
+      "c2": [
+        "Даже ближайшие друзья не догадывались, какие сомнения терзали его в ту осень, когда он решился оставить надёжную работу ради рискованного собственного дела.",
+        "Hatto eng yaqin do'stlari ham u ishonchli ishini tavakkalchilikka asoslangan o'z biznesi uchun tashlab ketishga jur'at qilgan o'sha kuzda uni qanday shubhalar qiynaganini sezishmagan edi."
       ]
     },
     {
@@ -2084,6 +3556,22 @@
       "a2": [
         "По субботам базар очень многолюдный, поэтому мы ходим туда утром.",
         "Shanba kunlari bozor juda gavjum, shuning uchun u yerga ertalab boramiz."
+      ],
+      "b1": [
+        "Мне не нравятся многолюдные места, поэтому я хожу в парк рано утром.",
+        "Menga odam ko'p joylar yoqmaydi, shuning uchun bog'ga erta tongda boraman."
+      ],
+      "b2": [
+        "Многолюдные рынки накануне праздников, однако, создают особую радостную атмосферу.",
+        "Biroq bayram arafasidagi gavjum bozorlar o'ziga xos quvonchli muhit yaratadi."
+      ],
+      "c1": [
+        "В многолюдных местах, особенно на вокзалах и в метро, рекомендуется внимательно следить за личными вещами.",
+        "Gavjum joylarda, ayniqsa vokzallarda va metroda shaxsiy buyumlarni diqqat bilan kuzatib turish tavsiya etiladi."
+      ],
+      "c2": [
+        "Посреди многолюдной площади, где каждый был поглощён своими заботами, он вдруг ощутил странное одиночество, какое редко испытываешь даже в пустыне.",
+        "Har kim o'z tashvishlari bilan band bo'lgan gavjum maydon o'rtasida u to'satdan hatto cho'lda ham kamdan-kam his qilinadigan g'alati yolg'izlikni tuydi."
       ]
     },
     {
@@ -2104,6 +3592,22 @@
       "a2": [
         "Мы живём на оживлённой улице, поэтому ночью бывает шумно.",
         "Biz serqatnov ko'chada yashaymiz, shuning uchun kechasi shovqinli bo'ladi."
+      ],
+      "b1": [
+        "Наш офис находится на оживлённой улице, где много кафе и магазинов.",
+        "Ofisimiz ko'plab kafe va do'konlar joylashgan serqatnov ko'chada."
+      ],
+      "b2": [
+        "Оживлённое движение на трассе, вызванное началом каникул, привело к многокилометровым пробкам.",
+        "Ta'til boshlanishi sababli trassadagi jadal harakat ko'p kilometrli tirbandliklarga olib keldi."
+      ],
+      "c1": [
+        "Обсуждение нового генерального плана вызвало оживлённую дискуссию, в ходе которой прозвучали весьма противоположные мнения.",
+        "Yangi bosh rejaning muhokamasi qizg'in bahs-munozaraga sabab bo'ldi, uning davomida bir-biriga mutlaqo zid fikrlar yangradi."
+      ],
+      "c2": [
+        "Оживлённый перекрёсток, где сходились караванные пути, веками питал город товарами и идеями, превращая его в настоящий котёл культур.",
+        "Karvon yo'llari tutashgan gavjum chorraha asrlar davomida shaharni mollar va g'oyalar bilan oziqlantirib, uni haqiqiy madaniyatlar qozoniga aylantirgan."
       ]
     },
     {
@@ -2122,6 +3626,22 @@
       "a2": [
         "Все места в автобусе были заняты, и мне пришлось стоять.",
         "Avtobusdagi barcha joylar band edi va men tik turishga majbur bo'ldim."
+      ],
+      "b1": [
+        "Я позвонил другу, но он был занят и не мог говорить.",
+        "Do'stimga qo'ng'iroq qildim, lekin u band edi va gaplasha olmadi."
+      ],
+      "b2": [
+        "Занятые своими телефонами пассажиры не заметили, как в вагон вошёл известный актёр.",
+        "Telefonlari bilan band bo'lgan yo'lovchilar vagonga mashhur aktyor kirganini payqashmadi."
+      ],
+      "c1": [
+        "Даже очень занятые люди, если правильно распределят время, способны выделить пару часов в неделю на прогулки и спорт.",
+        "Hatto juda band odamlar ham vaqtni to'g'ri taqsimlasa, haftasiga bir-ikki soatni sayr va sportga ajrata oladi."
+      ],
+      "c2": [
+        "Вечно занятый, он так привык откладывать встречи с родными на потом, что однажды с горечью понял: это «потом» может так и не наступить.",
+        "Doimo band bo'lgan u yaqinlari bilan uchrashuvlarni keyinga qoldirishga shunchalik ko'nikib qolgan ediki, bir kun bu «keyin» hech qachon kelmasligi mumkinligini achchiq bilan angladi."
       ]
     },
     {
@@ -2139,6 +3659,22 @@
       "a2": [
         "Я нашёл свободное место у окна и сел туда.",
         "Deraza yonida bo'sh joy topib, o'sha yerga o'tirdim."
+      ],
+      "b1": [
+        "Я всегда сажусь на место у окна, потому что люблю смотреть на город.",
+        "Men doim deraza yonidagi joyga o'tiraman, chunki shaharga qarashni yaxshi ko'raman."
+      ],
+      "b2": [
+        "Места в поезде, забронированные заранее, обошлись нам значительно дешевле.",
+        "Oldindan bron qilingan poyezddagi joylar bizga ancha arzonga tushdi."
+      ],
+      "c1": [
+        "Нехватка парковочных мест в центре, по мнению экспертов, должна стимулировать горожан чаще пользоваться общественным транспортом.",
+        "Mutaxassislarning fikricha, markazda to'xtash joylarining yetishmasligi shaharliklarni jamoat transportidan tez-tez foydalanishga undashi kerak."
+      ],
+      "c2": [
+        "У каждого человека есть место, куда он мысленно возвращается в трудную минуту, и для неё таким местом навсегда остался тенистый двор бабушкиного дома.",
+        "Har bir insonning og'ir damda xayolan qaytadigan joyi bor va uning uchun shunday joy buvisi uyining soya-salqin hovlisi bo'lib qoldi."
       ]
     },
     {
@@ -2156,6 +3692,22 @@
       "a2": [
         "Велосипедисты должны ездить по велодорожке, а не по тротуару.",
         "Velosipedchilar trotuardan emas, velosiped yo'lagidan yurishlari kerak."
+      ],
+      "b1": [
+        "Велосипедист ехал так быстро, что я не успел его рассмотреть.",
+        "Velosipedchi shunchalik tez ketayotgan ediki, uni yaxshilab ko'rishga ulgurmadim."
+      ],
+      "b2": [
+        "Велосипедисты, участвовавшие в городском марафоне, проехали через весь центр под аплодисменты зрителей.",
+        "Shahar marafonida qatnashgan velosipedchilar tomoshabinlarning olqishlari ostida butun markazni bosib o'tishdi."
+      ],
+      "c1": [
+        "Безопасность велосипедистов напрямую зависит от наличия выделенных полос, поскольку совместное движение с автомобилями сопряжено с высоким риском.",
+        "Velosipedchilar xavfsizligi bevosita ajratilgan yo'laklarning mavjudligiga bog'liq, chunki avtomobillar bilan birgalikda harakatlanish katta xavf bilan bog'liq."
+      ],
+      "c2": [
+        "Одинокий велосипедист, упрямо крутивший педали навстречу ветру по пустынной дороге, казался воплощением той тихой настойчивости, которая рано или поздно побеждает любые препятствия.",
+        "Kimsasiz yo'lda shamolga qarshi o'jarlik bilan pedal aylantirayotgan yolg'iz velosipedchi ertami-kechmi har qanday to'siqlarni yengadigan o'sha sokin qat'iyatning timsolidek tuyulardi."
       ]
     },
     {
@@ -2173,6 +3725,22 @@
       "a2": [
         "Вдоль канала построили длинную велодорожку, и теперь там много людей.",
         "Kanal bo'ylab uzun velosiped yo'lagi qurishdi va endi u yerda odam ko'p."
+      ],
+      "b1": [
+        "Если бы у нас была велодорожка, я бы ездил на работу на велосипеде.",
+        "Agar bizda velosiped yo'lagi bo'lganida, ishga velosipedda qatnagan bo'lardim."
+      ],
+      "b2": [
+        "Велодорожки, проложенные вдоль набережной, пользуются большой популярностью и у туристов, и у местных жителей.",
+        "Sohil bo'ylab yotqizilgan velosiped yo'laklari sayyohlar orasida ham, mahalliy aholi orasida ham katta mashhurlikka ega."
+      ],
+      "c1": [
+        "Создание единой сети велодорожек, связывающей жилые районы с центром, могло бы существенно сократить количество коротких поездок на машине.",
+        "Turar-joy tumanlarini markaz bilan bog'laydigan yagona velosiped yo'laklari tarmog'ini yaratish mashinadagi qisqa qatnovlar sonini ancha kamaytirishi mumkin edi."
+      ],
+      "c2": [
+        "Велодорожка, внезапно обрывавшаяся посреди оживлённого перекрёстка, стала для местных журналистов излюбленным примером того, как благие намерения разбиваются о непродуманное исполнение.",
+        "Gavjum chorraha o'rtasida birdan uzilib qoladigan velosiped yo'lagi mahalliy jurnalistlar uchun yaxshi niyatlar puxta o'ylanmagan ijro tufayli qanday barbod bo'lishining sevimli misoliga aylandi."
       ]
     },
     {
@@ -2190,6 +3758,22 @@
       "a2": [
         "Я уснул в автобусе и проснулся только на конечной.",
         "Avtobusda uxlab qolib, faqat oxirgi bekatda uyg'ondim."
+      ],
+      "b1": [
+        "Водитель объявил, что это конечная, и все пассажиры вышли.",
+        "Haydovchi bu oxirgi bekat ekanini e'lon qildi va barcha yo'lovchilar tushib ketishdi."
+      ],
+      "b2": [
+        "Доехав до конечной, автобус простоял там десять минут, прежде чем отправиться обратно.",
+        "Oxirgi bekatga yetib borgach, avtobus orqaga jo'nashdan oldin u yerda o'n daqiqa turdi."
+      ],
+      "c1": [
+        "Конечную троллейбуса, расположенную у самого леса, жители окраины давно превратили в место встреч и прогулок.",
+        "O'rmonning yonginasida joylashgan trolleybusning oxirgi bekatini chekka hudud aholisi allaqachon uchrashuv va sayr joyiga aylantirib olgan."
+      ],
+      "c2": [
+        "На конечной, где заканчивался не только маршрут, но, казалось, и сам город, пахло полынью, и пустые поля тянулись до самых гор.",
+        "Nafaqat yo'nalish, balki go'yo shaharning o'zi ham tugaydigan oxirgi bekatda shuvoq hidi kelar, bo'm-bo'sh dalalar esa tog'larning o'zigacha cho'zilib yotardi."
       ]
     },
     {
@@ -2207,6 +3791,22 @@
       "a2": [
         "Таксист рассказал нам много интересного о старом Ташкенте.",
         "Taksi haydovchisi bizga eski Toshkent haqida ko'p qiziqarli narsalarni aytib berdi."
+      ],
+      "b1": [
+        "Таксист сказал, что знает короткую дорогу до аэропорта.",
+        "Taksi haydovchisi aeroportgacha qisqa yo'lni bilishini aytdi."
+      ],
+      "b2": [
+        "Таксист, работающий в городе двадцать лет, порекомендовал нам лучшую чайхану в районе.",
+        "Shaharda yigirma yildan beri ishlayotgan taksi haydovchisi bizga tumandagi eng yaxshi choyxonani tavsiya qildi."
+      ],
+      "c1": [
+        "Опытный таксист, превосходно знающий все объезды и дворы, нередко добирается до места быстрее любого навигатора.",
+        "Barcha aylanma yo'llar va hovlilarni a'lo darajada biladigan tajribali taksi haydovchisi ko'pincha manzilga har qanday navigatordan tezroq yetib boradi."
+      ],
+      "c2": [
+        "Разговорчивый таксист за полчаса пути успел изложить нам свою философию жизни, историю семьи и твёрдое убеждение, что лучший плов готовят только в его махалле.",
+        "Gapdon taksi haydovchisi yarim soatlik yo'lda bizga o'z hayot falsafasini, oilasi tarixini va eng yaxshi osh faqat uning mahallasida tayyorlanishiga qat'iy ishonchini bayon qilib ulgurdi."
       ]
     },
     {
@@ -2224,6 +3824,22 @@
       "a2": [
         "На нашей улице поставили новые фонари, и вечером стало светлее.",
         "Ko'chamizga yangi fonarlar o'rnatishdi va kechqurun yorug'roq bo'ldi."
+      ],
+      "b1": [
+        "На нашей улице не горит фонарь, поэтому вечером там темно.",
+        "Ko'chamizda fonar yonmaydi, shuning uchun kechqurun u yer qorong'i bo'ladi."
+      ],
+      "b2": [
+        "Фонари, работающие на солнечных батареях, установили в парке, чтобы сэкономить электричество.",
+        "Elektr energiyasini tejash uchun bog'da quyosh batareyalarida ishlaydigan fonarlarni o'rnatishdi."
+      ],
+      "c1": [
+        "Замена старых фонарей светодиодными не только снизила расходы на освещение, но и сделала улицы заметно безопаснее в тёмное время суток.",
+        "Eski fonarlarning svetodiodlilariga almashtirilishi nafaqat yoritish xarajatlarini kamaytirdi, balki ko'chalarni sutkaning qorong'i vaqtida ancha xavfsizroq qildi."
+      ],
+      "c2": [
+        "В жёлтом круге света от одинокого фонаря кружились первые снежинки, и вся улица, затихшая в ожидании зимы, казалась декорацией к старой сказке.",
+        "Yolg'iz fonarning sariq nur doirasida birinchi qor parchalari aylanardi va qish kutib jimib qolgan butun ko'cha eski ertak uchun sahna bezagidek tuyulardi."
       ]
     },
     {
@@ -2241,6 +3857,22 @@
       "a2": [
         "Мальчик не нашёл урну и положил бумажку в карман.",
         "Bola axlat qutisini topa olmadi va qog'ozni cho'ntagiga soldi."
+      ],
+      "b1": [
+        "В парке поставили новые урны, и теперь там стало чище.",
+        "Bog'da yangi axlat qutilari qo'yishdi va endi u yer tozaroq bo'ldi."
+      ],
+      "b2": [
+        "Урны для раздельного сбора мусора, появившиеся в центре, приучают горожан к сортировке отходов.",
+        "Markazda paydo bo'lgan chiqindilarni alohida yig'ish uchun axlat qutilari shaharliklarni chiqindilarni saralashga o'rgatmoqda."
+      ],
+      "c1": [
+        "Нехватка урн на оживлённых улицах, как показывают наблюдения, напрямую связана с количеством мусора, выброшенного прямо на тротуар.",
+        "Kuzatishlar ko'rsatishicha, gavjum ko'chalarda axlat qutilarining yetishmasligi to'g'ridan-to'g'ri trotuarga tashlangan axlat miqdori bilan bevosita bog'liq."
+      ],
+      "c2": [
+        "Чистота города определяется не количеством урн и дворников, а тем, насколько каждый житель считает улицу продолжением собственного дома.",
+        "Shahar tozaligi axlat qutilari va farroshlar soni bilan emas, balki har bir aholi ko'chani o'z uyining davomi deb qanchalik hisoblashi bilan belgilanadi."
       ]
     },
     {
@@ -2258,6 +3890,22 @@
       "a2": [
         "Мы повернули не туда и приехали в тупик.",
         "Noto'g'ri tomonga burilib, berk ko'chaga kelib qoldik."
+      ],
+      "b1": [
+        "Навигатор привёл нас в тупик, и нам пришлось ехать назад.",
+        "Navigator bizni berk ko'chaga olib keldi va orqaga qaytishga to'g'ri keldi."
+      ],
+      "b2": [
+        "Дом, стоящий в тихом тупике, понравился нам больше, чем квартира на шумном проспекте.",
+        "Sokin berk ko'chada joylashgan uy bizga shovqinli prospektdagi kvartiradan ko'ra ko'proq yoqdi."
+      ],
+      "c1": [
+        "Переговоры между застройщиком и жителями зашли в тупик, поскольку ни одна из сторон не была готова к компромиссу.",
+        "Quruvchi va aholi o'rtasidagi muzokaralar boshi berk ko'chaga kirib qoldi, chunki tomonlarning hech biri murosaga tayyor emas edi."
+      ],
+      "c2": [
+        "Осознав, что прежний подход завёл город в тупик бесконечного расширения дорог, урбанисты предложили принципиально иную модель развития, ставящую во главу угла человека.",
+        "Avvalgi yondashuv shaharni yo'llarni cheksiz kengaytirishdan iborat boshi berk ko'chaga olib kirganini anglab, urbanistlar insonni birinchi o'ringa qo'yadigan tubdan boshqacha rivojlanish modelini taklif qilishdi."
       ]
     },
     {
@@ -2275,6 +3923,22 @@
       "a2": [
         "Остановка находится на другой стороне улицы, напротив банка.",
         "Bekat ko'chaning narigi tomonida, bankning qarshisida joylashgan."
+      ],
+      "b1": [
+        "Магазин, который ты ищешь, находится на левой стороне проспекта.",
+        "Sen izlayotgan do'kon prospektning chap tomonida joylashgan."
+      ],
+      "b2": [
+        "Перейдя на солнечную сторону улицы, мы сразу почувствовали весеннее тепло.",
+        "Ko'chaning quyoshli tomoniga o'tib, darhol bahor iliqligini his qildik."
+      ],
+      "c1": [
+        "Рассмотрев проблему с разных сторон, эксперты пришли к выводу, что одних только новых дорог для решения транспортного вопроса недостаточно.",
+        "Muammoni turli tomonlardan ko'rib chiqib, mutaxassislar transport masalasini hal qilish uchun faqat yangi yo'llarning o'zi yetarli emas degan xulosaga kelishdi."
+      ],
+      "c2": [
+        "У любой медали, как известно, две стороны: стремительное развитие города принесло комфорт и возможности, но вместе с тем лишило его части былого очарования.",
+        "Ma'lumki, har bir medalning ikki tomoni bor: shaharning jadal rivojlanishi qulaylik va imkoniyatlar olib keldi, ammo shu bilan birga uni avvalgi jozibasining bir qismidan mahrum qildi."
       ]
     },
     {
@@ -2291,6 +3955,22 @@
       "a2": [
         "Без транспортной карты в метро теперь нельзя войти.",
         "Endi transport kartasisiz metroga kirib bo'lmaydi."
+      ],
+      "b1": [
+        "Я положил деньги на транспортную карту, чтобы ездить на метро весь месяц.",
+        "Butun oy metroda qatnash uchun transport kartamga pul qo'ydim."
+      ],
+      "b2": [
+        "Транспортная реформа, начатая в прошлом году, уже изменила маршруты многих автобусов.",
+        "O'tgan yili boshlangan transport islohoti ko'plab avtobuslarning yo'nalishlarini allaqachon o'zgartirdi."
+      ],
+      "c1": [
+        "Развитие транспортной инфраструктуры рассматривается как необходимое условие экономического роста, поскольку от неё зависит доступность рабочих мест.",
+        "Transport infratuzilmasining rivojlanishi iqtisodiy o'sishning zaruriy sharti sifatida ko'riladi, chunki ish o'rinlarining qulayligi unga bog'liq."
+      ],
+      "c2": [
+        "Транспортный узел, выросший на месте старого караван-сарая, словно продолжил многовековую историю города как места, где встречаются дороги и судьбы.",
+        "Eski karvonsaroy o'rnida qad rostlagan transport tuguni go'yo shaharning yo'llar va taqdirlar tutashadigan joy sifatidagi ko'p asrlik tarixini davom ettirdi."
       ]
     },
     {
@@ -2307,6 +3987,22 @@
       "a2": [
         "Если вам нужен хлеб, маленький магазин есть прямо за углом.",
         "Agar sizga non kerak bo'lsa, muyulishda kichik do'kon bor."
+      ],
+      "b1": [
+        "Мы договорились, что я буду ждать его в кафе за углом.",
+        "Men uni burchakdagi kafeda kutishimga kelishib oldik."
+      ],
+      "b2": [
+        "Открыв пекарню прямо за углом, соседи быстро завоевали любовь всего квартала.",
+        "To'g'ri muyulishda novvoyxona ochib, qo'shnilar tezda butun mavzening mehrini qozonishdi."
+      ],
+      "c1": [
+        "Удобство района во многом определяется тем, есть ли за углом аптека, магазин и остановка, а не близостью к центру.",
+        "Tumanning qulayligi ko'p jihatdan markazga yaqinligi bilan emas, balki muyulishda dorixona, do'kon va bekat bor-yo'qligi bilan belgilanadi."
+      ],
+      "c2": [
+        "Порой самые удивительные открытия ждут нас буквально за углом, и нужно лишь однажды свернуть с привычной дороги, чтобы мир заиграл новыми красками.",
+        "Ba'zan eng ajoyib kashfiyotlar bizni tom ma'noda muyulishda kutib turadi va dunyo yangi ranglarda tovlanishi uchun bir marta odatiy yo'ldan burilish kifoya."
       ]
     }
   ],

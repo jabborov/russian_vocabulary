@@ -21,6 +21,22 @@
       "a2": [
         "Дедушка рассказал нам много историй из своей долгой жизни.",
         "Bobom bizga o'zining uzoq hayotidan ko'plab hikoyalar aytib berdi."
+      ],
+      "b1": [
+        "После переезда в Ташкент моя жизнь стала намного интереснее, чем раньше.",
+        "Toshkentga ko'chib kelganimdan keyin hayotim avvalgidan ancha qiziqroq bo'ldi."
+      ],
+      "b2": [
+        "Несмотря на трудности, он всегда говорил, что жизнь даёт каждому человеку второй шанс.",
+        "Qiyinchiliklarga qaramay, u har doim hayot har bir insonga ikkinchi imkoniyat beradi, der edi."
+      ],
+      "c1": [
+        "Посвятив всю свою жизнь медицине, профессор тем не менее находил время для поэзии и музыки.",
+        "Butun hayotini tibbiyotga bag'ishlagan bo'lsa-da, professor baribir she'riyat va musiqaga vaqt topardi."
+      ],
+      "c2": [
+        "Жизнь, как заметил один писатель, складывается не из громких событий, а из бесчисленных мелочей, которые мы порой даже не замечаем.",
+        "Bir yozuvchi ta'kidlaganidek, hayot shov-shuvli voqealardan emas, balki ba'zan biz hatto sezmaydigan son-sanoqsiz mayda-chuydalardan tarkib topadi."
       ]
     },
     {
@@ -41,6 +57,22 @@
       "a2": [
         "После смерти отца старший сын стал помогать матери.",
         "Otasining vafotidan keyin katta o'g'il onasiga yordam bera boshladi."
+      ],
+      "b1": [
+        "Известие о смерти любимого актёра очень расстроило мою маму.",
+        "Sevimli aktyorning vafoti haqidagi xabar onamni juda xafa qildi."
+      ],
+      "b2": [
+        "Узнав о смерти старого друга, отец весь вечер молча перебирал старые фотографии.",
+        "Eski do'stining vafotidan xabar topgach, otam butun oqshom jimgina eski suratlarni varaqladi."
+      ],
+      "c1": [
+        "Преждевременная смерть композитора оставила незавершённой симфонию, которую впоследствии дописали его ученики.",
+        "Bastakorning bevaqt vafoti simfoniyani tugallanmagan holda qoldirdi, uni keyinchalik shogirdlari yozib tugatdi."
+      ],
+      "c2": [
+        "В романе смерть героя воспринимается не как трагический финал, а как тихое освобождение от бремени, которое он нёс долгие годы.",
+        "Romanda qahramonning o'limi fojiali yakun sifatida emas, balki u uzoq yillar ko'tarib yurgan yukdan sokin xalos bo'lish sifatida qabul qilinadi."
       ]
     },
     {
@@ -60,6 +92,22 @@
       "a2": [
         "Мы поздравили соседей с рождением дочери и принесли подарок.",
         "Biz qo'shnilarni qizi tug'ilgani bilan tabrikladik va sovg'a olib bordik."
+      ],
+      "b1": [
+        "С рождения у моего брата очень хороший слух, поэтому он учится музыке.",
+        "Akamning tug'ilganidan beri eshitish qobiliyati juda yaxshi, shuning uchun u musiqa o'rganadi."
+      ],
+      "b2": [
+        "В свидетельстве о рождении была допущена ошибка, поэтому пришлось снова идти в ЗАГС.",
+        "Tug'ilganlik haqidagi guvohnomada xato yo'l qo'yilgan edi, shuning uchun yana FHDYoga borishga to'g'ri keldi."
+      ],
+      "c1": [
+        "Рождение первенца, как признавался режиссёр, коренным образом изменило его взгляд на ответственность и время.",
+        "Rejissyor tan olganidek, to'ng'ich farzandining tug'ilishi uning mas'uliyat va vaqtga bo'lgan qarashini tubdan o'zgartirdi."
+      ],
+      "c2": [
+        "Историки по праву связывают рождение этого литературного направления с эпохой, когда молодые поэты впервые осмелились писать на живом разговорном языке.",
+        "Tarixchilar bu adabiy oqimning tug'ilishini haqli ravishda yosh shoirlar ilk bor jonli so'zlashuv tilida yozishga jur'at etgan davr bilan bog'laydilar."
       ]
     },
     {
@@ -77,6 +125,22 @@
       "a2": [
         "Мама говорит, что в младенчестве я почти не плакал.",
         "Onamning aytishicha, go'daklikda men deyarli yig'lamaganman."
+      ],
+      "b1": [
+        "Нигора показала мне видео, которое родители сняли в её младенчестве.",
+        "Nigora menga ota-onasi uning go'dakligida suratga olgan videoni ko'rsatdi."
+      ],
+      "b2": [
+        "Исследования показывают, что привычки, сформированные в младенчестве, влияют на здоровье взрослого человека.",
+        "Tadqiqotlar go'daklikda shakllangan odatlar katta yoshdagi insonning sog'lig'iga ta'sir qilishini ko'rsatadi."
+      ],
+      "c1": [
+        "Хотя сам он младенчества, разумеется, не помнил, многие семейные предания были связаны именно с этим периодом.",
+        "Garchi u go'dakligini, albatta, eslamasa-da, ko'plab oilaviy rivoyatlar aynan shu davr bilan bog'liq edi."
+      ],
+      "c2": [
+        "Психологи давно спорят о том, в какой мере переживания младенчества, недоступные сознательной памяти, определяют характер и судьбу человека.",
+        "Psixologlar ongli xotiraga kirib bo'lmaydigan go'daklik kechinmalari inson fe'li va taqdirini qay darajada belgilashi haqida azaldan bahslashib keladi."
       ]
     },
     {
@@ -98,6 +162,22 @@
       "a2": [
         "Отец часто вспоминает свою юность, когда он учился в Самарканде.",
         "Dadam Samarqandda o'qigan o'smirlik davrini tez-tez eslaydi."
+      ],
+      "b1": [
+        "Если бы я мог вернуться в юность, я бы больше занимался спортом.",
+        "Agar yoshligimga qaytsam edi, sport bilan ko'proq shug'ullangan bo'lardim."
+      ],
+      "b2": [
+        "Стихи, написанные поэтом в юности, отличаются искренностью, хотя им и не хватает мастерства.",
+        "Shoirning yoshligida yozgan she'rlari samimiyligi bilan ajralib turadi, garchi ularga mahorat yetishmasa ham."
+      ],
+      "c1": [
+        "Юность, проведённая в постоянных переездах, научила его быстро приспосабливаться к новым людям и обстоятельствам.",
+        "Doimiy ko'chib yurish bilan o'tgan yoshlik unga yangi odamlar va sharoitlarga tez moslashishni o'rgatdi."
+      ],
+      "c2": [
+        "Мемуары художника пронизаны тоской по юности — той поре, когда мир казался бескрайним, а любая мечта представлялась лишь вопросом времени.",
+        "Rassomning xotiralari yoshlikka bo'lgan sog'inch bilan sug'orilgan — dunyo cheksiz tuyulgan, har qanday orzu esa faqat vaqt masalasidek ko'ringan o'sha davrga."
       ]
     },
     {
@@ -119,6 +199,22 @@
       "a2": [
         "Бабушка часто рассказывает о своей молодости, когда она жила в Намангане.",
         "Buvim Namanganda yashagan yoshligi haqida tez-tez gapirib beradi."
+      ],
+      "b1": [
+        "Дедушка говорит, что в его молодость люди писали друг другу длинные письма.",
+        "Bobomning aytishicha, uning yoshligida odamlar bir-biriga uzun xatlar yozishgan."
+      ],
+      "b2": [
+        "Многие тратят молодость на погоню за деньгами, а потом жалеют о потерянном времени.",
+        "Ko'pchilik yoshligini pul ortidan quvish bilan o'tkazadi, keyin esa yo'qotilgan vaqtga achinadi."
+      ],
+      "c1": [
+        "Вторая молодость, которую, по словам друзей, переживала пенсионерка, объяснялась её новым увлечением — танцами.",
+        "Do'stlarining so'zlariga ko'ra, nafaqaxo'r ayol boshidan kechirayotgan ikkinchi yoshlik uning yangi qiziqishi — raqs bilan izohlanardi."
+      ],
+      "c2": [
+        "Молодость, как известно, — недостаток, который быстро проходит, однако именно ей мы обязаны самыми смелыми и безрассудными решениями в жизни.",
+        "Ma'lumki, yoshlik tez o'tib ketadigan kamchilikdir, biroq hayotimizdagi eng dadil va telbalarcha qarorlar aynan unga bog'liq."
       ]
     },
     {
@@ -136,6 +232,22 @@
       "a2": [
         "В зрелости человек лучше понимает, что для него важно.",
         "Yetuklik davrida odam o'zi uchun nima muhimligini yaxshiroq tushunadi."
+      ],
+      "b1": [
+        "Учитель сказал, что зрелость человека видна по тому, как он решает проблемы.",
+        "O'qituvchi insonning yetukligi uning muammolarni qanday hal qilishida ko'rinishini aytdi."
+      ],
+      "b2": [
+        "Проявив удивительную зрелость, молодой капитан успокоил команду после обидного поражения.",
+        "Hayratlanarli yetuklik ko'rsatib, yosh sardor alamli mag'lubiyatdan so'ng jamoani tinchlantirdi."
+      ],
+      "c1": [
+        "Гражданская зрелость общества определяется не количеством законов, а готовностью людей соблюдать их добровольно.",
+        "Jamiyatning fuqarolik yetukligi qonunlar soni bilan emas, balki odamlarning ularga ixtiyoriy rioya qilishga tayyorligi bilan belgilanadi."
+      ],
+      "c2": [
+        "Лишь в пору творческой зрелости композитор отказался от внешних эффектов, обретя ту сдержанную глубину, которая и принесла ему признание.",
+        "Faqat ijodiy yetuklik davrida bastakor tashqi effektlardan voz kechib, unga e'tirof keltirgan o'sha vazmin teranlikka erishdi."
       ]
     },
     {
@@ -156,6 +268,22 @@
       "a2": [
         "Чтобы встретить старость здоровым, нужно больше двигаться.",
         "Qarilikni sog'lom kutib olish uchun ko'proq harakat qilish kerak."
+      ],
+      "b1": [
+        "Мой дед говорит, что старость не страшна, если рядом любимые люди.",
+        "Bobomning aytishicha, yoningda yaqin odamlaring bo'lsa, qarilik qo'rqinchli emas."
+      ],
+      "b2": [
+        "Обеспечив себе спокойную старость, супруги переехали из Ташкента в небольшой дом в горах.",
+        "O'zlariga xotirjam qarilikni ta'minlab, er-xotin Toshkentdan tog'dagi kichik uyga ko'chib o'tishdi."
+      ],
+      "c1": [
+        "Достойная старость, вопреки распространённому мнению, зависит не только от пенсии, но и от социальных связей человека.",
+        "Keng tarqalgan fikrdan farqli o'laroq, munosib qarilik nafaqat nafaqaga, balki insonning ijtimoiy aloqalariga ham bog'liq."
+      ],
+      "c2": [
+        "Писатель изображает старость не как угасание, а как особую пору ясности, когда суета отступает и человеку наконец открывается подлинная цена вещей.",
+        "Yozuvchi qarilikni so'nish sifatida emas, balki g'ala-g'ovur chekinib, insonga nihoyat narsalarning asl qadri ochiladigan alohida tiniqlik davri sifatida tasvirlaydi."
       ]
     },
     {
@@ -173,6 +301,22 @@
       "a2": [
         "Младенец проснулся, потому что на улице громко лаяла собака.",
         "Ko'chada it qattiq akillagani uchun chaqaloq uyg'onib ketdi."
+      ],
+      "b1": [
+        "В самолёте рядом со мной сидела женщина с младенцем, который всю дорогу спал.",
+        "Samolyotda yonimda go'dak bilan bir ayol o'tirgan edi, go'dak butun yo'l davomida uxladi."
+      ],
+      "b2": [
+        "Врачи советуют не давать младенцу сладкий чай, поскольку это может навредить его здоровью.",
+        "Shifokorlar go'dakka shirin choy bermaslikni maslahat berishadi, chunki bu uning sog'lig'iga zarar yetkazishi mumkin."
+      ],
+      "c1": [
+        "Младенец, оставленный у дверей больницы, вскоре обрёл приёмную семью благодаря стараниям социальных работников.",
+        "Kasalxona eshigi oldida qoldirilgan go'dak ijtimoiy xodimlarning sa'y-harakatlari tufayli tez orada asrab oluvchi oilaga ega bo'ldi."
+      ],
+      "c2": [
+        "Перед лицом новых технологий мы порой беспомощны, как младенцы, и вынуждены заново учиться тому, что ещё вчера казалось само собой разумеющимся.",
+        "Yangi texnologiyalar oldida biz ba'zan go'daklardek ojiz bo'lib qolamiz va kechagina o'z-o'zidan tushunarli tuyulgan narsalarni qaytadan o'rganishga majbur bo'lamiz."
       ]
     },
     {
@@ -190,6 +334,22 @@
       "a2": [
         "Врач сказал, что новорождённый здоров и скоро их выпишут.",
         "Shifokor yangi tug'ilgan chaqaloq sog'lom ekanini va ularni tez orada chiqarishlarini aytdi."
+      ],
+      "b1": [
+        "Медсестра объяснила, как правильно купать новорождённого, чтобы он не простудился.",
+        "Hamshira yangi tug'ilgan chaqaloqni shamollab qolmasligi uchun qanday to'g'ri cho'miltirishni tushuntirdi."
+      ],
+      "b2": [
+        "Взвесив новорождённого, акушерка улыбнулась и сообщила родителям, что всё в полном порядке.",
+        "Yangi tug'ilgan chaqaloqni tortib ko'rgach, doya jilmayib, ota-onaga hammasi joyida ekanini aytdi."
+      ],
+      "c1": [
+        "Новорождённые, появившиеся на свет раньше срока, нуждаются в особом уходе, который обеспечивается в специальных отделениях.",
+        "Muddatidan oldin dunyoga kelgan chaqaloqlar maxsus bo'limlarda ta'minlanadigan alohida parvarishga muhtoj bo'ladi."
+      ],
+      "c2": [
+        "Глядя на спящего новорождённого, молодой отец впервые ощутил ту тихую, почти пугающую ответственность, о которой прежде лишь читал в книгах.",
+        "Uxlayotgan chaqaloqqa qarab, yosh ota ilgari faqat kitoblarda o'qigan o'sha sokin, deyarli qo'rqituvchi mas'uliyatni ilk bor his qildi."
       ]
     },
     {
@@ -207,6 +367,22 @@
       "a2": [
         "Когда я был подростком, я мечтал стать футболистом.",
         "O'smir bo'lganimda futbolchi bo'lishni orzu qilardim."
+      ],
+      "b1": [
+        "Фаррух сказал, что подростки в его школе больше всего любят баскетбол.",
+        "Farrux uning maktabidagi o'smirlar basketbolni hammadan ko'proq yaxshi ko'rishini aytdi."
+      ],
+      "b2": [
+        "Подростки, проводящие много времени в социальных сетях, чаще жалуются на усталость и плохой сон.",
+        "Ijtimoiy tarmoqlarda ko'p vaqt o'tkazadigan o'smirlar charchoq va yomon uyqudan ko'proq shikoyat qiladi."
+      ],
+      "c1": [
+        "Психолог подчеркнул, что подросток, лишённый доверительного общения с родителями, нередко ищет поддержки у случайных знакомых.",
+        "Psixolog ota-onasi bilan ishonchli muloqotdan mahrum bo'lgan o'smir ko'pincha tasodifiy tanishlardan madad izlashini ta'kidladi."
+      ],
+      "c2": [
+        "Герой повести — угловатый, ранимый подросток, чьё отчаянное стремление казаться взрослым лишь подчёркивает, насколько он ещё ребёнок.",
+        "Qissa qahramoni — beso'naqay, ta'sirchan o'smir bo'lib, uning katta bo'lib ko'rinishga bo'lgan jon-jahdi qanchalik hali bola ekanini yanada bo'rttiradi."
       ]
     },
     {
@@ -224,6 +400,22 @@
       "a2": [
         "Вежливый юноша уступил место пожилой женщине в автобусе.",
         "Odobli yigit avtobusda keksa ayolga joy berdi."
+      ],
+      "b1": [
+        "Юноша, который помог мне найти дорогу, учится в медицинском институте.",
+        "Menga yo'l topishga yordam bergan yigit tibbiyot institutida o'qiydi."
+      ],
+      "b2": [
+        "Талантливый юноша из Ферганы, победив на конкурсе, получил стипендию для учёбы за границей.",
+        "Farg'onalik iqtidorli yigit tanlovda g'olib chiqib, chet elda o'qish uchun stipendiya oldi."
+      ],
+      "c1": [
+        "Скромный юноша, ещё недавно никому не известный, вскоре стал одним из самых востребованных архитекторов города.",
+        "Yaqindagina hech kimga noma'lum bo'lgan kamtar yigit tez orada shaharning eng talabgir me'morlaridan biriga aylandi."
+      ],
+      "c2": [
+        "Пылкий юноша, мечтающий изменить мир, — один из излюбленных образов русской литературы, неизменно вызывающий у читателя и сочувствие, и снисходительную улыбку.",
+        "Dunyoni o'zgartirishni orzu qiladigan qizg'in yigit — rus adabiyotining sevimli obrazlaridan biri bo'lib, o'quvchida doimo ham hamdardlik, ham kechirimli tabassum uyg'otadi."
       ]
     },
     {
@@ -243,6 +435,22 @@
       "a2": [
         "Старик, который живёт рядом, каждое утро гуляет в парке.",
         "Yonimizda yashaydigan chol har kuni ertalab bog'da sayr qiladi."
+      ],
+      "b1": [
+        "Старик рассказал нам, что раньше на месте этого парка был большой базар.",
+        "Chol bizga ilgari bu bog' o'rnida katta bozor bo'lganini aytib berdi."
+      ],
+      "b2": [
+        "Опираясь на палку, старик медленно поднялся на холм, чтобы посмотреть на закат.",
+        "Hassasiga tayanib, chol quyosh botishini tomosha qilish uchun sekin tepalikka ko'tarildi."
+      ],
+      "c1": [
+        "Мудрый старик, к которому жители махалли обращались за советом, славился умением примирять даже давних соперников.",
+        "Mahalla aholisi maslahat so'rab murojaat qiladigan dono chol hatto azaliy raqiblarni ham yarashtira olishi bilan mashhur edi."
+      ],
+      "c2": [
+        "В повести Хемингуэя упрямый старик, вступивший в поединок с огромной рыбой, становится символом человеческого достоинства, которое не сломить никаким поражением.",
+        "Xeminguey qissasida ulkan baliq bilan olishuvga kirgan qaysar chol hech qanday mag'lubiyat sindira olmaydigan inson qadr-qimmatining ramziga aylanadi."
       ]
     },
     {
@@ -260,6 +468,22 @@
       "a2": [
         "Мы помогли старушке донести тяжёлые сумки с базара.",
         "Biz kampirga bozordan og'ir sumkalarni olib borishga yordam berdik."
+      ],
+      "b1": [
+        "Каждое утро старушка из соседнего дома продаёт у метро зелень и лепёшки.",
+        "Har kuni ertalab qo'shni uydagi kampir metro yonida ko'kat va non sotadi."
+      ],
+      "b2": [
+        "Старушка, живущая одна, призналась, что больше всего ей не хватает простого человеческого общения.",
+        "Yolg'iz yashaydigan kampir unga eng ko'p oddiy insoniy muloqot yetishmasligini tan oldi."
+      ],
+      "c1": [
+        "Несмотря на преклонный возраст, бодрая старушка ежедневно проходила несколько километров, удивляя врачей своей выносливостью.",
+        "Yoshi ulug' bo'lishiga qaramay, tetik kampir har kuni bir necha kilometr yurib, shifokorlarni chidamliligi bilan hayratda qoldirardi."
+      ],
+      "c2": [
+        "Сгорбленная старушка в выцветшем платке, словно сошедшая со страниц старого романа, торговала яблоками у ворот базара, приветливо улыбаясь каждому прохожему.",
+        "Eski romanning sahifalaridan tushib kelgandek, rangi o'chgan ro'mol o'ragan bukchaygan kampir bozor darvozasi oldida olma sotib, har bir o'tkinchiga xushmuomala jilmayardi."
       ]
     },
     {
@@ -277,6 +501,22 @@
       "a2": [
         "Пенсионеры могут ездить в метро дешевле, чем студенты.",
         "Nafaqaxo'rlar metroda talabalarga qaraganda arzonroq yurishlari mumkin."
+      ],
+      "b1": [
+        "Наш сосед-пенсионер каждый вечер играет с друзьями в шахматы во дворе.",
+        "Nafaqaxo'r qo'shnimiz har kuni kechqurun hovlida do'stlari bilan shaxmat o'ynaydi."
+      ],
+      "b2": [
+        "Пенсионеры, освоившие смартфоны, теперь легко общаются с внуками, живущими в других городах.",
+        "Smartfonlarni o'zlashtirgan nafaqaxo'rlar endi boshqa shaharlarda yashaydigan nevaralari bilan oson muloqot qilishadi."
+      ],
+      "c1": [
+        "Для работающих пенсионеров была предусмотрена особая система льгот, вызвавшая, впрочем, неоднозначную реакцию экспертов.",
+        "Ishlayotgan nafaqaxo'rlar uchun alohida imtiyozlar tizimi nazarda tutilgan edi, biroq u ekspertlarning turlicha munosabatiga sabab bo'ldi."
+      ],
+      "c2": [
+        "Бывший инженер, а ныне неугомонный пенсионер, он превратил свой скромный огород в настоящую лабораторию, где годами выводил новые сорта томатов.",
+        "Sobiq muhandis, hozir esa tinib-tinchimas nafaqaxo'r bo'lgan u o'zining kamtarona tomorqasini haqiqiy laboratoriyaga aylantirib, yillar davomida pomidorning yangi navlarini yetishtirdi."
       ]
     },
     {
@@ -294,6 +534,22 @@
       "a2": [
         "Наша соседка-пенсионерка каждый день ходит в бассейн.",
         "Nafaqaxo'r qo'shnimiz har kuni basseynga boradi."
+      ],
+      "b1": [
+        "Одна пенсионерка из нашего дома бесплатно учит детей английскому языку.",
+        "Bizning uydagi bir nafaqaxo'r ayol bolalarga ingliz tilini bepul o'rgatadi."
+      ],
+      "b2": [
+        "Пенсионерка, освоившая компьютер в семьдесят лет, теперь ведёт популярный блог о кулинарии.",
+        "Yetmish yoshida kompyuterni o'zlashtirgan nafaqaxo'r ayol endi pazandachilik haqida mashhur blog yuritadi."
+      ],
+      "c1": [
+        "Активная пенсионерка, возглавившая совет махалли, добилась того, чтобы во дворе построили современную детскую площадку.",
+        "Mahalla kengashiga boshchilik qilgan faol nafaqaxo'r ayol hovlida zamonaviy bolalar maydonchasi qurilishiga erishdi."
+      ],
+      "c2": [
+        "Скромная пенсионерка, десятилетиями собиравшая старинные сюзане, неожиданно для всех передала свою бесценную коллекцию городскому музею.",
+        "O'n yillar davomida qadimiy so'zanalarni yig'gan kamtar nafaqaxo'r ayol hamma kutmaganda o'zining bebaho kolleksiyasini shahar muzeyiga topshirdi."
       ]
     },
     {
@@ -311,6 +567,22 @@
       "a2": [
         "В новом классе Алишер быстро нашёл друзей среди ровесников.",
         "Yangi sinfda Alisher tengdoshlari orasidan tezda do'st topdi."
+      ],
+      "b1": [
+        "Мой отец и его лучший друг — ровесники, они вместе учились в школе.",
+        "Otam va uning eng yaqin do'sti tengdosh, ular maktabda birga o'qishgan."
+      ],
+      "b2": [
+        "Учёный отметил, что его ровесники, выросшие без интернета, иначе воспринимают информацию.",
+        "Olim internetsiz o'sgan tengdoshlari ma'lumotni boshqacha qabul qilishini ta'kidladi."
+      ],
+      "c1": [
+        "В отличие от большинства своих ровесников, увлечённых компьютерными играми, Алишер с детства проявлял интерес к астрономии.",
+        "Kompyuter o'yinlariga berilgan tengdoshlarining ko'pchiligidan farqli o'laroq, Alisher bolalikdan astronomiyaga qiziqish bildirgan."
+      ],
+      "c2": [
+        "Этот древний мавзолей — ровесник великих империй Востока, и его стены хранят память о событиях, о которых умалчивают даже летописи.",
+        "Bu qadimiy maqbara Sharqning buyuk imperiyalari bilan tengdosh bo'lib, uning devorlari hatto solnomalar ham sukut saqlaydigan voqealar xotirasini asraydi."
       ]
     },
     {
@@ -328,6 +600,22 @@
       "a2": [
         "Нигора — моя ровесница, но она уже закончила университет.",
         "Nigora mening tengdoshim, lekin u allaqachon universitetni tugatgan."
+      ],
+      "b1": [
+        "Новая учительница оказалась моей ровесницей, поэтому мы быстро подружились.",
+        "Yangi o'qituvchi mening tengdoshim bo'lib chiqdi, shuning uchun biz tez do'stlashib ketdik."
+      ],
+      "b2": [
+        "Дилноза, будучи ровесницей своих студентов, тем не менее пользовалась у них большим уважением.",
+        "Dilnoza talabalari bilan tengdosh bo'lishiga qaramay, ular orasida katta hurmatga sazovor edi."
+      ],
+      "c1": [
+        "Бабушка с удовольствием переписывалась с ровесницей из Казани, с которой познакомилась в санатории полвека назад.",
+        "Buvim yarim asr oldin sanatoriyda tanishgan qozonlik tengdoshi bilan mamnuniyat bilan yozishib turardi."
+      ],
+      "c2": [
+        "Обе героини романа — ровесницы века, и их судьбы, переплетаясь с историей страны, складываются в своего рода хронику целой эпохи.",
+        "Romanning ikkala qahramoni ham asr bilan tengdosh bo'lib, ularning mamlakat tarixi bilan chambarchas bog'langan taqdirlari butun bir davrning o'ziga xos solnomasini tashkil etadi."
       ]
     },
     {
@@ -345,6 +633,22 @@
       "a2": [
         "Наше поколение выросло без смартфонов и интернета.",
         "Bizning avlodimiz smartfon va internetsiz ulg'aygan."
+      ],
+      "b1": [
+        "Этот рецепт плова передаётся в нашей семье из поколения в поколение.",
+        "Bu palov retsepti oilamizda avloddan avlodga o'tib keladi."
+      ],
+      "b2": [
+        "Новое поколение телефонов, по словам производителей, будет работать без подзарядки два дня.",
+        "Ishlab chiqaruvchilarning so'zlariga ko'ra, telefonlarning yangi avlodi ikki kun quvvatlantirmasdan ishlaydi."
+      ],
+      "c1": [
+        "Конфликт поколений, неизбежный в любом обществе, особенно обостряется в периоды стремительных социальных перемен.",
+        "Har qanday jamiyatda muqarrar bo'lgan avlodlar ziddiyati ayniqsa tez ijtimoiy o'zgarishlar davrida keskinlashadi."
+      ],
+      "c2": [
+        "Каждое поколение, словно эстафету, принимает от предыдущего не только накопленные знания, но и груз нерешённых вопросов, которые предстоит осмыслить заново.",
+        "Har bir avlod oldingisidan, xuddi estafeta kabi, nafaqat to'plangan bilimlarni, balki qaytadan anglab yetilishi lozim bo'lgan hal qilinmagan savollar yukini ham qabul qilib oladi."
       ]
     },
     {
@@ -362,6 +666,22 @@
       "a2": [
         "Летом молодёжь собирается в парке, чтобы играть в футбол.",
         "Yozda yoshlar futbol o'ynash uchun bog'da yig'ilishadi."
+      ],
+      "b1": [
+        "Если молодёжь будет больше читать, она станет лучше понимать мир.",
+        "Agar yoshlar ko'proq kitob o'qisa, dunyoni yaxshiroq tushunadigan bo'ladi."
+      ],
+      "b2": [
+        "Современная молодёжь, выросшая в цифровую эпоху, легко осваивает новые профессии.",
+        "Raqamli davrda ulg'aygan zamonaviy yoshlar yangi kasblarni oson egallaydi."
+      ],
+      "c1": [
+        "Программа, нацеленная на поддержку сельской молодёжи, позволила сотням выпускников открыть собственное дело.",
+        "Qishloq yoshlarini qo'llab-quvvatlashga qaratilgan dastur yuzlab bitiruvchilarga o'z ishini ochish imkonini berdi."
+      ],
+      "c2": [
+        "Принято сетовать, что молодёжь нынче не та, однако подобные жалобы, судя по древним текстам, звучали ещё задолго до нашей эры.",
+        "Hozirgi yoshlar avvalgidek emas, deb nolish odat tusiga kirgan, biroq qadimiy matnlarga qaraganda, bunday shikoyatlar eramizdan ancha oldin ham yangragan."
       ]
     },
     {
@@ -379,6 +699,22 @@
       "a2": [
         "Журналисты приехали в кишлак, чтобы поговорить с долгожителем.",
         "Jurnalistlar uzoq umr ko'rgan odam bilan suhbatlashish uchun qishloqqa kelishdi."
+      ],
+      "b1": [
+        "В нашей махалле живёт долгожитель, которому скоро исполнится сто лет.",
+        "Mahallamizda yaqinda yuz yoshga to'ladigan uzoq umr ko'rgan odam yashaydi."
+      ],
+      "b2": [
+        "Учёные, изучающие долгожителей, заметили, что почти все они ведут активный образ жизни.",
+        "Uzoq umr ko'rganlarni o'rganayotgan olimlar ularning deyarli barchasi faol turmush tarzini olib borishini payqashdi."
+      ],
+      "c1": [
+        "Горные районы, славящиеся своими долгожителями, давно привлекают внимание исследователей, изучающих влияние климата на здоровье.",
+        "Uzoq umr ko'radigan odamlari bilan mashhur tog'li hududlar iqlimning sog'liqqa ta'sirini o'rganayotgan tadqiqotchilar e'tiborini azaldan tortib keladi."
+      ],
+      "c2": [
+        "Этот платан — настоящий долгожитель среди деревьев: он пережил не одну эпоху, а в его тени, по преданию, отдыхали караваны Великого шёлкового пути.",
+        "Bu chinor daraxtlar orasida haqiqiy uzoq umr ko'rgan bo'lib, u bir necha davrni boshidan kechirgan, rivoyatlarga ko'ra, uning soyasida Buyuk ipak yo'li karvonlari dam olgan."
       ]
     },
     {
@@ -398,6 +734,22 @@
       "a2": [
         "Потомки этого мастера до сих пор делают керамику в Риштане.",
         "Bu ustaning avlodlari hozirgacha Rishtonda kulolchilik qilishadi."
+      ],
+      "b1": [
+        "Учитель истории сказал, что наши потомки будут изучать нашу эпоху по фотографиям.",
+        "Tarix o'qituvchisi avlodlarimiz bizning davrimizni suratlar orqali o'rganishini aytdi."
+      ],
+      "b2": [
+        "Если бы мы не берегли природу, потомкам досталась бы совсем другая планета.",
+        "Agar biz tabiatni asramaganimizda, avlodlarimizga butunlay boshqa sayyora meros bo'lib qolardi."
+      ],
+      "c1": [
+        "Потомки знаменитого купца, разъехавшиеся по разным странам, впервые собрались вместе на родине своего предка.",
+        "Turli mamlakatlarga tarqalib ketgan mashhur savdogarning avlodlari ilk bor ajdodlarining vatanida bir joyga to'planishdi."
+      ],
+      "c2": [
+        "Памятники, воздвигнутые зодчими прошлого, — это не просто камень, а послание потомкам, которое каждое поколение прочитывает по-своему.",
+        "O'tmish me'morlari barpo etgan obidalar shunchaki tosh emas, balki har bir avlod o'zicha o'qiydigan avlodlarga yo'llangan maktubdir."
       ]
     },
     {
@@ -415,6 +767,22 @@
       "a2": [
         "На юбилей прабабушки приехала её маленькая правнучка из Москвы.",
         "Katta buvining yubileyiga Moskvadan uning kichkina chevarasi keldi."
+      ],
+      "b1": [
+        "Прадедушка научил свою правнучку играть в нарды, и теперь она часто выигрывает.",
+        "Katta bobo chevarasiga nard o'ynashni o'rgatdi, endi esa u tez-tez yutadi."
+      ],
+      "b2": [
+        "Правнучка знаменитого художника, унаследовав его талант, тоже посвятила себя живописи.",
+        "Mashhur rassomning chevarasi uning iste'dodini meros qilib olib, o'zini ham rassomlikka bag'ishladi."
+      ],
+      "c1": [
+        "Обнаружив на чердаке письма прадеда, правнучка решила опубликовать их, сопроводив подробными комментариями.",
+        "Chordoqdan katta bobosining xatlarini topib olgan chevara ularni batafsil izohlar bilan nashr etishga qaror qildi."
+      ],
+      "c2": [
+        "Именно правнучке поэта, бережно хранившей семейный архив, исследователи обязаны тем, что ранние стихи мастера не канули в Лету.",
+        "Ustozning ilk she'rlari unutilib ketmagani uchun tadqiqotchilar aynan oilaviy arxivni avaylab saqlagan shoirning chevarasidan minnatdor."
       ]
     },
     {
@@ -432,6 +800,22 @@
       "a2": [
         "Во время беременности сестра много гуляла и правильно питалась.",
         "Homiladorlik paytida opam ko'p sayr qildi va to'g'ri ovqatlandi."
+      ],
+      "b1": [
+        "Врач сказал Нигоре, что во время беременности ей нельзя поднимать тяжёлое.",
+        "Shifokor Nigoraga homiladorlik paytida og'ir narsa ko'tarish mumkin emasligini aytdi."
+      ],
+      "b2": [
+        "Узнав о беременности, сотрудница сообщила начальнику, что планирует уйти в декретный отпуск.",
+        "Homiladorligini bilgach, xodima boshlig'iga dekret ta'tiliga chiqishni rejalashtirayotganini ma'lum qildi."
+      ],
+      "c1": [
+        "Благодаря современному наблюдению за беременностью многие осложнения удаётся выявить и предотвратить на ранних сроках.",
+        "Homiladorlikni zamonaviy kuzatish tufayli ko'plab asoratlarni erta muddatlarda aniqlash va oldini olish mumkin bo'lmoqda."
+      ],
+      "c2": [
+        "Беременность, которую героиня скрывала от родных, становится в романе тем узлом, вокруг которого затягиваются все семейные противоречия.",
+        "Qahramon ayol yaqinlaridan yashirgan homiladorlik romanda barcha oilaviy ziddiyatlar atrofida tugunlanadigan o'sha markaziy nuqtaga aylanadi."
       ]
     },
     {
@@ -449,6 +833,22 @@
       "a2": [
         "После родов мама и ребёнок провели в больнице три дня.",
         "Tug'ruqdan keyin ona va bola kasalxonada uch kun bo'lishdi."
+      ],
+      "b1": [
+        "Муж очень волновался и всю ночь ждал новостей, пока шли роды.",
+        "Tug'ruq davom etayotganda eri juda hayajonlandi va tun bo'yi xabar kutdi."
+      ],
+      "b2": [
+        "Роды прошли раньше срока, однако благодаря опытным врачам ребёнок родился здоровым.",
+        "Tug'ruq muddatidan oldin bo'ldi, biroq tajribali shifokorlar tufayli bola sog'lom tug'ildi."
+      ],
+      "c1": [
+        "Принявшая за свою карьеру тысячи родов акушерка сохраняла спокойствие даже в самых непредсказуемых ситуациях.",
+        "Faoliyati davomida minglab tug'ruqlarni qabul qilgan doya hatto eng kutilmagan vaziyatlarda ham xotirjamlikni saqlardi."
+      ],
+      "c2": [
+        "Создание этого романа автор сравнивал с тяжёлыми родами: книга мучительно рождалась несколько лет, но зато, по его признанию, вышла живой.",
+        "Muallif bu romanni yaratishni og'ir tug'ruqqa qiyoslagan: kitob bir necha yil azob bilan dunyoga kelgan, lekin uning e'tirofiga ko'ra, jonli chiqqan."
       ]
     },
     {
@@ -466,6 +866,22 @@
       "a2": [
         "Папа приехал в роддом с цветами, чтобы забрать маму и сына.",
         "Dadam onam va o'g'lini olib ketish uchun tug'ruqxonaga gul bilan keldi."
+      ],
+      "b1": [
+        "Новый роддом, который открыли в нашем районе, очень светлый и современный.",
+        "Tumanimizda ochilgan yangi tug'ruqxona juda yorug' va zamonaviy."
+      ],
+      "b2": [
+        "Выписавшись из роддома, молодая мама сразу поехала к родителям в Самарканд.",
+        "Tug'ruqxonadan chiqqach, yosh ona darhol Samarqanddagi ota-onasinikiga yo'l oldi."
+      ],
+      "c1": [
+        "Реконструкция районного роддома, проведённая на средства спонсоров, позволила значительно улучшить условия для рожениц.",
+        "Homiylar mablag'i hisobiga o'tkazilgan tuman tug'ruqxonasini rekonstruksiya qilish tug'ayotgan ayollar uchun sharoitlarni ancha yaxshilash imkonini berdi."
+      ],
+      "c2": [
+        "Под окнами роддома, по давней традиции, толпились взволнованные родственники с цветами и воздушными шарами, наперебой выкрикивая поздравления счастливой матери.",
+        "Azaliy an'anaga ko'ra, tug'ruqxona derazalari ostida gul va havo sharlarini ko'targan hayajonli qarindoshlar to'planib, baxtli onaga bir-biridan o'zib tabriklar aytishardi."
       ]
     },
     {
@@ -483,6 +899,22 @@
       "a2": [
         "Когда у них родилась двойня, вся родня приехала поздравить.",
         "Ularning egizaklari tug'ilganda, butun qarindoshlar tabriklagani kelishdi."
+      ],
+      "b1": [
+        "Когда врач сказал, что у них будет двойня, Фаррух сначала не поверил.",
+        "Shifokor ularda egizak bo'lishini aytganda, Farrux avvaliga ishonmadi."
+      ],
+      "b2": [
+        "Двойня, родившаяся в нашей махалле, стала настоящим событием для всех соседей.",
+        "Mahallamizda tug'ilgan egizaklar barcha qo'shnilar uchun haqiqiy voqeaga aylandi."
+      ],
+      "c1": [
+        "Воспитывая двойню, родители столкнулись с необходимостью тщательно планировать каждый день, вплоть до минут.",
+        "Egizaklarni tarbiyalar ekan, ota-ona har bir kunni daqiqalargacha puxta rejalashtirish zaruratiga duch kelishdi."
+      ],
+      "c2": [
+        "Появление на свет двойни, долгожданной после многих лет надежд и разочарований, превратило тихий дом в шумное, но безмерно счастливое гнездо.",
+        "Ko'p yillik umid va hafsalasizliklardan so'ng uzoq kutilgan egizaklarning dunyoga kelishi sokin uyni shovqinli, ammo cheksiz baxtli inga aylantirdi."
       ]
     },
     {
@@ -500,6 +932,22 @@
       "a2": [
         "На совершеннолетие родители подарили сыну новые часы.",
         "Voyaga yetgan kunida ota-onasi o'g'liga yangi soat sovg'a qilishdi."
+      ],
+      "b1": [
+        "До совершеннолетия Алишеру осталось три месяца, и он уже мечтает о машине.",
+        "Alisherning voyaga yetishiga uch oy qoldi, u allaqachon mashina orzu qilyapti."
+      ],
+      "b2": [
+        "Достигнув совершеннолетия, молодой человек получает право самостоятельно подписывать договоры.",
+        "Voyaga yetgach, yigit shartnomalarni mustaqil imzolash huquqiga ega bo'ladi."
+      ],
+      "c1": [
+        "Возраст совершеннолетия, установленный законом, в разных странах неодинаков, что порой порождает юридические коллизии.",
+        "Qonun bilan belgilangan voyaga yetish yoshi turli mamlakatlarda bir xil emas, bu esa ba'zan huquqiy ziddiyatlarni keltirib chiqaradi."
+      ],
+      "c2": [
+        "В старинных семьях совершеннолетие наследника отмечали с размахом, ведь с этого дня юноша формально становился полноправным хозяином отцовского имения.",
+        "Qadimiy oilalarda merosxo'rning voyaga yetishi keng nishonlanardi, chunki shu kundan boshlab yigit rasman otasining mulkiga to'laqonli xo'jayin bo'lardi."
       ]
     },
     {
@@ -517,6 +965,22 @@
       "a2": [
         "На похороны учителя пришли сотни его бывших учеников.",
         "O'qituvchining dafn marosimiga uning yuzlab sobiq o'quvchilari kelishdi."
+      ],
+      "b1": [
+        "Брат не смог прийти на похороны, потому что был в командировке в Москве.",
+        "Akam Moskvada xizmat safarida bo'lgani uchun dafn marosimiga kela olmadi."
+      ],
+      "b2": [
+        "Похороны известного писателя, на которые собрались тысячи читателей, показали, как его любили.",
+        "Minglab o'quvchilar to'plangan mashhur yozuvchining dafn marosimi uni qanchalik sevishganini ko'rsatdi."
+      ],
+      "c1": [
+        "Расходы на похороны, по традиции, взяла на себя махалля, избавив скорбящую семью от лишних забот.",
+        "An'anaga ko'ra, dafn marosimi xarajatlarini mahalla o'z zimmasiga olib, qayg'udagi oilani ortiqcha tashvishlardan xalos qildi."
+      ],
+      "c2": [
+        "Слухи о похоронах этого жанра, по меньшей мере, преждевременны: молодые авторы вдохнули в него новую жизнь, и читатели вновь выстраиваются в очереди за книгами.",
+        "Bu janrning dafn etilgani haqidagi mish-mishlar, hech bo'lmaganda, barvaqt: yosh mualliflar unga yangi hayot baxsh etdi, o'quvchilar esa yana kitob uchun navbatga turishmoqda."
       ]
     },
     {
@@ -534,6 +998,22 @@
       "a2": [
         "Каждую весну мы ездим на могилу дедушки и сажаем там цветы.",
         "Har bahor biz bobomning qabriga boramiz va u yerga gul ekamiz."
+      ],
+      "b1": [
+        "Перед праздником мы всегда навещаем могилы наших родственников.",
+        "Bayram oldidan biz har doim qarindoshlarimizning qabrlarini ziyorat qilamiz."
+      ],
+      "b2": [
+        "Могилу великого поэта, расположенную на старом кладбище, ежегодно посещают тысячи людей.",
+        "Eski qabristonda joylashgan buyuk shoirning qabrini har yili minglab odamlar ziyorat qiladi."
+      ],
+      "c1": [
+        "Археологи, обнаружившие древнюю могилу у подножия холма, предположили, что в ней похоронен знатный воин.",
+        "Tepalik etagida qadimiy qabrni topgan arxeologlar unda zodagon jangchi dafn etilgan, deb taxmin qilishdi."
+      ],
+      "c2": [
+        "Старик любил повторять, что унесёт эту тайну с собой в могилу, и, похоже, сдержал слово: никто так и не узнал, откуда взялось его богатство.",
+        "Chol bu sirni o'zi bilan go'rga olib ketishini takrorlashni yaxshi ko'rardi va, aftidan, so'zida turdi: uning boyligi qayerdan kelgani hech kimga ma'lum bo'lmadi."
       ]
     },
     {
@@ -551,6 +1031,22 @@
       "a2": [
         "На поминки соседи принесли хлеб и помогли приготовить плов.",
         "Ehsonga qo'shnilar non olib kelishdi va palov tayyorlashga yordam berishdi."
+      ],
+      "b1": [
+        "Мама попросила меня помочь соседям приготовить еду на поминки.",
+        "Onam mendan qo'shnilarga ehson uchun ovqat tayyorlashda yordam berishimni so'radi."
+      ],
+      "b2": [
+        "На поминках родственники вспоминали, каким добрым и щедрым человеком был покойный дедушка.",
+        "Ehsonda qarindoshlar marhum bobo qanchalik mehribon va saxiy inson bo'lganini eslashdi."
+      ],
+      "c1": [
+        "Поминки, устроенные по всем обычаям, собрали не только родных, но и бывших коллег покойного, приехавших издалека.",
+        "Barcha urf-odatlarga ko'ra o'tkazilgan ehsonga nafaqat qarindoshlar, balki uzoqdan kelgan marhumning sobiq hamkasblari ham to'plandi."
+      ],
+      "c2": [
+        "В рассказе поминки, начавшиеся со скорбного молчания, постепенно превращаются в вечер тёплых воспоминаний, где сквозь слёзы всё чаще пробивается смех.",
+        "Hikoyada mahzun sukut bilan boshlangan ehson asta-sekin iliq xotiralar kechasiga aylanadi, unda ko'z yoshlari orasidan tobora tez-tez kulgi yorib chiqadi."
       ]
     },
     {
@@ -568,6 +1064,22 @@
       "a2": [
         "Первая работа стала важным шагом в его взрослении.",
         "Birinchi ish uning ulg'ayishida muhim qadam bo'ldi."
+      ],
+      "b1": [
+        "Этот фильм рассказывает о взрослении мальчика, который вырос в маленьком городе.",
+        "Bu film kichik shaharda ulg'aygan bolaning voyaga yetishi haqida hikoya qiladi."
+      ],
+      "b2": [
+        "Психологи считают, что раннее взросление, вызванное семейными трудностями, может лишить ребёнка детства.",
+        "Psixologlar oilaviy qiyinchiliklar sabab bo'lgan erta ulg'ayish bolani bolalikdan mahrum qilishi mumkin, deb hisoblashadi."
+      ],
+      "c1": [
+        "Роман взросления, ставший популярным жанром в девятнадцатом веке, прослеживает путь героя от наивности к пониманию себя и мира.",
+        "XIX asrda mashhur janrga aylangan ulg'ayish romani qahramonning soddalikdan o'zini va dunyoni anglashgacha bo'lgan yo'lini kuzatadi."
+      ],
+      "c2": [
+        "Взросление, по мысли автора, измеряется не прожитыми годами, а тем мгновением, когда человек впервые берёт на себя ответственность за чужую судьбу.",
+        "Muallif fikricha, ulg'ayish yashalgan yillar bilan emas, balki inson ilk bor birovning taqdiri uchun mas'uliyatni o'z zimmasiga olgan o'sha lahza bilan o'lchanadi."
       ]
     },
     {
@@ -585,6 +1097,22 @@
       "a2": [
         "Старый мастер долго искал наследника, которому можно передать дело.",
         "Keksa usta ishini topshirish mumkin bo'lgan vorisni uzoq izladi."
+      ],
+      "b1": [
+        "Бизнесмен сказал, что его наследником станет младший сын, который изучает экономику.",
+        "Tadbirkor uning merosxo'ri iqtisodni o'rganayotgan kenja o'g'li bo'lishini aytdi."
+      ],
+      "b2": [
+        "Не оставив завещания, старик поставил своих наследников в сложное положение.",
+        "Vasiyatnoma qoldirmay, chol merosxo'rlarini qiyin ahvolga solib qo'ydi."
+      ],
+      "c1": [
+        "Законные наследники, оспорившие завещание в суде, в итоге добились пересмотра раздела имущества.",
+        "Vasiyatnomani sudda e'tiroz qilgan qonuniy merosxo'rlar oxir-oqibat mulk taqsimotini qayta ko'rib chiqishga erishdilar."
+      ],
+      "c2": [
+        "Молодые ремесленники Риштана считают себя наследниками многовековой традиции, однако не боятся смело экспериментировать с формой и цветом.",
+        "Rishtonning yosh hunarmandlari o'zlarini ko'p asrlik an'ananing vorislari deb hisoblashadi, biroq shakl va rang bilan dadil tajriba qilishdan qo'rqishmaydi."
       ]
     },
     {
@@ -602,6 +1130,22 @@
       "a2": [
         "Врачи говорят, что спорт может замедлить старение.",
         "Shifokorlarning aytishicha, sport qarishni sekinlashtirishi mumkin."
+      ],
+      "b1": [
+        "Мама говорит, что солнце вызывает раннее старение кожи, поэтому пользуется кремом.",
+        "Onamning aytishicha, quyosh terining erta qarishiga sabab bo'ladi, shuning uchun u krem ishlatadi."
+      ],
+      "b2": [
+        "Старение населения, характерное для многих развитых стран, создаёт серьёзную нагрузку на систему здравоохранения.",
+        "Ko'plab rivojlangan mamlakatlarga xos bo'lgan aholining qarishi sog'liqni saqlash tizimiga jiddiy yuk tug'diradi."
+      ],
+      "c1": [
+        "Учёные, исследующие механизмы старения клеток, надеются со временем найти способы продлить активную жизнь человека.",
+        "Hujayralar qarishi mexanizmlarini o'rganayotgan olimlar vaqt o'tishi bilan insonning faol hayotini uzaytirish yo'llarini topishga umid qilishadi."
+      ],
+      "c2": [
+        "Старение, которое долгое время считалось неотвратимым и необратимым процессом, всё чаще рассматривается биологами как явление, поддающееся если не отмене, то хотя бы замедлению.",
+        "Uzoq vaqt muqarrar va qaytarib bo'lmaydigan jarayon deb hisoblangan qarish biologlar tomonidan tobora ko'proq, bekor qilinmasa-da, hech bo'lmaganda sekinlashtirish mumkin bo'lgan hodisa sifatida ko'rib chiqilmoqda."
       ]
     },
     {
@@ -619,6 +1163,22 @@
       "a2": [
         "Бабушка считает, что секрет её долголетия — это труд и зелёный чай.",
         "Buvimning fikricha, uning uzoq umr ko'rish siri — mehnat va ko'k choy."
+      ],
+      "b1": [
+        "Врач сказал, что для долголетия важно хорошо спать и меньше нервничать.",
+        "Shifokor uzoq umr uchun yaxshi uxlash va kamroq asabiylashish muhimligini aytdi."
+      ],
+      "b2": [
+        "Жители горных кишлаков, известные своим долголетием, едят много овощей и мало сахара.",
+        "Uzoq umr ko'rishi bilan mashhur tog' qishloqlari aholisi ko'p sabzavot va kam shakar iste'mol qiladi."
+      ],
+      "c1": [
+        "Секрет долголетия, по мнению исследователей, кроется не столько в генах, сколько в образе жизни и социальной активности.",
+        "Tadqiqotchilar fikricha, uzoq umrning siri genlarda emas, ko'proq turmush tarzi va ijtimoiy faollikda yashiringan."
+      ],
+      "c2": [
+        "Долголетие этого театра, пережившего войны и смены эпох, объясняется прежде всего тем, что каждое новое поколение артистов умело говорить со зрителем на его языке.",
+        "Urushlar va davrlar almashinuvini boshidan kechirgan bu teatrning uzoq umri, avvalo, har bir yangi aktyorlar avlodi tomoshabin bilan uning tilida gaplasha olgani bilan izohlanadi."
       ]
     },
     {
@@ -636,6 +1196,22 @@
       "a2": [
         "Окончание школы — важный этап, после которого начинается взрослая жизнь.",
         "Maktabni tugatish — undan keyin kattalar hayoti boshlanadigan muhim bosqich."
+      ],
+      "b1": [
+        "На первом этапе конкурса студенты должны написать короткое эссе о своём городе.",
+        "Tanlovning birinchi bosqichida talabalar o'z shahri haqida qisqa insho yozishlari kerak."
+      ],
+      "b2": [
+        "Строительство нового моста, разделённое на три этапа, завершится, если верить планам, через два года.",
+        "Uch bosqichga bo'lingan yangi ko'prik qurilishi, rejalarga ishonsak, ikki yildan keyin tugaydi."
+      ],
+      "c1": [
+        "Переход от детства к взрослой жизни принято рассматривать как ключевой этап, определяющий дальнейшее развитие личности.",
+        "Bolalikdan katta hayotga o'tish shaxsning keyingi rivojlanishini belgilaydigan asosiy bosqich sifatida ko'rib chiqiladi."
+      ],
+      "c2": [
+        "Каждый этап творческого пути художника — от ранних ученических пейзажей до поздних абстракций — словно запечатлевает очередной виток его напряжённого диалога с самим собой.",
+        "Rassom ijodiy yo'lining har bir bosqichi — ilk shogirdlik manzaralaridan to kechki abstraksiyalargacha — go'yo uning o'zi bilan olib borgan shiddatli muloqotining navbatdagi bosqichini muhrlaydi."
       ]
     },
     {
@@ -653,6 +1229,22 @@
       "a2": [
         "В этой старой сказке царь искал секрет бессмертия.",
         "Bu eski ertakda podshoh o'lmaslik sirini izlagan."
+      ],
+      "b1": [
+        "Мы смотрели фильм об учёном, который хотел найти лекарство для бессмертия.",
+        "Biz o'lmaslik uchun dori topmoqchi bo'lgan olim haqidagi filmni tomosha qildik."
+      ],
+      "b2": [
+        "Многие древние легенды рассказывают о героях, которые искали бессмертие, но так и не нашли его.",
+        "Ko'plab qadimiy afsonalar o'lmaslikni izlagan, ammo uni topa olmagan qahramonlar haqida hikoya qiladi."
+      ],
+      "c1": [
+        "Поэт верил, что подлинное бессмертие даруют человеку не богатство и власть, а созданные им произведения.",
+        "Shoir insonga haqiqiy boqiylikni boylik va hokimiyat emas, balki u yaratgan asarlar baxsh etishiga ishonardi."
+      ],
+      "c2": [
+        "Навои обрёл бессмертие не в мраморе и не в золоте, а в строках, которые и спустя столетия звучат так, будто написаны вчера.",
+        "Navoiy boqiylikni marmarda ham, oltinda ham emas, balki asrlar o'tib ham go'yo kecha yozilgandek yangraydigan satrlarda topdi."
       ]
     },
     {
@@ -670,6 +1262,22 @@
       "a2": [
         "Бабушка пела песню, а мама качала колыбель с малышом.",
         "Buvim qo'shiq aytardi, onam esa chaqaloq yotgan beshikni tebratardi."
+      ],
+      "b1": [
+        "Бабушка подарила нам деревянную колыбель, в которой когда-то спал мой отец.",
+        "Buvim bizga bir paytlar otam uxlagan yog'och beshikni sovg'a qildi."
+      ],
+      "b2": [
+        "Расписная колыбель, сделанная руками деда, хранится в нашей семье уже несколько десятилетий.",
+        "Bobomning qo'li bilan yasalgan naqshinkor beshik oilamizda bir necha o'n yillardan beri saqlanadi."
+      ],
+      "c1": [
+        "Долины великих рек по праву называют колыбелью цивилизации, поскольку именно там возникли первые города.",
+        "Buyuk daryolar vodiylarini haqli ravishda sivilizatsiya beshigi deb atashadi, chunki aynan o'sha yerda birinchi shaharlar paydo bo'lgan."
+      ],
+      "c2": [
+        "Не случайно говорят, что Мавераннахр стал колыбелью многих наук: здесь, на перекрёстке торговых путей, рождались идеи, обогатившие всю мировую культуру.",
+        "Movarounnahrni ko'plab fanlarning beshigi bo'lgan, deb bejiz aytishmaydi: bu yerda, savdo yo'llari chorrahasida butun jahon madaniyatini boyitgan g'oyalar tug'ilgan."
       ]
     },
     {
@@ -687,6 +1295,22 @@
       "a2": [
         "Мы купили новую коляску, потому что старая сломалась.",
         "Biz yangi aravacha sotib oldik, chunki eskisi buzilib qoldi."
+      ],
+      "b1": [
+        "В автобусе водитель помог молодой маме поднять коляску по ступенькам.",
+        "Avtobusda haydovchi yosh onaga aravachani zinapoyadan ko'tarishga yordam berdi."
+      ],
+      "b2": [
+        "Выбирая коляску, родители обратили внимание не только на цену, но и на удобство и вес.",
+        "Aravacha tanlar ekan, ota-ona nafaqat narxga, balki qulaylik va og'irlikka ham e'tibor berishdi."
+      ],
+      "c1": [
+        "Отсутствие пандусов во многих общественных зданиях превращает прогулку с детской коляской в настоящее испытание.",
+        "Ko'plab jamoat binolarida pandus yo'qligi bolalar aravachasi bilan sayr qilishni haqiqiy sinovga aylantiradi."
+      ],
+      "c2": [
+        "Знаменитая сцена с коляской, катящейся вниз по ступеням, стала одним из самых цитируемых эпизодов в истории кино, вдохновив не одно поколение режиссёров.",
+        "Zinapoyadan pastga dumalab ketayotgan aravacha tasvirlangan mashhur sahna kino tarixidagi eng ko'p iqtibos keltiriladigan epizodlardan biriga aylanib, bir necha avlod rejissyorlarini ilhomlantirgan."
       ]
     },
     {
@@ -704,6 +1328,22 @@
       "a2": [
         "Раньше пелёнки стирали руками, а сейчас есть подгузники.",
         "Ilgari yo'rgaklar qo'lda yuvilardi, hozir esa tagliklar bor."
+      ],
+      "b1": [
+        "Медсестра показала нам, как правильно заворачивать малыша в пелёнку.",
+        "Hamshira bizga chaqaloqni yo'rgakka qanday to'g'ri o'rashni ko'rsatdi."
+      ],
+      "b2": [
+        "Многие современные родители, отказавшись от тугого пеленания, используют мягкие пелёнки только для сна.",
+        "Ko'plab zamonaviy ota-onalar qattiq yo'rgaklashdan voz kechib, yumshoq yo'rgaklarni faqat uyqu uchun ishlatishadi."
+      ],
+      "c1": [
+        "Хлопковые пелёнки, сотканные местными мастерицами, ценились за мягкость и способность хорошо пропускать воздух.",
+        "Mahalliy chevar ayollar to'qigan paxta yo'rgaklar yumshoqligi va havoni yaxshi o'tkazishi bilan qadrlanardi."
+      ],
+      "c2": [
+        "Его страсть к музыке, как шутили родственники, проявилась ещё с пелёнок: стоило заиграть дутару, как плачущий малыш мгновенно затихал и прислушивался.",
+        "Qarindoshlari hazillashganidek, uning musiqaga ishtiyoqi yo'rgakdanoq namoyon bo'lgan: dutor chalina boshlashi bilan yig'layotgan chaqaloq darhol jim bo'lib, quloq solardi."
       ]
     },
     {
@@ -721,6 +1361,22 @@
       "a2": [
         "Малыш долго не мог уснуть, пока ему не дали соску.",
         "Chaqaloqqa so'rg'ich berishmaguncha u uzoq uxlay olmadi."
+      ],
+      "b1": [
+        "Если малыш плачет ночью, мама даёт ему соску, и он быстро засыпает.",
+        "Agar chaqaloq kechasi yig'lasa, onasi unga so'rg'ich beradi va u tez uxlab qoladi."
+      ],
+      "b2": [
+        "Стоматологи предупреждают, что если ребёнок слишком долго сосёт соску, у него может испортиться прикус.",
+        "Stomatologlar ogohlantirishicha, agar bola so'rg'ichni juda uzoq so'rsa, uning tishlam holati buzilishi mumkin."
+      ],
+      "c1": [
+        "Отучить трёхлетнего сына от соски оказалось куда сложнее, чем предполагали молодые родители, начитавшиеся советов в интернете.",
+        "Uch yoshli o'g'ilni so'rg'ichdan ajratish internetdagi maslahatlarni ko'p o'qigan yosh ota-ona kutganidan ancha qiyin bo'lib chiqdi."
+      ],
+      "c2": [
+        "Резиновая соска, ставшая привычным атрибутом младенчества лишь в прошлом столетии, вызывала поначалу горячие споры среди врачей, опасавшихся её вреда для здоровья.",
+        "Faqat o'tgan asrda go'daklikning odatiy belgisiga aylangan rezina so'rg'ich dastlab uning sog'liqqa zararidan xavotirlangan shifokorlar o'rtasida qizg'in bahslarga sabab bo'lgan."
       ]
     },
     {
@@ -738,6 +1394,22 @@
       "a2": [
         "Перед сном папа подогрел молоко и налил его в бутылочку.",
         "Uxlashdan oldin dadam sutni isitib, shishachaga quydi."
+      ],
+      "b1": [
+        "Перед прогулкой мама всегда кладёт в сумку бутылочку с водой для малыша.",
+        "Sayrdan oldin onam har doim sumkasiga chaqaloq uchun suvli shishacha soladi."
+      ],
+      "b2": [
+        "Врачи советуют тщательно мыть и кипятить детские бутылочки, чтобы избежать инфекций.",
+        "Shifokorlar infeksiyalardan saqlanish uchun bolalar shishachalarini puxta yuvib, qaynatishni maslahat berishadi."
+      ],
+      "c1": [
+        "Перейдя на кормление из бутылочки, малыш поначалу капризничал, однако вскоре привык к новому режиму.",
+        "Shishachadan ovqatlanishga o'tgach, chaqaloq avvaliga injiqlik qildi, biroq tez orada yangi tartibga ko'nikdi."
+      ],
+      "c2": [
+        "Пластиковые бутылочки, некогда считавшиеся безупречно безопасными, оказались в центре научной дискуссии, вынудившей производителей пересмотреть состав материалов.",
+        "Bir vaqtlar mutlaqo xavfsiz deb hisoblangan plastik shishachalar ilmiy munozaraning markazida qolib, ishlab chiqaruvchilarni materiallar tarkibini qayta ko'rib chiqishga majbur qildi."
       ]
     },
     {
@@ -775,6 +1447,22 @@
       "a2": [
         "В нашем роддоме каждый день рождаются десятки детей.",
         "Bizning tug'ruqxonada har kuni o'nlab bolalar tug'iladi."
+      ],
+      "b1": [
+        "Мой друг говорит, что лучшие идеи рождаются у него во время прогулки.",
+        "Do'stimning aytishicha, eng yaxshi g'oyalar unda sayr paytida tug'iladi."
+      ],
+      "b2": [
+        "Учёные выяснили, что в холодные годы в этом заповеднике рождается меньше детёнышей.",
+        "Olimlar sovuq yillarda bu qo'riqxonada kamroq bolalar tug'ilishini aniqlashdi."
+      ],
+      "c1": [
+        "Талантливыми не рождаются, утверждал педагог, а становятся благодаря упорному труду и правильной поддержке.",
+        "Pedagog iste'dodli bo'lib tug'ilmaydi, balki qat'iy mehnat va to'g'ri qo'llab-quvvatlash tufayli shunday bo'ladi, deb ta'kidlardi."
+      ],
+      "c2": [
+        "Истина, как известно, рождается в споре, однако лишь тогда, когда спорящие готовы слышать друг друга, а не просто отстаивать собственную правоту.",
+        "Ma'lumki, haqiqat bahsda tug'iladi, biroq faqat bahslashayotganlar shunchaki o'z haqligini himoya qilish emas, balki bir-birini eshitishga tayyor bo'lgandagina."
       ]
     },
     {
@@ -812,6 +1500,22 @@
       "a2": [
         "Если не поливать деревья летом, они начинают умирать.",
         "Yozda daraxtlarni sug'ormasang, ular nobud bo'la boshlaydi."
+      ],
+      "b1": [
+        "Учитель сказал, что если люди перестанут говорить на языке, он начнёт умирать.",
+        "O'qituvchi agar odamlar tilda gaplashishni to'xtatsa, u o'la boshlashini aytdi."
+      ],
+      "b2": [
+        "Старые ремёсла постепенно умирают, потому что молодёжь не хочет заниматься тяжёлым ручным трудом.",
+        "Eski hunarlar asta-sekin yo'qolib bormoqda, chunki yoshlar og'ir qo'l mehnati bilan shug'ullanishni xohlamaydi."
+      ],
+      "c1": [
+        "Коралловые рифы, умирающие вследствие повышения температуры океана, требуют срочных мер по защите.",
+        "Okean haroratining ko'tarilishi oqibatida nobud bo'layotgan marjon riflari zudlik bilan himoya choralarini talab qiladi."
+      ],
+      "c2": [
+        "Надежда, как гласит пословица, умирает последней, и герои романа цепляются за неё даже тогда, когда, казалось бы, всё уже потеряно.",
+        "Maqolda aytilganidek, umid eng oxirida o'ladi, va roman qahramonlari hammasi boy berilgandek tuyulganda ham unga yopishib olishadi."
       ]
     },
     {
@@ -849,6 +1553,22 @@
       "a2": [
         "Великий поэт умер молодым, но его стихи читают до сих пор.",
         "Buyuk shoir yosh vafot etgan, lekin uning she'rlarini hozirgacha o'qishadi."
+      ],
+      "b1": [
+        "Если ты не будешь поливать этот цветок, он скоро умрёт.",
+        "Agar bu gulni sug'ormasang, u tez orada nobud bo'ladi."
+      ],
+      "b2": [
+        "Знаменитый учёный умер, так и не узнав, что его открытие изменит медицину.",
+        "Mashhur olim kashfiyoti tibbiyotni o'zgartirishini bilmay turib vafot etdi."
+      ],
+      "c1": [
+        "Композитор, умерший в бедности и безвестности, лишь спустя десятилетия был признан одним из величайших мастеров своего времени.",
+        "Qashshoqlik va nomsizlikda vafot etgan bastakor faqat o'n yillar o'tib o'z davrining eng buyuk ustalaridan biri sifatida e'tirof etildi."
+      ],
+      "c2": [
+        "Она готова была умереть со стыда, когда поняла, что всё это время обращалась к почётному гостю как к простому официанту.",
+        "U butun vaqt davomida hurmatli mehmonga oddiy ofitsiantdek murojaat qilganini tushunganda, uyatdan o'lib qolishga tayyor edi."
       ]
     },
     {
@@ -884,6 +1604,22 @@
       "a2": [
         "Моя подруга будет рожать в новой клинике в Ташкенте.",
         "Dugonam Toshkentdagi yangi klinikada tug'adi."
+      ],
+      "b1": [
+        "Многие женщины сейчас предпочитают рожать в больницах, где есть современное оборудование.",
+        "Hozir ko'plab ayollar zamonaviy uskunalar mavjud bo'lgan kasalxonalarda tug'ishni afzal ko'rishadi."
+      ],
+      "b2": [
+        "Если бы она не поехала рожать в областной центр, роды могли бы закончиться плохо.",
+        "Agar u viloyat markaziga tug'ishga bormaganida, tug'ruq yomon tugashi mumkin edi."
+      ],
+      "c1": [
+        "В последние десятилетия женщины в городах всё чаще рожают первого ребёнка после тридцати, совмещая материнство с карьерой.",
+        "So'nggi o'n yilliklarda shaharlardagi ayollar birinchi farzandini tobora ko'proq o'ttiz yoshdan keyin tug'ib, onalikni martaba bilan uyg'unlashtirmoqda."
+      ],
+      "c2": [
+        "В старину женщины нередко рожали дома, полагаясь лишь на опыт повитухи, тогда как сегодня подобная практика воспринимается как неоправданный риск для матери и ребёнка.",
+        "Qadimda ayollar ko'pincha faqat doyaning tajribasiga tayanib uyda tug'ishardi, bugungi kunda esa bunday amaliyot ona va bola uchun asossiz xavf sifatida qabul qilinadi."
       ]
     },
     {
@@ -919,6 +1655,22 @@
       "a2": [
         "В прошлом месяце жена Алишера родила здорового сына.",
         "O'tgan oy Alisherning xotini sog'lom o'g'il tug'di."
+      ],
+      "b1": [
+        "Моя сестра сказала, что родит ребёнка в мае, и мы уже готовим подарки.",
+        "Opam bolani may oyida tug'ishini aytdi, biz esa allaqachon sovg'alar tayyorlayapmiz."
+      ],
+      "b2": [
+        "Родив третьего ребёнка, Дилноза решила на время оставить работу и заняться семьёй.",
+        "Uchinchi farzandini tug'gach, Dilnoza vaqtincha ishni tashlab, oilasi bilan shug'ullanishga qaror qildi."
+      ],
+      "c1": [
+        "Родив первенца в восемнадцать лет, героиня тем не менее сумела получить образование и сделать блестящую карьеру.",
+        "Qahramon ayol to'ng'ichini o'n sakkiz yoshida tug'ishiga qaramay, ta'lim olishga va porloq martaba qilishga muvaffaq bo'ldi."
+      ],
+      "c2": [
+        "Мучительные споры в редакции в конце концов родили смелую идею, которая на несколько лет вперёд определила облик журнала.",
+        "Tahririyatdagi azobli bahslar oxir-oqibat jurnalning qiyofasini bir necha yil oldinga belgilab bergan dadil g'oyani tug'dirdi."
       ]
     },
     {
@@ -954,6 +1706,22 @@
       "a2": [
         "Дети взрослеют так быстро, что родители не успевают заметить.",
         "Bolalar shunchalik tez ulg'ayadiki, ota-onalar sezmay qolishadi."
+      ],
+      "b1": [
+        "Когда дети начинают взрослеть, они хотят больше свободы от родителей.",
+        "Bolalar ulg'aya boshlaganda, ota-onadan ko'proq erkinlik istashadi."
+      ],
+      "b2": [
+        "Взрослея, мы постепенно понимаем, что родители часто были правы, хотя раньше с ними спорили.",
+        "Ulg'aygan sari, ilgari ular bilan bahslashgan bo'lsak-da, ota-onamiz ko'pincha haq bo'lganini asta-sekin tushunamiz."
+      ],
+      "c1": [
+        "Современные дети, по наблюдениям педагогов, взрослеют физически раньше, однако эмоционально нередко отстают от своих родителей в том же возрасте.",
+        "Pedagoglarning kuzatishlariga ko'ra, zamonaviy bolalar jismonan ertaroq ulg'ayadi, biroq hissiy jihatdan ko'pincha ota-onalarining xuddi shu yoshidan ortda qoladi."
+      ],
+      "c2": [
+        "Вместе со своими героями взрослеет и сам автор: от тома к тому его интонация становится всё более сдержанной, а юношеский максимализм уступает место мудрой иронии.",
+        "Qahramonlari bilan birga muallifning o'zi ham ulg'ayadi: jilddan jildga uning ohangi tobora vazminroq bo'lib, yoshlik maksimalizmi o'rnini donishmandona kinoya egallaydi."
       ]
     },
     {
@@ -989,6 +1757,22 @@
       "a2": [
         "За год в армии брат сильно повзрослел и стал серьёзнее.",
         "Armiyadagi bir yil davomida akam ancha ulg'aydi va jiddiyroq bo'ldi."
+      ],
+      "b1": [
+        "Нигора сказала, что после учёбы в Корее её дочь очень повзрослела.",
+        "Nigora Koreyada o'qishdan keyin qizi juda ulg'ayganini aytdi."
+      ],
+      "b2": [
+        "Повзрослев, он понял, почему отец так строго относился к его учёбе.",
+        "Ulg'aygach, u otasi nima uchun uning o'qishiga shunchalik qattiq munosabatda bo'lganini tushundi."
+      ],
+      "c1": [
+        "Пережив тяжёлую болезнь матери, юноша будто разом повзрослел и взял на себя заботу о младших братьях.",
+        "Onasining og'ir kasalligini boshidan kechirgan yigit go'yo birdaniga ulg'ayib, kichik ukalarining g'amxo'rligini o'z zimmasiga oldi."
+      ],
+      "c2": [
+        "Отечественный кинематограф, по словам критика, наконец повзрослел: он перестал заискивать перед зрителем и научился говорить с ним о сложном без упрощений.",
+        "Tanqidchining so'zlariga ko'ra, milliy kino nihoyat ulg'aydi: u tomoshabinga xushomad qilishni to'xtatib, u bilan murakkab narsalar haqida soddalashtirmasdan gaplashishni o'rgandi."
       ]
     },
     {
@@ -1024,6 +1808,22 @@
       "a2": [
         "Я не видел учителя десять лет, и он очень постарел.",
         "Men o'qituvchini o'n yil ko'rmagan edim va u juda qarib qolibdi."
+      ],
+      "b1": [
+        "Когда я увидел фото учителя, я понял, что он сильно постарел за эти годы.",
+        "O'qituvchining suratini ko'rganimda, u shu yillar ichida ancha qariganini tushundim."
+      ],
+      "b2": [
+        "Постарев, знаменитый певец не ушёл со сцены, а начал исполнять более спокойные песни.",
+        "Qarigach, mashhur xonanda sahnani tark etmadi, balki ancha osoyishta qo'shiqlar ijro eta boshladi."
+      ],
+      "c1": [
+        "Казалось, за несколько месяцев ожидания отец постарел на десять лет, хотя внешне старался сохранять бодрость.",
+        "Kutish bilan o'tgan bir necha oy ichida otam o'n yilga qarigandek tuyulardi, garchi tashqi tomondan tetiklikni saqlashga harakat qilsa ham."
+      ],
+      "c2": [
+        "Город словно постарел вместе со своими жителями: облупились фасады, затихли рынки, и лишь старые чинары упрямо зеленели каждую весну, напоминая о былом.",
+        "Shahar go'yo o'z aholisi bilan birga qarib qolgandek edi: binolarning old tomoni ko'chgan, bozorlar jimib qolgan, faqat qari chinorlar har bahor o'jarlik bilan yashillanib, o'tmishni eslatardi."
       ]
     },
     {
@@ -1059,6 +1859,22 @@
       "a2": [
         "Мои родители прожили вместе сорок лет и ни разу не поссорились.",
         "Ota-onam birga qirq yil umr ko'rishdi va bir marta ham urishishmadi."
+      ],
+      "b1": [
+        "Если бы у меня было много денег, я бы прожил год в путешествиях.",
+        "Agar pulim ko'p bo'lganida, bir yilni sayohatlarda o'tkazgan bo'lardim."
+      ],
+      "b2": [
+        "Прожив двадцать лет за границей, Фаррух вернулся в Ташкент и открыл небольшое кафе.",
+        "Chet elda yigirma yil yashagach, Farrux Toshkentga qaytib, kichik kafe ochdi."
+      ],
+      "c1": [
+        "Учёный, проживший долгую и плодотворную жизнь, оставил после себя десятки учеников, продолжающих его исследования.",
+        "Uzoq va samarali umr ko'rgan olim o'zidan keyin uning tadqiqotlarini davom ettirayotgan o'nlab shogirdlarni qoldirdi."
+      ],
+      "c2": [
+        "«Жизнь прожить — не поле перейти», — повторяла бабушка, когда внуки слишком легкомысленно рассуждали о будущем, не подозревая, сколько испытаний их ждёт.",
+        "«Umr ko'rish dalani kesib o'tish emas», — derdi buvim, nevaralar oldinda qancha sinovlar kutayotganini bilmay, kelajak haqida juda yengiltaklik bilan fikr yuritganlarida."
       ]
     },
     {
@@ -1094,6 +1910,22 @@
       "a2": [
         "Бабушка мечтает дожить до свадьбы своей внучки.",
         "Buvim nevarasining to'yigacha yashashni orzu qiladi."
+      ],
+      "b1": [
+        "Врачи надеются, что больной доживёт до весны и сможет увидеть сад в цветах.",
+        "Shifokorlar bemor bahorgacha yashab, gullagan bog'ni ko'ra olishiga umid qilishadi."
+      ],
+      "b2": [
+        "Дожив до девяноста лет, бабушка всё ещё сама печёт лепёшки в тандыре.",
+        "To'qson yoshga yetgan buvim hali ham tandirda o'zi non yopadi."
+      ],
+      "c1": [
+        "К сожалению, архитектор не дожил до завершения строительства, однако здание было возведено в точном соответствии с его замыслом.",
+        "Afsuski, me'mor qurilish tugashini ko'ra olmadi, biroq bino uning g'oyasiga to'liq muvofiq qad ko'tardi."
+      ],
+      "c2": [
+        "Дожили: теперь даже бабушки обсуждают искусственный интеллект за чаем, а внуки снисходительно объясняют им то, в чём сами разбираются едва ли лучше.",
+        "Mana, shu kunlarga ham yetdik: endi hatto buvilar ham choy ustida sun'iy intellektni muhokama qilishadi, nevaralar esa o'zlari ham yaxshi tushunmaydigan narsalarni ularga kamsitib tushuntirishadi."
       ]
     },
     {
@@ -1129,6 +1961,22 @@
       "a2": [
         "Когда мне исполнится восемнадцать, я получу водительские права.",
         "O'n sakkiz yoshga to'lganimda, haydovchilik guvohnomasini olaman."
+      ],
+      "b1": [
+        "Когда сыну исполнилось шесть лет, мы отдали его в музыкальную школу.",
+        "O'g'limiz olti yoshga to'lganda, uni musiqa maktabiga berdik."
+      ],
+      "b2": [
+        "В этом году нашему университету исполнится сто лет, поэтому готовится большой праздник.",
+        "Bu yil universitetimizga yuz yil to'ladi, shuning uchun katta bayram tayyorlanmoqda."
+      ],
+      "c1": [
+        "Едва ему исполнилось восемнадцать, юноша, вопреки уговорам родителей, отправился работать на стройку в другой город.",
+        "U o'n sakkiz yoshga to'lishi bilanoq, ota-onasining yalinishlariga qaramay, yigit boshqa shaharga qurilishda ishlash uchun jo'nadi."
+      ],
+      "c2": [
+        "Мечта, которую он вынашивал десятилетиями, исполнилась тогда, когда он уже перестал в неё верить, и, быть может, именно поэтому оказалась такой ошеломляющей.",
+        "U o'n yillar davomida ko'nglida olib yurgan orzusi unga ishonishni to'xtatgan paytda ushaldi va, ehtimol, aynan shuning uchun shunchalik hayratlanarli bo'lib chiqdi."
       ]
     },
     {
@@ -1164,6 +2012,22 @@
       "a2": [
         "По традиции мусульмане хоронят умерших в тот же день.",
         "An'anaga ko'ra, musulmonlar marhumlarni o'sha kuni dafn qilishadi."
+      ],
+      "b1": [
+        "В этой деревне хоронят людей на старом кладбище за рекой.",
+        "Bu qishloqda odamlarni daryo ortidagi eski qabristonga dafn etishadi."
+      ],
+      "b2": [
+        "Хороня своих воинов, древние племена клали в могилы оружие и украшения.",
+        "Qadimgi qabilalar o'z jangchilarini dafn etar ekan, qabrlarga qurol va bezaklar qo'yishardi."
+      ],
+      "c1": [
+        "Не стоит хоронить проект раньше времени, ведь первые неудачи, как правило, лишь указывают на ошибки, которые можно исправить.",
+        "Loyihani vaqtidan oldin ko'mib tashlamaslik kerak, chunki dastlabki muvaffaqiyatsizliklar, odatda, faqat tuzatish mumkin bo'lgan xatolarni ko'rsatadi."
+      ],
+      "c2": [
+        "Критики не раз хоронили бумажную книгу, предрекая ей скорую гибель, однако она упорно продолжает жить, находя всё новых преданных читателей.",
+        "Tanqidchilar qog'oz kitobni bir necha bor ko'mib, uning tez orada halok bo'lishini bashorat qilishgan, biroq u yangi-yangi sodiq o'quvchilar topib, qat'iyat bilan yashashda davom etmoqda."
       ]
     },
     {
@@ -1199,6 +2063,22 @@
       "a2": [
         "Героя похоронили в родном кишлаке рядом с его отцом.",
         "Qahramonni ona qishlog'ida otasining yoniga dafn qilishdi."
+      ],
+      "b1": [
+        "Поэта похоронили на родине, как он и просил в своём последнем письме.",
+        "Shoirni, u o'zining so'nggi maktubida so'raganidek, vatanida dafn etishdi."
+      ],
+      "b2": [
+        "Похоронив мужа, бабушка не захотела переезжать к детям и осталась жить в старом доме.",
+        "Erini dafn etgach, buvim bolalarinikiga ko'chib o'tishni xohlamay, eski uyda yashab qoldi."
+      ],
+      "c1": [
+        "Тяжёлая травма колена, полученная в финале, казалось, окончательно похоронила спортивную карьеру молодого борца.",
+        "Finalda olingan og'ir tizza jarohati yosh kurashchining sport martabasini butunlay ko'mib yuborgandek tuyuldi."
+      ],
+      "c2": [
+        "Он похоронил в себе давнюю мечту о сцене, однако спустя годы, услышав случайно знакомую мелодию, понял, что она никуда не исчезла.",
+        "U sahnaga bo'lgan eski orzusini ichiga ko'mib yuborgan edi, biroq yillar o'tib tasodifan tanish kuyni eshitgach, u hech qayoqqa yo'qolmaganini tushundi."
       ]
     },
     {
@@ -1234,6 +2114,22 @@
       "a2": [
         "Родители хотят воспитать детей честными и добрыми людьми.",
         "Ota-onalar bolalarini halol va mehribon insonlar qilib tarbiyalashni xohlashadi."
+      ],
+      "b1": [
+        "Учительница говорит, что хочет воспитать в детях любовь к чтению.",
+        "O'qituvchi bolalarda kitob o'qishga muhabbatni tarbiyalamoqchi ekanini aytadi."
+      ],
+      "b2": [
+        "Оставшись одна, мать сумела воспитать троих сыновей и дать им хорошее образование.",
+        "Yolg'iz qolgan ona uch o'g'lini tarbiyalab, ularga yaxshi ta'lim berishga muvaffaq bo'ldi."
+      ],
+      "c1": [
+        "Тренер, воспитавший не одного олимпийского чемпиона, считал, что дисциплина важнее природного таланта.",
+        "Bir nechta olimpiya chempionini tarbiyalagan murabbiy intizom tug'ma iste'doddan muhimroq, deb hisoblardi."
+      ],
+      "c2": [
+        "Воспитать в человеке подлинное уважение к чужому мнению, как показывает опыт, куда сложнее, чем привить ему знание правил хорошего тона.",
+        "Tajriba ko'rsatishicha, insonda boshqalarning fikriga chinakam hurmatni tarbiyalash unga odob qoidalarini o'rgatishdan ancha qiyin."
       ]
     },
     {
@@ -1250,6 +2146,22 @@
       "a2": [
         "Когда мама выйдет на пенсию, она будет больше времени проводить с внуками.",
         "Onam nafaqaga chiqqanida, nevaralari bilan ko'proq vaqt o'tkazadi."
+      ],
+      "b1": [
+        "Мой отец говорит, что, когда выйдет на пенсию, будет выращивать виноград.",
+        "Otamning aytishicha, nafaqaga chiqqach, uzum yetishtiradi."
+      ],
+      "b2": [
+        "Выйдя на пенсию, бывшая учительница начала давать бесплатные уроки детям из соседних домов.",
+        "Nafaqaga chiqqach, sobiq o'qituvchi qo'shni uylardagi bolalarga bepul dars bera boshladi."
+      ],
+      "c1": [
+        "Многие специалисты, вышедшие на пенсию, продолжают консультировать молодых коллег, передавая им бесценный практический опыт.",
+        "Nafaqaga chiqqan ko'plab mutaxassislar yosh hamkasblariga bebaho amaliy tajribasini o'rgatib, ularga maslahat berishda davom etishadi."
+      ],
+      "c2": [
+        "Выйти на пенсию для него означало не уйти на покой, а наконец заняться тем, на что за десятилетия напряжённой работы так и не хватило времени.",
+        "Uning uchun nafaqaga chiqish dam olishga ketishni emas, balki o'n yillar davom etgan qizg'in mehnat davomida vaqt yetmagan ishlar bilan nihoyat shug'ullanishni anglatardi."
       ]
     },
     {
@@ -1268,6 +2180,22 @@
       "a2": [
         "Юные спортсмены из Ташкента выиграли турнир в Бухаре.",
         "Toshkentlik yosh sportchilar Buxorodagi turnirda g'olib chiqishdi."
+      ],
+      "b1": [
+        "В нашем кружке занимаются юные художники, которые рисуют виды старого Самарканда.",
+        "To'garagimizda qadimiy Samarqand manzaralarini chizadigan yosh rassomlar shug'ullanadi."
+      ],
+      "b2": [
+        "Юные шахматисты, приехавшие из разных регионов, показали на турнире удивительно высокий уровень.",
+        "Turli hududlardan kelgan yosh shaxmatchilar turnirda hayratlanarli darajada yuqori mahorat ko'rsatishdi."
+      ],
+      "c1": [
+        "Несмотря на юный возраст, скрипачка уже выступала с ведущими оркестрами и получила признание строгих критиков.",
+        "Yoshi kichik bo'lishiga qaramay, skripkachi qiz allaqachon yetakchi orkestrlar bilan chiqish qilgan va qattiqqo'l tanqidchilarning e'tirofiga sazovor bo'lgan."
+      ],
+      "c2": [
+        "В юные годы мы склонны принимать горячность за силу убеждений, и лишь со временем понимаем, что подлинная твёрдость редко бывает громкой.",
+        "Yosh paytlarimizda qizg'inlikni e'tiqod kuchi deb o'ylashga moyil bo'lamiz va faqat vaqt o'tib, haqiqiy qat'iyat kamdan-kam hollarda baland ovozli bo'lishini tushunamiz."
       ]
     },
     {
@@ -1286,6 +2214,22 @@
       "a2": [
         "Мы долго искали котёнка и нашли его живым под машиной.",
         "Biz mushukchani uzoq qidirdik va uni mashina tagidan tirik topdik."
+      ],
+      "b1": [
+        "Дилноза любит слушать живую музыку, поэтому часто ходит на концерты.",
+        "Dilnoza jonli musiqa tinglashni yaxshi ko'radi, shuning uchun konsertlarga tez-tez boradi."
+      ],
+      "b2": [
+        "Спасатели, работавшие всю ночь, нашли под завалами двух живых людей.",
+        "Tun bo'yi ishlagan qutqaruvchilar vayronalar ostidan ikki nafar tirik odamni topishdi."
+      ],
+      "c1": [
+        "Обладая живым умом и редкой наблюдательностью, юный журналист быстро завоевал доверие читателей.",
+        "Ziyrak aql va kamyob kuzatuvchanlikka ega bo'lgan yosh jurnalist o'quvchilarning ishonchini tez qozondi."
+      ],
+      "c2": [
+        "Старинные махалли Бухары — это не музей под открытым небом, а живой организм, где древние традиции органично сосуществуют с ритмом современной жизни.",
+        "Buxoroning qadimiy mahallalari ochiq osmon ostidagi muzey emas, balki qadimiy an'analar zamonaviy hayot maromi bilan uyg'un yashaydigan tirik organizmdir."
       ]
     },
     {
@@ -1304,6 +2248,22 @@
       "a2": [
         "После сильного мороза в саду остались мёртвые деревья.",
         "Qattiq sovuqdan keyin bog'da qurib qolgan daraxtlar qoldi."
+      ],
+      "b1": [
+        "Учитель объяснил, что латынь называют мёртвым языком, потому что на нём больше не говорят.",
+        "O'qituvchi lotin tilini o'lik til deb atashlarini, chunki unda endi gaplashilmasligini tushuntirdi."
+      ],
+      "b2": [
+        "После аварии на заводе в реке нашли много мёртвой рыбы, и жители потребовали проверки.",
+        "Zavoddagi avariyadan keyin daryoda ko'plab o'lik baliqlar topildi va aholi tekshiruv o'tkazishni talab qildi."
+      ],
+      "c1": [
+        "Переговоры, зашедшие в тупик, стояли на мёртвой точке, пока посредники не предложили компромиссное решение.",
+        "Boshi berk ko'chaga kirib qolgan muzokaralar vositachilar murosali yechim taklif qilmagunlaricha bir joyda to'xtab qolgan edi."
+      ],
+      "c2": [
+        "Мёртвая тишина, воцарившаяся в зале после оглашения приговора, казалась тяжелее любых слов и надолго запомнилась всем присутствующим.",
+        "Hukm o'qilgandan keyin zalda hukm surgan o'lik sukunat har qanday so'zdan og'irroq tuyulib, barcha hozir bo'lganlarning yodida uzoq qoldi."
       ]
     },
     {
@@ -1320,6 +2280,22 @@
       "a2": [
         "Этот дом построил мой покойный дедушка своими руками.",
         "Bu uyni mening marhum bobom o'z qo'llari bilan qurgan."
+      ],
+      "b1": [
+        "Мама часто готовит плов по рецепту своей покойной матери.",
+        "Onam ko'pincha marhuma onasining retsepti bo'yicha palov pishiradi."
+      ],
+      "b2": [
+        "Библиотеку покойного профессора, по его завещанию, передали университету.",
+        "Marhum professorning kutubxonasi uning vasiyatiga ko'ra universitetga topshirildi."
+      ],
+      "c1": [
+        "Вдова покойного художника, бережно хранившая его наследие, организовала первую персональную выставку мужа.",
+        "Marhum rassomning merosini avaylab saqlagan bevasi erining birinchi shaxsiy ko'rgazmasini tashkil qildi."
+      ],
+      "c2": [
+        "Сын не раз признавался, что во всех трудных решениях невольно сверялся с покойным отцом, словно тот по-прежнему незримо стоял рядом.",
+        "O'g'il barcha qiyin qarorlarda beixtiyor marhum otasi bilan maslahatlashganini, go'yo u hamon ko'rinmas holda yonida turgandek bo'lganini bir necha bor tan olgan."
       ]
     },
     {
@@ -1336,6 +2312,22 @@
       "a2": [
         "Все люди смертны, поэтому нужно ценить каждый день.",
         "Barcha odamlar foniy, shuning uchun har bir kunni qadrlash kerak."
+      ],
+      "b1": [
+        "Бабушка всегда говорит, что все мы смертны, поэтому нужно прощать друг друга.",
+        "Buvim har doim hammamiz o'tkinchimiz, shuning uchun bir-birimizni kechirishimiz kerak, deydi."
+      ],
+      "b2": [
+        "В древних мифах боги часто влюблялись в простых смертных, что приводило к трагическим последствиям.",
+        "Qadimiy afsonalarda xudolar ko'pincha oddiy bandalarni sevib qolishardi, bu esa fojiali oqibatlarga olib kelardi."
+      ],
+      "c1": [
+        "Осознание того, что человек смертен, по мнению философа, придаёт особую ценность каждому прожитому дню.",
+        "Faylasuf fikricha, insonning foniy ekanini anglash har bir yashalgan kunga alohida qadr baxsh etadi."
+      ],
+      "c2": [
+        "Беда не в том, что человек смертен, а в том, что он, как заметил Булгаков, иногда внезапно смертен, и потому так легкомысленно строить планы на годы вперёд.",
+        "Bulgakov ta'kidlaganidek, muammo insonning o'tkinchi ekanida emas, balki ba'zan to'satdan o'tkinchi ekanida, shuning uchun yillar oldinga reja tuzish shunchalik yengiltaklikdir."
       ]
     },
     {
@@ -1352,6 +2344,22 @@
       "a2": [
         "Отец дал мне жизненный совет, который я помню до сих пор.",
         "Dadam menga hozirgacha eslab yuradigan hayotiy maslahat berdi."
+      ],
+      "b1": [
+        "Мой дедушка любит рассказывать жизненные истории, из которых всегда можно сделать вывод.",
+        "Bobom hayotiy voqealarni gapirib berishni yaxshi ko'radi, ulardan har doim xulosa chiqarish mumkin."
+      ],
+      "b2": [
+        "Чистая вода и воздух — жизненно важные ресурсы, поэтому их нужно беречь для будущих поколений.",
+        "Toza suv va havo hayotiy muhim resurslardir, shuning uchun ularni kelajak avlodlar uchun asrash kerak."
+      ],
+      "c1": [
+        "Обладая богатым жизненным опытом, судья умела разглядеть за сухими фактами дела подлинные человеческие мотивы.",
+        "Boy hayotiy tajribaga ega bo'lgan sudya ishning quruq faktlari ortida haqiqiy insoniy niyatlarni ko'ra bilardi."
+      ],
+      "c2": [
+        "Каждый, кто изучал биографии великих людей, знает, что жизненный путь редко бывает прямым: успехи чередуются с падениями, а случайности порой решают больше, чем расчёт.",
+        "Buyuk insonlarning tarjimai hollarini o'rgangan har bir kishi hayot yo'li kamdan-kam to'g'ri bo'lishini biladi: muvaffaqiyatlar yiqilishlar bilan almashinadi, tasodiflar esa ba'zan hisob-kitobdan ko'ra ko'proq narsani hal qiladi."
       ]
     },
     {
@@ -1368,6 +2376,22 @@
       "a2": [
         "В подростковом возрасте у многих детей бывают проблемы с родителями.",
         "O'smirlik yoshida ko'p bolalarning ota-onasi bilan muammolari bo'ladi."
+      ],
+      "b1": [
+        "В библиотеке открыли подростковый зал, где можно читать и играть в настольные игры.",
+        "Kutubxonada o'smirlar zali ochildi, u yerda kitob o'qish va stol o'yinlari o'ynash mumkin."
+      ],
+      "b2": [
+        "Подростковая литература, рассказывающая о дружбе и первой любви, пользуется большим спросом у школьников.",
+        "Do'stlik va birinchi muhabbat haqida hikoya qiluvchi o'smirlar adabiyoti maktab o'quvchilari orasida katta talabga ega."
+      ],
+      "c1": [
+        "Подростковая депрессия, которую родители нередко принимают за обычную лень, требует внимательного отношения и помощи специалистов.",
+        "Ota-onalar ko'pincha oddiy dangasalik deb o'ylaydigan o'smirlik depressiyasi e'tiborli munosabat va mutaxassislar yordamini talab qiladi."
+      ],
+      "c2": [
+        "За показной подростковой дерзостью героя скрывается глубокая неуверенность в себе, которую автор раскрывает с редкой деликатностью и без малейшего морализаторства.",
+        "Qahramonning ko'zboyamachi o'smirlik dag'alligi ortida chuqur o'ziga ishonchsizlik yashiringan bo'lib, muallif uni kamyob nazokat bilan va zarracha nasihatgo'ylik qilmay ochib beradi."
       ]
     },
     {
@@ -1384,6 +2408,22 @@
       "a2": [
         "В этом фильме есть возрастное ограничение: только с шестнадцати лет.",
         "Bu filmda yosh cheklovi bor: faqat o'n olti yoshdan."
+      ],
+      "b1": [
+        "В нашем спортивном клубе дети занимаются в группах по возрастным категориям.",
+        "Sport klubimizda bolalar yosh toifalari bo'yicha guruhlarda shug'ullanadi."
+      ],
+      "b2": [
+        "Врач объяснил, что возрастные изменения зрения можно замедлить, если правильно питаться.",
+        "Shifokor ko'rishdagi yoshga bog'liq o'zgarishlarni to'g'ri ovqatlanish orqali sekinlashtirish mumkinligini tushuntirdi."
+      ],
+      "c1": [
+        "Возрастной ценз, установленный для кандидатов, вызвал споры, поскольку, по мнению критиков, он ограничивает права молодых специалистов.",
+        "Nomzodlar uchun belgilangan yosh senzi bahslarga sabab bo'ldi, chunki tanqidchilar fikricha, u yosh mutaxassislarning huquqlarini cheklaydi."
+      ],
+      "c2": [
+        "Возрастная дискриминация на рынке труда, о которой долго предпочитали молчать, сегодня всё чаще становится предметом открытой общественной дискуссии.",
+        "Uzoq vaqt sukut saqlashni afzal ko'rgan mehnat bozoridagi yosh bo'yicha kamsitish bugungi kunda tobora ko'proq ochiq jamoatchilik muhokamasi mavzusiga aylanmoqda."
       ]
     },
     {
@@ -1400,6 +2440,22 @@
       "a2": [
         "В Узбекистане пенсионный возраст для мужчин — шестьдесят лет.",
         "O'zbekistonda erkaklar uchun nafaqa yoshi — oltmish yosh."
+      ],
+      "b1": [
+        "Бабушка пошла в пенсионный фонд, чтобы узнать, когда ей повысят пенсию.",
+        "Buvim nafaqasi qachon oshirilishini bilish uchun pensiya jamg'armasiga bordi."
+      ],
+      "b2": [
+        "Достигнув пенсионного возраста, многие продолжают работать, потому что не хотят сидеть дома.",
+        "Nafaqa yoshiga yetgach, ko'pchilik uyda o'tirishni istamagani uchun ishlashda davom etadi."
+      ],
+      "c1": [
+        "Пенсионная реформа, призванная обеспечить устойчивость системы, предусматривает постепенный переход к накопительной модели.",
+        "Tizim barqarorligini ta'minlashga mo'ljallangan pensiya islohoti jamg'arib boriladigan modelga bosqichma-bosqich o'tishni nazarda tutadi."
+      ],
+      "c2": [
+        "Пенсионные накопления, которые многие привыкли считать чем-то далёким и абстрактным, на деле требуют продуманного отношения задолго до того, как наступит пора отдыха.",
+        "Ko'pchilik uzoq va mavhum narsa deb hisoblashga o'rgangan pensiya jamg'armalari amalda dam olish vaqti kelishidan ancha oldin puxta o'ylangan munosabatni talab qiladi."
       ]
     },
     {
@@ -1416,6 +2472,22 @@
       "a2": [
         "В автобусе нужно уступать место беременным женщинам.",
         "Avtobusda homilador ayollarga joy berish kerak."
+      ],
+      "b1": [
+        "Когда сестра была беременная, она очень хотела есть солёные огурцы.",
+        "Opam homilador bo'lganida, tuzlangan bodring yegisi juda kelardi."
+      ],
+      "b2": [
+        "Беременным женщинам, работающим на производстве, по закону полагается более лёгкий режим труда.",
+        "Ishlab chiqarishda ishlaydigan homilador ayollarga qonunga ko'ra yengilroq mehnat tartibi belgilanadi."
+      ],
+      "c1": [
+        "Курсы для беременных, организованные при поликлинике, помогают будущим мамам подготовиться к родам и избавиться от лишних страхов.",
+        "Poliklinika qoshida tashkil etilgan homilador ayollar uchun kurslar bo'lajak onalarga tug'ruqqa tayyorlanish va ortiqcha qo'rquvlardan xalos bo'lishga yordam beradi."
+      ],
+      "c2": [
+        "Будучи беременной вторым ребёнком, писательница завершила роман, который, по иронии судьбы, был посвящён одиночеству женщины, так и не ставшей матерью.",
+        "Ikkinchi farzandiga homilador bo'lgan yozuvchi ayol taqdir taqozosi bilan hech qachon ona bo'lmagan ayolning yolg'izligiga bag'ishlangan romanni yakunladi."
       ]
     },
     {
@@ -1434,6 +2506,22 @@
       "a2": [
         "Только совершеннолетний гражданин может голосовать на выборах.",
         "Faqat voyaga yetgan fuqaro saylovlarda ovoz berishi mumkin."
+      ],
+      "b1": [
+        "Продавец сказал, что продаёт такие товары только совершеннолетним покупателям.",
+        "Sotuvchi bunday mahsulotlarni faqat voyaga yetgan xaridorlarga sotishini aytdi."
+      ],
+      "b2": [
+        "Став совершеннолетним, Алишер открыл свой первый банковский счёт и начал копить на учёбу.",
+        "Voyaga yetgach, Alisher birinchi bank hisobini ochdi va o'qish uchun pul yig'a boshladi."
+      ],
+      "c1": [
+        "Совершеннолетние граждане, признанные дееспособными, несут полную ответственность за свои действия перед законом.",
+        "Muomalaga layoqatli deb topilgan voyaga yetgan fuqarolar qonun oldida o'z harakatlari uchun to'liq javobgar bo'lishadi."
+      ],
+      "c2": [
+        "Формально он давно был совершеннолетним, однако, привыкнув во всём полагаться на родителей, так и не научился принимать решения, за которые пришлось бы отвечать самому.",
+        "Rasman u allaqachon voyaga yetgan edi, biroq hamma narsada ota-onasiga tayanishga o'rganib qolgani sababli, o'zi javob berishi kerak bo'lgan qarorlarni qabul qilishni o'rganmadi."
       ]
     },
     {
@@ -1452,6 +2540,22 @@
       "a2": [
         "Несовершеннолетним детям нельзя работать ночью.",
         "Voyaga yetmagan bolalarga tunda ishlash mumkin emas."
+      ],
+      "b1": [
+        "В этот клуб несовершеннолетних пускают только вместе с родителями.",
+        "Bu klubga voyaga yetmaganlar faqat ota-onalari bilan kiritiladi."
+      ],
+      "b2": [
+        "Несовершеннолетний водитель, задержанный полицией, сказал, что взял машину отца без разрешения.",
+        "Politsiya tomonidan ushlangan voyaga yetmagan haydovchi otasining mashinasini ruxsatsiz olganini aytdi."
+      ],
+      "c1": [
+        "Дела, касающиеся несовершеннолетних, рассматриваются в особом порядке, призванном защитить интересы и личные данные ребёнка.",
+        "Voyaga yetmaganlarga oid ishlar bolaning manfaatlari va shaxsiy ma'lumotlarini himoya qilishga qaratilgan alohida tartibda ko'rib chiqiladi."
+      ],
+      "c2": [
+        "Привлечение несовершеннолетних к тяжёлому труду, некогда считавшееся в ряде отраслей обычным делом, сегодня справедливо осуждается и строго запрещено законом.",
+        "Bir vaqtlar ayrim sohalarda odatiy hol hisoblangan voyaga yetmaganlarni og'ir mehnatga jalb qilish bugungi kunda haqli ravishda qoralanadi va qonun bilan qat'iyan taqiqlanadi."
       ]
     },
     {
@@ -1468,6 +2572,22 @@
       "a2": [
         "С грудным ребёнком трудно ездить в далёкие поездки.",
         "Emizikli bola bilan uzoq safarlarga borish qiyin."
+      ],
+      "b1": [
+        "Соседка попросила нас не шуметь вечером, потому что у неё грудной ребёнок.",
+        "Qo'shnimiz kechqurun shovqin qilmasligimizni so'radi, chunki uning emizikli bolasi bor."
+      ],
+      "b2": [
+        "Женщинам с грудными детьми предоставляется право пройти без очереди в поликлинике.",
+        "Emizikli bolasi bor ayollarga poliklinikada navbatsiz o'tish huquqi beriladi."
+      ],
+      "c1": [
+        "Грудное вскармливание, по мнению педиатров, укрепляет иммунитет ребёнка и способствует его гармоничному развитию.",
+        "Pediatrlar fikricha, ko'krak suti bilan boqish bolaning immunitetini mustahkamlaydi va uning uyg'un rivojlanishiga yordam beradi."
+      ],
+      "c2": [
+        "Её низкий грудной голос, способный передать тончайшие оттенки чувств, сделал певицу настоящей легендой, хотя сама она называла себя лишь скромной исполнительницей.",
+        "Tuyg'ularning eng nozik ohanglarini yetkaza oladigan past, ko'krakdan chiquvchi ovozi xonandani haqiqiy afsonaga aylantirdi, garchi o'zi o'zini faqat kamtar ijrochi deb atasa ham."
       ]
     },
     {
@@ -1484,6 +2604,22 @@
       "a2": [
         "Наш годовалый сын уже говорит слова «мама» и «папа».",
         "Bir yashar o'g'limiz allaqachon «mama» va «papa» so'zlarini aytadi."
+      ],
+      "b1": [
+        "Мы купили годовалой племяннице мягкую игрушку и красивое платье.",
+        "Bir yashar jiyanimizga yumshoq o'yinchoq va chiroyli ko'ylak sotib oldik."
+      ],
+      "b2": [
+        "Годовалые дети, только научившиеся ходить, требуют постоянного внимания со стороны взрослых.",
+        "Endigina yurishni o'rgangan bir yashar bolalar kattalardan doimiy e'tibor talab qiladi."
+      ],
+      "c1": [
+        "Психологи, наблюдавшие за годовалыми малышами, пришли к выводу, что те уже умеют различать эмоции на лицах взрослых.",
+        "Bir yashar chaqaloqlarni kuzatgan psixologlar ular kattalar yuzidagi his-tuyg'ularni allaqachon farqlay olishi haqida xulosaga kelishdi."
+      ],
+      "c2": [
+        "Годовалый жеребёнок, которого старый табунщик выходил после тяжёлой болезни, со временем превратился в лучшего скакуна округи и стал гордостью всего кишлака.",
+        "Keksa yilqichi og'ir kasallikdan so'ng parvarish qilib oyoqqa turg'izgan bir yashar toy vaqt o'tib atrofdagi eng zo'r chopqir otga aylanib, butun qishloqning faxriga aylandi."
       ]
     },
     {
@@ -1500,6 +2636,22 @@
       "a2": [
         "Во дворе мечети растёт столетний чинар, под которым всегда прохладно.",
         "Masjid hovlisida yuz yillik chinor o'sadi, uning tagida doim salqin."
+      ],
+      "b1": [
+        "В центре города есть столетний дом, в котором раньше была школа.",
+        "Shahar markazida yuz yillik uy bor, unda ilgari maktab bo'lgan."
+      ],
+      "b2": [
+        "Столетний юбилей театра, отмеченный большим концертом, собрал артистов из многих стран.",
+        "Katta konsert bilan nishonlangan teatrning yuz yillik yubileyi ko'plab mamlakatlardan artistlarni to'pladi."
+      ],
+      "c1": [
+        "Столетняя история завода, отражённая в музейной экспозиции, наглядно показывает, как менялись технологии и условия труда.",
+        "Muzey ekspozitsiyasida aks ettirilgan zavodning yuz yillik tarixi texnologiyalar va mehnat sharoitlari qanday o'zgarganini yaqqol ko'rsatadi."
+      ],
+      "c2": [
+        "Столетние споры о происхождении этого слова так и не привели лингвистов к единому мнению, хотя каждая из версий по-своему остроумна и правдоподобна.",
+        "Bu so'zning kelib chiqishi haqidagi yuz yillik bahslar tilshunoslarni yagona fikrga olib kelmadi, garchi har bir talqin o'zicha zukko va haqiqatga yaqin bo'lsa ham."
       ]
     },
     {
@@ -1516,6 +2668,22 @@
       "a2": [
         "В субботу в нашем городе пройдёт молодёжный фестиваль музыки.",
         "Shanba kuni shahrimizda yoshlar musiqa festivali bo'lib o'tadi."
+      ],
+      "b1": [
+        "Фаррух записался в молодёжный клуб, где учат снимать видео.",
+        "Farrux video suratga olishni o'rgatadigan yoshlar klubiga yozildi."
+      ],
+      "b2": [
+        "Молодёжная сборная, выиграв все матчи группы, впервые вышла в финал турнира.",
+        "Guruhdagi barcha o'yinlarda g'alaba qozongan yoshlar terma jamoasi ilk bor turnir finaliga chiqdi."
+      ],
+      "c1": [
+        "Молодёжный сленг, стремительно меняющийся под влиянием интернета, служит для лингвистов богатым материалом для исследований.",
+        "Internet ta'sirida tez o'zgarib borayotgan yoshlar jargoni tilshunoslar uchun tadqiqotlar uchun boy material bo'lib xizmat qiladi."
+      ],
+      "c2": [
+        "Молодёжная мода, которую старшее поколение поначалу встречает с недоумением, нередко спустя годы становится классикой, вызывающей у тех же людей ностальгию.",
+        "Katta avlod dastlab hayronlik bilan qarshi oladigan yoshlar modasi ko'pincha yillar o'tib, xuddi o'sha odamlarda nostalgiya uyg'otadigan klassikaga aylanadi."
       ]
     },
     {
@@ -1532,6 +2700,22 @@
       "a2": [
         "Студенты помогают престарелым людям покупать продукты.",
         "Talabalar keksa odamlarga oziq-ovqat sotib olishga yordam berishadi."
+      ],
+      "b1": [
+        "Каждую субботу Нигора навещает престарелых родителей, которые живут в кишлаке.",
+        "Nigora har shanba qishloqda yashaydigan keksa ota-onasini ko'rgani boradi."
+      ],
+      "b2": [
+        "Волонтёры, помогающие престарелым людям, приносят им продукты и лекарства прямо домой.",
+        "Keksa odamlarga yordam beradigan ko'ngillilar ularga oziq-ovqat va dori-darmonlarni to'g'ridan-to'g'ri uyiga olib kelishadi."
+      ],
+      "c1": [
+        "Забота о престарелых родственниках, считающаяся в узбекских семьях священным долгом, нередко ложится на плечи младшего сына.",
+        "O'zbek oilalarida muqaddas burch hisoblangan keksa qarindoshlarga g'amxo'rlik qilish ko'pincha kenja o'g'ilning zimmasiga tushadi."
+      ],
+      "c2": [
+        "Престарелый князь, доживающий свой век в опустевшем имении, — один из самых пронзительных образов романа, воплощающий уход целой эпохи.",
+        "Huvillab qolgan mulkida umrining oxirini o'tkazayotgan keksa knyaz romanning eng ta'sirli obrazlaridan biri bo'lib, butun bir davrning ketishini o'zida mujassam etadi."
       ]
     },
     {
@@ -1551,6 +2735,22 @@
       "a2": [
         "Мой брат на пять лет старше меня, но выглядит моложе.",
         "Akam mendan besh yosh katta, lekin yoshroq ko'rinadi."
+      ],
+      "b1": [
+        "Если бы я был старше, родители разрешили бы мне поехать в лагерь одному.",
+        "Agar men kattaroq bo'lganimda, ota-onam menga lagerga yolg'iz borishga ruxsat berishardi."
+      ],
+      "b2": [
+        "Хотя Фаррух старше коллег всего на пару лет, его опыт значительно богаче.",
+        "Farrux hamkasblaridan atigi bir-ikki yosh katta bo'lsa-da, uning tajribasi ancha boy."
+      ],
+      "c1": [
+        "Здание мечети, как выяснили реставраторы, на несколько столетий старше, чем было принято считать до начала раскопок.",
+        "Restavratorlar aniqlaganidek, masjid binosi qazishmalar boshlanishidan oldin hisoblanganidan bir necha asr qadimiyroq ekan."
+      ],
+      "c2": [
+        "Он выглядел гораздо старше своих лет: глубокие морщины и усталый взгляд выдавали человека, пережившего больше, чем выпадает на долю иного за всю жизнь.",
+        "U yoshidan ancha katta ko'rinardi: chuqur ajinlar va charchagan nigoh boshqa birovning butun umri davomida boshiga tushadiganidan ko'proq narsani boshidan kechirgan insonni oshkor qilardi."
       ]
     },
     {
@@ -1571,6 +2771,22 @@
       "a2": [
         "Хотя Нигора младше всех в семье, она готовит лучше всех.",
         "Nigora oiladagi eng kichigi bo'lsa ham, hammadan yaxshi ovqat pishiradi."
+      ],
+      "b1": [
+        "Моя жена младше меня на три года, но она гораздо серьёзнее.",
+        "Xotinim mendan uch yosh kichik, lekin u ancha jiddiyroq."
+      ],
+      "b2": [
+        "Дети младше двенадцати лет, согласно правилам, могут посещать бассейн только со взрослыми.",
+        "Qoidalarga ko'ra, o'n ikki yoshdan kichik bolalar basseynga faqat kattalar bilan kelishi mumkin."
+      ],
+      "c1": [
+        "Хотя новый директор был заметно младше большинства подчинённых, он сумел быстро завоевать их уважение благодаря компетентности и такту.",
+        "Yangi direktor xodimlarining ko'pchiligidan sezilarli darajada yosh bo'lsa-da, bilimdonligi va odobi tufayli ularning hurmatini tez qozondi."
+      ],
+      "c2": [
+        "Будучи младше всех в семье, она с детства привыкла, что её мнение выслушивают последним, и, быть может, именно поэтому научилась говорить так, чтобы её невозможно было не услышать.",
+        "Oilada hammadan kichik bo'lgani uchun u bolalikdan uning fikri eng oxirida tinglanishiga ko'nikkan edi va, ehtimol, aynan shuning uchun uni eshitmaslikning iloji bo'lmaydigan tarzda gapirishni o'rgandi."
       ]
     },
     {
@@ -1591,6 +2807,22 @@
       "a2": [
         "Бабушка выглядит намного моложе, чем её подруги.",
         "Buvim dugonalaridan ancha yoshroq ko'rinadi."
+      ],
+      "b1": [
+        "После отпуска на Иссык-Куле мама выглядела моложе и веселее.",
+        "Issiqko'ldagi ta'tildan keyin onam yoshroq va xushchaqchaqroq ko'rinardi."
+      ],
+      "b2": [
+        "Современные автомобилисты становятся всё моложе, поэтому автошколы меняют методы обучения.",
+        "Zamonaviy haydovchilar tobora yoshrayib bormoqda, shuning uchun avtomaktablar o'qitish usullarini o'zgartirmoqda."
+      ],
+      "c1": [
+        "Исследователи отмечают, что люди, сохраняющие любознательность, нередко ощущают себя на десять лет моложе своего паспортного возраста.",
+        "Tadqiqotchilar qiziquvchanligini saqlab qolgan odamlar ko'pincha o'zlarini pasportdagi yoshidan o'n yosh yoshroq his qilishini qayd etishadi."
+      ],
+      "c2": [
+        "Город, отреставрированный к юбилею, будто стал моложе на столетие, однако знатоки сетовали, что вместе с трещинами исчезло и неповторимое очарование старины.",
+        "Yubileyga qadar ta'mirlangan shahar go'yo bir asrga yosharib qolgandek edi, biroq bilimdonlar yoriqlar bilan birga qadimiylikning betakror jozibasi ham yo'qolganidan nolishardi."
       ]
     },
     {
@@ -1607,6 +2839,22 @@
       "a2": [
         "Мальчик, скажи мне, сколько тебе лет и в каком ты классе?",
         "Bolakay, ayt-chi, necha yoshdasan va nechanchi sinfda o'qiysan?"
+      ],
+      "b1": [
+        "Когда я спросил мальчика, сколько тебе лет, он гордо показал пять пальцев.",
+        "Bolakaydan necha yoshdasan, deb so'raganimda, u g'urur bilan besh barmog'ini ko'rsatdi."
+      ],
+      "b2": [
+        "Новый знакомый сразу спросил: «Сколько тебе лет?» — и этот вопрос показался мне слишком личным.",
+        "Yangi tanishim darhol: «Necha yoshdasan?» — deb so'radi va bu savol menga juda shaxsiy tuyuldi."
+      ],
+      "c1": [
+        "Вопрос «Сколько тебе лет?», вполне уместный в разговоре с ребёнком, в общении со взрослым незнакомцем может восприниматься как бестактность.",
+        "«Necha yoshdasan?» degan savol bola bilan suhbatda mutlaqo o'rinli bo'lsa-da, notanish katta odam bilan muloqotda odobsizlik sifatida qabul qilinishi mumkin."
+      ],
+      "c2": [
+        "«Сколько тебе лет, если ты всерьёз веришь в такие сказки?» — с горькой усмешкой спросил отец, и сын вдруг понял, что спорить бесполезно.",
+        "«Bunday ertaklarga jiddiy ishonsang, necha yoshdasan o'zi?» — achchiq kulimsirab so'radi ota, o'g'il esa birdan bahslashish befoyda ekanini tushundi."
       ]
     },
     {
@@ -1623,6 +2871,22 @@
       "a2": [
         "В нашей компании работают в основном люди среднего возраста.",
         "Kompaniyamizda asosan o'rta yoshdagi odamlar ishlaydi."
+      ],
+      "b1": [
+        "Мой учитель сказал, что люди среднего возраста часто меняют профессию.",
+        "O'qituvchim o'rta yoshdagi odamlar ko'pincha kasbini o'zgartirishini aytdi."
+      ],
+      "b2": [
+        "Средний возраст сотрудников нашей компании, по данным отдела кадров, заметно снизился.",
+        "Kadrlar bo'limi ma'lumotlariga ko'ra, kompaniyamiz xodimlarining o'rtacha yoshi sezilarli darajada pasaydi."
+      ],
+      "c1": [
+        "Мужчины среднего возраста, ведущие сидячий образ жизни, входят в группу повышенного риска сердечно-сосудистых заболеваний.",
+        "Kam harakat turmush tarzini olib boradigan o'rta yoshdagi erkaklar yurak-qon tomir kasalliklari bo'yicha yuqori xavf guruhiga kiradi."
+      ],
+      "c2": [
+        "Кризис среднего возраста, ставший излюбленной темой кинокомедий, на деле нередко оборачивается мучительной переоценкой всего, ради чего человек жил прежде.",
+        "Kinokomediyalarning sevimli mavzusiga aylangan o'rta yosh inqirozi amalda ko'pincha inson ilgari nima uchun yashagan bo'lsa, barchasini azobli qayta baholashga aylanadi."
       ]
     },
     {
@@ -1639,6 +2903,22 @@
       "a2": [
         "Когда у дочери начался переходный возраст, она стала часто спорить.",
         "Qizimning o'tish davri boshlanganda, u tez-tez bahslashadigan bo'ldi."
+      ],
+      "b1": [
+        "Мама говорит, что брат стал грубым, потому что у него переходный возраст.",
+        "Onamning aytishicha, ukam qo'pol bo'lib qoldi, chunki u o'tish davrida."
+      ],
+      "b2": [
+        "Переживая переходный возраст, подростки особенно остро реагируют на критику со стороны взрослых.",
+        "O'tish davrini boshdan kechirayotgan o'smirlar kattalar tomonidan bo'ladigan tanqidga ayniqsa keskin munosabat bildiradi."
+      ],
+      "c1": [
+        "Переходный возраст, сопровождающийся гормональной перестройкой организма, требует от родителей терпения и умения вовремя отступить.",
+        "Organizmning gormonal qayta qurilishi bilan kechadigan o'tish davri ota-onadan sabr va o'z vaqtida chekinishni bila olishni talab qiladi."
+      ],
+      "c2": [
+        "Повесть с удивительной точностью передаёт смятение переходного возраста, когда собственное тело кажется чужим, а мир взрослых — одновременно притягательным и враждебным.",
+        "Qissa o'tish davrining sarosimasini hayratlanarli aniqlik bilan yetkazadi: bu paytda o'z tanang begonadek, kattalar dunyosi esa bir vaqtning o'zida ham jozibali, ham yovdek tuyuladi."
       ]
     },
     {
@@ -1655,6 +2935,22 @@
       "a2": [
         "В детстве я каждое лето ездил к дедушке в Хиву.",
         "Bolalikda men har yozda bobomnikiga Xivaga borardim."
+      ],
+      "b1": [
+        "В детстве Нигора боялась собак, а теперь у неё дома живут две.",
+        "Bolalikda Nigora itlardan qo'rqardi, endi esa uning uyida ikkitasi yashaydi."
+      ],
+      "b2": [
+        "Если бы в детстве меня не отдали в музыкальную школу, я бы никогда не стал композитором.",
+        "Agar bolaligimda meni musiqa maktabiga berishmaganida, men hech qachon bastakor bo'lmagan bo'lardim."
+      ],
+      "c1": [
+        "Привычки, усвоенные в детстве, как правило, сохраняются на всю жизнь, поэтому так важен пример родителей.",
+        "Bolalikda o'zlashtirilgan odatlar, odatda, butun umr saqlanib qoladi, shuning uchun ota-onaning namunasi shunchalik muhim."
+      ],
+      "c2": [
+        "Запах свежих лепёшек из тандыра, который он так любил в детстве, спустя десятилетия на чужбине мог вызвать у него внезапные слёзы.",
+        "Bolalikda u juda yaxshi ko'rgan tandirdan uzilgan yangi non hidi o'n yillar o'tib, musofirlikda uning ko'zlariga birdan yosh keltirishi mumkin edi."
       ]
     },
     {
@@ -1671,6 +2967,22 @@
       "a2": [
         "В молодости мама хотела стать врачом, но стала учителем.",
         "Yoshlikda onam shifokor bo'lishni xohlagan, lekin o'qituvchi bo'lgan."
+      ],
+      "b1": [
+        "Отец сказал, что в молодости он работал водителем в Бухаре.",
+        "Otam yoshligida Buxoroda haydovchi bo'lib ishlaganini aytdi."
+      ],
+      "b2": [
+        "В молодости, путешествуя автостопом по стране, дедушка познакомился с бабушкой.",
+        "Yoshligida mamlakat bo'ylab avtostop bilan sayohat qilar ekan, bobom buvim bilan tanishgan."
+      ],
+      "c1": [
+        "Совершив в молодости немало ошибок, он тем не менее не жалел о них, считая их неотъемлемой частью своего опыта.",
+        "Yoshligida ko'p xatolar qilgan bo'lsa-da, u ulardan afsuslanmasdi, ularni o'z tajribasining ajralmas qismi deb hisoblardi."
+      ],
+      "c2": [
+        "Знаменитый актёр признавался, что в молодости был до смешного тщеславен, и лишь горький опыт провалов научил его ценить не аплодисменты, а саму работу.",
+        "Mashhur aktyor yoshligida kulgili darajada shuhratparast bo'lganini, faqat muvaffaqiyatsizliklarning achchiq tajribasi uni olqishlarni emas, balki ishning o'zini qadrlashga o'rgatganini tan olardi."
       ]
     },
     {
@@ -1687,6 +2999,22 @@
       "a2": [
         "Он хочет в старости жить в тихом доме у реки.",
         "U qariganda daryo bo'yidagi tinch uyda yashashni xohlaydi."
+      ],
+      "b1": [
+        "Бабушка говорит, что в старости самое главное — это здоровье и внимание детей.",
+        "Buvimning aytishicha, qarilikda eng muhimi — sog'liq va farzandlarning e'tibori."
+      ],
+      "b2": [
+        "Многие, кто в молодости много работал, в старости наконец находят время для путешествий.",
+        "Yoshligida ko'p ishlagan ko'pchilik qariganda nihoyat sayohatlar uchun vaqt topadi."
+      ],
+      "c1": [
+        "Лишь в старости, освободившись от служебных обязанностей, учёный смог написать книгу, которую задумал ещё студентом.",
+        "Faqat qariganda, xizmat vazifalaridan ozod bo'lgach, olim talabalik paytidayoq rejalashtirgan kitobini yoza oldi."
+      ],
+      "c2": [
+        "Пословица «Береги честь смолоду» обретает особый смысл в старости, когда человек оглядывается на прожитые годы и подводит итоги без снисхождения к себе.",
+        "«Nomusingni yoshlikdan asra» maqoli qarilikda alohida ma'no kasb etadi, chunki inson o'tgan yillariga nazar tashlab, o'ziga kechirimsiz holda yakun yasaydi."
       ]
     },
     {
@@ -1703,6 +3031,22 @@
       "a2": [
         "Дедушка всю жизнь работал на заводе и очень любил свою работу.",
         "Bobom butun umr zavodda ishladi va o'z ishini juda yaxshi ko'rdi."
+      ],
+      "b1": [
+        "Учитель математики всю жизнь работал в одной и той же школе в Андижане.",
+        "Matematika o'qituvchisi butun umr Andijondagi bir maktabda ishlagan."
+      ],
+      "b2": [
+        "Мама всю жизнь мечтала увидеть море, и в этом году мы наконец подарили ей поездку.",
+        "Onam butun umr dengizni ko'rishni orzu qilgan, bu yil biz nihoyat unga sayohat sovg'a qildik."
+      ],
+      "c1": [
+        "Посвятив всю жизнь изучению древних рукописей, востоковед оставил после себя уникальный каталог, до сих пор не имеющий аналогов.",
+        "Butun umrini qadimiy qo'lyozmalarni o'rganishga bag'ishlagan sharqshunos o'zidan keyin hozirgacha o'xshashi yo'q noyob katalog qoldirdi."
+      ],
+      "c2": [
+        "Всю жизнь он прожил с ощущением, что настоящее вот-вот начнётся, и лишь на склоне лет понял, что оно давно шло рядом, незаметное и неповторимое.",
+        "U butun umr haqiqiy hayot mana-mana boshlanadi, degan tuyg'u bilan yashadi va faqat umrining oxirida u allaqachon yonginasida, sezdirmay va takrorlanmas tarzda o'tib borganini tushundi."
       ]
     },
     {
@@ -1719,6 +3063,22 @@
       "a2": [
         "Теперь, когда отец на пенсии, он больше времени проводит в саду.",
         "Endi dadam nafaqada bo'lgani uchun bog'da ko'proq vaqt o'tkazadi."
+      ],
+      "b1": [
+        "Наш бывший директор сейчас на пенсии и путешествует по Узбекистану.",
+        "Sobiq direktorimiz hozir nafaqada va O'zbekiston bo'ylab sayohat qilmoqda."
+      ],
+      "b2": [
+        "Находясь на пенсии, отец не сидит без дела: он ремонтирует соседям технику бесплатно.",
+        "Nafaqada bo'lsa-da, otam bekor o'tirmaydi: u qo'shnilarning texnikasini tekinga ta'mirlaydi."
+      ],
+      "c1": [
+        "Будучи на пенсии, бывший дипломат продолжал публиковать аналитические статьи, к которым прислушивались многие специалисты.",
+        "Nafaqada bo'lishiga qaramay, sobiq diplomat ko'plab mutaxassislar quloq soladigan tahliliy maqolalar chop etishda davom etardi."
+      ],
+      "c2": [
+        "Многие, оказавшись на пенсии, с удивлением обнаруживают, что свободное время — это не только подарок, но и испытание, требующее умения наполнить дни смыслом.",
+        "Ko'pchilik nafaqaga chiqqach, bo'sh vaqt nafaqat sovg'a, balki kunlarni mazmun bilan to'ldira bilishni talab qiladigan sinov ekanini hayrat bilan kashf etadi."
       ]
     },
     {
@@ -1735,6 +3095,22 @@
       "a2": [
         "В Японии продолжительность жизни больше, чем во многих других странах.",
         "Yaponiyada umr davomiyligi boshqa ko'p mamlakatlarga qaraganda uzoqroq."
+      ],
+      "b1": [
+        "Учитель биологии рассказал, что продолжительность жизни черепахи может быть больше ста лет.",
+        "Biologiya o'qituvchisi toshbaqaning umr davomiyligi yuz yildan ham ko'p bo'lishi mumkinligini aytib berdi."
+      ],
+      "b2": [
+        "Благодаря развитию медицины продолжительность жизни людей за последние сто лет значительно увеличилась.",
+        "Tibbiyot rivojlanishi tufayli so'nggi yuz yil ichida odamlarning umr davomiyligi sezilarli darajada oshdi."
+      ],
+      "c1": [
+        "Средняя продолжительность жизни, будучи важным показателем благосостояния, во многом зависит от доступности медицинской помощи.",
+        "O'rtacha umr davomiyligi farovonlikning muhim ko'rsatkichi bo'lib, ko'p jihatdan tibbiy yordamning ochiqligiga bog'liq."
+      ],
+      "c2": [
+        "Рост продолжительности жизни ставит перед обществом вопросы, к которым оно оказалось не вполне готово: как сделать долгие годы не просто прожитыми, а наполненными смыслом и достоинством?",
+        "Umr davomiyligining oshishi jamiyat oldiga u to'liq tayyor bo'lmagan savollarni qo'ymoqda: uzoq yillarni qanday qilib shunchaki yashalgan emas, balki mazmun va qadr-qimmatga to'la qilish mumkin?"
       ]
     },
     {
@@ -1751,6 +3127,22 @@
       "a2": [
         "Студенты собрали игрушки и отвезли их в детский дом.",
         "Talabalar o'yinchoqlar yig'ib, ularni bolalar uyiga olib borishdi."
+      ],
+      "b1": [
+        "Наш класс решил собрать книги и отвезти их в детский дом перед Новым годом.",
+        "Sinfimiz Yangi yil oldidan kitoblar yig'ib, ularni bolalar uyiga olib borishga qaror qildi."
+      ],
+      "b2": [
+        "Выросший в детском доме, он основал фонд, помогающий выпускникам таких учреждений найти работу.",
+        "Bolalar uyida ulg'aygan u shunday muassasalar bitiruvchilariga ish topishga yordam beradigan jamg'arma tashkil qildi."
+      ],
+      "c1": [
+        "Постепенный отказ от больших детских домов в пользу приёмных семей, по мнению психологов, благотворно сказывается на развитии детей.",
+        "Psixologlar fikricha, katta bolalar uylaridan asrab oluvchi oilalar foydasiga asta-sekin voz kechish bolalarning rivojlanishiga ijobiy ta'sir qiladi."
+      ],
+      "c2": [
+        "Пройдя через детский дом и годы одиночества, героиня не ожесточилась, а, напротив, сохранила ту редкую способность к состраданию, которая и делает её столь притягательной для читателя.",
+        "Bolalar uyi va yolg'izlik yillarini boshidan kechirgan qahramon ayol qahri qattiq bo'lib qolmadi, aksincha, uni o'quvchi uchun shunchalik jozibali qiladigan hamdardlikning o'sha noyob qobiliyatini saqlab qoldi."
       ]
     },
     {
@@ -1767,6 +3159,22 @@
       "a2": [
         "Каждую неделю волонтёры приходят в дом престарелых и читают книги.",
         "Har hafta ko'ngillilar qariyalar uyiga kelib kitob o'qib berishadi."
+      ],
+      "b1": [
+        "Студенты из нашей группы ходили в дом престарелых, чтобы спеть для бабушек и дедушек.",
+        "Guruhimizdagi talabalar buvi va bobolarga qo'shiq kuylab berish uchun qariyalar uyiga borishdi."
+      ],
+      "b2": [
+        "В узбекских семьях не принято отправлять родителей в дом престарелых: о них обычно заботятся дети и внуки.",
+        "O'zbek oilalarida ota-onani qariyalar uyiga yuborish odat emas: ular haqida odatda farzandlar va nevaralar g'amxo'rlik qiladi."
+      ],
+      "c1": [
+        "Современный дом престарелых, оборудованный всем необходимым, всё меньше напоминает казённое учреждение и всё больше — уютный пансионат.",
+        "Barcha zarur narsalar bilan jihozlangan zamonaviy qariyalar uyi tobora kamroq davlat muassasasini, tobora ko'proq esa shinam pansionatni eslatadi."
+      ],
+      "c2": [
+        "Документальный фильм, снятый в доме престарелых, поражает не печалью, как можно было бы ожидать, а неожиданным юмором и жизнелюбием его обитателей.",
+        "Qariyalar uyida suratga olingan hujjatli film kutilganidek g'amginlik bilan emas, balki uning aholisining kutilmagan hazilkashligi va hayotsevarligi bilan hayratga soladi."
       ]
     },
     {
@@ -1783,6 +3191,22 @@
       "a2": [
         "Мой учитель считал, что смысл жизни — помогать другим людям.",
         "Ustozim hayot mazmuni boshqa odamlarga yordam berishda deb hisoblardi."
+      ],
+      "b1": [
+        "Мой друг говорит, что смысл жизни — делать то, что тебе нравится.",
+        "Do'stimning aytishicha, hayot mazmuni — o'zingga yoqqan ishni qilish."
+      ],
+      "b2": [
+        "Потеряв работу, он долго искал смысл жизни, пока не начал помогать детям в своей махалле.",
+        "Ishini yo'qotgach, u o'z mahallasidagi bolalarga yordam bera boshlagunicha uzoq vaqt hayot mazmunini izladi."
+      ],
+      "c1": [
+        "Вопрос о смысле жизни, волновавший философов всех эпох, так и не получил окончательного ответа, однако сам поиск обогащает человека.",
+        "Barcha davrlar faylasuflarini qiziqtirgan hayot mazmuni haqidagi savol yakuniy javob olmadi, biroq izlanishning o'zi insonni boyitadi."
+      ],
+      "c2": [
+        "Герои Толстого мучительно ищут смысл жизни, и порой он открывается им не в высоких идеях, а в самых простых вещах — в небе над полем боя или в улыбке ребёнка.",
+        "Tolstoy qahramonlari hayot mazmunini azob bilan izlashadi va u ba'zan ularga yuksak g'oyalarda emas, balki eng oddiy narsalarda — jang maydoni ustidagi osmonda yoki bolaning tabassumida namoyon bo'ladi."
       ]
     },
     {
@@ -1799,6 +3223,22 @@
       "a2": [
         "После болезни папа решил изменить свой образ жизни и бросил курить.",
         "Kasallikdan keyin dadam turmush tarzini o'zgartirishga qaror qildi va chekishni tashladi."
+      ],
+      "b1": [
+        "Врач посоветовал папе изменить образ жизни, чтобы снизить давление.",
+        "Shifokor otamga qon bosimini tushirish uchun turmush tarzini o'zgartirishni maslahat berdi."
+      ],
+      "b2": [
+        "Переехав в деревню, семья полностью изменила образ жизни: теперь они встают с рассветом и работают в саду.",
+        "Qishloqqa ko'chib o'tgach, oila turmush tarzini butunlay o'zgartirdi: endi ular tong otishi bilan turib, bog'da ishlashadi."
+      ],
+      "c1": [
+        "Кочевой образ жизни, который вели предки многих народов Центральной Азии, наложил отпечаток на их культуру, кухню и устное творчество.",
+        "Markaziy Osiyoning ko'plab xalqlari ajdodlari olib borgan ko'chmanchi turmush tarzi ularning madaniyati, oshxonasi va og'zaki ijodiga o'z izini qoldirgan."
+      ],
+      "c2": [
+        "Здоровый образ жизни, превратившийся в модную индустрию, порой утрачивает свою суть: вместо заботы о себе он становится ещё одним поводом для тревоги и соперничества.",
+        "Moda sanoatiga aylangan sog'lom turmush tarzi ba'zan o'z mohiyatini yo'qotadi: o'ziga g'amxo'rlik o'rniga u xavotir va raqobat uchun yana bir sababga aylanadi."
       ]
     },
     {
@@ -1816,6 +3256,22 @@
       "a2": [
         "Папа сам собрал детскую кроватку, пока мама была в роддоме.",
         "Onam tug'ruqxonada bo'lganida, dadam bolalar karavotini o'zi yig'di."
+      ],
+      "b1": [
+        "Мы поставили детскую кроватку рядом с нашей кроватью, чтобы слышать малыша ночью.",
+        "Kechasi chaqaloqni eshitib turish uchun bolalar karavotini o'z karavotimiz yoniga qo'ydik."
+      ],
+      "b2": [
+        "Кроватка, доставшаяся нам от старших родственников, выглядела как новая после небольшого ремонта.",
+        "Katta qarindoshlarimizdan qolgan bolalar karavoti kichik ta'mirdan keyin yangidek ko'rinardi."
+      ],
+      "c1": [
+        "Выбирая детскую кроватку, специалисты советуют обращать внимание на расстояние между прутьями и экологичность материалов.",
+        "Bolalar karavotini tanlashda mutaxassislar panjaralar orasidagi masofa va materiallarning ekologik tozaligiga e'tibor berishni maslahat berishadi."
+      ],
+      "c2": [
+        "Над кроваткой спящего сына отец простоял почти до рассвета, словно пытаясь запомнить каждое мгновение этой тихой ночи, которая уже никогда не повторится.",
+        "Ota uxlayotgan o'g'lining karavoti tepasida deyarli tong otguncha turib qoldi, go'yo endi hech qachon takrorlanmaydigan bu sokin tunning har bir lahzasini yodida saqlab qolishga harakat qilayotgandek."
       ]
     },
     {
@@ -1833,6 +3289,22 @@
       "a2": [
         "По обычаю, покойника провожают в последний путь всей махаллей.",
         "Odatga ko'ra, marhumni butun mahalla bilan so'nggi yo'lga kuzatishadi."
+      ],
+      "b1": [
+        "В этом старом фильме герой боялся, что покойник придёт к нему ночью.",
+        "Bu eski filmda qahramon marhum kechasi uning oldiga keladi, deb qo'rqardi."
+      ],
+      "b2": [
+        "По местному обычаю, покойника омывают и заворачивают в белую ткань ещё до полудня.",
+        "Mahalliy odatga ko'ra, marhumni tushgacha yuvib, oq matoga o'rashadi."
+      ],
+      "c1": [
+        "Говорить о покойнике дурно, согласно давней традиции, не принято, даже если при жизни он не отличался добродетелью.",
+        "Azaliy an'anaga ko'ra, marhum haqida yomon gapirish qabul qilinmagan, hatto u tirikligida fazilati bilan ajralib turmagan bo'lsa ham."
+      ],
+      "c2": [
+        "Сатирик изобразил чиновников, которые, словно у постели покойника, торжественно и скорбно обсуждали проект, давно и безнадёжно мёртвый, но так и не признанный таковым официально.",
+        "Satirik amaldorlarni go'yo marhumning to'shagi yonida turgandek, allaqachon va umidsiz o'lgan, ammo rasman shunday deb tan olinmagan loyihani tantanavor va g'amgin muhokama qilayotgan holda tasvirlagan."
       ]
     },
     {
@@ -1850,6 +3322,22 @@
       "a2": [
         "Мы заказали надгробие из белого мрамора для могилы деда.",
         "Biz bobomning qabri uchun oq marmardan qabr toshi buyurtma qildik."
+      ],
+      "b1": [
+        "На старом кладбище мы нашли надгробие, на котором было написано имя прадеда.",
+        "Eski qabristonda katta bobomizning ismi yozilgan qabr toshini topdik."
+      ],
+      "b2": [
+        "Надгробия, украшенные резьбой и стихами, рассказывают историкам о жизни людей прошлых веков.",
+        "O'ymakorlik va she'rlar bilan bezatilgan qabr toshlari tarixchilarga o'tgan asrlar odamlari hayoti haqida hikoya qiladi."
+      ],
+      "c1": [
+        "Мраморное надгробие, выполненное известным скульптором, стало подлинным произведением искусства и привлекает внимание туристов.",
+        "Taniqli haykaltarosh tomonidan ishlangan marmar qabr toshi haqiqiy san'at asariga aylanib, sayyohlar e'tiborini tortadi."
+      ],
+      "c2": [
+        "Эпитафии на старинных надгробиях, лаконичные и пронзительные, порой говорят о человеческой судьбе больше, чем пространные биографии, написанные позднейшими исследователями.",
+        "Qadimiy qabr toshlaridagi qisqa va ta'sirli epitafiyalar ba'zan keyingi tadqiqotchilar yozgan uzundan-uzoq tarjimai hollardan ko'ra inson taqdiri haqida ko'proq narsa aytadi."
       ]
     },
     {
@@ -1885,6 +3373,22 @@
       "a2": [
         "Когда бабушка играет с внуками, она будто молодеет на глазах.",
         "Buvim nevaralari bilan o'ynaganda, ko'z oldimizda yasharib ketgandek bo'ladi."
+      ],
+      "b1": [
+        "Если бабушка слушает песни своей юности, она сразу молодеет и начинает танцевать.",
+        "Agar buvim yoshligidagi qo'shiqlarni tinglasa, darhol yasharib, raqsga tusha boshlaydi."
+      ],
+      "b2": [
+        "Средний возраст участников этого фестиваля с каждым годом молодеет, что радует организаторов.",
+        "Bu festival ishtirokchilarining o'rtacha yoshi yildan-yilga yosharib bormoqda, bu esa tashkilotchilarni quvontiradi."
+      ],
+      "c1": [
+        "Врачи с тревогой отмечают, что многие хронические заболевания заметно молодеют, всё чаще встречаясь у людей до сорока лет.",
+        "Shifokorlar ko'plab surunkali kasalliklar sezilarli darajada yosharib, qirq yoshgacha bo'lgan odamlarda tobora ko'proq uchrayotganini xavotir bilan qayd etishadi."
+      ],
+      "c2": [
+        "Старый мастер, казалось, молодел всякий раз, когда брал в руки резец: исчезала сутулость, глаза загорались, и в движениях появлялась прежняя юношеская уверенность.",
+        "Keksa usta har safar qo'liga iskana olganida go'yo yasharib ketardi: bukrilik yo'qolib, ko'zlari chaqnab, harakatlarida avvalgi yigitlik ishonchi paydo bo'lardi."
       ]
     },
     {
@@ -1922,6 +3426,22 @@
       "a2": [
         "После поездки в горы отец помолодел лет на десять.",
         "Tog'ga sayohatdan keyin dadam o'n yoshcha yasharib qoldi."
+      ],
+      "b1": [
+        "Когда папа сбрил бороду, все сказали, что он помолодел лет на пять.",
+        "Otam soqolini olganida, hamma u besh yoshlarga yosharib qolganini aytdi."
+      ],
+      "b2": [
+        "Помолодев после отпуска, начальник вернулся в офис с множеством новых идей.",
+        "Ta'tildan keyin yasharib qolgan boshliq ofisga ko'plab yangi g'oyalar bilan qaytdi."
+      ],
+      "c1": [
+        "Состав сборной заметно помолодел, однако тренер уверен, что недостаток опыта игроки компенсируют энергией и скоростью.",
+        "Terma jamoa tarkibi sezilarli darajada yosharib qoldi, biroq murabbiy o'yinchilar tajriba yetishmasligini g'ayrat va tezlik bilan qoplashiga ishonadi."
+      ],
+      "c2": [
+        "После реставрации старый квартал словно помолодел, но местные жители, привыкшие к его облупленной прелести, ещё долго не могли узнать в нём родные улицы.",
+        "Ta'mirdan so'ng eski mavze go'yo yasharib qolgandek edi, ammo uning ko'chgan jozibasiga ko'nikkan mahalliy aholi uzoq vaqt unda qadrdon ko'chalarini taniy olmadi."
       ]
     },
     {
@@ -1938,6 +3458,22 @@
       "a2": [
         "В альбоме есть мои младенческие фотографии, где я совсем маленький.",
         "Albomda mening go'daklik suratlarim bor, ularda men juda kichkinaman."
+      ],
+      "b1": [
+        "Врач сказал, что младенческий сон должен быть долгим и спокойным.",
+        "Shifokor go'dakning uyqusi uzoq va osoyishta bo'lishi kerakligini aytdi."
+      ],
+      "b2": [
+        "Благодаря вакцинации младенческая смертность в стране за последние годы резко снизилась.",
+        "Emlash tufayli so'nggi yillarda mamlakatda go'daklar o'limi keskin kamaydi."
+      ],
+      "c1": [
+        "Младенческие воспоминания, как утверждают нейробиологи, не исчезают бесследно, а продолжают влиять на эмоциональные реакции взрослого человека.",
+        "Neyrobiologlarning ta'kidlashicha, go'daklik xotiralari izsiz yo'qolmaydi, balki katta yoshdagi insonning hissiy munosabatlariga ta'sir qilishda davom etadi."
+      ],
+      "c2": [
+        "Наша отрасль, по сути, всё ещё пребывает в младенческом состоянии: правила игры не устоялись, а большинство участников действует наугад, полагаясь скорее на интуицию, чем на опыт.",
+        "Bizning sohamiz, aslida, hali ham go'daklik holatida: o'yin qoidalari o'rnashmagan, ishtirokchilarning aksariyati esa tajribadan ko'ra ko'proq sezgiga tayanib, tavakkal harakat qiladi."
       ]
     },
     {
@@ -1954,6 +3490,22 @@
       "a2": [
         "Он рассказал нам о своей юношеской мечте стать лётчиком.",
         "U bizga uchuvchi bo'lish haqidagi yoshlik orzusi haqida gapirib berdi."
+      ],
+      "b1": [
+        "Брат играет в юношеской футбольной команде, которая тренируется каждый вечер.",
+        "Ukam har kuni kechqurun mashq qiladigan o'smirlar futbol jamoasida o'ynaydi."
+      ],
+      "b2": [
+        "Перечитывая свои юношеские стихи, писатель смеялся, но не решался их выбросить.",
+        "Yoshligida yozgan she'rlarini qayta o'qib, yozuvchi kulardi, lekin ularni tashlab yuborishga jur'at etmasdi."
+      ],
+      "c1": [
+        "Юношеский максимализм, свойственный многим выпускникам, со временем уступает место более взвешенному взгляду на жизнь.",
+        "Ko'plab bitiruvchilarga xos bo'lgan yoshlik maksimalizmi vaqt o'tishi bilan hayotga nisbatan ancha muvozanatli qarashga o'rin bo'shatadi."
+      ],
+      "c2": [
+        "Сохранить юношеский задор, не утратив при этом зрелой рассудительности, — редкий дар, которым, по общему признанию, в полной мере обладал этот неутомимый учёный.",
+        "Yoshlik shijoatini saqlab qolgan holda yetuk aql-idrokni yo'qotmaslik — kamyob iste'dod bo'lib, umumiy e'tirofga ko'ra, bu tinimsiz olim unga to'liq ega edi."
       ]
     },
     {
@@ -1970,6 +3522,22 @@
       "a2": [
         "В пожилом возрасте особенно важно регулярно ходить к врачу.",
         "Keksa yoshda shifokorga muntazam borish ayniqsa muhim."
+      ],
+      "b1": [
+        "Несмотря на пожилой возраст, наш сосед каждое утро бегает в парке.",
+        "Keksa yoshiga qaramay, qo'shnimiz har kuni ertalab bog'da yuguradi."
+      ],
+      "b2": [
+        "Люди, достигшие пожилого возраста, могут бесплатно посещать музеи и театры нашего города.",
+        "Keksa yoshga yetgan odamlar shahrimiz muzey va teatrlariga bepul tashrif buyurishlari mumkin."
+      ],
+      "c1": [
+        "Пожилой возраст, вопреки устойчивым стереотипам, вовсе не исключает освоения новых навыков, будь то иностранный язык или компьютер.",
+        "Barqaror stereotiplarga zid ravishda, keksa yosh yangi ko'nikmalarni, xoh chet tili, xoh kompyuter bo'lsin, o'zlashtirishni mutlaqo istisno qilmaydi."
+      ],
+      "c2": [
+        "Отношение общества к пожилому возрасту, по сути, служит зеркалом его ценностей: там, где старость окружена уважением, и молодость чувствует себя увереннее.",
+        "Jamiyatning keksa yoshga munosabati, aslida, uning qadriyatlari ko'zgusi bo'lib xizmat qiladi: qarilik hurmat bilan o'ralgan joyda yoshlar ham o'zini ishonchliroq his qiladi."
       ]
     },
     {
@@ -1988,6 +3556,22 @@
       "a2": [
         "Старшее поколение помнит, как раньше выглядел старый Ташкент.",
         "Katta avlod eski Toshkent ilgari qanday ko'rinishda bo'lganini eslaydi."
+      ],
+      "b1": [
+        "Старшее поколение в нашей семье до сих пор предпочитает читать газеты, а не новости в телефоне.",
+        "Oilamizdagi katta avlod hali ham telefondagi yangiliklarni emas, gazetalarni o'qishni afzal ko'radi."
+      ],
+      "b2": [
+        "Опыт, накопленный старшим поколением, может помочь молодым избежать многих ошибок.",
+        "Katta avlod to'plagan tajriba yoshlarga ko'plab xatolardan qochishga yordam berishi mumkin."
+      ],
+      "c1": [
+        "Старшее поколение, заставшее жизнь без мобильной связи, нередко с иронией наблюдает за зависимостью молодёжи от гаджетов.",
+        "Mobil aloqasiz hayotni ko'rgan katta avlod yoshlarning gadjetlarga qaramligini ko'pincha kinoya bilan kuzatadi."
+      ],
+      "c2": [
+        "Диалог со старшим поколением, если он ведётся без высокомерия с обеих сторон, способен обогатить молодых тем, чего не найдёшь ни в одной поисковой системе.",
+        "Katta avlod bilan muloqot, agar u ikki tomondan ham manmanliksiz olib borilsa, yoshlarni hech bir qidiruv tizimida topib bo'lmaydigan narsa bilan boyitishga qodir."
       ]
     },
     {
@@ -2006,6 +3590,22 @@
       "a2": [
         "Молодое поколение проводит больше времени в интернете, чем на улице.",
         "Yosh avlod ko'chaga qaraganda internetda ko'proq vaqt o'tkazadi."
+      ],
+      "b1": [
+        "Директор школы сказал, что молодое поколение должно знать историю своего города.",
+        "Maktab direktori yosh avlod o'z shahrining tarixini bilishi kerakligini aytdi."
+      ],
+      "b2": [
+        "Молодое поколение, выросшее со смартфонами в руках, иначе воспринимает понятие личного пространства.",
+        "Qo'lida smartfon bilan ulg'aygan yosh avlod shaxsiy makon tushunchasini boshqacha qabul qiladi."
+      ],
+      "c1": [
+        "Привлечь молодое поколение к классической музыке, как показал опыт филармонии, можно, лишь отказавшись от излишней официальности.",
+        "Filarmoniya tajribasi ko'rsatganidek, yosh avlodni klassik musiqaga jalb qilish faqat ortiqcha rasmiyatchilikdan voz kechgandagina mumkin."
+      ],
+      "c2": [
+        "Каждое молодое поколение склонно считать, что именно оно впервые открыло истину, и, быть может, без этой дерзкой уверенности мир попросту перестал бы меняться.",
+        "Har bir yosh avlod haqiqatni aynan o'zi birinchi bo'lib kashf etgan, deb hisoblashga moyil, va, ehtimol, bu dadil ishonchsiz dunyo shunchaki o'zgarishdan to'xtab qolgan bo'lardi."
       ]
     },
     {
@@ -2022,6 +3622,22 @@
       "a2": [
         "Свои детские годы я провёл в маленьком доме у реки.",
         "Bolalik yillarimni daryo bo'yidagi kichkina uyda o'tkazganman."
+      ],
+      "b1": [
+        "Дедушка любит вспоминать детские годы, которые он провёл в горах.",
+        "Bobom tog'larda o'tkazgan bolalik yillarini eslashni yaxshi ko'radi."
+      ],
+      "b2": [
+        "Детские годы композитора, прошедшие в музыкальной семье, во многом определили его будущий путь.",
+        "Bastakorning musiqiy oilada o'tgan bolalik yillari uning kelajakdagi yo'lini ko'p jihatdan belgilab berdi."
+      ],
+      "c1": [
+        "В автобиографии писатель подробно описывает детские годы, проведённые в старой махалле, с её шумными праздниками и неспешными вечерами.",
+        "Avtobiografiyasida yozuvchi eski mahallada o'tkazgan bolalik yillarini, uning shovqinli bayramlari va shoshilmas oqshomlari bilan batafsil tasvirlaydi."
+      ],
+      "c2": [
+        "Детские годы, увиденные сквозь дымку времени, неизбежно приобретают золотистый оттенок, и потому к воспоминаниям о «счастливом детстве» историку стоит относиться с осторожностью.",
+        "Vaqt tumani orqali ko'rilgan bolalik yillari muqarrar ravishda tilla rang tus oladi, shuning uchun tarixchi «baxtli bolalik» haqidagi xotiralarga ehtiyotkorlik bilan yondashishi kerak."
       ]
     },
     {
@@ -2038,6 +3654,22 @@
       "a2": [
         "Когда сын сделал первые шаги, вся семья радостно хлопала.",
         "O'g'lim birinchi qadamlarini qo'yganda, butun oila xursand bo'lib qarsak chaldi."
+      ],
+      "b1": [
+        "Мы сняли на видео, как наша дочь сделала первые шаги в саду у бабушки.",
+        "Qizimiz buvisining bog'ida birinchi qadamlarini qo'yganini videoga oldik."
+      ],
+      "b2": [
+        "Сделав первые шаги в бизнесе, Алишер понял, что без хорошего плана успеха не добиться.",
+        "Biznesda birinchi qadamlarini qo'ygach, Alisher yaxshi rejasiz muvaffaqiyatga erishib bo'lmasligini tushundi."
+      ],
+      "c1": [
+        "Первые шаги в профессии, сделанные под руководством опытного наставника, нередко определяют стиль работы специалиста на долгие годы.",
+        "Tajribali ustoz rahbarligida kasbda qo'yilgan birinchi qadamlar ko'pincha mutaxassisning ish uslubini uzoq yillarga belgilab beradi."
+      ],
+      "c2": [
+        "Искусственный интеллект пока делает лишь первые шаги в медицине, однако уже сейчас ясно, что он способен изменить само представление о том, как ставится диагноз.",
+        "Sun'iy intellekt tibbiyotda hozircha faqat birinchi qadamlarini qo'ymoqda, biroq hozirdanoq uning tashxis qanday qo'yilishi haqidagi tasavvurning o'zini o'zgartira olishi aniq."
       ]
     },
     {
@@ -2054,6 +3686,22 @@
       "a2": [
         "В аптеке можно купить детское питание, но в магазине оно дешевле.",
         "Dorixonadan bolalar ovqatini sotib olish mumkin, lekin do'konda u arzonroq."
+      ],
+      "b1": [
+        "В нашем супермаркете открыли отдел, где продают только детское питание.",
+        "Supermarketimizda faqat bolalar ovqati sotiladigan bo'lim ochildi."
+      ],
+      "b2": [
+        "Выбирая детское питание, родители всё чаще читают состав и избегают продуктов с сахаром.",
+        "Bolalar ovqatini tanlar ekan, ota-onalar tobora ko'proq tarkibini o'qib, shakarli mahsulotlardan qochishmoqda."
+      ],
+      "c1": [
+        "Производство детского питания, подлежащее особенно строгому контролю, требует соблюдения жёстких санитарных стандартов на каждом этапе.",
+        "Ayniqsa qattiq nazoratga olinadigan bolalar ovqati ishlab chiqarish har bir bosqichda qat'iy sanitariya standartlariga rioya qilishni talab qiladi."
+      ],
+      "c2": [
+        "Бабушки, вырастившие детей на домашних кашах и овощных пюре, нередко с недоверием относятся к баночному детскому питанию, хотя врачи и уверяют, что оно ничуть не хуже.",
+        "Bolalarni uy bo'tqalari va sabzavot pyuresi bilan o'stirgan buvilar ko'pincha bankadagi bolalar ovqatiga ishonchsizlik bilan qarashadi, garchi shifokorlar u sira ham yomon emasligiga ishontirsalar ham."
       ]
     }
   ],

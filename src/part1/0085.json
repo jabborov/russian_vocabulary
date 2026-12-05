@@ -18,6 +18,22 @@
       "a2": [
         "Выход на посадку изменили, и нам пришлось быстро идти в другой конец.",
         "Chiqish joyi o'zgartirildi va biz boshqa tomonga tez yurishga majbur bo'ldik."
+      ],
+      "b1": [
+        "Если вы не найдёте выход на посадку, спросите у сотрудника аэропорта.",
+        "Agar samolyotga chiqish joyini topa olmasangiz, aeroport xodimidan so'rang."
+      ],
+      "b2": [
+        "Выход на посадку закрывается за двадцать минут до вылета, поэтому опоздавших пассажиров на борт не пускают.",
+        "Samolyotga chiqish joyi uchishdan yigirma daqiqa oldin yopiladi, shuning uchun kechikkan yo'lovchilar bortga kiritilmaydi."
+      ],
+      "c1": [
+        "Выход на посадку, указанный в посадочном талоне, может быть изменён в последний момент, о чём пассажиров оповещают по громкой связи.",
+        "Bort talonida ko'rsatilgan samolyotga chiqish joyi so'nggi daqiqada o'zgartirilishi mumkin, bu haqda yo'lovchilarga baland ovozli aloqa orqali xabar beriladi."
+      ],
+      "c2": [
+        "Мчась через весь терминал к дальнему выходу на посадку с рюкзаком наперевес, Фаррух поклялся себе, что больше никогда не станет покупать кофе за десять минут до вылета.",
+        "Yelkasida ryukzak bilan butun terminal bo'ylab uzoqdagi samolyotga chiqish joyiga yugurib borayotgan Farrux endi hech qachon uchishdan o'n daqiqa oldin qahva sotib olmaslikka o'ziga qasam ichdi."
       ]
     },
     {
@@ -34,6 +50,22 @@
       "a2": [
         "Я распечатал посадочный талон дома, чтобы не стоять в очереди.",
         "Navbatda turmaslik uchun bortga chiqish talonini uyda chop etdim."
+      ],
+      "b1": [
+        "Я сохранил посадочный талон в телефоне, поэтому мне не нужна бумага.",
+        "Bort talonini telefonimda saqlab qo'ydim, shuning uchun menga qog'oz kerak emas."
+      ],
+      "b2": [
+        "Потеряв посадочный талон перед самым вылетом, пассажир был вынужден вернуться к стойке регистрации.",
+        "Uchish oldidan bort talonini yo'qotgan yo'lovchi ro'yxatdan o'tish peshtaxtasiga qaytishga majbur bo'ldi."
+      ],
+      "c1": [
+        "Электронный посадочный талон, получаемый при онлайн-регистрации, позволяет значительно сократить время, проведённое в аэропорту.",
+        "Onlayn ro'yxatdan o'tishda olinadigan elektron bort taloni aeroportda o'tkaziladigan vaqtni sezilarli darajada qisqartirish imkonini beradi."
+      ],
+      "c2": [
+        "Помятый посадочный талон, случайно найденный между страниц старой книги, внезапно вернул Нигору в то лето, когда она впервые улетела из дома навстречу неизвестности.",
+        "Eski kitob sahifalari orasidan tasodifan topilgan g'ijim bort taloni Nigorani to'satdan u birinchi marta uydan noma'lumlik sari uchib ketgan o'sha yozga qaytardi."
       ]
     },
     {
@@ -50,6 +82,22 @@
       "a2": [
         "У стойки регистрации стояла длинная очередь, и мы чуть не опоздали.",
         "Ro'yxatdan o'tish peshtaxtasida uzun navbat bor edi va biz sal bo'lmasa kechikdik."
+      ],
+      "b1": [
+        "Стойка регистрации на наш рейс открылась на час позже, чем обычно.",
+        "Reysimiz uchun ro'yxatdan o'tish peshtaxtasi odatdagidan bir soat kech ochildi."
+      ],
+      "b2": [
+        "Подойдя к стойке регистрации, мы узнали, что наш рейс перенесён на следующее утро.",
+        "Ro'yxatdan o'tish peshtaxtasiga yaqinlashib, reysimiz ertasi tongga ko'chirilganini bildik."
+      ],
+      "c1": [
+        "Стойки регистрации, всё чаще заменяемые автоматами самообслуживания, по-прежнему необходимы пассажирам с крупногабаритным багажом и детьми.",
+        "Tobora ko'proq o'z-o'ziga xizmat ko'rsatish avtomatlari bilan almashtirilayotgan ro'yxatdan o'tish peshtaxtalari katta bagajli va bolali yo'lovchilar uchun hamon zarur."
+      ],
+      "c2": [
+        "У стойки регистрации, где сплетались сотни судеб — командировки, свадьбы, расставания, — сотрудница с невозмутимой улыбкой взвешивала не только чемоданы, но и чужие надежды.",
+        "Yuzlab taqdirlar — xizmat safarlari, to'ylar, ayriliqlar chatishib ketgan ro'yxatdan o'tish peshtaxtasi yonida xodima xotirjam tabassum bilan nafaqat chamadonlarni, balki begonalarning umidlarini ham tortardi."
       ]
     },
     {
@@ -67,6 +115,22 @@
       "a2": [
         "Онлайн-регистрация открывается за сутки до вылета.",
         "Onlayn ro'yxatdan o'tish uchishdan bir kun oldin ochiladi."
+      ],
+      "b1": [
+        "Онлайн-регистрация очень удобна, потому что можно выбрать место заранее.",
+        "Onlayn ro'yxatdan o'tish juda qulay, chunki joyni oldindan tanlash mumkin."
+      ],
+      "b2": [
+        "Пройдя онлайн-регистрацию накануне вечером, мы приехали в аэропорт лишь за час до вылета.",
+        "Kecha kechqurun onlayn ro'yxatdan o'tib, aeroportga uchishdan atigi bir soat oldin keldik."
+      ],
+      "c1": [
+        "Онлайн-регистрация, ставшая стандартом для большинства авиакомпаний, тем не менее недоступна для некоторых категорий пассажиров, например путешествующих с животными.",
+        "Ko'pchilik aviakompaniyalar uchun standartga aylangan onlayn ro'yxatdan o'tish shunga qaramay yo'lovchilarning ayrim toifalari, masalan, hayvonlar bilan sayohat qiluvchilar uchun mavjud emas."
+      ],
+      "c2": [
+        "С появлением онлайн-регистрации исчезла добрая половина прежней аэропортовой суеты, а вместе с ней и тот волнующий ритуал, с которого когда-то начиналось каждое путешествие.",
+        "Onlayn ro'yxatdan o'tish paydo bo'lishi bilan avvalgi aeroport alg'ov-dalg'ovining yarmi yo'qoldi, u bilan birga bir paytlar har bir sayohat boshlanadigan o'sha hayajonli marosim ham g'oyib bo'ldi."
       ]
     },
     {
@@ -84,6 +148,22 @@
       "a2": [
         "Авиабилеты в Стамбул летом стоят намного дороже, чем зимой.",
         "Istanbulga aviachiptalar yozda qishdagidan ancha qimmat turadi."
+      ],
+      "b1": [
+        "Я каждый день проверяю цены, чтобы купить авиабилет подешевле.",
+        "Arzonroq aviachipta sotib olish uchun har kuni narxlarni tekshiraman."
+      ],
+      "b2": [
+        "Купив авиабилет за три месяца до поездки, мы сэкономили почти половину стоимости.",
+        "Safardan uch oy oldin aviachipta sotib olib, narxning deyarli yarmini tejab qoldik."
+      ],
+      "c1": [
+        "Стоимость авиабилетов, формируемая с учётом спроса, сезона и цен на топливо, может меняться несколько раз в течение одного дня.",
+        "Talab, mavsum va yoqilg'i narxlarini hisobga olgan holda shakllanadigan aviachiptalar narxi bir kun ichida bir necha marta o'zgarishi mumkin."
+      ],
+      "c2": [
+        "Авиабилет в один конец, купленный под влиянием минутного порыва, обернулся для Алишера переездом в другую страну и началом совершенно новой жизни.",
+        "Bir lahzalik ishtiyoq ta'sirida sotib olingan bir tomonga aviachipta Alisher uchun boshqa mamlakatga ko'chib o'tish va butunlay yangi hayotning boshlanishiga aylandi."
       ]
     },
     {
@@ -101,6 +181,22 @@
       "a2": [
         "Авиакомпания потеряла мой чемодан, но через два дня его нашли.",
         "Aviakompaniya chamadonimni yo'qotib qo'ydi, lekin ikki kundan keyin topishdi."
+      ],
+      "b1": [
+        "Мы выбрали авиакомпанию, которая разрешает брать два чемодана.",
+        "Ikki chamadon olishga ruxsat beradigan aviakompaniyani tanladik."
+      ],
+      "b2": [
+        "Авиакомпания, задержавшая рейс на шесть часов, предоставила пассажирам питание и бесплатный звонок.",
+        "Reysni olti soatga kechiktirgan aviakompaniya yo'lovchilarga ovqat va bepul qo'ng'iroq imkonini berdi."
+      ],
+      "c1": [
+        "Бюджетные авиакомпании, отказавшиеся от бесплатного питания и багажа, сделали перелёты доступными для гораздо более широкого круга людей.",
+        "Bepul ovqat va bagajdan voz kechgan arzon aviakompaniyalar parvozlarni ancha kengroq doiradagi odamlar uchun ochiq qildi."
+      ],
+      "c2": [
+        "Молодая авиакомпания, рискнувшая открыть рейсы в малоизвестные горные города, неожиданно для скептиков превратила их в модные направления для путешественников.",
+        "Kam tanilgan tog' shaharlariga reyslar ochishga jur'at etgan yosh aviakompaniya skeptiklar kutmagan holda ularni sayohatchilar uchun moda yo'nalishlarga aylantirdi."
       ]
     },
     {
@@ -120,6 +216,22 @@
       "a2": [
         "В детстве Алишер мечтал стать лётчиком, как его дедушка.",
         "Bolaligida Alisher bobosiga o'xshab uchuvchi bo'lishni orzu qilgan."
+      ],
+      "b1": [
+        "Лётчик рассказал детям, как управлять самолётом в плохую погоду.",
+        "Uchuvchi bolalarga yomon ob-havoda samolyotni qanday boshqarishni aytib berdi."
+      ],
+      "b2": [
+        "Проработав лётчиком тридцать лет, дедушка до сих пор узнаёт тип самолёта по звуку двигателя.",
+        "O'ttiz yil uchuvchi bo'lib ishlagan bobom hozirgacha samolyot turini dvigatel tovushidan taniydi."
+      ],
+      "c1": [
+        "Профессия лётчика, требующая безупречного здоровья и хладнокровия, всегда окружена ореолом романтики и уважения.",
+        "Benuqson sog'liq va sovuqqonlikni talab qiladigan uchuvchi kasbi doimo romantika va hurmat nuri bilan o'ralgan."
+      ],
+      "c2": [
+        "Старый лётчик, повидавший и полярные льды, и пустынные бури, говорил, что небо прощает многое, кроме самонадеянности, и этот урок он вынес из каждого своего полёта.",
+        "Qutb muzlarini ham, cho'l bo'ronlarini ham ko'rgan keksa uchuvchi osmon ko'p narsani kechiradi, faqat o'ziga haddan tashqari ishonishni emas, derdi va bu saboqni har bir parvozidan olib chiqqan edi."
       ]
     },
     {
@@ -137,6 +249,22 @@
       "a2": [
         "Стюардесса попросила всех пассажиров пристегнуть ремни.",
         "Styuardessa barcha yo'lovchilardan kamarlarni taqishni so'radi."
+      ],
+      "b1": [
+        "Моя сестра работает стюардессой и часто летает в Дубай.",
+        "Opam styuardessa bo'lib ishlaydi va tez-tez Dubayga uchadi."
+      ],
+      "b2": [
+        "Заметив, что пассажирке стало плохо, стюардесса быстро принесла воду и вызвала врача.",
+        "Yo'lovchi ayolning ahvoli yomonlashganini payqagan styuardessa tezda suv olib keldi va shifokorni chaqirdi."
+      ],
+      "c1": [
+        "Стюардесса, прошедшая серьёзную подготовку по оказанию первой помощи и эвакуации, отвечает прежде всего за безопасность, а не за сервис.",
+        "Birinchi yordam ko'rsatish va evakuatsiya bo'yicha jiddiy tayyorgarlikdan o'tgan styuardessa birinchi navbatda xizmat uchun emas, balki xavfsizlik uchun javob beradi."
+      ],
+      "c2": [
+        "Неизменно улыбающаяся стюардесса, скрывающая за безупречной выправкой бессонные ночи и смену часовых поясов, стала в массовой культуре символом недостижимого гламура.",
+        "Benuqson qaddi-qomati ortida uyqusiz tunlar va soat mintaqalari almashinuvini yashiradigan doimo jilmayib turuvchi styuardessa ommaviy madaniyatda erishib bo'lmas jozibaning ramziga aylandi."
       ]
     },
     {
@@ -156,6 +284,22 @@
       "a2": [
         "Стюард принёс мне одеяло, потому что в салоне было холодно.",
         "Styuard menga adyol olib keldi, chunki salonda sovuq edi."
+      ],
+      "b1": [
+        "Стюард сказал, что ужин будут разносить через полчаса.",
+        "Styuard kechki ovqat yarim soatdan keyin tarqatilishini aytdi."
+      ],
+      "b2": [
+        "Помогая пожилой пассажирке убрать сумку на полку, стюард терпеливо отвечал на её вопросы.",
+        "Keksa yo'lovchi ayolga sumkasini javonga qo'yishga yordam berayotgan styuard uning savollariga sabr bilan javob berardi."
+      ],
+      "c1": [
+        "Старший стюард, координирующий работу всего кабинного экипажа, первым докладывает командиру о готовности салона к взлёту.",
+        "Butun kabina ekipaji ishini muvofiqlashtiruvchi katta styuard salonning havoga ko'tarilishga tayyorligi haqida komandirga birinchi bo'lib xabar beradi."
+      ],
+      "c2": [
+        "Невозмутимый стюард, разливавший чай в разгар болтанки так, словно стоял на твёрдой земле, вызывал у притихших пассажиров почти суеверное восхищение.",
+        "Chayqalish avjida ham go'yo qattiq yerda turgandek choy quyayotgan xotirjam styuard jim bo'lib qolgan yo'lovchilarda deyarli irimga yaqin hayrat uyg'otardi."
       ]
     },
     {
@@ -175,6 +319,22 @@
       "a2": [
         "Бортпроводники показали, как надевать спасательный жилет.",
         "Bort kuzatuvchilari qutqaruv nimchasini qanday kiyishni ko'rsatishdi."
+      ],
+      "b1": [
+        "Бортпроводник попросил меня поднять спинку кресла перед посадкой.",
+        "Bort kuzatuvchisi qo'nishdan oldin o'rindiq suyanchig'ini ko'tarishimni so'radi."
+      ],
+      "b2": [
+        "Чтобы стать бортпроводником, нужно знать иностранный язык и пройти медицинскую комиссию.",
+        "Bort kuzatuvchisi bo'lish uchun chet tilini bilish va tibbiy ko'rikdan o'tish kerak."
+      ],
+      "c1": [
+        "Бортпроводники, действующие в экстренной ситуации чётко и слаженно, способны за девяносто секунд эвакуировать всех пассажиров самолёта.",
+        "Favqulodda vaziyatda aniq va hamjihat harakat qiladigan bort kuzatuvchilari to'qson soniyada samolyotning barcha yo'lovchilarini evakuatsiya qila oladi."
+      ],
+      "c2": [
+        "За годы полётов бортпроводник научился безошибочно распознавать в толпе пассажиров тех, кто боится, и находить для каждого из них слово, способное унять дрожь.",
+        "Parvozlar yillari davomida bort kuzatuvchisi yo'lovchilar to'dasidan qo'rqayotganlarni adashmay tanib olishni va ularning har biri uchun titroqni bosa oladigan so'z topishni o'rgandi."
       ]
     },
     {
@@ -191,6 +351,22 @@
       "a2": [
         "Командир экипажа сообщил, что мы приземлимся на двадцать минут раньше.",
         "Ekipaj komandiri yigirma daqiqa oldin qo'nishimizni ma'lum qildi."
+      ],
+      "b1": [
+        "Командир экипажа поблагодарил пассажиров за то, что они выбрали эту авиакомпанию.",
+        "Ekipaj komandiri yo'lovchilarga bu aviakompaniyani tanlaganlari uchun minnatdorchilik bildirdi."
+      ],
+      "b2": [
+        "Получив сообщение о грозе, командир экипажа принял решение облететь её стороной.",
+        "Momaqaldiroq haqida xabar olgan ekipaj komandiri uni chetlab o'tishga qaror qildi."
+      ],
+      "c1": [
+        "Командир экипажа, несущий полную ответственность за жизнь пассажиров, вправе отказаться от вылета, если считает погодные условия опасными.",
+        "Yo'lovchilar hayoti uchun to'liq javobgar bo'lgan ekipaj komandiri ob-havo sharoitini xavfli deb hisoblasa, uchishdan bosh tortishga haqli."
+      ],
+      "c2": [
+        "Спокойный, чуть хрипловатый голос командира экипажа, объявившего о вынужденной посадке, подействовал на салон лучше любых успокоительных, и паника так и не началась.",
+        "Majburiy qo'nish haqida e'lon qilgan ekipaj komandirining xotirjam, biroz xirildoq ovozi salonga har qanday tinchlantiruvchi doridan yaxshiroq ta'sir qildi va vahima boshlanmadi ham."
       ]
     },
     {
@@ -208,6 +384,22 @@
       "a2": [
         "Диспетчер разрешил самолёту взлёт только через полчаса.",
         "Dispetcher samolyotga faqat yarim soatdan keyin uchishga ruxsat berdi."
+      ],
+      "b1": [
+        "Диспетчер сообщил пилоту, что полоса свободна.",
+        "Dispetcher uchuvchiga yo'lak bo'shligini xabar qildi."
+      ],
+      "b2": [
+        "Работая в ночную смену, диспетчер аэропорта одновременно следит за десятками самолётов в небе.",
+        "Tungi smenada ishlayotgan aeroport dispetcheri bir vaqtning o'zida osmondagi o'nlab samolyotlarni kuzatib boradi."
+      ],
+      "c1": [
+        "Диспетчер, обнаруживший опасное сближение двух бортов, своевременно изменил их курс и тем самым предотвратил катастрофу.",
+        "Ikki bortning xavfli yaqinlashuvini aniqlagan dispetcher o'z vaqtida ularning yo'nalishini o'zgartirdi va shu bilan halokatning oldini oldi."
+      ],
+      "c2": [
+        "Диспетчер, ни разу не поднимавшийся в кабину самолёта, знал небо над городом лучше иного пилота: каждый эшелон, каждый коридор жил в его памяти, как улицы родного квартала.",
+        "Bir marta ham samolyot kabinasiga chiqmagan dispetcher shahar osmonini ba'zi uchuvchilardan yaxshiroq bilardi: har bir eshelon, har bir yo'lak uning xotirasida ona mahallasining ko'chalaridek yashardi."
       ]
     },
     {
@@ -225,6 +417,22 @@
       "a2": [
         "Таможенник спросил, сколько денег я везу с собой.",
         "Bojxona xodimi o'zim bilan qancha pul olib ketayotganimni so'radi."
+      ],
+      "b1": [
+        "Таможенник попросил меня открыть сумку и показать, что внутри.",
+        "Bojxonachi mendan sumkani ochib, ichida nima borligini ko'rsatishni so'radi."
+      ],
+      "b2": [
+        "Обнаружив в чемодане незадекларированные часы, таможенник составил протокол.",
+        "Chamadondan deklaratsiya qilinmagan soatni topgan bojxonachi bayonnoma tuzdi."
+      ],
+      "c1": [
+        "Опытный таможенник, ориентируясь на поведение пассажира, нередко безошибочно определяет, кто пытается скрыть запрещённые предметы.",
+        "Tajribali bojxonachi yo'lovchining xatti-harakatiga qarab, kim taqiqlangan narsalarni yashirishga urinayotganini ko'pincha adashmay aniqlaydi."
+      ],
+      "c2": [
+        "Пограничная станция, где скучающий таможенник неторопливо листал паспорта под стрекот кузнечиков, казалась последним островком неспешности перед суетой большого мира.",
+        "Zerikkan bojxonachi chigirtkalar chirillashi ostida pasportlarni shoshilmasdan varaqlayotgan chegara stansiyasi katta dunyo shovqinidan oldingi shoshilmaslikning so'nggi orolchasiday tuyulardi."
       ]
     },
     {
@@ -241,6 +449,22 @@
       "a2": [
         "Я выбрал место у окна, чтобы посмотреть на горы сверху.",
         "Tog'larni yuqoridan tomosha qilish uchun deraza yonidagi joyni tanladim."
+      ],
+      "b1": [
+        "Сын всегда просит место у окна, потому что любит смотреть на облака.",
+        "O'g'lim doim deraza yonidagi joyni so'raydi, chunki bulutlarni tomosha qilishni yaxshi ko'radi."
+      ],
+      "b2": [
+        "Заняв место у окна, Дилноза всю дорогу фотографировала заснеженные вершины Памира.",
+        "Deraza yonidagi joyni egallagan Dilnoza butun yo'l davomida Pomirning qorli cho'qqilarini suratga oldi."
+      ],
+      "c1": [
+        "Место у окна, позволяющее любоваться видами и спокойно спать, не тревожимым соседями, по-прежнему остаётся самым востребованным в салоне.",
+        "Manzaralardan zavqlanish va qo'shnilar bezovta qilmagan holda tinch uxlash imkonini beradigan deraza yonidagi joy salonda hamon eng talabgir bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Отвоевав у младшего брата место у окна, мальчик прижался лбом к холодному стеклу и с замиранием сердца следил, как родной город превращается в россыпь огоньков.",
+        "Ukasidan deraza yonidagi joyni tortib olgan bola peshonasini sovuq oynaga bosib, ona shahri chiroqlar sochilmasiga aylanayotganini yuragi hapqirib kuzatardi."
       ]
     },
     {
@@ -258,6 +482,22 @@
       "a2": [
         "Место у прохода удобнее, если в полёте часто вставать.",
         "Agar parvozda tez-tez turish kerak bo'lsa, yo'lak yonidagi joy qulayroq."
+      ],
+      "b1": [
+        "Пожалуйста, не оставляйте сумки в проходе, это опасно.",
+        "Iltimos, sumkalarni yo'lakda qoldirmang, bu xavfli."
+      ],
+      "b2": [
+        "Сидя у прохода, высокий пассажир мог хотя бы немного вытянуть ноги во время долгого полёта.",
+        "Yo'lak yonida o'tirgan baland bo'yli yo'lovchi uzoq parvoz davomida hech bo'lmaganda oyoqlarini biroz cho'za olardi."
+      ],
+      "c1": [
+        "Узкий проход между креслами, загромождённый тележкой с напитками, превращает простой поход в туалет в настоящее испытание.",
+        "Ichimliklar aravachasi bilan to'sib qo'yilgan o'rindiqlar orasidagi tor yo'lak hojatxonaga oddiy borishni haqiqiy sinovga aylantiradi."
+      ],
+      "c2": [
+        "Пассажиры, едва погасло табло, ринулись в проход с таким нетерпением, будто выигранные полминуты способны были что-то изменить в их судьбе.",
+        "Tablo o'chishi bilanoq yo'lovchilar yutib olingan yarim daqiqa ularning taqdirida nimanidir o'zgartira oladigandek shunday sabrsizlik bilan yo'lakka otilishdi."
       ]
     },
     {
@@ -277,6 +517,22 @@
       "a2": [
         "Во время взлёта у меня всегда закладывает уши.",
         "Uchish paytida doim qulog'im bitib qoladi."
+      ],
+      "b1": [
+        "Перед взлётом стюардесса проверила, все ли пристегнули ремни.",
+        "Havoga ko'tarilishdan oldin styuardessa hamma kamarlarni taqqanini tekshirdi."
+      ],
+      "b2": [
+        "Взлёт был отложен на час, поскольку на полосе проводились работы по очистке от снега.",
+        "Havoga ko'tarilish bir soatga qoldirildi, chunki yo'lakda qordan tozalash ishlari olib borilayotgan edi."
+      ],
+      "c1": [
+        "Взлёт и посадка, считающиеся наиболее сложными этапами полёта, требуют от экипажа предельной концентрации и слаженности действий.",
+        "Parvozning eng murakkab bosqichlari hisoblangan havoga ko'tarilish va qo'nish ekipajdan eng yuqori diqqat va harakatlar hamjihatligini talab qiladi."
+      ],
+      "c2": [
+        "Стремительный взлёт карьеры молодого режиссёра, о котором писали все газеты, оказался столь же кратким, сколь и ослепительным.",
+        "Barcha gazetalar yozgan yosh rejissyor karyerasining shiddatli ko'tarilishi qanchalik ko'zni qamashtiruvchi bo'lsa, shunchalik qisqa bo'lib chiqdi."
       ]
     },
     {
@@ -298,6 +554,22 @@
       "a2": [
         "После приземления пассажиры начали аплодировать пилотам.",
         "Qo'nishdan keyin yo'lovchilar uchuvchilarga qarsak chala boshlashdi."
+      ],
+      "b1": [
+        "После приземления я сразу позвонил маме, что всё хорошо.",
+        "Qo'nishdan keyin darhol onamga hammasi yaxshi ekanini aytib qo'ng'iroq qildim."
+      ],
+      "b2": [
+        "Из-за сильного бокового ветра приземление оказалось жёстким, однако никто из пассажиров не пострадал.",
+        "Kuchli yon shamol tufayli qo'nish qattiq bo'ldi, biroq yo'lovchilardan hech kim jabrlanmadi."
+      ],
+      "c1": [
+        "Мягкое приземление, выполненное в условиях плотного тумана, стало свидетельством высочайшего мастерства экипажа.",
+        "Quyuq tuman sharoitida amalga oshirilgan yumshoq qo'nish ekipajning eng yuksak mahoratidan dalolat bo'ldi."
+      ],
+      "c2": [
+        "Возвращение к будничной жизни после месяца странствий напоминало жёсткое приземление: реальность встретила Фарруха счетами, дедлайнами и непрочитанными письмами.",
+        "Bir oylik sayohatdan keyin kundalik hayotga qaytish qattiq qo'nishga o'xshardi: haqiqat Farruxni hisob-kitoblar, muddatlar va o'qilmagan xatlar bilan kutib oldi."
       ]
     },
     {
@@ -315,6 +587,22 @@
       "a2": [
         "Из-за задержки рейса мы пропустили стыковку в Москве.",
         "Reys kechikkani sababli Moskvadagi ulanish reysiga ulgurmadik."
+      ],
+      "b1": [
+        "Авиакомпания извинилась за задержку и дала нам бесплатный обед.",
+        "Aviakompaniya kechikish uchun uzr so'radi va bizga bepul tushlik berdi."
+      ],
+      "b2": [
+        "Задержка рейса, вызванная техническими неполадками, растянулась на целую ночь.",
+        "Texnik nosozliklar sabab bo'lgan reys kechikishi butun bir tunga cho'zildi."
+      ],
+      "c1": [
+        "При задержке вылета более чем на определённое время авиаперевозчик обязан обеспечить пассажиров питанием и, при необходимости, гостиницей.",
+        "Uchish ma'lum vaqtdan ko'proq kechikkanda aviatashuvchi yo'lovchilarni ovqat va zarur bo'lsa, mehmonxona bilan ta'minlashi shart."
+      ],
+      "c2": [
+        "Многочасовая задержка, поначалу казавшаяся катастрофой, подарила двум незнакомцам долгий разговор в зале ожидания, переросший со временем в крепкую дружбу.",
+        "Dastlab halokatdek tuyulgan ko'p soatlik kechikish ikki notanish odamga kutish zalida uzoq suhbat hadya etdi, bu suhbat vaqt o'tib mustahkam do'stlikka aylandi."
       ]
     },
     {
@@ -331,6 +619,22 @@
       "a2": [
         "Ручная кладь не должна весить больше семи килограммов.",
         "Qo'l yuki yetti kilogrammdan ortiq bo'lmasligi kerak."
+      ],
+      "b1": [
+        "Если ручная кладь слишком большая, её придётся сдать в багаж.",
+        "Agar qo'l yuki juda katta bo'lsa, uni bagajga topshirishga to'g'ri keladi."
+      ],
+      "b2": [
+        "Путешествуя только с ручной кладью, мы не теряли время у багажной ленты.",
+        "Faqat qo'l yuki bilan sayohat qilib, bagaj lentasi yonida vaqt yo'qotmadik."
+      ],
+      "c1": [
+        "Требования к размерам ручной клади, различающиеся у разных авиакомпаний, нередко становятся причиной споров у выхода на посадку.",
+        "Turli aviakompaniyalarda farq qiladigan qo'l yuki o'lchamlariga oid talablar ko'pincha samolyotga chiqish joyida nizolarga sabab bo'ladi."
+      ],
+      "c2": [
+        "Искусство укладывать недельный гардероб в крошечную ручную кладь Нигора довела до совершенства, считая, что истинная свобода путешественника измеряется лёгкостью его рюкзака.",
+        "Bir haftalik kiyimlarni kichkina qo'l yukiga joylash san'atini Nigora mukammallikka yetkazdi, chunki u sayohatchining haqiqiy erkinligi ryukzakning yengilligi bilan o'lchanadi, deb hisoblardi."
       ]
     },
     {
@@ -348,6 +652,22 @@
       "a2": [
         "Мы переложили вещи в другую сумку, чтобы не платить за перевес.",
         "Ortiqcha vazn uchun to'lamaslik uchun narsalarni boshqa sumkaga o'tkazdik."
+      ],
+      "b1": [
+        "У меня был перевес три килограмма, и я заплатил двадцать долларов.",
+        "Menda uch kilogramm ortiqcha vazn bor edi va yigirma dollar to'ladim."
+      ],
+      "b2": [
+        "Обнаружив перевес, сотрудница предложила нам переложить часть вещей в ручную кладь.",
+        "Ortiqcha vaznni aniqlagan xodima bizga narsalarning bir qismini qo'l yukiga o'tkazishni taklif qildi."
+      ],
+      "c1": [
+        "Плата за перевес, взимаемая за каждый лишний килограмм, порой превышает стоимость самого билета, особенно у бюджетных перевозчиков.",
+        "Har bir ortiqcha kilogramm uchun olinadigan ortiqcha vazn to'lovi ba'zan, ayniqsa arzon tashuvchilarda, chiptaning o'zi narxidan oshib ketadi."
+      ],
+      "c2": [
+        "Возвращаясь из Ташкента с дынями, курагой и бабушкиными банками варенья, Алишер заранее смирился с неизбежным перевесом, ибо отказаться от родительских гостинцев было немыслимо.",
+        "Toshkentdan qovunlar, o'rik qoqisi va buvisining murabbo bankalari bilan qaytayotgan Alisher muqarrar ortiqcha vaznga oldindan ko'nib qo'ydi, chunki ota-onaning sovg'alaridan voz kechish aqlga sig'mas edi."
       ]
     },
     {
@@ -364,6 +684,22 @@
       "a2": [
         "Мы долго стояли у багажной ленты, но мой чемодан так и не появился.",
         "Bagaj lentasi yonida uzoq turdik, lekin chamadonim baribir ko'rinmadi."
+      ],
+      "b1": [
+        "Багажная лента сломалась, поэтому чемоданы выдавали вручную.",
+        "Bagaj lentasi buzilib qoldi, shuning uchun chamadonlar qo'lda berildi."
+      ],
+      "b2": [
+        "Сняв с багажной ленты чужой чемодан, турист только в отеле понял свою ошибку.",
+        "Bagaj lentasidan birovning chamadonini olgan turist xatosini faqat mehmonxonada tushundi."
+      ],
+      "c1": [
+        "Багажные ленты, оснащённые системой автоматической сортировки, позволяют обрабатывать тысячи единиц багажа в час.",
+        "Avtomatik saralash tizimi bilan jihozlangan bagaj lentalari soatiga minglab bagaj birligini qayta ishlash imkonini beradi."
+      ],
+      "c2": [
+        "Наблюдать за медленно вращающейся багажной лентой, на которой всё не появляется твой чемодан, — одно из тех испытаний терпения, которые знакомы каждому путешественнику.",
+        "Sening chamadoning hech paydo bo'lmayotgan sekin aylanayotgan bagaj lentasini kuzatish har bir sayohatchiga tanish bo'lgan sabr sinovlaridan biridir."
       ]
     },
     {
@@ -380,6 +716,22 @@
       "a2": [
         "Я положил все чемоданы на багажную тележку и пошёл к выходу.",
         "Barcha chamadonlarni bagaj aravachasiga qo'yib, chiqishga yo'l oldim."
+      ],
+      "b1": [
+        "Багажная тележка была тяжёлой, и папа помог маме её толкать.",
+        "Bagaj aravachasi og'ir edi, dadam onamga uni itarishga yordam berdi."
+      ],
+      "b2": [
+        "Нагрузив багажную тележку доверху, семья с трудом протиснулась через толпу встречающих.",
+        "Bagaj aravachasini liq to'ldirgan oila kutib oluvchilar olomoni orasidan zo'rg'a o'tib oldi."
+      ],
+      "c1": [
+        "Бесплатные багажные тележки, предоставляемые не во всех аэропортах, существенно облегчают жизнь пассажирам с детьми и крупным багажом.",
+        "Barcha aeroportlarda ham taqdim etilmaydigan bepul bagaj aravachalari bolali va katta bagajli yo'lovchilar hayotini sezilarli darajada yengillashtiradi."
+      ],
+      "c2": [
+        "Скрипучая багажная тележка с упрямым колесом, норовившим свернуть влево, превратила путь до стоянки такси в маленькую комедию, над которой мы потом смеялись весь отпуск.",
+        "Chapga burilishga intiladigan o'jar g'ildirakli g'ichirlaydigan bagaj aravachasi taksi to'xtash joyigacha bo'lgan yo'lni kichik komediyaga aylantirdi, keyin butun ta'til davomida bunga kulib yurdik."
       ]
     },
     {
@@ -396,6 +748,22 @@
       "a2": [
         "Багажная полка над моим местом уже была занята.",
         "Joyim ustidagi bagaj javoni allaqachon band edi."
+      ],
+      "b1": [
+        "Я не мог дотянуться до багажной полки, и стюард мне помог.",
+        "Yuk javoniga qo'lim yetmadi, styuard menga yordam berdi."
+      ],
+      "b2": [
+        "Открывая багажную полку после посадки, будьте осторожны: вещи могли сместиться во время полёта.",
+        "Qo'nishdan keyin yuk javonini ochayotganda ehtiyot bo'ling: parvoz davomida narsalar siljigan bo'lishi mumkin."
+      ],
+      "c1": [
+        "Нехватка места на багажных полках, вызванная стремлением пассажиров избежать платы за багаж, стала одной из главных причин задержек при посадке.",
+        "Yo'lovchilarning bagaj to'lovidan qochishga intilishi sabab bo'lgan yuk javonlaridagi joy yetishmovchiligi samolyotga chiqishdagi kechikishlarning asosiy sabablaridan biriga aylandi."
+      ],
+      "c2": [
+        "Борьба за место на багажной полке, разворачивающаяся в первые минуты посадки, способна многое рассказать о характере человека — о его терпении, вежливости и умении уступать.",
+        "Samolyotga chiqishning dastlabki daqiqalarida avj oladigan yuk javonidagi joy uchun kurash inson xarakteri — uning sabri, xushmuomalaligi va yon bera olishi haqida ko'p narsani aytib bera oladi."
       ]
     },
     {
@@ -412,6 +780,22 @@
       "a2": [
         "Выдача багажа заняла почти час, потому что прилетело три рейса.",
         "Bagajni berish deyarli bir soat oldi, chunki uchta reys qo'ngan edi."
+      ],
+      "b1": [
+        "В зоне выдачи багажа мы встретили наших соседей, которые летели тем же рейсом.",
+        "Bagaj berish joyida xuddi shu reysda uchgan qo'shnilarimizni uchratdik."
+      ],
+      "b2": [
+        "Выдача багажа задержалась из-за нехватки грузчиков, и пассажирам пришлось ждать больше часа.",
+        "Yuk tashuvchilar yetishmasligi tufayli bagaj berish kechikdi va yo'lovchilar bir soatdan ko'proq kutishga majbur bo'ldi."
+      ],
+      "c1": [
+        "Своевременная выдача багажа, напрямую влияющая на впечатление от поездки, является одним из ключевых показателей качества работы аэропорта.",
+        "Safar taassurotiga bevosita ta'sir qiladigan bagajni o'z vaqtida berish aeroport ishi sifatining asosiy ko'rsatkichlaridan biri hisoblanadi."
+      ],
+      "c2": [
+        "В зале выдачи багажа, где уставшие путешественники молча вглядывались в чёрный зев транспортёра, царила та особая тишина ожидания, что знакома лишь вокзалам и больничным коридорам.",
+        "Charchagan sayohatchilar transportyorning qora og'ziga jimgina tikilib turgan bagaj berish zalida faqat vokzallar va kasalxona yo'laklariga tanish bo'lgan o'sha o'ziga xos kutish sukunati hukm surardi."
       ]
     },
     {
@@ -428,6 +812,22 @@
       "a2": [
         "На паспортном контроле меня спросили, зачем я приехал.",
         "Pasport nazoratida mendan nima uchun kelganimni so'rashdi."
+      ],
+      "b1": [
+        "Паспортный контроль занял полчаса, потому что работало только одно окно.",
+        "Pasport nazorati yarim soat vaqt oldi, chunki faqat bitta oyna ishlayotgan edi."
+      ],
+      "b2": [
+        "Пройдя паспортный контроль, мы наконец смогли спокойно выпить кофе перед вылетом.",
+        "Pasport nazoratidan o'tib, nihoyat uchishdan oldin bemalol qahva ichishga muvaffaq bo'ldik."
+      ],
+      "c1": [
+        "Автоматизированный паспортный контроль, основанный на распознавании лиц, позволяет существенно сократить очереди в крупных международных аэропортах.",
+        "Yuzni tanishga asoslangan avtomatlashtirilgan pasport nazorati yirik xalqaro aeroportlarda navbatlarni sezilarli darajada qisqartirish imkonini beradi."
+      ],
+      "c2": [
+        "Миновав паспортный контроль, путешественник оказывается в странном нейтральном пространстве, где он уже покинул одну страну, но ещё не попал в другую.",
+        "Pasport nazoratidan o'tgan sayohatchi g'alati neytral hududga tushib qoladi: u yerda u bir mamlakatni allaqachon tark etgan, ammo hali boshqasiga yetib bormagan bo'ladi."
       ]
     },
     {
@@ -445,6 +845,22 @@
       "a2": [
         "На досмотре мне пришлось снять ремень и обувь.",
         "Ko'rikda kamarimni va poyabzalimni yechishga to'g'ri keldi."
+      ],
+      "b1": [
+        "Перед досмотром нужно выложить телефон и ноутбук в отдельный лоток.",
+        "Ko'rikdan oldin telefon va noutbukni alohida lotokka qo'yish kerak."
+      ],
+      "b2": [
+        "Досмотр ручной клади, проводимый с помощью рентгена, занимает всего несколько секунд.",
+        "Rentgen yordamida o'tkaziladigan qo'l yuki ko'rigi bor-yo'g'i bir necha soniya davom etadi."
+      ],
+      "c1": [
+        "Ужесточение правил досмотра, последовавшее за рядом инцидентов, существенно увеличило время, которое пассажиры проводят в аэропорту.",
+        "Bir qator hodisalardan keyin ko'rik qoidalarining qattiqlashtirilishi yo'lovchilarning aeroportda o'tkazadigan vaqtini sezilarli darajada oshirdi."
+      ],
+      "c2": [
+        "Процедура досмотра, при которой путешественник, стоя в носках и придерживая брюки без ремня, покорно поднимает руки, — едва ли не самое смиренное мгновение современного странствия.",
+        "Sayohatchi paypoqda turib, kamarsiz shimini ushlagancha itoatkorlik bilan qo'llarini ko'taradigan ko'rik tartibi zamonaviy sayohatning deyarli eng muloyim daqiqasidir."
       ]
     },
     {
@@ -462,6 +878,22 @@
       "a2": [
         "На табло написали, что наш рейс задерживается на час.",
         "Tabloda reysimiz bir soatga kechikayotgani yozildi."
+      ],
+      "b1": [
+        "Я не видел номер нашего выхода на табло, поэтому спросил у охранника.",
+        "Tabloda chiqish joyimiz raqamini ko'rmadim, shuning uchun qo'riqchidan so'radim."
+      ],
+      "b2": [
+        "Увидев на табло слово «отменён», пассажиры бросились к стойке авиакомпании.",
+        "Tabloda «bekor qilindi» degan so'zni ko'rgan yo'lovchilar aviakompaniya peshtaxtasiga otilishdi."
+      ],
+      "c1": [
+        "Информационное табло, обновляемое в режиме реального времени, позволяет пассажирам своевременно узнавать об изменениях в расписании.",
+        "Real vaqt rejimida yangilanadigan axborot tablosi yo'lovchilarga jadvaldagi o'zgarishlar haqida o'z vaqtida bilib olish imkonini beradi."
+      ],
+      "c2": [
+        "Старое табло с перещёлкивающимися буквами, чей шелест напоминал шум крыльев, было для мальчика окном в мир, где Рим, Каир и Пекин отделялись друг от друга лишь одной строкой.",
+        "Shitirlashi qanot shovqinini eslatadigan, harflari shiqirlab almashadigan eski tablo bola uchun Rim, Qohira va Pekin bir-biridan faqat bir qator bilan ajralib turadigan dunyoga ochilgan deraza edi."
       ]
     },
     {
@@ -479,6 +911,22 @@
       "a2": [
         "Если лететь транзитом, билет будет дешевле, но дорога дольше.",
         "Agar tranzit orqali uchsang, chipta arzonroq, lekin yo'l uzoqroq bo'ladi."
+      ],
+      "b1": [
+        "Мы летели транзитом через Стамбул, и у нас было пять часов свободного времени.",
+        "Biz Istanbul orqali tranzit uchdik va besh soat bo'sh vaqtimiz bor edi."
+      ],
+      "b2": [
+        "Пассажирам, следующим транзитом, не нужно получать визу, если они не выходят из аэропорта.",
+        "Tranzit bilan ketayotgan yo'lovchilar aeroportdan chiqmasalar, viza olishlari shart emas."
+      ],
+      "c1": [
+        "Транзит грузов через территорию страны, приносящий значительные доходы в бюджет, требует развитой транспортной инфраструктуры.",
+        "Mamlakat hududi orqali yuklar tranziti byudjetga katta daromad keltiradi va rivojlangan transport infratuzilmasini talab qiladi."
+      ],
+      "c2": [
+        "Многочасовой ночной транзит в огромном пустом аэропорту превращает путешественника в призрака, бесцельно бродящего между закрытыми магазинами и спящими незнакомцами.",
+        "Ulkan bo'm-bo'sh aeroportdagi ko'p soatlik tungi tranzit sayohatchini yopiq do'konlar va uxlayotgan notanishlar orasida maqsadsiz kezib yurgan arvohga aylantiradi."
       ]
     },
     {
@@ -495,6 +943,22 @@
       "a2": [
         "Прямой рейс в Сеул стоит дороже, но экономит много времени.",
         "Seulga to'g'ridan-to'g'ri reys qimmatroq, lekin ko'p vaqtni tejaydi."
+      ],
+      "b1": [
+        "Я бы взял прямой рейс, но он был слишком дорогой.",
+        "To'g'ridan-to'g'ri reysni olgan bo'lardim, lekin u juda qimmat edi."
+      ],
+      "b2": [
+        "После открытия прямого рейса из Ташкента в Сеул поток туристов между странами заметно вырос.",
+        "Toshkentdan Seulga to'g'ridan-to'g'ri reys ochilgandan keyin mamlakatlar o'rtasidagi turistlar oqimi sezilarli darajada oshdi."
+      ],
+      "c1": [
+        "Прямые рейсы, исключающие утомительные пересадки, особенно ценятся деловыми путешественниками, для которых время дороже денег.",
+        "Charchatuvchi o'tishlarni istisno qiluvchi to'g'ridan-to'g'ri reyslarni ayniqsa vaqt puldan qimmatroq bo'lgan ishbilarmon sayohatchilar qadrlaydi."
+      ],
+      "c2": [
+        "Появление прямого рейса в маленький горный город, о котором прежде знали лишь альпинисты, стало для местных жителей одновременно благословением и испытанием.",
+        "Ilgari faqat alpinistlar biladigan kichik tog' shahriga to'g'ridan-to'g'ri reysning paydo bo'lishi mahalliy aholi uchun bir vaqtning o'zida ham ne'mat, ham sinov bo'ldi."
       ]
     },
     {
@@ -512,6 +976,22 @@
       "a2": [
         "В бизнес-классе кресла шире, а еда гораздо вкуснее.",
         "Biznes-klassda o'rindiqlar kengroq, ovqat esa ancha mazaliroq."
+      ],
+      "b1": [
+        "Начальник всегда летает бизнес-классом, а мы — экономом.",
+        "Boshliq doim biznes-klassda uchadi, biz esa ekonomda."
+      ],
+      "b2": [
+        "Получив бесплатное повышение до бизнес-класса, Фаррух впервые смог выспаться во время перелёта.",
+        "Biznes-klassga bepul ko'tarilgan Farrux birinchi marta parvoz davomida to'yib uxlay oldi."
+      ],
+      "c1": [
+        "Бизнес-класс, приносящий авиакомпаниям значительную долю прибыли, становится ареной ожесточённой конкуренции в сфере комфорта и сервиса.",
+        "Aviakompaniyalarga foydaning katta qismini keltiradigan biznes-klass qulaylik va xizmat sohasidagi shiddatli raqobat maydoniga aylanmoqda."
+      ],
+      "c2": [
+        "Пролетев однажды бизнес-классом, человек с трудом возвращается в тесноту эконома, и этот маленький урок о природе привычек запоминается надолго.",
+        "Bir marta biznes-klassda uchgan odam ekonomning torligiga zo'rg'a qaytadi va odatlarning tabiati haqidagi bu kichik saboq uzoq esda qoladi."
       ]
     },
     {
@@ -529,6 +1009,22 @@
       "a2": [
         "В эконом-классе было тесно, но полёт прошёл спокойно.",
         "Ekonom-klassda tor edi, lekin parvoz tinch o'tdi."
+      ],
+      "b1": [
+        "Билет в эконом-класс включает только ручную кладь и воду.",
+        "Ekonom-klass chiptasi faqat qo'l yuki va suvni o'z ichiga oladi."
+      ],
+      "b2": [
+        "Проведя двенадцать часов в эконом-классе, пассажиры вышли из самолёта уставшими и помятыми.",
+        "Ekonom-klassda o'n ikki soat o'tkazgan yo'lovchilar samolyotdan charchagan va ezilgan holda chiqishdi."
+      ],
+      "c1": [
+        "Сокращение расстояния между рядами в эконом-классе, продиктованное стремлением авиакомпаний увеличить вместимость, вызывает всё больше жалоб пассажиров.",
+        "Aviakompaniyalarning sig'imni oshirishga intilishidan kelib chiqqan ekonom-klassda qatorlar orasidagi masofaning qisqarishi yo'lovchilarning tobora ko'proq shikoyatlariga sabab bo'lmoqda."
+      ],
+      "c2": [
+        "Эконом-класс — это своего рода демократия высоты: здесь, плечом к плечу, студенты, бабушки и бизнесмены одинаково мучаются с крошечными столиками и пластиковыми вилками.",
+        "Ekonom-klass — bu o'ziga xos balandlik demokratiyasi: bu yerda talabalar, buvilar va biznesmenlar yelkama-yelka bir xilda kichkina stolchalar va plastik vilkalar bilan qiynalishadi."
       ]
     },
     {
@@ -546,6 +1042,22 @@
       "a2": [
         "Перед посадкой мы услышали, как самолёт выпускает шасси.",
         "Qo'nishdan oldin samolyot shassisini chiqarayotganini eshitdik."
+      ],
+      "b1": [
+        "Когда самолёт убрал шасси, стало тише.",
+        "Samolyot shassini yig'ib olgach, tinchroq bo'ldi."
+      ],
+      "b2": [
+        "Шасси, не вышедшее вовремя из-за неисправности, заставило экипаж сделать несколько кругов над аэродромом.",
+        "Nosozlik tufayli o'z vaqtida chiqmagan shassi ekipajni aerodrom ustida bir necha marta aylanishga majbur qildi."
+      ],
+      "c1": [
+        "Шасси современного авиалайнера, рассчитанное на огромные нагрузки при посадке, проходит тщательную проверку перед каждым вылетом.",
+        "Qo'nish paytida ulkan yuklamalarga mo'ljallangan zamonaviy avialaynerning shassisi har bir uchish oldidan puxta tekshiruvdan o'tkaziladi."
+      ],
+      "c2": [
+        "Глухой удар шасси о бетон, после которого салон облегчённо выдыхал, всегда казался Нигоре самым честным звуком путешествия — звуком возвращения на землю.",
+        "Shassining betonga gumburlab urilishi, undan keyin salon yengil nafas olardi, Nigoraga doim sayohatning eng samimiy tovushi — yerga qaytish tovushidek tuyulardi."
       ]
     },
     {
@@ -563,6 +1075,22 @@
       "a2": [
         "На экскурсии в музее сын подержал настоящий штурвал самолёта.",
         "Muzeydagi ekskursiyada o'g'lim samolyotning haqiqiy shturvalini ushlab ko'rdi."
+      ],
+      "b1": [
+        "Если бы я был пилотом, я бы никогда не отпустил штурвал.",
+        "Agar men uchuvchi bo'lganimda, shturvalni hech qachon qo'yib yubormasdim."
+      ],
+      "b2": [
+        "Крепко сжимая штурвал, капитан уверенно вёл яхту через высокие волны.",
+        "Shturvalni mahkam siqib, kapitan yaxtani baland to'lqinlar orqali ishonch bilan boshqarardi."
+      ],
+      "c1": [
+        "В современных самолётах традиционный штурвал всё чаще заменяется боковой ручкой управления, связанной с электронной системой.",
+        "Zamonaviy samolyotlarda an'anaviy shturval tobora ko'proq elektron tizim bilan bog'langan yon boshqaruv dastasi bilan almashtirilmoqda."
+      ],
+      "c2": [
+        "Взяв в свои руки штурвал семейного бизнеса в тяжёлые времена, младшая дочь сумела провести его сквозь кризис, не растеряв ни доверия партнёров, ни уважения сотрудников.",
+        "Og'ir paytlarda oilaviy biznes shturvalini o'z qo'liga olgan kenja qiz hamkorlarning ishonchini ham, xodimlarning hurmatini ham yo'qotmay, uni inqirozdan olib o'tishga muvaffaq bo'ldi."
       ]
     },
     {
@@ -580,6 +1108,22 @@
       "a2": [
         "Когда началась турбулентность, стюардессы перестали разносить напитки.",
         "Turbulentlik boshlanganda styuardessalar ichimlik tarqatishni to'xtatishdi."
+      ],
+      "b1": [
+        "Командир сказал, что турбулентность скоро закончится.",
+        "Komandir chayqalish tez orada tugashini aytdi."
+      ],
+      "b2": [
+        "Попав в зону сильной турбулентности, самолёт несколько минут резко раскачивался из стороны в сторону.",
+        "Kuchli turbulentlik zonasiga tushib qolgan samolyot bir necha daqiqa u yoqdan-bu yoqqa keskin chayqaldi."
+      ],
+      "c1": [
+        "Турбулентность, несмотря на неприятные ощущения, крайне редко представляет реальную угрозу для современного самолёта, рассчитанного на значительные нагрузки.",
+        "Turbulentlik yoqimsiz his-tuyg'ularga qaramay, katta yuklamalarga mo'ljallangan zamonaviy samolyot uchun juda kamdan-kam haqiqiy xavf tug'diradi."
+      ],
+      "c2": [
+        "Экономическая турбулентность последних лет приучила предпринимателей к мысли, что стабильность — не данность, а редкая и хрупкая передышка.",
+        "So'nggi yillardagi iqtisodiy notinchlik tadbirkorlarni barqarorlik berilgan narsa emas, balki noyob va mo'rt nafas rostlash ekanligi haqidagi fikrga o'rgatdi."
       ]
     },
     {
@@ -597,6 +1141,22 @@
       "a2": [
         "Пока мы спускались по трапу, начался сильный дождь.",
         "Trapdan tushayotganimizda kuchli yomg'ir boshlandi."
+      ],
+      "b1": [
+        "Бабушка медленно поднималась по трапу, и внук держал её за руку.",
+        "Buvim trapdan sekin ko'tarilardi, nevarasi esa uning qo'lidan ushlab turardi."
+      ],
+      "b2": [
+        "Спустившись по трапу, делегация направилась к ожидавшим её машинам.",
+        "Trapdan tushgan delegatsiya uni kutib turgan mashinalar tomon yo'l oldi."
+      ],
+      "c1": [
+        "Подача трапа к самолёту, приземлившемуся на дальней стоянке, нередко задерживается, особенно в часы пиковой нагрузки аэропорта.",
+        "Uzoqdagi to'xtash joyiga qo'ngan samolyotga trap berish ko'pincha, ayniqsa aeroportning eng gavjum soatlarida kechikadi."
+      ],
+      "c2": [
+        "Ступив с трапа в обжигающий полуденный зной Самарканда, путешественник сразу понял, что строки старинных поэтов о раскалённом солнце Востока вовсе не были преувеличением.",
+        "Trapdan Samarqandning kuydiruvchi peshin jaziramasiga qadam qo'ygan sayohatchi qadimiy shoirlarning Sharqning qizigan quyoshi haqidagi satrlari aslo mubolag'a emasligini darhol tushundi."
       ]
     },
     {
@@ -613,6 +1173,22 @@
       "a2": [
         "Самолёт долго ехал по взлётной полосе, прежде чем взлететь.",
         "Samolyot havoga ko'tarilishdan oldin uchish-qo'nish yo'lagida uzoq yurdi."
+      ],
+      "b1": [
+        "Пока мы ждали, самолёт стоял на взлётной полосе почти час.",
+        "Biz kutayotganimizda samolyot uchish-qo'nish yo'lagida qariyb bir soat turdi."
+      ],
+      "b2": [
+        "Взлётную полосу закрыли на несколько часов, пока снегоуборочные машины расчищали её после метели.",
+        "Bo'rondan keyin qor tozalash mashinalari uchish-qo'nish yo'lagini tozalayotgan paytda u bir necha soatga yopildi."
+      ],
+      "c1": [
+        "Строительство второй взлётной полосы, предусмотренное планом развития аэропорта, позволит вдвое увеличить количество принимаемых рейсов.",
+        "Aeroportni rivojlantirish rejasida ko'zda tutilgan ikkinchi uchish-qo'nish yo'lagining qurilishi qabul qilinadigan reyslar sonini ikki baravar oshirish imkonini beradi."
+      ],
+      "c2": [
+        "Мокрая взлётная полоса, отражавшая огни посадочных фонарей, тянулась в темноту, словно сверкающая дорога, ведущая не в соседний город, а прямо к звёздам.",
+        "Qo'nish chiroqlarining nurlarini aks ettirgan ho'l uchish-qo'nish yo'lagi qo'shni shaharga emas, balki to'g'ri yulduzlarga olib boruvchi yaltiroq yo'ldek qorong'ilikka cho'zilib ketgandi."
       ]
     },
     {
@@ -630,6 +1206,22 @@
       "a2": [
         "После полёта пилот разрешил детям зайти в кабину.",
         "Parvozdan keyin uchuvchi bolalarga kabinaga kirishga ruxsat berdi."
+      ],
+      "b1": [
+        "Пилоты закрыли дверь кабины, и самолёт начал движение.",
+        "Uchuvchilar kabina eshigini yopishdi va samolyot harakatlana boshladi."
+      ],
+      "b2": [
+        "Дверь в кабину пилотов, усиленная после ряда инцидентов, теперь открывается только изнутри.",
+        "Bir qator hodisalardan keyin mustahkamlangan uchuvchilar kabinasi eshigi endi faqat ichkaridan ochiladi."
+      ],
+      "c1": [
+        "Кабина современного авиалайнера, насыщенная электроникой и дисплеями, разительно отличается от тесных кабин первых самолётов с их стрелочными приборами.",
+        "Elektronika va displeylarga to'la zamonaviy avialayner kabinasi strelkali asboblari bo'lgan birinchi samolyotlarning tor kabinalaridan keskin farq qiladi."
+      ],
+      "c2": [
+        "Из кабины, залитой мягким светом приборов, ночное небо казалось бездонным океаном, а редкие огоньки городов внизу — затерянными в нём островами.",
+        "Asboblarning yumshoq nuriga cho'mgan kabinadan tungi osmon tubsiz okeandek, pastdagi shaharlarning siyrak chiroqlari esa unda adashib qolgan orollardek tuyulardi."
       ]
     },
     {
@@ -647,6 +1239,22 @@
       "a2": [
         "На борту самолёта нельзя курить и пользоваться зажигалкой.",
         "Samolyot bortida chekish va zajigalkadan foydalanish mumkin emas."
+      ],
+      "b1": [
+        "Командир сказал, что на борту сто двадцать пассажиров.",
+        "Komandir bortda bir yuz yigirma yo'lovchi borligini aytdi."
+      ],
+      "b2": [
+        "Поднявшись на борт последним, опоздавший пассажир под недовольными взглядами пробрался к своему месту.",
+        "Bortga oxirgi bo'lib chiqqan kechikkan yo'lovchi norozi nigohlar ostida o'z joyiga o'tib oldi."
+      ],
+      "c1": [
+        "На борту воздушного судна действуют строгие правила, нарушение которых может повлечь административную или даже уголовную ответственность.",
+        "Havo kemasi bortida qat'iy qoidalar amal qiladi, ularni buzish ma'muriy yoki hatto jinoiy javobgarlikka olib kelishi mumkin."
+      ],
+      "c2": [
+        "Оставшись за бортом событий из-за долгой болезни, Алишер с удивлением обнаружил, что мир прекрасно обходился без него, и это открытие одновременно огорчило и освободило его.",
+        "Uzoq kasallik tufayli voqealardan chetda qolib ketgan Alisher dunyo usiz ham bemalol yashaganini hayrat bilan kashf etdi va bu kashfiyot uni bir vaqtning o'zida ham xafa qildi, ham ozod qildi."
       ]
     },
     {
@@ -663,6 +1271,22 @@
       "a2": [
         "Сначала наденьте кислородную маску на себя, а потом на ребёнка.",
         "Avval kislorod niqobini o'zingizga, keyin bolaga taqing."
+      ],
+      "b1": [
+        "Стюардесса показала, как надевать кислородную маску, если упадёт давление.",
+        "Styuardessa bosim tushib ketsa, kislorod niqobini qanday kiyishni ko'rsatdi."
+      ],
+      "b2": [
+        "Кислородные маски, выпавшие из-под потолка, напугали пассажиров, хотя самолёт благополучно снизился.",
+        "Shiftdan tushib kelgan kislorod niqoblari yo'lovchilarni qo'rqitib yubordi, garchi samolyot muvaffaqiyatli pasaygan bo'lsa ham."
+      ],
+      "c1": [
+        "Кислородная маска, автоматически выпадающая при разгерметизации салона, обеспечивает пассажира кислородом на время экстренного снижения.",
+        "Salon germetikligi buzilganda avtomatik tushadigan kislorod niqobi favqulodda pasayish vaqtida yo'lovchini kislorod bilan ta'minlaydi."
+      ],
+      "c2": [
+        "Правило «сначала наденьте кислородную маску на себя» давно вышло за пределы авиации и стало метафорой простой истины: нельзя заботиться о других, совсем забыв о себе.",
+        "«Avval kislorod niqobini o'zingizga kiying» qoidasi allaqachon aviatsiya doirasidan chiqib, oddiy haqiqatning metaforasiga aylandi: o'zingni butunlay unutib, boshqalarga g'amxo'rlik qilib bo'lmaydi."
       ]
     },
     {
@@ -679,6 +1303,22 @@
       "a2": [
         "Пассажиры у аварийного выхода должны помогать экипажу.",
         "Favqulodda chiqish yonidagi yo'lovchilar ekipajga yordam berishlari kerak."
+      ],
+      "b1": [
+        "Я люблю сидеть у аварийного выхода, потому что там больше места для ног.",
+        "Favqulodda chiqish yonida o'tirishni yaxshi ko'raman, chunki u yerda oyoq uchun joy ko'proq."
+      ],
+      "b2": [
+        "Пассажирам, сидящим у аварийного выхода, бортпроводник подробно объяснил, как открывать дверь.",
+        "Favqulodda chiqish yonida o'tirgan yo'lovchilarga bort kuzatuvchisi eshikni qanday ochishni batafsil tushuntirdi."
+      ],
+      "c1": [
+        "Места у аварийного выхода не предоставляются детям, пожилым людям и пассажирам с ограниченными возможностями, поскольку в случае эвакуации они должны помогать экипажу.",
+        "Favqulodda chiqish yonidagi joylar bolalar, keksalar va imkoniyati cheklangan yo'lovchilarga berilmaydi, chunki evakuatsiya holatida ular ekipajga yordam berishi kerak."
+      ],
+      "c2": [
+        "В любом сложном деле разумно заранее знать, где находится аварийный выход, — не из малодушия, а из той трезвой предусмотрительности, что отличает зрелого человека от безрассудного.",
+        "Har qanday murakkab ishda favqulodda chiqish qayerdaligini oldindan bilish oqilona — qo'rqoqlikdan emas, balki yetuk insonni telbadan ajratib turadigan o'sha hushyor uzoqni ko'ra bilishdan."
       ]
     },
     {
@@ -696,6 +1336,22 @@
       "a2": [
         "Если вы везёте больше десяти тысяч долларов, нужна декларация.",
         "Agar o'n ming dollardan ko'p olib ketayotgan bo'lsangiz, deklaratsiya kerak."
+      ],
+      "b1": [
+        "Я не знал, что нужно заполнить декларацию, и вернулся к стойке.",
+        "Deklaratsiya to'ldirish kerakligini bilmasdim va peshtaxtaga qaytdim."
+      ],
+      "b2": [
+        "Заполнив декларацию на английском языке, туристка указала всю сумму наличных денег.",
+        "Deklaratsiyani ingliz tilida to'ldirgan turist ayol naqd pulning butun summasini ko'rsatdi."
+      ],
+      "c1": [
+        "Таможенная декларация, содержащая заведомо ложные сведения, может стать основанием для наложения крупного штрафа и конфискации товара.",
+        "Bila turib yolg'on ma'lumotlarni o'z ichiga olgan bojxona deklaratsiyasi katta jarima solish va tovarni musodara qilish uchun asos bo'lishi mumkin."
+      ],
+      "c2": [
+        "Громкие декларации о любви к родному городу ничего не стоят, если за ними не следует ни одного дела — ни посаженного дерева, ни убранного двора.",
+        "Ona shaharga muhabbat haqidagi baland ovozli bayonotlar, agar ulardan keyin birorta ham ish — ekilgan daraxt ham, tozalangan hovli ham bo'lmasa, hech narsaga arzimaydi."
       ]
     },
     {
@@ -713,6 +1369,22 @@
       "a2": [
         "В чемодане туриста нашли контрабанду, и его задержали.",
         "Turistning chamadonidan kontrabanda topildi va uni ushlab qolishdi."
+      ],
+      "b1": [
+        "Таможенники сказали, что эти старые монеты считаются контрабандой.",
+        "Bojxonachilar bu eski tangalar kontrabanda hisoblanishini aytishdi."
+      ],
+      "b2": [
+        "Борясь с контрабандой, таможня внедрила новые сканеры для проверки грузов.",
+        "Kontrabandaga qarshi kurashib, bojxona yuklarni tekshirish uchun yangi skanerlarni joriy qildi."
+      ],
+      "c1": [
+        "Контрабанда предметов искусства, наносящая непоправимый ущерб культурному наследию, преследуется по закону во всех цивилизованных странах.",
+        "Madaniy merosga tuzatib bo'lmaydigan zarar yetkazadigan san'at buyumlari kontrabandasi barcha sivilizatsiyalashgan mamlakatlarda qonun bilan ta'qib qilinadi."
+      ],
+      "c2": [
+        "В портовых городах прошлого контрабанда была не просто преступлением, а целым образом жизни, окружённым легендами, тайными тропами и особым кодексом чести.",
+        "O'tmishdagi port shaharlarida kontrabanda shunchaki jinoyat emas, balki afsonalar, yashirin so'qmoqlar va o'ziga xos sharaf kodeksi bilan o'ralgan butun bir turmush tarzi edi."
       ]
     },
     {
@@ -732,6 +1404,22 @@
       "a2": [
         "До отправления поезда в аэропорт осталось десять минут.",
         "Aeroportga poyezd jo'nashiga o'n daqiqa qoldi."
+      ],
+      "b1": [
+        "До отправления автобуса в аэропорт осталось пятнадцать минут.",
+        "Aeroportga avtobus jo'nashiga o'n besh daqiqa qoldi."
+      ],
+      "b2": [
+        "Отправление поезда задержали на полчаса, потому что на станции ремонтировали пути.",
+        "Poyezdning jo'nashi yarim soatga kechiktirildi, chunki stansiyada yo'llar ta'mirlanayotgan edi."
+      ],
+      "c1": [
+        "Точное время отправления, указанное в билете, может быть скорректировано перевозчиком, о чём пассажиры уведомляются заблаговременно.",
+        "Chiptada ko'rsatilgan aniq jo'nash vaqti tashuvchi tomonidan o'zgartirilishi mumkin, bu haqda yo'lovchilar oldindan xabardor qilinadi."
+      ],
+      "c2": [
+        "Минуты перед отправлением, когда всё уже сказано, а поезд ещё стоит, — пожалуй, самые мучительные в любом прощании, ибо в них нет ни встречи, ни расставания.",
+        "Hamma gap aytib bo'lingan, ammo poyezd hali turgan jo'nash oldidagi daqiqalar har qanday xayrlashuvdagi eng azobli daqiqalardir, chunki ularda na uchrashuv, na ayriliq bor."
       ]
     },
     {
@@ -749,6 +1437,22 @@
       "a2": [
         "Раньше на месте этого парка был старый аэродром.",
         "Ilgari bu bog' o'rnida eski aerodrom bo'lgan."
+      ],
+      "b1": [
+        "Дедушка рассказывал, что работал на военном аэродроме в молодости.",
+        "Bobom yoshligida harbiy aerodromda ishlaganini aytib berardi."
+      ],
+      "b2": [
+        "Превращённый в музей старый аэродром ежегодно принимает тысячи любителей авиации.",
+        "Muzeyga aylantirilgan eski aerodrom har yili minglab aviatsiya ixlosmandlarini qabul qiladi."
+      ],
+      "c1": [
+        "Небольшие аэродромы, используемые для сельскохозяйственной авиации и спортивных полётов, играют важную роль в развитии отдалённых регионов.",
+        "Qishloq xo'jaligi aviatsiyasi va sport parvozlari uchun foydalaniladigan kichik aerodromlar olis hududlarni rivojlantirishda muhim rol o'ynaydi."
+      ],
+      "c2": [
+        "Заброшенный аэродром, поросший полынью и диким маком, хранил в трещинах бетона память о тех временах, когда отсюда поднимались в небо первые смельчаки.",
+        "Shuvoq va yovvoyi ko'knori bosib ketgan tashlandiq aerodrom beton yoriqlarida bu yerdan osmonga ilk jasurlar ko'tarilgan zamonlar xotirasini saqlab qolgandi."
       ]
     },
     {
@@ -766,6 +1470,22 @@
       "a2": [
         "В новом аэровокзале много кафе и удобных кресел.",
         "Yangi aerovokzalda ko'plab kafe va qulay o'rindiqlar bor."
+      ],
+      "b1": [
+        "Мы приехали в аэровокзал рано, поэтому успели позавтракать.",
+        "Aerovokzalga erta keldik, shuning uchun nonushta qilishga ulgurdik."
+      ],
+      "b2": [
+        "Построенный в прошлом веке аэровокзал недавно отреставрировали, сохранив его исторический облик.",
+        "O'tgan asrda qurilgan aerovokzal yaqinda tarixiy qiyofasi saqlangan holda ta'mirlandi."
+      ],
+      "c1": [
+        "Новый аэровокзальный комплекс, рассчитанный на миллионы пассажиров в год, стал важнейшим элементом транспортной инфраструктуры региона, а старый аэровокзал отдали под музей.",
+        "Yiliga millionlab yo'lovchiga mo'ljallangan yangi aerovokzal majmuasi mintaqa transport infratuzilmasining muhim elementiga aylandi, eski aerovokzal esa muzeyga berildi."
+      ],
+      "c2": [
+        "Гулкий аэровокзал провинциального города с его единственным буфетом и выцветшими плакатами казался застывшим во времени, словно забытым самой эпохой стремительных перелётов.",
+        "Yagona bufeti va rangi o'chgan plakatlari bilan viloyat shahrining jarangdor aerovokzali go'yo tezkor parvozlar davrining o'zi tomonidan unutilgandek, vaqt ichida qotib qolganday tuyulardi."
       ]
     },
     {
@@ -783,6 +1503,22 @@
       "a2": [
         "Этот авиалайнер может взять на борт четыреста пассажиров.",
         "Bu avialayner bortga to'rt yuz yo'lovchini olishi mumkin."
+      ],
+      "b1": [
+        "Новый авиалайнер, который купила наша авиакомпания, очень тихий.",
+        "Aviakompaniyamiz sotib olgan yangi avialayner juda shovqinsiz."
+      ],
+      "b2": [
+        "Огромный авиалайнер, рассчитанный на пятьсот пассажиров, плавно оторвался от земли.",
+        "Besh yuz yo'lovchiga mo'ljallangan ulkan avialayner ravon yerdan uzildi."
+      ],
+      "c1": [
+        "Современные авиалайнеры, изготовленные с применением композитных материалов, потребляют значительно меньше топлива, чем их предшественники.",
+        "Kompozit materiallardan foydalanib ishlab chiqarilgan zamonaviy avialaynerlar o'zidan oldingilariga qaraganda ancha kam yoqilg'i sarflaydi."
+      ],
+      "c2": [
+        "Серебристый авиалайнер, оставляя за собой тонкий белый след, медленно таял в вечернем небе, унося с собой чьи-то надежды, разлуки и обещания вернуться.",
+        "Ortida ingichka oq iz qoldirgan kumushrang avialayner kimlarningdir umidlari, ayriliqlari va qaytish va'dalarini olib ketgancha kechki osmonda asta-sekin erib borardi."
       ]
     },
     {
@@ -800,6 +1536,22 @@
       "a2": [
         "Мой брат решил связать жизнь с авиацией и стал инженером.",
         "Akam hayotini aviatsiya bilan bog'lashga qaror qilib, muhandis bo'ldi."
+      ],
+      "b1": [
+        "Брат с детства интересуется авиацией и собирает модели самолётов.",
+        "Akam bolaligidan aviatsiyaga qiziqadi va samolyot modellarini yig'adi."
+      ],
+      "b2": [
+        "Развитие гражданской авиации сделало путешествия между континентами доступными для миллионов людей.",
+        "Fuqaro aviatsiyasining rivojlanishi qit'alar o'rtasidagi sayohatlarni millionlab odamlar uchun ochiq qildi."
+      ],
+      "c1": [
+        "Авиация, ставшая одним из крупнейших источников выбросов углекислого газа, вынуждена искать экологически чистые альтернативы традиционному топливу.",
+        "Karbonat angidrid chiqindilarining eng yirik manbalaridan biriga aylangan aviatsiya an'anaviy yoqilg'iga ekologik toza muqobillar izlashga majbur."
+      ],
+      "c2": [
+        "История авиации — это прежде всего история человеческой дерзости, ведь каждый полёт первых пионеров неба был вызовом не только законам физики, но и здравому смыслу.",
+        "Aviatsiya tarixi — bu birinchi navbatda inson jasoratining tarixi, chunki osmonning ilk kashshoflarining har bir parvozi nafaqat fizika qonunlariga, balki sog'lom aqlga ham da'vat edi."
       ]
     },
     {
@@ -817,6 +1569,22 @@
       "a2": [
         "В дьюти-фри мы купили подарки для коллег, потому что там дешевле.",
         "Dyuti-fridan hamkasblarimizga sovg'alar oldik, chunki u yerda arzonroq."
+      ],
+      "b1": [
+        "В дьюти-фри я всегда покупаю шоколад для коллег.",
+        "Dyuti-frida har doim hamkasblarim uchun shokolad sotib olaman."
+      ],
+      "b2": [
+        "Побродив по магазинам дьюти-фри, мы поняли, что многие товары там не дешевле, чем в городе.",
+        "Dyuti-fri do'konlarini aylanib chiqib, u yerdagi ko'p mahsulotlar shahardagidan arzon emasligini tushundik."
+      ],
+      "c1": [
+        "Магазины дьюти-фри, расположенные в зоне после паспортного контроля, освобождены от уплаты ряда налогов, что позволяет им предлагать более низкие цены.",
+        "Pasport nazoratidan keyingi hududda joylashgan dyuti-fri do'konlari bir qator soliqlarni to'lashdan ozod qilingan, bu ularga pastroq narxlarni taklif qilish imkonini beradi."
+      ],
+      "c2": [
+        "Сверкающие витрины дьюти-фри, через которые аэропорт хитро проводит каждого пассажира, превращают ожидание рейса в тщательно спланированное искушение.",
+        "Aeroport har bir yo'lovchini ayyorlik bilan olib o'tadigan dyuti-frining yaltiroq vitrinalari reysni kutishni puxta rejalashtirilgan vasvasaga aylantiradi."
       ]
     },
     {
@@ -833,6 +1601,22 @@
       "a2": [
         "В зале ожидания было много людей, и мы не нашли свободных мест.",
         "Kutish zalida odam ko'p edi va bo'sh joy topa olmadik."
+      ],
+      "b1": [
+        "В зале ожидания есть розетки, поэтому я зарядил телефон.",
+        "Kutish zalida rozetkalar bor, shuning uchun telefonimni quvvatladim."
+      ],
+      "b2": [
+        "Проведя всю ночь в зале ожидания из-за отменённого рейса, пассажиры утром едва держались на ногах.",
+        "Bekor qilingan reys tufayli butun tunni kutish zalida o'tkazgan yo'lovchilar ertalab oyoqda zo'rg'a turishardi."
+      ],
+      "c1": [
+        "Зал ожидания, оборудованный зонами для отдыха, детскими комнатами и рабочими местами, призван сделать время перед вылетом максимально комфортным.",
+        "Dam olish zonalari, bolalar xonalari va ish joylari bilan jihozlangan kutish zali uchish oldidagi vaqtni imkon qadar qulay qilishga mo'ljallangan."
+      ],
+      "c2": [
+        "Зал ожидания — удивительное место, где незнакомцы из разных концов света на несколько часов становятся соседями, делятся зарядками и историями, чтобы потом навсегда раствориться в толпе.",
+        "Kutish zali — dunyoning turli burchaklaridan kelgan notanishlar bir necha soatga qo'shniga aylanib, quvvatlagich va hikoyalar bilan bo'lishib, keyin olomonda butunlay g'oyib bo'ladigan ajoyib joy."
       ]
     },
     {
@@ -850,6 +1634,22 @@
       "a2": [
         "Встречающие стояли с цветами и табличками с именами.",
         "Kutib oluvchilar gullar va ismlar yozilgan taxtachalar bilan turishardi."
+      ],
+      "b1": [
+        "Встречающие, которые приехали рано, пили кофе в кафе у выхода.",
+        "Erta kelgan kutib oluvchilar chiqish yonidagi kafeda qahva ichishardi."
+      ],
+      "b2": [
+        "Протиснувшись сквозь толпу встречающих, Дилноза наконец увидела отца с огромным букетом роз.",
+        "Kutib oluvchilar olomoni orasidan siqilib o'tgan Dilnoza nihoyat katta atirgul guldastasi bilan otasini ko'rdi."
+      ],
+      "c1": [
+        "Встречающих просят не заходить в зону прилёта, а ожидать пассажиров за ограждением, чтобы не создавать заторов у выхода.",
+        "Kutib oluvchilardan chiqishda tirbandlik yaratmaslik uchun kelish zonasiga kirmasdan, yo'lovchilarni to'siq ortida kutish so'raladi."
+      ],
+      "c2": [
+        "Лица встречающих в зале прилёта — пожалуй, самое честное зрелище на свете: в них нет ни притворства, ни усталости, только чистое, ничем не замутнённое ожидание.",
+        "Kelish zalidagi kutib oluvchilarning yuzlari, ehtimol, dunyodagi eng samimiy manzaradir: ularda na yolg'on, na charchoq bor, faqat hech narsa bilan loyqalanmagan sof kutish."
       ]
     },
     {
@@ -867,6 +1667,22 @@
       "a2": [
         "На аэроэкспрессе можно доехать до центра за полчаса.",
         "Aeroekspressda markazgacha yarim soatda yetib borish mumkin."
+      ],
+      "b1": [
+        "Аэроэкспресс ходит каждые полчаса, поэтому не нужно брать такси.",
+        "Aeroekspress har yarim soatda qatnaydi, shuning uchun taksi olish shart emas."
+      ],
+      "b2": [
+        "Опоздав на последний аэроэкспресс, нам пришлось ехать в аэропорт на дорогом такси.",
+        "Oxirgi aeroekspressga kechikib qolganimiz uchun aeroportga qimmat taksida borishga majbur bo'ldik."
+      ],
+      "c1": [
+        "Аэроэкспресс, связывающий аэропорт с центром города, позволяет избежать пробок и точно рассчитать время в пути.",
+        "Aeroportni shahar markazi bilan bog'laydigan aeroekspress tirbandliklardan qochish va yo'l vaqtini aniq hisoblash imkonini beradi."
+      ],
+      "c2": [
+        "Бесшумный аэроэкспресс, скользящий мимо спальных районов на рассвете, позволяет путешественнику в последний раз взглянуть на просыпающийся город, прежде чем оставить его позади.",
+        "Tong chog'ida turar-joy mavzelari yonidan sirg'alib o'tadigan shovqinsiz aeroekspress sayohatchiga uyg'onayotgan shaharni ortda qoldirishdan oldin unga so'nggi marta nazar tashlash imkonini beradi."
       ]
     },
     {
@@ -884,6 +1700,22 @@
       "a2": [
         "Трансфер из аэропорта в отель входит в цену тура.",
         "Aeroportdan mehmonxonagacha transfer tur narxiga kiradi."
+      ],
+      "b1": [
+        "Если вы закажете трансфер заранее, водитель встретит вас с табличкой.",
+        "Agar transferni oldindan buyurtma qilsangiz, haydovchi sizni lavhacha bilan kutib oladi."
+      ],
+      "b2": [
+        "Трансфер, обещанный туроператором, так и не приехал, поэтому туристам пришлось искать такси самим.",
+        "Turoperator va'da qilgan transfer kelmadi, shuning uchun turistlar taksini o'zlari qidirishga majbur bo'lishdi."
+      ],
+      "c1": [
+        "Групповой трансфер, хотя и уступает индивидуальному в скорости, остаётся наиболее экономичным способом добраться от аэропорта до курортной зоны.",
+        "Guruhli transfer tezlik bo'yicha yakka transferdan qolishsa-da, aeroportdan kurort hududigacha yetib olishning eng tejamkor usuli bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Трансфер по горному серпантину, занявший четыре часа вместо обещанных двух, оказался неожиданно прекрасным: каждый поворот открывал вид, ради которого стоило лететь через полмира.",
+        "Va'da qilingan ikki soat o'rniga to'rt soat davom etgan tog' serpantini bo'ylab transfer kutilmaganda ajoyib bo'lib chiqdi: har bir burilish dunyoning yarmini uchib o'tishga arziydigan manzarani ochardi."
       ]
     },
     {
@@ -900,6 +1732,22 @@
       "a2": [
         "Мы прибыли в пункт назначения поздно ночью, но таксист нас ждал.",
         "Manzilga kech tunda yetib keldik, lekin taksichi bizni kutib turgan edi."
+      ],
+      "b1": [
+        "Пилот сказал, что в пункте назначения сейчас идёт снег.",
+        "Uchuvchi borish manzilida hozir qor yog'ayotganini aytdi."
+      ],
+      "b2": [
+        "Прибыв в пункт назначения с опозданием на сутки, мы всё равно успели на свадьбу друга.",
+        "Borish manziliga bir sutka kechikib yetib kelgan bo'lsak ham, do'stimizning to'yiga baribir ulgurdik."
+      ],
+      "c1": [
+        "Груз, отправленный без надлежащей маркировки, может быть задержан и не доставлен в пункт назначения в установленные сроки.",
+        "Tegishli markirovkasiz jo'natilgan yuk ushlab qolinishi va borish manziliga belgilangan muddatda yetkazilmasligi mumkin."
+      ],
+      "c2": [
+        "Мудрые путешественники давно поняли, что пункт назначения — лишь повод отправиться в путь, а настоящие открытия случаются где-то между вокзалами, перронами и случайными остановками.",
+        "Dono sayohatchilar borish manzili shunchaki yo'lga chiqish uchun bahona ekanini, haqiqiy kashfiyotlar esa vokzallar, perronlar va tasodifiy bekatlar orasida sodir bo'lishini allaqachon tushunishgan."
       ]
     },
     {
@@ -916,6 +1764,22 @@
       "a2": [
         "Из-за другого часового пояса я два дня не мог нормально спать.",
         "Boshqa vaqt mintaqasi sababli ikki kun normal uxlay olmadim."
+      ],
+      "b1": [
+        "Я забыл про часовой пояс и позвонил маме в три часа ночи.",
+        "Soat mintaqasini unutib, onamga tungi soat uchda qo'ng'iroq qildim."
+      ],
+      "b2": [
+        "Пересекая несколько часовых поясов, организм не успевает перестроиться, поэтому первые дни человек чувствует усталость.",
+        "Bir necha soat mintaqasini kesib o'tganda organizm moslashishga ulgurmaydi, shuning uchun dastlabki kunlarda odam charchoqni his qiladi."
+      ],
+      "c1": [
+        "Работа в международной команде, разбросанной по разным часовым поясам, требует гибкого графика и чёткого планирования онлайн-встреч.",
+        "Turli soat mintaqalariga tarqalgan xalqaro jamoada ishlash moslashuvchan jadval va onlayn uchrashuvlarni aniq rejalashtirishni talab qiladi."
+      ],
+      "c2": [
+        "Живя в разных часовых поясах, сёстры научились ценить те редкие часы, когда утро одной совпадало с вечером другой, и разговор мог течь без спешки.",
+        "Turli soat mintaqalarida yashagan opa-singillar birining tongi ikkinchisining kechqurunga to'g'ri keladigan va suhbat shoshilmasdan oqishi mumkin bo'lgan o'sha kamdan-kam soatlarni qadrlashni o'rganishdi."
       ]
     },
     {
@@ -932,6 +1796,22 @@
       "a2": [
         "Нам нужно сдать багаж за сорок минут до вылета.",
         "Biz bagajni uchishdan qirq daqiqa oldin topshirishimiz kerak."
+      ],
+      "b1": [
+        "Мы не успели сдать багаж, потому что стойка уже закрылась.",
+        "Bagajni topshirishga ulgurmadik, chunki peshtaxta allaqachon yopilgan edi."
+      ],
+      "b2": [
+        "Чтобы сдать багаж без очереди, пассажиры бизнес-класса пользуются отдельной стойкой.",
+        "Bagajni navbatsiz topshirish uchun biznes-klass yo'lovchilari alohida peshtaxtadan foydalanishadi."
+      ],
+      "c1": [
+        "Во многих аэропортах можно сдать багаж через автоматические терминалы, самостоятельно распечатав и прикрепив бирку.",
+        "Ko'plab aeroportlarda yorliqni mustaqil ravishda chop etib va yopishtirib, bagajni avtomatik terminallar orqali topshirish mumkin."
+      ],
+      "c2": [
+        "Сдать багаж и остаться налегке — в этом есть что-то символическое, словно вместе с тяжёлым чемоданом ты на время отпускаешь и груз повседневных забот.",
+        "Bagajni topshirib, yengil qolish — bunda qandaydir ramziylik bor, go'yo og'ir chamadon bilan birga kundalik tashvishlar yukini ham vaqtincha qo'yib yuborasan."
       ]
     },
     {
@@ -948,6 +1828,22 @@
       "a2": [
         "Пассажирский самолёт сел в Ташкенте, несмотря на сильный ветер.",
         "Yo'lovchi samolyoti kuchli shamolga qaramay Toshkentga qo'ndi."
+      ],
+      "b1": [
+        "Пассажирский поезд из Бухары приходит рано утром.",
+        "Buxorodan keladigan yo'lovchi poyezdi erta tongda keladi."
+      ],
+      "b2": [
+        "Пассажирские перевозки, сократившиеся во время кризиса, постепенно возвращаются к прежнему уровню.",
+        "Inqiroz paytida qisqargan yo'lovchi tashish asta-sekin avvalgi darajasiga qaytmoqda."
+      ],
+      "c1": [
+        "Пассажирский терминал, построенный с учётом потребностей людей с ограниченными возможностями, стал образцом доступной среды.",
+        "Imkoniyati cheklangan odamlarning ehtiyojlarini hisobga olgan holda qurilgan yo'lovchi terminali qulay muhit namunasiga aylandi."
+      ],
+      "c2": [
+        "Старый пассажирский пароход, неспешно идущий вниз по реке, предлагает путешественнику не скорость, а нечто куда более ценное — время, чтобы наконец подумать.",
+        "Daryo bo'ylab shoshilmasdan pastga suzib borayotgan eski yo'lovchi paroxodi sayohatchiga tezlikni emas, balki undan ancha qimmatroq narsani — nihoyat o'ylab olish uchun vaqtni taklif qiladi."
       ]
     },
     {
@@ -964,6 +1860,22 @@
       "a2": [
         "Бортовое питание на коротких рейсах обычно не дают.",
         "Qisqa reyslarda bortda ovqat odatda berilmaydi."
+      ],
+      "b1": [
+        "Я посмотрел два фильма в бортовой системе развлечений.",
+        "Bortdagi ko'ngilochar tizimda ikkita film ko'rdim."
+      ],
+      "b2": [
+        "Бортовой журнал, оставленный в кармане кресла, рассказывал о достопримечательностях Ташкента.",
+        "O'rindiq cho'ntagida qoldirilgan bort jurnali Toshkentning diqqatga sazovor joylari haqida hikoya qilardi."
+      ],
+      "c1": [
+        "Бортовые самописцы, фиксирующие параметры полёта и переговоры экипажа, играют ключевую роль в расследовании авиационных происшествий.",
+        "Parvoz parametrlari va ekipaj muloqotlarini qayd etuvchi bort yozuvchi qurilmalari aviatsiya hodisalarini tekshirishda asosiy rol o'ynaydi."
+      ],
+      "c2": [
+        "Скромное бортовое питание в пластиковых контейнерах, над которым принято посмеиваться, на высоте десяти километров почему-то кажется необычайно вкусным.",
+        "Ustidan kulish odat bo'lgan plastik idishlardagi oddiy bortdagi ovqat o'n kilometr balandlikda negadir g'oyat mazali bo'lib tuyuladi."
       ]
     },
     {
@@ -980,6 +1892,22 @@
       "a2": [
         "Багажное отделение самолёта находится под салоном.",
         "Samolyotning bagaj bo'limi salon ostida joylashgan."
+      ],
+      "b1": [
+        "В багажном отделении автобуса не было места для нашего чемодана.",
+        "Avtobusning bagaj bo'limida chamadonimiz uchun joy yo'q edi."
+      ],
+      "b2": [
+        "Получив багажную бирку, пассажир прикрепил её к посадочному талону, чтобы не потерять.",
+        "Bagaj yorlig'ini olgan yo'lovchi uni yo'qotmaslik uchun bort taloniga mahkamlab qo'ydi."
+      ],
+      "c1": [
+        "Багажный терминал, модернизированный в рамках реконструкции аэропорта, позволил сократить время обработки чемоданов почти вдвое.",
+        "Aeroportni rekonstruksiya qilish doirasida modernizatsiya qilingan bagaj terminali chamadonlarni qayta ishlash vaqtini deyarli ikki baravar qisqartirish imkonini berdi."
+      ],
+      "c2": [
+        "Потёртый кожаный чемодан, испещрённый багажными наклейками из десятков стран, был для деда своеобразным дневником, по которому он мог восстановить всю свою жизнь.",
+        "O'nlab mamlakatlardan bagaj yorliqlari bilan qoplangan eskirgan charm chamadon bobom uchun o'ziga xos kundalik bo'lib, u orqali butun hayotini qayta tiklashi mumkin edi."
       ]
     },
     {
@@ -996,6 +1924,22 @@
       "a2": [
         "Таможенные правила в каждой стране немного отличаются.",
         "Bojxona qoidalari har bir mamlakatda biroz farq qiladi."
+      ],
+      "b1": [
+        "Если вы везёте много подарков, вам придётся заплатить таможенный сбор.",
+        "Agar ko'p sovg'a olib ketayotgan bo'lsangiz, bojxona yig'imini to'lashingizga to'g'ri keladi."
+      ],
+      "b2": [
+        "Таможенные пошлины на импортные автомобили, повышенные в этом году, заметно отразились на ценах.",
+        "Bu yil oshirilgan import avtomobillarga bojxona to'lovlari narxlarda sezilarli aks etdi."
+      ],
+      "c1": [
+        "Таможенное оформление товаров, требующее подготовки многочисленных документов, нередко становится узким местом международной торговли.",
+        "Ko'plab hujjatlarni tayyorlashni talab qiladigan tovarlarni bojxona rasmiylashtiruvi ko'pincha xalqaro savdoning tor joyiga aylanadi."
+      ],
+      "c2": [
+        "Таможенные посты на древнем Шёлковом пути были не только местом сбора пошлин, но и перекрёстком, где встречались языки, ремёсла и идеи далёких народов.",
+        "Qadimiy Ipak yo'lidagi bojxona postlari nafaqat boj yig'ish joyi, balki uzoq xalqlarning tillari, hunarlari va g'oyalari uchrashadigan chorraha ham bo'lgan."
       ]
     },
     {
@@ -1012,6 +1956,22 @@
       "a2": [
         "В беспошлинном магазине духи стоят дешевле, чем в городе.",
         "Bojsiz do'konda atirlar shahardagidan arzonroq turadi."
+      ],
+      "b1": [
+        "Отец купил в беспошлинном магазине часы, которые давно хотел.",
+        "Otam bojsiz do'kondan ancha vaqtdan beri xohlagan soatini sotib oldi."
+      ],
+      "b2": [
+        "Пользуясь правом беспошлинного ввоза, туристы привозят из-за границы технику и косметику.",
+        "Bojsiz olib kirish huquqidan foydalanib, turistlar chet eldan texnika va kosmetika olib kelishadi."
+      ],
+      "c1": [
+        "Беспошлинная торговля, разрешённая лишь в международных зонах аэропортов и портов, регулируется строгими лимитами на количество приобретаемых товаров.",
+        "Faqat aeroport va portlarning xalqaro zonalarida ruxsat etilgan bojsiz savdo sotib olinadigan tovarlar miqdoriga qat'iy cheklovlar bilan tartibga solinadi."
+      ],
+      "c2": [
+        "Заключённое между странами соглашение о беспошлинной торговле, открывшее местным ремесленникам новые рынки, вдохнуло вторую жизнь в почти забытые промыслы.",
+        "Mamlakatlar o'rtasida tuzilgan bojsiz savdo to'g'risidagi kelishuv mahalliy hunarmandlarga yangi bozorlarni ochib, deyarli unutilgan hunarlarga ikkinchi hayot baxsh etdi."
       ]
     },
     {
@@ -1028,6 +1988,22 @@
       "a2": [
         "Пассажирам отменённого рейса дали бесплатную гостиницу.",
         "Bekor qilingan reys yo'lovchilariga bepul mehmonxona berishdi."
+      ],
+      "b1": [
+        "Деньги за отменённый концерт вернули нам через неделю.",
+        "Bekor qilingan konsert uchun pulni bizga bir haftadan keyin qaytarishdi."
+      ],
+      "b2": [
+        "Пассажирам отменённых рейсов предложили бесплатно перебронировать билеты на ближайшие даты.",
+        "Bekor qilingan reyslar yo'lovchilariga chiptalarni yaqin sanalarga bepul qayta bron qilish taklif qilindi."
+      ],
+      "c1": [
+        "Отменённые из-за пандемии мероприятия, перенесённые на следующий год, собрали рекордное количество участников, истосковавшихся по живому общению.",
+        "Pandemiya tufayli bekor qilinib, keyingi yilga ko'chirilgan tadbirlar jonli muloqotni sog'ingan juda ko'p ishtirokchilarni to'pladi."
+      ],
+      "c2": [
+        "Отменённая в последний момент поездка, о которой Нигора поначалу горько сожалела, неожиданно подарила ей встречу, перевернувшую всю её дальнейшую жизнь.",
+        "Nigora dastlab qattiq afsuslangan so'nggi daqiqada bekor qilingan safar kutilmaganda unga keyingi butun hayotini ostin-ustun qilgan uchrashuvni hadya etdi."
       ]
     },
     {
@@ -1044,6 +2020,22 @@
       "a2": [
         "Чартерные рейсы летают в Анталию только летом.",
         "Charter reyslar Antaliyaga faqat yozda uchadi."
+      ],
+      "b1": [
+        "Туроператор сказал, что чартерный рейс вылетит ночью.",
+        "Turoperator charter reys tunda uchishini aytdi."
+      ],
+      "b2": [
+        "Чартерные рейсы, организованные для болельщиков, отправляются из нескольких городов страны.",
+        "Muxlislar uchun tashkil etilgan charter reyslar mamlakatning bir necha shahridan jo'naydi."
+      ],
+      "c1": [
+        "Чартерные перевозки, ориентированные на сезонный туристический спрос, отличаются гибкостью маршрутов, но нередко страдают от неожиданных изменений расписания.",
+        "Mavsumiy turistik talabga yo'naltirilgan charter tashuvlar yo'nalishlarning moslashuvchanligi bilan ajralib turadi, lekin ko'pincha jadvalning kutilmagan o'zgarishlaridan aziyat chekadi."
+      ],
+      "c2": [
+        "Небольшой чартерный самолёт, приземлившийся на грунтовую полосу посреди степи, казался в этом безмолвном просторе гостем из иного, слишком торопливого мира.",
+        "Dasht o'rtasidagi tuproq yo'lakka qo'ngan kichik charter samolyot bu jimjit kenglikda boshqa, haddan tashqari shoshqaloq dunyodan kelgan mehmondek tuyulardi."
       ]
     },
     {
@@ -1060,6 +2052,22 @@
       "a2": [
         "Воздушный транспорт быстрее, но поезд дешевле.",
         "Havo transporti tezroq, lekin poyezd arzonroq."
+      ],
+      "b1": [
+        "Над городом закрыли воздушный коридор, поэтому наш самолёт летел дольше обычного.",
+        "Shahar ustidagi havo yo'lagi yopildi, shuning uchun samolyotimiz odatdagidan uzoqroq uchdi."
+      ],
+      "b2": [
+        "Воздушное сообщение между двумя городами было восстановлено после долгого перерыва.",
+        "Ikki shahar o'rtasidagi havo qatnovi uzoq tanaffusdan keyin tiklandi."
+      ],
+      "c1": [
+        "Воздушное пространство над крупными городами, перегруженное рейсами, требует всё более совершенных систем управления движением.",
+        "Reyslar bilan haddan tashqari band bo'lgan yirik shaharlar ustidagi havo hududi tobora mukammalroq harakatni boshqarish tizimlarini talab qiladi."
+      ],
+      "c2": [
+        "Строить воздушные замки куда приятнее, чем возводить настоящие стены, однако без первых, пожалуй, не появилось бы и вторых.",
+        "Havoda qasrlar qurish haqiqiy devorlarni tiklashdan ancha yoqimliroq, biroq birinchisisiz, ehtimol, ikkinchisi ham paydo bo'lmasdi."
       ]
     },
     {
@@ -1077,6 +2085,22 @@
       "a2": [
         "Все авиарейсы сегодня задерживаются из-за сильного тумана.",
         "Kuchli tuman sababli bugun barcha aviareyslar kechikmoqda."
+      ],
+      "b1": [
+        "Я посмотрел в интернете, что наш авиарейс прилетает вовремя.",
+        "Internetdan aviareysimiz o'z vaqtida kelishini ko'rdim."
+      ],
+      "b2": [
+        "Авиарейсы в горные районы, отменяемые зимой из-за снегопадов, возобновляются только весной.",
+        "Qishda qor yog'ishi tufayli bekor qilinadigan tog'li hududlarga aviareyslar faqat bahorda qayta tiklanadi."
+      ],
+      "c1": [
+        "Открытие новых международных авиарейсов, способствующее развитию туризма и деловых связей, стало одним из приоритетов транспортной политики.",
+        "Turizm va ishbilarmonlik aloqalarini rivojlantirishga yordam beradigan yangi xalqaro aviareyslarni ochish transport siyosatining ustuvor yo'nalishlaridan biriga aylandi."
+      ],
+      "c2": [
+        "Ночной авиарейс, на котором Фаррух возвращался домой после десяти лет учёбы за границей, тянулся мучительно долго, будто небо нарочно испытывало его терпение.",
+        "Farrux chet elda o'n yil o'qigandan keyin uyiga qaytayotgan tungi aviareys azobli darajada uzoq cho'zilardi, go'yo osmon uning sabrini ataylab sinayotgandek."
       ]
     },
     {
@@ -1093,6 +2117,22 @@
       "a2": [
         "Пока командир отдыхал, самолётом управлял второй пилот.",
         "Komandir dam olayotganda samolyotni ikkinchi uchuvchi boshqardi."
+      ],
+      "b1": [
+        "Второй пилот сказал, что погода в Ташкенте хорошая и тёплая.",
+        "Ikkinchi uchuvchi Toshkentda ob-havo yaxshi va iliq ekanini aytdi."
+      ],
+      "b2": [
+        "Проработав несколько лет вторым пилотом, Алишер наконец получил должность командира.",
+        "Bir necha yil ikkinchi uchuvchi bo'lib ishlagan Alisher nihoyat komandir lavozimini oldi."
+      ],
+      "c1": [
+        "Второй пилот, обладающий той же квалификацией, что и командир, в любой момент готов взять управление самолётом на себя.",
+        "Komandir bilan bir xil malakaga ega bo'lgan ikkinchi uchuvchi istalgan vaqtda samolyot boshqaruvini o'z zimmasiga olishga tayyor."
+      ],
+      "c2": [
+        "Многие годы оставаясь вторым пилотом в жизни своего знаменитого мужа, она лишь на склоне лет решилась написать книгу, в которой наконец зазвучал её собственный голос.",
+        "Ko'p yillar mashhur erining hayotida ikkinchi uchuvchi bo'lib kelgan u faqat keksayganida o'z ovozi nihoyat yangragan kitob yozishga jur'at etdi."
       ]
     },
     {
@@ -1110,6 +2150,22 @@
       "a2": [
         "Раньше в экипаже был штурман, а сейчас его работу делает компьютер.",
         "Ilgari ekipajda shturman bo'lardi, hozir esa uning ishini kompyuter bajaradi."
+      ],
+      "b1": [
+        "В нашей машине папа был водителем, а я был штурманом с картой.",
+        "Mashinamizda dadam haydovchi, men esa xarita bilan shturman edim."
+      ],
+      "b2": [
+        "Проложив маршрут в обход грозового фронта, штурман сэкономил экипажу и время, и топливо.",
+        "Momaqaldiroq frontini aylanib o'tadigan yo'nalishni chizgan shturman ekipaj uchun ham vaqtni, ham yoqilg'ini tejadi."
+      ],
+      "c1": [
+        "Профессия штурмана, некогда незаменимая в дальней авиации, постепенно утратила своё значение с развитием спутниковой навигации.",
+        "Bir paytlar uzoq masofali aviatsiyada o'rnini bosib bo'lmaydigan shturman kasbi sun'iy yo'ldosh navigatsiyasining rivojlanishi bilan asta-sekin ahamiyatini yo'qotdi."
+      ],
+      "c2": [
+        "Старый штурман, привыкший прокладывать курс по звёздам, относился к спутниковым навигаторам с вежливым недоверием, как к слишком самоуверенным юнцам.",
+        "Yulduzlarga qarab yo'nalish chizishga o'rganib qolgan keksa shturman sun'iy yo'ldosh navigatorlariga xuddi o'ziga haddan tashqari ishongan yosh yigitlarga qaragandek odobli ishonchsizlik bilan munosabatda bo'lardi."
       ]
     },
     {
@@ -1127,6 +2183,22 @@
       "a2": [
         "Авиапассажиры должны приезжать в аэропорт за два часа до вылета.",
         "Aviayo'lovchilar aeroportga uchishdan ikki soat oldin kelishlari kerak."
+      ],
+      "b1": [
+        "Каждый авиапассажир может взять с собой одну сумку бесплатно.",
+        "Har bir aviayo'lovchi o'zi bilan bitta sumkani bepul olishi mumkin."
+      ],
+      "b2": [
+        "Права авиапассажиров, закреплённые в новых правилах, включают компенсацию за долгую задержку рейса.",
+        "Yangi qoidalarda mustahkamlangan aviayo'lovchilarning huquqlari reysning uzoq kechikishi uchun kompensatsiyani o'z ichiga oladi."
+      ],
+      "c1": [
+        "Число авиапассажиров, неуклонно растущее в последние десятилетия, ставит перед аэропортами задачу постоянного расширения инфраструктуры.",
+        "So'nggi o'n yilliklarda to'xtovsiz o'sib borayotgan aviayo'lovchilar soni aeroportlar oldiga infratuzilmani doimiy kengaytirish vazifasini qo'ymoqda."
+      ],
+      "c2": [
+        "Современный авиапассажир, научившийся спать сидя, есть из крошечных контейнеров и разуваться по первому требованию, представляет собой удивительный пример человеческой приспособляемости.",
+        "O'tirib uxlashni, kichkina idishlardan ovqatlanishni va birinchi talab bilan oyoq kiyimini yechishni o'rgangan zamonaviy aviayo'lovchi insonning moslashuvchanligining ajoyib namunasidir."
       ]
     },
     {
@@ -1143,6 +2215,22 @@
       "a2": [
         "Я написал брату номер рейса, чтобы он встретил меня.",
         "Meni kutib olishi uchun akamga reys raqamini yozdim."
+      ],
+      "b1": [
+        "Если вы знаете номер рейса, можно проверить время прилёта на сайте.",
+        "Agar reys raqamini bilsangiz, kelish vaqtini saytda tekshirish mumkin."
+      ],
+      "b2": [
+        "Перепутав номер рейса, водитель трансфера два часа ждал нас в другом терминале.",
+        "Reys raqamini adashtirib yuborgan transfer haydovchisi bizni boshqa terminalda ikki soat kutdi."
+      ],
+      "c1": [
+        "Номер рейса, указанный в заявке на трансфер, позволяет водителю отслеживать возможные задержки и своевременно корректировать время встречи.",
+        "Transfer arizasida ko'rsatilgan reys raqami haydovchiga mumkin bo'lgan kechikishlarni kuzatib borish va uchrashuv vaqtini o'z vaqtida to'g'rilash imkonini beradi."
+      ],
+      "c2": [
+        "Номер рейса, накорябанный на обрывке салфетки и бережно хранимый в бумажнике, долгие годы напоминал ей о том дне, когда она решилась изменить свою судьбу.",
+        "Salfetka parchasiga qiyshiq yozilgan va hamyonda ehtiyotkorlik bilan saqlangan reys raqami uzoq yillar unga taqdirini o'zgartirishga jur'at etgan o'sha kunni eslatib turdi."
       ]
     },
     {
@@ -1159,6 +2247,22 @@
       "a2": [
         "Я поставил чай на откидной столик и открыл книгу.",
         "Choyni yig'ma stolchaga qo'yib, kitobni ochdim."
+      ],
+      "b1": [
+        "Откидной столик был такой маленький, что ноутбук на нём не помещался.",
+        "Yig'ma stolcha shunchalik kichkina ediki, noutbuk unga sig'masdi."
+      ],
+      "b2": [
+        "Разложив на откидном столике бумаги, Фаррух весь полёт готовился к важным переговорам.",
+        "Yig'ma stolchaga qog'ozlarni yoyib qo'ygan Farrux butun parvoz davomida muhim muzokaralarga tayyorlandi."
+      ],
+      "c1": [
+        "Откидной столик, который перед взлётом и посадкой необходимо привести в вертикальное положение, не должен загромождать проход при эвакуации.",
+        "Havoga ko'tarilish va qo'nish oldidan tik holatga keltirilishi lozim bo'lgan yig'ma stolcha evakuatsiya paytida yo'lakni to'sib qo'ymasligi kerak."
+      ],
+      "c2": [
+        "На крошечном откидном столике, где едва помещались чашка и блокнот, молодой писатель набросал первую главу романа, сделавшего его впоследствии знаменитым.",
+        "Bir piyola va daftarcha zo'rg'a sig'adigan kichkina yig'ma stolchada yosh yozuvchi keyinchalik uni mashhur qilgan romanning birinchi bobini qoralab chiqdi."
       ]
     },
     {
@@ -1175,6 +2279,22 @@
       "a2": [
         "Не откидывайте спинку кресла, когда пассажир сзади ест.",
         "Orqadagi yo'lovchi ovqatlanayotganda o'rindiq suyanchig'ini orqaga yotqizmang."
+      ],
+      "b1": [
+        "Мальчик всё время пинал спинку кресла, и я попросил его маму помочь.",
+        "Bola doim o'rindiq suyanchig'ini tepardi, men uning onasidan yordam so'radim."
+      ],
+      "b2": [
+        "Резко откинув спинку кресла, пассажир опрокинул сок на ноутбук соседа сзади.",
+        "O'rindiq suyanchig'ini keskin orqaga tashlagan yo'lovchi orqadagi qo'shnisining noutbukiga sharbat to'kib yubordi."
+      ],
+      "c1": [
+        "Регулируемая спинка кресла, позволяющая принять почти горизонтальное положение, является главным преимуществом бизнес-класса на дальних рейсах.",
+        "Deyarli gorizontal holatni egallash imkonini beradigan sozlanadigan o'rindiq suyanchig'i uzoq reyslarda biznes-klassning asosiy afzalligi hisoblanadi."
+      ],
+      "c2": [
+        "Вопрос о том, вправе ли пассажир откидывать спинку кресла, давно превратился в неразрешимый философский спор о границах личного пространства и взаимной вежливости.",
+        "Yo'lovchi o'rindiq suyanchig'ini orqaga tashlashga haqlimi, degan savol allaqachon shaxsiy hudud chegaralari va o'zaro xushmuomalalik haqidagi hal qilib bo'lmaydigan falsafiy bahsga aylangan."
       ]
     },
     {
@@ -1192,6 +2312,22 @@
       "a2": [
         "Я закрыл шторку, потому что солнце светило мне в глаза.",
         "Pardani yopdim, chunki quyosh ko'zimga tushayotgan edi."
+      ],
+      "b1": [
+        "Если вы хотите спать, закройте шторку, потому что солнце очень яркое.",
+        "Agar uxlamoqchi bo'lsangiz, pardachani yoping, chunki quyosh juda yorqin."
+      ],
+      "b2": [
+        "Подняв шторку иллюминатора, Нигора увидела под крылом бескрайнее море облаков.",
+        "Illyuminator pardachasini ko'targan Nigora qanot ostida cheksiz bulutlar dengizini ko'rdi."
+      ],
+      "c1": [
+        "Перед взлётом и посадкой пассажиров просят поднять шторки, чтобы экипаж мог оценить обстановку снаружи в случае чрезвычайной ситуации.",
+        "Havoga ko'tarilish va qo'nish oldidan yo'lovchilardan pardachalarni ko'tarish so'raladi, toki favqulodda vaziyatda ekipaj tashqaridagi holatni baholay olsin."
+      ],
+      "c2": [
+        "Приподняв шторку в предрассветный час, она увидела, как над пустыней медленно разгорается розовая полоса зари, и ради этой минуты стоило не спать всю ночь.",
+        "Tong otar paytida pardachani biroz ko'targan ayol cho'l ustida pushti rang shafaq chizig'i asta-sekin alangalanayotganini ko'rdi va shu bir daqiqa uchun butun tun uxlamaslikka arzirdi."
       ]
     },
     {
@@ -1208,6 +2344,22 @@
       "a2": [
         "Когда самолёт набрал высоту полёта, нам разрешили встать.",
         "Samolyot parvoz balandligini olgach, bizga turishga ruxsat berishdi."
+      ],
+      "b1": [
+        "Командир сказал, что высота полёта будет одиннадцать километров.",
+        "Komandir parvoz balandligi o'n bir kilometr bo'lishini aytdi."
+      ],
+      "b2": [
+        "Набрав нужную высоту полёта, самолёт выровнялся, и стюардессы начали разносить напитки.",
+        "Kerakli parvoz balandligini egallagan samolyot tekislandi va styuardessalar ichimliklar tarqata boshlashdi."
+      ],
+      "c1": [
+        "Высота полёта, выбираемая с учётом погодных условий и загруженности воздушного пространства, согласовывается экипажем с диспетчерской службой.",
+        "Ob-havo sharoiti va havo hududining bandligini hisobga olgan holda tanlanadigan parvoz balandligi ekipaj tomonidan dispetcherlik xizmati bilan kelishiladi."
+      ],
+      "c2": [
+        "С высоты полёта мелкие житейские тревоги кажутся столь же крошечными, как дома и дороги внизу, и в этом, пожалуй, кроется одна из тайных радостей путешествия.",
+        "Parvoz balandligidan mayda turmush tashvishlari pastdagi uylar va yo'llar kabi kichkina bo'lib ko'rinadi va, ehtimol, sayohatning yashirin quvonchlaridan biri shundadir."
       ]
     },
     {
@@ -1224,6 +2376,22 @@
       "a2": [
         "Когда самолёт попал в воздушную яму, многие пассажиры испугались.",
         "Samolyot havo chuquriga tushganda ko'p yo'lovchilar qo'rqib ketishdi."
+      ],
+      "b1": [
+        "Когда самолёт попал в воздушную яму, мой чай пролился на брюки.",
+        "Samolyot havo chuquriga tushganda choyim shimimga to'kildi."
+      ],
+      "b2": [
+        "Резко провалившись в воздушную яму, самолёт напугал пассажиров, но пилот быстро его выровнял.",
+        "Havo chuquriga keskin tushib ketgan samolyot yo'lovchilarni qo'rqitdi, lekin uchuvchi uni tezda tekisladi."
+      ],
+      "c1": [
+        "Так называемые воздушные ямы, вызванные резкими изменениями воздушных потоков, на самом деле не являются пустотами, а представляют собой нисходящие течения.",
+        "Havo oqimlarining keskin o'zgarishlari natijasida yuzaga keladigan havo chuqurlari deb ataladigan narsalar aslida bo'shliqlar emas, balki pastga yo'nalgan oqimlardir."
+      ],
+      "c2": [
+        "Каждая воздушная яма, от которой у пассажиров замирало сердце, вызывала у бывалого бортпроводника лишь снисходительную улыбку, словно он слышал старую, давно знакомую шутку.",
+        "Yo'lovchilarning yuragini hapqirtirgan har bir havo chuquri tajribali bort kuzatuvchisida eski, azaldan tanish hazilni eshitgandek faqat iltifotli tabassum uyg'otardi."
       ]
     },
     {
@@ -1240,6 +2408,22 @@
       "a2": [
         "Если вам станет плохо, используйте гигиенический пакет.",
         "Agar ahvolingiz yomonlashsa, gigiyenik paketdan foydalaning."
+      ],
+      "b1": [
+        "Стюардесса принесла ребёнку гигиенический пакет, потому что его укачало.",
+        "Bolaning ko'ngli aynigani uchun styuardessa unga gigiyenik paket olib keldi."
+      ],
+      "b2": [
+        "Достав гигиенический пакет из кармана кресла, бледный пассажир попросил воды.",
+        "O'rindiq cho'ntagidan gigiyenik paketni olgan rangi oqargan yo'lovchi suv so'radi."
+      ],
+      "c1": [
+        "Гигиенический пакет, предусмотренный для каждого пассажира, относится к обязательному оснащению салона согласно санитарным нормам.",
+        "Har bir yo'lovchi uchun ko'zda tutilgan gigiyenik paket sanitariya me'yorlariga ko'ra salonning majburiy jihozlariga kiradi."
+      ],
+      "c2": [
+        "Скромный гигиенический пакет, к которому большинство путешественников никогда не прикасается, превратился для некоторых коллекционеров в предмет страсти, отражающий историю авиакомпаний.",
+        "Ko'pchilik sayohatchilar hech qachon tegmaydigan oddiy gigiyenik paket ba'zi kolleksionerlar uchun aviakompaniyalar tarixini aks ettiruvchi ishtiyoq buyumiga aylandi."
       ]
     },
     {
@@ -1257,6 +2441,22 @@
       "a2": [
         "Металлоискатель зазвенел, потому что я забыл ключи в кармане.",
         "Metall detektori jiringladi, chunki kalitlarni cho'ntagimda unutib qoldirgan edim."
+      ],
+      "b1": [
+        "Металлоискатель снова зазвенел, и охранник попросил меня снять часы.",
+        "Metall izlagich yana jiringladi va qo'riqchi mendan soatni yechishni so'radi."
+      ],
+      "b2": [
+        "Пройдя через металлоискатель трижды, пассажир наконец вспомнил о монетах в кармане куртки.",
+        "Metall izlagichdan uch marta o'tgan yo'lovchi nihoyat kurtka cho'ntagidagi tangalarni esladi."
+      ],
+      "c1": [
+        "Чувствительность металлоискателей, установленных на входе в терминал, настраивается в зависимости от уровня угрозы и требований службы безопасности.",
+        "Terminal kirishida o'rnatilgan metall izlagichlarning sezgirligi tahdid darajasi va xavfsizlik xizmati talablariga qarab sozlanadi."
+      ],
+      "c2": [
+        "Бродя с металлоискателем по пустынному берегу, отставной инженер находил не столько монеты, сколько истории: ржавые ключи, пуговицы и обручальное кольцо с полустёртой надписью.",
+        "Kimsasiz sohilda metall izlagich bilan kezib yurgan nafaqadagi muhandis tangalardan ko'ra ko'proq hikoyalarni topardi: zanglagan kalitlar, tugmalar va yarim o'chgan yozuvli nikoh uzugi."
       ]
     },
     {
@@ -1273,6 +2473,22 @@
       "a2": [
         "У нас не было ничего запрещённого, поэтому мы пошли в зелёный коридор.",
         "Bizda hech qanday taqiqlangan narsa yo'q edi, shuning uchun yashil yo'lakka bordik."
+      ],
+      "b1": [
+        "Если у вас нет ничего для декларации, идите в зелёный коридор.",
+        "Agar sizda deklaratsiya qilinadigan hech narsa bo'lmasa, yashil yo'lakka boring."
+      ],
+      "b2": [
+        "Пройдя зелёный коридор с недекларированной суммой, турист рисковал получить серьёзный штраф.",
+        "Deklaratsiya qilinmagan summa bilan yashil yo'lakdan o'tgan turist jiddiy jarima olish xavfi ostida qoldi."
+      ],
+      "c1": [
+        "Выбирая зелёный коридор, пассажир фактически заявляет, что не перевозит товаров, подлежащих обязательному декларированию.",
+        "Yashil yo'lakni tanlab, yo'lovchi amalda majburiy deklaratsiya qilinishi lozim bo'lgan tovarlarni olib o'tmayotganini bildiradi."
+      ],
+      "c2": [
+        "Для молодых изобретателей новый закон открыл настоящий зелёный коридор, избавив их от многомесячной бумажной волокиты и позволив сосредоточиться на самих идеях.",
+        "Yangi qonun yosh ixtirochilar uchun haqiqiy yashil yo'lak ochib, ularni oylab davom etadigan qog'ozbozlikdan xalos qildi va g'oyalarning o'ziga e'tibor qaratish imkonini berdi."
       ]
     },
     {
@@ -1289,6 +2505,22 @@
       "a2": [
         "Если нужно декларировать вещи, проходите через красный коридор.",
         "Agar narsalarni deklaratsiya qilish kerak bo'lsa, qizil yo'lakdan o'ting."
+      ],
+      "b1": [
+        "Мы пошли в красный коридор, потому что везли много денег.",
+        "Biz qizil yo'lakka bordik, chunki ko'p pul olib ketayotgan edik."
+      ],
+      "b2": [
+        "Пройдя через красный коридор, путешественник предъявил декларацию на дорогую фотоаппаратуру.",
+        "Qizil yo'lakdan o'tgan sayohatchi qimmatbaho fotoapparatura uchun deklaratsiya ko'rsatdi."
+      ],
+      "c1": [
+        "Красный коридор предназначен для лиц, ввозящих товары сверх установленных норм или предметы, подлежащие обязательному письменному декларированию.",
+        "Qizil yo'lak belgilangan me'yordan ortiq tovarlar yoki majburiy yozma deklaratsiya qilinishi lozim bo'lgan buyumlarni olib kiruvchi shaxslar uchun mo'ljallangan."
+      ],
+      "c2": [
+        "Честно выбрав красный коридор с отцовской коллекцией старинных монет, Алишер провёл в таможенном кабинете три часа, но сохранил спокойную совесть, которая стоила дороже любого времени.",
+        "Otasining qadimiy tangalar kolleksiyasi bilan halollik bilan qizil yo'lakni tanlagan Alisher bojxona xonasida uch soat o'tkazdi, lekin har qanday vaqtdan qimmatroq bo'lgan xotirjam vijdonini saqlab qoldi."
       ]
     },
     {
@@ -1305,6 +2537,22 @@
       "a2": [
         "Без багажной квитанции было трудно найти потерянный чемодан.",
         "Bagaj kvitansiyasisiz yo'qolgan chamadonni topish qiyin edi."
+      ],
+      "b1": [
+        "Сотрудница наклеила багажную квитанцию на обложку моего паспорта.",
+        "Xodima bagaj kvitansiyasini pasportim muqovasiga yopishtirib qo'ydi."
+      ],
+      "b2": [
+        "Предъявив багажную квитанцию, пассажир смог быстро найти свой чемодан, отправленный по ошибке в другой город.",
+        "Bagaj kvitansiyasini ko'rsatgan yo'lovchi xato bilan boshqa shaharga jo'natilgan chamadonini tezda topa oldi."
+      ],
+      "c1": [
+        "Багажная квитанция, содержащая уникальный штрихкод, служит единственным документом, подтверждающим факт сдачи багажа перевозчику.",
+        "Noyob shtrix-kodga ega bo'lgan bagaj kvitansiyasi bagajning tashuvchiga topshirilganligini tasdiqlovchi yagona hujjat bo'lib xizmat qiladi."
+      ],
+      "c2": [
+        "Крошечная багажная квитанция, которую большинство выбрасывает, не глядя, оказывается бесценной именно в тот момент, когда чемодан, полный подарков, бесследно исчезает где-то между континентами.",
+        "Ko'pchilik qaramasdan tashlab yuboradigan kichkina bagaj kvitansiyasi sovg'alarga to'la chamadon qit'alar orasida izsiz g'oyib bo'lgan aynan o'sha paytda bebaho bo'lib chiqadi."
       ]
     },
     {
@@ -1321,6 +2569,22 @@
       "a2": [
         "Норма багажа у этой авиакомпании меньше, чем у других.",
         "Bu aviakompaniyaning bagaj me'yori boshqalarnikidan kamroq."
+      ],
+      "b1": [
+        "Я проверил норму багажа, прежде чем покупать подарки для всей семьи.",
+        "Butun oilaga sovg'a sotib olishdan oldin bagaj me'yorini tekshirdim."
+      ],
+      "b2": [
+        "Превысив норму багажа на пять килограммов, студентка решила оставить часть книг у подруги.",
+        "Bagaj me'yoridan besh kilogramm oshib ketgan talaba qiz kitoblarining bir qismini dugonasinikida qoldirishga qaror qildi."
+      ],
+      "c1": [
+        "Норма багажа, зависящая от класса обслуживания и тарифа, должна быть указана в билете, однако пассажиры нередко узнают о ней лишь в аэропорту.",
+        "Xizmat ko'rsatish klassi va tarifga bog'liq bo'lgan bagaj me'yori chiptada ko'rsatilishi kerak, biroq yo'lovchilar ko'pincha bu haqda faqat aeroportda bilib olishadi."
+      ],
+      "c2": [
+        "Строгая норма багажа, вынуждающая путешественника отказываться от лишнего, неожиданно учит той же мудрости, что и жизнь: брать с собой стоит лишь то, без чего действительно не обойтись.",
+        "Sayohatchini ortiqcha narsalardan voz kechishga majbur qiladigan qat'iy bagaj me'yori kutilmaganda hayot o'rgatadigan o'sha donolikni o'rgatadi: o'zing bilan faqat haqiqatan ham usiz bo'lmaydigan narsani olish kerak."
       ]
     },
     {
@@ -1339,6 +2603,22 @@
       "a2": [
         "Жидкости в ручном багаже должны быть не больше ста миллилитров.",
         "Qo'l yukidagi suyuqliklar yuz millilitrdan ko'p bo'lmasligi kerak."
+      ],
+      "b1": [
+        "В ручном багаже нельзя везти ножницы, поэтому я их выбросил.",
+        "Qo'l yukida qaychi olib ketish mumkin emas, shuning uchun uni tashlab yubordim."
+      ],
+      "b2": [
+        "Проверяя ручной багаж, сотрудник обнаружил забытую бутылку воды и попросил её выбросить.",
+        "Qo'l yukini tekshirayotgan xodim unutilgan suv shishasini topdi va uni tashlab yuborishni so'radi."
+      ],
+      "c1": [
+        "Ручной багаж, вес и размеры которого строго ограничены, должен помещаться на багажной полке или под впереди стоящим креслом.",
+        "Vazni va o'lchamlari qat'iy cheklangan qo'l yuki yuk javoniga yoki oldingi o'rindiq ostiga sig'ishi kerak."
+      ],
+      "c2": [
+        "Опытный путешественник всегда держит в ручном багаже смену белья и зубную щётку, ибо горький опыт научил его не доверять судьбу чемодана капризам авиакомпаний.",
+        "Tajribali sayohatchi qo'l yukida doim bir to'plam ichki kiyim va tish cho'tkasini saqlaydi, chunki achchiq tajriba uni chamadon taqdirini aviakompaniyalarning injiqliklariga ishonmaslikka o'rgatgan."
       ]
     },
     {
@@ -1355,6 +2635,22 @@
       "a2": [
         "За негабаритный багаж нам пришлось заплатить отдельно.",
         "Katta o'lchamli bagaj uchun alohida to'lashga majbur bo'ldik."
+      ],
+      "b1": [
+        "Лыжи считаются негабаритным багажом, поэтому их сдают отдельно.",
+        "Chang'ilar katta o'lchamli bagaj hisoblanadi, shuning uchun ular alohida topshiriladi."
+      ],
+      "b2": [
+        "Оформив негабаритный багаж заранее, музыканты спокойно провезли контрабас в другой город.",
+        "Katta o'lchamli bagajni oldindan rasmiylashtirgan musiqachilar kontrabasni boshqa shaharga bemalol olib o'tishdi."
+      ],
+      "c1": [
+        "Негабаритный багаж, превышающий стандартные размеры, принимается на специальной стойке и, как правило, оплачивается по отдельному тарифу.",
+        "Standart o'lchamlardan oshadigan katta o'lchamli bagaj maxsus peshtaxtada qabul qilinadi va odatda alohida tarif bo'yicha to'lanadi."
+      ],
+      "c2": [
+        "Отправившись в горы с велосипедом, палаткой и прочим негабаритным багажом, друзья быстро поняли, что главная трудность путешествия начинается задолго до первой вершины.",
+        "Velosiped, chodir va boshqa katta o'lchamli bagaj bilan tog'larga yo'l olgan do'stlar sayohatning asosiy qiyinchiligi birinchi cho'qqidan ancha oldin boshlanishini tezda tushunishdi."
       ]
     },
     {
@@ -1371,6 +2667,22 @@
       "a2": [
         "Мы поднялись в зал вылета и сразу нашли нашу стойку.",
         "Uchish zaliga ko'tarilib, darhol peshtaxtamizni topdik."
+      ],
+      "b1": [
+        "Зал вылета был почти пустой, потому что мы приехали в пять утра.",
+        "Jo'nash zali deyarli bo'sh edi, chunki biz ertalab soat beshda keldik."
+      ],
+      "b2": [
+        "Поднявшись в зал вылета, мы обнаружили, что регистрация на наш рейс уже закончилась.",
+        "Jo'nash zaliga ko'tarilib, reysimizga ro'yxatdan o'tish allaqachon tugaganini bildik."
+      ],
+      "c1": [
+        "Просторный зал вылета, спроектированный с использованием естественного освещения, создаёт ощущение лёгкости и снижает стресс у пассажиров.",
+        "Tabiiy yorug'likdan foydalanib loyihalashtirilgan keng jo'nash zali yengillik hissini uyg'otadi va yo'lovchilardagi stressni kamaytiradi."
+      ],
+      "c2": [
+        "Зал вылета, где прощаются навсегда и на неделю, хранит больше невысказанных слов, чем любое другое место на земле, и его стеклянные стены видели слёзы всех народов.",
+        "Abadiyga ham, bir haftaga ham xayrlashiladigan jo'nash zali yer yuzidagi boshqa har qanday joydan ko'ra ko'proq aytilmagan so'zlarni saqlaydi, uning shisha devorlari esa barcha xalqlarning ko'z yoshlarini ko'rgan."
       ]
     },
     {
@@ -1387,6 +2699,22 @@
       "a2": [
         "Нигора ждала подругу в зале прилёта больше часа.",
         "Nigora dugonasini kelish zalida bir soatdan ko'proq kutdi."
+      ],
+      "b1": [
+        "Мы договорились встретиться в зале прилёта у кафе.",
+        "Kelish zalida kafe yonida uchrashishga kelishib oldik."
+      ],
+      "b2": [
+        "Выйдя в зал прилёта, Дилноза сразу увидела родителей, державших плакат с её именем.",
+        "Kelish zaliga chiqqan Dilnoza uning ismi yozilgan plakatni ushlab turgan ota-onasini darhol ko'rdi."
+      ],
+      "c1": [
+        "Зал прилёта, оборудованный пунктами обмена валюты, стойками аренды автомобилей и туристической информацией, становится для гостей первым знакомством со страной.",
+        "Valyuta ayirboshlash shoxobchalari, avtomobil ijarasi peshtaxtalari va turistik ma'lumot bilan jihozlangan kelish zali mehmonlar uchun mamlakat bilan birinchi tanishuvga aylanadi."
+      ],
+      "c2": [
+        "Если зал вылета пропитан грустью расставаний, то зал прилёта звенит радостью встреч, и, стоя на его пороге, понимаешь, ради чего люди вообще отправляются в дальние края.",
+        "Agar jo'nash zali ayriliq g'amiga to'yingan bo'lsa, kelish zali uchrashuvlar quvonchi bilan jaranglaydi va uning ostonasida turib, odamlar umuman nima uchun uzoq yurtlarga yo'l olishlarini tushunasan."
       ]
     },
     {
@@ -1403,6 +2731,22 @@
       "a2": [
         "Из-за нелётной погоды мы провели ночь в аэропорту.",
         "Uchib bo'lmaydigan ob-havo tufayli tunni aeroportda o'tkazdik."
+      ],
+      "b1": [
+        "Синоптики сказали, что завтра будет нелётная погода из-за сильного ветра.",
+        "Sinoptiklar ertaga kuchli shamol tufayli parvozga yaroqsiz ob-havo bo'lishini aytishdi."
+      ],
+      "b2": [
+        "Застряв в горном аэропорту из-за нелётной погоды, туристы три дня играли в карты и пили чай.",
+        "Parvozga yaroqsiz ob-havo tufayli tog' aeroportida qolib ketgan turistlar uch kun karta o'ynab, choy ichishdi."
+      ],
+      "c1": [
+        "Нелётная погода, вызванная густым туманом, парализовала работу аэропорта, вследствие чего десятки рейсов были перенаправлены в соседние города.",
+        "Quyuq tuman sabab bo'lgan parvozga yaroqsiz ob-havo aeroport ishini falaj qildi, buning oqibatida o'nlab reyslar qo'shni shaharlarga yo'naltirildi."
+      ],
+      "c2": [
+        "Нелётная погода в душе бывает пострашнее метели за окном: в такие дни никакие планы не взлетают, и остаётся лишь терпеливо ждать, когда рассеется внутренний туман.",
+        "Qalbdagi parvozga yaroqsiz ob-havo ba'zan derazadan tashqaridagi bo'rondan ham qo'rqinchliroq bo'ladi: bunday kunlarda hech qanday reja havoga ko'tarilmaydi va faqat ichki tuman tarqalishini sabr bilan kutish qoladi."
       ]
     },
     {
@@ -1420,6 +2764,22 @@
       "a2": [
         "Стыковка в Стамбуле была всего час, и мы бежали к выходу.",
         "Istanbuldagi ulanish bor-yo'g'i bir soat edi va biz chiqish joyiga yugurdik."
+      ],
+      "b1": [
+        "Если первый рейс опоздает, мы пропустим стыковку в Москве.",
+        "Agar birinchi reys kechiksa, Moskvadagi ulanishni o'tkazib yuboramiz."
+      ],
+      "b2": [
+        "Выбирая билеты со стыковкой, лучше оставлять между рейсами не меньше двух часов.",
+        "Ulanishli chiptalarni tanlaganda reyslar orasida kamida ikki soat qoldirgan ma'qul."
+      ],
+      "c1": [
+        "Короткая стыковка, особенно в крупных аэропортах с несколькими терминалами, сопряжена с риском опоздать на следующий рейс.",
+        "Qisqa ulanish, ayniqsa bir nechta terminalli yirik aeroportlarda, keyingi reysga kechikib qolish xavfi bilan bog'liq."
+      ],
+      "c2": [
+        "Длинная ночная стыковка в незнакомом городе, поначалу казавшаяся досадной помехой, обернулась для Фарруха маленьким приключением: он успел увидеть рассвет над чужой рекой.",
+        "Notanish shahardagi uzoq tungi ulanish dastlab zerikarli to'siqdek tuyulgan bo'lsa-da, Farrux uchun kichik sarguzashtga aylandi: u begona daryo ustidagi tongni ko'rishga ulgurdi."
       ]
     },
     {
@@ -1439,6 +2799,22 @@
       "a2": [
         "Авиаперелёт из Ташкента в Нью-Йорк занимает больше двенадцати часов.",
         "Toshkentdan Nyu-Yorkka aviaparvoz o'n ikki soatdan ko'proq davom etadi."
+      ],
+      "b1": [
+        "Я плохо переношу долгие авиаперелёты, поэтому беру с собой подушку.",
+        "Uzoq aviaparvozlarni yomon ko'taraman, shuning uchun o'zim bilan yostiq olaman."
+      ],
+      "b2": [
+        "Совершив свой первый авиаперелёт, бабушка призналась, что боялась гораздо меньше, чем ожидала.",
+        "Birinchi aviaparvozini amalga oshirgan buvim kutganidan ancha kam qo'rqqanini tan oldi."
+      ],
+      "c1": [
+        "Стоимость авиаперелёта, включённая в командировочные расходы, компенсируется работодателем при наличии подтверждающих документов.",
+        "Xizmat safari xarajatlariga kiritilgan aviaparvoz narxi tasdiqlovchi hujjatlar mavjud bo'lganda ish beruvchi tomonidan qoplanadi."
+      ],
+      "c2": [
+        "Многочасовой авиаперелёт через полмира, превращающий ночь в утро и вчера в сегодня, неизменно оставляет ощущение, будто время на мгновение утратило над тобой власть.",
+        "Tunni tongga, kechani bugunga aylantiradigan dunyoning yarmi orqali ko'p soatlik aviaparvoz doimo vaqt bir lahzaga sening ustingdan hokimiyatini yo'qotgandek tuyg'u qoldiradi."
       ]
     },
     {
@@ -1455,6 +2831,22 @@
       "a2": [
         "Из окна терминала было видно всё лётное поле.",
         "Terminal derazasidan butun uchish maydoni ko'rinib turardi."
+      ],
+      "b1": [
+        "Автобус вёз нас по лётному полю к самолёту почти десять минут.",
+        "Avtobus bizni uchish maydoni bo'ylab samolyotga qariyb o'n daqiqa olib bordi."
+      ],
+      "b2": [
+        "Выйдя на лётное поле, пассажиры почувствовали запах керосина и горячего асфальта.",
+        "Uchish maydoniga chiqqan yo'lovchilar kerosin va qizigan asfalt hidini sezishdi."
+      ],
+      "c1": [
+        "Посторонним лицам доступ на лётное поле строго запрещён, поскольку движение техники и самолётов создаёт там повышенную опасность.",
+        "Begona shaxslarga uchish maydoniga kirish qat'iyan taqiqlanadi, chunki texnika va samolyotlar harakati u yerda yuqori xavf tug'diradi."
+      ],
+      "c2": [
+        "Ночное лётное поле, расцвеченное синими и жёлтыми огнями, напоминало гигантскую шахматную доску, по которой невидимый игрок неторопливо передвигал серебристые фигуры самолётов.",
+        "Ko'k va sariq chiroqlar bilan bezatilgan tungi uchish maydoni ulkan shaxmat taxtasini eslatardi, unda ko'rinmas o'yinchi samolyotlarning kumushrang donalarini shoshilmasdan surardi."
       ]
     },
     {
@@ -1472,6 +2864,22 @@
       "a2": [
         "Телетрап удобнее автобуса, особенно когда идёт дождь.",
         "Teletrap avtobusdan qulayroq, ayniqsa yomg'ir yog'ayotganda."
+      ],
+      "b1": [
+        "Самолёт подъехал к телетрапу, и мы вышли прямо в терминал.",
+        "Samolyot teletrapga yaqinlashdi va biz to'g'ri terminalga chiqdik."
+      ],
+      "b2": [
+        "Пройдя по телетрапу, пассажиры оказались в тёплом терминале, даже не почувствовав мороза.",
+        "Teletrap orqali o'tgan yo'lovchilar sovuqni his qilmasdan ham iliq terminalga tushib qolishdi."
+      ],
+      "c1": [
+        "Телетрапы, соединяющие терминал непосредственно с бортом самолёта, существенно ускоряют посадку и делают её удобнее для пожилых пассажиров.",
+        "Terminalni bevosita samolyot borti bilan bog'laydigan teletraplar samolyotga chiqishni sezilarli darajada tezlashtiradi va uni keksa yo'lovchilar uchun qulayroq qiladi."
+      ],
+      "c2": [
+        "Стерильный телетрап, лишающий путешественника первого глотка чужого воздуха, словно нарочно откладывает момент встречи с новой страной до самого выхода из терминала.",
+        "Sayohatchini begona havoning birinchi qultumidan mahrum qiladigan steril teletrap go'yo yangi mamlakat bilan uchrashuv lahzasini ataylab terminaldan chiqqungacha kechiktiradi."
       ]
     },
     {
@@ -1488,6 +2896,22 @@
       "a2": [
         "Пилоты спокойно совершили аварийную посадку, и никто не пострадал.",
         "Uchuvchilar xotirjam holda favqulodda qo'nishni amalga oshirishdi va hech kim jabrlanmadi."
+      ],
+      "b1": [
+        "Пилот сказал, что аварийная посадка прошла успешно, и все аплодировали.",
+        "Uchuvchi favqulodda qo'nish muvaffaqiyatli o'tganini aytdi va hamma qarsak chaldi."
+      ],
+      "b2": [
+        "Совершив аварийную посадку на поле, экипаж сумел спасти всех пассажиров и самолёт.",
+        "Dalaga favqulodda qo'nishni amalga oshirgan ekipaj barcha yo'lovchilarni va samolyotni qutqarib qolishga muvaffaq bo'ldi."
+      ],
+      "c1": [
+        "Аварийная посадка, выполненная в сложнейших условиях без работающих двигателей, вошла в учебники как образец профессионализма экипажа.",
+        "Dvigatellar ishlamagan holda eng og'ir sharoitda amalga oshirilgan favqulodda qo'nish ekipaj professionalligining namunasi sifatida darsliklarga kirdi."
+      ],
+      "c2": [
+        "Аварийная посадка, к которой экипаж готовится годами на тренажёрах, длится всего несколько минут, но для пассажиров эти минуты растягиваются в целую жизнь.",
+        "Ekipaj trenajyorlarda yillab tayyorlanadigan favqulodda qo'nish bor-yo'g'i bir necha daqiqa davom etadi, ammo yo'lovchilar uchun bu daqiqalar butun bir umrga cho'ziladi."
       ]
     },
     {
@@ -1505,6 +2929,22 @@
       "a2": [
         "Статистика показывает, что авиакатастрофы случаются реже, чем аварии на дорогах.",
         "Statistika aviahalokatlar yo'l avariyalaridan kamroq sodir bo'lishini ko'rsatadi."
+      ],
+      "b1": [
+        "Я посмотрел фильм про авиакатастрофу и теперь боюсь летать.",
+        "Aviahalokat haqidagi filmni ko'rdim va endi uchishdan qo'rqaman."
+      ],
+      "b2": [
+        "Расследуя причины авиакатастрофы, эксперты изучили данные бортовых самописцев.",
+        "Aviahalokat sabablarini tekshirayotgan ekspertlar bort yozuvchi qurilmalari ma'lumotlarini o'rganishdi."
+      ],
+      "c1": [
+        "Каждая авиакатастрофа, тщательно анализируемая международными комиссиями, приводит к изменениям в правилах, благодаря которым авиация становится безопаснее.",
+        "Xalqaro komissiyalar tomonidan puxta tahlil qilinadigan har bir aviahalokat qoidalarda o'zgarishlarga olib keladi, buning tufayli aviatsiya xavfsizroq bo'lib boradi."
+      ],
+      "c2": [
+        "Страх перед авиакатастрофой, раздуваемый яркими заголовками, плохо согласуется с трезвым расчётом, однако человеческое воображение всегда сильнее сухих цифр.",
+        "Yorqin sarlavhalar tomonidan kuchaytiriladigan aviahalokatdan qo'rquv hushyor hisob-kitobga yomon mos keladi, biroq inson tasavvuri doimo quruq raqamlardan kuchliroqdir."
       ]
     },
     {
@@ -1522,6 +2962,22 @@
       "a2": [
         "Из-за аэрофобии мой друг ездит в Москву только на поезде.",
         "Aerofobiya tufayli do'stim Moskvaga faqat poyezdda boradi."
+      ],
+      "b1": [
+        "Психолог помог моему другу справиться с аэрофобией за два месяца.",
+        "Psixolog do'stimga ikki oyda uchishdan qo'rqishni yengishga yordam berdi."
+      ],
+      "b2": [
+        "Страдая аэрофобией, певица отказывалась от гастролей за границей, пока не прошла специальный курс.",
+        "Uchishdan qo'rqishdan aziyat chekkan qo'shiqchi ayol maxsus kursdan o'tmaguncha chet eldagi gastrollardan bosh tortardi."
+      ],
+      "c1": [
+        "Аэрофобия, которой, по мнению специалистов, страдает значительная часть населения, успешно поддаётся лечению с помощью когнитивной терапии.",
+        "Mutaxassislarning fikricha, aholining katta qismi aziyat chekadigan uchishdan qo'rqish kognitiv terapiya yordamida muvaffaqiyatli davolanadi."
+      ],
+      "c2": [
+        "Аэрофобия, мучившая его с юности, отступила лишь тогда, когда желание увидеть внука, родившегося за океаном, оказалось сильнее любого страха.",
+        "Uni yoshligidan qiynab kelgan uchishdan qo'rqish faqat okean ortida tug'ilgan nevarasini ko'rish istagi har qanday qo'rquvdan kuchliroq bo'lib chiqqandagina chekindi."
       ]
     },
     {
@@ -1539,6 +2995,22 @@
       "a2": [
         "Перед полётом техники внимательно осмотрели фюзеляж и крылья.",
         "Parvozdan oldin texniklar fyuzelyaj va qanotlarni diqqat bilan ko'zdan kechirishdi."
+      ],
+      "b1": [
+        "На фюзеляже самолёта было написано название авиакомпании.",
+        "Samolyot fyuzelyajiga aviakompaniya nomi yozilgan edi."
+      ],
+      "b2": [
+        "Обнаружив трещину на фюзеляже, техники отправили самолёт на ремонт и отменили рейс.",
+        "Fyuzelyajda yoriq topgan texniklar samolyotni ta'mirga jo'natishdi va reysni bekor qilishdi."
+      ],
+      "c1": [
+        "Фюзеляж, изготовленный из лёгких композитных материалов, позволяет снизить вес самолёта и тем самым уменьшить расход топлива.",
+        "Yengil kompozit materiallardan yasalgan fyuzelyaj samolyot vaznini kamaytirish va shu orqali yoqilg'i sarfini kamaytirish imkonini beradi."
+      ],
+      "c2": [
+        "Сверкающий на солнце фюзеляж, по которому стекали капли утреннего дождя, казался телом огромной серебряной рыбы, готовой нырнуть в небесную глубину.",
+        "Ertalabki yomg'ir tomchilari oqib tushayotgan quyoshda yaltirab turgan fyuzelyaj osmon tubiga sho'ng'ishga tayyor ulkan kumush baliqning tanasidek tuyulardi."
       ]
     },
     {
@@ -1556,6 +3028,22 @@
       "a2": [
         "В бизнес-зале можно бесплатно поесть и поработать до рейса.",
         "Biznes-zalda reysgacha bepul ovqatlanish va ishlash mumkin."
+      ],
+      "b1": [
+        "Если у вас билет бизнес-класса, вы можете ждать рейс в бизнес-зале.",
+        "Agar sizda biznes-klass chiptasi bo'lsa, reysni biznes-zalda kutishingiz mumkin."
+      ],
+      "b2": [
+        "Проведя четыре часа в уютном бизнес-зале, Алишер успел поработать, поесть и даже принять душ.",
+        "Shinam biznes-zalda to'rt soat o'tkazgan Alisher ishlashga, ovqatlanishga va hatto dush qabul qilishga ulgurdi."
+      ],
+      "c1": [
+        "Доступ в бизнес-зал, предоставляемый владельцам премиальных банковских карт, стал одним из популярных инструментов привлечения состоятельных клиентов.",
+        "Premium bank kartalari egalariga beriladigan biznes-zalga kirish imkoniyati badavlat mijozlarni jalb qilishning mashhur vositalaridan biriga aylandi."
+      ],
+      "c2": [
+        "За матовыми дверями бизнес-зала, отделяющими избранных от гула общего терминала, царила та приглушённая тишина, в которой даже звон кофейной ложечки казался неуместным.",
+        "Tanlanganlarni umumiy terminal g'ovuridan ajratib turadigan biznes-zalning xira shisha eshiklari ortida hatto qahva qoshiqchasining jiringlashi ham o'rinsiz tuyuladigan o'sha bo'g'iq sukunat hukm surardi."
       ]
     },
     {
@@ -1572,6 +3060,22 @@
       "a2": [
         "Ночной рейс дешевле, но после него я весь день хочу спать.",
         "Tungi reys arzonroq, lekin undan keyin kun bo'yi uxlagim keladi."
+      ],
+      "b1": [
+        "Мы выбрали ночной рейс, чтобы утром уже быть в Стамбуле.",
+        "Ertalab allaqachon Istanbulda bo'lish uchun tungi reysni tanladik."
+      ],
+      "b2": [
+        "Прилетев ночным рейсом, туристы с трудом дождались заселения в отель и сразу легли спать.",
+        "Tungi reys bilan uchib kelgan turistlar mehmonxonaga joylashishni zo'rg'a kutib, darhol uxlab qolishdi."
+      ],
+      "c1": [
+        "Ночные рейсы, позволяющие сэкономить на проживании, тем не менее негативно сказываются на самочувствии пассажиров, нарушая их привычный режим сна.",
+        "Yashash xarajatlarini tejash imkonini beradigan tungi reyslar shunga qaramay yo'lovchilarning odatiy uyqu tartibini buzib, ularning sog'lig'iga salbiy ta'sir qiladi."
+      ],
+      "c2": [
+        "Ночной рейс, во время которого внизу проплывают россыпи огней неведомых городов, рождает странное чувство причастности к жизни миллионов незнакомцев, мирно спящих под крылом.",
+        "Pastda noma'lum shaharlar chiroqlari sochilib suzib o'tadigan tungi reys qanot ostida tinch uxlayotgan millionlab notanishlar hayotiga daxldorlikning g'alati tuyg'usini uyg'otadi."
       ]
     },
     {
@@ -1588,6 +3092,22 @@
       "a2": [
         "Я не купил обратный билет, потому что ещё не знал дату возвращения.",
         "Qaytish chiptasini olmadim, chunki qaytish sanasini hali bilmas edim."
+      ],
+      "b1": [
+        "Я потерял обратный билет, но его быстро восстановили по паспорту.",
+        "Qaytish chiptasini yo'qotib qo'ydim, lekin uni pasport bo'yicha tezda tiklab berishdi."
+      ],
+      "b2": [
+        "Купив обратный билет на неделю позже, Дилноза смогла дольше побыть с бабушкой в Фергане.",
+        "Qaytish chiptasini bir hafta keyinroqqa olgan Dilnoza Farg'onada buvisi bilan uzoqroq qolishga muvaffaq bo'ldi."
+      ],
+      "c1": [
+        "Наличие обратного билета, подтверждающего намерение покинуть страну, является одним из обязательных условий получения туристической визы.",
+        "Mamlakatni tark etish niyatini tasdiqlovchi qaytish chiptasining mavjudligi turistik viza olishning majburiy shartlaridan biridir."
+      ],
+      "c2": [
+        "Обратный билет, так и оставшийся неиспользованным, Фаррух хранил в ящике стола как напоминание о том дне, когда случайная поездка превратилась в новую жизнь.",
+        "Ishlatilmay qolgan qaytish chiptasini Farrux tasodifiy safar yangi hayotga aylangan o'sha kunning eslatmasi sifatida stol tortmasida saqlardi."
       ]
     },
     {
@@ -1604,6 +3124,22 @@
       "a2": [
         "Если взять билет туда и обратно, можно сэкономить двадцать процентов.",
         "Agar borib-kelish chiptasini olsang, yigirma foiz tejash mumkin."
+      ],
+      "b1": [
+        "Билет на поезд туда и обратно стоит меньше, чем я думал.",
+        "Poyezdga borish va qaytish chiptasi men o'ylaganimdan arzonroq."
+      ],
+      "b2": [
+        "Съездив в Хиву туда и обратно за один день, мы очень устали, но не пожалели об этом.",
+        "Xivaga bir kunda borib-kelib juda charchadik, lekin bundan afsuslanmadik."
+      ],
+      "c1": [
+        "Стоимость перелёта туда и обратно, рассчитанная с учётом всех сборов, оказалась почти вдвое выше заявленной в рекламе.",
+        "Barcha yig'imlarni hisobga olgan holda hisoblangan borish va qaytish parvozi narxi reklamada e'lon qilinganidan deyarli ikki baravar yuqori bo'lib chiqdi."
+      ],
+      "c2": [
+        "Всю жизнь проездив туда и обратно между двумя городами, он так и не смог решить, какой из них считать домом, и в конце концов понял, что дом — это сама дорога.",
+        "Butun umrini ikki shahar o'rtasida borib-kelib o'tkazgan u qaysi birini uy deb hisoblashni hal qila olmadi va oxir-oqibat uy — bu yo'lning o'zi ekanini tushundi."
       ]
     },
     {
@@ -1620,6 +3156,22 @@
       "a2": [
         "Мой дядя сорок лет проработал в лётном составе.",
         "Amakim qirq yil uchuvchilar tarkibida ishlagan."
+      ],
+      "b1": [
+        "Брат мечтает поступить в лётное училище после школы.",
+        "Akam maktabdan keyin uchuvchilik bilim yurtiga kirishni orzu qiladi."
+      ],
+      "b2": [
+        "Получив лётное свидетельство, молодой пилот начал работать в небольшой региональной авиакомпании.",
+        "Uchuvchilik guvohnomasini olgan yosh uchuvchi kichik mintaqaviy aviakompaniyada ishlay boshladi."
+      ],
+      "c1": [
+        "Лётный состав авиакомпании, проходящий регулярные медицинские обследования и тренировки, обязан поддерживать высокий уровень профессиональной подготовки.",
+        "Muntazam tibbiy ko'rik va mashg'ulotlardan o'tadigan aviakompaniya parvoz tarkibi yuqori darajadagi kasbiy tayyorgarlikni saqlab turishi shart."
+      ],
+      "c2": [
+        "Лётная куртка деда, потёртая на локтях и пахнущая табаком и временем, висела в шкафу как молчаливая реликвия эпохи, когда небо принадлежало лишь избранным смельчакам.",
+        "Bobomning tirsaklari eskirgan, tamaki va vaqt hidi anqib turgan uchuvchilik kurtkasi osmon faqat tanlangan jasurlarga tegishli bo'lgan davrning sokin yodgorligi sifatida shkafda osilib turardi."
       ]
     },
     {
@@ -1636,6 +3188,22 @@
       "a2": [
         "На межконтинентальных рейсах пассажирам дают два раза горячее питание.",
         "Qit'alararo reyslarda yo'lovchilarga ikki marta issiq ovqat beriladi."
+      ],
+      "b1": [
+        "Межконтинентальный рейс длился четырнадцать часов, и я посмотрел пять фильмов.",
+        "Qit'alararo reys o'n to'rt soat davom etdi va men beshta film ko'rdim."
+      ],
+      "b2": [
+        "Межконтинентальные перелёты, ставшие обычным делом, всего век назад казались фантастикой.",
+        "Odatiy holga aylangan qit'alararo parvozlar bor-yo'g'i bir asr oldin fantastikadek tuyulardi."
+      ],
+      "c1": [
+        "Межконтинентальные маршруты, обслуживаемые широкофюзеляжными самолётами, требуют от авиакомпаний значительных инвестиций в парк и подготовку экипажей.",
+        "Keng fyuzelyajli samolyotlar xizmat ko'rsatadigan qit'alararo yo'nalishlar aviakompaniyalardan samolyotlar parki va ekipajlarni tayyorlashga katta sarmoya talab qiladi."
+      ],
+      "c2": [
+        "Межконтинентальная дружба, начавшаяся с переписки двух школьников, пережила десятилетия, войны технологий и смену эпох, доказав, что расстояние бессильно перед искренней привязанностью.",
+        "Ikki o'quvchining yozishmasidan boshlangan qit'alararo do'stlik o'n yilliklar, texnologiyalar raqobati va davrlar almashinuviga bardosh berib, masofa samimiy mehr oldida ojiz ekanini isbotladi."
       ]
     },
     {
@@ -1652,6 +3220,22 @@
       "a2": [
         "Беспосадочный перелёт удобнее, хотя билет стоит дороже.",
         "Qo'nishsiz parvoz qulayroq, garchi chipta qimmatroq tursa ham."
+      ],
+      "b1": [
+        "Если бы был беспосадочный рейс, мы бы прилетели на пять часов раньше.",
+        "Agar qo'nishsiz reys bo'lganida, besh soat oldinroq uchib kelgan bo'lardik."
+      ],
+      "b2": [
+        "Беспосадочный перелёт через океан, длившийся почти семнадцать часов, стал серьёзным испытанием для детей.",
+        "Qariyb o'n yetti soat davom etgan okean orqali to'xtovsiz parvoz bolalar uchun jiddiy sinov bo'ldi."
+      ],
+      "c1": [
+        "Беспосадочные сверхдальние рейсы, ставшие возможными благодаря новым экономичным двигателям, постепенно меняют карту мировых авиамаршрутов.",
+        "Yangi tejamkor dvigatellar tufayli mumkin bo'lgan qo'nishsiz o'ta uzoq reyslar dunyo aviayo'nalishlari xaritasini asta-sekin o'zgartirmoqda."
+      ],
+      "c2": [
+        "Первые беспосадочные перелёты через океан, которые смельчаки совершали на хрупких машинах, были не столько рейсами, сколько отчаянными пари с судьбой.",
+        "Jasurlar mo'rt mashinalarda amalga oshirgan okean orqali ilk qo'nishsiz parvozlar reysdan ko'ra ko'proq taqdir bilan umidsiz garov edi."
       ]
     },
     {
@@ -1668,6 +3252,22 @@
       "a2": [
         "Реактивный самолёт пролетел так низко, что задрожали окна.",
         "Reaktiv samolyot shunchalik past uchib o'tdiki, derazalar titrab ketdi."
+      ],
+      "b1": [
+        "Реактивный самолёт летит намного быстрее, чем старые самолёты с пропеллерами.",
+        "Reaktiv samolyot eski vintli samolyotlardan ancha tezroq uchadi."
+      ],
+      "b2": [
+        "Появление реактивных двигателей в середине прошлого века сократило время перелётов в несколько раз.",
+        "O'tgan asr o'rtalarida reaktiv dvigatellarning paydo bo'lishi parvozlar vaqtini bir necha baravar qisqartirdi."
+      ],
+      "c1": [
+        "Реактивная авиация, открывшая эпоху массовых путешествий, вместе с тем поставила перед человечеством новые экологические вызовы.",
+        "Ommaviy sayohatlar davrini ochgan reaktiv aviatsiya shu bilan birga insoniyat oldiga yangi ekologik muammolarni qo'ydi."
+      ],
+      "c2": [
+        "Реактивный темп современной жизни, когда новости устаревают за час, а друзья — за год, заставляет многих искать убежища в медленных ремёслах и долгих чаепитиях.",
+        "Yangiliklar bir soatda, do'stlar esa bir yilda eskiradigan zamonaviy hayotning reaktiv sur'ati ko'pchilikni sekin hunarlar va uzoq choyxo'rliklardan panoh izlashga majbur qiladi."
       ]
     },
     {
@@ -1684,6 +3284,22 @@
       "a2": [
         "После школы Алишер поступил в авиационный колледж.",
         "Maktabdan keyin Alisher aviatsiya kollejiga o'qishga kirdi."
+      ],
+      "b1": [
+        "Отец работает инженером на авиационном заводе уже двадцать лет.",
+        "Otam yigirma yildan beri aviatsiya zavodida muhandis bo'lib ishlaydi."
+      ],
+      "b2": [
+        "Посетив авиационный музей, сын решил, что обязательно станет конструктором самолётов.",
+        "Aviatsiya muzeyiga tashrif buyurgan o'g'lim albatta samolyot konstruktori bo'lishga qaror qildi."
+      ],
+      "c1": [
+        "Авиационная безопасность, обеспечиваемая сложной системой технических и организационных мер, остаётся главным приоритетом всей отрасли.",
+        "Texnik va tashkiliy choralarning murakkab tizimi bilan ta'minlanadigan aviatsiya xavfsizligi butun soha uchun asosiy ustuvorlik bo'lib qolmoqda."
+      ],
+      "c2": [
+        "Авиационный инженер, посвятивший жизнь крыльям, признавался, что до сих пор не может без волнения смотреть на взлёт, хотя прекрасно знает, почему самолёт держится в воздухе.",
+        "Hayotini qanotlarga bag'ishlagan aviatsiya muhandisi samolyot havoda nima uchun turishini juda yaxshi bilsa ham, hanuzgacha havoga ko'tarilishni hayajonsiz kuzata olmasligini tan olardi."
       ]
     },
     {
@@ -1719,6 +3335,22 @@
       "a2": [
         "Мы решили регистрироваться онлайн, чтобы не стоять в очереди.",
         "Navbatda turmaslik uchun onlayn ro'yxatdan o'tishga qaror qildik."
+      ],
+      "b1": [
+        "Сестра всегда регистрируется на рейс в последний момент.",
+        "Opam reysga doim so'nggi daqiqada ro'yxatdan o'tadi."
+      ],
+      "b2": [
+        "Регистрируясь на сайте авиакомпании, пассажир может сразу выбрать место и заказать особое питание.",
+        "Aviakompaniya saytida ro'yxatdan o'tayotgan yo'lovchi darhol joy tanlashi va maxsus ovqat buyurtma qilishi mumkin."
+      ],
+      "c1": [
+        "Пассажиры, путешествующие с животными или негабаритным багажом, обязаны регистрироваться у стойки, поскольку онлайн-регистрация для них недоступна.",
+        "Hayvonlar yoki katta o'lchamli bagaj bilan sayohat qiluvchi yo'lovchilar peshtaxtada ro'yxatdan o'tishi shart, chunki ular uchun onlayn ro'yxatdan o'tish mavjud emas."
+      ],
+      "c2": [
+        "Регистрироваться на рейс, который увезёт тебя из родного дома надолго, — странное занятие: рутинные вопросы сотрудницы звучат так буднично, будто речь идёт о поездке на выходные.",
+        "Seni ona uyingdan uzoq muddatga olib ketadigan reysga ro'yxatdan o'tish — g'alati mashg'ulot: xodimaning odatiy savollari go'yo dam olish kunlari safari haqida gap ketayotgandek shunchalik oddiy eshitiladi."
       ]
     },
     {
@@ -1754,6 +3386,22 @@
       "a2": [
         "Самолёт из Москвы обычно прибывает вовремя, но сегодня опоздал.",
         "Moskvadan samolyot odatda o'z vaqtida keladi, lekin bugun kechikdi."
+      ],
+      "b1": [
+        "Поезд из Самарканда прибывает на второй путь через пять минут.",
+        "Samarqanddan keladigan poyezd besh daqiqadan keyin ikkinchi yo'lga yetib keladi."
+      ],
+      "b2": [
+        "Прибывая в аэропорт заранее, вы избавляете себя от лишней спешки и нервов перед вылетом.",
+        "Aeroportga oldindan yetib kelib, o'zingizni uchish oldidan ortiqcha shoshilish va asabdan xalos qilasiz."
+      ],
+      "c1": [
+        "Гости, прибывающие на форум из-за рубежа, будут встречены представителями оргкомитета непосредственно в зале прилёта.",
+        "Forumga chet eldan keladigan mehmonlarni tashkiliy qo'mita vakillari bevosita kelish zalida kutib oladi."
+      ],
+      "c2": [
+        "Весной в старый город один за другим прибывали караваны туристов, и сонные улочки, всю зиму принадлежавшие кошкам и старикам, вновь наполнялись разноязычным гомоном.",
+        "Bahorda eski shaharga turistlar karvonlari birin-ketin kelardi va qish bo'yi mushuklar va qariyalarga tegishli bo'lgan mudroq ko'chalar yana turli tildagi g'ala-g'ovurga to'lardi."
       ]
     },
     {
@@ -1789,6 +3437,22 @@
       "a2": [
         "Подарки дешевле определённой суммы декларировать не нужно.",
         "Muayyan summadan arzon sovg'alarni deklaratsiya qilish shart emas."
+      ],
+      "b1": [
+        "Я не знал, что нужно декларировать ноутбук, и таможенник мне объяснил.",
+        "Noutbukni deklaratsiya qilish kerakligini bilmasdim, bojxonachi menga tushuntirdi."
+      ],
+      "b2": [
+        "Декларируя крупную сумму наличных, пассажир должен иметь документы, подтверждающие её происхождение.",
+        "Katta naqd pul summasini deklaratsiya qilayotgan yo'lovchida uning kelib chiqishini tasdiqlovchi hujjatlar bo'lishi kerak."
+      ],
+      "c1": [
+        "Предметы культурной ценности необходимо декларировать в письменной форме, иначе их вывоз может быть расценён как нарушение закона.",
+        "Madaniy qimmatga ega buyumlarni yozma shaklda deklaratsiya qilish kerak, aks holda ularni olib chiqish qonunbuzarlik deb baholanishi mumkin."
+      ],
+      "c2": [
+        "Декларировать высокие принципы куда проще, чем следовать им в повседневной жизни, и именно поэтому мы так ценим людей, чьи поступки не расходятся со словами.",
+        "Yuksak tamoyillarni e'lon qilish kundalik hayotda ularga amal qilishdan ancha oson va aynan shuning uchun biz so'zlari ishlaridan farq qilmaydigan odamlarni juda qadrlaymiz."
       ]
     },
     {
@@ -1824,6 +3488,22 @@
       "a2": [
         "На каждом контроле нам приходилось предъявлять паспорт и билет.",
         "Har bir nazoratda pasport va chiptani ko'rsatishga to'g'ri kelardi."
+      ],
+      "b1": [
+        "При входе в самолёт нужно предъявлять посадочный талон и паспорт.",
+        "Samolyotga kirishda bort taloni va pasportni ko'rsatish kerak."
+      ],
+      "b2": [
+        "Предъявляя студенческий билет, учащиеся получают скидку на проезд в поездах и автобусах.",
+        "Talabalik guvohnomasini ko'rsatib, o'quvchilar poyezd va avtobuslarda yo'l haqiga chegirma oladi."
+      ],
+      "c1": [
+        "Работодатели, предъявляющие к кандидатам завышенные требования, нередко сталкиваются с острой нехваткой квалифицированных специалистов.",
+        "Nomzodlarga oshirib yuborilgan talablar qo'yadigan ish beruvchilar ko'pincha malakali mutaxassislarning keskin yetishmovchiligiga duch keladi."
+      ],
+      "c2": [
+        "Предъявлять претензии к миру куда легче, чем задуматься о собственной доле ответственности, но лишь второе способно хоть что-то изменить к лучшему.",
+        "Dunyoga da'vo qilish o'z mas'uliyat ulushing haqida o'ylashdan ancha oson, ammo faqat ikkinchisi nimanidir yaxshi tomonga o'zgartira oladi."
       ]
     },
     {
@@ -1859,6 +3539,22 @@
       "a2": [
         "В аэропорту досматривают не только багаж, но и обувь.",
         "Aeroportda nafaqat bagajni, balki poyabzalni ham ko'zdan kechirishadi."
+      ],
+      "b1": [
+        "На входе в стадион охрана досматривает сумки всех болельщиков.",
+        "Stadionga kirishda qo'riqchilar barcha muxlislarning sumkalarini tekshiradi."
+      ],
+      "b2": [
+        "Досматривая багаж, сотрудники обнаружили в чемодане запрещённую зажигалку и изъяли её.",
+        "Bagajni ko'zdan kechirayotgan xodimlar chamadondan taqiqlangan zajigalkani topib, uni olib qo'yishdi."
+      ],
+      "c1": [
+        "Сотрудники службы авиационной безопасности вправе досматривать любые вещи пассажира, если у них возникают обоснованные подозрения.",
+        "Aviatsiya xavfsizligi xizmati xodimlari asosli shubhalar paydo bo'lsa, yo'lovchining istalgan narsalarini ko'zdan kechirishga haqli."
+      ],
+      "c2": [
+        "Досматривая чемоданы туристов с методичностью хирурга, пожилой таможенник порой позволял себе лёгкую улыбку, наткнувшись на банку домашнего варенья, бережно укутанную в свитер.",
+        "Turistlarning chamadonlarini jarrohdek sinchkovlik bilan ko'zdan kechirayotgan keksa bojxonachi sviterga ehtiyotkorlik bilan o'ralgan uy murabbosi bankasiga duch kelganda ba'zan yengil tabassum qilib qo'yardi."
       ]
     },
     {
@@ -1894,6 +3590,22 @@
       "a2": [
         "Охрана решила досмотреть мой рюкзак ещё раз вручную.",
         "Qo'riqchilar ryukzagimni yana bir bor qo'lda tekshirishga qaror qilishdi."
+      ],
+      "b1": [
+        "Охранник попросил открыть рюкзак, чтобы досмотреть его ещё раз.",
+        "Qo'riqchi ryukzakni yana bir marta tekshirish uchun uni ochishni so'radi."
+      ],
+      "b2": [
+        "Досмотрев подозрительную сумку, кинолог с собакой разрешил пассажирам продолжить посадку.",
+        "Shubhali sumkani tekshirib chiqqan itli kinolog yo'lovchilarga samolyotga chiqishni davom ettirishga ruxsat berdi."
+      ],
+      "c1": [
+        "Таможенники были обязаны досмотреть каждый контейнер, поступивший из порта, что привело к многочасовым задержкам на границе.",
+        "Bojxonachilar portdan kelgan har bir konteynerni ko'zdan kechirishga majbur edilar, bu esa chegarada ko'p soatlik kechikishlarga olib keldi."
+      ],
+      "c2": [
+        "Не успев досмотреть всех пассажиров до отправления, пограничники приняли непростое решение задержать поезд, хотя прекрасно понимали, сколько недовольства это вызовет.",
+        "Jo'nashgacha barcha yo'lovchilarni ko'zdan kechirishga ulgurmagan chegarachilar bu qancha norozilik uyg'otishini juda yaxshi tushunsalar-da, poyezdni ushlab turishdek qiyin qarorga kelishdi."
       ]
     },
     {
@@ -1929,6 +3641,22 @@
       "a2": [
         "У меня конфисковали бутылку воды, потому что я забыл её выпить.",
         "Mendan suv shishasini musodara qilishdi, chunki uni ichishni unutib qo'ygan edim."
+      ],
+      "b1": [
+        "Если вы провезёте больше двух бутылок, таможня может их конфисковать.",
+        "Agar ikkitadan ortiq shisha olib o'tsangiz, bojxona ularni musodara qilishi mumkin."
+      ],
+      "b2": [
+        "Конфисковав партию поддельных часов, таможенники передали дело в суд.",
+        "Qalbaki soatlar partiyasini musodara qilgan bojxonachilar ishni sudga topshirishdi."
+      ],
+      "c1": [
+        "Конфискованные у контрабандистов предметы искусства, представляющие историческую ценность, были переданы в фонды национального музея.",
+        "Kontrabandachilardan musodara qilingan tarixiy qimmatga ega san'at buyumlari milliy muzey fondlariga topshirildi."
+      ],
+      "c2": [
+        "Учитель, конфисковавший у мальчишки рогатку, хранил её в ящике стола тридцать лет и вернул владельцу, уже седому профессору, на встрече выпускников под общий хохот.",
+        "Bola qo'lidan rogatkani musodara qilgan o'qituvchi uni o'ttiz yil stol tortmasida saqladi va bitiruvchilar uchrashuvida umumiy kulgi ostida egasiga, allaqachon sochi oqargan professorga qaytarib berdi."
       ]
     },
     {
@@ -1964,6 +3692,22 @@
       "a2": [
         "Ввозить в страну свежие фрукты без разрешения нельзя.",
         "Mamlakatga ruxsatsiz yangi meva olib kirish mumkin emas."
+      ],
+      "b1": [
+        "Друг спросил, можно ли ввозить в страну лекарства без рецепта.",
+        "Do'stim mamlakatga retseptsiz dori olib kirish mumkinmi, deb so'radi."
+      ],
+      "b2": [
+        "Ввозя в страну дорогую технику, туристы обязаны указать её в таможенной декларации.",
+        "Mamlakatga qimmatbaho texnika olib kirayotgan turistlar uni bojxona deklaratsiyasida ko'rsatishi shart."
+      ],
+      "c1": [
+        "Компании, ввозящие сельскохозяйственную продукцию, обязаны предоставлять фитосанитарные сертификаты, подтверждающие её безопасность.",
+        "Qishloq xo'jaligi mahsulotlarini olib kiruvchi kompaniyalar uning xavfsizligini tasdiqlovchi fitosanitariya sertifikatlarini taqdim etishi shart."
+      ],
+      "c2": [
+        "Веками купцы ввозили в Бухару шёлк, пряности и фарфор, а вместе с товарами — идеи, сказки и слова, которые незаметно прорастали в местном языке.",
+        "Asrlar davomida savdogarlar Buxoroga ipak, ziravorlar va chinni olib kirishgan, tovarlar bilan birga esa mahalliy tilda sezilmasdan unib chiqqan g'oyalar, ertaklar va so'zlarni ham."
       ]
     },
     {
@@ -1999,6 +3743,22 @@
       "a2": [
         "Сколько бутылок вина можно ввезти без пошлины?",
         "Bojsiz necha shisha vino olib kirish mumkin?"
+      ],
+      "b1": [
+        "Мы хотели ввезти в страну собаку, поэтому заранее сделали все прививки.",
+        "Mamlakatga itni olib kirmoqchi bo'lganimiz uchun barcha emlashlarni oldindan qildik."
+      ],
+      "b2": [
+        "Попытавшись ввезти без разрешения редкие растения, путешественник получил крупный штраф.",
+        "Noyob o'simliklarni ruxsatsiz olib kirishga uringan sayohatchi katta jarima oldi."
+      ],
+      "c1": [
+        "Чтобы ввезти автомобиль для личного пользования, владелец должен оформить ряд документов и уплатить соответствующие таможенные платежи.",
+        "Shaxsiy foydalanish uchun avtomobilni olib kirish uchun egasi bir qator hujjatlarni rasmiylashtirishi va tegishli bojxona to'lovlarini to'lashi kerak."
+      ],
+      "c2": [
+        "Ввезти в страну можно что угодно — от редкой книги до экзотических семян, но настоящий путешественник прежде всего везёт домой то, что не облагается пошлиной: новый взгляд на привычные вещи.",
+        "Mamlakatga har qanday narsani — noyob kitobdan tortib ekzotik urug'largacha olib kirish mumkin, ammo haqiqiy sayohatchi uyga birinchi navbatda boj solinmaydigan narsani olib keladi: odatiy narsalarga yangi nigohni."
       ]
     },
     {
@@ -2034,6 +3794,22 @@
       "a2": [
         "Раньше в салоне можно было провозить воду, а теперь нельзя.",
         "Ilgari salonda suv olib yurish mumkin edi, hozir esa mumkin emas."
+      ],
+      "b1": [
+        "Мы всегда провозим в багаже сухофрукты из Ташкента для друзей.",
+        "Do'stlar uchun bagajda doim Toshkentdan quruq mevalar olib o'tamiz."
+      ],
+      "b2": [
+        "Провозя через границу крупные суммы денег, путешественники обязаны их декларировать.",
+        "Chegara orqali katta pul summalarini olib o'tayotgan sayohatchilar ularni deklaratsiya qilishi shart."
+      ],
+      "c1": [
+        "Правила авиакомпании запрещают провозить в салоне легковоспламеняющиеся вещества, острые предметы и жидкости объёмом более ста миллилитров.",
+        "Aviakompaniya qoidalari salonda tez yonuvchi moddalar, o'tkir narsalar va yuz millilitrdan ortiq hajmdagi suyuqliklarni olib o'tishni taqiqlaydi."
+      ],
+      "c2": [
+        "Провозить через полмира бабушкины соленья в стеклянных банках — занятие рискованное, но для эмигранта вкус домашней еды порой важнее любых правил и опасений.",
+        "Shisha bankalardagi buvining tuzlamalarini dunyoning yarmi orqali olib o'tish — xavfli mashg'ulot, ammo muhojir uchun uy taomining ta'mi ba'zan har qanday qoida va xavotirdan muhimroqdir."
       ]
     },
     {
@@ -2069,6 +3845,22 @@
       "a2": [
         "Мне не удалось провезти в ручной клади большой крем.",
         "Katta kremni qo'l yukida olib o'ta olmadim."
+      ],
+      "b1": [
+        "Мне удалось провезти в ручной клади маленький нож, потому что его никто не заметил.",
+        "Qo'l yukimda kichik pichoqni olib o'tishga muvaffaq bo'ldim, chunki uni hech kim payqamadi."
+      ],
+      "b2": [
+        "Пытаясь провезти через таможню редкую черепаху, турист был задержан в аэропорту.",
+        "Bojxona orqali noyob toshbaqani olib o'tmoqchi bo'lgan turist aeroportda ushlab qolindi."
+      ],
+      "c1": [
+        "Чтобы провезти музыкальный инструмент в салоне, пассажиру зачастую приходится покупать для него отдельное место.",
+        "Musiqa asbobini salonda olib o'tish uchun yo'lovchi ko'pincha unga alohida joy sotib olishiga to'g'ri keladi."
+      ],
+      "c2": [
+        "Сумев провезти через все границы старинную отцовскую скрипку, музыкант чувствовал, будто вместе с инструментом увёз из родного дома и часть его души.",
+        "Otasining qadimiy skripkasini barcha chegaralardan olib o'tishga muvaffaq bo'lgan musiqachi asbob bilan birga ona uyining ruhidan bir parchani ham olib ketgandek his qilardi."
       ]
     }
   ],

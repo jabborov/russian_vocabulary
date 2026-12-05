@@ -33,7 +33,7 @@ POS = {'noun', 'verb', 'adjective', 'adverb', 'pronoun', 'numeral', 'preposition
        'conjunction', 'particle', 'interjection', 'phrase'}
 GENDERS = {'m', 'f', 'n', 'pl'}
 LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']   # example sentence levels (buttons A = A1 + A2, B = B1 + B2, C = C1 + C2)
-REQUIRED_LEVELS = ['A1', 'A2']                  # every word must have these; B1–C2 are checked when present
+REQUIRED_LEVELS = LEVELS                        # every word must have a sentence for each level
 FUT_AUX = ['буду', 'будешь', 'будет', 'будем', 'будете', 'будут']
 UZ_PRON = ['men', 'sen', 'u', 'biz', 'siz', 'ular']
 PART_FILES = {
@@ -164,6 +164,25 @@ def check_verb(where, item):
     return out
 
 
+LOWER_VOWELS = 'аеёиоуыэюя'
+
+
+def fleeting_stems(x):
+    """Stems with a fleeting vowel, so that other forms of the word are found too:
+    лев -> льв (льва), орёл -> орл (орла), заяц -> зайц (зайца), овца -> овец (овец), ложка -> ложек,
+    пень -> пн (пни), уголь -> угл (угля)."""
+    out = []
+    if len(x) >= 3 and x[-1] not in LOWER_VOWELS and x[-2] in 'оеёя' and x[-3] not in LOWER_VOWELS:
+        out += [x[:-2] + x[-1], x[:-2] + 'ь' + x[-1]]                       # лев -> льв, орёл -> орл
+    if len(x) >= 4 and x[-1] not in LOWER_VOWELS and x[-2] in 'ея' and x[-3] in LOWER_VOWELS:
+        out.append(x[:-2] + 'й' + x[-1])                                    # заяц -> зайц
+    if len(x) >= 4 and x[-1] in 'ао' and x[-2] not in LOWER_VOWELS and x[-3] not in LOWER_VOWELS:
+        out += [x[:-2] + v + x[-2] for v in 'еео']                          # овца -> овец, окно -> окон
+    if len(x) >= 4 and x[-1] == 'ь' and x[-2] not in LOWER_VOWELS and x[-3] in 'ое' and x[-4] not in LOWER_VOWELS:
+        out.append(x[:-3] + x[-2])                                          # пень -> пн (пни), уголь -> угл (угля)
+    return sorted({o for o in out if len(o) >= 2})
+
+
 def check_sentence(where, label, pair, w, verb=None):
     if not (isinstance(pair, list) and len(pair) == 2 and all(isinstance(x, str) and x.strip() for x in pair)):
         return err(where, f'"{label}" must be ["Russian sentence", "Uzbek translation"]')
@@ -176,7 +195,13 @@ def check_sentence(where, label, pair, w, verb=None):
         err(where, f'"{label}" Uzbek translation contains Cyrillic')
     # The sentence should contain the word in some form: a short stem of each word, or a conjugated verb form.
     text = norm(ru)
-    stems = [norm(x)[:max(2, min(3, len(norm(x)) - 1))] for x in re.split(r'[\s\-]+', w) if len(x) > 2]
+    stems = []
+    for x in re.split(r'[\s\-]+', w):
+        x = norm(x)
+        if len(x) <= 2:
+            continue
+        stems.append(x[:max(2, min(3, len(x) - 1))])
+        stems.extend(fleeting_stems(x))
     for k in ('pres', 'past', 'fut'):
         for f in (verb or {}).get(k) or []:
             stems.append(norm(f.split()[-1])[:max(2, len(norm(f.split()[-1])) - 2)])
@@ -283,7 +308,7 @@ def build():
                     vf = check_verb(wh, item)
                 elif item.get('verb'):
                     err(wh, '"verb" forms on a word that is not a verb')
-                # The levels in REQUIRED_LEVELS are required; the other levels are checked when present.
+                # The levels in REQUIRED_LEVELS are required; any other level is checked when present.
                 for lv in LEVELS:
                     lkey = lv.lower()
                     if lv in REQUIRED_LEVELS or lkey in item:
