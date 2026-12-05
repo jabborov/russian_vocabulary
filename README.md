@@ -35,10 +35,11 @@ All settings are saved in the browser under `ru-vocab-*` keys, so they do not mi
 
 | Part | Topics | Words | Example sentences |
 |---|---|---|---|
-| Part 1 | **104** | **10,525** | **10,525** |
+| Part 1 | **104** | **10,525** | **21,050** |
 | Part 2 | 0 | 0 | 0 |
+| **Total** | **104** | **10,525** | **21,050** |
 
-Example sentences = one A1 and one A2 sentence per word (21,050 in total), each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
+Example sentences = the A1 and A2 sentences (two per word), each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
 
 | # | Topic | Uzbek | Words |
 |---|---|---|---|
@@ -156,7 +157,7 @@ After editing, run:
 python3 build.py
 ```
 
-`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the A1 and A2 sentences, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and regenerates the data files below. Do not edit the generated files by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
+`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the A1 and A2 sentences, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and rewrites the data files listed under *Project structure*. Do not edit those files (or the data blocks of `verbs.js` and `synonyms.js`) by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
 
 ## Project structure
 
@@ -164,24 +165,25 @@ python3 build.py
 russian_vocabulary/
 ├── index.html             # Home page: topic list, search (Part 1 + Part 2), Part 1/2 and Random buttons
 ├── topic.html             # Topic page: all words of one topic
-├── src/                   # Sources: one JSON file per topic (src/part1/0001.json …), FORMAT.md, TOPICS.md
-├── build.py               # Checks the sources and generates the files marked (generated)
-├── data_part1.js          # (generated) Part 1 words: word, stress, part of speech, gender, Uzbek translation
-├── examples_part1.js      # (generated) Part 1 example sentences (A1, A2)
-├── data.js, examples.js   # (generated) Part 2 (empty for now)
-├── translations/part1/    # (generated) Uzbek translations of the example sentences, one file per topic
-├── verbs-data.js          # (generated) Verb forms, stored compactly (verbs.js builds the Uzbek forms and буду + infinitive)
-├── verbs.js               # Verb table and grammar notes (gender, aspect)
-├── synonyms-data.js       # (generated) Synonyms and opposites
-├── synonyms.js            # Synonym/opposite lookup
-├── extra/index.js         # (generated) Synonym dictionary: synonyms/opposites that are not words of a topic
-├── word-info.js           # Synonym/opposite details popup (dotted underline links)
+├── data_part1.js          # Part 1 words: word, stress, part of speech, gender, Uzbek translation
+├── examples_part1.js      # Part 1 example sentences (A1, A2)
+├── data.js                # Part 2 words (empty for now)
+├── examples.js            # Part 2 example sentences (empty for now)
+├── verbs.js               # Verb forms: present, past and future with Uzbek translations; gender and aspect notes
 ├── tr-loader.js           # Loads one topic's Uzbek translations only when needed
+├── translations/          # Uzbek translations of the A1 and A2 example sentences, one file per topic
+│   └── part1/             # 0001.js … 0104.js
+├── synonyms.js            # Synonyms and opposites
 ├── random.js              # Random word feature
 ├── today.js               # Today review list (main page), Clear and Copy URL
+├── extra/                 # Synonym dictionary: index.js (word list) + а.js … я.js (entries, loaded when needed)
+├── word-info.js           # Synonym/opposite details popup (dotted underline links)
 ├── last-word.js           # Last word: the word you marked (saved; main page button opens it)
 ├── scroll.js              # ↑ / ↓ buttons to jump to the top or bottom of a page
 ├── test.js                # Page tests (Node.js + jsdom)
+├── src/                   # Word sources: one JSON file per topic (src/part1/0001.json …), FORMAT.md, TOPICS.md
+├── build.py               # Checks src/ and writes the data files above (data*.js, examples*.js, translations/,
+│                          #   the data blocks of verbs.js and synonyms.js, extra/)
 └── README.md              # This file
 ```
 

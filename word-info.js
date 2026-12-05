@@ -1,7 +1,7 @@
 // Word info for synonyms and opposites.
 // - A synonym/opposite that is a word in Part 1 or Part 2 gets a dotted underline (<button class="wi-link">).
-// - A synonym/opposite that is not in any topic but has an entry in the synonym dictionary (extra/index.js,
-//   window.VOCAB_EXTRA) is shown in green with a dotted underline (<button class="wi-link wi-extra">).
+// - A synonym/opposite that is not in any topic but has an entry in the synonym dictionary (extra/<letter>.js,
+//   listed in extra/index.js) is shown in green with a dotted underline (<button class="wi-link wi-extra">).
 // Clicking either opens one popup with ALL the synonyms and opposites of that word card: each word with its
 // stress, part of speech, Uzbek translation and (topic words) the example sentences with their Uzbek translations.
 // The clicked word is highlighted.
@@ -20,11 +20,33 @@
     (index[key] = index[key] || []).push({ part: P.part, topicKey: k, title: P.data[k].title, item });
   })));
   const has = w => !!index[norm(w)];
-  // Synonym dictionary: words that are not in a topic (extra/index.js sets window.VOCAB_EXTRA = {word: entry})
-  const extra = {};
-  Object.keys(window.VOCAB_EXTRA || {}).forEach(w => { extra[norm(w)] = Object.assign({ w }, window.VOCAB_EXTRA[w]); });
-  const hasExtra = w => !has(w) && !!extra[norm(w)];
-  const extraEntry = w => extra[norm(w)] || null;
+  // Synonym dictionary: words that are not in a topic (extra/index.js sets window.VOCAB_EXTRA_INDEX = [...])
+  const extraSet = new Set((window.VOCAB_EXTRA_INDEX || []).map(norm));
+  const hasExtra = w => !has(w) && extraSet.has(norm(w));
+
+  // ----- Synonym dictionary files: extra/<letter>.js calls VOCAB_EXTRA_STORE(letter, {word: entry}) -----
+  // (a <script> tag, not fetch(), so the pages also work when opened from disk)
+  const extraFiles = {}, extraWaiting = {};
+  const letterOf = w => { const c = norm(w)[0] || '_'; return /[а-я]/.test(c) ? c : '_'; };
+  window.VOCAB_EXTRA_STORE = function(letter, data){
+    const byKey = {};
+    Object.keys(data || {}).forEach(w => { byKey[norm(w)] = Object.assign({ w }, data[w]); });
+    extraFiles[letter] = byKey;
+    (extraWaiting[letter] || []).forEach(f => f(extraFiles[letter])); delete extraWaiting[letter];
+  };
+  function loadExtra(letter){
+    if(extraFiles[letter]) return Promise.resolve(extraFiles[letter]);
+    return new Promise(resolve => {
+      const first = !extraWaiting[letter];
+      (extraWaiting[letter] = extraWaiting[letter] || []).push(resolve);
+      if(!first) return;
+      const s = document.createElement('script');
+      s.src = `extra/${letter}.js`;
+      s.onerror = () => window.VOCAB_EXTRA_STORE(letter, {});
+      document.head.appendChild(s);
+    });
+  }
+  const extraEntry = w => (extraFiles[letterOf(w)] || {})[norm(w)] || null;
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
   const GENDER = { m: 'masculine', f: 'feminine', n: 'neuter', pl: 'plural only' };
@@ -95,7 +117,8 @@
   .wi-src{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted); margin-top:4px; }
   .wi-src a{ color:var(--muted); }
   .wi-src a:hover{ color:var(--accent); }
-  .wi-none{ font-size:13px; color:var(--muted); margin-top:14px; }
+  .wi-none, .wi-loading{ font-size:13px; color:var(--muted); margin-top:14px; }
+  .wi-loading{ margin-top:6px; font-style:italic; }
   /* Example sentences, each with its Uzbek translation */
   .wi-exs{ margin-top:8px; }
   .wi-ex{ font-size:14px; color:var(--muted); font-style:italic; }
@@ -170,12 +193,12 @@
   function extraHTML(w, current){
     const e = extraEntry(w);
     return `<div class="wi-word wi-xword${current ? ' wi-current' : ''}" data-w="${esc(w)}">
-      <div class="wi-w" lang="ru">${esc(e.st || w)}</div>
-      <div class="wi-m">
-        <div class="wi-mtop"><span class="wi-pos">${esc(e.p)}</span>${gram(e)}</div>
-        <div class="wi-row"><span class="wi-lbl">UZ</span><span class="wi-tr">${esc(e.tr)}</span></div>
-        <div class="wi-src">Synonym dictionary · not in a topic</div>
-      </div>
+      <div class="wi-w" lang="ru">${esc(e ? (e.st || w) : w)}</div>
+      ${e ? `<div class="wi-m">
+          <div class="wi-mtop"><span class="wi-pos">${esc(e.p)}</span>${gram(e)}</div>
+          <div class="wi-row"><span class="wi-lbl">UZ</span><span class="wi-tr">${esc(e.tr)}</span></div>
+          <div class="wi-src">Synonym dictionary · not in a topic</div>
+        </div>` : `<div class="wi-loading">Loading…</div>`}
     </div>`;
   }
 
@@ -214,13 +237,16 @@
     const c = $('wi-body').querySelector('.wi-current');
     if(c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest' });
     $('wi-close').focus();
-    // load what is still missing: the Uzbek translations of the topic words' example sentences
+    // load what is still missing: Uzbek translations of topic words' sentences, dictionary entries of the others
     const key = shown.key, jobs = [];
-    words.filter(has).forEach(w => meanings(w).forEach(m => {
-      const s = m.sources[0];
-      if(window.loadTopicTranslations && window.getTopicTranslations && !window.getTopicTranslations(s.part, s.topicKey))
-        jobs.push(window.loadTopicTranslations(s.part, s.topicKey));
-    }));
+    words.forEach(w => {
+      if(has(w)) meanings(w).forEach(m => {
+        const s = m.sources[0];
+        if(window.loadTopicTranslations && window.getTopicTranslations && !window.getTopicTranslations(s.part, s.topicKey))
+          jobs.push(window.loadTopicTranslations(s.part, s.topicKey));
+      });
+      else if(!extraEntry(w)) jobs.push(loadExtra(letterOf(w)));
+    });
     jobs.forEach(j => j.then(() => rerender(key)));
     return Promise.all(jobs);
   }
@@ -243,5 +269,5 @@
     if(e.key === 'Escape' && backdrop.classList.contains('open')){ e.stopPropagation(); close(); }
   }, true);
 
-  window.VocabInfo = { has, hasExtra, meanings, list, open, close, extraEntry };
+  window.VocabInfo = { has, hasExtra, meanings, list, open, close, loadExtra, extraEntry };
 })();

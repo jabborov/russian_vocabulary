@@ -2,6 +2,7 @@
 const { JSDOM, ResourceLoader, VirtualConsole } = require('jsdom');
 class Local extends ResourceLoader { fetch(url,o){ return url.startsWith('file:') ? super.fetch(url,o) : null; } }
 const vc = new VirtualConsole(); vc.on('jsdomError', e => { if(!/Could not load link|Not implemented: window\.scrollTo/.test(e.message)) console.error(e.message); });
+const fs = require('fs');
 const path = require('path');
 const assert = require('assert');
 const store = {};               // shared localStorage across page loads
@@ -32,6 +33,8 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
 
 (async () => {
   // ----- Data: Part 1, about 10,000 words; every word complete -----
+  // project layout (the same as english_vocabulary): data inside verbs.js / synonyms.js, synonym dictionary by letter
+  ['verbs-data.js', 'synonyms-data.js'].forEach(f => assert.ok(!fs.existsSync(path.join(__dirname, f)), f + ' should not exist'));
   let w = await load('index.html');
   const D = w.VOCAB_DATA_PART1, EX = w.VOCAB_EXAMPLES_PART1, P1 = Object.keys(D);
   assert.deepStrictEqual(plain(w.VOCAB_LEVELS), ['A1', 'A2']);    // an A1 and an A2 sentence per word; the A1/A2 button switches
@@ -344,6 +347,12 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
       const t = await load(`topic.html?topic=${k}&part=1`);
       for (const b of [...t.document.querySelectorAll('.wi-link')]) {
         b.click();
+        // a dictionary word: its entry file (extra/<letter>.js) loads on first use, "Loading…" until then
+        if(b.classList.contains('wi-extra') && !t.VocabInfo.extraEntry(b.dataset.w)){
+          assert.ok(t.document.querySelector('.wi-current .wi-loading'), k + ' ' + b.dataset.w + ': loading');
+          await t.VocabInfo.open(b.dataset.w, b.dataset.of, b.dataset.ofp);
+          await tick();
+        }
         const cur = t.document.querySelector('.wi-current');
         assert.ok(cur && cur.dataset.w === b.dataset.w, k + ' ' + b.dataset.w);
         assert.ok(cur.querySelector('.wi-tr').textContent.trim(), k + ' ' + b.dataset.w + ': translation');
