@@ -9,7 +9,7 @@ Run from the project folder:
 
 Writes, for every part:
   data_part1.js / data.js            words: Russian word, stress, part of speech, gender, Uzbek translation
-  examples_part1.js / examples.js    example sentences (Russian), one per level in VOCAB_LEVELS (now: A2)
+  examples_part1.js / examples.js    example sentences (Russian), one per level in VOCAB_LEVELS (A1, A2)
   translations/part<P>/NNNN.js       Uzbek translations of the example sentences (loaded per topic)
 and for all parts together:
   synonyms-data.js                   synonyms and opposites (used by synonyms.js)
@@ -32,8 +32,8 @@ VOWELS = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 POS = {'noun', 'verb', 'adjective', 'adverb', 'pronoun', 'numeral', 'preposition',
        'conjunction', 'particle', 'interjection', 'phrase'}
 GENDERS = {'m', 'f', 'n', 'pl'}
-LEVELS = ['A2']                       # example sentence levels shown on the site (now: A2 only)
-ALL_LEVELS = ['A1', 'A2']             # levels a source may contain; A1 sentences are kept in src/ but not shown
+LEVELS = ['A1', 'A2']                 # example sentence levels shown on the site (the A1/A2 button switches)
+ALL_LEVELS = ['A1', 'A2']             # levels a source may contain
 FUT_AUX = ['буду', 'будешь', 'будет', 'будем', 'будете', 'будут']
 UZ_PRON = ['men', 'sen', 'u', 'biz', 'siz', 'ular']
 PART_FILES = {
@@ -283,7 +283,7 @@ def build():
                     vf = check_verb(wh, item)
                 elif item.get('verb'):
                     err(wh, '"verb" forms on a word that is not a verb')
-                # Every level in LEVELS is required and published; other levels ("a1") are kept in the sources only.
+                # Every level in LEVELS is required and published; other levels in ALL_LEVELS are validated if present.
                 for lv in ALL_LEVELS:
                     lkey = lv.lower()
                     if lv in LEVELS or lkey in item:

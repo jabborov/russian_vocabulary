@@ -158,7 +158,7 @@
   .entry-ex{ font-size: 14px; color: var(--muted); font-style: italic; }
   .entry-ex::before{ content: "“"; }
   .entry-ex::after{ content: "”"; }
-  /* Level groups (A = A1 + A2, …, any combination): each sentence has its level tag, the quotes go around the sentence only. */
+  /* Each example sentence has its level tag (A1 / A2), the quotes go around the sentence only. */
   .entry-ex.has-lv::before, .entry-ex.has-lv::after{ content: none; }
   .entry-ex .ex-t::before{ content: "“"; }
   .entry-ex .ex-t::after{ content: "”"; }
@@ -216,7 +216,7 @@
     <a class="back" href="index.html">← All topics</a>
     <div class="nav-right">
       <span id="topic-title-nav" class="mono"></span>
-      <div class="level-bar" id="level-bar" role="group" aria-label="Example sentence CEFR level" title="Example sentence level"></div>
+      <div class="level-bar" id="level-bar" role="group" aria-label="Example sentence CEFR level"></div>
       <button class="random-btn" type="button" data-random-word title="Show a random word from all topics">↻ Random</button>
       <button class="random-btn related-btn" id="related-toggle" type="button" aria-pressed="true" title="Show or hide synonyms and opposites">⇄ Synonyms</button>
       <button class="random-btn translate-btn" id="translate-toggle" type="button" aria-pressed="false" title="Show or hide the Uzbek translation of the example sentences">文 Translate</button>
@@ -305,20 +305,16 @@
   }
 
   // ----- CEFR level for example sentences -----
-  // One button per level that has sentences (VOCAB_LEVELS from examples_part1.js; now only A2).
-  // Levels can be on together (default: all) or alone; with all off the example sentences are hidden
-  // (e.g. to test yourself on the translation only).
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A2'];
+  // One level is shown at a time (VOCAB_LEVELS from examples_part1.js: A1, A2); the level button switches it.
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1', 'A2'];
   const examples = ((part === '1' ? window.VOCAB_EXAMPLES_PART1 : window.VOCAB_EXAMPLES) || {})[topicKey] || {};
-  // Saved levels -> list in level order; nothing saved yet -> all.
-  function savedLevels(v){
-    if(v === null || v === undefined) return LEVELS.slice();
-    if(!Array.isArray(v)) v = [v];
-    const on = LEVELS.filter(lv => v.includes(lv));
-    // Saved levels that no longer exist (e.g. A1 after the switch to A2) -> all levels on; [] stays "all off".
-    return (v.length && !on.length) ? LEVELS.slice() : on;
+  // Saved setting (a list, shared with the main page) -> the one level shown; nothing valid saved -> the first level.
+  function savedLevel(v){
+    if(!Array.isArray(v)) v = v ? [v] : [];
+    return LEVELS.find(lv => v.includes(lv)) || LEVELS[0];
   }
-  let groups = savedLevels(loadJSON('ru-vocab-level', null));   // the levels that are on
+  let level = savedLevel(loadJSON('ru-vocab-level', null));
+  let groups = [level];   // the levels shown (always exactly one)
   const shownLevels = () => groups.slice();
 
   // The example sentences shown for a word: [{lv, ru}].
@@ -371,29 +367,24 @@
     window.scrollTo(0, target);
   }
 
+  // The level button shows the current level (A1 / A2); a click switches to the next one.
   const levelBar = document.getElementById('level-bar');
-  LEVELS.forEach(lv => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'pill level-btn';
-    b.dataset.level = lv;
-    b.textContent = lv;
-    b.title = LEVELS.length > 1 ? `Show the ${lv} example sentences (can be combined with the other buttons; turn all off to hide the examples)`
-                                : `Show or hide the ${lv} example sentences`;
-    levelBar.appendChild(b);
-  });
+  const levelBtn = document.createElement('button');
+  levelBtn.type = 'button';
+  levelBtn.className = 'pill level-btn active';
+  levelBtn.id = 'level-btn';
+  levelBar.appendChild(levelBtn);
+  const nextLevel = () => LEVELS[(LEVELS.indexOf(level) + 1) % LEVELS.length];
   function syncLevelButtons(){
-    levelBar.querySelectorAll('.level-btn').forEach(b => {
-      const on = groups.includes(b.dataset.level);
-      b.classList.toggle('active', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
+    levelBtn.dataset.level = level;
+    levelBtn.textContent = level;
+    levelBtn.title = LEVELS.length > 1 ? `Example sentences: ${level} level (click for ${nextLevel()})` : `Example sentences: ${level} level`;
+    levelBtn.setAttribute('aria-label', levelBtn.title);
   }
-  levelBar.addEventListener('click', e => {
-    const b = e.target.closest('.level-btn');
-    if(!b) return;
-    const g = b.dataset.level;
-    groups = LEVELS.filter(x => x === g ? !groups.includes(x) : groups.includes(x));
+  levelBtn.addEventListener('click', () => {
+    if(LEVELS.length < 2) return;
+    level = nextLevel();
+    groups = [level];
     saveJSON('ru-vocab-level', groups);
     syncLevelButtons();
     keepPosition(() => render(searchEl.value));
@@ -556,7 +547,7 @@
         entriesEl.appendChild(div);
       });
     }
-    countEl.textContent = `${filtered.length} of ${data.words.length} words` + (groups.length ? ` · ${shownLevels().join(' + ')} examples` : ' · examples hidden');
+    countEl.textContent = `${filtered.length} of ${data.words.length} words` + ` · ${level} examples`;
   }
 
   searchEl.addEventListener('input', e => render(e.target.value));

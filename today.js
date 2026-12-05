@@ -5,14 +5,11 @@
 // Usage: load after data.js, data_part1.js, examples.js, examples_part1.js, verbs.js, synonyms.js, tr-loader.js.
 (function(){
   const KEY = 'ru-vocab-today';
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A2'];
-  // Saved levels (any combination; nothing saved yet -> all) — same setting as the topic pages.
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1', 'A2'];
+  // Saved setting (same as the topic pages) -> the one level shown ([level]); nothing valid saved -> the first level.
   function savedLevels(v){
-    if(v === null || v === undefined) return LEVELS.slice();
-    if(!Array.isArray(v)) v = [v];
-    const on = LEVELS.filter(lv => v.includes(lv));
-    // Saved levels that no longer exist (e.g. A1 after the switch to A2) -> all levels on; [] stays "all off".
-    return (v.length && !on.length) ? LEVELS.slice() : on;
+    if(!Array.isArray(v)) v = v ? [v] : [];
+    return [LEVELS.find(lv => v.includes(lv)) || LEVELS[0]];
   }
 
   function getList(){
@@ -92,7 +89,7 @@
   [data-translate="on"] .td-uzex{ display:block; }
   .td-uzex .lbl{ color:var(--accent); border:1px solid var(--accent-dim); }
   .td-src{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted); }
-  /* Levels (same setting as the topic pages; any combination) */
+  /* Level button (same setting as the topic pages) */
   .td-levels{ display:flex; gap:4px; margin-right:4px; }
   .td-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); background:none;
     border:1px solid var(--line); border-radius:6px; min-width:30px; height:28px; padding:0 8px; cursor:pointer; }
@@ -140,25 +137,22 @@
   const $ = id => backdrop.querySelector('#' + id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
 
-  // ----- Levels (A2, …): saved in "ru-vocab-level", shared with the topic pages and the Random box -----
+  // ----- Level (A1 / A2): saved in "ru-vocab-level", shared with the topic pages and the Random box -----
   function getGroups(){
     let saved = null;
     try{ saved = JSON.parse(localStorage.getItem('ru-vocab-level')); }catch(err){}
     return savedLevels(saved);
   }
-  LEVELS.forEach(g => {
-    const b = document.createElement('button');
-    b.type = 'button'; b.className = 'td-lv'; b.dataset.level = g; b.textContent = g;
-    b.title = `Show or hide the ${g} example sentences`;
-    $('td-levels').appendChild(b);
-  });
+  // One level button: shows the current level (A1 / A2), a click switches to the next one.
+  const lvBtn = document.createElement('button');
+  lvBtn.type = 'button'; lvBtn.className = 'td-lv active'; lvBtn.id = 'td-lv';
+  $('td-levels').appendChild(lvBtn);
   function syncLevels(){
-    const on = getGroups();
-    $('td-levels').querySelectorAll('.td-lv').forEach(b => {
-      const a = on.includes(b.dataset.level);
-      b.classList.toggle('active', a);
-      b.setAttribute('aria-pressed', a ? 'true' : 'false');
-    });
+    const cur = getGroups()[0], next = LEVELS[(LEVELS.indexOf(cur) + 1) % LEVELS.length];
+    lvBtn.dataset.level = cur;
+    lvBtn.textContent = cur;
+    lvBtn.title = LEVELS.length > 1 ? `Example sentences: ${cur} level (click for ${next})` : `Example sentences: ${cur} level`;
+    lvBtn.setAttribute('aria-label', lvBtn.title);
   }
 
   // ----- Learning status: saved in "ru-vocab-status" (word id -> status), shared with the topic pages -----
@@ -299,13 +293,11 @@
   backdrop.addEventListener('click', e => { if(e.target === backdrop) close(); });
   document.addEventListener('keydown', e => { if(e.key === 'Escape' && backdrop.classList.contains('open')) close(); });
 
-  // A / B / C: turn a level group on or off (any combination)
-  $('td-levels').addEventListener('click', e => {
-    const b = e.target.closest('.td-lv');
-    if(!b) return;
-    const g = b.dataset.level, on = getGroups();
-    const next = LEVELS.filter(x => x === g ? !on.includes(x) : on.includes(x));
-    try{ localStorage.setItem('ru-vocab-level', JSON.stringify(next)); }catch(err){}
+  // Level button: switch A1 <-> A2
+  lvBtn.addEventListener('click', () => {
+    const cur = getGroups()[0];
+    const next = LEVELS[(LEVELS.indexOf(cur) + 1) % LEVELS.length];
+    try{ localStorage.setItem('ru-vocab-level', JSON.stringify([next])); }catch(err){}
     renderKeepPosition();
   });
   // Memorized / Weak / Need to Learn: click again to clear

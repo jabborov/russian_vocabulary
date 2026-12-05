@@ -6,7 +6,7 @@ For each word you get:
 - the Russian word with its stress mark (e.g. *молоко́*)
 - part of speech and grammar: gender of nouns, aspect and aspect pair of verbs
 - an Uzbek translation
-- an **A2** example sentence with its Uzbek translation
+- an **A1** and an **A2** example sentence, each with its Uzbek translation (the A1/A2 button chooses which one is shown)
 - synonyms and opposites, where they exist
 - for verbs: **present, past and future** forms, each with its Uzbek translation
 
@@ -17,9 +17,9 @@ For each word you get:
 - 🔤 **Stress:** every word is shown with its stress mark; ё is always stressed.
 - 🔁 **Verb forms:** every verb has a table of its present, past and future forms for every person (я … они), each with its Uzbek translation (*я читаю — men o'qiyapman*, *я читал — men o'qidim*, *я буду читать — men o'qiyman*), plus its aspect (imperfective / perfective) and its aspect pair (e.g. *читать → прочитать*). On a phone the three tenses are shown one under the other.
 - 🔄 **Synonyms and opposites:** e.g. *дорогой → дешёвый*, *покупать → продавать*. Turn them on or off with the **⇄ Synonyms** button.
-- 🔎 **Synonym details:** every synonym and opposite has a dotted underline and can be clicked. Words that are in a topic keep the normal colour; words that are not in any topic are green and come from the synonym dictionary (`extra/`). Clicking one opens a popup with all the word's synonyms and opposites: stress, part of speech, Uzbek translation and, for topic words, the A2 sentence with its Uzbek translation (the clicked word is highlighted).
+- 🔎 **Synonym details:** every synonym and opposite has a dotted underline and can be clicked. Words that are in a topic keep the normal colour; words that are not in any topic are green and come from the synonym dictionary (`extra/`). Clicking one opens a popup with all the word's synonyms and opposites: stress, part of speech, Uzbek translation and, for topic words, the example sentence of the chosen level with its Uzbek translation (the clicked word is highlighted).
 - 🇺🇿 **Uzbek translation:** every word is translated into Uzbek.
-- 📈 **CEFR level:** every word has one **A2** example sentence (past and future tenses, cases, simple clauses). The **A2** button shows or hides the examples (e.g. to test yourself). Short A1 sentences are kept in the sources and can be shown again later; a button appears for each level that has sentences.
+- 📈 **CEFR level:** every word has a short **A1** sentence (present/past, simple grammar) and a longer **A2** sentence (past and future tenses, cases, simple clauses). The level button in the top bar shows the current level (**A1** by default); clicking it switches between A1 and A2. The choice is saved and shared by the topic pages, the Today list, the Random word card and the synonym popup.
 - 🌐 **Translate:** shows the Uzbek translation under each example sentence. Turn it on or off with the **文 Translate** button.
 - ★ **Today:** press **☆ Today** on a word card to add it to today's review list. The **★ Today** button on the main page shows the list, with **Clear** and **Copy URL** (a link that opens the same list on another device).
 - ⤓ **Last word:** press **⤓ Last word** on a word card to mark that word (e.g. where you stopped). The **⤓ Last word** button on the main page opens that topic and scrolls to the word.
@@ -38,7 +38,7 @@ All settings are saved in the browser under `ru-vocab-*` keys, so they do not mi
 | Part 1 | **104** | **10,525** | **10,525** |
 | Part 2 | 0 | 0 | 0 |
 
-Example sentences = one A2 sentence per word, each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
+Example sentences = one A1 and one A2 sentence per word (21,050 in total), each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
 
 | # | Topic | Uzbek | Words |
 |---|---|---|---|
@@ -156,7 +156,7 @@ After editing, run:
 python3 build.py
 ```
 
-`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the A2 sentence, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and regenerates the data files below. Do not edit the generated files by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
+`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the A1 and A2 sentences, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and regenerates the data files below. Do not edit the generated files by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
 
 ## Project structure
 
@@ -167,7 +167,7 @@ russian_vocabulary/
 ├── src/                   # Sources: one JSON file per topic (src/part1/0001.json …), FORMAT.md, TOPICS.md
 ├── build.py               # Checks the sources and generates the files marked (generated)
 ├── data_part1.js          # (generated) Part 1 words: word, stress, part of speech, gender, Uzbek translation
-├── examples_part1.js      # (generated) Part 1 example sentences (A2)
+├── examples_part1.js      # (generated) Part 1 example sentences (A1, A2)
 ├── data.js, examples.js   # (generated) Part 2 (empty for now)
 ├── translations/part1/    # (generated) Uzbek translations of the example sentences, one file per topic
 ├── verbs-data.js          # (generated) Verb forms, stored compactly (verbs.js builds the Uzbek forms and буду + infinitive)
