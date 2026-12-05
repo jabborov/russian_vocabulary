@@ -123,6 +123,7 @@
   .wi-exs{ margin-top:8px; }
   .wi-ex{ font-size:14px; color:var(--muted); font-style:italic; }
   .wi-ex + .wi-ex, .wi-exuz + .wi-ex{ margin-top:4px; }
+  .wi-ex + .wi-ex.grp, .wi-exuz + .wi-ex.grp{ margin-top:12px; }   /* a new level group starts */
   .wi-ex .wi-lv{ font-family:'JetBrains Mono',monospace; font-style:normal; font-size:10.5px; color:var(--muted);
     border:1px solid var(--line); border-radius:4px; padding:0 4px; margin-right:6px; }
   .wi-ex .t::before{ content:"\\201C"; } .wi-ex .t::after{ content:"\\201D"; }
@@ -165,8 +166,8 @@
     if(!set) return '';
     const tr = window.getTopicTranslations ? (window.getTopicTranslations(src.part, src.topicKey) || {}) : {};
     const rows = shownLevels().map(lv => ({ lv, ru: set[LEVELS.indexOf(lv)], uz: (tr[lv] || {})[src.item.w] })).filter(x => x.ru);
-    return rows.length ? `<div class="wi-exs">` + rows.map(x =>
-      `<div class="wi-ex" lang="ru"><i class="wi-lv">${x.lv}</i><span class="t">${esc(x.ru)}</span></div>` +
+    return rows.length ? `<div class="wi-exs">` + rows.map((x, i) =>
+      `<div class="wi-ex${i && rows[i - 1].lv[0] !== x.lv[0] ? ' grp' : ''}" lang="ru"><i class="wi-lv">${x.lv}</i><span class="t">${esc(x.ru)}</span></div>` +
       (x.uz ? `<div class="wi-exuz"><i class="wi-ul">UZ</i>${esc(x.uz)}</div>` : '')).join('') + `</div>` : '';
   }
   // Gender of a noun, aspect of a verb.

@@ -69,6 +69,7 @@
   .rw-ex .rw-t::before{ content:"\\201C"; } .rw-ex .rw-t::after{ content:"\\201D"; }
   .rw-ex.has-lv::before, .rw-ex.has-lv::after{ content:none; }
   .rw-ex.has-lv ~ .rw-ex.has-lv{ margin-top:6px; }
+  .rw-ex.has-lv ~ .rw-ex.has-lv.grp{ margin-top:16px; }   /* a new level group starts */
   .rw-uzex{ display:none; margin-top:4px; font-size:14.5px; }
   [data-translate="on"] .rw-uzex.has{ display:block; }
   .rw-uzex .lbl{ font-family:'JetBrains Mono',monospace; font-style:normal; font-size:11px; color:var(--accent);
@@ -145,9 +146,9 @@
     const fillEx = data => {
       const box = $('rw-ex');
       box.innerHTML = '';
-      f.exs.forEach(x => {
+      f.exs.forEach((x, i) => {
         const ex = document.createElement('div');
-        ex.className = 'rw-ex has-lv';
+        ex.className = 'rw-ex has-lv' + (i && f.exs[i - 1].lv[0] !== x.lv[0] ? ' grp' : '');   // grp: first of the B or C group
         ex.lang = 'ru';
         const lv = document.createElement('i'); lv.className = 'rw-lv'; lv.textContent = x.lv;
         const t = document.createElement('span'); t.className = 'rw-t'; t.textContent = x.ru;

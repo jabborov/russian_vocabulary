@@ -84,6 +84,7 @@
   .td-uz{ font-size:15px; color:var(--accent); margin-bottom:6px; }
   .td-ex{ font-size:14px; color:var(--muted); font-style:italic; }
   .td-ex + .td-ex, .td-uzex + .td-ex{ margin-top:5px; }
+  .td-ex + .td-ex.grp, .td-uzex + .td-ex.grp{ margin-top:14px; }   /* a new level group starts */
   .td-ex .t::before{ content:"\\201C"; } .td-ex .t::after{ content:"\\201D"; }
   .td-ex .lv, .td-uzex .lbl{ font-family:'JetBrains Mono',monospace; font-style:normal; font-size:11px;
     border-radius:4px; padding:0 5px; margin-right:6px; }
@@ -194,9 +195,10 @@
       rel.ant.length ? `<i class="lbl">Opposites:</i> <b>${window.VocabInfo ? window.VocabInfo.list(rel.ant, it) : rel.ant.join(', ')}</b>` : ''
     ].filter(Boolean) : [];
     const uzAll = window.getTopicTranslations ? (window.getTopicTranslations(e.part, e.topicKey) || {}) : {};
-    const exs = examplesOf(e).map(x => {
+    const exs = examplesOf(e).map((x, i, all) => {
       const uz = (uzAll[x.lv] || {})[it.w];
-      return `<div class="td-ex" lang="ru"><i class="lv">${x.lv}</i><span class="t">${x.ru}</span></div>` +
+      const grp = i && all[i - 1].lv[0] !== x.lv[0] ? ' grp' : '';   // first sentence of the B or C group
+      return `<div class="td-ex${grp}" lang="ru"><i class="lv">${x.lv}</i><span class="t">${x.ru}</span></div>` +
         (uz ? `<div class="td-uzex"><i class="lbl">UZ</i>${uz}</div>` : '');
     }).join('');
     const href = `topic.html?topic=${e.topicKey}&part=${e.part}&q=${encodeURIComponent(it.w)}`;
