@@ -30,6 +30,11 @@ const STRESS = '́';
 const PRON = ['я', 'ты', 'он / она', 'мы', 'вы', 'они'];
 const UZ_PRON = ['men', 'sen', 'u', 'biz', 'siz', 'ular'];
 const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> Node values for deepStrictEqual
+// Example sentence levels and the A / B / C button groups
+const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'], GR = { A: ['A1', 'A2'], B: ['B1', 'B2'], C: ['C1', 'C2'] };
+const levelsOf = (set, gs) => gs.flatMap(g => GR[g]).filter(lv => set[LV.indexOf(lv)]);      // levels shown for a word
+const sentencesOf = (set, gs) => levelsOf(set, gs).map(lv => set[LV.indexOf(lv)]);
+const savedGroups = () => JSON.parse(store['ru-vocab-level']);
 
 (async () => {
   // ----- Data: Part 1, about 10,000 words; every word complete -----
@@ -37,7 +42,7 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
   ['verbs-data.js', 'synonyms-data.js'].forEach(f => assert.ok(!fs.existsSync(path.join(__dirname, f)), f + ' should not exist'));
   let w = await load('index.html');
   const D = w.VOCAB_DATA_PART1, EX = w.VOCAB_EXAMPLES_PART1, P1 = Object.keys(D);
-  assert.deepStrictEqual(plain(w.VOCAB_LEVELS), ['A1', 'A2']);    // an A1 and an A2 sentence per word; the A1/A2 button switches
+  assert.deepStrictEqual(plain(w.VOCAB_LEVELS), LV);              // A1 … C2; the A / B / C buttons show two levels each
   assert.ok(P1.length >= 100, 'topics: ' + P1.length);
   assert.deepStrictEqual(P1, P1.map((_, i) => String(i + 1).padStart(4, '0')));
   assert.deepStrictEqual(Object.keys(w.VOCAB_DATA), []);            // Part 2: no topics yet
@@ -55,8 +60,9 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
       assert.ok(/^[а-яё][а-яё \-]*$/i.test(x.w), id);
       assert.strictEqual(x.st.replace(/́/g, ''), x.w, id);
       assert.ok(x.tr && /[a-z]/i.test(x.tr.replace(/\([^)]*\)/g, '')), id + ': Uzbek translation');
-      assert.strictEqual(EX[k][x.w].length, 2, id + ': an A1 and an A2 sentence');
-      assert.notStrictEqual(EX[k][x.w][0], EX[k][x.w][1], id + ': A1 and A2 sentences differ');
+      const set = EX[k][x.w];
+      assert.ok(set.length >= 2 && set.length <= 6 && set[0] && set[1], id + ': A1 and A2 sentences (B1–C2 optional)');
+      assert.strictEqual(new Set(set.filter(Boolean)).size, set.filter(Boolean).length, id + ': the sentences differ');
       if(x.p === 'noun') assert.ok(['m','f','n','pl'].includes(x.g), id + ': gender');
       if(x.p === 'verb'){
         verbs++;
@@ -136,10 +142,10 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
     assert.strictEqual(t.document.getElementById('topic-number').textContent, `Part 1 · ${k}`);
     assert.ok(t.document.getElementById('topic-desc').textContent.startsWith(topic.title_uz + ' · '));
     assert.strictEqual(t.document.title, `${topic.title} — Russian Vocabulary`);
-    assert.deepStrictEqual([...t.document.querySelectorAll('.level-btn')].map(b => b.textContent), ['A1']);   // one button, A1 by default
+    assert.deepStrictEqual([...t.document.querySelectorAll('.level-btn')].map(b => [b.textContent, b.classList.contains('active')]), [['A', true], ['B', false], ['C', false]]);   // A on by default
     const tr = await t.loadTopicTranslations('1', k);
     await tick();
-    assert.deepStrictEqual(Object.keys(tr), ['A1', 'A2']);
+    assert.ok(['A1', 'A2'].every(lv => tr[lv]) && Object.keys(tr).every(lv => LV.includes(lv)), k + ': translations by level');
     [...t.document.querySelectorAll('.entry')].forEach((c, i) => {
       const x = topic.words[i], id = k + ' ' + x.w;
       assert.strictEqual(c.querySelector('.entry-no').textContent, String(i + 1));
@@ -148,13 +154,16 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
       assert.strictEqual(c.querySelector('.entry-tr').textContent, x.tr, id);
       assert.strictEqual(c.querySelectorAll('.status-btn').length, 3);
       assert.strictEqual(c.querySelector('.dict-link').getAttribute('href'), 'https://ru.wiktionary.org/wiki/' + encodeURIComponent(x.w));
-      // the A1 sentence (default level), followed by its Uzbek translation
+      // group A (default): the A1 and A2 sentences, each followed by its Uzbek translation
       const exs = [...c.querySelectorAll('.entry-ex')];
-      assert.deepStrictEqual(exs.map(e => e.querySelector('.ex-lv').textContent), ['A1'], id);
-      assert.strictEqual(exs[0].querySelector('.ex-t').textContent, EX[k][x.w][0], id);
-      assert.ok(exs[0].nextElementSibling.classList.contains('entry-uzex'), id);
-      assert.strictEqual(exs[0].nextElementSibling.textContent, 'UZ' + tr.A1[x.w], id);
-      ['A1', 'A2'].forEach(lv => assert.ok(tr[lv][x.w] && !/[а-яё]/i.test(tr[lv][x.w]), id + ': Uzbek ' + lv + ' sentence'));
+      assert.deepStrictEqual(exs.map(e => e.querySelector('.ex-lv').textContent), ['A1', 'A2'], id);
+      exs.forEach((e, j) => {
+        assert.strictEqual(e.querySelector('.ex-t').textContent, EX[k][x.w][j], id);
+        assert.ok(e.nextElementSibling.classList.contains('entry-uzex'), id);
+        assert.strictEqual(e.nextElementSibling.textContent, 'UZ' + tr[LV[j]][x.w], id);
+      });
+      // every sentence of every level has an Uzbek translation
+      EX[k][x.w].forEach((ru, j) => { if(ru) assert.ok(tr[LV[j]][x.w] && !/[а-яё]/i.test(tr[LV[j]][x.w]), id + ': Uzbek ' + LV[j] + ' sentence'); });
       // gender / aspect
       const gram = c.querySelector('.gram');
       if(x.p === 'noun') assert.strictEqual(gram.textContent, { m: 'masculine', f: 'feminine', n: 'neuter', pl: 'plural only' }[x.g], id);
@@ -184,42 +193,52 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
         assert.strictEqual(line.querySelectorAll('.wi-link').length, rel.syn.length + rel.ant.length, id + ': every synonym is clickable');
       } else assert.strictEqual(line, null, id);
     });
-    assert.strictEqual(t.document.getElementById('count').textContent, `${n} of ${n} words · A1 examples`);
+    assert.strictEqual(t.document.getElementById('count').textContent, `${n} of ${n} words · A1 + A2 examples`);
   }
 
-  // ----- A1/A2 button: switches the level of the example sentences (saved, shared) -----
-  const n3 = D['0003'].words.length, w3 = D['0003'].words[0].w;
+  // ----- A / B / C buttons: each shows / hides its two levels, any combination (saved, shared) -----
+  const n3 = D['0003'].words.length, w3 = D['0003'].words[0].w, set3 = EX['0003'][w3];
   w = await load('topic.html?topic=0003&part=1');
-  const lvl = () => w.document.getElementById('level-btn');
+  const lvl = g => w.document.querySelector(`.level-btn[data-level="${g}"]`);
   const shown = () => [...w.document.querySelector('.entry').querySelectorAll('.ex-lv')].map(e => e.textContent);
-  const firstEx = () => w.document.querySelector('.entry .ex-t').textContent;
-  assert.strictEqual(w.document.querySelectorAll('.level-btn').length, 1);
-  assert.strictEqual(lvl().textContent, 'A1');
-  assert.deepStrictEqual(shown(), ['A1']);
-  assert.strictEqual(firstEx(), EX['0003'][w3][0]);
-  lvl().click();
-  assert.strictEqual(lvl().textContent, 'A2');
-  assert.deepStrictEqual(shown(), ['A2']);
-  assert.strictEqual(firstEx(), EX['0003'][w3][1]);
-  assert.strictEqual(w.document.querySelectorAll('.entry-ex').length, n3);
-  assert.deepStrictEqual(JSON.parse(store['ru-vocab-level']), ['A2']);
-  assert.strictEqual(w.document.getElementById('count').textContent, `${n3} of ${n3} words · A2 examples`);
+  const shownText = () => [...w.document.querySelector('.entry').querySelectorAll('.ex-t')].map(e => e.textContent);
+  const active = () => [...w.document.querySelectorAll('.level-btn.active')].map(b => b.textContent);
+  assert.deepStrictEqual([...w.document.querySelectorAll('.level-btn')].map(b => b.textContent), ['A', 'B', 'C']);
+  assert.deepStrictEqual(active(), ['A']);
+  assert.deepStrictEqual(shown(), ['A1', 'A2']);
+  lvl('A').click();                                                 // A off: examples hidden
+  assert.deepStrictEqual(active(), []);
+  assert.strictEqual(w.document.querySelectorAll('.entry-ex').length, 0);
+  assert.deepStrictEqual(savedGroups(), []);
+  assert.strictEqual(w.document.getElementById('count').textContent, `${n3} of ${n3} words · examples hidden`);
+  lvl('B').click();                                                 // B: B1 + B2
+  assert.deepStrictEqual(savedGroups(), ['B']);
+  assert.deepStrictEqual(shown(), levelsOf(set3, ['B']));
+  assert.deepStrictEqual(shownText(), sentencesOf(set3, ['B']));
+  assert.strictEqual(w.document.getElementById('count').textContent, `${n3} of ${n3} words · B1 + B2 examples`);
+  lvl('C').click();                                                 // B + C
+  assert.deepStrictEqual(savedGroups(), ['B', 'C']);
+  assert.deepStrictEqual(shown(), levelsOf(set3, ['B', 'C']));
+  w = await load('topic.html?topic=0003&part=1');                   // remembered
+  assert.deepStrictEqual(active(), ['B', 'C']);
+  lvl('A').click();                                                 // A + B + C: all levels, in order
+  assert.deepStrictEqual(savedGroups(), ['A', 'B', 'C']);
+  assert.deepStrictEqual(shown(), levelsOf(set3, ['A', 'B', 'C']));
+  assert.deepStrictEqual(shownText(), sentencesOf(set3, ['A', 'B', 'C']));
   { const tr3 = await w.loadTopicTranslations('1', '0003'); await tick();
-    assert.strictEqual(w.document.querySelector('.entry .entry-uzex').textContent, 'UZ' + tr3.A2[w3]); }
-  w = await load('topic.html?topic=0003&part=1');               // remembered
-  assert.strictEqual(lvl().textContent, 'A2');
-  assert.strictEqual(firstEx(), EX['0003'][w3][1]);
-  lvl().click();
-  assert.strictEqual(lvl().textContent, 'A1');
-  assert.deepStrictEqual(JSON.parse(store['ru-vocab-level']), ['A1']);
-  assert.strictEqual(firstEx(), EX['0003'][w3][0]);
-  // older saved settings: [] (examples hidden) -> A1; ['A1', 'A2'] -> A1
-  for (const old of [[], ['A1', 'A2']]) {
-    store['ru-vocab-level'] = JSON.stringify(old);
+    const uz = [...w.document.querySelector('.entry').querySelectorAll('.entry-uzex')].map(e => e.textContent);
+    assert.deepStrictEqual(uz, levelsOf(set3, ['A', 'B', 'C']).map(lv => 'UZ' + tr3[lv][w3])); }
+  lvl('B').click(); lvl('C').click();
+  assert.deepStrictEqual(savedGroups(), ['A']);
+  assert.deepStrictEqual(shown(), ['A1', 'A2']);
+  // older saved settings (single levels from the A1/A2 switch) -> group A; nothing saved -> A
+  for (const old of [['A1'], ['A2'], null]) {
+    if(old) store['ru-vocab-level'] = JSON.stringify(old); else delete store['ru-vocab-level'];
     w = await load('topic.html?topic=0003&part=1');
-    assert.strictEqual(lvl().textContent, 'A1');
-    assert.strictEqual(w.document.querySelectorAll('.entry-ex').length, n3);
+    assert.deepStrictEqual(active(), ['A']);
+    assert.strictEqual(w.document.querySelectorAll('.entry-ex').length, 2 * n3);
   }
+  store['ru-vocab-level'] = JSON.stringify(['A']);
 
   // ----- Topic search: Russian and Uzbek, stress / ё ignored -----
   { const s = w.document.getElementById('search');
@@ -278,18 +297,23 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
     assert.strictEqual(item.querySelector('.td-word').textContent, 'есть');
     assert.strictEqual(item.querySelector('.td-uz').textContent, 'yemoq');
     assert.ok(item.querySelector('.vf .vf-uz'), 'verb forms with Uzbek in Today');
-    assert.deepStrictEqual([...item.querySelectorAll('.td-ex .lv')].map(e => e.textContent), ['A1']);
-    assert.strictEqual(item.querySelectorAll('.td-uzex').length, 1);
+    assert.deepStrictEqual([...item.querySelectorAll('.td-ex .lv')].map(e => e.textContent), ['A1', 'A2']);
+    assert.strictEqual(item.querySelectorAll('.td-uzex').length, 2);
     assert.ok(item.querySelector('.td-st[data-status="weak"]').classList.contains('active'));
-    assert.deepStrictEqual([...w.document.querySelectorAll('.td-lv')].map(b => b.textContent), ['A1']);
-    w.document.getElementById('td-lv').click();                  // A1 -> A2
-    assert.deepStrictEqual(JSON.parse(store['ru-vocab-level']), ['A2']);
-    assert.strictEqual(w.document.getElementById('td-lv').textContent, 'A2');
-    assert.deepStrictEqual([...w.document.querySelectorAll('.td-item .td-ex .lv')].map(e => e.textContent), ['A2']);
-    assert.ok(w.document.querySelector('.td-item .td-ex').textContent.includes(EX['0003']['есть'][1]));
-    w.document.getElementById('td-lv').click();                  // A2 -> A1
-    assert.deepStrictEqual(JSON.parse(store['ru-vocab-level']), ['A1']);
-    assert.strictEqual(w.document.querySelectorAll('.td-item .td-ex').length, 1);
+    assert.deepStrictEqual([...w.document.querySelectorAll('.td-lv')].map(b => b.textContent), ['A', 'B', 'C']);
+    const tdLv = g => w.document.querySelector(`.td-lv[data-level="${g}"]`);
+    const tdShown = () => [...w.document.querySelectorAll('.td-item .td-ex .lv')].map(e => e.textContent);
+    const setE = EX['0003']['есть'];
+    tdLv('A').click();                                             // A off
+    assert.deepStrictEqual(savedGroups(), []);
+    assert.deepStrictEqual(tdShown(), []);
+    tdLv('B').click();                                             // B on
+    assert.deepStrictEqual(savedGroups(), ['B']);
+    assert.ok(tdLv('B').classList.contains('active') && !tdLv('A').classList.contains('active'));
+    assert.deepStrictEqual(tdShown(), levelsOf(setE, ['B']));
+    tdLv('A').click(); tdLv('B').click();                          // back to A
+    assert.deepStrictEqual(savedGroups(), ['A']);
+    assert.deepStrictEqual(tdShown(), ['A1', 'A2']);
     w.document.getElementById('td-copy').click();
     assert.ok(w.document.getElementById('td-url').value.endsWith('index.html?today=' + encodeURIComponent('p1:0003|есть')));
     w.document.querySelector('.td-remove').click();
@@ -316,10 +340,10 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
     assert.strictEqual(d.getElementById('rw-uz').textContent, it.tr);
     assert.strictEqual(d.getElementById('rw-verb-row').hidden, it.p !== 'verb');
     if(it.p === 'verb') assert.strictEqual(d.querySelectorAll('#rw-verb .vf-tense').length, 3);
-    const lvNow = JSON.parse(store['ru-vocab-level'])[0], li = lvNow === 'A2' ? 1 : 0;
-    assert.deepStrictEqual([...d.querySelectorAll('#rw-ex .rw-t')].map(e => e.textContent), [EX[m[1]][it.w][li]]);
-    assert.deepStrictEqual([...d.querySelectorAll('#rw-ex .rw-lv')].map(e => e.textContent), [lvNow]);
-    if(i === 30) store['ru-vocab-level'] = JSON.stringify(['A2']);   // the second half: A2
+    const gs = savedGroups();
+    assert.deepStrictEqual([...d.querySelectorAll('#rw-ex .rw-t')].map(e => e.textContent), sentencesOf(EX[m[1]][it.w], gs));
+    assert.deepStrictEqual([...d.querySelectorAll('#rw-ex .rw-lv')].map(e => e.textContent), levelsOf(EX[m[1]][it.w], gs));
+    if(i === 30) store['ru-vocab-level'] = JSON.stringify(['A', 'B', 'C']);   // the second half: all groups
     assert.strictEqual(d.getElementById('rw-oxford').getAttribute('href'), 'https://ru.wiktionary.org/wiki/' + encodeURIComponent(it.w));
     assert.strictEqual(d.getElementById('rw-topic').getAttribute('href'), `topic.html?topic=${m[1]}&part=1`);
   }
@@ -338,8 +362,9 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
     const cur = pop.querySelector('.wi-current');
     assert.strictEqual(cur.dataset.w, 'дешёвый');
     assert.strictEqual(cur.querySelector('.wi-tr').textContent, 'arzon');
-    assert.deepStrictEqual([...cur.querySelectorAll('.wi-ex .t')].map(e => e.textContent), [EX['0010']['дешёвый'][JSON.parse(store['ru-vocab-level'])[0] === 'A2' ? 1 : 0]]);
-    assert.strictEqual(cur.querySelectorAll('.wi-exuz').length, 1);
+    const setD = EX['0010']['дешёвый'];
+    assert.deepStrictEqual([...cur.querySelectorAll('.wi-ex .t')].map(e => e.textContent), sentencesOf(setD, savedGroups()));
+    assert.strictEqual(cur.querySelectorAll('.wi-exuz').length, levelsOf(setD, savedGroups()).length);
     w.VocabInfo.close(); }
   // every clickable synonym in the whole Part 1 opens a popup that shows it (topic word or dictionary word)
   { let checked = 0, green = 0;

@@ -30,13 +30,17 @@ A word may appear in one topic only; `src/TOPICS.md` says which words belong whe
 | `tr`  | yes | Uzbek translation (Latin script, apostrophe `'` as in o'qimoq, g'isht, ma'no) |
 | `a2`  | yes | `["Russian A2 sentence.", "Uzbek translation."]` — ONE natural A2 sentence (about 6–12 words) that uses the word |
 | `a1`  | yes | `["Russian A1 sentence.", "Uzbek translation."]` — a very short A1 sentence (3–7 words) that uses the word |
+| `b1`, `b2`, `c1`, `c2` | not yet | the same shape: one B1 (~8–14 words), B2 (~12–18), C1 (~15–22) and C2 (~18–28 words) sentence; checked when present, shown by the B and C buttons |
 | `syn` | yes | array of Russian synonyms (dictionary form, no stress marks); `[]` if none |
 | `ant` | yes | array of Russian antonyms (dictionary form, no stress marks); `[]` if none |
 | `verb`| verbs | conjugation, see below |
 
-Both levels are shown on the site (`LEVELS` in build.py); the A1/A2 button switches between them.
-A1 = present/past, very simple sentences. A2 = past/future tenses, both aspects, cases, modal words, comparatives
-and simple clauses (когда, потому что, если, который). The two sentences of a word must differ.
+The site has three level buttons (any combination): **A** shows the A1 and A2 sentences, **B** the B1 and B2,
+**C** the C1 and C2 (`LEVELS` / `REQUIRED_LEVELS` in build.py). A1 = present/past, very simple sentences.
+A2 = past/future tenses, both aspects, cases, modal words, comparatives and simple clauses (когда, потому что, если,
+который). B1 = everyday opinions and plans, conditionals, reported speech. B2 = abstract topics, participles, verbal
+adverbs, бы-conditionals. C1 = formal register, complex syntax. C2 = near-native academic/literary style. All
+sentences of a word must differ and contain the word.
 
 ### `verb`
 

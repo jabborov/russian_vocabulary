@@ -7,11 +7,14 @@
     { part: '1', data: window.VOCAB_DATA_PART1 || {}, examples: window.VOCAB_EXAMPLES_PART1 || {} },
     { part: '2', data: window.VOCAB_DATA || {}, examples: window.VOCAB_EXAMPLES || {} }
   ];
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1', 'A2'];
-  // Saved setting (same as the topic pages) -> the one level shown ([level]); nothing valid saved -> the first level.
-  function savedLevels(v){
-    if(!Array.isArray(v)) v = v ? [v] : [];
-    return [LEVELS.find(lv => v.includes(lv)) || LEVELS[0]];
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1','A2','B1','B2','C1','C2'];
+  const GROUPS = { A: ['A1','A2'], B: ['B1','B2'], C: ['C1','C2'] };
+  // Saved level groups (any combination; nothing saved yet -> A) — same setting as the topic pages.
+  function savedGroups(v){
+    if(v === null || v === undefined) return ['A'];
+    if(!Array.isArray(v)) v = [v];
+    const on = v.filter(x => typeof x === 'string').map(x => LEVELS.includes(x) ? x[0] : x);
+    return Object.keys(GROUPS).filter(g => on.includes(g));
   }
 
   // Flatten every topic of both parts into one pool: [{ part, examples, topicKey, topicTitle, item }]
@@ -25,7 +28,7 @@
     const it = entry.item;
     let saved = null;
     try{ saved = JSON.parse(localStorage.getItem('ru-vocab-level')); }catch(e){}
-    const levels = savedLevels(saved);
+    const levels = savedGroups(saved).flatMap(g => GROUPS[g]);   // e.g. A + C -> A1, A2, C1, C2
     const set = (entry.examples[entry.topicKey] || {})[it.w] || [];
     // The sentences shown: [{lv, ru}].
     const exs = levels.map(lv => ({ lv, ru: set[LEVELS.indexOf(lv)] })).filter(x => x.ru);

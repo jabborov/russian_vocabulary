@@ -9,7 +9,7 @@ Run from the project folder:
 
 Writes, for every part:
   data_part1.js / data.js            words: Russian word, stress, part of speech, gender, Uzbek translation
-  examples_part1.js / examples.js    example sentences (Russian), one per level in VOCAB_LEVELS (A1, A2)
+  examples_part1.js / examples.js    example sentences (Russian), one per level in VOCAB_LEVELS (A1 … C2; '' where missing)
   translations/part<P>/NNNN.js       Uzbek translations of the example sentences (loaded per topic)
 and for all parts together:
   synonyms.js (data block)           synonyms and opposites
@@ -32,8 +32,8 @@ VOWELS = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 POS = {'noun', 'verb', 'adjective', 'adverb', 'pronoun', 'numeral', 'preposition',
        'conjunction', 'particle', 'interjection', 'phrase'}
 GENDERS = {'m', 'f', 'n', 'pl'}
-LEVELS = ['A1', 'A2']                 # example sentence levels shown on the site (the A1/A2 button switches)
-ALL_LEVELS = ['A1', 'A2']             # levels a source may contain
+LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']   # example sentence levels (buttons A = A1 + A2, B = B1 + B2, C = C1 + C2)
+REQUIRED_LEVELS = ['A1', 'A2']                  # every word must have these; B1–C2 are checked when present
 FUT_AUX = ['буду', 'будешь', 'будет', 'будем', 'будете', 'будут']
 UZ_PRON = ['men', 'sen', 'u', 'biz', 'siz', 'ular']
 PART_FILES = {
@@ -283,10 +283,10 @@ def build():
                     vf = check_verb(wh, item)
                 elif item.get('verb'):
                     err(wh, '"verb" forms on a word that is not a verb')
-                # Every level in LEVELS is required and published; other levels in ALL_LEVELS are validated if present.
-                for lv in ALL_LEVELS:
+                # The levels in REQUIRED_LEVELS are required; the other levels are checked when present.
+                for lv in LEVELS:
                     lkey = lv.lower()
-                    if lv in LEVELS or lkey in item:
+                    if lv in REQUIRED_LEVELS or lkey in item:
                         check_sentence(wh, lkey, item.get(lkey), w, vf)
                 entry = {'w': w, 'p': p}
                 if g:
@@ -294,12 +294,16 @@ def build():
                 entry['st'] = item.get('st', w)
                 entry['tr'] = tr
                 dw.append(entry)
-                ex[w] = []
+                ex[w] = []   # one sentence per level in LEVELS ('' if missing; trailing '' left out)
                 for lv in LEVELS:
                     pair = item.get(lv.lower())
                     if isinstance(pair, list) and len(pair) == 2:
                         ex[w].append(pair[0].strip())
                         tr_lv[lv][w] = pair[1].strip()
+                    else:
+                        ex[w].append('')
+                while ex[w] and not ex[w][-1]:
+                    ex[w].pop()
                 syn, ant = item.get('syn', []), item.get('ant', [])
                 if not isinstance(syn, list) or not isinstance(ant, list):
                     err(wh, '"syn" and "ant" must be lists')
@@ -332,7 +336,7 @@ def build():
             data[key] = {'slug': t.get('slug', ''), 'title': t.get('title', ''),
                          'title_uz': t.get('title_uz', ''), 'desc': t.get('desc', ''), 'words': dw}
             examples[key] = ex
-            trs[key] = tr_lv
+            trs[key] = {lv: m for lv, m in tr_lv.items() if m}
         out[part] = (data, examples, trs)
 
     # every synonym/opposite must be a topic word or a dictionary entry
@@ -467,7 +471,10 @@ def main():
     for part, (data, examples, _) in out.items():
         if data:
             n = sum(len(t['words']) for t in data.values())
-            print(f'Part {part}: {len(data)} topics, {n} words, {n * len(LEVELS)} example sentences')
+            ns = {lv: sum(1 for t in examples.values() for x in t.values() if len(x) > i and x[i])
+                  for i, lv in enumerate(LEVELS)}
+            print(f'Part {part}: {len(data)} topics, {n} words, {sum(ns.values())} example sentences '
+                  f'({", ".join(f"{lv} {c}" for lv, c in ns.items())})')
     print(f'{len(verbs)} verbs, {sum(len(m) for m in related.values())} words with synonyms/opposites, '
           f'{len(extra)} dictionary words')
 

@@ -148,20 +148,23 @@
   const $ = id => backdrop.querySelector('#' + id);
 
   // Example sentences of a topic word (Uzbek translations from translations/part<P>/<topic>.js once loaded).
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1', 'A2'];
-  // The level chosen with the A1/A2 button (saved in "ru-vocab-level"); nothing valid saved -> the first level.
-  function currentLevel(){
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1','A2','B1','B2','C1','C2'];
+  const GROUPS = { A: ['A1','A2'], B: ['B1','B2'], C: ['C1','C2'] };
+  // The levels of the groups turned on with the A / B / C buttons (saved in "ru-vocab-level"; nothing saved -> A).
+  function shownLevels(){
     let v = null;
     try{ v = JSON.parse(localStorage.getItem('ru-vocab-level')); }catch(e){}
-    if(!Array.isArray(v)) v = v ? [v] : [];
-    return LEVELS.find(lv => v.includes(lv)) || LEVELS[0];
+    if(v === null || v === undefined) v = ['A'];
+    if(!Array.isArray(v)) v = [v];
+    const on = v.filter(x => typeof x === 'string').map(x => LEVELS.includes(x) ? x[0] : x);
+    return Object.keys(GROUPS).filter(g => on.includes(g)).flatMap(g => GROUPS[g]);
   }
   function examplesHTML(src){
     const all = src.part === '1' ? window.VOCAB_EXAMPLES_PART1 : window.VOCAB_EXAMPLES;
     const set = ((all || {})[src.topicKey] || {})[src.item.w];
     if(!set) return '';
     const tr = window.getTopicTranslations ? (window.getTopicTranslations(src.part, src.topicKey) || {}) : {};
-    const rows = [currentLevel()].map(lv => ({ lv, ru: set[LEVELS.indexOf(lv)], uz: (tr[lv] || {})[src.item.w] })).filter(x => x.ru);
+    const rows = shownLevels().map(lv => ({ lv, ru: set[LEVELS.indexOf(lv)], uz: (tr[lv] || {})[src.item.w] })).filter(x => x.ru);
     return rows.length ? `<div class="wi-exs">` + rows.map(x =>
       `<div class="wi-ex" lang="ru"><i class="wi-lv">${x.lv}</i><span class="t">${esc(x.ru)}</span></div>` +
       (x.uz ? `<div class="wi-exuz"><i class="wi-ul">UZ</i>${esc(x.uz)}</div>` : '')).join('') + `</div>` : '';
