@@ -1,0 +1,1561 @@
+{
+  "slug": "economy-and-business",
+  "title": "Экономика и бизнес",
+  "title_uz": "Iqtisodiyot va biznes",
+  "desc": "Business and the economy: companies, trade, profit and loss, contracts, bosses and owners, clients, markets and prices.",
+  "words": [
+    {
+      "w": "экономика",
+      "p": "noun",
+      "g": "f",
+      "st": "эконо́мика",
+      "tr": "iqtisodiyot",
+      "a1": [
+        "Экономика страны растёт.",
+        "Mamlakat iqtisodiyoti o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экономический",
+      "p": "adjective",
+      "st": "экономи́ческий",
+      "tr": "iqtisodiy",
+      "a1": [
+        "Это экономический вопрос.",
+        "Bu iqtisodiy masala."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экономист",
+      "p": "noun",
+      "g": "m",
+      "st": "экономи́ст",
+      "tr": "iqtisodchi",
+      "a1": [
+        "Мой брат — экономист.",
+        "Akam iqtisodchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экономия",
+      "p": "noun",
+      "g": "f",
+      "st": "эконо́мия",
+      "tr": "tejamkorlik, tejash",
+      "a1": [
+        "Экономия денег — это важно.",
+        "Pulni tejash muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бизнес",
+      "p": "noun",
+      "g": "m",
+      "st": "би́знес",
+      "tr": "biznes",
+      "a1": [
+        "У отца свой бизнес.",
+        "Otamning o'z biznesi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "малый бизнес",
+      "p": "phrase",
+      "st": "ма́лый би́знес",
+      "tr": "kichik biznes",
+      "a1": [
+        "Малый бизнес даёт работу.",
+        "Kichik biznes ish beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вести бизнес",
+      "p": "phrase",
+      "st": "вести́ би́знес",
+      "tr": "biznes yuritmoq",
+      "a1": [
+        "Он умеет вести бизнес.",
+        "U biznes yuritishni biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бизнес-план",
+      "p": "noun",
+      "g": "m",
+      "st": "би́знес-план",
+      "tr": "biznes-reja",
+      "a1": [
+        "Мы пишем бизнес-план.",
+        "Biz biznes-reja yozyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предприниматель",
+      "p": "noun",
+      "g": "m",
+      "st": "предпринима́тель",
+      "tr": "tadbirkor",
+      "a1": [
+        "Мой дядя — предприниматель.",
+        "Amakim tadbirkor."
+      ],
+      "syn": [
+        "бизнесмен"
+      ],
+      "ant": []
+    },
+    {
+      "w": "предпринимательство",
+      "p": "noun",
+      "g": "n",
+      "st": "предпринима́тельство",
+      "tr": "tadbirkorlik",
+      "a1": [
+        "Предпринимательство — трудное дело.",
+        "Tadbirkorlik — qiyin ish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коммерсант",
+      "p": "noun",
+      "g": "m",
+      "st": "коммерса́нт",
+      "tr": "tijoratchi, savdogar",
+      "a1": [
+        "Коммерсант купил новый склад.",
+        "Tijoratchi yangi ombor sotib oldi."
+      ],
+      "syn": [
+        "предприниматель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "торговля",
+      "p": "noun",
+      "g": "f",
+      "st": "торго́вля",
+      "tr": "savdo",
+      "a1": [
+        "Торговля идёт хорошо.",
+        "Savdo yaxshi ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торговать",
+      "p": "verb",
+      "st": "торгова́ть",
+      "tr": "savdo qilmoq",
+      "a1": [
+        "Он торгует фруктами.",
+        "U meva savdosi bilan shug'ullanadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "savdo qilmoq",
+        "pres": [
+          "торгую",
+          "торгуешь",
+          "торгует",
+          "торгуем",
+          "торгуете",
+          "торгуют"
+        ],
+        "past": [
+          "торговал",
+          "торговала",
+          "торговало",
+          "торговали"
+        ]
+      }
+    },
+    {
+      "w": "торговый",
+      "p": "adjective",
+      "st": "торго́вый",
+      "tr": "savdo (sifat), savdoga oid",
+      "a1": [
+        "Это большая торговая компания.",
+        "Bu katta savdo kompaniyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торговец",
+      "p": "noun",
+      "g": "m",
+      "st": "торго́вец",
+      "tr": "savdogar",
+      "a1": [
+        "Торговец продаёт ковры.",
+        "Savdogar gilam sotyapti."
+      ],
+      "syn": [
+        "продавец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "торговая марка",
+      "p": "phrase",
+      "st": "торго́вая ма́рка",
+      "tr": "savdo belgisi",
+      "a1": [
+        "Это известная торговая марка.",
+        "Bu mashhur savdo belgisi."
+      ],
+      "syn": [
+        "бренд"
+      ],
+      "ant": []
+    },
+    {
+      "w": "бренд",
+      "p": "noun",
+      "g": "m",
+      "st": "бренд",
+      "tr": "brend",
+      "a1": [
+        "Этот бренд очень популярен.",
+        "Bu brend juda mashhur."
+      ],
+      "syn": [
+        "торговая марка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "коммерция",
+      "p": "noun",
+      "g": "f",
+      "st": "комме́рция",
+      "tr": "tijorat",
+      "a1": [
+        "Он работает в коммерции.",
+        "U tijoratda ishlaydi."
+      ],
+      "syn": [
+        "торговля"
+      ],
+      "ant": []
+    },
+    {
+      "w": "коммерческий",
+      "p": "adjective",
+      "st": "комме́рческий",
+      "tr": "tijorat (sifat), tijoriy",
+      "a1": [
+        "Это коммерческий банк.",
+        "Bu tijorat banki."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прибыль",
+      "p": "noun",
+      "g": "f",
+      "st": "при́быль",
+      "tr": "foyda",
+      "a1": [
+        "Прибыль выросла в этом году.",
+        "Bu yil foyda o'sdi."
+      ],
+      "syn": [
+        "выгода"
+      ],
+      "ant": [
+        "убыток"
+      ]
+    },
+    {
+      "w": "приносить прибыль",
+      "p": "phrase",
+      "st": "приноси́ть при́быль",
+      "tr": "foyda keltirmoq",
+      "a1": [
+        "Магазин приносит хорошую прибыль.",
+        "Do'kon yaxshi foyda keltiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прибыльный",
+      "p": "adjective",
+      "st": "при́быльный",
+      "tr": "foydali, daromadli",
+      "a1": [
+        "Это прибыльный бизнес.",
+        "Bu daromadli biznes."
+      ],
+      "syn": [
+        "доходный",
+        "выгодный"
+      ],
+      "ant": [
+        "убыточный"
+      ]
+    },
+    {
+      "w": "доходный",
+      "p": "adjective",
+      "st": "дохо́дный",
+      "tr": "daromadli",
+      "a1": [
+        "Кафе — доходное дело.",
+        "Kafe — daromadli ish."
+      ],
+      "syn": [
+        "прибыльный"
+      ],
+      "ant": [
+        "убыточный"
+      ]
+    },
+    {
+      "w": "убыток",
+      "p": "noun",
+      "g": "m",
+      "st": "убы́ток",
+      "tr": "zarar",
+      "a1": [
+        "У фирмы большой убыток.",
+        "Firmaning zarari katta."
+      ],
+      "syn": [],
+      "ant": [
+        "прибыль"
+      ]
+    },
+    {
+      "w": "убыточный",
+      "p": "adjective",
+      "st": "убы́точный",
+      "tr": "zarar keltiradigan",
+      "a1": [
+        "Этот магазин убыточный.",
+        "Bu do'kon zarar keltiryapti."
+      ],
+      "syn": [],
+      "ant": [
+        "прибыльный"
+      ]
+    },
+    {
+      "w": "выгода",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́года",
+      "tr": "foyda, naf",
+      "a1": [
+        "Какая тут выгода?",
+        "Bunda qanday foyda bor?"
+      ],
+      "syn": [
+        "прибыль"
+      ],
+      "ant": []
+    },
+    {
+      "w": "выгодный",
+      "p": "adjective",
+      "st": "вы́годный",
+      "tr": "foydali, qulay (narx)",
+      "a1": [
+        "Это выгодная цена.",
+        "Bu qulay narx."
+      ],
+      "syn": [],
+      "ant": [
+        "невыгодный"
+      ]
+    },
+    {
+      "w": "невыгодный",
+      "p": "adjective",
+      "st": "невы́годный",
+      "tr": "foydasiz, noqulay",
+      "a1": [
+        "Это невыгодный контракт.",
+        "Bu foydasiz shartnoma."
+      ],
+      "syn": [],
+      "ant": [
+        "выгодный"
+      ]
+    },
+    {
+      "w": "выгодно",
+      "p": "adverb",
+      "st": "вы́годно",
+      "tr": "foydali, qulay",
+      "a1": [
+        "Покупать оптом выгодно.",
+        "Ulgurji sotib olish foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "контракт",
+      "p": "noun",
+      "g": "m",
+      "st": "контра́кт",
+      "tr": "shartnoma, kontrakt",
+      "a1": [
+        "Мы подписали контракт.",
+        "Biz shartnoma imzoladik."
+      ],
+      "syn": [
+        "договор"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сделка",
+      "p": "noun",
+      "g": "f",
+      "st": "сде́лка",
+      "tr": "bitim",
+      "a1": [
+        "Это хорошая сделка.",
+        "Bu yaxshi bitim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заключать",
+      "p": "verb",
+      "st": "заключа́ть",
+      "tr": "tuzmoq (shartnoma)",
+      "a1": [
+        "Мы часто заключаем сделки.",
+        "Biz tez-tez bitim tuzamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "заключить",
+        "uz": "tuzmoq",
+        "pres": [
+          "заключаю",
+          "заключаешь",
+          "заключает",
+          "заключаем",
+          "заключаете",
+          "заключают"
+        ],
+        "past": [
+          "заключал",
+          "заключала",
+          "заключало",
+          "заключали"
+        ]
+      }
+    },
+    {
+      "w": "заключить",
+      "p": "verb",
+      "st": "заключи́ть",
+      "tr": "tuzmoq (shartnoma)",
+      "a1": [
+        "Фирма заключила договор.",
+        "Firma shartnoma tuzdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "заключать",
+        "uz": "tuzmoq",
+        "fut": [
+          "заключу",
+          "заключишь",
+          "заключит",
+          "заключим",
+          "заключите",
+          "заключат"
+        ],
+        "past": [
+          "заключил",
+          "заключила",
+          "заключило",
+          "заключили"
+        ]
+      }
+    },
+    {
+      "w": "условие",
+      "p": "noun",
+      "g": "n",
+      "st": "усло́вие",
+      "tr": "shart",
+      "a1": [
+        "Какие условия контракта?",
+        "Shartnomaning shartlari qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шеф",
+      "p": "noun",
+      "g": "m",
+      "st": "шеф",
+      "tr": "boshliq, xo'jayin",
+      "a1": [
+        "Шеф сегодня в офисе.",
+        "Boshliq bugun ofisda."
+      ],
+      "syn": [
+        "начальник",
+        "босс"
+      ],
+      "ant": []
+    },
+    {
+      "w": "босс",
+      "p": "noun",
+      "g": "m",
+      "st": "босс",
+      "tr": "xo'jayin, boshliq",
+      "a1": [
+        "Мой босс — молодой человек.",
+        "Xo'jayinim yosh yigit."
+      ],
+      "syn": [
+        "начальник",
+        "шеф"
+      ],
+      "ant": []
+    },
+    {
+      "w": "владелец",
+      "p": "noun",
+      "g": "m",
+      "st": "владе́лец",
+      "tr": "egasi",
+      "a1": [
+        "Владелец магазина — мой сосед.",
+        "Do'kon egasi — qo'shnim."
+      ],
+      "syn": [
+        "хозяин",
+        "собственник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "владелица",
+      "p": "noun",
+      "g": "f",
+      "st": "владе́лица",
+      "tr": "egasi (ayol)",
+      "a1": [
+        "Владелица кафе очень добрая.",
+        "Kafe egasi juda mehribon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "собственник",
+      "p": "noun",
+      "g": "m",
+      "st": "со́бственник",
+      "tr": "mulkdor, egasi",
+      "a1": [
+        "Кто собственник этой фирмы?",
+        "Bu firmaning egasi kim?"
+      ],
+      "syn": [
+        "владелец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "компаньон",
+      "p": "noun",
+      "g": "m",
+      "st": "компаньо́н",
+      "tr": "sherik, hamkor",
+      "a1": [
+        "Мой компаньон живёт в Ташкенте.",
+        "Sherigim Toshkentda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "партнёрство",
+      "p": "noun",
+      "g": "n",
+      "st": "партнёрство",
+      "tr": "sheriklik, hamkorlik",
+      "a1": [
+        "Наше партнёрство длится пять лет.",
+        "Bizning hamkorligimiz besh yildan beri davom etyapti."
+      ],
+      "syn": [
+        "сотрудничество"
+      ],
+      "ant": []
+    },
+    {
+      "w": "деловой",
+      "p": "adjective",
+      "st": "делово́й",
+      "tr": "ishbilarmon, ishga oid",
+      "a1": [
+        "У меня деловая встреча.",
+        "Mening ish uchrashuvim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сотрудничество",
+      "p": "noun",
+      "g": "n",
+      "st": "сотру́дничество",
+      "tr": "hamkorlik",
+      "a1": [
+        "Спасибо за сотрудничество!",
+        "Hamkorlik uchun rahmat!"
+      ],
+      "syn": [
+        "партнёрство"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сотрудничать",
+      "p": "verb",
+      "st": "сотру́дничать",
+      "tr": "hamkorlik qilmoq",
+      "a1": [
+        "Мы сотрудничаем с Китаем.",
+        "Biz Xitoy bilan hamkorlik qilamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "hamkorlik qilmoq",
+        "pres": [
+          "сотрудничаю",
+          "сотрудничаешь",
+          "сотрудничает",
+          "сотрудничаем",
+          "сотрудничаете",
+          "сотрудничают"
+        ],
+        "past": [
+          "сотрудничал",
+          "сотрудничала",
+          "сотрудничало",
+          "сотрудничали"
+        ]
+      }
+    },
+    {
+      "w": "спрос",
+      "p": "noun",
+      "g": "m",
+      "st": "спрос",
+      "tr": "talab",
+      "a1": [
+        "Спрос на хлеб большой.",
+        "Nonga talab katta."
+      ],
+      "syn": [],
+      "ant": [
+        "предложение"
+      ]
+    },
+    {
+      "w": "предложение",
+      "p": "noun",
+      "g": "n",
+      "st": "предложе́ние",
+      "tr": "taklif",
+      "a1": [
+        "Спрос больше, чем предложение.",
+        "Talab taklifdan ko'p."
+      ],
+      "syn": [],
+      "ant": [
+        "спрос"
+      ]
+    },
+    {
+      "w": "конкуренция",
+      "p": "noun",
+      "g": "f",
+      "st": "конкуре́нция",
+      "tr": "raqobat",
+      "a1": [
+        "На рынке большая конкуренция.",
+        "Bozorda raqobat katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конкурент",
+      "p": "noun",
+      "g": "m",
+      "st": "конкуре́нт",
+      "tr": "raqib, raqobatchi",
+      "a1": [
+        "Наш конкурент снизил цены.",
+        "Raqibimiz narxlarni tushirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конкурировать",
+      "p": "verb",
+      "st": "конкури́ровать",
+      "tr": "raqobatlashmoq",
+      "a1": [
+        "Эти фирмы конкурируют.",
+        "Bu firmalar raqobatlashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "raqobatlashmoq",
+        "pres": [
+          "конкурирую",
+          "конкурируешь",
+          "конкурирует",
+          "конкурируем",
+          "конкурируете",
+          "конкурируют"
+        ],
+        "past": [
+          "конкурировал",
+          "конкурировала",
+          "конкурировало",
+          "конкурировали"
+        ]
+      }
+    },
+    {
+      "w": "монополия",
+      "p": "noun",
+      "g": "f",
+      "st": "монопо́лия",
+      "tr": "monopoliya",
+      "a1": [
+        "Эта фирма — монополия.",
+        "Bu firma monopoliya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инвестиция",
+      "p": "noun",
+      "g": "f",
+      "st": "инвести́ция",
+      "tr": "investitsiya, sarmoya",
+      "a1": [
+        "Стране нужны инвестиции.",
+        "Mamlakatga investitsiyalar kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инвестор",
+      "p": "noun",
+      "g": "m",
+      "st": "инве́стор",
+      "tr": "investor, sarmoyador",
+      "a1": [
+        "Инвестор дал деньги.",
+        "Investor pul berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вкладывать",
+      "p": "verb",
+      "st": "вкла́дывать",
+      "tr": "sarmoya kiritmoq, qo'ymoq",
+      "a1": [
+        "Он вкладывает деньги в бизнес.",
+        "U biznesga pul kiritadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вложить",
+        "uz": "sarmoya kiritmoq",
+        "pres": [
+          "вкладываю",
+          "вкладываешь",
+          "вкладывает",
+          "вкладываем",
+          "вкладываете",
+          "вкладывают"
+        ],
+        "past": [
+          "вкладывал",
+          "вкладывала",
+          "вкладывало",
+          "вкладывали"
+        ]
+      }
+    },
+    {
+      "w": "вложить",
+      "p": "verb",
+      "st": "вложи́ть",
+      "tr": "sarmoya kiritmoq, qo'ymoq",
+      "a1": [
+        "Мы вложили деньги в кафе.",
+        "Biz kafega pul kiritdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вкладывать",
+        "uz": "sarmoya kiritmoq",
+        "fut": [
+          "вложу",
+          "вложишь",
+          "вложит",
+          "вложим",
+          "вложите",
+          "вложат"
+        ],
+        "past": [
+          "вложил",
+          "вложила",
+          "вложило",
+          "вложили"
+        ]
+      }
+    },
+    {
+      "w": "капитал",
+      "p": "noun",
+      "g": "m",
+      "st": "капита́л",
+      "tr": "kapital, sarmoya",
+      "a1": [
+        "Для бизнеса нужен капитал.",
+        "Biznes uchun kapital kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акция",
+      "p": "noun",
+      "g": "f",
+      "st": "а́кция",
+      "tr": "aksiya (qimmatli qog'oz)",
+      "a1": [
+        "Я купил акции компании.",
+        "Men kompaniya aksiyalarini sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акционер",
+      "p": "noun",
+      "g": "m",
+      "st": "акционе́р",
+      "tr": "aksiyador",
+      "a1": [
+        "Он главный акционер.",
+        "U asosiy aksiyador."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "биржа",
+      "p": "noun",
+      "g": "f",
+      "st": "би́ржа",
+      "tr": "birja",
+      "a1": [
+        "Цены на бирже упали.",
+        "Birjada narxlar tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спад",
+      "p": "noun",
+      "g": "m",
+      "st": "спад",
+      "tr": "pasayish, tanazzul",
+      "a1": [
+        "В экономике спад.",
+        "Iqtisodiyotda pasayish bor."
+      ],
+      "syn": [],
+      "ant": [
+        "развитие"
+      ]
+    },
+    {
+      "w": "развитие",
+      "p": "noun",
+      "g": "n",
+      "st": "разви́тие",
+      "tr": "rivojlanish",
+      "a1": [
+        "Развитие бизнеса идёт быстро.",
+        "Biznes tez rivojlanyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экономический рост",
+      "p": "phrase",
+      "st": "экономи́ческий рост",
+      "tr": "iqtisodiy o'sish",
+      "a1": [
+        "Экономический рост — это хорошо.",
+        "Iqtisodiy o'sish — bu yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экспорт",
+      "p": "noun",
+      "g": "m",
+      "st": "э́кспорт",
+      "tr": "eksport",
+      "a1": [
+        "Экспорт хлопка вырос.",
+        "Paxta eksporti o'sdi."
+      ],
+      "syn": [],
+      "ant": [
+        "импорт"
+      ]
+    },
+    {
+      "w": "импорт",
+      "p": "noun",
+      "g": "m",
+      "st": "и́мпорт",
+      "tr": "import",
+      "a1": [
+        "Импорт машин стал дороже.",
+        "Mashinalar importi qimmatlashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "экспорт"
+      ]
+    },
+    {
+      "w": "пошлина",
+      "p": "noun",
+      "g": "f",
+      "st": "по́шлина",
+      "tr": "bojxona to'lovi, boj",
+      "a1": [
+        "Пошлина на машины высокая.",
+        "Mashinalarga boj yuqori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поставщик",
+      "p": "noun",
+      "g": "m",
+      "st": "поставщи́к",
+      "tr": "yetkazib beruvchi",
+      "a1": [
+        "Поставщик привёз товар.",
+        "Yetkazib beruvchi tovar olib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поставка",
+      "p": "noun",
+      "g": "f",
+      "st": "поста́вка",
+      "tr": "yetkazib berish",
+      "a1": [
+        "Поставка будет в среду.",
+        "Yetkazib berish chorshanba kuni bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поставлять",
+      "p": "verb",
+      "st": "поставля́ть",
+      "tr": "yetkazib bermoq",
+      "a1": [
+        "Фирма поставляет мебель.",
+        "Firma mebel yetkazib beradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "yetkazib bermoq",
+        "pres": [
+          "поставляю",
+          "поставляешь",
+          "поставляет",
+          "поставляем",
+          "поставляете",
+          "поставляют"
+        ],
+        "past": [
+          "поставлял",
+          "поставляла",
+          "поставляло",
+          "поставляли"
+        ]
+      }
+    },
+    {
+      "w": "заказчик",
+      "p": "noun",
+      "g": "m",
+      "st": "зака́зчик",
+      "tr": "buyurtmachi",
+      "a1": [
+        "Заказчик доволен работой.",
+        "Buyurtmachi ishdan mamnun."
+      ],
+      "syn": [
+        "клиент"
+      ],
+      "ant": []
+    },
+    {
+      "w": "потребитель",
+      "p": "noun",
+      "g": "m",
+      "st": "потреби́тель",
+      "tr": "iste'molchi",
+      "a1": [
+        "Потребитель хочет низкие цены.",
+        "Iste'molchi past narxlarni xohlaydi."
+      ],
+      "syn": [
+        "покупатель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "рыночный",
+      "p": "adjective",
+      "st": "ры́ночный",
+      "tr": "bozor (sifat)",
+      "a1": [
+        "У нас рыночная экономика.",
+        "Bizda bozor iqtisodiyoti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рынок труда",
+      "p": "phrase",
+      "st": "ры́нок труда́",
+      "tr": "mehnat bozori",
+      "a1": [
+        "Рынок труда быстро меняется.",
+        "Mehnat bozori tez o'zgaryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безработица",
+      "p": "noun",
+      "g": "f",
+      "st": "безрабо́тица",
+      "tr": "ishsizlik",
+      "a1": [
+        "Безработица в городе упала.",
+        "Shahardagi ishsizlik kamaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инфляция",
+      "p": "noun",
+      "g": "f",
+      "st": "инфля́ция",
+      "tr": "inflyatsiya",
+      "a1": [
+        "Инфляция в этом году высокая.",
+        "Bu yil inflyatsiya yuqori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дешеветь",
+      "p": "verb",
+      "st": "дешеве́ть",
+      "tr": "arzonlashmoq",
+      "a1": [
+        "Телефоны дешевеют каждый год.",
+        "Telefonlar har yili arzonlashyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "дорожать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "подешеветь",
+        "uz": "arzonlashmoq",
+        "pres": [
+          "дешевею",
+          "дешевеешь",
+          "дешевеет",
+          "дешевеем",
+          "дешевеете",
+          "дешевеют"
+        ],
+        "past": [
+          "дешевел",
+          "дешевела",
+          "дешевело",
+          "дешевели"
+        ]
+      }
+    },
+    {
+      "w": "подешеветь",
+      "p": "verb",
+      "st": "подешеве́ть",
+      "tr": "arzonlashmoq",
+      "a1": [
+        "Фрукты летом подешевели.",
+        "Yozda mevalar arzonlashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "подорожать"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "дешеветь",
+        "uz": "arzonlashmoq",
+        "fut": [
+          "подешевею",
+          "подешевеешь",
+          "подешевеет",
+          "подешевеем",
+          "подешевеете",
+          "подешевеют"
+        ],
+        "past": [
+          "подешевел",
+          "подешевела",
+          "подешевело",
+          "подешевели"
+        ]
+      }
+    },
+    {
+      "w": "выручка",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́ручка",
+      "tr": "tushum",
+      "a1": [
+        "Выручка сегодня хорошая.",
+        "Bugungi tushum yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продажа",
+      "p": "noun",
+      "g": "f",
+      "st": "прода́жа",
+      "tr": "sotuv, sotish",
+      "a1": [
+        "Продажи выросли летом.",
+        "Yozda sotuvlar o'sdi."
+      ],
+      "syn": [],
+      "ant": [
+        "покупка"
+      ]
+    },
+    {
+      "w": "оптовый",
+      "p": "adjective",
+      "st": "опто́вый",
+      "tr": "ulgurji",
+      "a1": [
+        "Это оптовый склад.",
+        "Bu ulgurji ombor."
+      ],
+      "syn": [],
+      "ant": [
+        "розничный"
+      ]
+    },
+    {
+      "w": "розничный",
+      "p": "adjective",
+      "st": "ро́зничный",
+      "tr": "chakana",
+      "a1": [
+        "Розничная цена выше.",
+        "Chakana narx balandroq."
+      ],
+      "syn": [],
+      "ant": [
+        "оптовый"
+      ]
+    },
+    {
+      "w": "оптом",
+      "p": "adverb",
+      "st": "о́птом",
+      "tr": "ulgurji (holda)",
+      "a1": [
+        "Мы покупаем товар оптом.",
+        "Biz tovarni ulgurji sotib olamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прайс-лист",
+      "p": "noun",
+      "g": "m",
+      "st": "прайс-лист",
+      "tr": "narxlar ro'yxati",
+      "a1": [
+        "Пришлите, пожалуйста, прайс-лист.",
+        "Iltimos, narxlar ro'yxatini yuboring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ассортимент",
+      "p": "noun",
+      "g": "m",
+      "st": "ассортиме́нт",
+      "tr": "assortiment, tovar turlari",
+      "a1": [
+        "В магазине большой ассортимент.",
+        "Do'konda tovar turlari ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "персонал",
+      "p": "noun",
+      "g": "m",
+      "st": "персона́л",
+      "tr": "xodimlar, shtat",
+      "a1": [
+        "Персонал фирмы — тридцать человек.",
+        "Firma xodimlari o'ttiz kishi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стартап",
+      "p": "noun",
+      "g": "m",
+      "st": "ста́ртап",
+      "tr": "startap",
+      "a1": [
+        "Мой друг открыл стартап.",
+        "Do'stim startap ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "маркетинг",
+      "p": "noun",
+      "g": "m",
+      "st": "ма́ркетинг",
+      "tr": "marketing",
+      "a1": [
+        "Я изучаю маркетинг.",
+        "Men marketingni o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "филиал",
+      "p": "noun",
+      "g": "m",
+      "st": "филиа́л",
+      "tr": "filial",
+      "a1": [
+        "У банка есть филиал здесь.",
+        "Bankning bu yerda filiali bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корпорация",
+      "p": "noun",
+      "g": "f",
+      "st": "корпора́ция",
+      "tr": "korporatsiya",
+      "a1": [
+        "Это большая корпорация.",
+        "Bu katta korporatsiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бухгалтерия",
+      "p": "noun",
+      "g": "f",
+      "st": "бухгалте́рия",
+      "tr": "buxgalteriya",
+      "a1": [
+        "Бухгалтерия на втором этаже.",
+        "Buxgalteriya ikkinchi qavatda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стратегия",
+      "p": "noun",
+      "g": "f",
+      "st": "страте́гия",
+      "tr": "strategiya",
+      "a1": [
+        "У нас новая стратегия.",
+        "Bizda yangi strategiya bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "банкрот",
+      "p": "noun",
+      "g": "m",
+      "st": "банкро́т",
+      "tr": "bankrot",
+      "a1": [
+        "Фирма стала банкротом.",
+        "Firma bankrot bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "банкротство",
+      "p": "noun",
+      "g": "n",
+      "st": "банкро́тство",
+      "tr": "bankrotlik",
+      "a1": [
+        "Банкротство — это большая беда.",
+        "Bankrotlik — katta kulfat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разориться",
+      "p": "verb",
+      "st": "разори́ться",
+      "tr": "bankrot bo'lmoq, xonavayron bo'lmoq",
+      "a1": [
+        "Его магазин разорился.",
+        "Uning do'koni bankrot bo'ldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "разоряться",
+        "uz": "bankrot bo'lmoq",
+        "fut": [
+          "разорюсь",
+          "разоришься",
+          "разорится",
+          "разоримся",
+          "разоритесь",
+          "разорятся"
+        ],
+        "past": [
+          "разорился",
+          "разорилась",
+          "разорилось",
+          "разорились"
+        ]
+      }
+    },
+    {
+      "w": "экспортёр",
+      "p": "noun",
+      "g": "m",
+      "st": "экспортёр",
+      "tr": "eksportchi",
+      "a1": [
+        "Узбекистан — крупный экспортёр хлопка.",
+        "O'zbekiston — yirik paxta eksportchisi."
+      ],
+      "syn": [],
+      "ant": [
+        "импортёр"
+      ]
+    },
+    {
+      "w": "импортёр",
+      "p": "noun",
+      "g": "m",
+      "st": "импортёр",
+      "tr": "importchi",
+      "a1": [
+        "Эта фирма — импортёр машин.",
+        "Bu firma mashina importchisi."
+      ],
+      "syn": [],
+      "ant": [
+        "экспортёр"
+      ]
+    },
+    {
+      "w": "закупка",
+      "p": "noun",
+      "g": "f",
+      "st": "заку́пка",
+      "tr": "xarid (ulgurji), sotib olish",
+      "a1": [
+        "Закупка товара — в понедельник.",
+        "Tovar xaridi dushanba kuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "закупать",
+      "p": "verb",
+      "st": "закупа́ть",
+      "tr": "xarid qilmoq (ulgurji)",
+      "a1": [
+        "Мы закупаем товар в Китае.",
+        "Biz tovarni Xitoydan xarid qilamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "закупить",
+        "uz": "xarid qilmoq",
+        "pres": [
+          "закупаю",
+          "закупаешь",
+          "закупает",
+          "закупаем",
+          "закупаете",
+          "закупают"
+        ],
+        "past": [
+          "закупал",
+          "закупала",
+          "закупало",
+          "закупали"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "потратить": {
+      "p": "verb",
+      "st": "потра́тить",
+      "tr": "sarflamoq"
+    },
+    "доход": {
+      "p": "noun",
+      "g": "m",
+      "st": "дохо́д",
+      "tr": "daromad"
+    },
+    "государственный": {
+      "p": "adjective",
+      "st": "госуда́рственный",
+      "tr": "davlat (sifat)"
+    },
+    "купить": {
+      "p": "verb",
+      "st": "купи́ть",
+      "tr": "sotib olmoq"
+    },
+    "хозяин": {
+      "p": "noun",
+      "g": "m",
+      "st": "хозя́ин",
+      "tr": "xo'jayin, egasi"
+    }
+  }
+}

@@ -1,0 +1,1837 @@
+{
+  "slug": "ecology-and-environment",
+  "title": "Экология и окружающая среда",
+  "title_uz": "Ekologiya va atrof-muhit",
+  "desc": "Environment, pollution, waste and recycling, nature protection and endangered species.",
+  "words": [
+    {
+      "w": "экология",
+      "p": "noun",
+      "g": "f",
+      "st": "эколо́гия",
+      "tr": "ekologiya",
+      "a1": [
+        "Экология — важная наука.",
+        "Ekologiya — muhim fan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эколог",
+      "p": "noun",
+      "g": "m",
+      "st": "эко́лог",
+      "tr": "ekolog",
+      "a1": [
+        "Мой брат работает экологом.",
+        "Akam ekolog bo'lib ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экологический",
+      "p": "adjective",
+      "st": "экологи́ческий",
+      "tr": "ekologik",
+      "a1": [
+        "Это экологическая проблема.",
+        "Bu ekologik muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экологичный",
+      "p": "adjective",
+      "st": "экологи́чный",
+      "tr": "ekologik toza, tabiatga zararsiz",
+      "a1": [
+        "Велосипед — экологичный транспорт.",
+        "Velosiped — ekologik toza transport."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экологически чистый",
+      "p": "adjective",
+      "st": "экологи́чески чи́стый",
+      "tr": "ekologik toza",
+      "a1": [
+        "Это экологически чистый продукт.",
+        "Bu ekologik toza mahsulot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "окружающая среда",
+      "p": "noun",
+      "g": "f",
+      "st": "окружа́ющая среда́",
+      "tr": "atrof-muhit",
+      "a1": [
+        "Надо беречь окружающую среду.",
+        "Atrof-muhitni asrash kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "охрана природы",
+      "p": "noun",
+      "g": "f",
+      "st": "охра́на приро́ды",
+      "tr": "tabiatni muhofaza qilish",
+      "a1": [
+        "Охрана природы — наш долг.",
+        "Tabiatni muhofaza qilish — bizning burchimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "защитник природы",
+      "p": "noun",
+      "g": "m",
+      "st": "защи́тник приро́ды",
+      "tr": "tabiat himoyachisi",
+      "a1": [
+        "Он настоящий защитник природы.",
+        "U haqiqiy tabiat himoyachisi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сохранение",
+      "p": "noun",
+      "g": "n",
+      "st": "сохране́ние",
+      "tr": "saqlash, asrash",
+      "a1": [
+        "Сохранение лесов — важная задача.",
+        "O'rmonlarni asrash — muhim vazifa."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беречь",
+      "p": "verb",
+      "st": "бере́чь",
+      "tr": "asramoq, ehtiyot qilmoq",
+      "a1": [
+        "Мы бережём воду.",
+        "Biz suvni asrayapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сберечь",
+        "uz": "asramoq",
+        "pres": [
+          "берегу",
+          "бережёшь",
+          "бережёт",
+          "бережём",
+          "бережёте",
+          "берегут"
+        ],
+        "past": [
+          "берёг",
+          "берегла",
+          "берегло",
+          "берегли"
+        ]
+      }
+    },
+    {
+      "w": "сберечь",
+      "p": "verb",
+      "st": "сбере́чь",
+      "tr": "asrab qolmoq",
+      "a1": [
+        "Мы должны сберечь природу.",
+        "Biz tabiatni asrab qolishimiz kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "беречь",
+        "uz": "asrab qolmoq",
+        "fut": [
+          "сберегу",
+          "сбережёшь",
+          "сбережёт",
+          "сбережём",
+          "сбережёте",
+          "сберегут"
+        ],
+        "past": [
+          "сберёг",
+          "сберегла",
+          "сберегло",
+          "сберегли"
+        ]
+      }
+    },
+    {
+      "w": "бережно",
+      "p": "adverb",
+      "st": "бе́режно",
+      "tr": "ehtiyotkorlik bilan",
+      "a1": [
+        "Относитесь к природе бережно.",
+        "Tabiatga ehtiyotkorlik bilan munosabatda bo'ling."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "загрязнение",
+      "p": "noun",
+      "g": "n",
+      "st": "загрязне́ние",
+      "tr": "ifloslanish",
+      "a1": [
+        "Загрязнение воздуха — большая проблема.",
+        "Havoning ifloslanishi — katta muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "загрязнять",
+      "p": "verb",
+      "st": "загрязня́ть",
+      "tr": "ifloslantirmoq",
+      "a1": [
+        "Заводы загрязняют реку.",
+        "Zavodlar daryoni ifloslantiryapti."
+      ],
+      "syn": [],
+      "ant": [
+        "очищать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "загрязнить",
+        "uz": "ifloslantirmoq",
+        "pres": [
+          "загрязняю",
+          "загрязняешь",
+          "загрязняет",
+          "загрязняем",
+          "загрязняете",
+          "загрязняют"
+        ],
+        "past": [
+          "загрязнял",
+          "загрязняла",
+          "загрязняло",
+          "загрязняли"
+        ]
+      }
+    },
+    {
+      "w": "загрязнить",
+      "p": "verb",
+      "st": "загрязни́ть",
+      "tr": "ifloslantirmoq",
+      "a1": [
+        "Машины загрязнили воздух.",
+        "Mashinalar havoni ifloslantirdi."
+      ],
+      "syn": [],
+      "ant": [
+        "очистить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "загрязнять",
+        "uz": "ifloslantirmoq",
+        "fut": [
+          "загрязню",
+          "загрязнишь",
+          "загрязнит",
+          "загрязним",
+          "загрязните",
+          "загрязнят"
+        ],
+        "past": [
+          "загрязнил",
+          "загрязнила",
+          "загрязнило",
+          "загрязнили"
+        ]
+      }
+    },
+    {
+      "w": "загрязнённый",
+      "p": "adjective",
+      "st": "загрязнённый",
+      "tr": "ifloslangan",
+      "a1": [
+        "Эта вода загрязнённая.",
+        "Bu suv ifloslangan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мусор",
+      "p": "noun",
+      "g": "m",
+      "st": "му́сор",
+      "tr": "axlat, chiqindi",
+      "a1": [
+        "Не бросай мусор на землю!",
+        "Axlatni yerga tashlama!"
+      ],
+      "syn": [
+        "отходы"
+      ],
+      "ant": []
+    },
+    {
+      "w": "мусорить",
+      "p": "verb",
+      "st": "мусо́рить",
+      "tr": "axlat tashlamoq, iflos qilmoq",
+      "a1": [
+        "Не мусорите в парке!",
+        "Bog'da axlat tashlamang!"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "насорить",
+        "uz": "axlat tashlamoq",
+        "pres": [
+          "мусорю",
+          "мусоришь",
+          "мусорит",
+          "мусорим",
+          "мусорите",
+          "мусорят"
+        ],
+        "past": [
+          "мусорил",
+          "мусорила",
+          "мусорило",
+          "мусорили"
+        ]
+      }
+    },
+    {
+      "w": "насорить",
+      "p": "verb",
+      "st": "насори́ть",
+      "tr": "axlat tashlab iflos qilmoq",
+      "a1": [
+        "Кто здесь насорил?",
+        "Bu yerni kim iflos qildi?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "мусорить",
+        "uz": "axlat tashlamoq",
+        "fut": [
+          "насорю",
+          "насоришь",
+          "насорит",
+          "насорим",
+          "насорите",
+          "насорят"
+        ],
+        "past": [
+          "насорил",
+          "насорила",
+          "насорило",
+          "насорили"
+        ]
+      }
+    },
+    {
+      "w": "мусорный бак",
+      "p": "noun",
+      "g": "m",
+      "st": "му́сорный бак",
+      "tr": "axlat qutisi (katta)",
+      "a1": [
+        "Мусорный бак стоит во дворе.",
+        "Axlat qutisi hovlida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мусоровоз",
+      "p": "noun",
+      "g": "m",
+      "st": "мусорово́з",
+      "tr": "axlat mashinasi",
+      "a1": [
+        "Утром приехал мусоровоз.",
+        "Ertalab axlat mashinasi keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отходы",
+      "p": "noun",
+      "g": "pl",
+      "st": "отхо́ды",
+      "tr": "chiqindilar",
+      "a1": [
+        "Завод перерабатывает отходы.",
+        "Zavod chiqindilarni qayta ishlaydi."
+      ],
+      "syn": [
+        "мусор"
+      ],
+      "ant": []
+    },
+    {
+      "w": "свалка",
+      "p": "noun",
+      "g": "f",
+      "st": "сва́лка",
+      "tr": "axlatxona",
+      "a1": [
+        "За городом большая свалка.",
+        "Shahar tashqarisida katta axlatxona bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переработка",
+      "p": "noun",
+      "g": "f",
+      "st": "перерабо́тка",
+      "tr": "qayta ishlash",
+      "a1": [
+        "Переработка пластика очень важна.",
+        "Plastikni qayta ishlash juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перерабатывать",
+      "p": "verb",
+      "st": "перераба́тывать",
+      "tr": "qayta ishlamoq",
+      "a1": [
+        "Этот завод перерабатывает бумагу.",
+        "Bu zavod qog'ozni qayta ishlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переработать",
+        "uz": "qayta ishlamoq",
+        "pres": [
+          "перерабатываю",
+          "перерабатываешь",
+          "перерабатывает",
+          "перерабатываем",
+          "перерабатываете",
+          "перерабатывают"
+        ],
+        "past": [
+          "перерабатывал",
+          "перерабатывала",
+          "перерабатывало",
+          "перерабатывали"
+        ]
+      }
+    },
+    {
+      "w": "переработать",
+      "p": "verb",
+      "st": "перерабо́тать",
+      "tr": "qayta ishlab chiqmoq",
+      "a1": [
+        "Мы переработали старые бутылки.",
+        "Biz eski shishalarni qayta ishladik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "перерабатывать",
+        "uz": "qayta ishlamoq",
+        "fut": [
+          "переработаю",
+          "переработаешь",
+          "переработает",
+          "переработаем",
+          "переработаете",
+          "переработают"
+        ],
+        "past": [
+          "переработал",
+          "переработала",
+          "переработало",
+          "переработали"
+        ]
+      }
+    },
+    {
+      "w": "вторсырьё",
+      "p": "noun",
+      "g": "n",
+      "st": "вторсырьё",
+      "tr": "ikkilamchi xomashyo",
+      "a1": [
+        "Бумага — это вторсырьё.",
+        "Qog'oz — bu ikkilamchi xomashyo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "макулатура",
+      "p": "noun",
+      "g": "f",
+      "st": "макулату́ра",
+      "tr": "makulatura, eski qog'oz",
+      "a1": [
+        "Мы собираем макулатуру.",
+        "Biz makulatura yig'yapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "металлолом",
+      "p": "noun",
+      "g": "m",
+      "st": "металлоло́м",
+      "tr": "metallolom, temir-tersak",
+      "a1": [
+        "Металлолом тоже можно сдать.",
+        "Temir-tersakni ham topshirsa bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "компост",
+      "p": "noun",
+      "g": "m",
+      "st": "компо́ст",
+      "tr": "kompost, o'g'it",
+      "a1": [
+        "Из листьев получается компост.",
+        "Barglardan kompost hosil bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сортировать",
+      "p": "verb",
+      "st": "сортирова́ть",
+      "tr": "saralamoq",
+      "a1": [
+        "Мы сортируем мусор дома.",
+        "Biz uyda axlatni saralaymiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "рассортировать",
+        "uz": "saralamoq",
+        "pres": [
+          "сортирую",
+          "сортируешь",
+          "сортирует",
+          "сортируем",
+          "сортируете",
+          "сортируют"
+        ],
+        "past": [
+          "сортировал",
+          "сортировала",
+          "сортировало",
+          "сортировали"
+        ]
+      }
+    },
+    {
+      "w": "рассортировать",
+      "p": "verb",
+      "st": "рассортирова́ть",
+      "tr": "saralab chiqmoq",
+      "a1": [
+        "Я рассортировал весь мусор.",
+        "Men barcha axlatni saralab chiqdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сортировать",
+        "uz": "saralab chiqmoq",
+        "fut": [
+          "рассортирую",
+          "рассортируешь",
+          "рассортирует",
+          "рассортируем",
+          "рассортируете",
+          "рассортируют"
+        ],
+        "past": [
+          "рассортировал",
+          "рассортировала",
+          "рассортировало",
+          "рассортировали"
+        ]
+      }
+    },
+    {
+      "w": "сортировка",
+      "p": "noun",
+      "g": "f",
+      "st": "сортиро́вка",
+      "tr": "saralash",
+      "a1": [
+        "Сортировка мусора — это просто.",
+        "Axlatni saralash — bu oson."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "утилизация",
+      "p": "noun",
+      "g": "f",
+      "st": "утилиза́ция",
+      "tr": "utilizatsiya, yo'q qilish",
+      "a1": [
+        "Утилизация батареек очень важна.",
+        "Batareyalarni utilizatsiya qilish juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выбрасывать",
+      "p": "verb",
+      "st": "выбра́сывать",
+      "tr": "tashlamoq, chiqarib tashlamoq",
+      "a1": [
+        "Люди выбрасывают много пластика.",
+        "Odamlar ko'p plastik tashlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выбросить",
+        "uz": "tashlamoq",
+        "pres": [
+          "выбрасываю",
+          "выбрасываешь",
+          "выбрасывает",
+          "выбрасываем",
+          "выбрасываете",
+          "выбрасывают"
+        ],
+        "past": [
+          "выбрасывал",
+          "выбрасывала",
+          "выбрасывало",
+          "выбрасывали"
+        ]
+      }
+    },
+    {
+      "w": "выбросить",
+      "p": "verb",
+      "st": "вы́бросить",
+      "tr": "tashlamoq, chiqarib tashlamoq",
+      "a1": [
+        "Я выбросил старые газеты.",
+        "Men eski gazetalarni tashladim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выбрасывать",
+        "uz": "tashlamoq",
+        "fut": [
+          "выброшу",
+          "выбросишь",
+          "выбросит",
+          "выбросим",
+          "выбросите",
+          "выбросят"
+        ],
+        "past": [
+          "выбросил",
+          "выбросила",
+          "выбросило",
+          "выбросили"
+        ]
+      }
+    },
+    {
+      "w": "выброс",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́брос",
+      "tr": "chiqindi (havoga), chiqarish",
+      "a1": [
+        "Выбросы заводов опасны.",
+        "Zavodlar chiqindilari xavfli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выхлопные газы",
+      "p": "noun",
+      "g": "pl",
+      "st": "вы́хлопные га́зы",
+      "tr": "chiqindi gazlar (mashina)",
+      "a1": [
+        "Выхлопные газы вредны для здоровья.",
+        "Mashinadan chiqqan gazlar sog'liqqa zararli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смог",
+      "p": "noun",
+      "g": "m",
+      "st": "смог",
+      "tr": "smog, tutunli tuman",
+      "a1": [
+        "Над городом висит смог.",
+        "Shahar ustida smog osilib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "углекислый газ",
+      "p": "noun",
+      "g": "m",
+      "st": "углеки́слый газ",
+      "tr": "karbonat angidrid gazi",
+      "a1": [
+        "Деревья поглощают углекислый газ.",
+        "Daraxtlar karbonat angidrid gazini yutadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сточные воды",
+      "p": "noun",
+      "g": "pl",
+      "st": "сто́чные во́ды",
+      "tr": "oqova suvlar",
+      "a1": [
+        "Сточные воды текут в реку.",
+        "Oqova suvlar daryoga oqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "очистные сооружения",
+      "p": "noun",
+      "g": "pl",
+      "st": "очистны́е сооруже́ния",
+      "tr": "tozalash inshootlari",
+      "a1": [
+        "В городе построили очистные сооружения.",
+        "Shaharda tozalash inshootlari qurildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фильтр",
+      "p": "noun",
+      "g": "m",
+      "st": "фильтр",
+      "tr": "filtr",
+      "a1": [
+        "Мы пьём воду через фильтр.",
+        "Biz suvni filtr orqali ichamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "очистка",
+      "p": "noun",
+      "g": "f",
+      "st": "очи́стка",
+      "tr": "tozalash",
+      "a1": [
+        "Очистка воды стоит дорого.",
+        "Suvni tozalash qimmat turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "очищать",
+      "p": "verb",
+      "st": "очища́ть",
+      "tr": "tozalamoq",
+      "a1": [
+        "Деревья очищают воздух.",
+        "Daraxtlar havoni tozalaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "загрязнять"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "очистить",
+        "uz": "tozalamoq",
+        "pres": [
+          "очищаю",
+          "очищаешь",
+          "очищает",
+          "очищаем",
+          "очищаете",
+          "очищают"
+        ],
+        "past": [
+          "очищал",
+          "очищала",
+          "очищало",
+          "очищали"
+        ]
+      }
+    },
+    {
+      "w": "очистить",
+      "p": "verb",
+      "st": "очи́стить",
+      "tr": "tozalamoq",
+      "a1": [
+        "Волонтёры очистили берег реки.",
+        "Ko'ngillilar daryo qirg'og'ini tozalashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "загрязнить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "очищать",
+        "uz": "tozalamoq",
+        "fut": [
+          "очищу",
+          "очистишь",
+          "очистит",
+          "очистим",
+          "очистите",
+          "очистят"
+        ],
+        "past": [
+          "очистил",
+          "очистила",
+          "очистило",
+          "очистили"
+        ]
+      }
+    },
+    {
+      "w": "питьевая вода",
+      "p": "noun",
+      "g": "f",
+      "st": "пи́тьевая вода́",
+      "tr": "ichimlik suvi",
+      "a1": [
+        "Питьевая вода нужна всем.",
+        "Ichimlik suvi hammaga kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нехватка",
+      "p": "noun",
+      "g": "f",
+      "st": "нехва́тка",
+      "tr": "yetishmovchilik, tanqislik",
+      "a1": [
+        "В пустыне нехватка воды.",
+        "Cho'lda suv tanqisligi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "яд",
+      "p": "noun",
+      "g": "m",
+      "st": "яд",
+      "tr": "zahar",
+      "a1": [
+        "Этот яд убивает насекомых.",
+        "Bu zahar hasharotlarni o'ldiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "химикаты",
+      "p": "noun",
+      "g": "pl",
+      "st": "химика́ты",
+      "tr": "kimyoviy moddalar",
+      "a1": [
+        "Химикаты попали в воду.",
+        "Kimyoviy moddalar suvga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вредные вещества",
+      "p": "noun",
+      "g": "pl",
+      "st": "вре́дные вещества́",
+      "tr": "zararli moddalar",
+      "a1": [
+        "В воздухе много вредных веществ.",
+        "Havoda zararli moddalar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "токсичный",
+      "p": "adjective",
+      "st": "токси́чный",
+      "tr": "zaharli, toksik",
+      "a1": [
+        "Этот дым токсичный.",
+        "Bu tutun zaharli."
+      ],
+      "syn": [],
+      "ant": [
+        "безвредный"
+      ]
+    },
+    {
+      "w": "безвредный",
+      "p": "adjective",
+      "st": "безвре́дный",
+      "tr": "zararsiz",
+      "a1": [
+        "Этот продукт безвредный.",
+        "Bu mahsulot zararsiz."
+      ],
+      "syn": [],
+      "ant": [
+        "токсичный"
+      ]
+    },
+    {
+      "w": "отравлять",
+      "p": "verb",
+      "st": "отравля́ть",
+      "tr": "zaharlamoq",
+      "a1": [
+        "Химикаты отравляют землю.",
+        "Kimyoviy moddalar yerni zaharlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "отравить",
+        "uz": "zaharlamoq",
+        "pres": [
+          "отравляю",
+          "отравляешь",
+          "отравляет",
+          "отравляем",
+          "отравляете",
+          "отравляют"
+        ],
+        "past": [
+          "отравлял",
+          "отравляла",
+          "отравляло",
+          "отравляли"
+        ]
+      }
+    },
+    {
+      "w": "отравить",
+      "p": "verb",
+      "st": "отрави́ть",
+      "tr": "zaharlamoq",
+      "a1": [
+        "Завод отравил озеро.",
+        "Zavod ko'lni zaharladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отравлять",
+        "uz": "zaharlamoq",
+        "fut": [
+          "отравлю",
+          "отравишь",
+          "отравит",
+          "отравим",
+          "отравите",
+          "отравят"
+        ],
+        "past": [
+          "отравил",
+          "отравила",
+          "отравило",
+          "отравили"
+        ]
+      }
+    },
+    {
+      "w": "вред",
+      "p": "noun",
+      "g": "m",
+      "st": "вред",
+      "tr": "zarar",
+      "a1": [
+        "Пластик приносит природе вред.",
+        "Plastik tabiatga zarar keltiradi."
+      ],
+      "syn": [
+        "ущерб"
+      ],
+      "ant": [
+        "польза"
+      ]
+    },
+    {
+      "w": "ущерб",
+      "p": "noun",
+      "g": "m",
+      "st": "уще́рб",
+      "tr": "zarar, ziyon",
+      "a1": [
+        "Пожар нанёс большой ущерб.",
+        "Yong'in katta zarar yetkazdi."
+      ],
+      "syn": [
+        "вред"
+      ],
+      "ant": []
+    },
+    {
+      "w": "вредить",
+      "p": "verb",
+      "st": "вреди́ть",
+      "tr": "zarar yetkazmoq",
+      "a1": [
+        "Дым вредит здоровью.",
+        "Tutun sog'liqqa zarar yetkazadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "навредить",
+        "uz": "zarar yetkazmoq",
+        "pres": [
+          "врежу",
+          "вредишь",
+          "вредит",
+          "вредим",
+          "вредите",
+          "вредят"
+        ],
+        "past": [
+          "вредил",
+          "вредила",
+          "вредило",
+          "вредили"
+        ]
+      }
+    },
+    {
+      "w": "навредить",
+      "p": "verb",
+      "st": "навреди́ть",
+      "tr": "zarar yetkazmoq",
+      "a1": [
+        "Люди навредили природе.",
+        "Odamlar tabiatga zarar yetkazdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вредить",
+        "uz": "zarar yetkazmoq",
+        "fut": [
+          "наврежу",
+          "навредишь",
+          "навредит",
+          "навредим",
+          "навредите",
+          "навредят"
+        ],
+        "past": [
+          "навредил",
+          "навредила",
+          "навредило",
+          "навредили"
+        ]
+      }
+    },
+    {
+      "w": "озоновый слой",
+      "p": "noun",
+      "g": "m",
+      "st": "озо́новый слой",
+      "tr": "ozon qatlami",
+      "a1": [
+        "Озоновый слой защищает Землю.",
+        "Ozon qatlami Yerni himoya qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парниковый эффект",
+      "p": "noun",
+      "g": "m",
+      "st": "парнико́вый эффе́кт",
+      "tr": "issiqxona effekti",
+      "a1": [
+        "Парниковый эффект нагревает планету.",
+        "Issiqxona effekti sayyorani isitadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глобальное потепление",
+      "p": "noun",
+      "g": "n",
+      "st": "глоба́льное потепле́ние",
+      "tr": "global isish",
+      "a1": [
+        "Глобальное потепление — опасная проблема.",
+        "Global isish — xavfli muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "потепление",
+      "p": "noun",
+      "g": "n",
+      "st": "потепле́ние",
+      "tr": "isish",
+      "a1": [
+        "Учёные говорят о потеплении.",
+        "Olimlar isish haqida gapirishyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "похолодание"
+      ]
+    },
+    {
+      "w": "экосистема",
+      "p": "noun",
+      "g": "f",
+      "st": "экосисте́ма",
+      "tr": "ekotizim",
+      "a1": [
+        "Лес — это сложная экосистема.",
+        "O'rmon — bu murakkab ekotizim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дикая природа",
+      "p": "noun",
+      "g": "f",
+      "st": "ди́кая приро́да",
+      "tr": "yovvoyi tabiat",
+      "a1": [
+        "Я люблю дикую природу.",
+        "Men yovvoyi tabiatni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "животный мир",
+      "p": "noun",
+      "g": "m",
+      "st": "живо́тный мир",
+      "tr": "hayvonot dunyosi",
+      "a1": [
+        "Животный мир здесь очень богатый.",
+        "Bu yerda hayvonot dunyosi juda boy."
+      ],
+      "syn": [
+        "фауна"
+      ],
+      "ant": []
+    },
+    {
+      "w": "фауна",
+      "p": "noun",
+      "g": "f",
+      "st": "фа́уна",
+      "tr": "fauna, hayvonot olami",
+      "a1": [
+        "Фауна Узбекистана интересная.",
+        "O'zbekiston faunasi qiziqarli."
+      ],
+      "syn": [
+        "животный мир"
+      ],
+      "ant": []
+    },
+    {
+      "w": "флора",
+      "p": "noun",
+      "g": "f",
+      "st": "фло́ра",
+      "tr": "flora, o'simliklar olami",
+      "a1": [
+        "Флора гор очень богатая.",
+        "Tog'lar florasi juda boy."
+      ],
+      "syn": [
+        "растительность"
+      ],
+      "ant": []
+    },
+    {
+      "w": "растительность",
+      "p": "noun",
+      "g": "f",
+      "st": "расти́тельность",
+      "tr": "o'simliklar, o'simlik qoplami",
+      "a1": [
+        "В пустыне мало растительности.",
+        "Cho'lda o'simliklar kam."
+      ],
+      "syn": [
+        "флора"
+      ],
+      "ant": []
+    },
+    {
+      "w": "природные ресурсы",
+      "p": "noun",
+      "g": "pl",
+      "st": "приро́дные ресу́рсы",
+      "tr": "tabiiy resurslar, tabiiy boyliklar",
+      "a1": [
+        "Природные ресурсы надо беречь.",
+        "Tabiiy resurslarni asrash kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "естественный",
+      "p": "adjective",
+      "st": "есте́ственный",
+      "tr": "tabiiy",
+      "a1": [
+        "Это естественный цвет воды.",
+        "Bu suvning tabiiy rangi."
+      ],
+      "syn": [],
+      "ant": [
+        "искусственный"
+      ]
+    },
+    {
+      "w": "органический",
+      "p": "adjective",
+      "st": "органи́ческий",
+      "tr": "organik",
+      "a1": [
+        "Я покупаю органические овощи.",
+        "Men organik sabzavotlar sotib olaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многоразовый",
+      "p": "adjective",
+      "st": "многора́зовый",
+      "tr": "ko'p martalik",
+      "a1": [
+        "Купи многоразовую сумку.",
+        "Ko'p martalik sumka sotib ol."
+      ],
+      "syn": [],
+      "ant": [
+        "одноразовый"
+      ]
+    },
+    {
+      "w": "полиэтилен",
+      "p": "noun",
+      "g": "m",
+      "st": "полиэтиле́н",
+      "tr": "polietilen",
+      "a1": [
+        "Полиэтилен долго не разлагается.",
+        "Polietilen uzoq vaqt chirimaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вырубка",
+      "p": "noun",
+      "g": "f",
+      "st": "выру́бка",
+      "tr": "kesish (o'rmonni)",
+      "a1": [
+        "Вырубка лесов вредит природе.",
+        "O'rmonlarni kesish tabiatga zarar yetkazadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вырубать",
+      "p": "verb",
+      "st": "выруба́ть",
+      "tr": "kesib tashlamoq (daraxtlarni)",
+      "a1": [
+        "Люди вырубают леса.",
+        "Odamlar o'rmonlarni kesishyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "сажать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "вырубить",
+        "uz": "kesib tashlamoq",
+        "pres": [
+          "вырубаю",
+          "вырубаешь",
+          "вырубает",
+          "вырубаем",
+          "вырубаете",
+          "вырубают"
+        ],
+        "past": [
+          "вырубал",
+          "вырубала",
+          "вырубало",
+          "вырубали"
+        ]
+      }
+    },
+    {
+      "w": "вырубить",
+      "p": "verb",
+      "st": "вы́рубить",
+      "tr": "kesib tashlamoq (daraxtlarni)",
+      "a1": [
+        "Здесь вырубили все деревья.",
+        "Bu yerda barcha daraxtlarni kesib tashlashdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вырубать",
+        "uz": "kesib tashlamoq",
+        "fut": [
+          "вырублю",
+          "вырубишь",
+          "вырубит",
+          "вырубим",
+          "вырубите",
+          "вырубят"
+        ],
+        "past": [
+          "вырубил",
+          "вырубила",
+          "вырубило",
+          "вырубили"
+        ]
+      }
+    },
+    {
+      "w": "сжигать",
+      "p": "verb",
+      "st": "сжига́ть",
+      "tr": "yoqmoq, yoqib yubormoq",
+      "a1": [
+        "Нельзя сжигать мусор.",
+        "Axlatni yoqish mumkin emas."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сжечь",
+        "uz": "yoqmoq",
+        "pres": [
+          "сжигаю",
+          "сжигаешь",
+          "сжигает",
+          "сжигаем",
+          "сжигаете",
+          "сжигают"
+        ],
+        "past": [
+          "сжигал",
+          "сжигала",
+          "сжигало",
+          "сжигали"
+        ]
+      }
+    },
+    {
+      "w": "сжечь",
+      "p": "verb",
+      "st": "сжечь",
+      "tr": "yoqib yubormoq",
+      "a1": [
+        "Фермер сжёг сухую траву.",
+        "Fermer quruq o'tni yoqib yubordi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сжигать",
+        "uz": "yoqib yubormoq",
+        "fut": [
+          "сожгу",
+          "сожжёшь",
+          "сожжёт",
+          "сожжём",
+          "сожжёте",
+          "сожгут"
+        ],
+        "past": [
+          "сжёг",
+          "сожгла",
+          "сожгло",
+          "сожгли"
+        ]
+      }
+    },
+    {
+      "w": "вымирание",
+      "p": "noun",
+      "g": "n",
+      "st": "вымира́ние",
+      "tr": "yo'qolib ketish, qirilib ketish",
+      "a1": [
+        "Тигры на грани вымирания.",
+        "Yo'lbarslar yo'qolib ketish arafasida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вымирать",
+      "p": "verb",
+      "st": "вымира́ть",
+      "tr": "yo'qolib ketmoq, qirilib bitmoq",
+      "a1": [
+        "Многие животные вымирают.",
+        "Ko'p hayvonlar yo'qolib ketyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вымереть",
+        "uz": "yo'qolib ketmoq",
+        "pres": [
+          "вымираю",
+          "вымираешь",
+          "вымирает",
+          "вымираем",
+          "вымираете",
+          "вымирают"
+        ],
+        "past": [
+          "вымирал",
+          "вымирала",
+          "вымирало",
+          "вымирали"
+        ]
+      }
+    },
+    {
+      "w": "вымереть",
+      "p": "verb",
+      "st": "вы́мереть",
+      "tr": "yo'qolib ketmoq, qirilib bitmoq",
+      "a1": [
+        "Динозавры давно вымерли.",
+        "Dinozavrlar allaqachon qirilib ketgan."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вымирать",
+        "uz": "yo'qolib ketmoq",
+        "fut": [
+          "вымру",
+          "вымрешь",
+          "вымрет",
+          "вымрем",
+          "вымрете",
+          "вымрут"
+        ],
+        "past": [
+          "вымер",
+          "вымерла",
+          "вымерло",
+          "вымерли"
+        ]
+      }
+    },
+    {
+      "w": "исчезающий",
+      "p": "adjective",
+      "st": "исчеза́ющий",
+      "tr": "yo'qolib borayotgan",
+      "a1": [
+        "Это исчезающий вид птиц.",
+        "Bu yo'qolib borayotgan qush turi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Красная книга",
+      "p": "noun",
+      "g": "f",
+      "st": "Кра́сная кни́га",
+      "tr": "Qizil kitob",
+      "a1": [
+        "Этот зверь занесён в Красную книгу.",
+        "Bu hayvon Qizil kitobga kiritilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заповедник",
+      "p": "noun",
+      "g": "m",
+      "st": "запове́дник",
+      "tr": "qo'riqxona",
+      "a1": [
+        "В заповеднике живут редкие животные.",
+        "Qo'riqxonada noyob hayvonlar yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "национальный парк",
+      "p": "noun",
+      "g": "m",
+      "st": "национа́льный парк",
+      "tr": "milliy bog'",
+      "a1": [
+        "Мы были в национальном парке.",
+        "Biz milliy bog'da bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "браконьер",
+      "p": "noun",
+      "g": "m",
+      "st": "браконье́р",
+      "tr": "brakonyer, noqonuniy ovchi",
+      "a1": [
+        "Браконьер убил редкого оленя.",
+        "Brakonyer noyob bug'uni o'ldirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "озеленение",
+      "p": "noun",
+      "g": "n",
+      "st": "озелене́ние",
+      "tr": "ko'kalamzorlashtirish",
+      "a1": [
+        "Озеленение города идёт весной.",
+        "Shaharni ko'kalamzorlashtirish bahorda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "субботник",
+      "p": "noun",
+      "g": "m",
+      "st": "суббо́тник",
+      "tr": "shanbalik, hashar",
+      "a1": [
+        "В субботу у нас субботник.",
+        "Shanba kuni bizda hashar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опустынивание",
+      "p": "noun",
+      "g": "n",
+      "st": "опусты́нивание",
+      "tr": "cho'llanish",
+      "a1": [
+        "Опустынивание — проблема Азии.",
+        "Cho'llanish — Osiyo muammosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Аральское море",
+      "p": "noun",
+      "g": "n",
+      "st": "Ара́льское мо́ре",
+      "tr": "Orol dengizi",
+      "a1": [
+        "Аральское море высохло.",
+        "Orol dengizi qurib qoldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высыхать",
+      "p": "verb",
+      "st": "высыха́ть",
+      "tr": "qurib qolmoq",
+      "a1": [
+        "Реки летом высыхают.",
+        "Daryolar yozda qurib qoladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "высохнуть",
+        "uz": "qurib qolmoq",
+        "pres": [
+          "высыхаю",
+          "высыхаешь",
+          "высыхает",
+          "высыхаем",
+          "высыхаете",
+          "высыхают"
+        ],
+        "past": [
+          "высыхал",
+          "высыхала",
+          "высыхало",
+          "высыхали"
+        ]
+      }
+    },
+    {
+      "w": "высохнуть",
+      "p": "verb",
+      "st": "вы́сохнуть",
+      "tr": "qurib qolmoq",
+      "a1": [
+        "Озеро совсем высохло.",
+        "Ko'l butunlay qurib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "высыхать",
+        "uz": "qurib qolmoq",
+        "fut": [
+          "высохну",
+          "высохнешь",
+          "высохнет",
+          "высохнем",
+          "высохнете",
+          "высохнут"
+        ],
+        "past": [
+          "высох",
+          "высохла",
+          "высохло",
+          "высохли"
+        ]
+      }
+    },
+    {
+      "w": "сокращать",
+      "p": "verb",
+      "st": "сокраща́ть",
+      "tr": "kamaytirmoq, qisqartirmoq",
+      "a1": [
+        "Мы сокращаем количество мусора.",
+        "Biz axlat miqdorini kamaytiryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сократить",
+        "uz": "kamaytirmoq",
+        "pres": [
+          "сокращаю",
+          "сокращаешь",
+          "сокращает",
+          "сокращаем",
+          "сокращаете",
+          "сокращают"
+        ],
+        "past": [
+          "сокращал",
+          "сокращала",
+          "сокращало",
+          "сокращали"
+        ]
+      }
+    },
+    {
+      "w": "сократить",
+      "p": "verb",
+      "st": "сократи́ть",
+      "tr": "kamaytirmoq, qisqartirmoq",
+      "a1": [
+        "Город сократил выбросы.",
+        "Shahar chiqindilarni kamaytirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сокращать",
+        "uz": "kamaytirmoq",
+        "fut": [
+          "сокращу",
+          "сократишь",
+          "сократит",
+          "сократим",
+          "сократите",
+          "сократят"
+        ],
+        "past": [
+          "сократил",
+          "сократила",
+          "сократило",
+          "сократили"
+        ]
+      }
+    },
+    {
+      "w": "выживание",
+      "p": "noun",
+      "g": "n",
+      "st": "выжива́ние",
+      "tr": "omon qolish",
+      "a1": [
+        "Это борьба за выживание.",
+        "Bu omon qolish uchun kurash."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выживать",
+      "p": "verb",
+      "st": "выжива́ть",
+      "tr": "omon qolmoq",
+      "a1": [
+        "Животные выживают в пустыне.",
+        "Hayvonlar cho'lda omon qolishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выжить",
+        "uz": "omon qolmoq",
+        "pres": [
+          "выживаю",
+          "выживаешь",
+          "выживает",
+          "выживаем",
+          "выживаете",
+          "выживают"
+        ],
+        "past": [
+          "выживал",
+          "выживала",
+          "выживало",
+          "выживали"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "польза": {
+      "p": "noun",
+      "g": "f",
+      "st": "по́льза",
+      "tr": "foyda"
+    },
+    "похолодание": {
+      "p": "noun",
+      "g": "n",
+      "st": "похолода́ние",
+      "tr": "sovish, havo sovishi"
+    },
+    "сажать": {
+      "p": "verb",
+      "st": "сажа́ть",
+      "tr": "ekmoq, o'tqazmoq"
+    }
+  }
+}

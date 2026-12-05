@@ -792,6 +792,850 @@
       "ant": [
         "дорого"
       ]
+    },
+    {
+      "w": "купить",
+      "p": "verb",
+      "st": "купи́ть",
+      "tr": "sotib olmoq",
+      "a1": [
+        "Я купил новые туфли.",
+        "Men yangi tufli sotib oldim."
+      ],
+      "syn": [],
+      "ant": [
+        "продать"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "покупать",
+        "uz": "sotib olmoq",
+        "fut": [
+          "куплю",
+          "купишь",
+          "купит",
+          "купим",
+          "купите",
+          "купят"
+        ],
+        "past": [
+          "купил",
+          "купила",
+          "купило",
+          "купили"
+        ]
+      }
+    },
+    {
+      "w": "продать",
+      "p": "verb",
+      "st": "прода́ть",
+      "tr": "sotmoq",
+      "a1": [
+        "Он продал старую куртку.",
+        "U eski kurtkasini sotdi."
+      ],
+      "syn": [],
+      "ant": [
+        "купить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "продавать",
+        "uz": "sotmoq",
+        "fut": [
+          "продам",
+          "продашь",
+          "продаст",
+          "продадим",
+          "продадите",
+          "продадут"
+        ],
+        "past": [
+          "продал",
+          "продала",
+          "продало",
+          "продали"
+        ]
+      }
+    },
+    {
+      "w": "заплатить",
+      "p": "verb",
+      "st": "заплати́ть",
+      "tr": "to'lamoq",
+      "a1": [
+        "Я заплатил за рубашку.",
+        "Men ko'ylak uchun to'ladim."
+      ],
+      "syn": [
+        "оплатить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "платить",
+        "uz": "to'lamoq",
+        "fut": [
+          "заплачу",
+          "заплатишь",
+          "заплатит",
+          "заплатим",
+          "заплатите",
+          "заплатят"
+        ],
+        "past": [
+          "заплатил",
+          "заплатила",
+          "заплатило",
+          "заплатили"
+        ]
+      }
+    },
+    {
+      "w": "надеть",
+      "p": "verb",
+      "st": "наде́ть",
+      "tr": "kiymoq",
+      "a1": [
+        "Она надела красное платье.",
+        "U qizil ko'ylak kiydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "надевать",
+        "uz": "kiymoq",
+        "fut": [
+          "надену",
+          "наденешь",
+          "наденет",
+          "наденем",
+          "наденете",
+          "наденут"
+        ],
+        "past": [
+          "надел",
+          "надела",
+          "надело",
+          "надели"
+        ]
+      }
+    },
+    {
+      "w": "примерить",
+      "p": "verb",
+      "st": "приме́рить",
+      "tr": "kiyib ko'rmoq",
+      "a1": [
+        "Я примерил эти брюки.",
+        "Men bu shimni kiyib ko'rdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "примерять",
+        "uz": "kiyib ko'rmoq",
+        "fut": [
+          "примерю",
+          "примеришь",
+          "примерит",
+          "примерим",
+          "примерите",
+          "примерят"
+        ],
+        "past": [
+          "примерил",
+          "примерила",
+          "примерило",
+          "примерили"
+        ]
+      }
+    },
+    {
+      "w": "носить",
+      "p": "verb",
+      "st": "носи́ть",
+      "tr": "kiyib yurmoq, taqib yurmoq",
+      "a1": [
+        "Он всегда носит джинсы.",
+        "U doim jinsi shim kiyib yuradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "kiyib yurmoq",
+        "pres": [
+          "ношу",
+          "носишь",
+          "носит",
+          "носим",
+          "носите",
+          "носят"
+        ],
+        "past": [
+          "носил",
+          "носила",
+          "носило",
+          "носили"
+        ]
+      }
+    },
+    {
+      "w": "переодеться",
+      "p": "verb",
+      "st": "переоде́ться",
+      "tr": "kiyim almashtirmoq",
+      "a1": [
+        "Я переоделся после работы.",
+        "Men ishdan keyin kiyim almashtirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переодеваться",
+        "uz": "kiyim almashtirmoq",
+        "fut": [
+          "переоденусь",
+          "переоденешься",
+          "переоденется",
+          "переоденемся",
+          "переоденетесь",
+          "переоденутся"
+        ],
+        "past": [
+          "переоделся",
+          "переоделась",
+          "переоделось",
+          "переоделись"
+        ]
+      }
+    },
+    {
+      "w": "обуваться",
+      "p": "verb",
+      "st": "обува́ться",
+      "tr": "poyabzal kiymoq",
+      "a1": [
+        "Ребёнок обувается сам.",
+        "Bola o'zi poyabzal kiyyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обуться",
+        "uz": "poyabzal kiymoq",
+        "pres": [
+          "обуваюсь",
+          "обуваешься",
+          "обувается",
+          "обуваемся",
+          "обуваетесь",
+          "обуваются"
+        ],
+        "past": [
+          "обувался",
+          "обувалась",
+          "обувалось",
+          "обувались"
+        ]
+      }
+    },
+    {
+      "w": "обуться",
+      "p": "verb",
+      "st": "обу́ться",
+      "tr": "poyabzal kiymoq",
+      "a1": [
+        "Я быстро обулся.",
+        "Men tez poyabzal kiydim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обуваться",
+        "uz": "poyabzal kiymoq",
+        "fut": [
+          "обуюсь",
+          "обуешься",
+          "обуется",
+          "обуемся",
+          "обуетесь",
+          "обуются"
+        ],
+        "past": [
+          "обулся",
+          "обулась",
+          "обулось",
+          "обулись"
+        ]
+      }
+    },
+    {
+      "w": "примерочная",
+      "p": "noun",
+      "g": "f",
+      "st": "приме́рочная",
+      "tr": "kiyib ko'rish xonasi",
+      "a1": [
+        "Примерочная справа.",
+        "Kiyib ko'rish xonasi o'ng tomonda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продавщица",
+      "p": "noun",
+      "g": "f",
+      "st": "продавщи́ца",
+      "tr": "sotuvchi ayol",
+      "a1": [
+        "Продавщица очень вежливая.",
+        "Sotuvchi ayol juda xushmuomala."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "витрина",
+      "p": "noun",
+      "g": "f",
+      "st": "витри́на",
+      "tr": "vitrina",
+      "a1": [
+        "Платье висит в витрине.",
+        "Ko'ylak vitrinada osilib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вешалка",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́шалка",
+      "tr": "ilgich, kiyim ilgich",
+      "a1": [
+        "Повесь куртку на вешалку.",
+        "Kurtkani ilgichga il."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блузка",
+      "p": "noun",
+      "g": "f",
+      "st": "блу́зка",
+      "tr": "bluzka",
+      "a1": [
+        "У неё белая блузка.",
+        "Uning oq bluzkasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "майка",
+      "p": "noun",
+      "g": "f",
+      "st": "ма́йка",
+      "tr": "mayka",
+      "a1": [
+        "Он в белой майке.",
+        "U oq maykada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шорты",
+      "p": "noun",
+      "g": "pl",
+      "st": "шо́рты",
+      "tr": "shortik, kalta shim",
+      "a1": [
+        "Мальчик в синих шортах.",
+        "Bola ko'k shortikda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кофта",
+      "p": "noun",
+      "g": "f",
+      "st": "ко́фта",
+      "tr": "kofta",
+      "a1": [
+        "Мама надела тёплую кофту.",
+        "Onam issiq kofta kiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жилет",
+      "p": "noun",
+      "g": "m",
+      "st": "жиле́т",
+      "tr": "jilet, nimcha",
+      "a1": [
+        "Папа носит чёрный жилет.",
+        "Dadam qora jilet kiyadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плащ",
+      "p": "noun",
+      "g": "m",
+      "st": "плащ",
+      "tr": "plash, yomg'irpo'sh",
+      "a1": [
+        "Возьми плащ, идёт дождь.",
+        "Plashni ol, yomg'ir yog'yapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шуба",
+      "p": "noun",
+      "g": "f",
+      "st": "шу́ба",
+      "tr": "po'stin, mo'ynali palto",
+      "a1": [
+        "Зимой бабушка носит шубу.",
+        "Qishda buvim po'stin kiyadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трусы",
+      "p": "noun",
+      "g": "pl",
+      "st": "трусы́",
+      "tr": "trusi, ichki tuman",
+      "a1": [
+        "Я купил новые трусы.",
+        "Men yangi trusi sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бельё",
+      "p": "noun",
+      "g": "n",
+      "st": "бельё",
+      "tr": "ichki kiyim",
+      "a1": [
+        "Бельё лежит в шкафу.",
+        "Ichki kiyim shkafda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пижама",
+      "p": "noun",
+      "g": "f",
+      "st": "пижа́ма",
+      "tr": "pijama, tungi kiyim",
+      "a1": [
+        "Дети надели пижамы.",
+        "Bolalar pijama kiydilar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "халат",
+      "p": "noun",
+      "g": "m",
+      "st": "хала́т",
+      "tr": "xalat",
+      "a1": [
+        "Дома я хожу в халате.",
+        "Uyda men xalatda yuraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колготки",
+      "p": "noun",
+      "g": "pl",
+      "st": "колго́тки",
+      "tr": "kolgotka",
+      "a1": [
+        "Девочка в белых колготках.",
+        "Qizcha oq kolgotkada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тапочки",
+      "p": "noun",
+      "g": "pl",
+      "st": "та́почки",
+      "tr": "shippak",
+      "a1": [
+        "Где мои тапочки?",
+        "Shippaklarim qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сандалии",
+      "p": "noun",
+      "g": "pl",
+      "st": "санда́лии",
+      "tr": "sandal",
+      "a1": [
+        "Летом я ношу сандалии.",
+        "Yozda men sandal kiyaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кепка",
+      "p": "noun",
+      "g": "f",
+      "st": "ке́пка",
+      "tr": "kepka",
+      "a1": [
+        "На голове у него кепка.",
+        "Uning boshida kepka bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шляпа",
+      "p": "noun",
+      "g": "f",
+      "st": "шля́па",
+      "tr": "shlyapa",
+      "a1": [
+        "Дедушка носит шляпу.",
+        "Bobom shlyapa kiyadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "платок",
+      "p": "noun",
+      "g": "m",
+      "st": "плато́к",
+      "tr": "ro'mol",
+      "a1": [
+        "Бабушка в красивом платке.",
+        "Buvim chiroyli ro'molda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зонт",
+      "p": "noun",
+      "g": "m",
+      "st": "зонт",
+      "tr": "soyabon, zontik",
+      "a1": [
+        "Я забыл зонт дома.",
+        "Men soyabonni uyda unutdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карман",
+      "p": "noun",
+      "g": "m",
+      "st": "карма́н",
+      "tr": "cho'ntak",
+      "a1": [
+        "Ключи в кармане.",
+        "Kalitlar cho'ntakda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "воротник",
+      "p": "noun",
+      "g": "m",
+      "st": "воротни́к",
+      "tr": "yoqa",
+      "a1": [
+        "У рубашки белый воротник.",
+        "Ko'ylakning yoqasi oq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рукав",
+      "p": "noun",
+      "g": "m",
+      "st": "рука́в",
+      "tr": "yeng",
+      "a1": [
+        "Рукава слишком длинные.",
+        "Yenglar juda uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "капюшон",
+      "p": "noun",
+      "g": "m",
+      "st": "капюшо́н",
+      "tr": "kapyushon",
+      "a1": [
+        "У куртки есть капюшон.",
+        "Kurtkaning kapyushoni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каблук",
+      "p": "noun",
+      "g": "m",
+      "st": "каблу́к",
+      "tr": "poshna",
+      "a1": [
+        "У туфель высокий каблук.",
+        "Tuflining poshnasi baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шнурок",
+      "p": "noun",
+      "g": "m",
+      "st": "шнуро́к",
+      "tr": "bog'ich (poyabzal ipi)",
+      "a1": [
+        "У тебя развязался шнурок.",
+        "Sening bog'iching yechilib ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "товар",
+      "p": "noun",
+      "g": "m",
+      "st": "това́р",
+      "tr": "tovar, mol",
+      "a1": [
+        "Этот товар очень хороший.",
+        "Bu tovar juda yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отдел",
+      "p": "noun",
+      "g": "m",
+      "st": "отде́л",
+      "tr": "bo'lim",
+      "a1": [
+        "Где отдел обуви?",
+        "Poyabzal bo'limi qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "универмаг",
+      "p": "noun",
+      "g": "m",
+      "st": "универма́г",
+      "tr": "univermag",
+      "a1": [
+        "Мы пошли в универмаг.",
+        "Biz univermagga bordik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "распродажа",
+      "p": "noun",
+      "g": "f",
+      "st": "распрода́жа",
+      "tr": "arzon sotuv, chegirmali savdo",
+      "a1": [
+        "В магазине большая распродажа.",
+        "Do'konda katta chegirmali savdo bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ценник",
+      "p": "noun",
+      "g": "m",
+      "st": "це́нник",
+      "tr": "narx yorlig'i",
+      "a1": [
+        "На куртке нет ценника.",
+        "Kurtkada narx yorlig'i yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пояс",
+      "p": "noun",
+      "g": "m",
+      "st": "по́яс",
+      "tr": "belbog'",
+      "a1": [
+        "Он носит кожаный пояс.",
+        "U charm belbog' taqadi."
+      ],
+      "syn": [
+        "ремень"
+      ],
+      "ant": []
+    },
+    {
+      "w": "варежки",
+      "p": "noun",
+      "g": "pl",
+      "st": "ва́режки",
+      "tr": "qo'lqop (bir barmoqli)",
+      "a1": [
+        "Ребёнок потерял варежки.",
+        "Bola qo'lqoplarini yo'qotdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купальник",
+      "p": "noun",
+      "g": "m",
+      "st": "купа́льник",
+      "tr": "suzish kiyimi (ayollar)",
+      "a1": [
+        "Она купила новый купальник.",
+        "U yangi suzish kiyimi sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кеды",
+      "p": "noun",
+      "g": "pl",
+      "st": "ке́ды",
+      "tr": "kedlar",
+      "a1": [
+        "Мои кеды белые.",
+        "Mening kedlarim oq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мужской",
+      "p": "adjective",
+      "st": "мужско́й",
+      "tr": "erkaklar ...i, erkaklarga oid",
+      "a1": [
+        "Мужской отдел на втором этаже.",
+        "Erkaklar bo'limi ikkinchi qavatda."
+      ],
+      "syn": [],
+      "ant": [
+        "женский"
+      ]
+    },
+    {
+      "w": "женский",
+      "p": "adjective",
+      "st": "же́нский",
+      "tr": "ayollar ...i, ayollarga oid",
+      "a1": [
+        "Я ищу женскую обувь.",
+        "Men ayollar poyabzalini qidiryapman."
+      ],
+      "syn": [],
+      "ant": [
+        "мужской"
+      ]
+    },
+    {
+      "w": "детский",
+      "p": "adjective",
+      "st": "де́тский",
+      "tr": "bolalar ...i, bolalarga oid",
+      "a1": [
+        "Здесь продают детскую одежду.",
+        "Bu yerda bolalar kiyimi sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шерстяной",
+      "p": "adjective",
+      "st": "шерстяно́й",
+      "tr": "jun, junli",
+      "a1": [
+        "У меня шерстяной свитер.",
+        "Menda jun sviter bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полосатый",
+      "p": "adjective",
+      "st": "полоса́тый",
+      "tr": "yo'l-yo'l",
+      "a1": [
+        "Он купил полосатую рубашку.",
+        "U yo'l-yo'l ko'ylak sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обувной",
+      "p": "adjective",
+      "st": "обувно́й",
+      "tr": "poyabzal ...i",
+      "a1": [
+        "Рядом есть обувной магазин.",
+        "Yaqinda poyabzal do'koni bor."
+      ],
+      "syn": [],
+      "ant": []
     }
   ],
   "extra": {

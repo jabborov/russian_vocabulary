@@ -1,0 +1,1573 @@
+{
+  "slug": "army-and-defence",
+  "title": "Армия и оборона",
+  "title_uz": "Armiya va mudofaa",
+  "desc": "The army and defence: soldiers, ranks, weapons, war and peace, military service and battles.",
+  "words": [
+    {
+      "w": "армия",
+      "p": "noun",
+      "g": "f",
+      "st": "а́рмия",
+      "tr": "armiya",
+      "a1": [
+        "Мой брат служит в армии.",
+        "Akam armiyada xizmat qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солдат",
+      "p": "noun",
+      "g": "m",
+      "st": "солда́т",
+      "tr": "askar",
+      "a1": [
+        "Солдат стоит у ворот.",
+        "Askar darvoza oldida turibdi."
+      ],
+      "syn": [
+        "боец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "война",
+      "p": "noun",
+      "g": "f",
+      "st": "война́",
+      "tr": "urush",
+      "a1": [
+        "Война — это большое горе.",
+        "Urush — bu katta qayg'u."
+      ],
+      "syn": [],
+      "ant": [
+        "мирное время"
+      ]
+    },
+    {
+      "w": "служба",
+      "p": "noun",
+      "g": "f",
+      "st": "слу́жба",
+      "tr": "xizmat",
+      "a1": [
+        "Служба в армии длится год.",
+        "Armiyadagi xizmat bir yil davom etadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оборона",
+      "p": "noun",
+      "g": "f",
+      "st": "оборо́на",
+      "tr": "mudofaa",
+      "a1": [
+        "Оборона страны очень важна.",
+        "Mamlakat mudofaasi juda muhim."
+      ],
+      "syn": [
+        "защита"
+      ],
+      "ant": [
+        "нападение"
+      ]
+    },
+    {
+      "w": "союзник",
+      "p": "noun",
+      "g": "m",
+      "st": "сою́зник",
+      "tr": "ittifoqchi",
+      "a1": [
+        "Это наш союзник.",
+        "Bu bizning ittifoqchimiz."
+      ],
+      "syn": [],
+      "ant": [
+        "враг"
+      ]
+    },
+    {
+      "w": "бой",
+      "p": "noun",
+      "g": "m",
+      "st": "бой",
+      "tr": "jang",
+      "a1": [
+        "Бой шёл всю ночь.",
+        "Jang tun bo'yi davom etdi."
+      ],
+      "syn": [
+        "битва"
+      ],
+      "ant": []
+    },
+    {
+      "w": "битва",
+      "p": "noun",
+      "g": "f",
+      "st": "би́тва",
+      "tr": "jang, muhoraba",
+      "a1": [
+        "Это была большая битва.",
+        "Bu katta jang edi."
+      ],
+      "syn": [
+        "бой"
+      ],
+      "ant": []
+    },
+    {
+      "w": "атака",
+      "p": "noun",
+      "g": "f",
+      "st": "ата́ка",
+      "tr": "hujum",
+      "a1": [
+        "Атака началась утром.",
+        "Hujum ertalab boshlandi."
+      ],
+      "syn": [
+        "нападение"
+      ],
+      "ant": []
+    },
+    {
+      "w": "нападение",
+      "p": "noun",
+      "g": "n",
+      "st": "нападе́ние",
+      "tr": "hujum",
+      "a1": [
+        "Нападение было ночью.",
+        "Hujum kechasi bo'ldi."
+      ],
+      "syn": [
+        "атака"
+      ],
+      "ant": [
+        "оборона"
+      ]
+    },
+    {
+      "w": "наступление",
+      "p": "noun",
+      "g": "n",
+      "st": "наступле́ние",
+      "tr": "hujum, oldinga siljish",
+      "a1": [
+        "Наступление началось весной.",
+        "Hujum bahorda boshlandi."
+      ],
+      "syn": [],
+      "ant": [
+        "отступление"
+      ]
+    },
+    {
+      "w": "отступление",
+      "p": "noun",
+      "g": "n",
+      "st": "отступле́ние",
+      "tr": "chekinish",
+      "a1": [
+        "Отступление было быстрым.",
+        "Chekinish tez bo'ldi."
+      ],
+      "syn": [],
+      "ant": [
+        "наступление"
+      ]
+    },
+    {
+      "w": "фронт",
+      "p": "noun",
+      "g": "m",
+      "st": "фронт",
+      "tr": "front",
+      "a1": [
+        "Дедушка был на фронте.",
+        "Bobom frontda bo'lgan."
+      ],
+      "syn": [],
+      "ant": [
+        "тыл"
+      ]
+    },
+    {
+      "w": "тыл",
+      "p": "noun",
+      "g": "m",
+      "st": "тыл",
+      "tr": "front orti",
+      "a1": [
+        "Мама работала в тылу.",
+        "Onam front ortida ishlagan."
+      ],
+      "syn": [],
+      "ant": [
+        "фронт"
+      ]
+    },
+    {
+      "w": "окоп",
+      "p": "noun",
+      "g": "m",
+      "st": "око́п",
+      "tr": "okop, xandaq",
+      "a1": [
+        "Солдаты сидят в окопе.",
+        "Askarlar okopda o'tirishibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "офицер",
+      "p": "noun",
+      "g": "m",
+      "st": "офице́р",
+      "tr": "ofitser",
+      "a1": [
+        "Офицер даёт приказ.",
+        "Ofitser buyruq beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "генерал",
+      "p": "noun",
+      "g": "m",
+      "st": "генера́л",
+      "tr": "general",
+      "a1": [
+        "Генерал приехал на базу.",
+        "General bazaga keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "командир",
+      "p": "noun",
+      "g": "m",
+      "st": "команди́р",
+      "tr": "komandir, qo'mondon",
+      "a1": [
+        "Командир — смелый человек.",
+        "Komandir — jasur odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "капитан",
+      "p": "noun",
+      "g": "m",
+      "st": "капита́н",
+      "tr": "kapitan",
+      "a1": [
+        "Капитан говорит с солдатами.",
+        "Kapitan askarlar bilan gaplashyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лейтенант",
+      "p": "noun",
+      "g": "m",
+      "st": "лейтена́нт",
+      "tr": "leytenant",
+      "a1": [
+        "Мой брат — лейтенант.",
+        "Akam — leytenant."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сержант",
+      "p": "noun",
+      "g": "m",
+      "st": "сержа́нт",
+      "tr": "serjant",
+      "a1": [
+        "Сержант учит новобранцев.",
+        "Serjant yangi askarlarni o'rgatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рядовой",
+      "p": "noun",
+      "g": "m",
+      "st": "рядово́й",
+      "tr": "oddiy askar",
+      "a1": [
+        "Он служил рядовым.",
+        "U oddiy askar bo'lib xizmat qilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полковник",
+      "p": "noun",
+      "g": "m",
+      "st": "полко́вник",
+      "tr": "polkovnik",
+      "a1": [
+        "Мой дед был полковником.",
+        "Bobom polkovnik bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "майор",
+      "p": "noun",
+      "g": "m",
+      "st": "майо́р",
+      "tr": "mayor",
+      "a1": [
+        "Майор читает карту.",
+        "Mayor xaritani o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "адмирал",
+      "p": "noun",
+      "g": "m",
+      "st": "адмира́л",
+      "tr": "admiral",
+      "a1": [
+        "Адмирал командует флотом.",
+        "Admiral flotga qo'mondonlik qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звание",
+      "p": "noun",
+      "g": "n",
+      "st": "зва́ние",
+      "tr": "unvon",
+      "a1": [
+        "Какое у него звание?",
+        "Uning unvoni qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "погоны",
+      "p": "noun",
+      "g": "pl",
+      "st": "пого́ны",
+      "tr": "pogon",
+      "a1": [
+        "На погонах три звезды.",
+        "Pogonlarda uchta yulduz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мундир",
+      "p": "noun",
+      "g": "m",
+      "st": "мунди́р",
+      "tr": "mundir, harbiy kiyim",
+      "a1": [
+        "Он надел новый мундир.",
+        "U yangi mundirini kiydi."
+      ],
+      "syn": [
+        "военная форма"
+      ],
+      "ant": []
+    },
+    {
+      "w": "военная форма",
+      "p": "phrase",
+      "st": "вое́нная фо́рма",
+      "tr": "harbiy forma",
+      "a1": [
+        "Солдат в военной форме.",
+        "Askar harbiy formada."
+      ],
+      "syn": [
+        "мундир"
+      ],
+      "ant": []
+    },
+    {
+      "w": "автомат",
+      "p": "noun",
+      "g": "m",
+      "st": "автома́т",
+      "tr": "avtomat",
+      "a1": [
+        "У солдата есть автомат.",
+        "Askarda avtomat bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "винтовка",
+      "p": "noun",
+      "g": "f",
+      "st": "винто́вка",
+      "tr": "miltiq",
+      "a1": [
+        "Это старая винтовка.",
+        "Bu eski miltiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пуля",
+      "p": "noun",
+      "g": "f",
+      "st": "пу́ля",
+      "tr": "o'q",
+      "a1": [
+        "Пуля попала в стену.",
+        "O'q devorga tegdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "патрон",
+      "p": "noun",
+      "g": "m",
+      "st": "патро́н",
+      "tr": "patron",
+      "a1": [
+        "У нас нет патронов.",
+        "Bizda patron yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "граната",
+      "p": "noun",
+      "g": "f",
+      "st": "грана́та",
+      "tr": "granata",
+      "a1": [
+        "Граната не взорвалась.",
+        "Granata portlamadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мина",
+      "p": "noun",
+      "g": "f",
+      "st": "ми́на",
+      "tr": "mina",
+      "a1": [
+        "Здесь есть мины!",
+        "Bu yerda minalar bor!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пушка",
+      "p": "noun",
+      "g": "f",
+      "st": "пу́шка",
+      "tr": "to'p",
+      "a1": [
+        "На холме стоит пушка.",
+        "Tepalikda to'p turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снаряд",
+      "p": "noun",
+      "g": "m",
+      "st": "снаря́д",
+      "tr": "snaryad",
+      "a1": [
+        "Снаряд упал рядом.",
+        "Snaryad yaqinga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "танк",
+      "p": "noun",
+      "g": "m",
+      "st": "танк",
+      "tr": "tank",
+      "a1": [
+        "Танк едет по дороге.",
+        "Tank yo'lda ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вертолёт",
+      "p": "noun",
+      "g": "m",
+      "st": "вертолёт",
+      "tr": "vertolyot",
+      "a1": [
+        "Над городом летит вертолёт.",
+        "Shahar ustida vertolyot uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "истребитель",
+      "p": "noun",
+      "g": "m",
+      "st": "истреби́тель",
+      "tr": "qiruvchi samolyot",
+      "a1": [
+        "Истребитель летит очень быстро.",
+        "Qiruvchi samolyot juda tez uchadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беспилотник",
+      "p": "noun",
+      "g": "m",
+      "st": "беспило́тник",
+      "tr": "dron, uchuvchisiz apparat",
+      "a1": [
+        "В небе летит беспилотник.",
+        "Osmonda dron uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корабль",
+      "p": "noun",
+      "g": "m",
+      "st": "кора́бль",
+      "tr": "kema",
+      "a1": [
+        "Военный корабль стоит в порту.",
+        "Harbiy kema portda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подводная лодка",
+      "p": "phrase",
+      "st": "подво́дная ло́дка",
+      "tr": "suv osti kemasi",
+      "a1": [
+        "Подводная лодка ушла под воду.",
+        "Suv osti kemasi suv ostiga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "флот",
+      "p": "noun",
+      "g": "m",
+      "st": "флот",
+      "tr": "flot",
+      "a1": [
+        "Мой дядя служит во флоте.",
+        "Amakim flotda xizmat qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "моряк",
+      "p": "noun",
+      "g": "m",
+      "st": "моря́к",
+      "tr": "dengizchi",
+      "a1": [
+        "Моряк смотрит на море.",
+        "Dengizchi dengizga qarayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пограничник",
+      "p": "noun",
+      "g": "m",
+      "st": "пограни́чник",
+      "tr": "chegarachi",
+      "a1": [
+        "Пограничник проверяет паспорт.",
+        "Chegarachi pasportni tekshiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "десантник",
+      "p": "noun",
+      "g": "m",
+      "st": "деса́нтник",
+      "tr": "desantchi",
+      "a1": [
+        "Десантник прыгнул с парашютом.",
+        "Desantchi parashyut bilan sakradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парашют",
+      "p": "noun",
+      "g": "m",
+      "st": "парашю́т",
+      "tr": "parashyut",
+      "a1": [
+        "Парашют открылся.",
+        "Parashyut ochildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разведчик",
+      "p": "noun",
+      "g": "m",
+      "st": "разве́дчик",
+      "tr": "razvedkachi",
+      "a1": [
+        "Разведчик вернулся ночью.",
+        "Razvedkachi kechasi qaytdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разведка",
+      "p": "noun",
+      "g": "f",
+      "st": "разве́дка",
+      "tr": "razvedka",
+      "a1": [
+        "Он работает в разведке.",
+        "U razvedkada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снайпер",
+      "p": "noun",
+      "g": "m",
+      "st": "сна́йпер",
+      "tr": "snayper, merganchi",
+      "a1": [
+        "Снайпер хорошо стреляет.",
+        "Snayper yaxshi otadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "боец",
+      "p": "noun",
+      "g": "m",
+      "st": "бое́ц",
+      "tr": "jangchi",
+      "a1": [
+        "Боец готов к бою.",
+        "Jangchi jangga tayyor."
+      ],
+      "syn": [
+        "солдат"
+      ],
+      "ant": []
+    },
+    {
+      "w": "часовой",
+      "p": "noun",
+      "g": "m",
+      "st": "часово́й",
+      "tr": "soqchi",
+      "a1": [
+        "Часовой стоит у двери.",
+        "Soqchi eshik oldida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "караул",
+      "p": "noun",
+      "g": "m",
+      "st": "карау́л",
+      "tr": "qorovul, soqchilik",
+      "a1": [
+        "Солдаты стоят в карауле.",
+        "Askarlar qorovulda turishibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "казарма",
+      "p": "noun",
+      "g": "f",
+      "st": "каза́рма",
+      "tr": "kazarma",
+      "a1": [
+        "Солдаты живут в казарме.",
+        "Askarlar kazarmada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штаб",
+      "p": "noun",
+      "g": "m",
+      "st": "штаб",
+      "tr": "shtab",
+      "a1": [
+        "Командир сейчас в штабе.",
+        "Komandir hozir shtabda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "база",
+      "p": "noun",
+      "g": "f",
+      "st": "ба́за",
+      "tr": "baza",
+      "a1": [
+        "Военная база далеко.",
+        "Harbiy baza uzoqda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полк",
+      "p": "noun",
+      "g": "m",
+      "st": "полк",
+      "tr": "polk",
+      "a1": [
+        "Наш полк ушёл на фронт.",
+        "Bizning polkimiz frontga ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рота",
+      "p": "noun",
+      "g": "f",
+      "st": "ро́та",
+      "tr": "rota",
+      "a1": [
+        "В роте сто солдат.",
+        "Rotada yuzta askar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взвод",
+      "p": "noun",
+      "g": "m",
+      "st": "взвод",
+      "tr": "vzvod",
+      "a1": [
+        "Взвод идёт на учения.",
+        "Vzvod mashg'ulotga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "батальон",
+      "p": "noun",
+      "g": "m",
+      "st": "батальо́н",
+      "tr": "batalyon",
+      "a1": [
+        "Батальон стоит у реки.",
+        "Batalyon daryo bo'yida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отряд",
+      "p": "noun",
+      "g": "m",
+      "st": "отря́д",
+      "tr": "otryad, guruh",
+      "a1": [
+        "Отряд вошёл в лес.",
+        "Otryad o'rmonga kirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "учения",
+      "p": "noun",
+      "g": "pl",
+      "st": "уче́ния",
+      "tr": "harbiy mashg'ulotlar",
+      "a1": [
+        "Завтра у нас учения.",
+        "Ertaga bizda harbiy mashg'ulotlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "присяга",
+      "p": "noun",
+      "g": "f",
+      "st": "прися́га",
+      "tr": "qasamyod",
+      "a1": [
+        "Сегодня солдаты дают присягу.",
+        "Bugun askarlar qasamyod qiladilar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дисциплина",
+      "p": "noun",
+      "g": "f",
+      "st": "дисципли́на",
+      "tr": "intizom",
+      "a1": [
+        "В армии строгая дисциплина.",
+        "Armiyada qattiq intizom bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "призыв",
+      "p": "noun",
+      "g": "m",
+      "st": "призы́в",
+      "tr": "chaqiruv",
+      "a1": [
+        "Весной начался призыв.",
+        "Bahorda chaqiruv boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "призывник",
+      "p": "noun",
+      "g": "m",
+      "st": "призывни́к",
+      "tr": "chaqiriluvchi",
+      "a1": [
+        "Призывник пришёл в военкомат.",
+        "Chaqiriluvchi harbiy komissariatga keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "военкомат",
+      "p": "noun",
+      "g": "m",
+      "st": "военкома́т",
+      "tr": "harbiy komissariat",
+      "a1": [
+        "Брат пошёл в военкомат.",
+        "Akam harbiy komissariatga bordi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новобранец",
+      "p": "noun",
+      "g": "m",
+      "st": "новобра́нец",
+      "tr": "yangi askar",
+      "a1": [
+        "Новобранцы учатся стрелять.",
+        "Yangi askarlar otishni o'rganishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветеран",
+      "p": "noun",
+      "g": "m",
+      "st": "ветера́н",
+      "tr": "faxriy",
+      "a1": [
+        "Ветеран рассказал о войне.",
+        "Faxriy urush haqida gapirib berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орден",
+      "p": "noun",
+      "g": "m",
+      "st": "о́рден",
+      "tr": "orden",
+      "a1": [
+        "У дедушки есть орден.",
+        "Bobomning ordeni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подвиг",
+      "p": "noun",
+      "g": "m",
+      "st": "по́двиг",
+      "tr": "qahramonlik",
+      "a1": [
+        "Это был настоящий подвиг.",
+        "Bu haqiqiy qahramonlik edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мужество",
+      "p": "noun",
+      "g": "n",
+      "st": "му́жество",
+      "tr": "mardlik",
+      "a1": [
+        "Солдаты показали мужество.",
+        "Askarlar mardlik ko'rsatdilar."
+      ],
+      "syn": [
+        "храбрость"
+      ],
+      "ant": []
+    },
+    {
+      "w": "храбрость",
+      "p": "noun",
+      "g": "f",
+      "st": "хра́брость",
+      "tr": "jasurlik",
+      "a1": [
+        "Его храбрость всем известна.",
+        "Uning jasurligi hammaga ma'lum."
+      ],
+      "syn": [
+        "мужество"
+      ],
+      "ant": []
+    },
+    {
+      "w": "трус",
+      "p": "noun",
+      "g": "m",
+      "st": "трус",
+      "tr": "qo'rqoq",
+      "a1": [
+        "Он не трус.",
+        "U qo'rqoq emas."
+      ],
+      "syn": [],
+      "ant": [
+        "герой"
+      ]
+    },
+    {
+      "w": "плен",
+      "p": "noun",
+      "g": "m",
+      "st": "плен",
+      "tr": "asirlik",
+      "a1": [
+        "Солдат был в плену.",
+        "Askar asirlikda edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пленный",
+      "p": "noun",
+      "g": "m",
+      "st": "пле́нный",
+      "tr": "asir",
+      "a1": [
+        "Пленных отпустили домой.",
+        "Asirlarni uyga qo'yib yuborishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ранение",
+      "p": "noun",
+      "g": "n",
+      "st": "ране́ние",
+      "tr": "yara, jarohat",
+      "a1": [
+        "У него тяжёлое ранение.",
+        "U og'ir yarador bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "знамя",
+      "p": "noun",
+      "g": "n",
+      "st": "зна́мя",
+      "tr": "bayroq, tug'",
+      "a1": [
+        "Солдат несёт знамя.",
+        "Askar bayroqni ko'tarib boryapti."
+      ],
+      "syn": [
+        "флаг"
+      ],
+      "ant": []
+    },
+    {
+      "w": "перемирие",
+      "p": "noun",
+      "g": "n",
+      "st": "переми́рие",
+      "tr": "sulh",
+      "a1": [
+        "Стороны подписали перемирие.",
+        "Tomonlar sulh imzoladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мирное время",
+      "p": "phrase",
+      "st": "ми́рное вре́мя",
+      "tr": "tinchlik davri",
+      "a1": [
+        "В мирное время армия учится.",
+        "Tinchlik davrida armiya o'qiydi."
+      ],
+      "syn": [],
+      "ant": [
+        "война"
+      ]
+    },
+    {
+      "w": "вооружение",
+      "p": "noun",
+      "g": "n",
+      "st": "вооруже́ние",
+      "tr": "qurol-yarog'",
+      "a1": [
+        "Армия получила новое вооружение.",
+        "Armiya yangi qurol-yarog' oldi."
+      ],
+      "syn": [
+        "оружие"
+      ],
+      "ant": []
+    },
+    {
+      "w": "армейский",
+      "p": "adjective",
+      "st": "арме́йский",
+      "tr": "armiyaga oid, armiya",
+      "a1": [
+        "У него армейская сумка.",
+        "Uning armiya sumkasi bor."
+      ],
+      "syn": [
+        "военный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "мирный",
+      "p": "adjective",
+      "st": "ми́рный",
+      "tr": "tinch",
+      "a1": [
+        "Мы хотим мирной жизни.",
+        "Biz tinch hayot xohlaymiz."
+      ],
+      "syn": [],
+      "ant": [
+        "военный"
+      ]
+    },
+    {
+      "w": "вооружённый",
+      "p": "adjective",
+      "st": "вооружённый",
+      "tr": "qurollangan",
+      "a1": [
+        "Солдаты были вооружены.",
+        "Askarlar qurollangan edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "воевать",
+      "p": "verb",
+      "st": "воева́ть",
+      "tr": "urushmoq, jang qilmoq",
+      "a1": [
+        "Дед воевал на фронте.",
+        "Bobom frontda urushgan."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "urushmoq",
+        "pres": [
+          "воюю",
+          "воюешь",
+          "воюет",
+          "воюем",
+          "воюете",
+          "воюют"
+        ],
+        "past": [
+          "воевал",
+          "воевала",
+          "воевало",
+          "воевали"
+        ]
+      }
+    },
+    {
+      "w": "сражаться",
+      "p": "verb",
+      "st": "сража́ться",
+      "tr": "jang qilmoq",
+      "a1": [
+        "Солдаты храбро сражались.",
+        "Askarlar jasorat bilan jang qildilar."
+      ],
+      "syn": [
+        "воевать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сразиться",
+        "uz": "jang qilmoq",
+        "pres": [
+          "сражаюсь",
+          "сражаешься",
+          "сражается",
+          "сражаемся",
+          "сражаетесь",
+          "сражаются"
+        ],
+        "past": [
+          "сражался",
+          "сражалась",
+          "сражалось",
+          "сражались"
+        ]
+      }
+    },
+    {
+      "w": "оборонять",
+      "p": "verb",
+      "st": "обороня́ть",
+      "tr": "mudofaa qilmoq",
+      "a1": [
+        "Солдаты обороняют город.",
+        "Askarlar shaharni mudofaa qilyapti."
+      ],
+      "syn": [
+        "защищать"
+      ],
+      "ant": [
+        "нападать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "mudofaa qilmoq",
+        "pres": [
+          "обороняю",
+          "обороняешь",
+          "обороняет",
+          "обороняем",
+          "обороняете",
+          "обороняют"
+        ],
+        "past": [
+          "оборонял",
+          "обороняла",
+          "обороняло",
+          "обороняли"
+        ]
+      }
+    },
+    {
+      "w": "атаковать",
+      "p": "verb",
+      "st": "атакова́ть",
+      "tr": "hujum qilmoq",
+      "a1": [
+        "Танки атакуют врага.",
+        "Tanklar dushmanga hujum qilyapti."
+      ],
+      "syn": [
+        "нападать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "hujum qilmoq",
+        "pres": [
+          "атакую",
+          "атакуешь",
+          "атакует",
+          "атакуем",
+          "атакуете",
+          "атакуют"
+        ],
+        "past": [
+          "атаковал",
+          "атаковала",
+          "атаковало",
+          "атаковали"
+        ]
+      }
+    },
+    {
+      "w": "выстрелить",
+      "p": "verb",
+      "st": "вы́стрелить",
+      "tr": "o'q uzmoq",
+      "a1": [
+        "Он выстрелил один раз.",
+        "U bir marta o'q uzdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "стрелять",
+        "uz": "o'q uzmoq",
+        "fut": [
+          "выстрелю",
+          "выстрелишь",
+          "выстрелит",
+          "выстрелим",
+          "выстрелите",
+          "выстрелят"
+        ],
+        "past": [
+          "выстрелил",
+          "выстрелила",
+          "выстрелило",
+          "выстрелили"
+        ]
+      }
+    },
+    {
+      "w": "приказывать",
+      "p": "verb",
+      "st": "прика́зывать",
+      "tr": "buyurmoq, buyruq bermoq",
+      "a1": [
+        "Командир приказывает идти.",
+        "Komandir yurishni buyuryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "приказать",
+        "uz": "buyurmoq",
+        "pres": [
+          "приказываю",
+          "приказываешь",
+          "приказывает",
+          "приказываем",
+          "приказываете",
+          "приказывают"
+        ],
+        "past": [
+          "приказывал",
+          "приказывала",
+          "приказывало",
+          "приказывали"
+        ]
+      }
+    },
+    {
+      "w": "отступать",
+      "p": "verb",
+      "st": "отступа́ть",
+      "tr": "chekinmoq",
+      "a1": [
+        "Враг отступает.",
+        "Dushman chekinyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "наступать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "отступить",
+        "uz": "chekinmoq",
+        "pres": [
+          "отступаю",
+          "отступаешь",
+          "отступает",
+          "отступаем",
+          "отступаете",
+          "отступают"
+        ],
+        "past": [
+          "отступал",
+          "отступала",
+          "отступало",
+          "отступали"
+        ]
+      }
+    },
+    {
+      "w": "отступить",
+      "p": "verb",
+      "st": "отступи́ть",
+      "tr": "chekinmoq",
+      "a1": [
+        "Армия отступила к реке.",
+        "Armiya daryo tomon chekindi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отступать",
+        "uz": "chekinmoq",
+        "fut": [
+          "отступлю",
+          "отступишь",
+          "отступит",
+          "отступим",
+          "отступите",
+          "отступят"
+        ],
+        "past": [
+          "отступил",
+          "отступила",
+          "отступило",
+          "отступили"
+        ]
+      }
+    },
+    {
+      "w": "наступать",
+      "p": "verb",
+      "st": "наступа́ть",
+      "tr": "hujum qilmoq, oldinga siljimoq",
+      "a1": [
+        "Армия наступает на запад.",
+        "Armiya g'arbga qarab hujum qilyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "отступать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "наступить",
+        "uz": "hujum qilmoq",
+        "pres": [
+          "наступаю",
+          "наступаешь",
+          "наступает",
+          "наступаем",
+          "наступаете",
+          "наступают"
+        ],
+        "past": [
+          "наступал",
+          "наступала",
+          "наступало",
+          "наступали"
+        ]
+      }
+    },
+    {
+      "w": "сдаться",
+      "p": "verb",
+      "st": "сда́ться",
+      "tr": "taslim bo'lmoq",
+      "a1": [
+        "Враг сдался утром.",
+        "Dushman ertalab taslim bo'ldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сдаваться",
+        "uz": "taslim bo'lmoq",
+        "fut": [
+          "сдамся",
+          "сдашься",
+          "сдастся",
+          "сдадимся",
+          "сдадитесь",
+          "сдадутся"
+        ],
+        "past": [
+          "сдался",
+          "сдалась",
+          "сдалось",
+          "сдались"
+        ]
+      }
+    },
+    {
+      "w": "ранить",
+      "p": "verb",
+      "st": "ра́нить",
+      "tr": "yaralamoq",
+      "a1": [
+        "Его ранили в бою.",
+        "U jangda yaralandi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "yaralamoq",
+        "fut": [
+          "раню",
+          "ранишь",
+          "ранит",
+          "раним",
+          "раните",
+          "ранят"
+        ],
+        "past": [
+          "ранил",
+          "ранила",
+          "ранило",
+          "ранили"
+        ]
+      }
+    },
+    {
+      "w": "маршировать",
+      "p": "verb",
+      "st": "марширова́ть",
+      "tr": "saf bo'lib yurmoq",
+      "a1": [
+        "Солдаты маршируют на площади.",
+        "Askarlar maydonda saf bo'lib yurishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "saf bo'lib yurmoq",
+        "pres": [
+          "марширую",
+          "маршируешь",
+          "марширует",
+          "маршируем",
+          "маршируете",
+          "маршируют"
+        ],
+        "past": [
+          "маршировал",
+          "маршировала",
+          "маршировало",
+          "маршировали"
+        ]
+      }
+    },
+    {
+      "w": "отслужить",
+      "p": "verb",
+      "st": "отслужи́ть",
+      "tr": "xizmatni o'tamoq",
+      "a1": [
+        "Брат отслужил в армии год.",
+        "Akam armiyada bir yil xizmat qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "xizmatni o'tamoq",
+        "fut": [
+          "отслужу",
+          "отслужишь",
+          "отслужит",
+          "отслужим",
+          "отслужите",
+          "отслужат"
+        ],
+        "past": [
+          "отслужил",
+          "отслужила",
+          "отслужило",
+          "отслужили"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

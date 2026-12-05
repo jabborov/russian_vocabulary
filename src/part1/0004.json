@@ -867,6 +867,909 @@
       "ant": [
         "чистый"
       ]
+    },
+    {
+      "w": "прихожая",
+      "p": "noun",
+      "g": "f",
+      "st": "прихо́жая",
+      "tr": "dahliz, kiraverish xona",
+      "a1": [
+        "Обувь стоит в прихожей.",
+        "Poyabzal dahlizda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коридор",
+      "p": "noun",
+      "g": "m",
+      "st": "коридо́р",
+      "tr": "yo'lak, koridor",
+      "a1": [
+        "Коридор у нас длинный.",
+        "Bizning yo'lagimiz uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кабинет",
+      "p": "noun",
+      "g": "m",
+      "st": "кабине́т",
+      "tr": "kabinet, ish xonasi",
+      "a1": [
+        "Папа работает в кабинете.",
+        "Dadam ish xonasida ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детская",
+      "p": "noun",
+      "g": "f",
+      "st": "де́тская",
+      "tr": "bolalar xonasi",
+      "a1": [
+        "Дети играют в детской.",
+        "Bolalar bolalar xonasida o'ynayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чердак",
+      "p": "noun",
+      "g": "m",
+      "st": "черда́к",
+      "tr": "chordoq",
+      "a1": [
+        "Старые вещи лежат на чердаке.",
+        "Eski narsalar chordoqda yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крыльцо",
+      "p": "noun",
+      "g": "n",
+      "st": "крыльцо́",
+      "tr": "ayvoncha, kirish zinasi",
+      "a1": [
+        "Бабушка сидит на крыльце.",
+        "Buvim ayvonchada o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "забор",
+      "p": "noun",
+      "g": "m",
+      "st": "забо́р",
+      "tr": "devor, to'siq, panjara",
+      "a1": [
+        "У дома высокий забор.",
+        "Uyning baland devori bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "калитка",
+      "p": "noun",
+      "g": "f",
+      "st": "кали́тка",
+      "tr": "kichik darvoza, eshikcha",
+      "a1": [
+        "Закрой калитку, пожалуйста.",
+        "Iltimos, eshikchani yop."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "замок",
+      "p": "noun",
+      "g": "m",
+      "st": "замо́к",
+      "tr": "qulf",
+      "a1": [
+        "На двери новый замок.",
+        "Eshikda yangi qulf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "порог",
+      "p": "noun",
+      "g": "m",
+      "st": "поро́г",
+      "tr": "ostona",
+      "a1": [
+        "Не стой на пороге.",
+        "Ostonada turma."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подоконник",
+      "p": "noun",
+      "g": "m",
+      "st": "подоко́нник",
+      "tr": "deraza tokchasi",
+      "a1": [
+        "Цветы стоят на подоконнике.",
+        "Gullar deraza tokchasida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "форточка",
+      "p": "noun",
+      "g": "f",
+      "st": "фо́рточка",
+      "tr": "fortochka, kichik deraza",
+      "a1": [
+        "Открой форточку, здесь душно.",
+        "Fortochkani och, bu yer dim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дверная ручка",
+      "p": "noun",
+      "g": "f",
+      "st": "две́рная ру́чка",
+      "tr": "eshik dastasi",
+      "a1": [
+        "Дверная ручка сломалась.",
+        "Eshik dastasi sinib qoldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "входная дверь",
+      "p": "noun",
+      "g": "f",
+      "st": "входна́я дверь",
+      "tr": "kirish eshigi",
+      "a1": [
+        "Входная дверь закрыта.",
+        "Kirish eshigi yopiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ступенька",
+      "p": "noun",
+      "g": "f",
+      "st": "ступе́нька",
+      "tr": "zinapoya pog'onasi",
+      "a1": [
+        "Осторожно, тут ступенька!",
+        "Ehtiyot bo'l, bu yerda pog'ona bor!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перила",
+      "p": "noun",
+      "g": "pl",
+      "st": "пери́ла",
+      "tr": "zina panjarasi, tutqich",
+      "a1": [
+        "Держись за перила.",
+        "Panjaradan ushlab tur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лестничная площадка",
+      "p": "noun",
+      "g": "f",
+      "st": "ле́стничная площа́дка",
+      "tr": "zina maydonchasi",
+      "a1": [
+        "Соседи стоят на лестничной площадке.",
+        "Qo'shnilar zina maydonchasida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лоджия",
+      "p": "noun",
+      "g": "f",
+      "st": "ло́джия",
+      "tr": "lodjiya, yopiq balkon",
+      "a1": [
+        "На лоджии сушится бельё.",
+        "Lodjiyada kir quriyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "терраса",
+      "p": "noun",
+      "g": "f",
+      "st": "терра́са",
+      "tr": "terrasa, ayvon",
+      "a1": [
+        "Летом мы обедаем на террасе.",
+        "Yozda biz terrasada tushlik qilamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "веранда",
+      "p": "noun",
+      "g": "f",
+      "st": "вера́нда",
+      "tr": "veranda, ayvon",
+      "a1": [
+        "Мы пьём чай на веранде.",
+        "Biz ayvonda choy ichamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кладовка",
+      "p": "noun",
+      "g": "f",
+      "st": "кладо́вка",
+      "tr": "omborxona, chulon",
+      "a1": [
+        "Банки стоят в кладовке.",
+        "Bankalar omborxonada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гараж",
+      "p": "noun",
+      "g": "m",
+      "st": "гара́ж",
+      "tr": "garaj",
+      "a1": [
+        "Рядом с домом есть гараж.",
+        "Uyning yonida garaj bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "домофон",
+      "p": "noun",
+      "g": "m",
+      "st": "домофо́н",
+      "tr": "domofon",
+      "a1": [
+        "Кто-то звонит в домофон.",
+        "Kimdir domofonga qo'ng'iroq qilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глазок",
+      "p": "noun",
+      "g": "m",
+      "st": "глазо́к",
+      "tr": "eshik ko'zchasi",
+      "a1": [
+        "Посмотри в глазок, кто там.",
+        "Ko'zchadan qara, kim ekan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "частный дом",
+      "p": "noun",
+      "g": "m",
+      "st": "ча́стный дом",
+      "tr": "hovli uy, xususiy uy",
+      "a1": [
+        "Мы живём в частном доме.",
+        "Biz hovli uyda yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многоэтажка",
+      "p": "noun",
+      "g": "f",
+      "st": "многоэта́жка",
+      "tr": "ko'p qavatli uy",
+      "a1": [
+        "Наша многоэтажка очень большая.",
+        "Bizning ko'p qavatli uyimiz juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новостройка",
+      "p": "noun",
+      "g": "f",
+      "st": "новостро́йка",
+      "tr": "yangi qurilgan uy",
+      "a1": [
+        "Они купили квартиру в новостройке.",
+        "Ular yangi uydan kvartira sotib olishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "особняк",
+      "p": "noun",
+      "g": "m",
+      "st": "особня́к",
+      "tr": "hashamatli uy, qasr",
+      "a1": [
+        "Он живёт в большом особняке.",
+        "U katta hashamatli uyda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дача",
+      "p": "noun",
+      "g": "f",
+      "st": "да́ча",
+      "tr": "dala hovli",
+      "a1": [
+        "Летом мы живём на даче.",
+        "Yozda biz dala hovlida yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коттедж",
+      "p": "noun",
+      "g": "m",
+      "st": "котте́дж",
+      "tr": "kottej",
+      "a1": [
+        "У них красивый коттедж.",
+        "Ularning chiroyli kotteji bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "домик",
+      "p": "noun",
+      "g": "m",
+      "st": "до́мик",
+      "tr": "kichkina uy, uycha",
+      "a1": [
+        "В деревне стоит маленький домик.",
+        "Qishloqda kichkina uycha turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жильё",
+      "p": "noun",
+      "g": "n",
+      "st": "жильё",
+      "tr": "turar joy, uy-joy",
+      "a1": [
+        "Студенты ищут дешёвое жильё.",
+        "Talabalar arzon turar joy qidiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хозяйка",
+      "p": "noun",
+      "g": "f",
+      "st": "хозя́йка",
+      "tr": "uy bekasi, xonadon egasi",
+      "a1": [
+        "Хозяйка готовит ужин.",
+        "Uy bekasi kechki ovqat tayyorlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кондиционер",
+      "p": "noun",
+      "g": "m",
+      "st": "кондиционе́р",
+      "tr": "konditsioner",
+      "a1": [
+        "Летом работает кондиционер.",
+        "Yozda konditsioner ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обогреватель",
+      "p": "noun",
+      "g": "m",
+      "st": "обогрева́тель",
+      "tr": "isitgich",
+      "a1": [
+        "Зимой включаем обогреватель.",
+        "Qishda isitgichni yoqamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вентилятор",
+      "p": "noun",
+      "g": "m",
+      "st": "вентиля́тор",
+      "tr": "ventilyator, yelpig'ich",
+      "a1": [
+        "Вентилятор стоит у окна.",
+        "Ventilyator deraza yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бытовая техника",
+      "p": "noun",
+      "g": "f",
+      "st": "бытова́я те́хника",
+      "tr": "maishiy texnika",
+      "a1": [
+        "Мы купили новую бытовую технику.",
+        "Biz yangi maishiy texnika sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пульт",
+      "p": "noun",
+      "g": "m",
+      "st": "пульт",
+      "tr": "pult",
+      "a1": [
+        "Где пульт от телевизора?",
+        "Televizor pulti qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "камин",
+      "p": "noun",
+      "g": "m",
+      "st": "ками́н",
+      "tr": "kamin",
+      "a1": [
+        "Вечером мы сидим у камина.",
+        "Kechqurun biz kamin yonida o'tiramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уют",
+      "p": "noun",
+      "g": "m",
+      "st": "ую́т",
+      "tr": "shinamlik, qulaylik",
+      "a1": [
+        "В нашем доме всегда уют.",
+        "Uyimizda doim shinamlik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двухкомнатный",
+      "p": "adjective",
+      "st": "двухко́мнатный",
+      "tr": "ikki xonali",
+      "a1": [
+        "У нас двухкомнатная квартира.",
+        "Bizda ikki xonali kvartira."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "однокомнатный",
+      "p": "adjective",
+      "st": "одноко́мнатный",
+      "tr": "bir xonali",
+      "a1": [
+        "Я снимаю однокомнатную квартиру.",
+        "Men bir xonali kvartira ijaraga olaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двухэтажный",
+      "p": "adjective",
+      "st": "двухэта́жный",
+      "tr": "ikki qavatli",
+      "a1": [
+        "Это двухэтажный дом.",
+        "Bu ikki qavatli uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "просторный",
+      "p": "adjective",
+      "st": "просто́рный",
+      "tr": "keng, katta",
+      "a1": [
+        "У нас просторная кухня.",
+        "Bizning oshxonamiz keng."
+      ],
+      "syn": [],
+      "ant": [
+        "тесный"
+      ]
+    },
+    {
+      "w": "тесный",
+      "p": "adjective",
+      "st": "те́сный",
+      "tr": "tor, siqiq",
+      "a1": [
+        "Коридор очень тесный.",
+        "Yo'lak juda tor."
+      ],
+      "syn": [],
+      "ant": [
+        "просторный"
+      ]
+    },
+    {
+      "w": "жилой",
+      "p": "adjective",
+      "st": "жило́й",
+      "tr": "turar-joy, yashash uchun mo'ljallangan",
+      "a1": [
+        "Это жилой дом.",
+        "Bu turar joy binosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уютно",
+      "p": "adverb",
+      "st": "ую́тно",
+      "tr": "shinam, qulay",
+      "a1": [
+        "Дома тепло и уютно.",
+        "Uyda iliq va shinam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по дому",
+      "p": "phrase",
+      "st": "по до́му",
+      "tr": "uy ishlarida, uyda",
+      "a1": [
+        "Я помогаю маме по дому.",
+        "Men onamga uy ishlarida yordam beraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "открыть",
+      "p": "verb",
+      "st": "откры́ть",
+      "tr": "ochmoq",
+      "a1": [
+        "Открой окно, пожалуйста.",
+        "Iltimos, derazani och."
+      ],
+      "syn": [],
+      "ant": [
+        "закрыть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "открывать",
+        "uz": "ochmoq",
+        "fut": [
+          "открою",
+          "откроешь",
+          "откроет",
+          "откроем",
+          "откроете",
+          "откроют"
+        ],
+        "past": [
+          "открыл",
+          "открыла",
+          "открыло",
+          "открыли"
+        ]
+      }
+    },
+    {
+      "w": "закрыть",
+      "p": "verb",
+      "st": "закры́ть",
+      "tr": "yopmoq",
+      "a1": [
+        "Я закрыл дверь.",
+        "Men eshikni yopdim."
+      ],
+      "syn": [],
+      "ant": [
+        "открыть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "закрывать",
+        "uz": "yopmoq",
+        "fut": [
+          "закрою",
+          "закроешь",
+          "закроет",
+          "закроем",
+          "закроете",
+          "закроют"
+        ],
+        "past": [
+          "закрыл",
+          "закрыла",
+          "закрыло",
+          "закрыли"
+        ]
+      }
+    },
+    {
+      "w": "убрать",
+      "p": "verb",
+      "st": "убра́ть",
+      "tr": "yig'ishtirmoq, tartibga keltirmoq",
+      "a1": [
+        "Я убрал свою комнату.",
+        "Men xonamni yig'ishtirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "убирать",
+        "uz": "yig'ishtirmoq",
+        "fut": [
+          "уберу",
+          "уберёшь",
+          "уберёт",
+          "уберём",
+          "уберёте",
+          "уберут"
+        ],
+        "past": [
+          "убрал",
+          "убрала",
+          "убрало",
+          "убрали"
+        ]
+      }
+    },
+    {
+      "w": "переехать",
+      "p": "verb",
+      "st": "перее́хать",
+      "tr": "ko'chib o'tmoq",
+      "a1": [
+        "Мы переехали в новый дом.",
+        "Biz yangi uyga ko'chib o'tdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переезжать",
+        "uz": "ko'chib o'tmoq",
+        "fut": [
+          "перееду",
+          "переедешь",
+          "переедет",
+          "переедем",
+          "переедете",
+          "переедут"
+        ],
+        "past": [
+          "переехал",
+          "переехала",
+          "переехало",
+          "переехали"
+        ]
+      }
+    },
+    {
+      "w": "запирать",
+      "p": "verb",
+      "st": "запира́ть",
+      "tr": "qulflamoq",
+      "a1": [
+        "Я всегда запираю дверь.",
+        "Men doim eshikni qulflayman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "запереть",
+        "uz": "qulflamoq",
+        "pres": [
+          "запираю",
+          "запираешь",
+          "запирает",
+          "запираем",
+          "запираете",
+          "запирают"
+        ],
+        "past": [
+          "запирал",
+          "запирала",
+          "запирало",
+          "запирали"
+        ]
+      }
+    },
+    {
+      "w": "запереть",
+      "p": "verb",
+      "st": "запере́ть",
+      "tr": "qulflab qo'ymoq",
+      "a1": [
+        "Ты запер дверь?",
+        "Eshikni qulfladingmi?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "запирать",
+        "uz": "qulflab qo'ymoq",
+        "fut": [
+          "запру",
+          "запрёшь",
+          "запрёт",
+          "запрём",
+          "запрёте",
+          "запрут"
+        ],
+        "past": [
+          "запер",
+          "заперла",
+          "заперло",
+          "заперли"
+        ]
+      }
+    },
+    {
+      "w": "проветривать",
+      "p": "verb",
+      "st": "прове́тривать",
+      "tr": "shamollatmoq",
+      "a1": [
+        "Мы проветриваем комнату утром.",
+        "Biz ertalab xonani shamollatamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "проветрить",
+        "uz": "shamollatmoq",
+        "pres": [
+          "проветриваю",
+          "проветриваешь",
+          "проветривает",
+          "проветриваем",
+          "проветриваете",
+          "проветривают"
+        ],
+        "past": [
+          "проветривал",
+          "проветривала",
+          "проветривало",
+          "проветривали"
+        ]
+      }
+    },
+    {
+      "w": "проветрить",
+      "p": "verb",
+      "st": "прове́трить",
+      "tr": "shamollatib olmoq",
+      "a1": [
+        "Надо проветрить спальню.",
+        "Yotoqxonani shamollatish kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "проветривать",
+        "uz": "shamollatmoq",
+        "fut": [
+          "проветрю",
+          "проветришь",
+          "проветрит",
+          "проветрим",
+          "проветрите",
+          "проветрят"
+        ],
+        "past": [
+          "проветрил",
+          "проветрила",
+          "проветрило",
+          "проветрили"
+        ]
+      }
+    },
+    {
+      "w": "поселиться",
+      "p": "verb",
+      "st": "посели́ться",
+      "tr": "joylashmoq, o'rnashmoq",
+      "a1": [
+        "Мы поселились в центре города.",
+        "Biz shahar markazida joylashdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "селиться",
+        "uz": "joylashmoq",
+        "fut": [
+          "поселюсь",
+          "поселишься",
+          "поселится",
+          "поселимся",
+          "поселитесь",
+          "поселятся"
+        ],
+        "past": [
+          "поселился",
+          "поселилась",
+          "поселилось",
+          "поселились"
+        ]
+      }
     }
   ],
   "extra": {

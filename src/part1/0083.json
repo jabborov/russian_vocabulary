@@ -1,0 +1,1590 @@
+{
+  "slug": "supermarket-and-online-shopping",
+  "title": "Супермаркет и онлайн-покупки",
+  "title_uz": "Supermarket va onlayn xaridlar",
+  "desc": "Supermarkets and online shopping: checkout, cashiers, discounts and bonus cards, orders, delivery, tracking and returns.",
+  "words": [
+    {
+      "w": "гипермаркет",
+      "p": "noun",
+      "g": "m",
+      "st": "гипермарке́т",
+      "tr": "gipermarket",
+      "a1": [
+        "Гипермаркет работает до ночи.",
+        "Gipermarket tungacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мини-маркет",
+      "p": "noun",
+      "g": "m",
+      "st": "ми́ни-марке́т",
+      "tr": "minimarket",
+      "a1": [
+        "Рядом с домом есть мини-маркет.",
+        "Uy yonida minimarket bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "универсам",
+      "p": "noun",
+      "g": "m",
+      "st": "универса́м",
+      "tr": "universam (o'z-o'ziga xizmat do'koni)",
+      "a1": [
+        "Я хожу в универсам.",
+        "Men universamga boraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гастроном",
+      "p": "noun",
+      "g": "m",
+      "st": "гастроно́м",
+      "tr": "gastronom (oziq-ovqat do'koni)",
+      "a1": [
+        "Гастроном открыт до десяти.",
+        "Gastronom soat o'ngacha ochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "магазин у дома",
+      "p": "phrase",
+      "st": "магази́н у до́ма",
+      "tr": "uy yonidagi do'kon",
+      "a1": [
+        "Я купил хлеб в магазине у дома.",
+        "Men nonni uy yonidagi do'kondan oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продуктовый магазин",
+      "p": "phrase",
+      "st": "продукто́вый магази́н",
+      "tr": "oziq-ovqat do'koni",
+      "a1": [
+        "Продуктовый магазин за углом.",
+        "Oziq-ovqat do'koni burchak ortida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сеть магазинов",
+      "p": "phrase",
+      "st": "сеть магази́нов",
+      "tr": "do'konlar tarmog'i",
+      "a1": [
+        "Это большая сеть магазинов.",
+        "Bu katta do'konlar tarmog'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кассирша",
+      "p": "noun",
+      "g": "f",
+      "st": "касси́рша",
+      "tr": "kassir ayol",
+      "a1": [
+        "Кассирша очень вежливая.",
+        "Kassir ayol juda xushmuomala."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "касса самообслуживания",
+      "p": "phrase",
+      "st": "ка́сса самообслу́живания",
+      "tr": "o'z-o'ziga xizmat kassasi",
+      "a1": [
+        "Я плачу на кассе самообслуживания.",
+        "Men o'z-o'ziga xizmat kassasida to'layman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "очередь в кассу",
+      "p": "phrase",
+      "st": "о́чередь в ка́ссу",
+      "tr": "kassadagi navbat",
+      "a1": [
+        "Очередь в кассу очень длинная.",
+        "Kassadagi navbat juda uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "покупательница",
+      "p": "noun",
+      "g": "f",
+      "st": "покупа́тельница",
+      "tr": "xaridor ayol",
+      "a1": [
+        "Покупательница ждёт сдачу.",
+        "Xaridor ayol qaytimni kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продавец-консультант",
+      "p": "noun",
+      "g": "m",
+      "st": "продаве́ц-консульта́нт",
+      "tr": "sotuvchi-maslahatchi",
+      "a1": [
+        "Продавец-консультант помог мне.",
+        "Sotuvchi-maslahatchi menga yordam berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холодильная витрина",
+      "p": "phrase",
+      "st": "холоди́льная витри́на",
+      "tr": "sovutgichli vitrina",
+      "a1": [
+        "Молоко в холодильной витрине.",
+        "Sut sovutgichli vitrinada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бытовая химия",
+      "p": "phrase",
+      "st": "бытова́я хи́мия",
+      "tr": "maishiy kimyo vositalari",
+      "a1": [
+        "Бытовая химия в конце зала.",
+        "Maishiy kimyo vositalari zal oxirida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заморозка",
+      "p": "noun",
+      "g": "f",
+      "st": "замо́розка",
+      "tr": "muzlatilgan mahsulotlar (so'zlashuv)",
+      "a1": [
+        "Пельмени в отделе заморозки.",
+        "Chuchvara muzlatilgan mahsulotlar bo'limida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свежая выпечка",
+      "p": "phrase",
+      "st": "све́жая вы́печка",
+      "tr": "yangi pishiriqlar",
+      "a1": [
+        "Здесь всегда свежая выпечка.",
+        "Bu yerda doim yangi pishiriqlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фасовка",
+      "p": "noun",
+      "g": "f",
+      "st": "фасо́вка",
+      "tr": "qadoqlash, qadoq",
+      "a1": [
+        "Сахар в фасовке по килограмму.",
+        "Shakar bir kilodan qadoqlangan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "срок годности",
+      "p": "phrase",
+      "st": "срок го́дности",
+      "tr": "yaroqlilik muddati",
+      "a1": [
+        "Проверь срок годности.",
+        "Yaroqlilik muddatini tekshir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хит продаж",
+      "p": "phrase",
+      "st": "хит прода́ж",
+      "tr": "eng ko'p sotiladigan mahsulot",
+      "a1": [
+        "Этот сок — хит продаж.",
+        "Bu sharbat eng ko'p sotiladigan mahsulot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уценка",
+      "p": "noun",
+      "g": "f",
+      "st": "уце́нка",
+      "tr": "narxni tushirish",
+      "a1": [
+        "На мясо сегодня уценка.",
+        "Bugun go'sht narxi tushirilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цена со скидкой",
+      "p": "phrase",
+      "st": "цена́ со ски́дкой",
+      "tr": "chegirmali narx",
+      "a1": [
+        "Какая цена со скидкой?",
+        "Chegirma bilan narx qancha?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старая цена",
+      "p": "phrase",
+      "st": "ста́рая цена́",
+      "tr": "eski narx",
+      "a1": [
+        "Старая цена была выше.",
+        "Eski narx balandroq edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кэшбэк",
+      "p": "noun",
+      "g": "m",
+      "st": "кэшбэ́к",
+      "tr": "keshbek",
+      "a1": [
+        "Я получил кэшбэк.",
+        "Men keshbek oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купон",
+      "p": "noun",
+      "g": "m",
+      "st": "купо́н",
+      "tr": "kupon",
+      "a1": [
+        "У меня есть купон на скидку.",
+        "Menda chegirma kuponi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "промокод",
+      "p": "noun",
+      "g": "m",
+      "st": "промоко́д",
+      "tr": "promokod",
+      "a1": [
+        "Введите промокод.",
+        "Promokodni kiriting."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бонусная карта",
+      "p": "phrase",
+      "st": "бо́нусная ка́рта",
+      "tr": "bonus kartasi",
+      "a1": [
+        "У вас есть бонусная карта?",
+        "Sizda bonus kartasi bormi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дисконтная карта",
+      "p": "phrase",
+      "st": "диско́нтная ка́рта",
+      "tr": "chegirma kartasi",
+      "a1": [
+        "Покажите дисконтную карту.",
+        "Chegirma kartasini ko'rsating."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карта лояльности",
+      "p": "phrase",
+      "st": "ка́рта лоя́льности",
+      "tr": "sodiqlik kartasi",
+      "a1": [
+        "Я оформил карту лояльности.",
+        "Men sodiqlik kartasini rasmiylashtirdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бонусные баллы",
+      "p": "phrase",
+      "st": "бо́нусные ба́ллы",
+      "tr": "bonus ballari",
+      "a1": [
+        "Бонусными баллами можно платить.",
+        "Bonus ballari bilan to'lash mumkin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подарочная карта",
+      "p": "phrase",
+      "st": "пода́рочная ка́рта",
+      "tr": "sovg'a kartasi",
+      "a1": [
+        "Я подарил другу подарочную карту.",
+        "Men do'stimga sovg'a kartasini berdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подарочный сертификат",
+      "p": "phrase",
+      "st": "пода́рочный сертифика́т",
+      "tr": "sovg'a sertifikati",
+      "a1": [
+        "Мне подарили подарочный сертификат.",
+        "Menga sovg'a sertifikati berishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кредитка",
+      "p": "noun",
+      "g": "f",
+      "st": "креди́тка",
+      "tr": "kredit karta",
+      "a1": [
+        "Я плачу кредиткой.",
+        "Men kredit karta bilan to'layman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оплата картой",
+      "p": "phrase",
+      "st": "опла́та ка́ртой",
+      "tr": "karta bilan to'lash",
+      "a1": [
+        "Оплата картой или наличными?",
+        "Karta bilan to'laysizmi yoki naqd?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приложить карту",
+      "p": "phrase",
+      "st": "приложи́ть ка́рту",
+      "tr": "kartani yaqinlashtirmoq",
+      "a1": [
+        "Приложите карту к терминалу.",
+        "Kartani terminalga yaqinlashtiring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рассрочка",
+      "p": "noun",
+      "g": "f",
+      "st": "рассро́чка",
+      "tr": "bo'lib to'lash",
+      "a1": [
+        "Я купил телефон в рассрочку.",
+        "Men telefonni bo'lib to'lashga oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переплата",
+      "p": "noun",
+      "g": "f",
+      "st": "перепла́та",
+      "tr": "ortiqcha to'lov",
+      "a1": [
+        "Это большая переплата.",
+        "Bu katta ortiqcha to'lov."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сумка для покупок",
+      "p": "phrase",
+      "st": "су́мка для поку́пок",
+      "tr": "xarid sumkasi",
+      "a1": [
+        "Возьми сумку для покупок.",
+        "Xarid sumkasini ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "список покупок",
+      "p": "phrase",
+      "st": "спи́сок поку́пок",
+      "tr": "xaridlar ro'yxati",
+      "a1": [
+        "Я пишу список покупок.",
+        "Men xaridlar ro'yxatini yozyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шопинг",
+      "p": "noun",
+      "g": "m",
+      "st": "шо́пинг",
+      "tr": "shoping, xarid qilish",
+      "a1": [
+        "Мы любим шопинг.",
+        "Biz xarid qilishni yaxshi ko'ramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "интернет-магазин",
+      "p": "noun",
+      "g": "m",
+      "st": "интерне́т-магази́н",
+      "tr": "internet-do'kon",
+      "a1": [
+        "Я заказал книгу в интернет-магазине.",
+        "Men kitobni internet-do'kondan buyurtma qildim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "маркетплейс",
+      "p": "noun",
+      "g": "m",
+      "st": "маркетпле́йс",
+      "tr": "marketpleys",
+      "a1": [
+        "Я часто покупаю на маркетплейсе.",
+        "Men ko'pincha marketpleysdan xarid qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "онлайн-покупка",
+      "p": "noun",
+      "g": "f",
+      "st": "онла́йн-поку́пка",
+      "tr": "onlayn xarid",
+      "a1": [
+        "Это моя первая онлайн-покупка.",
+        "Bu mening birinchi onlayn xaridim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "онлайн-заказ",
+      "p": "noun",
+      "g": "m",
+      "st": "онла́йн-зака́з",
+      "tr": "onlayn buyurtma",
+      "a1": [
+        "Онлайн-заказ пришёл быстро.",
+        "Onlayn buyurtma tez keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "онлайн-оплата",
+      "p": "noun",
+      "g": "f",
+      "st": "онла́йн-опла́та",
+      "tr": "onlayn to'lov",
+      "a1": [
+        "Онлайн-оплата очень удобна.",
+        "Onlayn to'lov juda qulay."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предзаказ",
+      "p": "noun",
+      "g": "m",
+      "st": "предзака́з",
+      "tr": "oldindan buyurtma",
+      "a1": [
+        "Этот телефон можно взять по предзаказу.",
+        "Bu telefonni oldindan buyurtma qilib olish mumkin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "избранное",
+      "p": "noun",
+      "g": "n",
+      "st": "избра́нное",
+      "tr": "sevimlilar (ro'yxati)",
+      "a1": [
+        "Я добавил платье в избранное.",
+        "Men ko'ylakni sevimlilarga qo'shdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "описание товара",
+      "p": "phrase",
+      "st": "описа́ние това́ра",
+      "tr": "mahsulot tavsifi",
+      "a1": [
+        "Прочитайте описание товара.",
+        "Mahsulot tavsifini o'qing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "характеристики",
+      "p": "noun",
+      "g": "pl",
+      "st": "характери́стики",
+      "tr": "xususiyatlar, tavsiflar",
+      "a1": [
+        "Посмотри характеристики телефона.",
+        "Telefonning xususiyatlarini ko'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таблица размеров",
+      "p": "phrase",
+      "st": "табли́ца разме́ров",
+      "tr": "o'lchamlar jadvali",
+      "a1": [
+        "Посмотрите таблицу размеров.",
+        "O'lchamlar jadvalini ko'ring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оформить заказ",
+      "p": "phrase",
+      "st": "офо́рмить зака́з",
+      "tr": "buyurtma rasmiylashtirmoq",
+      "a1": [
+        "Я оформил заказ на сайте.",
+        "Men saytda buyurtma rasmiylashtirdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оформление заказа",
+      "p": "phrase",
+      "st": "оформле́ние зака́за",
+      "tr": "buyurtmani rasmiylashtirish",
+      "a1": [
+        "Оформление заказа заняло минуту.",
+        "Buyurtmani rasmiylashtirish bir daqiqa oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "номер заказа",
+      "p": "phrase",
+      "st": "но́мер зака́за",
+      "tr": "buyurtma raqami",
+      "a1": [
+        "Назовите номер заказа.",
+        "Buyurtma raqamini ayting."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сумма заказа",
+      "p": "phrase",
+      "st": "су́мма зака́за",
+      "tr": "buyurtma summasi",
+      "a1": [
+        "Какая сумма заказа?",
+        "Buyurtma summasi qancha?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "статус заказа",
+      "p": "phrase",
+      "st": "ста́тус зака́за",
+      "tr": "buyurtma holati",
+      "a1": [
+        "Проверьте статус заказа.",
+        "Buyurtma holatini tekshiring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оплата при получении",
+      "p": "phrase",
+      "st": "опла́та при получе́нии",
+      "tr": "olganda to'lash",
+      "a1": [
+        "Возможна оплата при получении.",
+        "Olganda to'lash mumkin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доставка на дом",
+      "p": "phrase",
+      "st": "доста́вка на́ дом",
+      "tr": "uyga yetkazib berish",
+      "a1": [
+        "У нас есть доставка на дом.",
+        "Bizda uyga yetkazib berish bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бесплатная доставка",
+      "p": "phrase",
+      "st": "беспла́тная доста́вка",
+      "tr": "bepul yetkazib berish",
+      "a1": [
+        "У нас бесплатная доставка.",
+        "Bizda bepul yetkazib berish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "служба доставки",
+      "p": "phrase",
+      "st": "слу́жба доста́вки",
+      "tr": "yetkazib berish xizmati",
+      "a1": [
+        "Служба доставки работает быстро.",
+        "Yetkazib berish xizmati tez ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "время доставки",
+      "p": "phrase",
+      "st": "вре́мя доста́вки",
+      "tr": "yetkazib berish vaqti",
+      "a1": [
+        "Выберите время доставки.",
+        "Yetkazib berish vaqtini tanlang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "адрес доставки",
+      "p": "phrase",
+      "st": "а́дрес доста́вки",
+      "tr": "yetkazib berish manzili",
+      "a1": [
+        "Напишите адрес доставки.",
+        "Yetkazib berish manzilini yozing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доставка курьером",
+      "p": "phrase",
+      "st": "доста́вка курье́ром",
+      "tr": "kuryer orqali yetkazish",
+      "a1": [
+        "Доставка курьером стоит дороже.",
+        "Kuryer orqali yetkazish qimmatroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доставщик",
+      "p": "noun",
+      "g": "m",
+      "st": "доста́вщик",
+      "tr": "yetkazib beruvchi",
+      "a1": [
+        "Доставщик звонит в дверь.",
+        "Yetkazib beruvchi eshik qo'ng'irog'ini chalyapti."
+      ],
+      "syn": [
+        "курьер"
+      ],
+      "ant": []
+    },
+    {
+      "w": "пункт выдачи",
+      "p": "phrase",
+      "st": "пункт вы́дачи",
+      "tr": "topshirish punkti",
+      "a1": [
+        "Заказ ждёт в пункте выдачи.",
+        "Buyurtma topshirish punktida kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "самовывоз",
+      "p": "noun",
+      "g": "m",
+      "st": "самовы́воз",
+      "tr": "o'zi olib ketish",
+      "a1": [
+        "Я выбрал самовывоз.",
+        "Men o'zim olib ketishni tanladim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сборщик заказов",
+      "p": "phrase",
+      "st": "сбо́рщик зака́зов",
+      "tr": "buyurtma yig'uvchi",
+      "a1": [
+        "Сборщик заказов работает на складе.",
+        "Buyurtma yig'uvchi omborda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "возврат денег",
+      "p": "phrase",
+      "st": "возвра́т де́нег",
+      "tr": "pulni qaytarish",
+      "a1": [
+        "Я жду возврат денег.",
+        "Men pulim qaytarilishini kutyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обменять товар",
+      "p": "phrase",
+      "st": "обменя́ть това́р",
+      "tr": "mahsulotni almashtirmoq",
+      "a1": [
+        "Можно обменять товар?",
+        "Mahsulotni almashtirsa bo'ladimi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гарантия",
+      "p": "noun",
+      "g": "f",
+      "st": "гара́нтия",
+      "tr": "kafolat",
+      "a1": [
+        "Гарантия — один год.",
+        "Kafolat — bir yil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гарантийный",
+      "p": "adjective",
+      "st": "гаранти́йный",
+      "tr": "kafolat (sifat), kafolatli",
+      "a1": [
+        "Это гарантийный ремонт.",
+        "Bu kafolatli ta'mir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гарантийный талон",
+      "p": "phrase",
+      "st": "гаранти́йный тало́н",
+      "tr": "kafolat taloni",
+      "a1": [
+        "Сохраните гарантийный талон.",
+        "Kafolat talonini saqlang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "замороженный",
+      "p": "adjective",
+      "st": "заморо́женный",
+      "tr": "muzlatilgan",
+      "a1": [
+        "Я купил замороженную рыбу.",
+        "Men muzlatilgan baliq sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "охлаждённый",
+      "p": "adjective",
+      "st": "охлаждённый",
+      "tr": "sovutilgan",
+      "a1": [
+        "Это охлаждённое мясо.",
+        "Bu sovutilgan go'sht."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уценённый",
+      "p": "adjective",
+      "st": "уценённый",
+      "tr": "narxi tushirilgan",
+      "a1": [
+        "Я купил уценённый товар.",
+        "Men narxi tushirilgan mahsulot oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акционный",
+      "p": "adjective",
+      "st": "акцио́нный",
+      "tr": "aksiyadagi",
+      "a1": [
+        "Это акционный товар.",
+        "Bu aksiyadagi mahsulot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бесконтактный",
+      "p": "adjective",
+      "st": "бесконта́ктный",
+      "tr": "kontaktsiz",
+      "a1": [
+        "Я люблю бесконтактную оплату.",
+        "Men kontaktsiz to'lovni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фасованный",
+      "p": "adjective",
+      "st": "фасо́ванный",
+      "tr": "qadoqlangan",
+      "a1": [
+        "Я беру фасованный сыр.",
+        "Men qadoqlangan pishloq olaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штучный",
+      "p": "adjective",
+      "st": "шту́чный",
+      "tr": "donalab sotiladigan",
+      "a1": [
+        "Это штучный товар.",
+        "Bu donalab sotiladigan mahsulot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экономный",
+      "p": "adjective",
+      "st": "эконо́мный",
+      "tr": "tejamkor",
+      "a1": [
+        "Мама очень экономная.",
+        "Onam juda tejamkor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оплаченный",
+      "p": "adjective",
+      "st": "опла́ченный",
+      "tr": "to'langan",
+      "a1": [
+        "Это оплаченный заказ.",
+        "Bu to'langan buyurtma."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пробить",
+      "p": "verb",
+      "st": "проби́ть",
+      "tr": "(kassadan) o'tkazmoq",
+      "a1": [
+        "Кассир пробил товар дважды.",
+        "Kassir mahsulotni ikki marta kassadan o'tkazdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пробивать",
+        "uz": "kassadan o'tkazmoq",
+        "fut": [
+          "пробью",
+          "пробьёшь",
+          "пробьёт",
+          "пробьём",
+          "пробьёте",
+          "пробьют"
+        ],
+        "past": [
+          "пробил",
+          "пробила",
+          "пробило",
+          "пробили"
+        ]
+      }
+    },
+    {
+      "w": "пробивать",
+      "p": "verb",
+      "st": "пробива́ть",
+      "tr": "(kassadan) o'tkazmoq",
+      "a1": [
+        "Кассир быстро пробивает покупки.",
+        "Kassir xaridlarni tez kassadan o'tkazyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пробить",
+        "uz": "kassadan o'tkazmoq",
+        "pres": [
+          "пробиваю",
+          "пробиваешь",
+          "пробивает",
+          "пробиваем",
+          "пробиваете",
+          "пробивают"
+        ],
+        "past": [
+          "пробивал",
+          "пробивала",
+          "пробивало",
+          "пробивали"
+        ]
+      }
+    },
+    {
+      "w": "отслеживать",
+      "p": "verb",
+      "st": "отсле́живать",
+      "tr": "kuzatmoq",
+      "a1": [
+        "Я отслеживаю посылку.",
+        "Men jo'natmani kuzatyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "отследить",
+        "uz": "kuzatmoq",
+        "pres": [
+          "отслеживаю",
+          "отслеживаешь",
+          "отслеживает",
+          "отслеживаем",
+          "отслеживаете",
+          "отслеживают"
+        ],
+        "past": [
+          "отслеживал",
+          "отслеживала",
+          "отслеживало",
+          "отслеживали"
+        ]
+      }
+    },
+    {
+      "w": "отследить",
+      "p": "verb",
+      "st": "отследи́ть",
+      "tr": "kuzatib bilmoq",
+      "a1": [
+        "Как отследить заказ?",
+        "Buyurtmani qanday kuzatish mumkin?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отслеживать",
+        "uz": "kuzatib bilmoq",
+        "fut": [
+          "отслежу",
+          "отследишь",
+          "отследит",
+          "отследим",
+          "отследите",
+          "отследят"
+        ],
+        "past": [
+          "отследил",
+          "отследила",
+          "отследило",
+          "отследили"
+        ]
+      }
+    },
+    {
+      "w": "распаковать",
+      "p": "verb",
+      "st": "распакова́ть",
+      "tr": "ochmoq (qadoqni)",
+      "a1": [
+        "Я распаковал посылку.",
+        "Men jo'natmani ochdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "распаковывать",
+        "uz": "ochmoq",
+        "fut": [
+          "распакую",
+          "распакуешь",
+          "распакует",
+          "распакуем",
+          "распакуете",
+          "распакуют"
+        ],
+        "past": [
+          "распаковал",
+          "распаковала",
+          "распаковало",
+          "распаковали"
+        ]
+      }
+    },
+    {
+      "w": "добавить",
+      "p": "verb",
+      "st": "доба́вить",
+      "tr": "qo'shmoq",
+      "a1": [
+        "Добавь сок в корзину.",
+        "Sharbatni savatchaga qo'sh."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "добавлять",
+        "uz": "qo'shmoq",
+        "fut": [
+          "добавлю",
+          "добавишь",
+          "добавит",
+          "добавим",
+          "добавите",
+          "добавят"
+        ],
+        "past": [
+          "добавил",
+          "добавила",
+          "добавило",
+          "добавили"
+        ]
+      }
+    },
+    {
+      "w": "накапливать",
+      "p": "verb",
+      "st": "нака́пливать",
+      "tr": "yig'moq, to'plamoq",
+      "a1": [
+        "Я накапливаю баллы на карте.",
+        "Men kartada ball yig'yapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "накопить",
+        "uz": "yig'moq",
+        "pres": [
+          "накапливаю",
+          "накапливаешь",
+          "накапливает",
+          "накапливаем",
+          "накапливаете",
+          "накапливают"
+        ],
+        "past": [
+          "накапливал",
+          "накапливала",
+          "накапливало",
+          "накапливали"
+        ]
+      }
+    },
+    {
+      "w": "в наличии",
+      "p": "phrase",
+      "st": "в нали́чии",
+      "tr": "mavjud, sotuvda bor",
+      "a1": [
+        "Этот товар есть в наличии.",
+        "Bu mahsulot mavjud."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "итого",
+      "p": "adverb",
+      "st": "и́того",
+      "tr": "jami",
+      "a1": [
+        "Итого десять тысяч сумов.",
+        "Jami o'n ming so'm."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по акции",
+      "p": "phrase",
+      "st": "по а́кции",
+      "tr": "aksiya bo'yicha",
+      "a1": [
+        "Я купил сок по акции.",
+        "Men sharbatni aksiya bo'yicha oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "со скидкой",
+      "p": "phrase",
+      "st": "со ски́дкой",
+      "tr": "chegirma bilan",
+      "a1": [
+        "Куртка продаётся со скидкой.",
+        "Kurtka chegirma bilan sotilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в подарок",
+      "p": "phrase",
+      "st": "в пода́рок",
+      "tr": "sovg'aga, sovg'a sifatida",
+      "a1": [
+        "Я получил кружку в подарок.",
+        "Men sovg'a sifatida krujka oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "закупаться",
+      "p": "verb",
+      "st": "закупа́ться",
+      "tr": "xarid qilib g'amlamoq",
+      "a1": [
+        "По субботам мы закупаемся в гипермаркете.",
+        "Shanba kunlari gipermarketdan xarid qilamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "закупиться",
+        "uz": "g'amlamoq",
+        "pres": [
+          "закупаюсь",
+          "закупаешься",
+          "закупается",
+          "закупаемся",
+          "закупаетесь",
+          "закупаются"
+        ],
+        "past": [
+          "закупался",
+          "закупалась",
+          "закупалось",
+          "закупались"
+        ]
+      }
+    },
+    {
+      "w": "закупиться",
+      "p": "verb",
+      "st": "закупи́ться",
+      "tr": "xarid qilib g'amlab olmoq",
+      "a1": [
+        "Мы закупились на неделю.",
+        "Biz bir haftaga xarid qilib oldik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "закупаться",
+        "uz": "g'amlab olmoq",
+        "fut": [
+          "закуплюсь",
+          "закупишься",
+          "закупится",
+          "закупимся",
+          "закупитесь",
+          "закупятся"
+        ],
+        "past": [
+          "закупился",
+          "закупилась",
+          "закупилось",
+          "закупились"
+        ]
+      }
+    },
+    {
+      "w": "докупить",
+      "p": "verb",
+      "st": "докупи́ть",
+      "tr": "qo'shimcha sotib olmoq",
+      "a1": [
+        "Надо докупить хлеба.",
+        "Yana non sotib olish kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "докупать",
+        "uz": "qo'shimcha sotib olmoq",
+        "fut": [
+          "докуплю",
+          "докупишь",
+          "докупит",
+          "докупим",
+          "докупите",
+          "докупят"
+        ],
+        "past": [
+          "докупил",
+          "докупила",
+          "докупило",
+          "докупили"
+        ]
+      }
+    },
+    {
+      "w": "раскупить",
+      "p": "verb",
+      "st": "раскупи́ть",
+      "tr": "(hammasini) sotib olib ketmoq",
+      "a1": [
+        "Все яйца раскупили.",
+        "Hamma tuxumni sotib olib ketishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "раскупать",
+        "uz": "sotib olib tugatmoq",
+        "fut": [
+          "раскуплю",
+          "раскупишь",
+          "раскупит",
+          "раскупим",
+          "раскупите",
+          "раскупят"
+        ],
+        "past": [
+          "раскупил",
+          "раскупила",
+          "раскупило",
+          "раскупили"
+        ]
+      }
+    },
+    {
+      "w": "фасовать",
+      "p": "verb",
+      "st": "фасова́ть",
+      "tr": "qadoqlamoq",
+      "a1": [
+        "Здесь фасуют орехи.",
+        "Bu yerda yong'oq qadoqlanadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "расфасовать",
+        "uz": "qadoqlamoq",
+        "pres": [
+          "фасую",
+          "фасуешь",
+          "фасует",
+          "фасуем",
+          "фасуете",
+          "фасуют"
+        ],
+        "past": [
+          "фасовал",
+          "фасовала",
+          "фасовало",
+          "фасовали"
+        ]
+      }
+    },
+    {
+      "w": "расфасовать",
+      "p": "verb",
+      "st": "расфасова́ть",
+      "tr": "qadoqlab chiqmoq",
+      "a1": [
+        "Работник расфасовал сахар.",
+        "Xodim shakarni qadoqlab chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "фасовать",
+        "uz": "qadoqlab chiqmoq",
+        "fut": [
+          "расфасую",
+          "расфасуешь",
+          "расфасует",
+          "расфасуем",
+          "расфасуете",
+          "расфасуют"
+        ],
+        "past": [
+          "расфасовал",
+          "расфасовала",
+          "расфасовало",
+          "расфасовали"
+        ]
+      }
+    },
+    {
+      "w": "распаковывать",
+      "p": "verb",
+      "st": "распако́вывать",
+      "tr": "ochmoq (qadoqni)",
+      "a1": [
+        "Я распаковываю покупки.",
+        "Men xaridlarni ochyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "распаковать",
+        "uz": "ochmoq",
+        "pres": [
+          "распаковываю",
+          "распаковываешь",
+          "распаковывает",
+          "распаковываем",
+          "распаковываете",
+          "распаковывают"
+        ],
+        "past": [
+          "распаковывал",
+          "распаковывала",
+          "распаковывало",
+          "распаковывали"
+        ]
+      }
+    },
+    {
+      "w": "отменить заказ",
+      "p": "phrase",
+      "st": "отмени́ть зака́з",
+      "tr": "buyurtmani bekor qilmoq",
+      "a1": [
+        "Я хочу отменить заказ.",
+        "Men buyurtmani bekor qilmoqchiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вернуть товар",
+      "p": "phrase",
+      "st": "верну́ть това́р",
+      "tr": "mahsulotni qaytarmoq",
+      "a1": [
+        "Как вернуть товар?",
+        "Mahsulotni qanday qaytarish mumkin?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "списать баллы",
+      "p": "phrase",
+      "st": "списа́ть ба́ллы",
+      "tr": "ballarni ishlatmoq",
+      "a1": [
+        "Хотите списать баллы?",
+        "Ballarni ishlatmoqchimisiz?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "положить в корзину",
+      "p": "phrase",
+      "st": "положи́ть в корзи́ну",
+      "tr": "savatga solmoq",
+      "a1": [
+        "Положи молоко в корзину.",
+        "Sutni savatga sol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кассовый чек",
+      "p": "phrase",
+      "st": "ка́ссовый чек",
+      "tr": "kassa cheki",
+      "a1": [
+        "Сохраните кассовый чек.",
+        "Kassa chekini saqlang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "служба поддержки",
+      "p": "phrase",
+      "st": "слу́жба подде́ржки",
+      "tr": "qo'llab-quvvatlash xizmati",
+      "a1": [
+        "Позвоните в службу поддержки.",
+        "Qo'llab-quvvatlash xizmatiga qo'ng'iroq qiling."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оставить отзыв",
+      "p": "phrase",
+      "st": "оста́вить о́тзыв",
+      "tr": "sharh qoldirmoq",
+      "a1": [
+        "Я оставил отзыв о магазине.",
+        "Men do'kon haqida sharh qoldirdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "просрочка",
+      "p": "noun",
+      "g": "f",
+      "st": "просро́чка",
+      "tr": "muddati o'tgan mahsulot (so'zlashuv)",
+      "a1": [
+        "В магазине продают просрочку!",
+        "Do'konda muddati o'tgan mahsulot sotilyapti!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "товар дня",
+      "p": "phrase",
+      "st": "това́р дня",
+      "tr": "kun mahsuloti",
+      "a1": [
+        "Сегодня товар дня — сыр.",
+        "Bugungi kun mahsuloti — pishloq."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

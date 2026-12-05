@@ -1,0 +1,1485 @@
+{
+  "slug": "space-and-sky",
+  "title": "Космос и небо",
+  "title_uz": "Koinot va osmon",
+  "desc": "Space and the sky: planets, stars, the Moon and Sun, astronomy, astronauts, rockets and space flight.",
+  "words": [
+    {
+      "w": "космос",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́смос",
+      "tr": "koinot, kosmos",
+      "a1": [
+        "Космос очень большой.",
+        "Koinot juda katta."
+      ],
+      "syn": [
+        "вселенная"
+      ],
+      "ant": []
+    },
+    {
+      "w": "вселенная",
+      "p": "noun",
+      "g": "f",
+      "st": "вселе́нная",
+      "tr": "olam, koinot",
+      "a1": [
+        "Вселенная не имеет конца.",
+        "Olamning oxiri yo'q."
+      ],
+      "syn": [
+        "космос"
+      ],
+      "ant": []
+    },
+    {
+      "w": "галактика",
+      "p": "noun",
+      "g": "f",
+      "st": "гала́ктика",
+      "tr": "galaktika",
+      "a1": [
+        "Наша галактика очень старая.",
+        "Bizning galaktikamiz juda qadimiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "планета",
+      "p": "noun",
+      "g": "f",
+      "st": "плане́та",
+      "tr": "sayyora",
+      "a1": [
+        "Земля — наша планета.",
+        "Yer — bizning sayyoramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Марс",
+      "p": "noun",
+      "g": "m",
+      "st": "Марс",
+      "tr": "Mars",
+      "a1": [
+        "Марс — красная планета.",
+        "Mars — qizil sayyora."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Венера",
+      "p": "noun",
+      "g": "f",
+      "st": "Вене́ра",
+      "tr": "Venera, Zuhra",
+      "a1": [
+        "Венера очень яркая.",
+        "Venera juda yorqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Юпитер",
+      "p": "noun",
+      "g": "m",
+      "st": "Юпи́тер",
+      "tr": "Yupiter",
+      "a1": [
+        "Юпитер — самая большая планета.",
+        "Yupiter — eng katta sayyora."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Сатурн",
+      "p": "noun",
+      "g": "m",
+      "st": "Сату́рн",
+      "tr": "Saturn",
+      "a1": [
+        "У Сатурна есть кольца.",
+        "Saturnning halqalari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Меркурий",
+      "p": "noun",
+      "g": "m",
+      "st": "Мерку́рий",
+      "tr": "Merkuriy",
+      "a1": [
+        "Меркурий близко к Солнцу.",
+        "Merkuriy Quyoshga yaqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Уран",
+      "p": "noun",
+      "g": "m",
+      "st": "Ура́н",
+      "tr": "Uran",
+      "a1": [
+        "Уран — холодная планета.",
+        "Uran — sovuq sayyora."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Нептун",
+      "p": "noun",
+      "g": "m",
+      "st": "Непту́н",
+      "tr": "Neptun",
+      "a1": [
+        "Нептун очень далеко.",
+        "Neptun juda uzoqda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Солнечная система",
+      "p": "noun",
+      "g": "f",
+      "st": "Со́лнечная систе́ма",
+      "tr": "Quyosh tizimi",
+      "a1": [
+        "В Солнечной системе восемь планет.",
+        "Quyosh tizimida sakkizta sayyora bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Млечный Путь",
+      "p": "noun",
+      "g": "m",
+      "st": "Мле́чный Путь",
+      "tr": "Somon yo'li",
+      "a1": [
+        "Мы видим Млечный Путь.",
+        "Biz Somon yo'lini ko'ryapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Полярная звезда",
+      "p": "noun",
+      "g": "f",
+      "st": "Поля́рная звезда́",
+      "tr": "Qutb yulduzi",
+      "a1": [
+        "Полярная звезда показывает север.",
+        "Qutb yulduzi shimolni ko'rsatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Большая Медведица",
+      "p": "noun",
+      "g": "f",
+      "st": "Больша́я Медве́дица",
+      "tr": "Katta Ayiq (yulduz turkumi)",
+      "a1": [
+        "Я нашёл Большую Медведицу.",
+        "Men Katta Ayiqni topdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "созвездие",
+      "p": "noun",
+      "g": "n",
+      "st": "созве́здие",
+      "tr": "yulduz turkumi",
+      "a1": [
+        "Это красивое созвездие.",
+        "Bu chiroyli yulduz turkumi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комета",
+      "p": "noun",
+      "g": "f",
+      "st": "коме́та",
+      "tr": "kometa, dumli yulduz",
+      "a1": [
+        "У кометы длинный хвост.",
+        "Kometaning dumi uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "метеорит",
+      "p": "noun",
+      "g": "m",
+      "st": "метеори́т",
+      "tr": "meteorit",
+      "a1": [
+        "Метеорит упал на землю.",
+        "Meteorit yerga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "метеор",
+      "p": "noun",
+      "g": "m",
+      "st": "метео́р",
+      "tr": "meteor",
+      "a1": [
+        "Мы видели яркий метеор.",
+        "Biz yorqin meteorni ko'rdik."
+      ],
+      "syn": [
+        "падающая звезда"
+      ],
+      "ant": []
+    },
+    {
+      "w": "астероид",
+      "p": "noun",
+      "g": "m",
+      "st": "астеро́ид",
+      "tr": "asteroid",
+      "a1": [
+        "Астероид летит в космосе.",
+        "Asteroid koinotda uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спутник",
+      "p": "noun",
+      "g": "m",
+      "st": "спу́тник",
+      "tr": "yo'ldosh, sun'iy yo'ldosh",
+      "a1": [
+        "Луна — спутник Земли.",
+        "Oy — Yerning yo'ldoshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орбита",
+      "p": "noun",
+      "g": "f",
+      "st": "орби́та",
+      "tr": "orbita",
+      "a1": [
+        "Спутник на орбите.",
+        "Yo'ldosh orbitada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ракета",
+      "p": "noun",
+      "g": "f",
+      "st": "раке́та",
+      "tr": "raketa",
+      "a1": [
+        "Ракета летит быстро.",
+        "Raketa tez uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "космонавт",
+      "p": "noun",
+      "g": "m",
+      "st": "космона́вт",
+      "tr": "kosmonavt",
+      "a1": [
+        "Мой брат хочет стать космонавтом.",
+        "Akam kosmonavt bo'lmoqchi."
+      ],
+      "syn": [
+        "астронавт"
+      ],
+      "ant": []
+    },
+    {
+      "w": "астронавт",
+      "p": "noun",
+      "g": "m",
+      "st": "астрона́вт",
+      "tr": "astronavt",
+      "a1": [
+        "Астронавт был на Луне.",
+        "Astronavt Oyda bo'lgan."
+      ],
+      "syn": [
+        "космонавт"
+      ],
+      "ant": []
+    },
+    {
+      "w": "космический корабль",
+      "p": "noun",
+      "g": "m",
+      "st": "косми́ческий кора́бль",
+      "tr": "kosmik kema",
+      "a1": [
+        "Космический корабль готов.",
+        "Kosmik kema tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "космическая станция",
+      "p": "noun",
+      "g": "f",
+      "st": "косми́ческая ста́нция",
+      "tr": "kosmik stansiya",
+      "a1": [
+        "Они живут на космической станции.",
+        "Ular kosmik stansiyada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "космодром",
+      "p": "noun",
+      "g": "m",
+      "st": "космодро́м",
+      "tr": "kosmodrom",
+      "a1": [
+        "Ракета стоит на космодроме.",
+        "Raketa kosmodromda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "космонавтика",
+      "p": "noun",
+      "g": "f",
+      "st": "космона́втика",
+      "tr": "kosmonavtika",
+      "a1": [
+        "Он любит космонавтику.",
+        "U kosmonavtikani yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "День космонавтики",
+      "p": "noun",
+      "g": "m",
+      "st": "День космона́втики",
+      "tr": "Kosmonavtika kuni",
+      "a1": [
+        "День космонавтики — двенадцатого апреля.",
+        "Kosmonavtika kuni — o'n ikkinchi aprelda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телескоп",
+      "p": "noun",
+      "g": "m",
+      "st": "телеско́п",
+      "tr": "teleskop",
+      "a1": [
+        "Я смотрю в телескоп.",
+        "Men teleskopga qarayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "астрономия",
+      "p": "noun",
+      "g": "f",
+      "st": "астроно́мия",
+      "tr": "astronomiya",
+      "a1": [
+        "Астрономия — интересная наука.",
+        "Astronomiya — qiziqarli fan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "астроном",
+      "p": "noun",
+      "g": "m",
+      "st": "астроно́м",
+      "tr": "astronom",
+      "a1": [
+        "Астроном изучает звёзды.",
+        "Astronom yulduzlarni o'rganadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звездочёт",
+      "p": "noun",
+      "g": "m",
+      "st": "звездочёт",
+      "tr": "yulduzshunos, munajjim",
+      "a1": [
+        "Звездочёт смотрит на небо.",
+        "Yulduzshunos osmonga qarayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "затмение",
+      "p": "noun",
+      "g": "n",
+      "st": "затме́ние",
+      "tr": "tutilish",
+      "a1": [
+        "Завтра будет затмение.",
+        "Ertaga tutilish bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полнолуние",
+      "p": "noun",
+      "g": "n",
+      "st": "полнолу́ние",
+      "tr": "to'lin oy",
+      "a1": [
+        "Сегодня полнолуние.",
+        "Bugun to'lin oy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новолуние",
+      "p": "noun",
+      "g": "n",
+      "st": "новолу́ние",
+      "tr": "yangi oy",
+      "a1": [
+        "В новолуние небо тёмное.",
+        "Yangi oyda osmon qorong'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полумесяц",
+      "p": "noun",
+      "g": "m",
+      "st": "полуме́сяц",
+      "tr": "yarim oy, hilol",
+      "a1": [
+        "На небе полумесяц.",
+        "Osmonda yarim oy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "невесомость",
+      "p": "noun",
+      "g": "f",
+      "st": "невесо́мость",
+      "tr": "vaznsizlik",
+      "a1": [
+        "В космосе невесомость.",
+        "Koinotda vaznsizlik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скафандр",
+      "p": "noun",
+      "g": "m",
+      "st": "скафа́ндр",
+      "tr": "skafandr",
+      "a1": [
+        "Космонавт надел скафандр.",
+        "Kosmonavt skafandr kiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "запуск",
+      "p": "noun",
+      "g": "m",
+      "st": "за́пуск",
+      "tr": "uchirish",
+      "a1": [
+        "Запуск ракеты прошёл хорошо.",
+        "Raketaning uchirilishi yaxshi o'tdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гравитация",
+      "p": "noun",
+      "g": "f",
+      "st": "гравита́ция",
+      "tr": "gravitatsiya, tortishish kuchi",
+      "a1": [
+        "Гравитация держит нас на Земле.",
+        "Gravitatsiya bizni Yerda ushlab turadi."
+      ],
+      "syn": [
+        "притяжение"
+      ],
+      "ant": []
+    },
+    {
+      "w": "притяжение",
+      "p": "noun",
+      "g": "n",
+      "st": "притяже́ние",
+      "tr": "tortishish",
+      "a1": [
+        "На Луне слабое притяжение.",
+        "Oyda tortishish kuchsiz."
+      ],
+      "syn": [
+        "гравитация"
+      ],
+      "ant": []
+    },
+    {
+      "w": "инопланетянин",
+      "p": "noun",
+      "g": "m",
+      "st": "инопланетя́нин",
+      "tr": "o'zga sayyoralik",
+      "a1": [
+        "Он видел инопланетянина во сне.",
+        "U tushida o'zga sayyoralikni ko'rdi."
+      ],
+      "syn": [
+        "пришелец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "пришелец",
+      "p": "noun",
+      "g": "m",
+      "st": "прише́лец",
+      "tr": "o'zga sayyoralik, kelgindi",
+      "a1": [
+        "Это фильм о пришельцах.",
+        "Bu o'zga sayyoraliklar haqidagi film."
+      ],
+      "syn": [
+        "инопланетянин"
+      ],
+      "ant": []
+    },
+    {
+      "w": "летающая тарелка",
+      "p": "noun",
+      "g": "f",
+      "st": "лета́ющая таре́лка",
+      "tr": "uchar likopcha",
+      "a1": [
+        "Ты веришь в летающие тарелки?",
+        "Uchar likopchalarga ishonasanmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заря",
+      "p": "noun",
+      "g": "f",
+      "st": "заря́",
+      "tr": "shafaq, tong shafag'i",
+      "a1": [
+        "Утром была красная заря.",
+        "Ertalab qizil shafaq bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сумерки",
+      "p": "noun",
+      "g": "pl",
+      "st": "су́мерки",
+      "tr": "g'ira-shira, shom qorong'iligi",
+      "a1": [
+        "Наступили сумерки.",
+        "G'ira-shira tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "небосвод",
+      "p": "noun",
+      "g": "m",
+      "st": "небосво́д",
+      "tr": "osmon gumbazi",
+      "a1": [
+        "Луна высоко на небосводе.",
+        "Oy osmon gumbazida baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звёздное небо",
+      "p": "noun",
+      "g": "n",
+      "st": "звёздное не́бо",
+      "tr": "yulduzli osmon",
+      "a1": [
+        "Я люблю звёздное небо.",
+        "Men yulduzli osmonni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звездопад",
+      "p": "noun",
+      "g": "m",
+      "st": "звездопа́д",
+      "tr": "yulduz yomg'iri",
+      "a1": [
+        "Ночью был звездопад.",
+        "Kechasi yulduz yomg'iri bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "падающая звезда",
+      "p": "noun",
+      "g": "f",
+      "st": "па́дающая звезда́",
+      "tr": "uchar yulduz",
+      "a1": [
+        "Смотри, падающая звезда!",
+        "Qara, uchar yulduz!"
+      ],
+      "syn": [
+        "метеор"
+      ],
+      "ant": []
+    },
+    {
+      "w": "северное сияние",
+      "p": "noun",
+      "g": "n",
+      "st": "се́верное сия́ние",
+      "tr": "qutb shafag'i",
+      "a1": [
+        "Я видел северное сияние.",
+        "Men qutb shafag'ini ko'rdim."
+      ],
+      "syn": [
+        "полярное сияние"
+      ],
+      "ant": []
+    },
+    {
+      "w": "солнечный свет",
+      "p": "noun",
+      "g": "m",
+      "st": "со́лнечный свет",
+      "tr": "quyosh nuri",
+      "a1": [
+        "Растениям нужен солнечный свет.",
+        "O'simliklarga quyosh nuri kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лунный свет",
+      "p": "noun",
+      "g": "m",
+      "st": "лу́нный свет",
+      "tr": "oy nuri",
+      "a1": [
+        "Комната в лунном свете.",
+        "Xona oy nurida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кратер",
+      "p": "noun",
+      "g": "m",
+      "st": "кра́тер",
+      "tr": "krater",
+      "a1": [
+        "На Луне много кратеров.",
+        "Oyda kraterlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полярное сияние",
+      "p": "noun",
+      "g": "n",
+      "st": "поля́рное сия́ние",
+      "tr": "qutb shafag'i",
+      "a1": [
+        "Полярное сияние очень красивое.",
+        "Qutb shafag'i juda chiroyli."
+      ],
+      "syn": [
+        "северное сияние"
+      ],
+      "ant": []
+    },
+    {
+      "w": "светило",
+      "p": "noun",
+      "g": "n",
+      "st": "свети́ло",
+      "tr": "yoritgich, osmon jismi",
+      "a1": [
+        "Солнце — главное светило.",
+        "Quyosh — asosiy yoritgich."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "небесное тело",
+      "p": "noun",
+      "g": "n",
+      "st": "небе́сное те́ло",
+      "tr": "osmon jismi",
+      "a1": [
+        "Луна — небесное тело.",
+        "Oy — osmon jismi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звёздочка",
+      "p": "noun",
+      "g": "f",
+      "st": "звёздочка",
+      "tr": "yulduzcha",
+      "a1": [
+        "На небе одна звёздочка.",
+        "Osmonda bitta yulduzcha bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Байконур",
+      "p": "noun",
+      "g": "m",
+      "st": "Байкону́р",
+      "tr": "Boyqo'ng'ir (kosmodrom)",
+      "a1": [
+        "Ракета стартует с Байконура.",
+        "Raketa Boyqo'ng'irdan uchadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солнечное затмение",
+      "p": "noun",
+      "g": "n",
+      "st": "со́лнечное затме́ние",
+      "tr": "quyosh tutilishi",
+      "a1": [
+        "Мы видели солнечное затмение.",
+        "Biz quyosh tutilishini ko'rdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "искусственный спутник",
+      "p": "noun",
+      "g": "m",
+      "st": "иску́сственный спу́тник",
+      "tr": "sun'iy yo'ldosh",
+      "a1": [
+        "Это первый искусственный спутник.",
+        "Bu birinchi sun'iy yo'ldosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "космический мусор",
+      "p": "noun",
+      "g": "m",
+      "st": "косми́ческий му́сор",
+      "tr": "kosmik chiqindi",
+      "a1": [
+        "Космический мусор летает вокруг Земли.",
+        "Kosmik chiqindi Yer atrofida uchadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "астрономический",
+      "p": "adjective",
+      "st": "астрономи́ческий",
+      "tr": "astronomik",
+      "a1": [
+        "У меня астрономический телескоп.",
+        "Menda astronomik teleskop bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ракетный",
+      "p": "adjective",
+      "st": "раке́тный",
+      "tr": "raketa, raketaga oid",
+      "a1": [
+        "Это ракетный двигатель.",
+        "Bu raketa dvigateli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "межзвёздный",
+      "p": "adjective",
+      "st": "межзвёздный",
+      "tr": "yulduzlararo",
+      "a1": [
+        "Это межзвёздный полёт.",
+        "Bu yulduzlararo parvoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поверхность",
+      "p": "noun",
+      "g": "f",
+      "st": "пове́рхность",
+      "tr": "sirt, yuza",
+      "a1": [
+        "Поверхность Марса красная.",
+        "Marsning yuzasi qizil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ось",
+      "p": "noun",
+      "g": "f",
+      "st": "ось",
+      "tr": "o'q",
+      "a1": [
+        "Земля вращается вокруг оси.",
+        "Yer o'z o'qi atrofida aylanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вращение",
+      "p": "noun",
+      "g": "n",
+      "st": "враще́ние",
+      "tr": "aylanish",
+      "a1": [
+        "Вращение Земли даёт день и ночь.",
+        "Yerning aylanishi kun va tunni beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "световой год",
+      "p": "noun",
+      "g": "m",
+      "st": "светово́й год",
+      "tr": "yorug'lik yili",
+      "a1": [
+        "Звезда далеко, сто световых лет.",
+        "Yulduz uzoqda, yuz yorug'lik yili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пространство",
+      "p": "noun",
+      "g": "n",
+      "st": "простра́нство",
+      "tr": "fazo, bo'shliq",
+      "a1": [
+        "Космическое пространство огромно.",
+        "Koinot fazosi ulkan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "открытый космос",
+      "p": "noun",
+      "g": "m",
+      "st": "откры́тый ко́смос",
+      "tr": "ochiq koinot",
+      "a1": [
+        "Космонавт вышел в открытый космос.",
+        "Kosmonavt ochiq koinotga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чёрная дыра",
+      "p": "noun",
+      "g": "f",
+      "st": "чёрная дыра́",
+      "tr": "qora tuynuk",
+      "a1": [
+        "Чёрная дыра очень опасна.",
+        "Qora tuynuk juda xavfli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зодиак",
+      "p": "noun",
+      "g": "m",
+      "st": "зодиа́к",
+      "tr": "burjlar doirasi, zodiak",
+      "a1": [
+        "В зодиаке двенадцать знаков.",
+        "Zodiakda o'n ikkita belgi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "знак зодиака",
+      "p": "noun",
+      "g": "m",
+      "st": "знак зодиа́ка",
+      "tr": "burj",
+      "a1": [
+        "Какой у тебя знак зодиака?",
+        "Sening burjing qaysi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гороскоп",
+      "p": "noun",
+      "g": "m",
+      "st": "гороско́п",
+      "tr": "goroskop, munajjimlik bashorati",
+      "a1": [
+        "Мама читает гороскоп.",
+        "Onam goroskop o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "астрология",
+      "p": "noun",
+      "g": "f",
+      "st": "астроло́гия",
+      "tr": "astrologiya, munajjimlik",
+      "a1": [
+        "Астрология — это не наука.",
+        "Astrologiya — bu fan emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экипаж",
+      "p": "noun",
+      "g": "m",
+      "st": "экипа́ж",
+      "tr": "ekipaj",
+      "a1": [
+        "Экипаж корабля — три человека.",
+        "Kema ekipaji — uch kishi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "миссия",
+      "p": "noun",
+      "g": "f",
+      "st": "ми́ссия",
+      "tr": "missiya, vazifa",
+      "a1": [
+        "Миссия на Марс началась.",
+        "Marsga missiya boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "луноход",
+      "p": "noun",
+      "g": "m",
+      "st": "лунохо́д",
+      "tr": "oyxod (Oy yuruvchi apparat)",
+      "a1": [
+        "Луноход ездит по Луне.",
+        "Oyxod Oyda yuradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "марсоход",
+      "p": "noun",
+      "g": "m",
+      "st": "марсохо́д",
+      "tr": "marsxod (Mars yuruvchi apparat)",
+      "a1": [
+        "Марсоход сделал фото.",
+        "Marsxod surat oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иллюминатор",
+      "p": "noun",
+      "g": "m",
+      "st": "иллюмина́тор",
+      "tr": "illyuminator, dumaloq oyna",
+      "a1": [
+        "Я смотрю в иллюминатор.",
+        "Men illyuminatordan qarayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "земной шар",
+      "p": "noun",
+      "g": "m",
+      "st": "земно́й шар",
+      "tr": "yer shari",
+      "a1": [
+        "Земной шар круглый.",
+        "Yer shari dumaloq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "космический",
+      "p": "adjective",
+      "st": "косми́ческий",
+      "tr": "kosmik, koinotga oid",
+      "a1": [
+        "Это космический полёт.",
+        "Bu kosmik parvoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звёздный",
+      "p": "adjective",
+      "st": "звёздный",
+      "tr": "yulduzli, yulduzga oid",
+      "a1": [
+        "Была звёздная ночь.",
+        "Yulduzli tun edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лунный",
+      "p": "adjective",
+      "st": "лу́нный",
+      "tr": "oyga oid, oy",
+      "a1": [
+        "Это лунный камень.",
+        "Bu oy toshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "небесный",
+      "p": "adjective",
+      "st": "небе́сный",
+      "tr": "samoviy, osmonga oid",
+      "a1": [
+        "Небесный цвет — голубой.",
+        "Samoviy rang — havorang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бесконечный",
+      "p": "adjective",
+      "st": "бесконе́чный",
+      "tr": "cheksiz, poyonsiz",
+      "a1": [
+        "Космос бесконечный.",
+        "Koinot cheksiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "земной",
+      "p": "adjective",
+      "st": "земно́й",
+      "tr": "yerga oid, yer",
+      "a1": [
+        "Это земное притяжение.",
+        "Bu yerning tortishish kuchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "невесомый",
+      "p": "adjective",
+      "st": "невесо́мый",
+      "tr": "vaznsiz",
+      "a1": [
+        "В космосе всё невесомое.",
+        "Koinotda hamma narsa vaznsiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "межпланетный",
+      "p": "adjective",
+      "st": "межплане́тный",
+      "tr": "sayyoralararo",
+      "a1": [
+        "Это межпланетный корабль.",
+        "Bu sayyoralararo kema."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орбитальный",
+      "p": "adjective",
+      "st": "орбита́льный",
+      "tr": "orbital",
+      "a1": [
+        "Это орбитальная станция.",
+        "Bu orbital stansiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вращаться",
+      "p": "verb",
+      "st": "враща́ться",
+      "tr": "aylanmoq",
+      "a1": [
+        "Земля вращается вокруг Солнца.",
+        "Yer Quyosh atrofida aylanadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "aylanmoq",
+        "pres": [
+          "вращаюсь",
+          "вращаешься",
+          "вращается",
+          "вращаемся",
+          "вращаетесь",
+          "вращаются"
+        ],
+        "past": [
+          "вращался",
+          "вращалась",
+          "вращалось",
+          "вращались"
+        ]
+      }
+    },
+    {
+      "w": "мерцать",
+      "p": "verb",
+      "st": "мерца́ть",
+      "tr": "miltillamoq",
+      "a1": [
+        "Звёзды мерцают ночью.",
+        "Yulduzlar kechasi miltillaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "miltillamoq",
+        "pres": [
+          "мерцаю",
+          "мерцаешь",
+          "мерцает",
+          "мерцаем",
+          "мерцаете",
+          "мерцают"
+        ],
+        "past": [
+          "мерцал",
+          "мерцала",
+          "мерцало",
+          "мерцали"
+        ]
+      }
+    },
+    {
+      "w": "сверкать",
+      "p": "verb",
+      "st": "сверка́ть",
+      "tr": "yarqiramoq, chaqnamoq",
+      "a1": [
+        "На небе сверкает звезда.",
+        "Osmonda yulduz yarqirayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "yarqiramoq",
+        "pres": [
+          "сверкаю",
+          "сверкаешь",
+          "сверкает",
+          "сверкаем",
+          "сверкаете",
+          "сверкают"
+        ],
+        "past": [
+          "сверкал",
+          "сверкала",
+          "сверкало",
+          "сверкали"
+        ]
+      }
+    },
+    {
+      "w": "светиться",
+      "p": "verb",
+      "st": "свети́ться",
+      "tr": "nur sochmoq, yonib turmoq",
+      "a1": [
+        "Луна светится в небе.",
+        "Oy osmonda nur sochyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "nur sochmoq",
+        "pres": [
+          "свечусь",
+          "светишься",
+          "светится",
+          "светимся",
+          "светитесь",
+          "светятся"
+        ],
+        "past": [
+          "светился",
+          "светилась",
+          "светилось",
+          "светились"
+        ]
+      }
+    },
+    {
+      "w": "стартовать",
+      "p": "verb",
+      "st": "стартова́ть",
+      "tr": "start olmoq, uchmoq",
+      "a1": [
+        "Ракета стартует утром.",
+        "Raketa ertalab start oladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "start olmoq",
+        "pres": [
+          "стартую",
+          "стартуешь",
+          "стартует",
+          "стартуем",
+          "стартуете",
+          "стартуют"
+        ],
+        "past": [
+          "стартовал",
+          "стартовала",
+          "стартовало",
+          "стартовали"
+        ]
+      }
+    },
+    {
+      "w": "приземляться",
+      "p": "verb",
+      "st": "приземля́ться",
+      "tr": "qo'nmoq",
+      "a1": [
+        "Корабль приземляется в степи.",
+        "Kema dashtga qo'nyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "приземлиться",
+        "uz": "qo'nmoq",
+        "pres": [
+          "приземляюсь",
+          "приземляешься",
+          "приземляется",
+          "приземляемся",
+          "приземляетесь",
+          "приземляются"
+        ],
+        "past": [
+          "приземлялся",
+          "приземлялась",
+          "приземлялось",
+          "приземлялись"
+        ]
+      }
+    },
+    {
+      "w": "приземлиться",
+      "p": "verb",
+      "st": "приземли́ться",
+      "tr": "qo'nmoq",
+      "a1": [
+        "Космонавты приземлились вчера.",
+        "Kosmonavtlar kecha qo'ndi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "приземляться",
+        "uz": "qo'nmoq",
+        "fut": [
+          "приземлюсь",
+          "приземлишься",
+          "приземлится",
+          "приземлимся",
+          "приземлитесь",
+          "приземлятся"
+        ],
+        "past": [
+          "приземлился",
+          "приземлилась",
+          "приземлилось",
+          "приземлились"
+        ]
+      }
+    },
+    {
+      "w": "облететь",
+      "p": "verb",
+      "st": "облете́ть",
+      "tr": "aylanib uchmoq",
+      "a1": [
+        "Корабль облетел Луну.",
+        "Kema Oyni aylanib uchdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "облетать",
+        "uz": "aylanib uchmoq",
+        "fut": [
+          "облечу",
+          "облетишь",
+          "облетит",
+          "облетим",
+          "облетите",
+          "облетят"
+        ],
+        "past": [
+          "облетел",
+          "облетела",
+          "облетело",
+          "облетели"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "полярное сияние": {
+      "p": "noun",
+      "g": "n",
+      "st": "поля́рное сия́ние",
+      "tr": "qutb shafag'i"
+    }
+  }
+}

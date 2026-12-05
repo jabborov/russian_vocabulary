@@ -752,6 +752,767 @@
       ],
       "syn": [],
       "ant": []
+    },
+    {
+      "w": "веснушки",
+      "p": "noun",
+      "g": "pl",
+      "st": "весну́шки",
+      "tr": "sepkil, dog'lar (yuzdagi)",
+      "a1": [
+        "У девочки рыжие веснушки.",
+        "Qizchaning sariq sepkillari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морщина",
+      "p": "noun",
+      "g": "f",
+      "st": "морщи́на",
+      "tr": "ajin",
+      "a1": [
+        "У бабушки много морщин.",
+        "Buvimning ajinlari ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "родинка",
+      "p": "noun",
+      "g": "f",
+      "st": "ро́динка",
+      "tr": "xol",
+      "a1": [
+        "У неё родинка на щеке.",
+        "Uning yuzida xol bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шрам",
+      "p": "noun",
+      "g": "m",
+      "st": "шрам",
+      "tr": "chandiq",
+      "a1": [
+        "У него шрам на руке.",
+        "Uning qo'lida chandiq bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кудри",
+      "p": "noun",
+      "g": "pl",
+      "st": "ку́дри",
+      "tr": "jingalak soch",
+      "a1": [
+        "У сына светлые кудри.",
+        "O'g'limning sochi och rangli jingalak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смуглый",
+      "p": "adjective",
+      "st": "сму́глый",
+      "tr": "qoramag'iz, bug'doyrang",
+      "a1": [
+        "У него смуглое лицо.",
+        "Uning yuzi qoramag'iz."
+      ],
+      "syn": [],
+      "ant": [
+        "бледный"
+      ]
+    },
+    {
+      "w": "кареглазый",
+      "p": "adjective",
+      "st": "карегла́зый",
+      "tr": "qo'ng'ir ko'zli",
+      "a1": [
+        "У него кареглазая дочка.",
+        "Uning qo'ng'ir ko'zli qizi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "загорелый",
+      "p": "adjective",
+      "st": "загоре́лый",
+      "tr": "oftobda qoraygan",
+      "a1": [
+        "Он вернулся загорелый.",
+        "U oftobda qorayib qaytdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыжий",
+      "p": "adjective",
+      "st": "ры́жий",
+      "tr": "malla, sarg'ish-qizil (soch)",
+      "a1": [
+        "У неё рыжие волосы.",
+        "Uning sochi malla."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "брюнет",
+      "p": "noun",
+      "g": "m",
+      "st": "брюне́т",
+      "tr": "qora sochli erkak",
+      "a1": [
+        "Мой брат — брюнет.",
+        "Akam qora sochli."
+      ],
+      "syn": [],
+      "ant": [
+        "блондин"
+      ]
+    },
+    {
+      "w": "блондинка",
+      "p": "noun",
+      "g": "f",
+      "st": "блонди́нка",
+      "tr": "sariq sochli ayol",
+      "a1": [
+        "Её сестра — блондинка.",
+        "Uning singlisi sariq sochli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полный",
+      "p": "adjective",
+      "st": "по́лный",
+      "tr": "to'la, semizroq",
+      "a1": [
+        "Мой дядя немного полный.",
+        "Amakim biroz to'la."
+      ],
+      "syn": [
+        "толстый"
+      ],
+      "ant": [
+        "худой"
+      ]
+    },
+    {
+      "w": "мускулистый",
+      "p": "adjective",
+      "st": "мускули́стый",
+      "tr": "muskulli, baquvvat",
+      "a1": [
+        "Спортсмен очень мускулистый.",
+        "Sportchi juda muskulli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "широкоплечий",
+      "p": "adjective",
+      "st": "широкопле́чий",
+      "tr": "keng yelkali",
+      "a1": [
+        "Папа высокий и широкоплечий.",
+        "Dadam baland bo'yli va keng yelkali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голубоглазый",
+      "p": "adjective",
+      "st": "голубогла́зый",
+      "tr": "ko'k ko'zli",
+      "a1": [
+        "Это голубоглазый мальчик.",
+        "Bu ko'k ko'zli bola."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "светловолосый",
+      "p": "adjective",
+      "st": "светловоло́сый",
+      "tr": "och rang sochli",
+      "a1": [
+        "Девочка светловолосая.",
+        "Qizchaning sochi och rangli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "невысокий",
+      "p": "adjective",
+      "st": "невысо́кий",
+      "tr": "pastroq bo'yli, uncha baland emas",
+      "a1": [
+        "Мама невысокая.",
+        "Onam pastroq bo'yli."
+      ],
+      "syn": [
+        "низкий"
+      ],
+      "ant": [
+        "высокий"
+      ]
+    },
+    {
+      "w": "среднего роста",
+      "p": "phrase",
+      "st": "сре́днего ро́ста",
+      "tr": "o'rta bo'yli",
+      "a1": [
+        "Он среднего роста.",
+        "U o'rta bo'yli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красавица",
+      "p": "noun",
+      "g": "f",
+      "st": "краса́вица",
+      "tr": "go'zal qiz, sohibjamol",
+      "a1": [
+        "Твоя дочь — красавица!",
+        "Qizing — go'zal!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красавец",
+      "p": "noun",
+      "g": "m",
+      "st": "краса́вец",
+      "tr": "kelishgan yigit",
+      "a1": [
+        "Ваш сын — красавец!",
+        "O'g'lingiz juda kelishgan!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "некрасивый",
+      "p": "adjective",
+      "st": "некраси́вый",
+      "tr": "xunuk, chiroysiz",
+      "a1": [
+        "Это некрасивое платье.",
+        "Bu xunuk ko'ylak."
+      ],
+      "syn": [],
+      "ant": [
+        "красивый"
+      ]
+    },
+    {
+      "w": "привлекательный",
+      "p": "adjective",
+      "st": "привлека́тельный",
+      "tr": "jozibali",
+      "a1": [
+        "Она очень привлекательная.",
+        "U juda jozibali."
+      ],
+      "syn": [
+        "симпатичный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "обаятельный",
+      "p": "adjective",
+      "st": "обая́тельный",
+      "tr": "maftunkor, yoqimtoy",
+      "a1": [
+        "У него обаятельная улыбка.",
+        "Uning tabassumi maftunkor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опрятный",
+      "p": "adjective",
+      "st": "опря́тный",
+      "tr": "ozoda, saranjom",
+      "a1": [
+        "Он всегда опрятный.",
+        "U doim ozoda."
+      ],
+      "syn": [
+        "аккуратный"
+      ],
+      "ant": [
+        "неряшливый"
+      ]
+    },
+    {
+      "w": "неряшливый",
+      "p": "adjective",
+      "st": "неря́шливый",
+      "tr": "shalvarang, ifloskash",
+      "a1": [
+        "Он неряшливый человек.",
+        "U shalvarang odam."
+      ],
+      "syn": [],
+      "ant": [
+        "опрятный"
+      ]
+    },
+    {
+      "w": "черта характера",
+      "p": "phrase",
+      "st": "черта́ хара́ктера",
+      "tr": "xarakter xususiyati",
+      "a1": [
+        "Доброта — хорошая черта характера.",
+        "Mehribonlik — yaxshi xarakter xususiyati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ласковый",
+      "p": "adjective",
+      "st": "ла́сковый",
+      "tr": "mehribon, erkalovchi",
+      "a1": [
+        "Бабушка очень ласковая.",
+        "Buvim juda mehribon."
+      ],
+      "syn": [],
+      "ant": [
+        "грубый"
+      ]
+    },
+    {
+      "w": "отзывчивый",
+      "p": "adjective",
+      "st": "отзы́вчивый",
+      "tr": "ko'ngilchan, hamdard",
+      "a1": [
+        "Мой сосед — отзывчивый человек.",
+        "Qo'shnim ko'ngilchan odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заботливый",
+      "p": "adjective",
+      "st": "забо́тливый",
+      "tr": "g'amxo'r",
+      "a1": [
+        "У меня заботливая мама.",
+        "Mening onam g'amxo'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эгоист",
+      "p": "noun",
+      "g": "m",
+      "st": "эгои́ст",
+      "tr": "xudbin, egoist",
+      "a1": [
+        "Он думает только о себе. Эгоист!",
+        "U faqat o'zini o'ylaydi. Xudbin!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гордый",
+      "p": "adjective",
+      "st": "го́рдый",
+      "tr": "mag'rur, g'ururli",
+      "a1": [
+        "Он гордый человек.",
+        "U mag'rur odam."
+      ],
+      "syn": [],
+      "ant": [
+        "скромный"
+      ]
+    },
+    {
+      "w": "высокомерный",
+      "p": "adjective",
+      "st": "высокоме́рный",
+      "tr": "kibrli, takabbur",
+      "a1": [
+        "Она очень высокомерная.",
+        "U juda takabbur."
+      ],
+      "syn": [],
+      "ant": [
+        "скромный"
+      ]
+    },
+    {
+      "w": "капризный",
+      "p": "adjective",
+      "st": "капри́зный",
+      "tr": "injiq, erka",
+      "a1": [
+        "Ребёнок сегодня капризный.",
+        "Bola bugun injiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вспыльчивый",
+      "p": "adjective",
+      "st": "вспы́льчивый",
+      "tr": "tez achchiqlanadigan, jizzaki",
+      "a1": [
+        "Мой брат очень вспыльчивый.",
+        "Akam juda jizzaki."
+      ],
+      "syn": [],
+      "ant": [
+        "терпеливый"
+      ]
+    },
+    {
+      "w": "решительный",
+      "p": "adjective",
+      "st": "реши́тельный",
+      "tr": "qat'iyatli",
+      "a1": [
+        "Она решительная девушка.",
+        "U qat'iyatli qiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "храбрый",
+      "p": "adjective",
+      "st": "хра́брый",
+      "tr": "jasur, botir",
+      "a1": [
+        "Это храбрый солдат.",
+        "Bu jasur askar."
+      ],
+      "syn": [
+        "смелый"
+      ],
+      "ant": [
+        "трусливый"
+      ]
+    },
+    {
+      "w": "трусливый",
+      "p": "adjective",
+      "st": "трусли́вый",
+      "tr": "qo'rqoq",
+      "a1": [
+        "Мой кот трусливый.",
+        "Mushugim qo'rqoq."
+      ],
+      "syn": [],
+      "ant": [
+        "смелый",
+        "храбрый"
+      ]
+    },
+    {
+      "w": "талантливый",
+      "p": "adjective",
+      "st": "тала́нтливый",
+      "tr": "iqtidorli, talantli",
+      "a1": [
+        "Он талантливый художник.",
+        "U iqtidorli rassom."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мудрый",
+      "p": "adjective",
+      "st": "му́дрый",
+      "tr": "dono, oqil",
+      "a1": [
+        "Дедушка — мудрый человек.",
+        "Bobom — dono odam."
+      ],
+      "syn": [],
+      "ant": [
+        "глупый"
+      ]
+    },
+    {
+      "w": "надёжный",
+      "p": "adjective",
+      "st": "надёжный",
+      "tr": "ishonchli",
+      "a1": [
+        "Он надёжный друг.",
+        "U ishonchli do'st."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "болтливый",
+      "p": "adjective",
+      "st": "болтли́вый",
+      "tr": "ezma, sergap",
+      "a1": [
+        "Мой сосед очень болтливый.",
+        "Qo'shnim juda ezma."
+      ],
+      "syn": [],
+      "ant": [
+        "молчаливый"
+      ]
+    },
+    {
+      "w": "замкнутый",
+      "p": "adjective",
+      "st": "за́мкнутый",
+      "tr": "odamovi, ichimdan pishgan",
+      "a1": [
+        "Он тихий и замкнутый.",
+        "U jim va odamovi."
+      ],
+      "syn": [],
+      "ant": [
+        "общительный"
+      ]
+    },
+    {
+      "w": "оптимист",
+      "p": "noun",
+      "g": "m",
+      "st": "оптими́ст",
+      "tr": "optimist, nekbin",
+      "a1": [
+        "Мой папа — оптимист.",
+        "Dadam — optimist."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рассеянный",
+      "p": "adjective",
+      "st": "рассе́янный",
+      "tr": "parishonxotir",
+      "a1": [
+        "Он рассеянный и всё забывает.",
+        "U parishonxotir, hamma narsani unutadi."
+      ],
+      "syn": [],
+      "ant": [
+        "внимательный"
+      ]
+    },
+    {
+      "w": "самостоятельный",
+      "p": "adjective",
+      "st": "самостоя́тельный",
+      "tr": "mustaqil",
+      "a1": [
+        "Сын уже самостоятельный.",
+        "O'g'lim allaqachon mustaqil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "послушный",
+      "p": "adjective",
+      "st": "послу́шный",
+      "tr": "itoatkor, gapga kiradigan",
+      "a1": [
+        "У них послушные дети.",
+        "Ularning bolalari gapga kiradi."
+      ],
+      "syn": [],
+      "ant": [
+        "непослушный"
+      ]
+    },
+    {
+      "w": "непослушный",
+      "p": "adjective",
+      "st": "непослу́шный",
+      "tr": "gapga kirmaydigan, sho'x",
+      "a1": [
+        "Это непослушный мальчик.",
+        "Bu gapga kirmaydigan bola."
+      ],
+      "syn": [],
+      "ant": [
+        "послушный"
+      ]
+    },
+    {
+      "w": "жестокий",
+      "p": "adjective",
+      "st": "жесто́кий",
+      "tr": "shafqatsiz, berahm",
+      "a1": [
+        "Это жестокий человек.",
+        "Bu shafqatsiz odam."
+      ],
+      "syn": [],
+      "ant": [
+        "добрый"
+      ]
+    },
+    {
+      "w": "искренний",
+      "p": "adjective",
+      "st": "и́скренний",
+      "tr": "samimiy",
+      "a1": [
+        "У неё искренняя улыбка.",
+        "Uning tabassumi samimiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жизнерадостный",
+      "p": "adjective",
+      "st": "жизнера́достный",
+      "tr": "hayotsevar, quvnoq",
+      "a1": [
+        "Дочка — жизнерадостная девочка.",
+        "Qizim — quvnoq qizcha."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хвастаться",
+      "p": "verb",
+      "st": "хва́статься",
+      "tr": "maqtanmoq",
+      "a1": [
+        "Он всегда хвастается.",
+        "U doim maqtanadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "похвастаться",
+        "uz": "maqtanmoq",
+        "pres": [
+          "хвастаюсь",
+          "хвастаешься",
+          "хвастается",
+          "хвастаемся",
+          "хвастаетесь",
+          "хвастаются"
+        ],
+        "past": [
+          "хвастался",
+          "хвасталась",
+          "хвасталось",
+          "хвастались"
+        ]
+      }
+    },
+    {
+      "w": "похудеть",
+      "p": "verb",
+      "st": "похуде́ть",
+      "tr": "ozmoq, vazn yo'qotmoq",
+      "a1": [
+        "Я похудел на пять килограммов.",
+        "Men besh kilogramm ozdim."
+      ],
+      "syn": [],
+      "ant": [
+        "поправиться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "худеть",
+        "uz": "ozmoq",
+        "fut": [
+          "похудею",
+          "похудеешь",
+          "похудеет",
+          "похудеем",
+          "похудеете",
+          "похудеют"
+        ],
+        "past": [
+          "похудел",
+          "похудела",
+          "похудело",
+          "похудели"
+        ]
+      }
+    },
+    {
+      "w": "полнеть",
+      "p": "verb",
+      "st": "полне́ть",
+      "tr": "to'lishmoq, semirmoq",
+      "a1": [
+        "Зимой я полнею.",
+        "Qishda men to'lishaman."
+      ],
+      "syn": [
+        "толстеть"
+      ],
+      "ant": [
+        "худеть"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "пополнеть",
+        "uz": "to'lishmoq",
+        "pres": [
+          "полнею",
+          "полнеешь",
+          "полнеет",
+          "полнеем",
+          "полнеете",
+          "полнеют"
+        ],
+        "past": [
+          "полнел",
+          "полнела",
+          "полнело",
+          "полнели"
+        ]
+      }
     }
   ],
   "extra": {
@@ -804,6 +1565,11 @@
       "p": "adjective",
       "st": "безотве́тственный",
       "tr": "mas'uliyatsiz"
+    },
+    "поправиться": {
+      "p": "verb",
+      "st": "попра́виться",
+      "tr": "semirmoq, tuzalmoq"
     }
   }
 }

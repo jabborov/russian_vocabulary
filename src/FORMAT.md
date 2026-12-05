@@ -26,7 +26,7 @@ A word may appear in one topic only; `src/TOPICS.md` says which words belong whe
 | `w`   | yes | Russian dictionary form, lower case, NO stress mark (Cyrillic letters, space and hyphen only) |
 | `p`   | yes | part of speech, one of: `noun`, `verb`, `adjective`, `adverb`, `pronoun`, `numeral`, `preposition`, `conjunction`, `particle`, `interjection`, `phrase` |
 | `g`   | nouns | gender: `m`, `f`, `n`, or `pl` (plural-only nouns) |
-| `st`  | yes | the same word with the stress mark: combining acute U+0301 written right AFTER the stressed vowel (`молоко́`, `ма́ма`). `ё` is always stressed and gets no mark. One-syllable words get no mark. Every word of 2+ syllables (also in phrases) needs exactly one mark. |
+| `st`  | yes | the same word with the stress mark: combining acute U+0301 written right AFTER the stressed vowel (`молоко́`, `ма́ма`). `ё` is always stressed and gets no mark. One-syllable words get no mark. Every word of 2+ syllables (also in phrases) needs exactly one mark; the unstressed parts -нибудь, -либо, кое- get none (`како́й-нибудь`). |
 | `tr`  | yes | Uzbek translation (Latin script, apostrophe `'` as in o'qimoq, g'isht, ma'no) |
 | `a1`  | yes | `["Russian A1 sentence.", "Uzbek translation."]` — ONE very short simple sentence (3–7 words) that uses the word |
 | `syn` | yes | array of Russian synonyms (dictionary form, no stress marks); `[]` if none |

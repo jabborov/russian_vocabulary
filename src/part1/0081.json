@@ -1,0 +1,1066 @@
+{
+  "slug": "sweets-and-baking",
+  "title": "Сладости, выпечка и десерты",
+  "title_uz": "Shirinliklar, pishiriqlar va desertlar",
+  "desc": "Sweets, pastries and desserts: cakes, buns, candy, chocolate, ice cream, jam, dough and baking.",
+  "words": [
+    {
+      "w": "сладость",
+      "p": "noun",
+      "g": "f",
+      "st": "сла́дость",
+      "tr": "shirinlik",
+      "a1": [
+        "Дети любят сладости.",
+        "Bolalar shirinliklarni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выпечка",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́печка",
+      "tr": "pishiriq",
+      "a1": [
+        "Бабушка любит домашнюю выпечку.",
+        "Buvim uy pishiriqlarini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пирог",
+      "p": "noun",
+      "g": "m",
+      "st": "пиро́г",
+      "tr": "pirog",
+      "a1": [
+        "Мама испекла яблочный пирог.",
+        "Onam olmali pirog pishirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "булочка",
+      "p": "noun",
+      "g": "f",
+      "st": "бу́лочка",
+      "tr": "bulochka",
+      "a1": [
+        "Я ем булочку с чаем.",
+        "Men bulochkani choy bilan yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "булка",
+      "p": "noun",
+      "g": "f",
+      "st": "бу́лка",
+      "tr": "bulka, oq non",
+      "a1": [
+        "Купи белую булку.",
+        "Oq bulka sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "батон",
+      "p": "noun",
+      "g": "m",
+      "st": "бато́н",
+      "tr": "baton (uzun oq non)",
+      "a1": [
+        "На столе лежит батон.",
+        "Stolda baton turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лаваш",
+      "p": "noun",
+      "g": "m",
+      "st": "лава́ш",
+      "tr": "lavash",
+      "a1": [
+        "Шаурму делают в лаваше.",
+        "Shaurma lavashda qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бублик",
+      "p": "noun",
+      "g": "m",
+      "st": "бу́блик",
+      "tr": "bublik (halqa non)",
+      "a1": [
+        "Ребёнок ест бублик.",
+        "Bola bublik yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "баранка",
+      "p": "noun",
+      "g": "f",
+      "st": "бара́нка",
+      "tr": "baranka (halqa non)",
+      "a1": [
+        "Мы пьём чай с баранками.",
+        "Biz baranka bilan choy ichamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сушка",
+      "p": "noun",
+      "g": "f",
+      "st": "су́шка",
+      "tr": "sushka (kichik quruq halqa non)",
+      "a1": [
+        "Сушки очень твёрдые.",
+        "Sushkalar juda qattiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сухарь",
+      "p": "noun",
+      "g": "m",
+      "st": "суха́рь",
+      "tr": "suxari, quritilgan non",
+      "a1": [
+        "Дедушка ест сухари с чаем.",
+        "Bobom suxarini choy bilan yeydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крендель",
+      "p": "noun",
+      "g": "m",
+      "st": "кре́ндель",
+      "tr": "krendel (egri pishiriq)",
+      "a1": [
+        "Крендель посыпан сахаром.",
+        "Krendelga shakar sepilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кекс",
+      "p": "noun",
+      "g": "m",
+      "st": "кекс",
+      "tr": "keks",
+      "a1": [
+        "Я испекла кекс с изюмом.",
+        "Men mayizli keks pishirdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пряник",
+      "p": "noun",
+      "g": "m",
+      "st": "пря́ник",
+      "tr": "pryanik (ziravorli pechenye)",
+      "a1": [
+        "Это медовый пряник.",
+        "Bu asalli pryanik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вафля",
+      "p": "noun",
+      "g": "f",
+      "st": "ва́фля",
+      "tr": "vafli",
+      "a1": [
+        "Я купил шоколадные вафли.",
+        "Men shokoladli vafli sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оладья",
+      "p": "noun",
+      "g": "f",
+      "st": "ола́дья",
+      "tr": "oladya (qalin quymoq)",
+      "a1": [
+        "Бабушка печёт оладьи.",
+        "Buvim oladya pishiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сырник",
+      "p": "noun",
+      "g": "m",
+      "st": "сы́рник",
+      "tr": "syrnik (tvorogli quymoq)",
+      "a1": [
+        "На завтрак у нас сырники.",
+        "Nonushtaga bizda syrnik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пончик",
+      "p": "noun",
+      "g": "m",
+      "st": "по́нчик",
+      "tr": "ponchik",
+      "a1": [
+        "Пончик с шоколадом очень сладкий.",
+        "Shokoladli ponchik juda shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "круассан",
+      "p": "noun",
+      "g": "m",
+      "st": "круасса́н",
+      "tr": "kruassan",
+      "a1": [
+        "Я пью кофе с круассаном.",
+        "Men qahvani kruassan bilan ichaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эклер",
+      "p": "noun",
+      "g": "m",
+      "st": "экле́р",
+      "tr": "ekler",
+      "a1": [
+        "В эклере есть крем.",
+        "Eklerda krem bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рулет",
+      "p": "noun",
+      "g": "m",
+      "st": "руле́т",
+      "tr": "rulet",
+      "a1": [
+        "Мама сделала сладкий рулет.",
+        "Onam shirin rulet qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бисквит",
+      "p": "noun",
+      "g": "m",
+      "st": "бискви́т",
+      "tr": "biskvit",
+      "a1": [
+        "Бисквит получился мягкий.",
+        "Biskvit yumshoq chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безе",
+      "p": "noun",
+      "g": "n",
+      "st": "безе́",
+      "tr": "beze",
+      "a1": [
+        "Безе делают из белков.",
+        "Beze tuxum oqidan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медовик",
+      "p": "noun",
+      "g": "m",
+      "st": "медови́к",
+      "tr": "medovik (asalli tort)",
+      "a1": [
+        "Медовик — мой любимый торт.",
+        "Medovik — mening sevimli tortim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чизкейк",
+      "p": "noun",
+      "g": "m",
+      "st": "чизке́йк",
+      "tr": "chizkeyk",
+      "a1": [
+        "Она заказала чизкейк.",
+        "U chizkeyk buyurtma qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шарлотка",
+      "p": "noun",
+      "g": "f",
+      "st": "шарло́тка",
+      "tr": "sharlotka (olmali pirog)",
+      "a1": [
+        "Шарлотку пекут с яблоками.",
+        "Sharlotka olma bilan pishiriladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ватрушка",
+      "p": "noun",
+      "g": "f",
+      "st": "ватру́шка",
+      "tr": "vatrushka (tvorogli bulochka)",
+      "a1": [
+        "Ватрушка ещё горячая.",
+        "Vatrushka hali issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пахлава",
+      "p": "noun",
+      "g": "f",
+      "st": "пахлава́",
+      "tr": "pahlava",
+      "a1": [
+        "Пахлава очень сладкая.",
+        "Pahlava juda shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "халва",
+      "p": "noun",
+      "g": "f",
+      "st": "халва́",
+      "tr": "holva",
+      "a1": [
+        "Я люблю ореховую халву.",
+        "Men yong'oqli holvani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нават",
+      "p": "noun",
+      "g": "m",
+      "st": "нава́т",
+      "tr": "novvot",
+      "a1": [
+        "Мы пьём чай с наватом.",
+        "Biz novvot bilan choy ichamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чак-чак",
+      "p": "noun",
+      "g": "m",
+      "st": "чак-ча́к",
+      "tr": "chak-chak",
+      "a1": [
+        "Чак-чак делают с мёдом.",
+        "Chak-chak asal bilan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зефир",
+      "p": "noun",
+      "g": "m",
+      "st": "зефи́р",
+      "tr": "zefir",
+      "a1": [
+        "Зефир белый и мягкий.",
+        "Zefir oq va yumshoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мармелад",
+      "p": "noun",
+      "g": "m",
+      "st": "мармела́д",
+      "tr": "marmelad",
+      "a1": [
+        "Дети едят мармелад.",
+        "Bolalar marmelad yeyishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пастила",
+      "p": "noun",
+      "g": "f",
+      "st": "пастила́",
+      "tr": "pastila",
+      "a1": [
+        "Пастилу делают из яблок.",
+        "Pastila olmadan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ириска",
+      "p": "noun",
+      "g": "f",
+      "st": "ири́ска",
+      "tr": "iriska (yopishqoq konfet)",
+      "a1": [
+        "Ириска прилипла к зубам.",
+        "Iriska tishlarga yopishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "леденец",
+      "p": "noun",
+      "g": "m",
+      "st": "леде́нец",
+      "tr": "ledenets, yalama konfet",
+      "a1": [
+        "У меня есть мятный леденец.",
+        "Menda yalpizli ledenets bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карамель",
+      "p": "noun",
+      "g": "f",
+      "st": "караме́ль",
+      "tr": "karamel",
+      "a1": [
+        "Я люблю карамель.",
+        "Men karamelni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жвачка",
+      "p": "noun",
+      "g": "f",
+      "st": "жва́чка",
+      "tr": "saqich",
+      "a1": [
+        "У тебя есть жвачка?",
+        "Senda saqich bormi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шоколадка",
+      "p": "noun",
+      "g": "f",
+      "st": "шокола́дка",
+      "tr": "shokoladcha, plitka shokolad",
+      "a1": [
+        "Я купил сыну шоколадку.",
+        "Men o'g'limga shokoladcha sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "батончик",
+      "p": "noun",
+      "g": "m",
+      "st": "бато́нчик",
+      "tr": "batonchik (shokolad batonchigi)",
+      "a1": [
+        "Он съел шоколадный батончик.",
+        "U shokolad batonchigini yedi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трюфель",
+      "p": "noun",
+      "g": "m",
+      "st": "трю́фель",
+      "tr": "tryufel (shokoladli konfet)",
+      "a1": [
+        "В коробке лежат трюфели.",
+        "Qutida tryufellar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пломбир",
+      "p": "noun",
+      "g": "m",
+      "st": "пломби́р",
+      "tr": "plombir (qaymoqli muzqaymoq)",
+      "a1": [
+        "Я хочу пломбир.",
+        "Men plombir xohlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эскимо",
+      "p": "noun",
+      "g": "n",
+      "st": "эскимо́",
+      "tr": "eskimo (tayoqchali muzqaymoq)",
+      "a1": [
+        "Мальчик купил эскимо.",
+        "Bola eskimo sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рожок",
+      "p": "noun",
+      "g": "m",
+      "st": "рожо́к",
+      "tr": "rojok (vafli stakanchadagi muzqaymoq)",
+      "a1": [
+        "Дай мне рожок, пожалуйста.",
+        "Menga rojok bering, iltimos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пудинг",
+      "p": "noun",
+      "g": "m",
+      "st": "пу́динг",
+      "tr": "puding",
+      "a1": [
+        "Пудинг ещё холодный.",
+        "Puding hali sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "желе",
+      "p": "noun",
+      "g": "n",
+      "st": "желе́",
+      "tr": "jele",
+      "a1": [
+        "Детям нравится фруктовое желе.",
+        "Bolalarga mevali jele yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сгущёнка",
+      "p": "noun",
+      "g": "f",
+      "st": "сгущёнка",
+      "tr": "quyultirilgan sut",
+      "a1": [
+        "Дети любят сгущёнку.",
+        "Bolalar quyultirilgan sutni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "варенье",
+      "p": "noun",
+      "g": "n",
+      "st": "варе́нье",
+      "tr": "murabbo",
+      "a1": [
+        "Бабушка варит варенье.",
+        "Buvim murabbo qaynatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джем",
+      "p": "noun",
+      "g": "m",
+      "st": "джем",
+      "tr": "djem",
+      "a1": [
+        "Я ем хлеб с джемом.",
+        "Men nonni djem bilan yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "повидло",
+      "p": "noun",
+      "g": "n",
+      "st": "пови́дло",
+      "tr": "povidlo (quyuq murabbo)",
+      "a1": [
+        "В пирожке есть повидло.",
+        "Pirojkida povidlo bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глазурь",
+      "p": "noun",
+      "g": "f",
+      "st": "глазу́рь",
+      "tr": "glazur",
+      "a1": [
+        "Торт покрыт глазурью.",
+        "Tort glazur bilan qoplangan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корица",
+      "p": "noun",
+      "g": "f",
+      "st": "кори́ца",
+      "tr": "dolchin",
+      "a1": [
+        "Я добавляю корицу в тесто.",
+        "Men xamirga dolchin qo'shaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ваниль",
+      "p": "noun",
+      "g": "f",
+      "st": "вани́ль",
+      "tr": "vanil",
+      "a1": [
+        "Ваниль пахнет очень приятно.",
+        "Vanilning hidi juda yoqimli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдоба",
+      "p": "noun",
+      "g": "f",
+      "st": "сдо́ба",
+      "tr": "yog'li-shirin pishiriq",
+      "a1": [
+        "В пекарне продают свежую сдобу.",
+        "Novvoyxonada yangi shirin pishiriq sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кулич",
+      "p": "noun",
+      "g": "m",
+      "st": "кули́ч",
+      "tr": "kulich (bayram keksi)",
+      "a1": [
+        "Бабушка печёт кулич.",
+        "Buvim kulich pishiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сырок",
+      "p": "noun",
+      "g": "m",
+      "st": "сыро́к",
+      "tr": "syrok (glazurlangan tvorog)",
+      "a1": [
+        "Сын любит сырки в шоколаде.",
+        "O'g'lim shokoladli syrokni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дрожжи",
+      "p": "noun",
+      "g": "pl",
+      "st": "дро́жжи",
+      "tr": "xamirturush",
+      "a1": [
+        "Для теста нужны дрожжи.",
+        "Xamir uchun xamirturush kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сода",
+      "p": "noun",
+      "g": "f",
+      "st": "со́да",
+      "tr": "soda",
+      "a1": [
+        "Положи в тесто немного соды.",
+        "Xamirga bir oz soda sol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разрыхлитель",
+      "p": "noun",
+      "g": "m",
+      "st": "разрыхли́тель",
+      "tr": "qabartirgich (xamir uchun)",
+      "a1": [
+        "Добавь в муку разрыхлитель.",
+        "Unga qabartirgich qo'sh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кондитерская",
+      "p": "noun",
+      "g": "f",
+      "st": "конди́терская",
+      "tr": "qandolatxona",
+      "a1": [
+        "Мы зашли в кондитерскую.",
+        "Biz qandolatxonaga kirdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тортик",
+      "p": "noun",
+      "g": "m",
+      "st": "то́ртик",
+      "tr": "kichkina tort",
+      "a1": [
+        "Мы купили маленький тортик.",
+        "Biz kichkina tort sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посыпка",
+      "p": "noun",
+      "g": "f",
+      "st": "посы́пка",
+      "tr": "sepma bezak (shirinlik ustiga)",
+      "a1": [
+        "На торте цветная посыпка.",
+        "Tort ustida rangli sepma bezak bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сахарная вата",
+      "p": "phrase",
+      "st": "са́харная ва́та",
+      "tr": "paxta qand",
+      "a1": [
+        "В парке продают сахарную вату.",
+        "Bog'da paxta qand sotishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сахарная пудра",
+      "p": "phrase",
+      "st": "са́харная пу́дра",
+      "tr": "qand kukuni",
+      "a1": [
+        "Посыпь пирог сахарной пудрой.",
+        "Pirogga qand kukuni sep."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шоколадный",
+      "p": "adjective",
+      "st": "шокола́дный",
+      "tr": "shokoladli",
+      "a1": [
+        "Я хочу шоколадный торт.",
+        "Men shokoladli tort xohlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кондитерский",
+      "p": "adjective",
+      "st": "конди́терский",
+      "tr": "qandolat",
+      "a1": [
+        "Это кондитерский магазин.",
+        "Bu qandolat do'koni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "песочный",
+      "p": "adjective",
+      "st": "песо́чный",
+      "tr": "mo'rt (xamir haqida)",
+      "a1": [
+        "Это песочное печенье.",
+        "Bu mo'rt pechenye."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдобный",
+      "p": "adjective",
+      "st": "сдо́бный",
+      "tr": "yog'li-shirin (pishiriq)",
+      "a1": [
+        "Сдобные булочки очень мягкие.",
+        "Yog'li-shirin bulochkalar juda yumshoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чёрствый",
+      "p": "adjective",
+      "st": "чёрствый",
+      "tr": "qotgan (non)",
+      "a1": [
+        "Этот хлеб уже чёрствый.",
+        "Bu non allaqachon qotgan."
+      ],
+      "syn": [],
+      "ant": [
+        "свежий"
+      ]
+    },
+    {
+      "w": "ореховый",
+      "p": "adjective",
+      "st": "оре́ховый",
+      "tr": "yong'oqli",
+      "a1": [
+        "Это ореховый торт.",
+        "Bu yong'oqli tort."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ванильный",
+      "p": "adjective",
+      "st": "вани́льный",
+      "tr": "vanilli",
+      "a1": [
+        "Я ем ванильное мороженое.",
+        "Men vanilli muzqaymoq yeyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медовый",
+      "p": "adjective",
+      "st": "медо́вый",
+      "tr": "asalli",
+      "a1": [
+        "Медовый торт очень сладкий.",
+        "Asalli tort juda shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сахарный",
+      "p": "adjective",
+      "st": "са́харный",
+      "tr": "shakar, shakarli",
+      "a1": [
+        "Это сахарное печенье.",
+        "Bu shakarli pechenye."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кокосовый",
+      "p": "adjective",
+      "st": "кокосо́вый",
+      "tr": "kokosli",
+      "a1": [
+        "Я купил кокосовое печенье.",
+        "Men kokosli pechenye sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "творожный",
+      "p": "adjective",
+      "st": "творо́жный",
+      "tr": "tvorogli",
+      "a1": [
+        "Мама испекла творожный пирог.",
+        "Onam tvorogli pirog pishirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выпекать",
+      "p": "verb",
+      "st": "выпека́ть",
+      "tr": "pishirmoq (non, pishiriq)",
+      "a1": [
+        "Пекарня выпекает хлеб.",
+        "Novvoyxona non pishiradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выпечь",
+        "uz": "pishirmoq",
+        "pres": [
+          "выпекаю",
+          "выпекаешь",
+          "выпекает",
+          "выпекаем",
+          "выпекаете",
+          "выпекают"
+        ],
+        "past": [
+          "выпекал",
+          "выпекала",
+          "выпекало",
+          "выпекали"
+        ]
+      }
+    },
+    {
+      "w": "месить",
+      "p": "verb",
+      "st": "меси́ть",
+      "tr": "qormoq (xamir)",
+      "a1": [
+        "Бабушка месит тесто.",
+        "Buvim xamir qoryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "замесить",
+        "uz": "qormoq",
+        "pres": [
+          "мешу",
+          "месишь",
+          "месит",
+          "месим",
+          "месите",
+          "месят"
+        ],
+        "past": [
+          "месил",
+          "месила",
+          "месило",
+          "месили"
+        ]
+      }
+    },
+    {
+      "w": "растопить",
+      "p": "verb",
+      "st": "растопи́ть",
+      "tr": "eritmoq",
+      "a1": [
+        "Растопи шоколад.",
+        "Shokoladni erit."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "растапливать",
+        "uz": "eritmoq",
+        "fut": [
+          "растоплю",
+          "растопишь",
+          "растопит",
+          "растопим",
+          "растопите",
+          "растопят"
+        ],
+        "past": [
+          "растопил",
+          "растопила",
+          "растопило",
+          "растопили"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

@@ -1,0 +1,1415 @@
+{
+  "slug": "russia-and-russian-culture",
+  "title": "Россия и русская культура",
+  "title_uz": "Rossiya va rus madaniyati",
+  "desc": "Russian cities, rivers and famous places, national symbols, folk traditions, crafts and folk culture.",
+  "words": [
+    {
+      "w": "Москва",
+      "p": "noun",
+      "g": "f",
+      "st": "Москва́",
+      "tr": "Moskva",
+      "a1": [
+        "Москва — большой город.",
+        "Moskva — katta shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Санкт-Петербург",
+      "p": "noun",
+      "g": "m",
+      "st": "Санкт-Петербу́рг",
+      "tr": "Sankt-Peterburg",
+      "a1": [
+        "Я живу в Санкт-Петербурге.",
+        "Men Sankt-Peterburgda yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Кремль",
+      "p": "noun",
+      "g": "m",
+      "st": "Кремль",
+      "tr": "Kreml",
+      "a1": [
+        "Кремль находится в Москве.",
+        "Kreml Moskvada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Красная площадь",
+      "p": "noun",
+      "g": "f",
+      "st": "Кра́сная пло́щадь",
+      "tr": "Qizil maydon",
+      "a1": [
+        "Мы гуляли по Красной площади.",
+        "Biz Qizil maydonda sayr qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Третьяковская галерея",
+      "p": "noun",
+      "g": "f",
+      "st": "Третьяко́вская галере́я",
+      "tr": "Tretyakov galereyasi",
+      "a1": [
+        "Третьяковская галерея — большой музей.",
+        "Tretyakov galereyasi — katta muzey."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Большой театр",
+      "p": "noun",
+      "g": "m",
+      "st": "Большо́й теа́тр",
+      "tr": "Bolshoy teatri",
+      "a1": [
+        "Вчера мы были в Большом театре.",
+        "Kecha biz Bolshoy teatrida bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Эрмитаж",
+      "p": "noun",
+      "g": "m",
+      "st": "Эрмита́ж",
+      "tr": "Ermitaj (muzey)",
+      "a1": [
+        "Эрмитаж — известный музей.",
+        "Ermitaj — mashhur muzey."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Петергоф",
+      "p": "noun",
+      "g": "m",
+      "st": "Петерго́ф",
+      "tr": "Petergof (saroy va bog')",
+      "a1": [
+        "В Петергофе красивые фонтаны.",
+        "Petergofda chiroyli favvoralar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Невский проспект",
+      "p": "noun",
+      "g": "m",
+      "st": "Не́вский проспе́кт",
+      "tr": "Nevskiy prospekti",
+      "a1": [
+        "Невский проспект — главная улица.",
+        "Nevskiy prospekti — bosh ko'cha."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Арбат",
+      "p": "noun",
+      "g": "m",
+      "st": "Арба́т",
+      "tr": "Arbat (Moskvadagi ko'cha)",
+      "a1": [
+        "Мы купили сувениры на Арбате.",
+        "Biz Arbatda suvenirlar sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Золотое кольцо",
+      "p": "noun",
+      "g": "n",
+      "st": "Золото́е кольцо́",
+      "tr": "Oltin halqa (qadimiy shaharlar yo'li)",
+      "a1": [
+        "Летом мы ездили по Золотому кольцу.",
+        "Yozda biz Oltin halqa bo'ylab sayohat qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Казань",
+      "p": "noun",
+      "g": "f",
+      "st": "Каза́нь",
+      "tr": "Qozon (shahar)",
+      "a1": [
+        "Казань стоит на Волге.",
+        "Qozon Volga bo'yida joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Новосибирск",
+      "p": "noun",
+      "g": "m",
+      "st": "Новосиби́рск",
+      "tr": "Novosibirsk",
+      "a1": [
+        "Новосибирск — город в Сибири.",
+        "Novosibirsk — Sibirdagi shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Екатеринбург",
+      "p": "noun",
+      "g": "m",
+      "st": "Екатеринбу́рг",
+      "tr": "Yekaterinburg",
+      "a1": [
+        "Мой брат работает в Екатеринбурге.",
+        "Akam Yekaterinburgda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Владивосток",
+      "p": "noun",
+      "g": "m",
+      "st": "Владивосто́к",
+      "tr": "Vladivostok",
+      "a1": [
+        "Владивосток стоит у моря.",
+        "Vladivostok dengiz bo'yida joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Сочи",
+      "p": "noun",
+      "g": "m",
+      "st": "Со́чи",
+      "tr": "Sochi",
+      "a1": [
+        "Летом мы отдыхали в Сочи.",
+        "Yozda biz Sochida dam oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Нижний Новгород",
+      "p": "noun",
+      "g": "m",
+      "st": "Ни́жний Но́вгород",
+      "tr": "Nijniy Novgorod",
+      "a1": [
+        "Нижний Новгород — старый город.",
+        "Nijniy Novgorod — qadimiy shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Калининград",
+      "p": "noun",
+      "g": "m",
+      "st": "Калинингра́д",
+      "tr": "Kaliningrad",
+      "a1": [
+        "Калининград находится на западе.",
+        "Kaliningrad g'arbda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Мурманск",
+      "p": "noun",
+      "g": "m",
+      "st": "Му́рманск",
+      "tr": "Murmansk",
+      "a1": [
+        "В Мурманске очень холодно.",
+        "Murmanskda juda sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Ярославль",
+      "p": "noun",
+      "g": "m",
+      "st": "Яросла́вль",
+      "tr": "Yaroslavl",
+      "a1": [
+        "Ярославль — красивый старый город.",
+        "Yaroslavl — chiroyli qadimiy shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Суздаль",
+      "p": "noun",
+      "g": "m",
+      "st": "Су́здаль",
+      "tr": "Suzdal",
+      "a1": [
+        "В Суздале много церквей.",
+        "Suzdalda cherkovlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Подмосковье",
+      "p": "noun",
+      "g": "n",
+      "st": "Подмоско́вье",
+      "tr": "Moskva atrofi, Moskva viloyati",
+      "a1": [
+        "У нас дача в Подмосковье.",
+        "Bizning Moskva atrofida dala hovlimiz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Сибирь",
+      "p": "noun",
+      "g": "f",
+      "st": "Сиби́рь",
+      "tr": "Sibir",
+      "a1": [
+        "В Сибири очень холодная зима.",
+        "Sibirda qish juda sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Урал",
+      "p": "noun",
+      "g": "m",
+      "st": "Ура́л",
+      "tr": "Ural",
+      "a1": [
+        "Мой друг живёт на Урале.",
+        "Do'stim Uralda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Кавказ",
+      "p": "noun",
+      "g": "m",
+      "st": "Кавка́з",
+      "tr": "Kavkaz",
+      "a1": [
+        "На Кавказе высокие горы.",
+        "Kavkazda baland tog'lar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Камчатка",
+      "p": "noun",
+      "g": "f",
+      "st": "Камча́тка",
+      "tr": "Kamchatka",
+      "a1": [
+        "На Камчатке есть вулканы.",
+        "Kamchatkada vulqonlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Эльбрус",
+      "p": "noun",
+      "g": "m",
+      "st": "Эльбру́с",
+      "tr": "Elbrus (tog')",
+      "a1": [
+        "Эльбрус — самая высокая гора.",
+        "Elbrus — eng baland tog'."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Волга",
+      "p": "noun",
+      "g": "f",
+      "st": "Во́лга",
+      "tr": "Volga (daryo)",
+      "a1": [
+        "Волга — очень длинная река.",
+        "Volga — juda uzun daryo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Нева",
+      "p": "noun",
+      "g": "f",
+      "st": "Нева́",
+      "tr": "Neva (daryo)",
+      "a1": [
+        "Мы гуляли вдоль Невы.",
+        "Biz Neva bo'ylab sayr qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Енисей",
+      "p": "noun",
+      "g": "m",
+      "st": "Енисе́й",
+      "tr": "Yenisey (daryo)",
+      "a1": [
+        "Енисей — большая река в Сибири.",
+        "Yenisey — Sibirdagi katta daryo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Амур",
+      "p": "noun",
+      "g": "m",
+      "st": "Аму́р",
+      "tr": "Amur (daryo)",
+      "a1": [
+        "Амур течёт на востоке.",
+        "Amur sharqda oqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Байкал",
+      "p": "noun",
+      "g": "m",
+      "st": "Байка́л",
+      "tr": "Baykal (ko'l)",
+      "a1": [
+        "Байкал — очень глубокое озеро.",
+        "Baykal — juda chuqur ko'l."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Чёрное море",
+      "p": "noun",
+      "g": "n",
+      "st": "Чёрное мо́ре",
+      "tr": "Qora dengiz",
+      "a1": [
+        "Летом мы были на Чёрном море.",
+        "Yozda biz Qora dengizda bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "белые ночи",
+      "p": "noun",
+      "g": "pl",
+      "st": "бе́лые но́чи",
+      "tr": "oq tunlar",
+      "a1": [
+        "Летом в Петербурге белые ночи.",
+        "Yozda Peterburgda oq tunlar bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Транссибирская магистраль",
+      "p": "noun",
+      "g": "f",
+      "st": "Транссиби́рская магистра́ль",
+      "tr": "Transsibir temir yo'li",
+      "a1": [
+        "Транссибирская магистраль очень длинная.",
+        "Transsibir temir yo'li juda uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Ростов",
+      "p": "noun",
+      "g": "m",
+      "st": "Росто́в",
+      "tr": "Rostov",
+      "a1": [
+        "Ростов стоит на реке Дон.",
+        "Rostov Don daryosi bo'yida joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Красноярск",
+      "p": "noun",
+      "g": "m",
+      "st": "Красноя́рск",
+      "tr": "Krasnoyarsk",
+      "a1": [
+        "Красноярск — большой сибирский город.",
+        "Krasnoyarsk — Sibirdagi katta shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Мариинский театр",
+      "p": "noun",
+      "g": "m",
+      "st": "Мари́инский теа́тр",
+      "tr": "Mariinskiy teatri",
+      "a1": [
+        "Мариинский театр находится в Петербурге.",
+        "Mariinskiy teatri Peterburgda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Останкинская башня",
+      "p": "noun",
+      "g": "f",
+      "st": "Оста́нкинская ба́шня",
+      "tr": "Ostankino minorasi",
+      "a1": [
+        "Останкинская башня очень высокая.",
+        "Ostankino minorasi juda baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Царь-колокол",
+      "p": "noun",
+      "g": "m",
+      "st": "Царь-ко́локол",
+      "tr": "Shoh qo'ng'iroq (Kremldagi ulkan qo'ng'iroq)",
+      "a1": [
+        "Царь-колокол стоит в Кремле.",
+        "Shoh qo'ng'iroq Kremlda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Обь",
+      "p": "noun",
+      "g": "f",
+      "st": "Обь",
+      "tr": "Ob (daryo)",
+      "a1": [
+        "Обь — большая сибирская река.",
+        "Ob — Sibirdagi katta daryo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Иван-царевич",
+      "p": "noun",
+      "g": "m",
+      "st": "Ива́н-царе́вич",
+      "tr": "Ivan-shahzoda (ertak qahramoni)",
+      "a1": [
+        "Иван-царевич поймал жар-птицу.",
+        "Ivan-shahzoda olovqushni tutdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Кощей",
+      "p": "noun",
+      "g": "m",
+      "st": "Коще́й",
+      "tr": "Koshchey (ertakdagi yovuz chol)",
+      "a1": [
+        "Кощей живёт в тёмном замке.",
+        "Koshchey qorong'i qasrda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Чехов",
+      "p": "noun",
+      "g": "m",
+      "st": "Че́хов",
+      "tr": "Chexov (rus yozuvchisi)",
+      "a1": [
+        "Мы читали рассказ Чехова.",
+        "Biz Chexovning hikoyasini o'qidik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Ломоносов",
+      "p": "noun",
+      "g": "m",
+      "st": "Ломоно́сов",
+      "tr": "Lomonosov (rus olimi)",
+      "a1": [
+        "Ломоносов был великим учёным.",
+        "Lomonosov buyuk olim edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Менделеев",
+      "p": "noun",
+      "g": "m",
+      "st": "Менделе́ев",
+      "tr": "Mendeleyev (rus kimyogari)",
+      "a1": [
+        "Менделеев создал таблицу элементов.",
+        "Mendeleyev elementlar jadvalini yaratdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "москвич",
+      "p": "noun",
+      "g": "m",
+      "st": "москви́ч",
+      "tr": "moskvalik",
+      "a1": [
+        "Мой друг — коренной москвич.",
+        "Do'stim — tug'ma moskvalik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Кижи",
+      "p": "noun",
+      "g": "pl",
+      "st": "Ки́жи",
+      "tr": "Kiji (yog'och cherkovlar oroli)",
+      "a1": [
+        "Мы ездили на остров Кижи.",
+        "Biz Kiji oroliga bordik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Петропавловская крепость",
+      "p": "noun",
+      "g": "f",
+      "st": "Петропа́вловская кре́пость",
+      "tr": "Pyotr va Pavel qal'asi",
+      "a1": [
+        "Петропавловская крепость стоит на Неве.",
+        "Pyotr va Pavel qal'asi Neva bo'yida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Пермь",
+      "p": "noun",
+      "g": "f",
+      "st": "Пермь",
+      "tr": "Perm (shahar)",
+      "a1": [
+        "Пермь находится у Урала.",
+        "Perm Ural yaqinida joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Иркутск",
+      "p": "noun",
+      "g": "m",
+      "st": "Ирку́тск",
+      "tr": "Irkutsk",
+      "a1": [
+        "Иркутск недалеко от Байкала.",
+        "Irkutsk Baykaldan uzoq emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "волжский",
+      "p": "adjective",
+      "st": "во́лжский",
+      "tr": "Volga, Volgaga oid",
+      "a1": [
+        "Это красивый волжский город.",
+        "Bu chiroyli Volga bo'yi shahri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уральский",
+      "p": "adjective",
+      "st": "ура́льский",
+      "tr": "Ural, Uralga oid",
+      "a1": [
+        "Уральские горы не очень высокие.",
+        "Ural tog'lari unchalik baland emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "триколор",
+      "p": "noun",
+      "g": "m",
+      "st": "триколо́р",
+      "tr": "uch rangli bayroq",
+      "a1": [
+        "Над зданием висит триколор.",
+        "Bino ustida uch rangli bayroq osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "матрёшка",
+      "p": "noun",
+      "g": "f",
+      "st": "матрёшка",
+      "tr": "matryoshka (ichma-ich qo'g'irchoq)",
+      "a1": [
+        "Я купил красивую матрёшку.",
+        "Men chiroyli matryoshka sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "самовар",
+      "p": "noun",
+      "g": "m",
+      "st": "самова́р",
+      "tr": "samovar",
+      "a1": [
+        "Бабушка поставила самовар.",
+        "Buvim samovarni qo'ydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "балалайка",
+      "p": "noun",
+      "g": "f",
+      "st": "балала́йка",
+      "tr": "balalayka (rus cholg'usi)",
+      "a1": [
+        "Он играет на балалайке.",
+        "U balalaykada chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гармонь",
+      "p": "noun",
+      "g": "f",
+      "st": "гармо́нь",
+      "tr": "garmon",
+      "a1": [
+        "Дедушка играет на гармони.",
+        "Bobom garmonda chaladi."
+      ],
+      "syn": [
+        "гармошка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "гармошка",
+      "p": "noun",
+      "g": "f",
+      "st": "гармо́шка",
+      "tr": "garmon (so'zlashuv)",
+      "a1": [
+        "У папы есть старая гармошка.",
+        "Dadamda eski garmon bor."
+      ],
+      "syn": [
+        "гармонь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "баян",
+      "p": "noun",
+      "g": "m",
+      "st": "бая́н",
+      "tr": "bayan (cholg'u asbobi)",
+      "a1": [
+        "Мой сын учится играть на баяне.",
+        "O'g'lim bayan chalishni o'rganyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гусли",
+      "p": "noun",
+      "g": "pl",
+      "st": "гу́сли",
+      "tr": "gusli (torli rus cholg'usi)",
+      "a1": [
+        "Гусли — старый русский инструмент.",
+        "Gusli — qadimiy rus cholg'usi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "частушка",
+      "p": "noun",
+      "g": "f",
+      "st": "часту́шка",
+      "tr": "chastushka (qisqa hazil qo'shiq)",
+      "a1": [
+        "Бабушка поёт весёлые частушки.",
+        "Buvim quvnoq chastushkalar aytadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хоровод",
+      "p": "noun",
+      "g": "m",
+      "st": "хорово́д",
+      "tr": "davra o'yini, xorovod",
+      "a1": [
+        "Девушки водят хоровод.",
+        "Qizlar davra bo'lib raqs tushyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фольклор",
+      "p": "noun",
+      "g": "m",
+      "st": "фолькло́р",
+      "tr": "folklor, xalq og'zaki ijodi",
+      "a1": [
+        "Я люблю русский фольклор.",
+        "Men rus folklorini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "былина",
+      "p": "noun",
+      "g": "f",
+      "st": "были́на",
+      "tr": "bilina (rus qahramonlik dostoni)",
+      "a1": [
+        "Мы читали былину о богатыре.",
+        "Biz pahlavon haqidagi bilinani o'qidik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "богатырь",
+      "p": "noun",
+      "g": "m",
+      "st": "богаты́рь",
+      "tr": "pahlavon, botir",
+      "a1": [
+        "Богатырь был очень сильный.",
+        "Pahlavon juda kuchli edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Баба-яга",
+      "p": "noun",
+      "g": "f",
+      "st": "Ба́ба-яга́",
+      "tr": "Baba-yaga (ertakdagi jodugar kampir)",
+      "a1": [
+        "Баба-яга живёт в лесу.",
+        "Baba-yaga o'rmonda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жар-птица",
+      "p": "noun",
+      "g": "f",
+      "st": "жар-пти́ца",
+      "tr": "olovqush (ertak qushi)",
+      "a1": [
+        "Жар-птица летит над лесом.",
+        "Olovqush o'rmon ustida uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Дед Мороз",
+      "p": "noun",
+      "g": "m",
+      "st": "Дед Моро́з",
+      "tr": "Qor bobo",
+      "a1": [
+        "Дед Мороз принёс подарки.",
+        "Qor bobo sovg'alar olib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Снегурочка",
+      "p": "noun",
+      "g": "f",
+      "st": "Снегу́рочка",
+      "tr": "Qorqiz",
+      "a1": [
+        "Снегурочка — внучка Деда Мороза.",
+        "Qorqiz — Qor boboning nevarasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Масленица",
+      "p": "noun",
+      "g": "f",
+      "st": "Ма́сленица",
+      "tr": "Maslenitsa (qishni kuzatish bayrami)",
+      "a1": [
+        "На Масленицу мы едим блины.",
+        "Maslenitsada biz quymoq yeymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чучело",
+      "p": "noun",
+      "g": "n",
+      "st": "чу́чело",
+      "tr": "qo'rqinchoq, somon qo'g'irchoq",
+      "a1": [
+        "На Масленицу сжигают чучело.",
+        "Maslenitsada somon qo'g'irchoqni yoqishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гулянье",
+      "p": "noun",
+      "g": "n",
+      "st": "гуля́нье",
+      "tr": "xalq sayli",
+      "a1": [
+        "В парке большое гулянье.",
+        "Bog'da katta xalq sayli bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ярмарка",
+      "p": "noun",
+      "g": "f",
+      "st": "я́рмарка",
+      "tr": "yarmarka",
+      "a1": [
+        "Осенью в городе ярмарка.",
+        "Kuzda shaharda yarmarka bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "терем",
+      "p": "noun",
+      "g": "m",
+      "st": "те́рем",
+      "tr": "terem (baland yog'och saroy)",
+      "a1": [
+        "В сказке царевна живёт в тереме.",
+        "Ertakda malika baland saroyda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колокол",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́локол",
+      "tr": "qo'ng'iroq (katta)",
+      "a1": [
+        "Утром звонит колокол.",
+        "Ertalab qo'ng'iroq chalinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сарафан",
+      "p": "noun",
+      "g": "m",
+      "st": "сарафа́н",
+      "tr": "sarafan (rus ayollar libosi)",
+      "a1": [
+        "Девочка надела красный сарафан.",
+        "Qizcha qizil sarafan kiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кокошник",
+      "p": "noun",
+      "g": "m",
+      "st": "коко́шник",
+      "tr": "kokoshnik (rus ayollar bosh kiyimi)",
+      "a1": [
+        "На голове у неё кокошник.",
+        "Uning boshida kokoshnik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "валенки",
+      "p": "noun",
+      "g": "pl",
+      "st": "ва́ленки",
+      "tr": "kigiz etik",
+      "a1": [
+        "Зимой я ношу валенки.",
+        "Qishda men kigiz etik kiyaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ушанка",
+      "p": "noun",
+      "g": "f",
+      "st": "уша́нка",
+      "tr": "quloqchinli telpak",
+      "a1": [
+        "Папа купил тёплую ушанку.",
+        "Dadam issiq quloqchinli telpak sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тулуп",
+      "p": "noun",
+      "g": "m",
+      "st": "тулу́п",
+      "tr": "po'stin",
+      "a1": [
+        "В тулупе тепло зимой.",
+        "Qishda po'stinda issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лапти",
+      "p": "noun",
+      "g": "pl",
+      "st": "ла́пти",
+      "tr": "lapti (po'stloqdan to'qilgan kavush)",
+      "a1": [
+        "Раньше крестьяне носили лапти.",
+        "Ilgari dehqonlar lapti kiyishgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гжель",
+      "p": "noun",
+      "g": "f",
+      "st": "гжель",
+      "tr": "gjel (ko'k-oq naqshli sopol)",
+      "a1": [
+        "Это чашка из гжели.",
+        "Bu gjel sopolidan qilingan piyola."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хохлома",
+      "p": "noun",
+      "g": "f",
+      "st": "хохлома́",
+      "tr": "xoxloma (oltin-qizil naqshli yog'och idish)",
+      "a1": [
+        "Мама любит посуду с хохломой.",
+        "Onam xoxloma naqshli idishlarni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "культура",
+      "p": "noun",
+      "g": "f",
+      "st": "культу́ра",
+      "tr": "madaniyat",
+      "a1": [
+        "Я изучаю русскую культуру.",
+        "Men rus madaniyatini o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "россиянка",
+      "p": "noun",
+      "g": "f",
+      "st": "россия́нка",
+      "tr": "rossiyalik (ayol)",
+      "a1": [
+        "Его жена — россиянка.",
+        "Uning xotini — rossiyalik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "славянин",
+      "p": "noun",
+      "g": "m",
+      "st": "славяни́н",
+      "tr": "slavyan (kishi)",
+      "a1": [
+        "Этот человек — славянин.",
+        "Bu odam — slavyan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Пушкин",
+      "p": "noun",
+      "g": "m",
+      "st": "Пу́шкин",
+      "tr": "Pushkin (buyuk rus shoiri)",
+      "a1": [
+        "Я читаю стихи Пушкина.",
+        "Men Pushkin she'rlarini o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Толстой",
+      "p": "noun",
+      "g": "m",
+      "st": "Толсто́й",
+      "tr": "Tolstoy (rus yozuvchisi)",
+      "a1": [
+        "Толстой написал много книг.",
+        "Tolstoy ko'p kitob yozgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Достоевский",
+      "p": "noun",
+      "g": "m",
+      "st": "Достое́вский",
+      "tr": "Dostoyevskiy (rus yozuvchisi)",
+      "a1": [
+        "Я читаю роман Достоевского.",
+        "Men Dostoyevskiy romanini o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Чайковский",
+      "p": "noun",
+      "g": "m",
+      "st": "Чайко́вский",
+      "tr": "Chaykovskiy (rus bastakori)",
+      "a1": [
+        "Мы слушали музыку Чайковского.",
+        "Biz Chaykovskiy musiqasini tingladik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Гагарин",
+      "p": "noun",
+      "g": "m",
+      "st": "Гага́рин",
+      "tr": "Gagarin (birinchi kosmonavt)",
+      "a1": [
+        "Гагарин первым полетел в космос.",
+        "Gagarin koinotga birinchi bo'lib uchdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "российский",
+      "p": "adjective",
+      "st": "росси́йский",
+      "tr": "Rossiya, Rossiyaga oid",
+      "a1": [
+        "Это российский город.",
+        "Bu Rossiya shahri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "славянский",
+      "p": "adjective",
+      "st": "славя́нский",
+      "tr": "slavyan, slavyanlarga oid",
+      "a1": [
+        "Русский — славянский язык.",
+        "Rus tili — slavyan tili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "русскоязычный",
+      "p": "adjective",
+      "st": "русскоязы́чный",
+      "tr": "rusiyzabon, rus tilida so'zlashuvchi",
+      "a1": [
+        "Это русскоязычная газета.",
+        "Bu rus tilidagi gazeta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "московский",
+      "p": "adjective",
+      "st": "моско́вский",
+      "tr": "Moskva, moskvalik",
+      "a1": [
+        "Московское метро очень красивое.",
+        "Moskva metrosi juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "петербургский",
+      "p": "adjective",
+      "st": "петербу́ргский",
+      "tr": "Peterburg, peterburglik",
+      "a1": [
+        "Это петербургский музей.",
+        "Bu Peterburg muzeyi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сибирский",
+      "p": "adjective",
+      "st": "сиби́рский",
+      "tr": "Sibir, sibirlik",
+      "a1": [
+        "Сибирский мороз очень сильный.",
+        "Sibir sovug'i juda qattiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сказочный",
+      "p": "adjective",
+      "st": "ска́зочный",
+      "tr": "ertakdagidek, ajoyib",
+      "a1": [
+        "Это сказочный город.",
+        "Bu ertakdagidek shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гадать",
+      "p": "verb",
+      "st": "гада́ть",
+      "tr": "fol ochmoq",
+      "a1": [
+        "Девушки гадают на Рождество.",
+        "Qizlar Rojdestvoda fol ochishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "погадать",
+        "uz": "fol ochmoq",
+        "pres": [
+          "гадаю",
+          "гадаешь",
+          "гадает",
+          "гадаем",
+          "гадаете",
+          "гадают"
+        ],
+        "past": [
+          "гадал",
+          "гадала",
+          "гадало",
+          "гадали"
+        ]
+      }
+    },
+    {
+      "w": "погадать",
+      "p": "verb",
+      "st": "погада́ть",
+      "tr": "fol ochmoq (bir marta)",
+      "a1": [
+        "Бабушка погадала мне.",
+        "Buvim menga fol ochdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "гадать",
+        "uz": "fol ochmoq",
+        "fut": [
+          "погадаю",
+          "погадаешь",
+          "погадает",
+          "погадаем",
+          "погадаете",
+          "погадают"
+        ],
+        "past": [
+          "погадал",
+          "погадала",
+          "погадало",
+          "погадали"
+        ]
+      }
+    },
+    {
+      "w": "париться",
+      "p": "verb",
+      "st": "па́риться",
+      "tr": "hammomda bug'lanmoq",
+      "a1": [
+        "Зимой мы паримся в бане.",
+        "Qishda biz hammomda bug'lanamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "попариться",
+        "uz": "bug'lanmoq",
+        "pres": [
+          "парюсь",
+          "паришься",
+          "парится",
+          "паримся",
+          "паритесь",
+          "парятся"
+        ],
+        "past": [
+          "парился",
+          "парилась",
+          "парилось",
+          "парились"
+        ]
+      }
+    },
+    {
+      "w": "попариться",
+      "p": "verb",
+      "st": "попа́риться",
+      "tr": "bir bug'lanib olmoq",
+      "a1": [
+        "Папа хорошо попарился в бане.",
+        "Dadam hammomda yaxshilab bug'landi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "париться",
+        "uz": "bug'lanmoq",
+        "fut": [
+          "попарюсь",
+          "попаришься",
+          "попарится",
+          "попаримся",
+          "попаритесь",
+          "попарятся"
+        ],
+        "past": [
+          "попарился",
+          "попарилась",
+          "попарилось",
+          "попарились"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

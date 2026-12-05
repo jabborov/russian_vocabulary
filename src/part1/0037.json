@@ -697,6 +697,599 @@
       ],
       "syn": [],
       "ant": []
+    },
+    {
+      "w": "против",
+      "p": "preposition",
+      "st": "про́тив",
+      "tr": "qarshi",
+      "a1": [
+        "Я против этого плана.",
+        "Men bu rejaga qarshiman."
+      ],
+      "syn": [],
+      "ant": [
+        "за"
+      ]
+    },
+    {
+      "w": "вдоль",
+      "p": "preposition",
+      "st": "вдоль",
+      "tr": "bo'ylab",
+      "a1": [
+        "Мы гуляем вдоль реки.",
+        "Biz daryo bo'ylab sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "среди",
+      "p": "preposition",
+      "st": "среди́",
+      "tr": "orasida, o'rtasida",
+      "a1": [
+        "Среди друзей я счастлив.",
+        "Do'stlar orasida men baxtliman."
+      ],
+      "syn": [
+        "между"
+      ],
+      "ant": []
+    },
+    {
+      "w": "кроме",
+      "p": "preposition",
+      "st": "кро́ме",
+      "tr": "...dan tashqari",
+      "a1": [
+        "Кроме меня, все пришли.",
+        "Mendan tashqari hamma keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "после",
+      "p": "preposition",
+      "st": "по́сле",
+      "tr": "...dan keyin",
+      "a1": [
+        "После работы я отдыхаю.",
+        "Ishdan keyin dam olaman."
+      ],
+      "syn": [],
+      "ant": [
+        "до",
+        "перед"
+      ]
+    },
+    {
+      "w": "благодаря",
+      "p": "preposition",
+      "st": "благодаря́",
+      "tr": "tufayli, sharofati bilan",
+      "a1": [
+        "Благодаря тебе я всё понял.",
+        "Sen tufayli hammasini tushundim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ради",
+      "p": "preposition",
+      "st": "ра́ди",
+      "tr": "uchun, ... deb",
+      "a1": [
+        "Я работаю ради семьи.",
+        "Men oilam uchun ishlayman."
+      ],
+      "syn": [
+        "для"
+      ],
+      "ant": []
+    },
+    {
+      "w": "насчёт",
+      "p": "preposition",
+      "st": "насчёт",
+      "tr": "haqida, to'g'risida",
+      "a1": [
+        "Я позвоню насчёт работы.",
+        "Ish haqida qo'ng'iroq qilaman."
+      ],
+      "syn": [
+        "о",
+        "про"
+      ],
+      "ant": []
+    },
+    {
+      "w": "из-за",
+      "p": "preposition",
+      "st": "из-за́",
+      "tr": "... sababli; ortidan",
+      "a1": [
+        "Из-за дождя мы дома.",
+        "Yomg'ir sababli biz uydamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "из-под",
+      "p": "preposition",
+      "st": "из-по́д",
+      "tr": "ostidan",
+      "a1": [
+        "Кошка вышла из-под стола.",
+        "Mushuk stol ostidan chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мимо",
+      "p": "preposition",
+      "st": "ми́мо",
+      "tr": "yonidan (o'tib)",
+      "a1": [
+        "Я прошёл мимо магазина.",
+        "Men do'kon yonidan o'tdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вокруг",
+      "p": "preposition",
+      "st": "вокру́г",
+      "tr": "atrofida",
+      "a1": [
+        "Дети стоят вокруг ёлки.",
+        "Bolalar archa atrofida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кроме того",
+      "p": "conjunction",
+      "st": "кро́ме того́",
+      "tr": "bundan tashqari",
+      "a1": [
+        "Кроме того, он очень умный.",
+        "Bundan tashqari, u juda aqlli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "также",
+      "p": "conjunction",
+      "st": "та́кже",
+      "tr": "shuningdek, ham",
+      "a1": [
+        "Я также говорю по-английски.",
+        "Men ingliz tilida ham gapiraman."
+      ],
+      "syn": [
+        "тоже"
+      ],
+      "ant": []
+    },
+    {
+      "w": "зато",
+      "p": "conjunction",
+      "st": "зато́",
+      "tr": "lekin, buning o'rniga",
+      "a1": [
+        "Дом маленький, зато уютный.",
+        "Uy kichik, lekin shinam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "однако",
+      "p": "conjunction",
+      "st": "одна́ко",
+      "tr": "biroq, ammo",
+      "a1": [
+        "Однако он не пришёл.",
+        "Biroq u kelmadi."
+      ],
+      "syn": [
+        "но"
+      ],
+      "ant": []
+    },
+    {
+      "w": "хотя",
+      "p": "conjunction",
+      "st": "хотя́",
+      "tr": "garchi, ... bo'lsa ham",
+      "a1": [
+        "Хотя холодно, мы гуляем.",
+        "Sovuq bo'lsa ham, sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "как будто",
+      "p": "conjunction",
+      "st": "как бу́дто",
+      "tr": "go'yo, xuddi",
+      "a1": [
+        "Он смотрит, как будто знает.",
+        "U go'yo biladigandek qaraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чем",
+      "p": "conjunction",
+      "st": "чем",
+      "tr": "...dan (ko'ra)",
+      "a1": [
+        "Чай лучше, чем кофе.",
+        "Choy qahvadan yaxshiroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "так как",
+      "p": "conjunction",
+      "st": "так как",
+      "tr": "chunki, ... sababli",
+      "a1": [
+        "Я дома, так как болею.",
+        "Men uydaman, chunki kasalman."
+      ],
+      "syn": [
+        "потому что"
+      ],
+      "ant": []
+    },
+    {
+      "w": "то есть",
+      "p": "conjunction",
+      "st": "то есть",
+      "tr": "ya'ni",
+      "a1": [
+        "Завтра, то есть в среду.",
+        "Ertaga, ya'ni chorshanba kuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "либо",
+      "p": "conjunction",
+      "st": "ли́бо",
+      "tr": "yoki, yo",
+      "a1": [
+        "Либо чай, либо кофе.",
+        "Yo choy, yo qahva."
+      ],
+      "syn": [
+        "или"
+      ],
+      "ant": []
+    },
+    {
+      "w": "так что",
+      "p": "conjunction",
+      "st": "так что",
+      "tr": "shuning uchun, demak",
+      "a1": [
+        "Я устал, так что иду спать.",
+        "Charchadim, shuning uchun uxlagani boraman."
+      ],
+      "syn": [
+        "поэтому"
+      ],
+      "ant": []
+    },
+    {
+      "w": "ведь",
+      "p": "particle",
+      "st": "ведь",
+      "tr": "axir",
+      "a1": [
+        "Ведь я тебе говорил!",
+        "Axir men senga aytgandim!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "же",
+      "p": "particle",
+      "st": "же",
+      "tr": "-ku, axir; xuddi",
+      "a1": [
+        "Это же мой друг!",
+        "Bu mening do'stim-ku!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ну",
+      "p": "particle",
+      "st": "ну",
+      "tr": "xo'sh, qani",
+      "a1": [
+        "Ну, как дела?",
+        "Xo'sh, ishlar qalay?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разве",
+      "p": "particle",
+      "st": "ра́зве",
+      "tr": "nahotki, ...mi",
+      "a1": [
+        "Разве ты не знаешь?",
+        "Nahotki sen bilmasang?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неужели",
+      "p": "particle",
+      "st": "неуже́ли",
+      "tr": "nahotki",
+      "a1": [
+        "Неужели это правда?",
+        "Nahotki bu rost?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пусть",
+      "p": "particle",
+      "st": "пусть",
+      "tr": "mayli, qo'y; ...sin",
+      "a1": [
+        "Пусть он придёт.",
+        "U kelsin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бы",
+      "p": "particle",
+      "st": "бы",
+      "tr": "-ardi, -gan bo'lardi (shart mayli)",
+      "a1": [
+        "Я бы хотел чаю.",
+        "Men choy ichishni xohlardim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "именно",
+      "p": "particle",
+      "st": "и́менно",
+      "tr": "aynan",
+      "a1": [
+        "Именно это я хотел.",
+        "Aynan shuni xohlardim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лишь",
+      "p": "particle",
+      "st": "лишь",
+      "tr": "faqat",
+      "a1": [
+        "Лишь он знает ответ.",
+        "Faqat u javobni biladi."
+      ],
+      "syn": [
+        "только"
+      ],
+      "ant": []
+    },
+    {
+      "w": "ни",
+      "p": "particle",
+      "st": "ни",
+      "tr": "ham (inkorda), hech",
+      "a1": [
+        "У меня нет ни рубля.",
+        "Menda bir rubl ham yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вообще",
+      "p": "adverb",
+      "st": "вообще́",
+      "tr": "umuman",
+      "a1": [
+        "Я вообще не пью кофе.",
+        "Men umuman qahva ichmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "довольно",
+      "p": "adverb",
+      "st": "дово́льно",
+      "tr": "ancha, yetarlicha",
+      "a1": [
+        "Сегодня довольно холодно.",
+        "Bugun ancha sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чуть",
+      "p": "adverb",
+      "st": "чуть",
+      "tr": "sal, ozgina; sal bo'lmasa",
+      "a1": [
+        "Я чуть не упал.",
+        "Men sal bo'lmasa yiqilardim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "совершенно",
+      "p": "adverb",
+      "st": "соверше́нно",
+      "tr": "butunlay, mutlaqo",
+      "a1": [
+        "Это совершенно новый дом.",
+        "Bu mutlaqo yangi uy."
+      ],
+      "syn": [
+        "совсем",
+        "полностью"
+      ],
+      "ant": []
+    },
+    {
+      "w": "иначе",
+      "p": "adverb",
+      "st": "ина́че",
+      "tr": "boshqacha; aks holda",
+      "a1": [
+        "Я думаю иначе.",
+        "Men boshqacha o'ylayman."
+      ],
+      "syn": [
+        "по-другому"
+      ],
+      "ant": []
+    },
+    {
+      "w": "по-другому",
+      "p": "adverb",
+      "st": "по-друго́му",
+      "tr": "boshqacha",
+      "a1": [
+        "Давай сделаем по-другому.",
+        "Keling, boshqacha qilaylik."
+      ],
+      "syn": [
+        "иначе"
+      ],
+      "ant": []
+    },
+    {
+      "w": "быстро",
+      "p": "adverb",
+      "st": "бы́стро",
+      "tr": "tez",
+      "a1": [
+        "Он быстро бегает.",
+        "U tez yuguradi."
+      ],
+      "syn": [],
+      "ant": [
+        "медленно"
+      ]
+    },
+    {
+      "w": "медленно",
+      "p": "adverb",
+      "st": "ме́дленно",
+      "tr": "sekin",
+      "a1": [
+        "Говорите медленно, пожалуйста.",
+        "Iltimos, sekin gapiring."
+      ],
+      "syn": [],
+      "ant": [
+        "быстро"
+      ]
+    },
+    {
+      "w": "просто",
+      "p": "adverb",
+      "st": "про́сто",
+      "tr": "shunchaki; oddiy",
+      "a1": [
+        "Я просто устал.",
+        "Men shunchaki charchadim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вполне",
+      "p": "adverb",
+      "st": "вполне́",
+      "tr": "to'la, butunlay; ancha",
+      "a1": [
+        "Это вполне нормально.",
+        "Bu butunlay normal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полностью",
+      "p": "adverb",
+      "st": "по́лностью",
+      "tr": "to'liq, butunlay",
+      "a1": [
+        "Я полностью согласен.",
+        "Men to'liq roziman."
+      ],
+      "syn": [
+        "совершенно"
+      ],
+      "ant": []
+    },
+    {
+      "w": "случайно",
+      "p": "adverb",
+      "st": "случа́йно",
+      "tr": "tasodifan",
+      "a1": [
+        "Я случайно его встретил.",
+        "Men uni tasodifan uchratdim."
+      ],
+      "syn": [],
+      "ant": [
+        "специально"
+      ]
+    },
+    {
+      "w": "специально",
+      "p": "adverb",
+      "st": "специа́льно",
+      "tr": "atayin, maxsus",
+      "a1": [
+        "Я пришёл специально к тебе.",
+        "Men atayin senga keldim."
+      ],
+      "syn": [],
+      "ant": [
+        "случайно"
+      ]
     }
   ],
   "extra": {

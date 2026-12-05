@@ -814,7 +814,706 @@
           "молились"
         ]
       }
+    },
+    {
+      "w": "базар",
+      "p": "noun",
+      "g": "m",
+      "st": "база́р",
+      "tr": "bozor",
+      "a1": [
+        "Мы ходим на базар в субботу.",
+        "Biz shanba kuni bozorga boramiz."
+      ],
+      "syn": [
+        "рынок"
+      ],
+      "ant": []
+    },
+    {
+      "w": "полицейский участок",
+      "p": "noun",
+      "g": "m",
+      "st": "полице́йский уча́сток",
+      "tr": "politsiya bo'limi",
+      "a1": [
+        "Полицейский участок рядом с парком.",
+        "Politsiya bo'limi bog' yonida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пожарная часть",
+      "p": "noun",
+      "g": "f",
+      "st": "пожа́рная часть",
+      "tr": "o't o'chirish qismi",
+      "a1": [
+        "Пожарная часть на этой улице.",
+        "O't o'chirish qismi shu ko'chada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "собор",
+      "p": "noun",
+      "g": "m",
+      "st": "собо́р",
+      "tr": "sobor (katta cherkov)",
+      "a1": [
+        "Это старый собор.",
+        "Bu eski sobor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "планетарий",
+      "p": "noun",
+      "g": "m",
+      "st": "планета́рий",
+      "tr": "planetariy",
+      "a1": [
+        "Дети были в планетарии.",
+        "Bolalar planetariyda bo'lishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выставочный зал",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́ставочный зал",
+      "tr": "ko'rgazma zali",
+      "a1": [
+        "Выставочный зал открыт до шести.",
+        "Ko'rgazma zali oltigacha ochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "концертный зал",
+      "p": "noun",
+      "g": "m",
+      "st": "конце́ртный зал",
+      "tr": "konsert zali",
+      "a1": [
+        "Концертный зал очень большой.",
+        "Konsert zali juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "филармония",
+      "p": "noun",
+      "g": "f",
+      "st": "филармо́ния",
+      "tr": "filarmoniya",
+      "a1": [
+        "Вечером мы идём в филармонию.",
+        "Kechqurun biz filarmoniyaga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "консерватория",
+      "p": "noun",
+      "g": "f",
+      "st": "консервато́рия",
+      "tr": "konservatoriya",
+      "a1": [
+        "Моя сестра учится в консерватории.",
+        "Singlim konservatoriyada o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прачечная",
+      "p": "noun",
+      "g": "f",
+      "st": "пра́чечная",
+      "tr": "kir yuvish xonasi (korxonasi)",
+      "a1": [
+        "Прачечная работает до вечера.",
+        "Kir yuvish korxonasi kechgacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "химчистка",
+      "p": "noun",
+      "g": "f",
+      "st": "химчи́стка",
+      "tr": "kimyoviy tozalash (joyi)",
+      "a1": [
+        "Я отнёс куртку в химчистку.",
+        "Men kurtkani kimyoviy tozalashga olib bordim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "булочная",
+      "p": "noun",
+      "g": "f",
+      "st": "бу́лочная",
+      "tr": "non do'koni",
+      "a1": [
+        "Булочная открывается в семь.",
+        "Non do'koni yettida ochiladi."
+      ],
+      "syn": [
+        "пекарня"
+      ],
+      "ant": []
+    },
+    {
+      "w": "фасад",
+      "p": "noun",
+      "g": "m",
+      "st": "фаса́д",
+      "tr": "fasad, binoning old tomoni",
+      "a1": [
+        "У здания красивый фасад.",
+        "Binoning fasadi chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колонна",
+      "p": "noun",
+      "g": "f",
+      "st": "коло́нна",
+      "tr": "ustun",
+      "a1": [
+        "У театра белые колонны.",
+        "Teatrning oq ustunlari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арка",
+      "p": "noun",
+      "g": "f",
+      "st": "а́рка",
+      "tr": "ark, ravoq",
+      "a1": [
+        "Мы прошли через арку.",
+        "Biz ravoq ostidan o'tdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ограда",
+      "p": "noun",
+      "g": "f",
+      "st": "огра́да",
+      "tr": "to'siq, panjara",
+      "a1": [
+        "Вокруг парка высокая ограда.",
+        "Bog' atrofida baland panjara bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детская площадка",
+      "p": "noun",
+      "g": "f",
+      "st": "де́тская площа́дка",
+      "tr": "bolalar maydonchasi",
+      "a1": [
+        "Дети играют на детской площадке.",
+        "Bolalar bolalar maydonchasida o'ynashyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "архитектура",
+      "p": "noun",
+      "g": "f",
+      "st": "архитекту́ра",
+      "tr": "arxitektura, me'morchilik",
+      "a1": [
+        "Мне нравится архитектура Бухары.",
+        "Menga Buxoro me'morchiligi yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сооружение",
+      "p": "noun",
+      "g": "n",
+      "st": "сооруже́ние",
+      "tr": "inshoot",
+      "a1": [
+        "Это древнее сооружение.",
+        "Bu qadimiy inshoot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кирпичный",
+      "p": "adjective",
+      "st": "кирпи́чный",
+      "tr": "g'ishtli, g'ishtdan",
+      "a1": [
+        "Это кирпичный дом.",
+        "Bu g'ishtli uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "осмотреть",
+      "p": "verb",
+      "st": "осмотре́ть",
+      "tr": "ko'zdan kechirmoq, tomosha qilmoq",
+      "a1": [
+        "Мы осмотрели старую крепость.",
+        "Biz eski qal'ani tomosha qildik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "осматривать",
+        "uz": "ko'zdan kechirmoq",
+        "fut": [
+          "осмотрю",
+          "осмотришь",
+          "осмотрит",
+          "осмотрим",
+          "осмотрите",
+          "осмотрят"
+        ],
+        "past": [
+          "осмотрел",
+          "осмотрела",
+          "осмотрело",
+          "осмотрели"
+        ]
+      }
+    },
+    {
+      "w": "вывеска",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́веска",
+      "tr": "peshlavha",
+      "a1": [
+        "Над дверью новая вывеска.",
+        "Eshik ustida yangi peshlavha."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обсерватория",
+      "p": "noun",
+      "g": "f",
+      "st": "обсервато́рия",
+      "tr": "rasadxona",
+      "a1": [
+        "В Самарканде есть старая обсерватория.",
+        "Samarqandda eski rasadxona bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дом культуры",
+      "p": "noun",
+      "g": "m",
+      "st": "дом культу́ры",
+      "tr": "madaniyat uyi",
+      "a1": [
+        "В доме культуры идёт концерт.",
+        "Madaniyat uyida konsert bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ботанический сад",
+      "p": "noun",
+      "g": "m",
+      "st": "ботани́ческий сад",
+      "tr": "botanika bog'i",
+      "a1": [
+        "Мы гуляли в ботаническом саду.",
+        "Biz botanika bog'ida sayr qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аквапарк",
+      "p": "noun",
+      "g": "m",
+      "st": "аквапа́рк",
+      "tr": "akvapark",
+      "a1": [
+        "Летом мы ходим в аквапарк.",
+        "Yozda biz akvaparkka boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парк развлечений",
+      "p": "noun",
+      "g": "m",
+      "st": "парк развлече́ний",
+      "tr": "attraksionlar bog'i",
+      "a1": [
+        "Дети любят парк развлечений.",
+        "Bolalar attraksionlar bog'ini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аттракцион",
+      "p": "noun",
+      "g": "m",
+      "st": "аттракцио́н",
+      "tr": "attraksion",
+      "a1": [
+        "Этот аттракцион очень быстрый.",
+        "Bu attraksion juda tez."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колесо обозрения",
+      "p": "noun",
+      "g": "n",
+      "st": "колесо́ обозре́ния",
+      "tr": "charxpalak, aylanma g'ildirak",
+      "a1": [
+        "Мы катались на колесе обозрения.",
+        "Biz charxpalakda uchdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каток",
+      "p": "noun",
+      "g": "m",
+      "st": "като́к",
+      "tr": "muz maydoni, katok",
+      "a1": [
+        "Зимой мы ходим на каток.",
+        "Qishda biz muz maydoniga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бизнес-центр",
+      "p": "noun",
+      "g": "m",
+      "st": "би́знес-це́нтр",
+      "tr": "biznes markaz",
+      "a1": [
+        "Мой офис в бизнес-центре.",
+        "Mening ofisim biznes markazda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "учреждение",
+      "p": "noun",
+      "g": "n",
+      "st": "учрежде́ние",
+      "tr": "muassasa",
+      "a1": [
+        "Это государственное учреждение.",
+        "Bu davlat muassasasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холл",
+      "p": "noun",
+      "g": "m",
+      "st": "холл",
+      "tr": "xoll, kiraverish zali",
+      "a1": [
+        "Встретимся в холле гостиницы.",
+        "Mehmonxona xollida uchrashamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мемориал",
+      "p": "noun",
+      "g": "m",
+      "st": "мемориа́л",
+      "tr": "memorial, yodgorlik majmuasi",
+      "a1": [
+        "Мы положили цветы у мемориала.",
+        "Biz yodgorlik majmuasi oldiga gul qo'ydik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кукольный театр",
+      "p": "noun",
+      "g": "m",
+      "st": "ку́кольный теа́тр",
+      "tr": "qo'g'irchoq teatri",
+      "a1": [
+        "Дети смотрят спектакль в кукольном театре.",
+        "Bolalar qo'g'irchoq teatrida spektakl ko'ryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "махалля",
+      "p": "noun",
+      "g": "f",
+      "st": "махалля́",
+      "tr": "mahalla",
+      "a1": [
+        "Наша махалля очень дружная.",
+        "Bizning mahallamiz juda ahil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "караван-сарай",
+      "p": "noun",
+      "g": "m",
+      "st": "карава́н-сара́й",
+      "tr": "karvonsaroy",
+      "a1": [
+        "В Бухаре есть старый караван-сарай.",
+        "Buxoroda eski karvonsaroy bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телебашня",
+      "p": "noun",
+      "g": "f",
+      "st": "телеба́шня",
+      "tr": "teleminora",
+      "a1": [
+        "Телебашня видна издалека.",
+        "Teleminora uzoqdan ko'rinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снести",
+      "p": "verb",
+      "st": "снести́",
+      "tr": "buzib tashlamoq",
+      "a1": [
+        "Старый дом снесли.",
+        "Eski uyni buzib tashlashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "построить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "сносить",
+        "uz": "buzib tashlamoq",
+        "fut": [
+          "снесу",
+          "снесёшь",
+          "снесёт",
+          "снесём",
+          "снесёте",
+          "снесут"
+        ],
+        "past": [
+          "снёс",
+          "снесла",
+          "снесло",
+          "снесли"
+        ]
+      }
+    },
+    {
+      "w": "реставрация",
+      "p": "noun",
+      "g": "f",
+      "st": "реставра́ция",
+      "tr": "ta'mirlash, restavratsiya",
+      "a1": [
+        "Музей закрыт на реставрацию.",
+        "Muzey restavratsiya uchun yopiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "архитектурный",
+      "p": "adjective",
+      "st": "архитекту́рный",
+      "tr": "me'moriy",
+      "a1": [
+        "Это архитектурный памятник.",
+        "Bu me'moriy yodgorlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "одноэтажный",
+      "p": "adjective",
+      "st": "одноэта́жный",
+      "tr": "bir qavatli",
+      "a1": [
+        "У нас одноэтажная школа.",
+        "Bizda bir qavatli maktab bor."
+      ],
+      "syn": [],
+      "ant": [
+        "многоэтажный"
+      ]
+    },
+    {
+      "w": "дворец спорта",
+      "p": "noun",
+      "g": "m",
+      "st": "дворе́ц спо́рта",
+      "tr": "sport saroyi",
+      "a1": [
+        "Во дворце спорта идёт матч.",
+        "Sport saroyida o'yin bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высотка",
+      "p": "noun",
+      "g": "f",
+      "st": "высо́тка",
+      "tr": "baland bino",
+      "a1": [
+        "Из высотки виден весь город.",
+        "Baland binodan butun shahar ko'rinadi."
+      ],
+      "syn": [
+        "небоскрёб"
+      ],
+      "ant": []
+    },
+    {
+      "w": "шпиль",
+      "p": "noun",
+      "g": "m",
+      "st": "шпиль",
+      "tr": "shpil, uchli tom",
+      "a1": [
+        "У башни высокий шпиль.",
+        "Minoraning baland shpili bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ломбард",
+      "p": "noun",
+      "g": "m",
+      "st": "ломба́рд",
+      "tr": "lombard",
+      "a1": [
+        "Ломбард находится рядом с банком.",
+        "Lombard bank yonida joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "павильон",
+      "p": "noun",
+      "g": "m",
+      "st": "павильо́н",
+      "tr": "pavilon",
+      "a1": [
+        "В парке новый павильон.",
+        "Bog'da yangi pavilon bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арена",
+      "p": "noun",
+      "g": "f",
+      "st": "аре́на",
+      "tr": "arena, maydon",
+      "a1": [
+        "В цирке круглая арена.",
+        "Sirkda dumaloq arena bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телецентр",
+      "p": "noun",
+      "g": "m",
+      "st": "телеце́нтр",
+      "tr": "telemarkaz",
+      "a1": [
+        "Мой брат работает в телецентре.",
+        "Akam telemarkazda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спортивный комплекс",
+      "p": "noun",
+      "g": "m",
+      "st": "спорти́вный ко́мплекс",
+      "tr": "sport majmuasi",
+      "a1": [
+        "Рядом с домом новый спортивный комплекс.",
+        "Uy yonida yangi sport majmuasi bor."
+      ],
+      "syn": [],
+      "ant": []
     }
   ],
-  "extra": {}
+  "extra": {
+    "построить": {
+      "p": "verb",
+      "st": "постро́ить",
+      "tr": "qurmoq"
+    }
+  }
 }

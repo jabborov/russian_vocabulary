@@ -1,0 +1,1669 @@
+{
+  "slug": "location-and-direction",
+  "title": "Расположение и направление",
+  "title_uz": "Joylashuv va yo'nalish",
+  "desc": "Position and direction: places, sides, distance, near and far, inside and outside, left and right, up and down.",
+  "words": [
+    {
+      "w": "положение",
+      "p": "noun",
+      "g": "n",
+      "st": "положе́ние",
+      "tr": "holat, joylashuv",
+      "a1": [
+        "Измени положение тела.",
+        "Tana holatini o'zgartir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "расположение",
+      "p": "noun",
+      "g": "n",
+      "st": "расположе́ние",
+      "tr": "joylashuv",
+      "a1": [
+        "Мне нравится расположение квартиры.",
+        "Menga kvartiraning joylashuvi yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "местоположение",
+      "p": "noun",
+      "g": "n",
+      "st": "местоположе́ние",
+      "tr": "joylashuv, turgan joy",
+      "a1": [
+        "Отправь мне своё местоположение.",
+        "Menga joylashuvingni yubor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "направление",
+      "p": "noun",
+      "g": "n",
+      "st": "направле́ние",
+      "tr": "yo'nalish",
+      "a1": [
+        "Мы идём в правильном направлении.",
+        "Biz to'g'ri yo'nalishda ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обратная сторона",
+      "p": "noun",
+      "g": "f",
+      "st": "обра́тная сторона́",
+      "tr": "orqa tomon, teskari tomon",
+      "a1": [
+        "Пиши на обратной стороне.",
+        "Orqa tomoniga yoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стороны света",
+      "p": "noun",
+      "g": "pl",
+      "st": "сто́роны све́та",
+      "tr": "dunyo tomonlari",
+      "a1": [
+        "Назови четыре стороны света.",
+        "To'rtta dunyo tomonini ayt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "середина",
+      "p": "noun",
+      "g": "f",
+      "st": "середи́на",
+      "tr": "o'rta",
+      "a1": [
+        "Стол стоит в середине комнаты.",
+        "Stol xonaning o'rtasida turibdi."
+      ],
+      "syn": [],
+      "ant": [
+        "край"
+      ]
+    },
+    {
+      "w": "край",
+      "p": "noun",
+      "g": "m",
+      "st": "край",
+      "tr": "chet, qirg'oq",
+      "a1": [
+        "Не стой на краю.",
+        "Chetda turma."
+      ],
+      "syn": [],
+      "ant": [
+        "середина"
+      ]
+    },
+    {
+      "w": "верх",
+      "p": "noun",
+      "g": "m",
+      "st": "верх",
+      "tr": "tepa, yuqori qism",
+      "a1": [
+        "Верх коробки открыт.",
+        "Qutining tepasi ochiq."
+      ],
+      "syn": [],
+      "ant": [
+        "низ"
+      ]
+    },
+    {
+      "w": "низ",
+      "p": "noun",
+      "g": "m",
+      "st": "низ",
+      "tr": "past, pastki qism",
+      "a1": [
+        "Низ стены грязный.",
+        "Devorning pasti iflos."
+      ],
+      "syn": [],
+      "ant": [
+        "верх"
+      ]
+    },
+    {
+      "w": "бок",
+      "p": "noun",
+      "g": "m",
+      "st": "бок",
+      "tr": "yon, biqin",
+      "a1": [
+        "Он спит на боку.",
+        "U yonboshlab uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ориентир",
+      "p": "noun",
+      "g": "m",
+      "st": "ориенти́р",
+      "tr": "mo'ljal",
+      "a1": [
+        "Мечеть — хороший ориентир.",
+        "Masjid — yaxshi mo'ljal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "окрестность",
+      "p": "noun",
+      "g": "f",
+      "st": "окре́стность",
+      "tr": "atrof, tevarak",
+      "a1": [
+        "Окрестности города очень красивые.",
+        "Shahar atrofi juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зона",
+      "p": "noun",
+      "g": "f",
+      "st": "зо́на",
+      "tr": "zona, hudud",
+      "a1": [
+        "Это зона отдыха.",
+        "Bu dam olish zonasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "позиция",
+      "p": "noun",
+      "g": "f",
+      "st": "пози́ция",
+      "tr": "pozitsiya, o'rin",
+      "a1": [
+        "Займи свою позицию.",
+        "O'z o'rningni egalla."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "координаты",
+      "p": "noun",
+      "g": "pl",
+      "st": "координа́ты",
+      "tr": "koordinatalar",
+      "a1": [
+        "Запиши координаты места.",
+        "Joyning koordinatalarini yozib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "основание",
+      "p": "noun",
+      "g": "n",
+      "st": "основа́ние",
+      "tr": "asos, tag",
+      "a1": [
+        "Основание башни широкое.",
+        "Minoraning asosi keng."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дно",
+      "p": "noun",
+      "g": "n",
+      "st": "дно",
+      "tr": "tub",
+      "a1": [
+        "Я вижу дно реки.",
+        "Men daryoning tubini ko'ryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фон",
+      "p": "noun",
+      "g": "m",
+      "st": "фон",
+      "tr": "fon, orqa ko'rinish",
+      "a1": [
+        "Мы сделали фото на фоне гор.",
+        "Biz tog'lar fonida surat oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "северо-запад",
+      "p": "noun",
+      "g": "m",
+      "st": "се́веро-за́пад",
+      "tr": "shimoli-g'arb",
+      "a1": [
+        "Город на северо-западе.",
+        "Shahar shimoli-g'arbda."
+      ],
+      "syn": [],
+      "ant": [
+        "юго-восток"
+      ]
+    },
+    {
+      "w": "северо-восток",
+      "p": "noun",
+      "g": "m",
+      "st": "се́веро-восто́к",
+      "tr": "shimoli-sharq",
+      "a1": [
+        "Ветер дует с северо-востока.",
+        "Shamol shimoli-sharqdan esyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "юго-запад"
+      ]
+    },
+    {
+      "w": "юго-запад",
+      "p": "noun",
+      "g": "m",
+      "st": "ю́го-за́пад",
+      "tr": "janubi-g'arb",
+      "a1": [
+        "Деревня на юго-западе.",
+        "Qishloq janubi-g'arbda."
+      ],
+      "syn": [],
+      "ant": [
+        "северо-восток"
+      ]
+    },
+    {
+      "w": "юго-восток",
+      "p": "noun",
+      "g": "m",
+      "st": "ю́го-восто́к",
+      "tr": "janubi-sharq",
+      "a1": [
+        "Мы едем на юго-восток.",
+        "Biz janubi-sharqqa ketyapmiz."
+      ],
+      "syn": [],
+      "ant": [
+        "северо-запад"
+      ]
+    },
+    {
+      "w": "правый",
+      "p": "adjective",
+      "st": "пра́вый",
+      "tr": "o'ng",
+      "a1": [
+        "Дай правую руку.",
+        "O'ng qo'lingni ber."
+      ],
+      "syn": [],
+      "ant": [
+        "левый"
+      ]
+    },
+    {
+      "w": "левый",
+      "p": "adjective",
+      "st": "ле́вый",
+      "tr": "chap",
+      "a1": [
+        "Левая дверь открыта.",
+        "Chap eshik ochiq."
+      ],
+      "syn": [],
+      "ant": [
+        "правый"
+      ]
+    },
+    {
+      "w": "далёкий",
+      "p": "adjective",
+      "st": "далёкий",
+      "tr": "uzoq, olis",
+      "a1": [
+        "Это далёкая страна.",
+        "Bu uzoq mamlakat."
+      ],
+      "syn": [
+        "дальний"
+      ],
+      "ant": [
+        "близкий"
+      ]
+    },
+    {
+      "w": "дальний",
+      "p": "adjective",
+      "st": "да́льний",
+      "tr": "olis, uzoqdagi",
+      "a1": [
+        "Мы едем в дальний город.",
+        "Biz olis shaharga ketyapmiz."
+      ],
+      "syn": [
+        "далёкий"
+      ],
+      "ant": [
+        "ближний"
+      ]
+    },
+    {
+      "w": "ближний",
+      "p": "adjective",
+      "st": "бли́жний",
+      "tr": "yaqindagi",
+      "a1": [
+        "Мы пошли в ближний парк.",
+        "Biz yaqindagi bog'ga bordik."
+      ],
+      "syn": [],
+      "ant": [
+        "дальний"
+      ]
+    },
+    {
+      "w": "отдалённый",
+      "p": "adjective",
+      "st": "отдалённый",
+      "tr": "olis, chekka",
+      "a1": [
+        "Он живёт в отдалённой деревне.",
+        "U olis qishloqda yashaydi."
+      ],
+      "syn": [
+        "далёкий"
+      ],
+      "ant": []
+    },
+    {
+      "w": "передний",
+      "p": "adjective",
+      "st": "пере́дний",
+      "tr": "old, oldingi",
+      "a1": [
+        "Сядь на переднее сиденье.",
+        "Oldingi o'rindiqqa o'tir."
+      ],
+      "syn": [],
+      "ant": [
+        "задний"
+      ]
+    },
+    {
+      "w": "задний",
+      "p": "adjective",
+      "st": "за́дний",
+      "tr": "orqa, orqadagi",
+      "a1": [
+        "Задняя дверь закрыта.",
+        "Orqa eshik yopiq."
+      ],
+      "syn": [],
+      "ant": [
+        "передний"
+      ]
+    },
+    {
+      "w": "верхний",
+      "p": "adjective",
+      "st": "ве́рхний",
+      "tr": "yuqori, ustki",
+      "a1": [
+        "Книга на верхней полке.",
+        "Kitob yuqori tokchada."
+      ],
+      "syn": [],
+      "ant": [
+        "нижний"
+      ]
+    },
+    {
+      "w": "нижний",
+      "p": "adjective",
+      "st": "ни́жний",
+      "tr": "pastki, quyi",
+      "a1": [
+        "Обувь на нижней полке.",
+        "Poyabzal pastki tokchada."
+      ],
+      "syn": [],
+      "ant": [
+        "верхний"
+      ]
+    },
+    {
+      "w": "боковой",
+      "p": "adjective",
+      "st": "боково́й",
+      "tr": "yon, yondagi",
+      "a1": [
+        "Выход через боковую дверь.",
+        "Chiqish yon eshikdan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "внутренний",
+      "p": "adjective",
+      "st": "вну́тренний",
+      "tr": "ichki",
+      "a1": [
+        "Это внутренний двор.",
+        "Bu ichki hovli."
+      ],
+      "syn": [],
+      "ant": [
+        "внешний"
+      ]
+    },
+    {
+      "w": "внешний",
+      "p": "adjective",
+      "st": "вне́шний",
+      "tr": "tashqi",
+      "a1": [
+        "Внешняя стена белая.",
+        "Tashqi devor oq."
+      ],
+      "syn": [
+        "наружный"
+      ],
+      "ant": [
+        "внутренний"
+      ]
+    },
+    {
+      "w": "наружный",
+      "p": "adjective",
+      "st": "нару́жный",
+      "tr": "tashqi",
+      "a1": [
+        "Наружная дверь железная.",
+        "Tashqi eshik temir."
+      ],
+      "syn": [
+        "внешний"
+      ],
+      "ant": [
+        "внутренний"
+      ]
+    },
+    {
+      "w": "противоположный",
+      "p": "adjective",
+      "st": "противополо́жный",
+      "tr": "qarama-qarshi",
+      "a1": [
+        "Он на противоположной стороне.",
+        "U qarama-qarshi tomonda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "угловой",
+      "p": "adjective",
+      "st": "углово́й",
+      "tr": "burchakdagi",
+      "a1": [
+        "Мы живём в угловом доме.",
+        "Biz burchakdagi uyda yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крайний",
+      "p": "adjective",
+      "st": "кра́йний",
+      "tr": "eng chetdagi, chekka",
+      "a1": [
+        "Я сижу на крайнем месте.",
+        "Men eng chetdagi joyda o'tiraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глубокий",
+      "p": "adjective",
+      "st": "глубо́кий",
+      "tr": "chuqur",
+      "a1": [
+        "Это глубокое место.",
+        "Bu chuqur joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "справа",
+      "p": "adverb",
+      "st": "спра́ва",
+      "tr": "o'ngda, o'ng tomonda",
+      "a1": [
+        "Аптека справа.",
+        "Dorixona o'ng tomonda."
+      ],
+      "syn": [],
+      "ant": [
+        "слева"
+      ]
+    },
+    {
+      "w": "слева",
+      "p": "adverb",
+      "st": "сле́ва",
+      "tr": "chapda, chap tomonda",
+      "a1": [
+        "Слева большое окно.",
+        "Chap tomonda katta deraza."
+      ],
+      "syn": [],
+      "ant": [
+        "справа"
+      ]
+    },
+    {
+      "w": "вправо",
+      "p": "adverb",
+      "st": "впра́во",
+      "tr": "o'ngga",
+      "a1": [
+        "Посмотри вправо.",
+        "O'ngga qara."
+      ],
+      "syn": [
+        "направо"
+      ],
+      "ant": [
+        "влево"
+      ]
+    },
+    {
+      "w": "влево",
+      "p": "adverb",
+      "st": "вле́во",
+      "tr": "chapga",
+      "a1": [
+        "Машина повернула влево.",
+        "Mashina chapga burildi."
+      ],
+      "syn": [
+        "налево"
+      ],
+      "ant": [
+        "вправо"
+      ]
+    },
+    {
+      "w": "вперёд",
+      "p": "adverb",
+      "st": "вперёд",
+      "tr": "oldinga",
+      "a1": [
+        "Идите вперёд.",
+        "Oldinga yuring."
+      ],
+      "syn": [],
+      "ant": [
+        "назад"
+      ]
+    },
+    {
+      "w": "назад",
+      "p": "adverb",
+      "st": "наза́д",
+      "tr": "orqaga",
+      "a1": [
+        "Не смотри назад.",
+        "Orqaga qarama."
+      ],
+      "syn": [],
+      "ant": [
+        "вперёд"
+      ]
+    },
+    {
+      "w": "наверх",
+      "p": "adverb",
+      "st": "наве́рх",
+      "tr": "yuqoriga, tepaga",
+      "a1": [
+        "Поднимись наверх.",
+        "Yuqoriga chiq."
+      ],
+      "syn": [
+        "вверх"
+      ],
+      "ant": [
+        "вниз"
+      ]
+    },
+    {
+      "w": "вверху",
+      "p": "adverb",
+      "st": "вверху́",
+      "tr": "yuqorida, tepada",
+      "a1": [
+        "Вверху висит лампа.",
+        "Tepada chiroq osilib turibdi."
+      ],
+      "syn": [
+        "наверху"
+      ],
+      "ant": [
+        "внизу"
+      ]
+    },
+    {
+      "w": "сверху",
+      "p": "adverb",
+      "st": "све́рху",
+      "tr": "yuqoridan, tepadan",
+      "a1": [
+        "Сверху видно весь город.",
+        "Tepadan butun shahar ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [
+        "снизу"
+      ]
+    },
+    {
+      "w": "снизу",
+      "p": "adverb",
+      "st": "сни́зу",
+      "tr": "pastdan",
+      "a1": [
+        "Снизу дом кажется большим.",
+        "Pastdan uy katta ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [
+        "сверху"
+      ]
+    },
+    {
+      "w": "спереди",
+      "p": "adverb",
+      "st": "спе́реди",
+      "tr": "oldida, old tomonda",
+      "a1": [
+        "Спереди сидит водитель.",
+        "Oldinda haydovchi o'tiradi."
+      ],
+      "syn": [],
+      "ant": [
+        "сзади"
+      ]
+    },
+    {
+      "w": "сзади",
+      "p": "adverb",
+      "st": "сза́ди",
+      "tr": "orqada, orqa tomonda",
+      "a1": [
+        "Сзади сидят дети.",
+        "Orqada bolalar o'tiribdi."
+      ],
+      "syn": [],
+      "ant": [
+        "спереди"
+      ]
+    },
+    {
+      "w": "впереди",
+      "p": "adverb",
+      "st": "впереди́",
+      "tr": "oldinda",
+      "a1": [
+        "Впереди большая река.",
+        "Oldinda katta daryo bor."
+      ],
+      "syn": [],
+      "ant": [
+        "позади"
+      ]
+    },
+    {
+      "w": "позади",
+      "p": "adverb",
+      "st": "позади́",
+      "tr": "orqada, ortda",
+      "a1": [
+        "Дом остался позади.",
+        "Uy ortda qoldi."
+      ],
+      "syn": [
+        "сзади"
+      ],
+      "ant": [
+        "впереди"
+      ]
+    },
+    {
+      "w": "сбоку",
+      "p": "adverb",
+      "st": "сбо́ку",
+      "tr": "yonda, yon tomonda",
+      "a1": [
+        "Вход сбоку.",
+        "Kirish yon tomonda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "внутри",
+      "p": "adverb",
+      "st": "внутри́",
+      "tr": "ichida, ichkarida",
+      "a1": [
+        "Внутри тепло.",
+        "Ichkarida issiq."
+      ],
+      "syn": [],
+      "ant": [
+        "снаружи"
+      ]
+    },
+    {
+      "w": "снаружи",
+      "p": "adverb",
+      "st": "снару́жи",
+      "tr": "tashqarida",
+      "a1": [
+        "Снаружи холодно.",
+        "Tashqarida sovuq."
+      ],
+      "syn": [],
+      "ant": [
+        "внутри"
+      ]
+    },
+    {
+      "w": "внутрь",
+      "p": "adverb",
+      "st": "внутрь",
+      "tr": "ichkariga",
+      "a1": [
+        "Заходи внутрь.",
+        "Ichkariga kir."
+      ],
+      "syn": [],
+      "ant": [
+        "наружу"
+      ]
+    },
+    {
+      "w": "наружу",
+      "p": "adverb",
+      "st": "нару́жу",
+      "tr": "tashqariga",
+      "a1": [
+        "Кошка вышла наружу.",
+        "Mushuk tashqariga chiqdi."
+      ],
+      "syn": [],
+      "ant": [
+        "внутрь"
+      ]
+    },
+    {
+      "w": "изнутри",
+      "p": "adverb",
+      "st": "изнутри́",
+      "tr": "ichkaridan",
+      "a1": [
+        "Дверь закрыта изнутри.",
+        "Eshik ichkaridan yopilgan."
+      ],
+      "syn": [],
+      "ant": [
+        "снаружи"
+      ]
+    },
+    {
+      "w": "кругом",
+      "p": "adverb",
+      "st": "круго́м",
+      "tr": "atrofda, hamma yoqda",
+      "a1": [
+        "Кругом было тихо.",
+        "Atrof jimjit edi."
+      ],
+      "syn": [
+        "вокруг"
+      ],
+      "ant": []
+    },
+    {
+      "w": "напротив",
+      "p": "adverb",
+      "st": "напро́тив",
+      "tr": "qarshisida, ro'parasida",
+      "a1": [
+        "Школа прямо напротив.",
+        "Maktab naq ro'parada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посередине",
+      "p": "adverb",
+      "st": "посереди́не",
+      "tr": "o'rtada",
+      "a1": [
+        "Посередине стоит стол.",
+        "O'rtada stol turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поблизости",
+      "p": "adverb",
+      "st": "поблизо́сти",
+      "tr": "yaqin atrofda",
+      "a1": [
+        "Поблизости есть кафе.",
+        "Yaqin atrofda kafe bor."
+      ],
+      "syn": [
+        "неподалёку"
+      ],
+      "ant": [
+        "вдали"
+      ]
+    },
+    {
+      "w": "неподалёку",
+      "p": "adverb",
+      "st": "неподалёку",
+      "tr": "yaqinda, uzoq emas joyda",
+      "a1": [
+        "Мы живём неподалёку.",
+        "Biz yaqin joyda yashaymiz."
+      ],
+      "syn": [
+        "поблизости"
+      ],
+      "ant": []
+    },
+    {
+      "w": "недалеко",
+      "p": "adverb",
+      "st": "недалеко́",
+      "tr": "uzoq emas, yaqin",
+      "a1": [
+        "Вокзал недалеко.",
+        "Vokzal uzoq emas."
+      ],
+      "syn": [
+        "близко"
+      ],
+      "ant": [
+        "далеко"
+      ]
+    },
+    {
+      "w": "вблизи",
+      "p": "adverb",
+      "st": "вблизи́",
+      "tr": "yaqindan, yaqinda",
+      "a1": [
+        "Вблизи он выглядит старым.",
+        "Yaqindan u eski ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [
+        "вдали"
+      ]
+    },
+    {
+      "w": "вдали",
+      "p": "adverb",
+      "st": "вдали́",
+      "tr": "uzoqda",
+      "a1": [
+        "Вдали видны горы.",
+        "Uzoqda tog'lar ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [
+        "вблизи"
+      ]
+    },
+    {
+      "w": "вдаль",
+      "p": "adverb",
+      "st": "вдаль",
+      "tr": "uzoqqa",
+      "a1": [
+        "Он смотрит вдаль.",
+        "U uzoqqa qarayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "издалека",
+      "p": "adverb",
+      "st": "издалека́",
+      "tr": "uzoqdan",
+      "a1": [
+        "Я вижу тебя издалека.",
+        "Men seni uzoqdan ko'ryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оттуда",
+      "p": "adverb",
+      "st": "отту́да",
+      "tr": "u yerdan, o'sha yerdan",
+      "a1": [
+        "Он приехал оттуда вчера.",
+        "U kecha o'sha yerdan keldi."
+      ],
+      "syn": [],
+      "ant": [
+        "туда"
+      ]
+    },
+    {
+      "w": "отсюда",
+      "p": "adverb",
+      "st": "отсю́да",
+      "tr": "bu yerdan, shu yerdan",
+      "a1": [
+        "Отсюда видно море.",
+        "Bu yerdan dengiz ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [
+        "сюда"
+      ]
+    },
+    {
+      "w": "всюду",
+      "p": "adverb",
+      "st": "всю́ду",
+      "tr": "hamma joyda",
+      "a1": [
+        "Всюду лежит снег.",
+        "Hamma joyda qor yotibdi."
+      ],
+      "syn": [
+        "везде"
+      ],
+      "ant": [
+        "нигде"
+      ]
+    },
+    {
+      "w": "поперёк",
+      "p": "adverb",
+      "st": "поперёк",
+      "tr": "ko'ndalangiga",
+      "a1": [
+        "Машина стоит поперёк дороги.",
+        "Mashina yo'lga ko'ndalang turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "навстречу",
+      "p": "adverb",
+      "st": "навстре́чу",
+      "tr": "qarshi, ro'paradan",
+      "a1": [
+        "Он идёт мне навстречу.",
+        "U menga qarab kelyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по часовой стрелке",
+      "p": "phrase",
+      "st": "по часово́й стре́лке",
+      "tr": "soat mili bo'ylab",
+      "a1": [
+        "Поверни ключ по часовой стрелке.",
+        "Kalitni soat mili bo'ylab bur."
+      ],
+      "syn": [],
+      "ant": [
+        "против часовой стрелки"
+      ]
+    },
+    {
+      "w": "против часовой стрелки",
+      "p": "phrase",
+      "st": "про́тив часово́й стре́лки",
+      "tr": "soat miliga teskari",
+      "a1": [
+        "Иди против часовой стрелки.",
+        "Soat miliga teskari yur."
+      ],
+      "syn": [],
+      "ant": [
+        "по часовой стрелке"
+      ]
+    },
+    {
+      "w": "указать",
+      "p": "verb",
+      "st": "указа́ть",
+      "tr": "ko'rsatmoq",
+      "a1": [
+        "Укажи мне дорогу.",
+        "Menga yo'lni ko'rsat."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "указывать",
+        "uz": "ko'rsatmoq",
+        "fut": [
+          "укажу",
+          "укажешь",
+          "укажет",
+          "укажем",
+          "укажете",
+          "укажут"
+        ],
+        "past": [
+          "указал",
+          "указала",
+          "указало",
+          "указали"
+        ]
+      }
+    },
+    {
+      "w": "указывать",
+      "p": "verb",
+      "st": "ука́зывать",
+      "tr": "ko'rsatmoq",
+      "a1": [
+        "Стрелка указывает на юг.",
+        "Strelka janubni ko'rsatyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "указать",
+        "uz": "ko'rsatmoq",
+        "pres": [
+          "указываю",
+          "указываешь",
+          "указывает",
+          "указываем",
+          "указываете",
+          "указывают"
+        ],
+        "past": [
+          "указывал",
+          "указывала",
+          "указывало",
+          "указывали"
+        ]
+      }
+    },
+    {
+      "w": "ориентироваться",
+      "p": "verb",
+      "st": "ориенти́роваться",
+      "tr": "mo'ljal olmoq, yo'lni topa olmoq",
+      "a1": [
+        "Я хорошо ориентируюсь здесь.",
+        "Men bu yerda yo'lni yaxshi topaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сориентироваться",
+        "uz": "mo'ljal olmoq",
+        "pres": [
+          "ориентируюсь",
+          "ориентируешься",
+          "ориентируется",
+          "ориентируемся",
+          "ориентируетесь",
+          "ориентируются"
+        ],
+        "past": [
+          "ориентировался",
+          "ориентировалась",
+          "ориентировалось",
+          "ориентировались"
+        ]
+      }
+    },
+    {
+      "w": "приближаться",
+      "p": "verb",
+      "st": "приближа́ться",
+      "tr": "yaqinlashmoq",
+      "a1": [
+        "Поезд приближается к станции.",
+        "Poyezd bekatga yaqinlashyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "удаляться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "приблизиться",
+        "uz": "yaqinlashmoq",
+        "pres": [
+          "приближаюсь",
+          "приближаешься",
+          "приближается",
+          "приближаемся",
+          "приближаетесь",
+          "приближаются"
+        ],
+        "past": [
+          "приближался",
+          "приближалась",
+          "приближалось",
+          "приближались"
+        ]
+      }
+    },
+    {
+      "w": "приблизиться",
+      "p": "verb",
+      "st": "прибли́зиться",
+      "tr": "yaqinlashmoq",
+      "a1": [
+        "Собака приблизилась ко мне.",
+        "It menga yaqinlashdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "приближаться",
+        "uz": "yaqinlashmoq",
+        "fut": [
+          "приближусь",
+          "приблизишься",
+          "приблизится",
+          "приблизимся",
+          "приблизитесь",
+          "приблизятся"
+        ],
+        "past": [
+          "приблизился",
+          "приблизилась",
+          "приблизилось",
+          "приблизились"
+        ]
+      }
+    },
+    {
+      "w": "удаляться",
+      "p": "verb",
+      "st": "удаля́ться",
+      "tr": "uzoqlashmoq",
+      "a1": [
+        "Корабль удаляется от берега.",
+        "Kema qirg'oqdan uzoqlashyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "приближаться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "удалиться",
+        "uz": "uzoqlashmoq",
+        "pres": [
+          "удаляюсь",
+          "удаляешься",
+          "удаляется",
+          "удаляемся",
+          "удаляетесь",
+          "удаляются"
+        ],
+        "past": [
+          "удалялся",
+          "удалялась",
+          "удалялось",
+          "удалялись"
+        ]
+      }
+    },
+    {
+      "w": "висеть",
+      "p": "verb",
+      "st": "висе́ть",
+      "tr": "osilib turmoq",
+      "a1": [
+        "Картина висит на стене.",
+        "Rasm devorda osilib turibdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "osilib turmoq",
+        "pres": [
+          "вишу",
+          "висишь",
+          "висит",
+          "висим",
+          "висите",
+          "висят"
+        ],
+        "past": [
+          "висел",
+          "висела",
+          "висело",
+          "висели"
+        ]
+      }
+    },
+    {
+      "w": "направиться",
+      "p": "verb",
+      "st": "напра́виться",
+      "tr": "yo'l olmoq, yo'naltirmoq",
+      "a1": [
+        "Мы направились к реке.",
+        "Biz daryo tomon yo'l oldik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "направляться",
+        "uz": "yo'l olmoq",
+        "fut": [
+          "направлюсь",
+          "направишься",
+          "направится",
+          "направимся",
+          "направитесь",
+          "направятся"
+        ],
+        "past": [
+          "направился",
+          "направилась",
+          "направилось",
+          "направились"
+        ]
+      }
+    },
+    {
+      "w": "даль",
+      "p": "noun",
+      "g": "f",
+      "st": "даль",
+      "tr": "olislik, uzoqlik",
+      "a1": [
+        "Я люблю морскую даль.",
+        "Men dengizning olis manzarasini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "передний план",
+      "p": "noun",
+      "g": "m",
+      "st": "пере́дний план",
+      "tr": "oldingi plan",
+      "a1": [
+        "На переднем плане цветы.",
+        "Oldingi planda gullar."
+      ],
+      "syn": [],
+      "ant": [
+        "задний план"
+      ]
+    },
+    {
+      "w": "задний план",
+      "p": "noun",
+      "g": "m",
+      "st": "за́дний план",
+      "tr": "orqa plan",
+      "a1": [
+        "На заднем плане видны горы.",
+        "Orqa planda tog'lar ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [
+        "передний план"
+      ]
+    },
+    {
+      "w": "верхушка",
+      "p": "noun",
+      "g": "f",
+      "st": "верху́шка",
+      "tr": "uchi, tepasi",
+      "a1": [
+        "Кошка сидит на верхушке дерева.",
+        "Mushuk daraxt uchida o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "близлежащий",
+      "p": "adjective",
+      "st": "близлежа́щий",
+      "tr": "yaqin atrofdagi",
+      "a1": [
+        "Мы ходим в близлежащий магазин.",
+        "Biz yaqin atrofdagi do'konga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вдалеке",
+      "p": "adverb",
+      "st": "вдалеке́",
+      "tr": "uzoqda",
+      "a1": [
+        "Вдалеке видна деревня.",
+        "Uzoqda qishloq ko'rinadi."
+      ],
+      "syn": [
+        "вдали"
+      ],
+      "ant": [
+        "вблизи"
+      ]
+    },
+    {
+      "w": "наискосок",
+      "p": "adverb",
+      "st": "наискосо́к",
+      "tr": "qiyalab, diagonal bo'ylab",
+      "a1": [
+        "Мы пошли через поле наискосок.",
+        "Biz daladan qiyalab o'tdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вглубь",
+      "p": "adverb",
+      "st": "вглубь",
+      "tr": "ichkariga, chuqurga",
+      "a1": [
+        "Мы пошли вглубь леса.",
+        "Biz o'rmon ichkarisiga kirdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вбок",
+      "p": "adverb",
+      "st": "вбок",
+      "tr": "yonga, chetga",
+      "a1": [
+        "Сделай шаг вбок.",
+        "Yonga bir qadam qo'y."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вплотную",
+      "p": "adverb",
+      "st": "вплотну́ю",
+      "tr": "yonma-yon, zich",
+      "a1": [
+        "Машины стоят вплотную.",
+        "Mashinalar zich turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "задом наперёд",
+      "p": "phrase",
+      "st": "за́дом наперёд",
+      "tr": "teskari (orqasi oldinga)",
+      "a1": [
+        "Ты надел футболку задом наперёд.",
+        "Sen futbolkani teskari kiyibsan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вверх ногами",
+      "p": "phrase",
+      "st": "вверх нога́ми",
+      "tr": "ostin-ustun, teskari",
+      "a1": [
+        "Картина висит вверх ногами.",
+        "Rasm teskari osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поодаль",
+      "p": "adverb",
+      "st": "по́одаль",
+      "tr": "biroz narida",
+      "a1": [
+        "Он стоял поодаль.",
+        "U biroz narida turdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отовсюду",
+      "p": "adverb",
+      "st": "отовсю́ду",
+      "tr": "hamma joydan, har yerdan",
+      "a1": [
+        "Люди приехали отовсюду.",
+        "Odamlar har yerdan kelishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "со всех сторон",
+      "p": "phrase",
+      "st": "со всех сторо́н",
+      "tr": "har tomondan",
+      "a1": [
+        "Ветер дует со всех сторон.",
+        "Shamol har tomondan esyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в стороне",
+      "p": "phrase",
+      "st": "в стороне́",
+      "tr": "chetda, bir chekkada",
+      "a1": [
+        "Дом стоит в стороне от дороги.",
+        "Uy yo'ldan chetda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в сторону",
+      "p": "phrase",
+      "st": "в сто́рону",
+      "tr": "chetga, tomonga",
+      "a1": [
+        "Отойди в сторону.",
+        "Chetga chiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "издали",
+      "p": "adverb",
+      "st": "и́здали",
+      "tr": "uzoqdan",
+      "a1": [
+        "Я узнал его издали.",
+        "Men uni uzoqdan tanidim."
+      ],
+      "syn": [
+        "издалека"
+      ],
+      "ant": []
+    },
+    {
+      "w": "разместить",
+      "p": "verb",
+      "st": "размести́ть",
+      "tr": "joylashtirmoq",
+      "a1": [
+        "Мы разместили гостей в зале.",
+        "Biz mehmonlarni zalga joylashtirdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "размещать",
+        "uz": "joylashtirmoq",
+        "fut": [
+          "размещу",
+          "разместишь",
+          "разместит",
+          "разместим",
+          "разместите",
+          "разместят"
+        ],
+        "past": [
+          "разместил",
+          "разместила",
+          "разместило",
+          "разместили"
+        ]
+      }
+    },
+    {
+      "w": "размещать",
+      "p": "verb",
+      "st": "размеща́ть",
+      "tr": "joylashtirmoq",
+      "a1": [
+        "Гостиница размещает туристов.",
+        "Mehmonxona sayyohlarni joylashtiradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разместить",
+        "uz": "joylashtirmoq",
+        "pres": [
+          "размещаю",
+          "размещаешь",
+          "размещает",
+          "размещаем",
+          "размещаете",
+          "размещают"
+        ],
+        "past": [
+          "размещал",
+          "размещала",
+          "размещало",
+          "размещали"
+        ]
+      }
+    },
+    {
+      "w": "направлять",
+      "p": "verb",
+      "st": "направля́ть",
+      "tr": "yo'naltirmoq",
+      "a1": [
+        "Полицейский направляет машины.",
+        "Politsiyachi mashinalarni yo'naltiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "направить",
+        "uz": "yo'naltirmoq",
+        "pres": [
+          "направляю",
+          "направляешь",
+          "направляет",
+          "направляем",
+          "направляете",
+          "направляют"
+        ],
+        "past": [
+          "направлял",
+          "направляла",
+          "направляло",
+          "направляли"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

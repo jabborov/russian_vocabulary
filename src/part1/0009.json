@@ -806,6 +806,847 @@
       "ant": [
         "ясно"
       ]
+    },
+    {
+      "w": "ливень",
+      "p": "noun",
+      "g": "m",
+      "st": "ли́вень",
+      "tr": "jala, kuchli yomg'ir",
+      "a1": [
+        "Вчера был сильный ливень.",
+        "Kecha kuchli jala bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "град",
+      "p": "noun",
+      "g": "m",
+      "st": "град",
+      "tr": "do'l",
+      "a1": [
+        "Летом иногда идёт град.",
+        "Yozda ba'zan do'l yog'adi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снежинка",
+      "p": "noun",
+      "g": "f",
+      "st": "снежи́нка",
+      "tr": "qor parchasi",
+      "a1": [
+        "Снежинка упала мне на руку.",
+        "Qor parchasi qo'limga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сугроб",
+      "p": "noun",
+      "g": "m",
+      "st": "сугро́б",
+      "tr": "qor uyumi",
+      "a1": [
+        "Во дворе большой сугроб.",
+        "Hovlida katta qor uyumi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "метель",
+      "p": "noun",
+      "g": "f",
+      "st": "мете́ль",
+      "tr": "bo'ron, qor bo'roni",
+      "a1": [
+        "Ночью была метель.",
+        "Kechasi qor bo'roni bo'ldi."
+      ],
+      "syn": [
+        "вьюга"
+      ],
+      "ant": []
+    },
+    {
+      "w": "гололёд",
+      "p": "noun",
+      "g": "m",
+      "st": "гололёд",
+      "tr": "yaxmalak, muz qoplagan yo'l",
+      "a1": [
+        "Сегодня на улице гололёд.",
+        "Bugun ko'chada yaxmalak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оттепель",
+      "p": "noun",
+      "g": "f",
+      "st": "о́ттепель",
+      "tr": "iliq kunlar, qor erishi",
+      "a1": [
+        "В феврале была оттепель.",
+        "Fevralda iliq kunlar bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иней",
+      "p": "noun",
+      "g": "m",
+      "st": "и́ней",
+      "tr": "qirov",
+      "a1": [
+        "На траве белый иней.",
+        "O'tlarda oq qirov bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роса",
+      "p": "noun",
+      "g": "f",
+      "st": "роса́",
+      "tr": "shudring",
+      "a1": [
+        "Утром на траве роса.",
+        "Ertalab o'tlarda shudring bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лужа",
+      "p": "noun",
+      "g": "f",
+      "st": "лу́жа",
+      "tr": "ko'lmak",
+      "a1": [
+        "Мальчик прыгает в лужу.",
+        "Bola ko'lmakka sakrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "капля",
+      "p": "noun",
+      "g": "f",
+      "st": "ка́пля",
+      "tr": "tomchi",
+      "a1": [
+        "Упала первая капля дождя.",
+        "Yomg'irning birinchi tomchisi tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тень",
+      "p": "noun",
+      "g": "f",
+      "st": "тень",
+      "tr": "soya",
+      "a1": [
+        "Мы сидим в тени.",
+        "Biz soyada o'tiribmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "время года",
+      "p": "noun",
+      "g": "n",
+      "st": "вре́мя го́да",
+      "tr": "yil fasli",
+      "a1": [
+        "Какое сейчас время года?",
+        "Hozir yilning qaysi fasli?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вьюга",
+      "p": "noun",
+      "g": "f",
+      "st": "вью́га",
+      "tr": "qor bo'roni, bo'ron",
+      "a1": [
+        "На улице сильная вьюга.",
+        "Tashqarida kuchli qor bo'roni."
+      ],
+      "syn": [
+        "метель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "заморозки",
+      "p": "noun",
+      "g": "pl",
+      "st": "за́морозки",
+      "tr": "qora sovuq, erta sovuq",
+      "a1": [
+        "Ночью были заморозки.",
+        "Kechasi qora sovuq tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солнышко",
+      "p": "noun",
+      "g": "n",
+      "st": "со́лнышко",
+      "tr": "quyoshcha, quyosh",
+      "a1": [
+        "Вышло солнышко.",
+        "Quyosh chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветерок",
+      "p": "noun",
+      "g": "m",
+      "st": "ветеро́к",
+      "tr": "shabada, yengil shamol",
+      "a1": [
+        "Дует лёгкий ветерок.",
+        "Yengil shabada esyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "термометр",
+      "p": "noun",
+      "g": "m",
+      "st": "термо́метр",
+      "tr": "termometr, issiqlik o'lchagich",
+      "a1": [
+        "Термометр показывает десять градусов.",
+        "Termometr o'n darajani ko'rsatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "луч",
+      "p": "noun",
+      "g": "m",
+      "st": "луч",
+      "tr": "nur",
+      "a1": [
+        "Солнечный луч в окне.",
+        "Derazada quyosh nuri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сосулька",
+      "p": "noun",
+      "g": "f",
+      "st": "сосу́лька",
+      "tr": "osilib turgan muz (sosulka)",
+      "a1": [
+        "На крыше висит сосулька.",
+        "Tomda muz osilib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снеговик",
+      "p": "noun",
+      "g": "m",
+      "st": "снегови́к",
+      "tr": "qordan yasalgan odam",
+      "a1": [
+        "Дети лепят снеговика.",
+        "Bolalar qordan odam yasayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снегопад",
+      "p": "noun",
+      "g": "m",
+      "st": "снегопа́д",
+      "tr": "qor yog'ishi",
+      "a1": [
+        "Вечером начался снегопад.",
+        "Kechqurun qor yog'a boshladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "листопад",
+      "p": "noun",
+      "g": "m",
+      "st": "листопа́д",
+      "tr": "xazonrezgi, barg to'kilishi",
+      "a1": [
+        "В октябре начинается листопад.",
+        "Oktabrda barglar to'kila boshlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "темнота",
+      "p": "noun",
+      "g": "f",
+      "st": "темнота́",
+      "tr": "qorong'ilik",
+      "a1": [
+        "Зимой рано наступает темнота.",
+        "Qishda qorong'ilik erta tushadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "синоптик",
+      "p": "noun",
+      "g": "m",
+      "st": "сино́птик",
+      "tr": "sinoptik, ob-havo bashoratchisi",
+      "a1": [
+        "Синоптик обещает дождь.",
+        "Sinoptik yomg'ir va'da qilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "влажность",
+      "p": "noun",
+      "g": "f",
+      "st": "вла́жность",
+      "tr": "namlik",
+      "a1": [
+        "Сегодня высокая влажность.",
+        "Bugun namlik yuqori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холод",
+      "p": "noun",
+      "g": "m",
+      "st": "хо́лод",
+      "tr": "sovuq",
+      "a1": [
+        "Я не люблю холод.",
+        "Men sovuqni yoqtirmayman."
+      ],
+      "syn": [],
+      "ant": [
+        "жара"
+      ]
+    },
+    {
+      "w": "прохлада",
+      "p": "noun",
+      "g": "f",
+      "st": "прохла́да",
+      "tr": "salqin",
+      "a1": [
+        "Вечером приятная прохлада.",
+        "Kechqurun yoqimli salqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "весенний",
+      "p": "adjective",
+      "st": "весе́нний",
+      "tr": "bahorgi",
+      "a1": [
+        "Сегодня тёплый весенний день.",
+        "Bugun iliq bahorgi kun."
+      ],
+      "syn": [],
+      "ant": [
+        "осенний"
+      ]
+    },
+    {
+      "w": "летний",
+      "p": "adjective",
+      "st": "ле́тний",
+      "tr": "yozgi",
+      "a1": [
+        "Был тёплый летний вечер.",
+        "Iliq yozgi oqshom edi."
+      ],
+      "syn": [],
+      "ant": [
+        "зимний"
+      ]
+    },
+    {
+      "w": "осенний",
+      "p": "adjective",
+      "st": "осе́нний",
+      "tr": "kuzgi",
+      "a1": [
+        "Идёт холодный осенний дождь.",
+        "Sovuq kuzgi yomg'ir yog'yapti."
+      ],
+      "syn": [],
+      "ant": [
+        "весенний"
+      ]
+    },
+    {
+      "w": "зимний",
+      "p": "adjective",
+      "st": "зи́мний",
+      "tr": "qishki",
+      "a1": [
+        "Это холодный зимний день.",
+        "Bu sovuq qishki kun."
+      ],
+      "syn": [],
+      "ant": [
+        "летний"
+      ]
+    },
+    {
+      "w": "влажный",
+      "p": "adjective",
+      "st": "вла́жный",
+      "tr": "nam, rutubatli",
+      "a1": [
+        "Воздух сегодня влажный.",
+        "Havo bugun nam."
+      ],
+      "syn": [],
+      "ant": [
+        "сухой"
+      ]
+    },
+    {
+      "w": "морозный",
+      "p": "adjective",
+      "st": "моро́зный",
+      "tr": "ayozli",
+      "a1": [
+        "Было морозное утро.",
+        "Ayozli tong edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снежный",
+      "p": "adjective",
+      "st": "сне́жный",
+      "tr": "qorli",
+      "a1": [
+        "Была снежная зима.",
+        "Qorli qish bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "туманный",
+      "p": "adjective",
+      "st": "тума́нный",
+      "tr": "tumanli",
+      "a1": [
+        "Утро было туманное.",
+        "Tong tumanli edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пасмурный",
+      "p": "adjective",
+      "st": "па́смурный",
+      "tr": "bulut qoplagan, xira",
+      "a1": [
+        "Сегодня пасмурный день.",
+        "Bugun bulutli, xira kun."
+      ],
+      "syn": [],
+      "ant": [
+        "ясный"
+      ]
+    },
+    {
+      "w": "ледяной",
+      "p": "adjective",
+      "st": "ледяно́й",
+      "tr": "muzdek, muzli",
+      "a1": [
+        "Дует ледяной ветер.",
+        "Muzdek shamol esyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безоблачный",
+      "p": "adjective",
+      "st": "безо́блачный",
+      "tr": "bulutsiz",
+      "a1": [
+        "Небо сегодня безоблачное.",
+        "Osmon bugun bulutsiz."
+      ],
+      "syn": [],
+      "ant": [
+        "облачный"
+      ]
+    },
+    {
+      "w": "душно",
+      "p": "adverb",
+      "st": "ду́шно",
+      "tr": "dim, havo yetishmaydi",
+      "a1": [
+        "В комнате очень душно.",
+        "Xonada juda dim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "облачно",
+      "p": "adverb",
+      "st": "о́блачно",
+      "tr": "bulutli",
+      "a1": [
+        "Сегодня облачно.",
+        "Bugun bulutli."
+      ],
+      "syn": [],
+      "ant": [
+        "ясно"
+      ]
+    },
+    {
+      "w": "ясно",
+      "p": "adverb",
+      "st": "я́сно",
+      "tr": "ochiq, musaffo (havo)",
+      "a1": [
+        "Утром было ясно.",
+        "Ertalab havo ochiq edi."
+      ],
+      "syn": [],
+      "ant": [
+        "облачно",
+        "пасмурно"
+      ]
+    },
+    {
+      "w": "солнечно",
+      "p": "adverb",
+      "st": "со́лнечно",
+      "tr": "quyoshli",
+      "a1": [
+        "Завтра будет солнечно.",
+        "Ertaga quyoshli bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветрено",
+      "p": "adverb",
+      "st": "ве́трено",
+      "tr": "shamolli",
+      "a1": [
+        "На улице очень ветрено.",
+        "Tashqarida juda shamolli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морозно",
+      "p": "adverb",
+      "st": "моро́зно",
+      "tr": "ayozli, sovuq",
+      "a1": [
+        "Сегодня морозно.",
+        "Bugun ayozli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "капать",
+      "p": "verb",
+      "st": "ка́пать",
+      "tr": "tomchilamoq",
+      "a1": [
+        "С крыши капает вода.",
+        "Tomdan suv tomchilayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "капнуть",
+        "uz": "tomchilamoq",
+        "pres": [
+          "капаю",
+          "капаешь",
+          "капает",
+          "капаем",
+          "капаете",
+          "капают"
+        ],
+        "past": [
+          "капал",
+          "капала",
+          "капало",
+          "капали"
+        ]
+      }
+    },
+    {
+      "w": "греть",
+      "p": "verb",
+      "st": "греть",
+      "tr": "isitmoq",
+      "a1": [
+        "Солнце хорошо греет.",
+        "Quyosh yaxshi isityapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "согреть",
+        "uz": "isitmoq",
+        "pres": [
+          "грею",
+          "греешь",
+          "греет",
+          "греем",
+          "греете",
+          "греют"
+        ],
+        "past": [
+          "грел",
+          "грела",
+          "грело",
+          "грели"
+        ]
+      }
+    },
+    {
+      "w": "греться",
+      "p": "verb",
+      "st": "гре́ться",
+      "tr": "isinmoq",
+      "a1": [
+        "Кот греется на солнце.",
+        "Mushuk quyoshda isinyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "согреться",
+        "uz": "isinmoq",
+        "pres": [
+          "греюсь",
+          "греешься",
+          "греется",
+          "греемся",
+          "греетесь",
+          "греются"
+        ],
+        "past": [
+          "грелся",
+          "грелась",
+          "грелось",
+          "грелись"
+        ]
+      }
+    },
+    {
+      "w": "сиять",
+      "p": "verb",
+      "st": "сия́ть",
+      "tr": "charaqlamoq, porlamoq",
+      "a1": [
+        "Солнце ярко сияет.",
+        "Quyosh charaqlab porlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "porlamoq",
+        "pres": [
+          "сияю",
+          "сияешь",
+          "сияет",
+          "сияем",
+          "сияете",
+          "сияют"
+        ],
+        "past": [
+          "сиял",
+          "сияла",
+          "сияло",
+          "сияли"
+        ]
+      }
+    },
+    {
+      "w": "растаять",
+      "p": "verb",
+      "st": "раста́ять",
+      "tr": "erib ketmoq",
+      "a1": [
+        "Снег уже растаял.",
+        "Qor allaqachon erib ketdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "таять",
+        "uz": "erib ketmoq",
+        "fut": [
+          "растаю",
+          "растаешь",
+          "растает",
+          "растаем",
+          "растаете",
+          "растают"
+        ],
+        "past": [
+          "растаял",
+          "растаяла",
+          "растаяло",
+          "растаяли"
+        ]
+      }
+    },
+    {
+      "w": "замёрзнуть",
+      "p": "verb",
+      "st": "замёрзнуть",
+      "tr": "muzlamoq, sovqotib qolmoq",
+      "a1": [
+        "Река зимой замёрзла.",
+        "Daryo qishda muzladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "замерзать",
+        "uz": "muzlamoq",
+        "fut": [
+          "замёрзну",
+          "замёрзнешь",
+          "замёрзнет",
+          "замёрзнем",
+          "замёрзнете",
+          "замёрзнут"
+        ],
+        "past": [
+          "замёрз",
+          "замёрзла",
+          "замёрзло",
+          "замёрзли"
+        ]
+      }
+    },
+    {
+      "w": "промокнуть",
+      "p": "verb",
+      "st": "промо́кнуть",
+      "tr": "ho'l bo'lmoq, ivib ketmoq",
+      "a1": [
+        "Я промок под дождём.",
+        "Men yomg'irda ivib ketdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "промокать",
+        "uz": "ho'l bo'lmoq",
+        "fut": [
+          "промокну",
+          "промокнешь",
+          "промокнет",
+          "промокнем",
+          "промокнете",
+          "промокнут"
+        ],
+        "past": [
+          "промок",
+          "промокла",
+          "промокло",
+          "промокли"
+        ]
+      }
+    },
+    {
+      "w": "темнеть",
+      "p": "verb",
+      "st": "темне́ть",
+      "tr": "qorong'ilashmoq",
+      "a1": [
+        "Зимой рано темнеет.",
+        "Qishda erta qorong'i tushadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "стемнеть",
+        "uz": "qorong'ilashmoq",
+        "pres": [
+          "темнею",
+          "темнеешь",
+          "темнеет",
+          "темнеем",
+          "темнеете",
+          "темнеют"
+        ],
+        "past": [
+          "темнел",
+          "темнела",
+          "темнело",
+          "темнели"
+        ]
+      }
     }
   ],
   "extra": {

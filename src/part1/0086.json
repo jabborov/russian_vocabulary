@@ -1,0 +1,1536 @@
+{
+  "slug": "rent-and-utilities",
+  "title": "Аренда и коммунальные услуги",
+  "title_uz": "Ijara va kommunal xizmatlar",
+  "desc": "Renting a flat: landlords, tenants, payments, bills, water, gas, heating, breakdowns and repairs in a flat.",
+  "words": [
+    {
+      "w": "аренда",
+      "p": "noun",
+      "g": "f",
+      "st": "аре́нда",
+      "tr": "ijara",
+      "a1": [
+        "Аренда стоит дорого.",
+        "Ijara qimmat turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арендатор",
+      "p": "noun",
+      "g": "m",
+      "st": "арендато́р",
+      "tr": "ijarachi",
+      "a1": [
+        "Арендатор платит каждый месяц.",
+        "Ijarachi har oy to'laydi."
+      ],
+      "syn": [
+        "квартирант"
+      ],
+      "ant": [
+        "арендодатель"
+      ]
+    },
+    {
+      "w": "арендодатель",
+      "p": "noun",
+      "g": "m",
+      "st": "арендода́тель",
+      "tr": "ijaraga beruvchi, uy egasi",
+      "a1": [
+        "Арендодатель живёт рядом.",
+        "Uy egasi yaqinda yashaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "арендатор"
+      ]
+    },
+    {
+      "w": "квартирант",
+      "p": "noun",
+      "g": "m",
+      "st": "квартира́нт",
+      "tr": "ijarachi, kvartirant",
+      "a1": [
+        "У нас новый квартирант.",
+        "Bizda yangi ijarachi bor."
+      ],
+      "syn": [
+        "арендатор",
+        "жилец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "жилец",
+      "p": "noun",
+      "g": "m",
+      "st": "жиле́ц",
+      "tr": "yashovchi, ijarachi",
+      "a1": [
+        "Жилец живёт на третьем этаже.",
+        "Ijarachi uchinchi qavatda yashaydi."
+      ],
+      "syn": [
+        "квартирант"
+      ],
+      "ant": []
+    },
+    {
+      "w": "недвижимость",
+      "p": "noun",
+      "g": "f",
+      "st": "недви́жимость",
+      "tr": "ko'chmas mulk",
+      "a1": [
+        "Недвижимость в городе дорогая.",
+        "Shahardagi ko'chmas mulk qimmat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "агентство недвижимости",
+      "p": "phrase",
+      "st": "аге́нтство недви́жимости",
+      "tr": "ko'chmas mulk agentligi",
+      "a1": [
+        "Я позвонил в агентство недвижимости.",
+        "Men ko'chmas mulk agentligiga qo'ng'iroq qildim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плата",
+      "p": "noun",
+      "g": "f",
+      "st": "пла́та",
+      "tr": "to'lov, haq",
+      "a1": [
+        "Плата за квартиру высокая.",
+        "Kvartira haqi baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квартплата",
+      "p": "noun",
+      "g": "f",
+      "st": "квартпла́та",
+      "tr": "kvartira haqi",
+      "a1": [
+        "Квартплата растёт каждый год.",
+        "Kvartira haqi har yili oshyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соседка",
+      "p": "noun",
+      "g": "f",
+      "st": "сосе́дка",
+      "tr": "qo'shni (ayol)",
+      "a1": [
+        "Соседка дала мне соль.",
+        "Qo'shni ayol menga tuz berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мусоропровод",
+      "p": "noun",
+      "g": "m",
+      "st": "мусоропрово́д",
+      "tr": "axlat quvuri",
+      "a1": [
+        "В доме есть мусоропровод.",
+        "Uyda axlat quvuri bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коммунальные услуги",
+      "p": "phrase",
+      "st": "коммуна́льные услу́ги",
+      "tr": "kommunal xizmatlar",
+      "a1": [
+        "Коммунальные услуги дорого стоят.",
+        "Kommunal xizmatlar qimmat turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горячая вода",
+      "p": "phrase",
+      "st": "горя́чая вода́",
+      "tr": "issiq suv",
+      "a1": [
+        "Сегодня нет горячей воды.",
+        "Bugun issiq suv yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холодная вода",
+      "p": "phrase",
+      "st": "холо́дная вода́",
+      "tr": "sovuq suv",
+      "a1": [
+        "Холодная вода есть всегда.",
+        "Sovuq suv doim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бойлер",
+      "p": "noun",
+      "g": "m",
+      "st": "бо́йлер",
+      "tr": "boyler, suv isitgich",
+      "a1": [
+        "Бойлер греет воду.",
+        "Boyler suvni isitadi."
+      ],
+      "syn": [
+        "водонагреватель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "водонагреватель",
+      "p": "noun",
+      "g": "m",
+      "st": "водонагрева́тель",
+      "tr": "suv isitgich",
+      "a1": [
+        "Водонагреватель сломался.",
+        "Suv isitgich buzildi."
+      ],
+      "syn": [
+        "бойлер"
+      ],
+      "ant": []
+    },
+    {
+      "w": "протечка",
+      "p": "noun",
+      "g": "f",
+      "st": "проте́чка",
+      "tr": "suv oqishi",
+      "a1": [
+        "На потолке протечка.",
+        "Shiftdan suv oqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "засор",
+      "p": "noun",
+      "g": "m",
+      "st": "засо́р",
+      "tr": "tiqilib qolish",
+      "a1": [
+        "В раковине засор.",
+        "Rakovina tiqilib qolgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "напор",
+      "p": "noun",
+      "g": "m",
+      "st": "напо́р",
+      "tr": "bosim (suv bosimi)",
+      "a1": [
+        "Напор воды слабый.",
+        "Suv bosimi kuchsiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "управляющая компания",
+      "p": "phrase",
+      "st": "управля́ющая компа́ния",
+      "tr": "boshqaruv kompaniyasi",
+      "a1": [
+        "Позвони в управляющую компанию.",
+        "Boshqaruv kompaniyasiga qo'ng'iroq qil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арендовать",
+      "p": "verb",
+      "st": "арендова́ть",
+      "tr": "ijaraga olmoq",
+      "a1": [
+        "Мы арендуем квартиру.",
+        "Biz kvartirani ijaraga olamiz."
+      ],
+      "syn": [
+        "снимать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ijaraga olmoq",
+        "pres": [
+          "арендую",
+          "арендуешь",
+          "арендует",
+          "арендуем",
+          "арендуете",
+          "арендуют"
+        ],
+        "past": [
+          "арендовал",
+          "арендовала",
+          "арендовало",
+          "арендовали"
+        ]
+      }
+    },
+    {
+      "w": "затопить",
+      "p": "verb",
+      "st": "затопи́ть",
+      "tr": "suv bostirmoq",
+      "a1": [
+        "Соседи сверху затопили нас.",
+        "Yuqoridagi qo'shnilar bizni suv bostirib yuborishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "затоплять",
+        "uz": "suv bostirmoq",
+        "fut": [
+          "затоплю",
+          "затопишь",
+          "затопит",
+          "затопим",
+          "затопите",
+          "затопят"
+        ],
+        "past": [
+          "затопил",
+          "затопила",
+          "затопило",
+          "затопили"
+        ]
+      }
+    },
+    {
+      "w": "засориться",
+      "p": "verb",
+      "st": "засори́ться",
+      "tr": "tiqilib qolmoq",
+      "a1": [
+        "Труба засорилась.",
+        "Quvur tiqilib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "засоряться",
+        "uz": "tiqilib qolmoq",
+        "fut": [
+          "засорюсь",
+          "засоришься",
+          "засорится",
+          "засоримся",
+          "засоритесь",
+          "засорятся"
+        ],
+        "past": [
+          "засорился",
+          "засорилась",
+          "засорилось",
+          "засорились"
+        ]
+      }
+    },
+    {
+      "w": "съёмный",
+      "p": "adjective",
+      "st": "съёмный",
+      "tr": "ijaradagi, ijara",
+      "a1": [
+        "Это съёмная квартира.",
+        "Bu ijaradagi kvartira."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "меблированный",
+      "p": "adjective",
+      "st": "меблиро́ванный",
+      "tr": "mebelli, jihozlangan",
+      "a1": [
+        "Квартира меблированная.",
+        "Kvartira mebelli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коммунальный",
+      "p": "adjective",
+      "st": "коммуна́льный",
+      "tr": "kommunal",
+      "a1": [
+        "Пришёл коммунальный счёт.",
+        "Kommunal hisob keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "недорогой",
+      "p": "adjective",
+      "st": "недорого́й",
+      "tr": "arzon, qimmat bo'lmagan",
+      "a1": [
+        "Я ищу недорогую квартиру.",
+        "Men arzon kvartira qidiryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аварийный",
+      "p": "adjective",
+      "st": "авари́йный",
+      "tr": "avariya, favqulodda",
+      "a1": [
+        "Позвони в аварийную службу.",
+        "Avariya xizmatiga qo'ng'iroq qil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "долгосрочный",
+      "p": "adjective",
+      "st": "долгосро́чный",
+      "tr": "uzoq muddatli",
+      "a1": [
+        "Нам нужна долгосрочная аренда.",
+        "Bizga uzoq muddatli ijara kerak."
+      ],
+      "syn": [],
+      "ant": [
+        "краткосрочный"
+      ]
+    },
+    {
+      "w": "краткосрочный",
+      "p": "adjective",
+      "st": "краткосро́чный",
+      "tr": "qisqa muddatli",
+      "a1": [
+        "Это краткосрочная аренда.",
+        "Bu qisqa muddatli ijara."
+      ],
+      "syn": [],
+      "ant": [
+        "долгосрочный"
+      ]
+    },
+    {
+      "w": "ежемесячно",
+      "p": "adverb",
+      "st": "ежеме́сячно",
+      "tr": "har oy",
+      "a1": [
+        "Я плачу ежемесячно.",
+        "Men har oy to'layman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заранее",
+      "p": "adverb",
+      "st": "зара́нее",
+      "tr": "oldindan",
+      "a1": [
+        "Я заплатил заранее.",
+        "Men oldindan to'ladim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посуточно",
+      "p": "adverb",
+      "st": "посу́точно",
+      "tr": "kunbay, sutkalab",
+      "a1": [
+        "Мы сняли квартиру посуточно.",
+        "Biz kvartirani kunbay ijaraga oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наличными",
+      "p": "adverb",
+      "st": "нали́чными",
+      "tr": "naqd pulda",
+      "a1": [
+        "Я плачу наличными.",
+        "Men naqd pulda to'layman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выселять",
+      "p": "verb",
+      "st": "выселя́ть",
+      "tr": "ko'chirib chiqarmoq",
+      "a1": [
+        "Хозяин выселяет жильцов.",
+        "Uy egasi ijarachilarni ko'chirib chiqaryapti."
+      ],
+      "syn": [],
+      "ant": [
+        "заселять"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "выселить",
+        "uz": "ko'chirib chiqarmoq",
+        "pres": [
+          "выселяю",
+          "выселяешь",
+          "выселяет",
+          "выселяем",
+          "выселяете",
+          "выселяют"
+        ],
+        "past": [
+          "выселял",
+          "выселяла",
+          "выселяло",
+          "выселяли"
+        ]
+      }
+    },
+    {
+      "w": "выселить",
+      "p": "verb",
+      "st": "вы́селить",
+      "tr": "ko'chirib chiqarmoq",
+      "a1": [
+        "Нас выселили из квартиры.",
+        "Bizni kvartiradan ko'chirib chiqarishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выселять",
+        "uz": "ko'chirib chiqarmoq",
+        "fut": [
+          "выселю",
+          "выселишь",
+          "выселит",
+          "выселим",
+          "выселите",
+          "выселят"
+        ],
+        "past": [
+          "выселил",
+          "выселила",
+          "выселило",
+          "выселили"
+        ]
+      }
+    },
+    {
+      "w": "протечь",
+      "p": "verb",
+      "st": "проте́чь",
+      "tr": "oqib chiqmoq, suv o'tkazmoq",
+      "a1": [
+        "Вчера протекла крыша.",
+        "Kecha tom suv o'tkazdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "протекать",
+        "uz": "oqib chiqmoq",
+        "fut": [
+          "протеку",
+          "протечёшь",
+          "протечёт",
+          "протечём",
+          "протечёте",
+          "протекут"
+        ],
+        "past": [
+          "протёк",
+          "протекла",
+          "протекло",
+          "протекли"
+        ]
+      }
+    },
+    {
+      "w": "просрочить",
+      "p": "verb",
+      "st": "просро́чить",
+      "tr": "kechiktirmoq, muddatini o'tkazib yubormoq",
+      "a1": [
+        "Я просрочил оплату.",
+        "Men to'lovni kechiktirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "просрочивать",
+        "uz": "kechiktirmoq",
+        "fut": [
+          "просрочу",
+          "просрочишь",
+          "просрочит",
+          "просрочим",
+          "просрочите",
+          "просрочат"
+        ],
+        "past": [
+          "просрочил",
+          "просрочила",
+          "просрочило",
+          "просрочили"
+        ]
+      }
+    },
+    {
+      "w": "задолжать",
+      "p": "verb",
+      "st": "задолжа́ть",
+      "tr": "qarzdor bo'lib qolmoq",
+      "a1": [
+        "Он задолжал за два месяца.",
+        "U ikki oy uchun qarzdor bo'lib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "qarzdor bo'lib qolmoq",
+        "fut": [
+          "задолжаю",
+          "задолжаешь",
+          "задолжает",
+          "задолжаем",
+          "задолжаете",
+          "задолжают"
+        ],
+        "past": [
+          "задолжал",
+          "задолжала",
+          "задолжало",
+          "задолжали"
+        ]
+      }
+    },
+    {
+      "w": "сдаётся квартира",
+      "p": "phrase",
+      "st": "сдаётся кварти́ра",
+      "tr": "kvartira ijaraga beriladi",
+      "a1": [
+        "На двери написано: «Сдаётся квартира».",
+        "Eshikda «Kvartira ijaraga beriladi» deb yozilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коммуналка",
+      "p": "noun",
+      "g": "f",
+      "st": "коммуна́лка",
+      "tr": "kommunal kvartira (umumiy kvartira)",
+      "a1": [
+        "Мы жили в коммуналке.",
+        "Biz kommunal kvartirada yashardik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "съёмщик",
+      "p": "noun",
+      "g": "m",
+      "st": "съёмщик",
+      "tr": "ijarachi",
+      "a1": [
+        "Съёмщик платит вовремя.",
+        "Ijarachi o'z vaqtida to'laydi."
+      ],
+      "syn": [
+        "арендатор"
+      ],
+      "ant": []
+    },
+    {
+      "w": "жилищные условия",
+      "p": "phrase",
+      "st": "жили́щные усло́вия",
+      "tr": "uy-joy sharoiti",
+      "a1": [
+        "У нас хорошие жилищные условия.",
+        "Bizning uy-joy sharoitimiz yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "задолженность",
+      "p": "noun",
+      "g": "f",
+      "st": "задо́лженность",
+      "tr": "qarzdorlik",
+      "a1": [
+        "У него большая задолженность.",
+        "Uning qarzdorligi katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пеня",
+      "p": "noun",
+      "g": "f",
+      "st": "пе́ня",
+      "tr": "penya, kechikish jarimasi",
+      "a1": [
+        "За задержку платят пеню.",
+        "Kechikish uchun penya to'lashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "срок аренды",
+      "p": "phrase",
+      "st": "срок аре́нды",
+      "tr": "ijara muddati",
+      "a1": [
+        "Срок аренды — один год.",
+        "Ijara muddati — bir yil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "договор аренды",
+      "p": "phrase",
+      "st": "догово́р аре́нды",
+      "tr": "ijara shartnomasi",
+      "a1": [
+        "Мы подписали договор аренды.",
+        "Biz ijara shartnomasini imzoladik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арендная плата",
+      "p": "phrase",
+      "st": "аре́ндная пла́та",
+      "tr": "ijara haqi",
+      "a1": [
+        "Арендная плата не изменилась.",
+        "Ijara haqi o'zgarmadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "водопроводчик",
+      "p": "noun",
+      "g": "m",
+      "st": "водопрово́дчик",
+      "tr": "santexnik, suv quvuri ustasi",
+      "a1": [
+        "Водопроводчик пришёл утром.",
+        "Santexnik ertalab keldi."
+      ],
+      "syn": [
+        "сантехник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "коммунальщик",
+      "p": "noun",
+      "g": "m",
+      "st": "коммуна́льщик",
+      "tr": "kommunal xizmat xodimi",
+      "a1": [
+        "Коммунальщики чинят трубы.",
+        "Kommunal xizmat xodimlari quvurlarni tuzatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "радиатор",
+      "p": "noun",
+      "g": "m",
+      "st": "радиа́тор",
+      "tr": "radiator",
+      "a1": [
+        "Радиатор холодный.",
+        "Radiator sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смеситель",
+      "p": "noun",
+      "g": "m",
+      "st": "смеси́тель",
+      "tr": "aralashtirgich jo'mrak",
+      "a1": [
+        "Смеситель на кухне течёт.",
+        "Oshxonadagi jo'mrak oqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "потоп",
+      "p": "noun",
+      "g": "m",
+      "st": "пото́п",
+      "tr": "suv toshqini (uyda)",
+      "a1": [
+        "В ванной был потоп.",
+        "Vannaxonada suv toshib ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плесень",
+      "p": "noun",
+      "g": "f",
+      "st": "пле́сень",
+      "tr": "mog'or",
+      "a1": [
+        "На стене плесень.",
+        "Devorda mog'or bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сырость",
+      "p": "noun",
+      "g": "f",
+      "st": "сы́рость",
+      "tr": "namlik, zaxlik",
+      "a1": [
+        "В квартире сырость.",
+        "Kvartirada zax bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сквозняк",
+      "p": "noun",
+      "g": "m",
+      "st": "сквозня́к",
+      "tr": "yelvizak",
+      "a1": [
+        "Закрой окно, сквозняк!",
+        "Derazani yop, yelvizak!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жилплощадь",
+      "p": "noun",
+      "g": "f",
+      "st": "жилпло́щадь",
+      "tr": "yashash maydoni",
+      "a1": [
+        "Жилплощадь небольшая.",
+        "Yashash maydoni kichik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квадратный метр",
+      "p": "phrase",
+      "st": "квадра́тный метр",
+      "tr": "kvadrat metr",
+      "a1": [
+        "Квадратный метр стоит дорого.",
+        "Bir kvadrat metr qimmat turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "однушка",
+      "p": "noun",
+      "g": "f",
+      "st": "одну́шка",
+      "tr": "bir xonali kvartira",
+      "a1": [
+        "Я снимаю однушку.",
+        "Men bir xonali kvartirani ijaraga olaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двушка",
+      "p": "noun",
+      "g": "f",
+      "st": "дву́шка",
+      "tr": "ikki xonali kvartira",
+      "a1": [
+        "Они купили двушку.",
+        "Ular ikki xonali kvartira sotib olishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сосед по квартире",
+      "p": "phrase",
+      "st": "сосе́д по кварти́ре",
+      "tr": "kvartiradosh",
+      "a1": [
+        "Мой сосед по квартире — студент.",
+        "Mening kvartiradoshim — talaba."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "домовладелец",
+      "p": "noun",
+      "g": "m",
+      "st": "домовладе́лец",
+      "tr": "uy egasi",
+      "a1": [
+        "Домовладелец живёт в другом городе.",
+        "Uy egasi boshqa shaharda yashaydi."
+      ],
+      "syn": [
+        "арендодатель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "запасной ключ",
+      "p": "phrase",
+      "st": "запасно́й ключ",
+      "tr": "zaxira kalit",
+      "a1": [
+        "Запасной ключ у соседа.",
+        "Zaxira kalit qo'shnida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "водоснабжение",
+      "p": "noun",
+      "g": "n",
+      "st": "водоснабже́ние",
+      "tr": "suv ta'minoti",
+      "a1": [
+        "Водоснабжение работает хорошо.",
+        "Suv ta'minoti yaxshi ishlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "платёжка",
+      "p": "noun",
+      "g": "f",
+      "st": "платёжка",
+      "tr": "to'lov varaqasi",
+      "a1": [
+        "Пришла платёжка за свет.",
+        "Elektr uchun to'lov varaqasi keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посредник",
+      "p": "noun",
+      "g": "m",
+      "st": "посре́дник",
+      "tr": "vositachi",
+      "a1": [
+        "Мы сняли квартиру без посредника.",
+        "Biz kvartirani vositachisiz ijaraga oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жилищный",
+      "p": "adjective",
+      "st": "жили́щный",
+      "tr": "uy-joy",
+      "a1": [
+        "Это жилищная проблема.",
+        "Bu uy-joy muammosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "помесячно",
+      "p": "adverb",
+      "st": "поме́сячно",
+      "tr": "oyma-oy, har oy",
+      "a1": [
+        "Аренду платят помесячно.",
+        "Ijarani oyma-oy to'lashadi."
+      ],
+      "syn": [
+        "ежемесячно"
+      ],
+      "ant": []
+    },
+    {
+      "w": "квартирный",
+      "p": "adjective",
+      "st": "кварти́рный",
+      "tr": "kvartira, kvartiraga oid",
+      "a1": [
+        "Это квартирный вопрос.",
+        "Bu kvartira masalasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наём",
+      "p": "noun",
+      "g": "m",
+      "st": "наём",
+      "tr": "ijaraga olish, yollash",
+      "a1": [
+        "Наём квартиры стоит дорого.",
+        "Kvartirani ijaraga olish qimmat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хозяин квартиры",
+      "p": "phrase",
+      "st": "хозя́ин кварти́ры",
+      "tr": "kvartira egasi",
+      "a1": [
+        "Хозяин квартиры пришёл за деньгами.",
+        "Kvartira egasi pul uchun keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хозяйка квартиры",
+      "p": "phrase",
+      "st": "хозя́йка кварти́ры",
+      "tr": "kvartira egasi (ayol)",
+      "a1": [
+        "Хозяйка квартиры очень строгая.",
+        "Kvartira egasi juda qattiqqo'l."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "счёт за свет",
+      "p": "phrase",
+      "st": "счёт за свет",
+      "tr": "elektr uchun hisob",
+      "a1": [
+        "Счёт за свет очень большой.",
+        "Elektr uchun hisob juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "газовая колонка",
+      "p": "phrase",
+      "st": "га́зовая коло́нка",
+      "tr": "gaz suv isitgichi (kolonka)",
+      "a1": [
+        "Газовая колонка не работает.",
+        "Gaz kolonkasi ishlamayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отопительный сезон",
+      "p": "phrase",
+      "st": "отопи́тельный сезо́н",
+      "tr": "isitish mavsumi",
+      "a1": [
+        "Отопительный сезон начался.",
+        "Isitish mavsumi boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соседский",
+      "p": "adjective",
+      "st": "сосе́дский",
+      "tr": "qo'shnining, qo'shnilarga oid",
+      "a1": [
+        "Соседская собака лает ночью.",
+        "Qo'shnining iti kechasi huradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этажом выше",
+      "p": "phrase",
+      "st": "этажо́м вы́ше",
+      "tr": "bir qavat yuqorida",
+      "a1": [
+        "Этажом выше живёт семья.",
+        "Bir qavat yuqorida oila yashaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "этажом ниже"
+      ]
+    },
+    {
+      "w": "этажом ниже",
+      "p": "phrase",
+      "st": "этажо́м ни́же",
+      "tr": "bir qavat pastda",
+      "a1": [
+        "Этажом ниже живёт старик.",
+        "Bir qavat pastda qariya yashaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "этажом выше"
+      ]
+    },
+    {
+      "w": "правила проживания",
+      "p": "phrase",
+      "st": "пра́вила прожива́ния",
+      "tr": "yashash qoidalari",
+      "a1": [
+        "Прочитай правила проживания.",
+        "Yashash qoidalarini o'qib chiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "делить квартиру",
+      "p": "phrase",
+      "st": "дели́ть кварти́ру",
+      "tr": "kvartirani bo'lishmoq, birga ijaraga olmoq",
+      "a1": [
+        "Мы делим квартиру с другом.",
+        "Men do'stim bilan kvartirani bo'lishaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неуплата",
+      "p": "noun",
+      "g": "f",
+      "st": "неупла́та",
+      "tr": "to'lamaslik",
+      "a1": [
+        "За неуплату отключили свет.",
+        "To'lanmagani uchun elektrni o'chirishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "утечка",
+      "p": "noun",
+      "g": "f",
+      "st": "уте́чка",
+      "tr": "sizib chiqish",
+      "a1": [
+        "В кухне утечка газа.",
+        "Oshxonada gaz sizib chiqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "запах газа",
+      "p": "phrase",
+      "st": "за́пах га́за",
+      "tr": "gaz hidi",
+      "a1": [
+        "Я чувствую запах газа.",
+        "Men gaz hidini sezyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "без животных",
+      "p": "phrase",
+      "st": "без живо́тных",
+      "tr": "hayvonlarsiz",
+      "a1": [
+        "Сдаю квартиру без животных.",
+        "Kvartirani hayvonlarsiz ijaraga beraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выплачивать",
+      "p": "verb",
+      "st": "выпла́чивать",
+      "tr": "to'lab bormoq",
+      "a1": [
+        "Я выплачиваю долг частями.",
+        "Men qarzni bo'lib-bo'lib to'layapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выплатить",
+        "uz": "to'lab bormoq",
+        "pres": [
+          "выплачиваю",
+          "выплачиваешь",
+          "выплачивает",
+          "выплачиваем",
+          "выплачиваете",
+          "выплачивают"
+        ],
+        "past": [
+          "выплачивал",
+          "выплачивала",
+          "выплачивало",
+          "выплачивали"
+        ]
+      }
+    },
+    {
+      "w": "выплатить",
+      "p": "verb",
+      "st": "вы́платить",
+      "tr": "to'lab bermoq, to'liq to'lamoq",
+      "a1": [
+        "Он выплатил весь долг.",
+        "U butun qarzni to'lab berdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выплачивать",
+        "uz": "to'lab bermoq",
+        "fut": [
+          "выплачу",
+          "выплатишь",
+          "выплатит",
+          "выплатим",
+          "выплатите",
+          "выплатят"
+        ],
+        "past": [
+          "выплатил",
+          "выплатила",
+          "выплатило",
+          "выплатили"
+        ]
+      }
+    },
+    {
+      "w": "переплачивать",
+      "p": "verb",
+      "st": "перепла́чивать",
+      "tr": "ortiqcha to'lamoq",
+      "a1": [
+        "Мы переплачиваем за свет.",
+        "Biz elektr uchun ortiqcha to'layapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переплатить",
+        "uz": "ortiqcha to'lamoq",
+        "pres": [
+          "переплачиваю",
+          "переплачиваешь",
+          "переплачивает",
+          "переплачиваем",
+          "переплачиваете",
+          "переплачивают"
+        ],
+        "past": [
+          "переплачивал",
+          "переплачивала",
+          "переплачивало",
+          "переплачивали"
+        ]
+      }
+    },
+    {
+      "w": "вселяться",
+      "p": "verb",
+      "st": "вселя́ться",
+      "tr": "ko'chib kirmoq",
+      "a1": [
+        "Новые жильцы вселяются сегодня.",
+        "Yangi ijarachilar bugun ko'chib kirishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вселиться",
+        "uz": "ko'chib kirmoq",
+        "pres": [
+          "вселяюсь",
+          "вселяешься",
+          "вселяется",
+          "вселяемся",
+          "вселяетесь",
+          "вселяются"
+        ],
+        "past": [
+          "вселялся",
+          "вселялась",
+          "вселялось",
+          "вселялись"
+        ]
+      }
+    },
+    {
+      "w": "вселиться",
+      "p": "verb",
+      "st": "всели́ться",
+      "tr": "ko'chib kirmoq",
+      "a1": [
+        "Мы вселились в мае.",
+        "Biz mayda ko'chib kirdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вселяться",
+        "uz": "ko'chib kirmoq",
+        "fut": [
+          "вселюсь",
+          "вселишься",
+          "вселится",
+          "вселимся",
+          "вселитесь",
+          "вселятся"
+        ],
+        "past": [
+          "вселился",
+          "вселилась",
+          "вселилось",
+          "вселились"
+        ]
+      }
+    },
+    {
+      "w": "засоряться",
+      "p": "verb",
+      "st": "засоря́ться",
+      "tr": "tiqilib qolmoq",
+      "a1": [
+        "Раковина часто засоряется.",
+        "Rakovina tez-tez tiqilib qoladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "засориться",
+        "uz": "tiqilib qolmoq",
+        "pres": [
+          "засоряюсь",
+          "засоряешься",
+          "засоряется",
+          "засоряемся",
+          "засоряетесь",
+          "засоряются"
+        ],
+        "past": [
+          "засорялся",
+          "засорялась",
+          "засорялось",
+          "засорялись"
+        ]
+      }
+    },
+    {
+      "w": "затоплять",
+      "p": "verb",
+      "st": "затопля́ть",
+      "tr": "suv bostirmoq",
+      "a1": [
+        "Соседи часто затопляют нас.",
+        "Qo'shnilar bizni tez-tez suv bostirishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "затопить",
+        "uz": "suv bostirmoq",
+        "pres": [
+          "затопляю",
+          "затопляешь",
+          "затопляет",
+          "затопляем",
+          "затопляете",
+          "затопляют"
+        ],
+        "past": [
+          "затоплял",
+          "затопляла",
+          "затопляло",
+          "затопляли"
+        ]
+      }
+    },
+    {
+      "w": "душный",
+      "p": "adjective",
+      "st": "ду́шный",
+      "tr": "dim, havosiz",
+      "a1": [
+        "Летом комната очень душная.",
+        "Yozda xona juda dim bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдавать в аренду",
+      "p": "phrase",
+      "st": "сдава́ть в аре́нду",
+      "tr": "ijaraga bermoq",
+      "a1": [
+        "Мы сдаём дом в аренду.",
+        "Biz uyni ijaraga beramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снимать квартиру",
+      "p": "phrase",
+      "st": "снима́ть кварти́ру",
+      "tr": "kvartira ijaraga olmoq",
+      "a1": [
+        "Я снимаю квартиру в центре.",
+        "Men markazda kvartira ijaraga olaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "показ квартиры",
+      "p": "phrase",
+      "st": "пока́з кварти́ры",
+      "tr": "kvartirani ko'rsatish",
+      "a1": [
+        "Показ квартиры в субботу.",
+        "Kvartirani ko'rsatish shanba kuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ключи от квартиры",
+      "p": "phrase",
+      "st": "ключи́ от кварти́ры",
+      "tr": "kvartira kalitlari",
+      "a1": [
+        "Хозяин дал ключи от квартиры.",
+        "Uy egasi kvartira kalitlarini berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плата за газ",
+      "p": "phrase",
+      "st": "пла́та за газ",
+      "tr": "gaz uchun to'lov",
+      "a1": [
+        "Плата за газ выросла.",
+        "Gaz uchun to'lov oshdi."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "заселять": {
+      "p": "verb",
+      "st": "заселя́ть",
+      "tr": "joylashtirmoq"
+    }
+  }
+}

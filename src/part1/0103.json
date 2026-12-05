@@ -1,0 +1,1551 @@
+{
+  "slug": "society-and-population",
+  "title": "Общество и население",
+  "title_uz": "Jamiyat va aholi",
+  "desc": "Society and population: residents, social groups, migration, social problems, charity, volunteers and social support.",
+  "words": [
+    {
+      "w": "общество",
+      "p": "noun",
+      "g": "n",
+      "st": "о́бщество",
+      "tr": "jamiyat",
+      "a1": [
+        "Мы живём в современном обществе.",
+        "Biz zamonaviy jamiyatda yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гражданское общество",
+      "p": "noun",
+      "g": "n",
+      "st": "гражда́нское о́бщество",
+      "tr": "fuqarolik jamiyati",
+      "a1": [
+        "Гражданское общество становится сильнее.",
+        "Fuqarolik jamiyati kuchliroq bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "общественное мнение",
+      "p": "noun",
+      "g": "n",
+      "st": "обще́ственное мне́ние",
+      "tr": "jamoatchilik fikri",
+      "a1": [
+        "Общественное мнение очень важно.",
+        "Jamoatchilik fikri juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "простые люди",
+      "p": "noun",
+      "g": "pl",
+      "st": "просты́е лю́ди",
+      "tr": "oddiy odamlar",
+      "a1": [
+        "Простые люди хотят мира.",
+        "Oddiy odamlar tinchlikni xohlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "люди",
+      "p": "noun",
+      "g": "pl",
+      "st": "лю́ди",
+      "tr": "odamlar",
+      "a1": [
+        "На улице много людей.",
+        "Ko'chada odamlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "человечество",
+      "p": "noun",
+      "g": "n",
+      "st": "челове́чество",
+      "tr": "insoniyat",
+      "a1": [
+        "Человечество живёт на Земле.",
+        "Insoniyat Yerda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этнический",
+      "p": "adjective",
+      "st": "этни́ческий",
+      "tr": "etnik",
+      "a1": [
+        "В городе живут разные этнические группы.",
+        "Shaharda turli etnik guruhlar yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многонациональный",
+      "p": "adjective",
+      "st": "многонациона́льный",
+      "tr": "ko'p millatli",
+      "a1": [
+        "Узбекистан — многонациональная страна.",
+        "O'zbekiston — ko'p millatli mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старение населения",
+      "p": "noun",
+      "g": "n",
+      "st": "старе́ние населе́ния",
+      "tr": "aholining qarishi",
+      "a1": [
+        "Старение населения — проблема Европы.",
+        "Aholining qarishi — Yevropa muammosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жительница",
+      "p": "noun",
+      "g": "f",
+      "st": "жи́тельница",
+      "tr": "yashovchi (ayol)",
+      "a1": [
+        "Она жительница нашего города.",
+        "U shahrimizda yashovchi ayol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коренной житель",
+      "p": "noun",
+      "g": "m",
+      "st": "коренно́й жи́тель",
+      "tr": "tub aholi vakili, mahalliy odam",
+      "a1": [
+        "Мой дедушка — коренной житель Самарканда.",
+        "Bobom — Samarqandning tub aholisidan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "элита",
+      "p": "noun",
+      "g": "f",
+      "st": "эли́та",
+      "tr": "elita, jamiyatning yuqori qatlami",
+      "a1": [
+        "Элита живёт в центре города.",
+        "Elita shahar markazida yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горожанка",
+      "p": "noun",
+      "g": "f",
+      "st": "горожа́нка",
+      "tr": "shaharlik ayol",
+      "a1": [
+        "Моя мама — горожанка.",
+        "Onam — shaharlik ayol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трудовой мигрант",
+      "p": "noun",
+      "g": "m",
+      "st": "трудово́й мигра́нт",
+      "tr": "mehnat muhojiri",
+      "a1": [
+        "Он трудовой мигрант из Самарканда.",
+        "U Samarqandlik mehnat muhojiri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соотечественник",
+      "p": "noun",
+      "g": "m",
+      "st": "сооте́чественник",
+      "tr": "vatandosh",
+      "a1": [
+        "Там живёт много соотечественников.",
+        "U yerda ko'p vatandoshlar yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социальный статус",
+      "p": "noun",
+      "g": "m",
+      "st": "социа́льный ста́тус",
+      "tr": "ijtimoiy maqom",
+      "a1": [
+        "Социальный статус не главное.",
+        "Ijtimoiy maqom asosiy narsa emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "община",
+      "p": "noun",
+      "g": "f",
+      "st": "общи́на",
+      "tr": "jamoa, jamiyat (kichik guruh)",
+      "a1": [
+        "Община помогает новым людям.",
+        "Jamoa yangi odamlarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сообщество",
+      "p": "noun",
+      "g": "n",
+      "st": "соо́бщество",
+      "tr": "hamjamiyat",
+      "a1": [
+        "Это сообщество молодых врачей.",
+        "Bu yosh shifokorlar hamjamiyati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "объединение",
+      "p": "noun",
+      "g": "n",
+      "st": "объедине́ние",
+      "tr": "birlashma, uyushma",
+      "a1": [
+        "Это объединение художников.",
+        "Bu rassomlar uyushmasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средний класс",
+      "p": "noun",
+      "g": "m",
+      "st": "сре́дний класс",
+      "tr": "o'rta sinf (jamiyatda)",
+      "a1": [
+        "Средний класс растёт.",
+        "O'rta sinf o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многочисленный",
+      "p": "adjective",
+      "st": "многочи́сленный",
+      "tr": "ko'p sonli",
+      "a1": [
+        "Это многочисленный народ.",
+        "Bu ko'p sonli xalq."
+      ],
+      "syn": [],
+      "ant": [
+        "малочисленный"
+      ]
+    },
+    {
+      "w": "малочисленный",
+      "p": "adjective",
+      "st": "малочи́сленный",
+      "tr": "kam sonli",
+      "a1": [
+        "Это малочисленный народ.",
+        "Bu kam sonli xalq."
+      ],
+      "syn": [],
+      "ant": [
+        "многочисленный"
+      ]
+    },
+    {
+      "w": "демография",
+      "p": "noun",
+      "g": "f",
+      "st": "демогра́фия",
+      "tr": "demografiya",
+      "a1": [
+        "Он изучает демографию.",
+        "U demografiyani o'rganadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рождаемость",
+      "p": "noun",
+      "g": "f",
+      "st": "рожда́емость",
+      "tr": "tug'ilish darajasi",
+      "a1": [
+        "Рождаемость в стране высокая.",
+        "Mamlakatda tug'ilish darajasi yuqori."
+      ],
+      "syn": [],
+      "ant": [
+        "смертность"
+      ]
+    },
+    {
+      "w": "смертность",
+      "p": "noun",
+      "g": "f",
+      "st": "сме́ртность",
+      "tr": "o'lim darajasi",
+      "a1": [
+        "Смертность стала ниже.",
+        "O'lim darajasi pasaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "рождаемость"
+      ]
+    },
+    {
+      "w": "перепись",
+      "p": "noun",
+      "g": "f",
+      "st": "пе́репись",
+      "tr": "ro'yxatga olish (aholini)",
+      "a1": [
+        "Скоро будет перепись населения.",
+        "Yaqinda aholini ro'yxatga olish bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "численность",
+      "p": "noun",
+      "g": "f",
+      "st": "чи́сленность",
+      "tr": "soni (aholi soni)",
+      "a1": [
+        "Численность населения растёт.",
+        "Aholi soni o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "статистика",
+      "p": "noun",
+      "g": "f",
+      "st": "стати́стика",
+      "tr": "statistika",
+      "a1": [
+        "Статистика показывает рост.",
+        "Statistika o'sishni ko'rsatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "демографический",
+      "p": "adjective",
+      "st": "демографи́ческий",
+      "tr": "demografik",
+      "a1": [
+        "Это демографическая проблема.",
+        "Bu demografik muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социология",
+      "p": "noun",
+      "g": "f",
+      "st": "социоло́гия",
+      "tr": "sotsiologiya",
+      "a1": [
+        "Сестра изучает социологию.",
+        "Opam sotsiologiyani o'rganadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социолог",
+      "p": "noun",
+      "g": "m",
+      "st": "социо́лог",
+      "tr": "sotsiolog",
+      "a1": [
+        "Социолог задаёт вопросы людям.",
+        "Sotsiolog odamlarga savol beryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "населённый",
+      "p": "adjective",
+      "st": "населённый",
+      "tr": "aholi yashaydigan",
+      "a1": [
+        "Это мало населённый район.",
+        "Bu aholisi kam tuman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "густонаселённый",
+      "p": "adjective",
+      "st": "густонаселённый",
+      "tr": "aholisi zich",
+      "a1": [
+        "Ташкент — густонаселённый город.",
+        "Toshkent — aholisi zich shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перенаселение",
+      "p": "noun",
+      "g": "n",
+      "st": "перенаселе́ние",
+      "tr": "aholining haddan ortiqligi",
+      "a1": [
+        "В городе проблема перенаселения.",
+        "Shaharda aholi haddan ortiq ko'payib ketgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "урбанизация",
+      "p": "noun",
+      "g": "f",
+      "st": "урбаниза́ция",
+      "tr": "urbanizatsiya, shaharlashuv",
+      "a1": [
+        "Урбанизация идёт очень быстро.",
+        "Shaharlashuv juda tez boryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мигрировать",
+      "p": "verb",
+      "st": "мигри́ровать",
+      "tr": "ko'chib yurmoq, migratsiya qilmoq",
+      "a1": [
+        "Люди мигрируют в большие города.",
+        "Odamlar katta shaharlarga ko'chib boryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ko'chib bormoq",
+        "pres": [
+          "мигрирую",
+          "мигрируешь",
+          "мигрирует",
+          "мигрируем",
+          "мигрируете",
+          "мигрируют"
+        ],
+        "past": [
+          "мигрировал",
+          "мигрировала",
+          "мигрировало",
+          "мигрировали"
+        ]
+      }
+    },
+    {
+      "w": "мигрант",
+      "p": "noun",
+      "g": "m",
+      "st": "мигра́нт",
+      "tr": "migrant",
+      "a1": [
+        "Многие мигранты работают здесь.",
+        "Ko'plab migrantlar bu yerda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эмиграция",
+      "p": "noun",
+      "g": "f",
+      "st": "эмигра́ция",
+      "tr": "emigratsiya, chet elga ko'chish",
+      "a1": [
+        "Эмиграция была большой.",
+        "Emigratsiya katta bo'ldi."
+      ],
+      "syn": [],
+      "ant": [
+        "иммиграция"
+      ]
+    },
+    {
+      "w": "иммиграция",
+      "p": "noun",
+      "g": "f",
+      "st": "иммигра́ция",
+      "tr": "immigratsiya, mamlakatga ko'chib kelish",
+      "a1": [
+        "Иммиграция в страну растёт.",
+        "Mamlakatga immigratsiya o'syapti."
+      ],
+      "syn": [],
+      "ant": [
+        "эмиграция"
+      ]
+    },
+    {
+      "w": "эмигрант",
+      "p": "noun",
+      "g": "m",
+      "st": "эмигра́нт",
+      "tr": "emigrant, muhojir",
+      "a1": [
+        "Его дед был эмигрантом.",
+        "Uning bobosi muhojir edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иммигрант",
+      "p": "noun",
+      "g": "m",
+      "st": "иммигра́нт",
+      "tr": "immigrant, ko'chib kelgan odam",
+      "a1": [
+        "Иммигранты учат язык.",
+        "Immigrantlar tilni o'rganishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переселенец",
+      "p": "noun",
+      "g": "m",
+      "st": "переселе́нец",
+      "tr": "ko'chib kelgan odam",
+      "a1": [
+        "Переселенцы построили новую деревню.",
+        "Ko'chib kelganlar yangi qishloq qurdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "интеграция",
+      "p": "noun",
+      "g": "f",
+      "st": "интегра́ция",
+      "tr": "integratsiya, qo'shilib ketish",
+      "a1": [
+        "Язык помогает интеграции.",
+        "Til integratsiyaga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "адаптация",
+      "p": "noun",
+      "g": "f",
+      "st": "адапта́ция",
+      "tr": "moslashish",
+      "a1": [
+        "Адаптация в новой стране трудная.",
+        "Yangi mamlakatga moslashish qiyin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уровень жизни",
+      "p": "noun",
+      "g": "m",
+      "st": "у́ровень жи́зни",
+      "tr": "turmush darajasi",
+      "a1": [
+        "Уровень жизни стал выше.",
+        "Turmush darajasi oshdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "качество жизни",
+      "p": "noun",
+      "g": "n",
+      "st": "ка́чество жи́зни",
+      "tr": "hayot sifati",
+      "a1": [
+        "Качество жизни очень важно.",
+        "Hayot sifati juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благополучие",
+      "p": "noun",
+      "g": "n",
+      "st": "благополу́чие",
+      "tr": "farovonlik",
+      "a1": [
+        "Мы думаем о благополучии детей.",
+        "Biz bolalar farovonligi haqida o'ylaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "алкоголик",
+      "p": "noun",
+      "g": "m",
+      "st": "алкого́лик",
+      "tr": "alkogolik, ichkilikboz",
+      "a1": [
+        "Алкоголику нужно лечение.",
+        "Alkogolikka davolanish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "черта бедности",
+      "p": "noun",
+      "g": "f",
+      "st": "черта́ бе́дности",
+      "tr": "qashshoqlik chegarasi",
+      "a1": [
+        "Они живут за чертой бедности.",
+        "Ular qashshoqlik chegarasidan pastda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бедняк",
+      "p": "noun",
+      "g": "m",
+      "st": "бедня́к",
+      "tr": "kambag'al",
+      "a1": [
+        "Он помогает беднякам.",
+        "U kambag'allarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": [
+        "богач"
+      ]
+    },
+    {
+      "w": "социальное неравенство",
+      "p": "noun",
+      "g": "n",
+      "st": "социа́льное нера́венство",
+      "tr": "ijtimoiy tengsizlik",
+      "a1": [
+        "Социальное неравенство растёт.",
+        "Ijtimoiy tengsizlik o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "население мира",
+      "p": "noun",
+      "g": "n",
+      "st": "населе́ние ми́ра",
+      "tr": "dunyo aholisi",
+      "a1": [
+        "Население мира быстро растёт.",
+        "Dunyo aholisi tez o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "попрошайка",
+      "p": "noun",
+      "g": "m",
+      "st": "попроша́йка",
+      "tr": "tilanchi",
+      "a1": [
+        "У метро сидит попрошайка.",
+        "Metro yonida tilanchi o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обеспеченный",
+      "p": "adjective",
+      "st": "обеспе́ченный",
+      "tr": "ta'minlangan, badavlat",
+      "a1": [
+        "Это обеспеченная семья.",
+        "Bu badavlat oila."
+      ],
+      "syn": [],
+      "ant": [
+        "малообеспеченный"
+      ]
+    },
+    {
+      "w": "малообеспеченный",
+      "p": "adjective",
+      "st": "малообеспе́ченный",
+      "tr": "kam ta'minlangan",
+      "a1": [
+        "Мы помогаем малообеспеченным семьям.",
+        "Biz kam ta'minlangan oilalarga yordam beramiz."
+      ],
+      "syn": [],
+      "ant": [
+        "обеспеченный"
+      ]
+    },
+    {
+      "w": "нуждающийся",
+      "p": "adjective",
+      "st": "нужда́ющийся",
+      "tr": "muhtoj",
+      "a1": [
+        "Мы помогаем нуждающимся людям.",
+        "Biz muhtoj odamlarga yordam beramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многодетная семья",
+      "p": "noun",
+      "g": "f",
+      "st": "многоде́тная семья́",
+      "tr": "ko'p bolali oila",
+      "a1": [
+        "У нас многодетная семья.",
+        "Bizning oilamiz ko'p bolali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бездомность",
+      "p": "noun",
+      "g": "f",
+      "st": "бездо́мность",
+      "tr": "uysizlik, boshpanasizlik",
+      "a1": [
+        "Бездомность — серьёзная проблема.",
+        "Uysizlik — jiddiy muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инвалид",
+      "p": "noun",
+      "g": "m",
+      "st": "инвали́д",
+      "tr": "nogiron",
+      "a1": [
+        "Инвалиду нужна помощь.",
+        "Nogironga yordam kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инвалидность",
+      "p": "noun",
+      "g": "f",
+      "st": "инвали́дность",
+      "tr": "nogironlik",
+      "a1": [
+        "У него инвалидность.",
+        "Uning nogironligi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нищета",
+      "p": "noun",
+      "g": "f",
+      "st": "нищета́",
+      "tr": "qashshoqlik, muhtojlik",
+      "a1": [
+        "Они жили в нищете.",
+        "Ular qashshoqlikda yashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солидарность",
+      "p": "noun",
+      "g": "f",
+      "st": "солида́рность",
+      "tr": "birdamlik",
+      "a1": [
+        "Солидарность делает нас сильными.",
+        "Birdamlik bizni kuchli qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сбор средств",
+      "p": "noun",
+      "g": "m",
+      "st": "сбор средств",
+      "tr": "mablag' yig'ish",
+      "a1": [
+        "Мы начали сбор средств для больницы.",
+        "Biz kasalxona uchun mablag' yig'ishni boshladik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "общественная организация",
+      "p": "noun",
+      "g": "f",
+      "st": "обще́ственная организа́ция",
+      "tr": "jamoat tashkiloti",
+      "a1": [
+        "Она работает в общественной организации.",
+        "U jamoat tashkilotida ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социальная помощь",
+      "p": "noun",
+      "g": "f",
+      "st": "социа́льная по́мощь",
+      "tr": "ijtimoiy yordam",
+      "a1": [
+        "Семья получает социальную помощь.",
+        "Oila ijtimoiy yordam oladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социальная защита",
+      "p": "noun",
+      "g": "f",
+      "st": "социа́льная защи́та",
+      "tr": "ijtimoiy himoya",
+      "a1": [
+        "Социальная защита помогает пожилым.",
+        "Ijtimoiy himoya keksalarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социальный работник",
+      "p": "noun",
+      "g": "m",
+      "st": "социа́льный рабо́тник",
+      "tr": "ijtimoiy xodim",
+      "a1": [
+        "Социальный работник пришёл к бабушке.",
+        "Buvimning oldiga ijtimoiy xodim keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опека",
+      "p": "noun",
+      "g": "f",
+      "st": "опе́ка",
+      "tr": "vasiylik, homiylik",
+      "a1": [
+        "Ребёнок находится под опекой.",
+        "Bola vasiylik ostida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опекун",
+      "p": "noun",
+      "g": "m",
+      "st": "опеку́н",
+      "tr": "vasiy",
+      "a1": [
+        "Бабушка стала опекуном внука.",
+        "Buvi nevarasiga vasiy bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благотворительный",
+      "p": "adjective",
+      "st": "благотвори́тельный",
+      "tr": "xayriya (...)",
+      "a1": [
+        "Мы были на благотворительном концерте.",
+        "Biz xayriya konsertida bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благотворитель",
+      "p": "noun",
+      "g": "m",
+      "st": "благотвори́тель",
+      "tr": "xayriyachi, homiy",
+      "a1": [
+        "Благотворитель купил книги для школы.",
+        "Xayriyachi maktab uchun kitoblar sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фонд",
+      "p": "noun",
+      "g": "m",
+      "st": "фонд",
+      "tr": "jamg'arma, fond",
+      "a1": [
+        "Фонд помогает больным детям.",
+        "Jamg'arma kasal bolalarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "организация",
+      "p": "noun",
+      "g": "f",
+      "st": "организа́ция",
+      "tr": "tashkilot",
+      "a1": [
+        "Это международная организация.",
+        "Bu xalqaro tashkilot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гендерное равенство",
+      "p": "noun",
+      "g": "n",
+      "st": "ге́ндерное ра́венство",
+      "tr": "gender tengligi",
+      "a1": [
+        "Гендерное равенство важно для всех.",
+        "Gender tengligi hamma uchun muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "волонтёр",
+      "p": "noun",
+      "g": "m",
+      "st": "волонтёр",
+      "tr": "volontyor, ko'ngilli",
+      "a1": [
+        "Я работаю волонтёром.",
+        "Men ko'ngilli bo'lib ishlayman."
+      ],
+      "syn": [
+        "доброволец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "волонтёрка",
+      "p": "noun",
+      "g": "f",
+      "st": "волонтёрка",
+      "tr": "volontyor (ayol), ko'ngilli qiz",
+      "a1": [
+        "Моя сестра — волонтёрка.",
+        "Opam — ko'ngilli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доброволец",
+      "p": "noun",
+      "g": "m",
+      "st": "доброво́лец",
+      "tr": "ko'ngilli",
+      "a1": [
+        "Добровольцы убирают парк.",
+        "Ko'ngillilar bog'ni tozalashyapti."
+      ],
+      "syn": [
+        "волонтёр"
+      ],
+      "ant": []
+    },
+    {
+      "w": "волонтёрство",
+      "p": "noun",
+      "g": "n",
+      "st": "волонтёрство",
+      "tr": "ko'ngillilik, volontyorlik",
+      "a1": [
+        "Волонтёрство — это доброе дело.",
+        "Ko'ngillilik — bu xayrli ish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благотворительная акция",
+      "p": "noun",
+      "g": "f",
+      "st": "благотвори́тельная а́кция",
+      "tr": "xayriya aksiyasi",
+      "a1": [
+        "В субботу будет благотворительная акция.",
+        "Shanba kuni xayriya aksiyasi bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прожиточный минимум",
+      "p": "noun",
+      "g": "m",
+      "st": "прожи́точный ми́нимум",
+      "tr": "yashash minimumi",
+      "a1": [
+        "Прожиточный минимум вырос.",
+        "Yashash minimumi oshdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "равенство",
+      "p": "noun",
+      "g": "n",
+      "st": "ра́венство",
+      "tr": "tenglik",
+      "a1": [
+        "Все хотят равенства.",
+        "Hamma tenglikni xohlaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "неравенство"
+      ]
+    },
+    {
+      "w": "неравенство",
+      "p": "noun",
+      "g": "n",
+      "st": "нера́венство",
+      "tr": "tengsizlik",
+      "a1": [
+        "Неравенство — серьёзная проблема.",
+        "Tengsizlik — jiddiy muammo."
+      ],
+      "syn": [],
+      "ant": [
+        "равенство"
+      ]
+    },
+    {
+      "w": "равноправие",
+      "p": "noun",
+      "g": "n",
+      "st": "равнопра́вие",
+      "tr": "teng huquqlilik",
+      "a1": [
+        "Мы за равноправие мужчин и женщин.",
+        "Biz erkak va ayollarning teng huquqliligi tarafdorimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социальное жильё",
+      "p": "noun",
+      "g": "n",
+      "st": "социа́льное жильё",
+      "tr": "ijtimoiy uy-joy",
+      "a1": [
+        "Семья получила социальное жильё.",
+        "Oila ijtimoiy uy-joy oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неравный",
+      "p": "adjective",
+      "st": "нера́вный",
+      "tr": "teng bo'lmagan, notekis",
+      "a1": [
+        "Это неравная борьба.",
+        "Bu teng bo'lmagan kurash."
+      ],
+      "syn": [],
+      "ant": [
+        "равный"
+      ]
+    },
+    {
+      "w": "толерантность",
+      "p": "noun",
+      "g": "f",
+      "st": "толера́нтность",
+      "tr": "bag'rikenglik",
+      "a1": [
+        "Толерантность важна для общества.",
+        "Bag'rikenglik jamiyat uchun muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стереотип",
+      "p": "noun",
+      "g": "m",
+      "st": "стереоти́п",
+      "tr": "stereotip, qolip fikr",
+      "a1": [
+        "Это старый стереотип.",
+        "Bu eski stereotip."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дискриминация",
+      "p": "noun",
+      "g": "f",
+      "st": "дискримина́ция",
+      "tr": "kamsitish, diskriminatsiya",
+      "a1": [
+        "Дискриминация — это плохо.",
+        "Kamsitish — bu yomon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "расизм",
+      "p": "noun",
+      "g": "m",
+      "st": "раси́зм",
+      "tr": "irqchilik",
+      "a1": [
+        "Мы против расизма.",
+        "Biz irqchilikka qarshimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "социальная проблема",
+      "p": "noun",
+      "g": "f",
+      "st": "социа́льная пробле́ма",
+      "tr": "ijtimoiy muammo",
+      "a1": [
+        "Это большая социальная проблема.",
+        "Bu katta ijtimoiy muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неблагополучная семья",
+      "p": "noun",
+      "g": "f",
+      "st": "неблагополу́чная семья́",
+      "tr": "nosog'lom oila, muammoli oila",
+      "a1": [
+        "Мальчик из неблагополучной семьи.",
+        "Bola muammoli oiladan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предрассудок",
+      "p": "noun",
+      "g": "m",
+      "st": "предрассу́док",
+      "tr": "xurofot, noto'g'ri tasavvur",
+      "a1": [
+        "Это старый предрассудок.",
+        "Bu eski xurofot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наркомания",
+      "p": "noun",
+      "g": "f",
+      "st": "наркома́ния",
+      "tr": "giyohvandlik",
+      "a1": [
+        "Наркомания опасна для молодёжи.",
+        "Giyohvandlik yoshlar uchun xavfli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "алкоголизм",
+      "p": "noun",
+      "g": "m",
+      "st": "алкоголи́зм",
+      "tr": "alkogolizm, ichkilikbozlik",
+      "a1": [
+        "Алкоголизм разрушает семьи.",
+        "Ichkilikbozlik oilalarni buzadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наркоман",
+      "p": "noun",
+      "g": "m",
+      "st": "наркома́н",
+      "tr": "giyohvand",
+      "a1": [
+        "Наркоману нужна помощь врача.",
+        "Giyohvandga shifokor yordami kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неграмотность",
+      "p": "noun",
+      "g": "f",
+      "st": "негра́мотность",
+      "tr": "savodsizlik",
+      "a1": [
+        "Неграмотность стала редкой.",
+        "Savodsizlik kamdan-kam uchraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грамотный",
+      "p": "adjective",
+      "st": "гра́мотный",
+      "tr": "savodli",
+      "a1": [
+        "Он очень грамотный человек.",
+        "U juda savodli odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дискриминировать",
+      "p": "verb",
+      "st": "дискримини́ровать",
+      "tr": "kamsitmoq",
+      "a1": [
+        "Нельзя дискриминировать людей.",
+        "Odamlarni kamsitish mumkin emas."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "kamsitmoq",
+        "pres": [
+          "дискриминирую",
+          "дискриминируешь",
+          "дискриминирует",
+          "дискриминируем",
+          "дискриминируете",
+          "дискриминируют"
+        ],
+        "past": [
+          "дискриминировал",
+          "дискриминировала",
+          "дискриминировало",
+          "дискриминировали"
+        ]
+      }
+    },
+    {
+      "w": "иммигрировать",
+      "p": "verb",
+      "st": "иммигри́ровать",
+      "tr": "boshqa mamlakatga ko'chib kelmoq",
+      "a1": [
+        "Они иммигрировали в Германию.",
+        "Ular Germaniyaga ko'chib kelishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ko'chib kelmoq",
+        "pres": [
+          "иммигрирую",
+          "иммигрируешь",
+          "иммигрирует",
+          "иммигрируем",
+          "иммигрируете",
+          "иммигрируют"
+        ],
+        "past": [
+          "иммигрировал",
+          "иммигрировала",
+          "иммигрировало",
+          "иммигрировали"
+        ]
+      }
+    },
+    {
+      "w": "переселяться",
+      "p": "verb",
+      "st": "переселя́ться",
+      "tr": "ko'chib o'tmoq",
+      "a1": [
+        "Люди переселяются в города.",
+        "Odamlar shaharlarga ko'chib o'tyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переселиться",
+        "uz": "ko'chib o'tmoq",
+        "pres": [
+          "переселяюсь",
+          "переселяешься",
+          "переселяется",
+          "переселяемся",
+          "переселяетесь",
+          "переселяются"
+        ],
+        "past": [
+          "переселялся",
+          "переселялась",
+          "переселялось",
+          "переселялись"
+        ]
+      }
+    },
+    {
+      "w": "проживать",
+      "p": "verb",
+      "st": "прожива́ть",
+      "tr": "istiqomat qilmoq, yashamoq",
+      "a1": [
+        "Он проживает в Ташкенте.",
+        "U Toshkentda istiqomat qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "istiqomat qilmoq",
+        "pres": [
+          "проживаю",
+          "проживаешь",
+          "проживает",
+          "проживаем",
+          "проживаете",
+          "проживают"
+        ],
+        "past": [
+          "проживал",
+          "проживала",
+          "проживало",
+          "проживали"
+        ]
+      }
+    },
+    {
+      "w": "населять",
+      "p": "verb",
+      "st": "населя́ть",
+      "tr": "yashamoq (biror hududda), aholi bo'lib yashamoq",
+      "a1": [
+        "Страну населяют разные народы.",
+        "Mamlakatda turli xalqlar yashaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "yashamoq",
+        "pres": [
+          "населяю",
+          "населяешь",
+          "населяет",
+          "населяем",
+          "населяете",
+          "населяют"
+        ],
+        "past": [
+          "населял",
+          "населяла",
+          "населяло",
+          "населяли"
+        ]
+      }
+    },
+    {
+      "w": "эмигрировать",
+      "p": "verb",
+      "st": "эмигри́ровать",
+      "tr": "chet elga ko'chib ketmoq",
+      "a1": [
+        "Его семья эмигрировала в Канаду.",
+        "Uning oilasi Kanadaga ko'chib ketdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ko'chib ketmoq",
+        "pres": [
+          "эмигрирую",
+          "эмигрируешь",
+          "эмигрирует",
+          "эмигрируем",
+          "эмигрируете",
+          "эмигрируют"
+        ],
+        "past": [
+          "эмигрировал",
+          "эмигрировала",
+          "эмигрировало",
+          "эмигрировали"
+        ]
+      }
+    },
+    {
+      "w": "переселиться",
+      "p": "verb",
+      "st": "пересели́ться",
+      "tr": "ko'chib o'tmoq (bir marta)",
+      "a1": [
+        "Мы переселились в новый район.",
+        "Biz yangi tumanga ko'chib o'tdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переселяться",
+        "uz": "ko'chib o'tmoq",
+        "fut": [
+          "переселюсь",
+          "переселишься",
+          "переселится",
+          "переселимся",
+          "переселитесь",
+          "переселятся"
+        ],
+        "past": [
+          "переселился",
+          "переселилась",
+          "переселилось",
+          "переселились"
+        ]
+      }
+    },
+    {
+      "w": "попрошайничать",
+      "p": "verb",
+      "st": "попроша́йничать",
+      "tr": "tilanchilik qilmoq",
+      "a1": [
+        "Мальчик попрошайничает на улице.",
+        "Bola ko'chada tilanchilik qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tilanchilik qilmoq",
+        "pres": [
+          "попрошайничаю",
+          "попрошайничаешь",
+          "попрошайничает",
+          "попрошайничаем",
+          "попрошайничаете",
+          "попрошайничают"
+        ],
+        "past": [
+          "попрошайничал",
+          "попрошайничала",
+          "попрошайничало",
+          "попрошайничали"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

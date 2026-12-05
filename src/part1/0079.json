@@ -1,0 +1,1716 @@
+{
+  "slug": "healthy-lifestyle",
+  "title": "Здоровый образ жизни",
+  "title_uz": "Sog'lom turmush tarzi",
+  "desc": "Healthy lifestyle: healthy food and diet, sleep, exercise, weight, energy and bad habits.",
+  "words": [
+    {
+      "w": "здоровый образ жизни",
+      "p": "phrase",
+      "st": "здоро́вый о́браз жи́зни",
+      "tr": "sog'lom turmush tarzi",
+      "a1": [
+        "Я веду здоровый образ жизни.",
+        "Men sog'lom turmush tarzini olib boraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сидячий образ жизни",
+      "p": "phrase",
+      "st": "сидя́чий о́браз жи́зни",
+      "tr": "kam harakatli turmush tarzi",
+      "a1": [
+        "Сидячий образ жизни вреден.",
+        "Kam harakatli turmush tarzi zararli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "питание",
+      "p": "noun",
+      "g": "n",
+      "st": "пита́ние",
+      "tr": "ovqatlanish",
+      "a1": [
+        "Питание очень важно.",
+        "Ovqatlanish juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "здоровое питание",
+      "p": "phrase",
+      "st": "здоро́вое пита́ние",
+      "tr": "sog'lom ovqatlanish",
+      "a1": [
+        "Здоровое питание даёт силы.",
+        "Sog'lom ovqatlanish kuch beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правильное питание",
+      "p": "phrase",
+      "st": "пра́вильное пита́ние",
+      "tr": "to'g'ri ovqatlanish",
+      "a1": [
+        "Я выбираю правильное питание.",
+        "Men to'g'ri ovqatlanishni tanlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "режим питания",
+      "p": "phrase",
+      "st": "режи́м пита́ния",
+      "tr": "ovqatlanish tartibi",
+      "a1": [
+        "Режим питания очень важен.",
+        "Ovqatlanish tartibi juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диета",
+      "p": "noun",
+      "g": "f",
+      "st": "дие́та",
+      "tr": "parhez",
+      "a1": [
+        "Это очень строгая диета.",
+        "Bu juda qattiq parhez."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "калория",
+      "p": "noun",
+      "g": "f",
+      "st": "кало́рия",
+      "tr": "kaloriya",
+      "a1": [
+        "В торте много калорий.",
+        "Tortda kaloriya ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "считать калории",
+      "p": "phrase",
+      "st": "счита́ть кало́рии",
+      "tr": "kaloriya sanamoq",
+      "a1": [
+        "Я считаю калории.",
+        "Men kaloriyalarni sanayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "углеводы",
+      "p": "noun",
+      "g": "pl",
+      "st": "углево́ды",
+      "tr": "uglevodlar",
+      "a1": [
+        "Хлеб содержит углеводы.",
+        "Nonda uglevodlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клетчатка",
+      "p": "noun",
+      "g": "f",
+      "st": "клетча́тка",
+      "tr": "kletchatka, o'simlik tolasi",
+      "a1": [
+        "Овощи богаты клетчаткой.",
+        "Sabzavotlar kletchatkaga boy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "минерал",
+      "p": "noun",
+      "g": "m",
+      "st": "минера́л",
+      "tr": "mineral",
+      "a1": [
+        "В воде есть минералы.",
+        "Suvda minerallar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чипсы",
+      "p": "noun",
+      "g": "pl",
+      "st": "чи́псы",
+      "tr": "chips",
+      "a1": [
+        "Не ешь много чипсов.",
+        "Ko'p chips yema."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вредная еда",
+      "p": "phrase",
+      "st": "вре́дная еда́",
+      "tr": "zararli ovqat",
+      "a1": [
+        "Я не ем вредную еду.",
+        "Men zararli ovqat yemayman."
+      ],
+      "syn": [],
+      "ant": [
+        "полезная еда"
+      ]
+    },
+    {
+      "w": "полезная еда",
+      "p": "phrase",
+      "st": "поле́зная еда́",
+      "tr": "foydali ovqat",
+      "a1": [
+        "Полезная еда даёт энергию.",
+        "Foydali ovqat energiya beradi."
+      ],
+      "syn": [],
+      "ant": [
+        "вредная еда"
+      ]
+    },
+    {
+      "w": "кофеин",
+      "p": "noun",
+      "g": "m",
+      "st": "кофеи́н",
+      "tr": "kofein",
+      "a1": [
+        "В кофе есть кофеин.",
+        "Qahvada kofein bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лишний вес",
+      "p": "phrase",
+      "st": "ли́шний вес",
+      "tr": "ortiqcha vazn",
+      "a1": [
+        "У него лишний вес.",
+        "Uning ortiqcha vazni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ожирение",
+      "p": "noun",
+      "g": "n",
+      "st": "ожире́ние",
+      "tr": "semizlik",
+      "a1": [
+        "Ожирение — серьёзная проблема.",
+        "Semizlik — jiddiy muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "похудение",
+      "p": "noun",
+      "g": "n",
+      "st": "похуде́ние",
+      "tr": "ozish",
+      "a1": [
+        "Это чай для похудения.",
+        "Bu ozish uchun choy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выносливость",
+      "p": "noun",
+      "g": "f",
+      "st": "выно́сливость",
+      "tr": "chidamlilik",
+      "a1": [
+        "Бег развивает выносливость.",
+        "Yugurish chidamlilikni rivojlantiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "усталость",
+      "p": "noun",
+      "g": "f",
+      "st": "уста́лость",
+      "tr": "charchoq",
+      "a1": [
+        "Вечером я чувствую усталость.",
+        "Kechqurun charchoqni his qilaman."
+      ],
+      "syn": [],
+      "ant": [
+        "бодрость"
+      ]
+    },
+    {
+      "w": "слабость",
+      "p": "noun",
+      "g": "f",
+      "st": "сла́бость",
+      "tr": "holsizlik, zaiflik",
+      "a1": [
+        "После гриппа у меня слабость.",
+        "Grippdan keyin holsizman."
+      ],
+      "syn": [],
+      "ant": [
+        "сила"
+      ]
+    },
+    {
+      "w": "бодрость",
+      "p": "noun",
+      "g": "f",
+      "st": "бо́дрость",
+      "tr": "tetiklik",
+      "a1": [
+        "Утром я чувствую бодрость.",
+        "Ertalab tetiklik his qilaman."
+      ],
+      "syn": [],
+      "ant": [
+        "усталость"
+      ]
+    },
+    {
+      "w": "самочувствие",
+      "p": "noun",
+      "g": "n",
+      "st": "самочу́вствие",
+      "tr": "o'zini his qilish, ahvol",
+      "a1": [
+        "Как ваше самочувствие?",
+        "Ahvolingiz qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иммунитет",
+      "p": "noun",
+      "g": "m",
+      "st": "иммуните́т",
+      "tr": "immunitet",
+      "a1": [
+        "Спорт укрепляет иммунитет.",
+        "Sport immunitetni mustahkamlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "профилактика",
+      "p": "noun",
+      "g": "f",
+      "st": "профила́ктика",
+      "tr": "oldini olish, profilaktika",
+      "a1": [
+        "Профилактика лучше лечения.",
+        "Oldini olish davolashdan yaxshiroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мотивация",
+      "p": "noun",
+      "g": "f",
+      "st": "мотива́ция",
+      "tr": "motivatsiya",
+      "a1": [
+        "Мне нужна мотивация.",
+        "Menga motivatsiya kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нервы",
+      "p": "noun",
+      "g": "pl",
+      "st": "не́рвы",
+      "tr": "asab",
+      "a1": [
+        "У него крепкие нервы.",
+        "Uning asablari mustahkam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бессонница",
+      "p": "noun",
+      "g": "f",
+      "st": "бессо́нница",
+      "tr": "uyqusizlik",
+      "a1": [
+        "У папы бессонница.",
+        "Dadamda uyqusizlik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "здоровый сон",
+      "p": "phrase",
+      "st": "здоро́вый сон",
+      "tr": "sog'lom uyqu",
+      "a1": [
+        "Здоровый сон — восемь часов.",
+        "Sog'lom uyqu — sakkiz soat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лень",
+      "p": "noun",
+      "g": "f",
+      "st": "лень",
+      "tr": "dangasalik",
+      "a1": [
+        "Лень мешает спорту.",
+        "Dangasalik sportga xalaqit beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медитация",
+      "p": "noun",
+      "g": "f",
+      "st": "медита́ция",
+      "tr": "meditatsiya",
+      "a1": [
+        "Медитация помогает от стресса.",
+        "Meditatsiya stressga qarshi yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дыхание",
+      "p": "noun",
+      "g": "n",
+      "st": "дыха́ние",
+      "tr": "nafas olish",
+      "a1": [
+        "Следи за дыханием.",
+        "Nafas olishingga e'tibor ber."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вдох",
+      "p": "noun",
+      "g": "m",
+      "st": "вдох",
+      "tr": "nafas olish (ichga)",
+      "a1": [
+        "Сделайте глубокий вдох.",
+        "Chuqur nafas oling."
+      ],
+      "syn": [],
+      "ant": [
+        "выдох"
+      ]
+    },
+    {
+      "w": "выдох",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́дох",
+      "tr": "nafas chiqarish",
+      "a1": [
+        "Теперь медленный выдох.",
+        "Endi sekin nafas chiqaring."
+      ],
+      "syn": [],
+      "ant": [
+        "вдох"
+      ]
+    },
+    {
+      "w": "закаливание",
+      "p": "noun",
+      "g": "n",
+      "st": "зака́ливание",
+      "tr": "chiniqish",
+      "a1": [
+        "Закаливание укрепляет здоровье.",
+        "Chiniqish sog'liqni mustahkamlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "физическая активность",
+      "p": "phrase",
+      "st": "физи́ческая акти́вность",
+      "tr": "jismoniy faollik",
+      "a1": [
+        "Физическая активность нужна всем.",
+        "Jismoniy faollik hammaga kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "утренняя зарядка",
+      "p": "phrase",
+      "st": "у́тренняя заря́дка",
+      "tr": "ertalabki badantarbiya",
+      "a1": [
+        "Я делаю утреннюю зарядку.",
+        "Men ertalabki badantarbiya qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ходить пешком",
+      "p": "phrase",
+      "st": "ходи́ть пешко́м",
+      "tr": "piyoda yurmoq",
+      "a1": [
+        "Я люблю ходить пешком.",
+        "Men piyoda yurishni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нагрузка",
+      "p": "noun",
+      "g": "f",
+      "st": "нагру́зка",
+      "tr": "yuklama",
+      "a1": [
+        "Увеличивай нагрузку медленно.",
+        "Yuklamani sekin oshir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "растяжка",
+      "p": "noun",
+      "g": "f",
+      "st": "растя́жка",
+      "tr": "cho'zilish mashqi",
+      "a1": [
+        "После бега нужна растяжка.",
+        "Yugurishdan keyin cho'zilish mashqi kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пресс",
+      "p": "noun",
+      "g": "m",
+      "st": "пресс",
+      "tr": "qorin mushaklari, press",
+      "a1": [
+        "Он качает пресс.",
+        "U press mashq qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отжимание",
+      "p": "noun",
+      "g": "n",
+      "st": "отжима́ние",
+      "tr": "otjimaniya, yerdan qo'lda ko'tarilish",
+      "a1": [
+        "Я делаю двадцать отжиманий.",
+        "Men yigirmata otjimaniya qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приседание",
+      "p": "noun",
+      "g": "n",
+      "st": "приседа́ние",
+      "tr": "o'tirib-turish mashqi",
+      "a1": [
+        "Сделай десять приседаний.",
+        "O'nta o'tirib-turish mashqini qil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "турник",
+      "p": "noun",
+      "g": "m",
+      "st": "турни́к",
+      "tr": "turnik",
+      "a1": [
+        "Во дворе есть турник.",
+        "Hovlida turnik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гантель",
+      "p": "noun",
+      "g": "f",
+      "st": "ганте́ль",
+      "tr": "gantel",
+      "a1": [
+        "Я купил гантели.",
+        "Men gantel sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вредная привычка",
+      "p": "phrase",
+      "st": "вре́дная привы́чка",
+      "tr": "zararli odat",
+      "a1": [
+        "Курение — вредная привычка.",
+        "Chekish — zararli odat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курение",
+      "p": "noun",
+      "g": "n",
+      "st": "куре́ние",
+      "tr": "chekish",
+      "a1": [
+        "Курение вредит здоровью.",
+        "Chekish sog'liqqa zarar yetkazadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сигарета",
+      "p": "noun",
+      "g": "f",
+      "st": "сигаре́та",
+      "tr": "sigaret",
+      "a1": [
+        "Он выбросил сигарету.",
+        "U sigaretni tashlab yubordi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "табак",
+      "p": "noun",
+      "g": "m",
+      "st": "таба́к",
+      "tr": "tamaki",
+      "a1": [
+        "Табак опасен для лёгких.",
+        "Tamaki o'pka uchun xavfli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курильщик",
+      "p": "noun",
+      "g": "m",
+      "st": "кури́льщик",
+      "tr": "chekuvchi",
+      "a1": [
+        "Мой дядя — курильщик.",
+        "Amakim — chekuvchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кальян",
+      "p": "noun",
+      "g": "m",
+      "st": "калья́н",
+      "tr": "kalyan",
+      "a1": [
+        "Кальян тоже вреден.",
+        "Kalyan ham zararli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бросить курить",
+      "p": "phrase",
+      "st": "бро́сить кури́ть",
+      "tr": "chekishni tashlamoq",
+      "a1": [
+        "Он бросил курить.",
+        "U chekishni tashladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "алкоголь",
+      "p": "noun",
+      "g": "m",
+      "st": "алкого́ль",
+      "tr": "alkogol, spirtli ichimlik",
+      "a1": [
+        "Я не пью алкоголь.",
+        "Men spirtli ichimlik ichmayman."
+      ],
+      "syn": [
+        "спиртное"
+      ],
+      "ant": []
+    },
+    {
+      "w": "спиртное",
+      "p": "noun",
+      "g": "n",
+      "st": "спиртно́е",
+      "tr": "spirtli ichimlik",
+      "a1": [
+        "В доме нет спиртного.",
+        "Uyda spirtli ichimlik yo'q."
+      ],
+      "syn": [
+        "алкоголь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "наркотик",
+      "p": "noun",
+      "g": "m",
+      "st": "нарко́тик",
+      "tr": "giyohvand modda",
+      "a1": [
+        "Наркотик разрушает жизнь.",
+        "Giyohvand modda hayotni buzadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зависимость",
+      "p": "noun",
+      "g": "f",
+      "st": "зави́симость",
+      "tr": "qaramlik",
+      "a1": [
+        "Это сильная зависимость.",
+        "Bu kuchli qaramlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голодание",
+      "p": "noun",
+      "g": "n",
+      "st": "голода́ние",
+      "tr": "och qolish, ochlik",
+      "a1": [
+        "Голодание опасно для детей.",
+        "Och qolish bolalar uchun xavfli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пить воду",
+      "p": "phrase",
+      "st": "пить во́ду",
+      "tr": "suv ichmoq",
+      "a1": [
+        "Пейте больше воды каждый день.",
+        "Har kuni ko'proq suv iching."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "активный отдых",
+      "p": "phrase",
+      "st": "акти́вный о́тдых",
+      "tr": "faol dam olish",
+      "a1": [
+        "Я люблю активный отдых.",
+        "Men faol dam olishni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "быть в форме",
+      "p": "phrase",
+      "st": "быть в фо́рме",
+      "tr": "yaxshi jismoniy holatda bo'lmoq",
+      "a1": [
+        "Я хочу быть в форме.",
+        "Men yaxshi jismoniy holatda bo'lishni xohlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пьянство",
+      "p": "noun",
+      "g": "n",
+      "st": "пья́нство",
+      "tr": "ichkilikbozlik",
+      "a1": [
+        "Пьянство разрушает семью.",
+        "Ichkilikbozlik oilani buzadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тонус",
+      "p": "noun",
+      "g": "m",
+      "st": "то́нус",
+      "tr": "tonus, tetiklik",
+      "a1": [
+        "Зарядка даёт тонус.",
+        "Badantarbiya tetiklik beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заниматься спортом",
+      "p": "phrase",
+      "st": "занима́ться спо́ртом",
+      "tr": "sport bilan shug'ullanmoq",
+      "a1": [
+        "Я занимаюсь спортом каждый день.",
+        "Men har kuni sport bilan shug'ullanaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "режим сна",
+      "p": "phrase",
+      "st": "режи́м сна",
+      "tr": "uyqu tartibi",
+      "a1": [
+        "Соблюдай режим сна.",
+        "Uyqu tartibiga rioya qil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сидеть на диете",
+      "p": "phrase",
+      "st": "сиде́ть на дие́те",
+      "tr": "parhez tutmoq",
+      "a1": [
+        "Мама сидит на диете.",
+        "Onam parhez tutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полнота",
+      "p": "noun",
+      "g": "f",
+      "st": "полнота́",
+      "tr": "to'liqlik, semizlik",
+      "a1": [
+        "Полнота — это не болезнь.",
+        "To'liqlik — bu kasallik emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пьяный",
+      "p": "adjective",
+      "st": "пья́ный",
+      "tr": "mast",
+      "a1": [
+        "Пьяный человек опасен за рулём.",
+        "Mast odam rulda xavfli."
+      ],
+      "syn": [],
+      "ant": [
+        "трезвый"
+      ]
+    },
+    {
+      "w": "трезвый",
+      "p": "adjective",
+      "st": "тре́звый",
+      "tr": "hushyor, mast emas",
+      "a1": [
+        "Водитель должен быть трезвым.",
+        "Haydovchi hushyor bo'lishi kerak."
+      ],
+      "syn": [],
+      "ant": [
+        "пьяный"
+      ]
+    },
+    {
+      "w": "алкогольный",
+      "p": "adjective",
+      "st": "алкого́льный",
+      "tr": "spirtli",
+      "a1": [
+        "Алкогольные напитки вредны.",
+        "Spirtli ichimliklar zararli."
+      ],
+      "syn": [],
+      "ant": [
+        "безалкогольный"
+      ]
+    },
+    {
+      "w": "безалкогольный",
+      "p": "adjective",
+      "st": "безалкого́льный",
+      "tr": "alkogolsiz",
+      "a1": [
+        "Это безалкогольный напиток.",
+        "Bu alkogolsiz ichimlik."
+      ],
+      "syn": [],
+      "ant": [
+        "алкогольный"
+      ]
+    },
+    {
+      "w": "сбалансированный",
+      "p": "adjective",
+      "st": "сбаланси́рованный",
+      "tr": "muvozanatli",
+      "a1": [
+        "Ешьте сбалансированную еду.",
+        "Muvozanatli ovqat yeng."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "калорийный",
+      "p": "adjective",
+      "st": "калори́йный",
+      "tr": "kaloriyali",
+      "a1": [
+        "Торт очень калорийный.",
+        "Tort juda kaloriyali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "умеренный",
+      "p": "adjective",
+      "st": "уме́ренный",
+      "tr": "me'yoriy, mo''tadil",
+      "a1": [
+        "Нужна умеренная нагрузка.",
+        "Me'yoriy yuklama kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "регулярный",
+      "p": "adjective",
+      "st": "регуля́рный",
+      "tr": "muntazam",
+      "a1": [
+        "Регулярный спорт полезен.",
+        "Muntazam sport foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "малоподвижный",
+      "p": "adjective",
+      "st": "малоподви́жный",
+      "tr": "kam harakatli",
+      "a1": [
+        "Малоподвижная жизнь вредна.",
+        "Kam harakatli hayot zararli."
+      ],
+      "syn": [],
+      "ant": [
+        "подвижный"
+      ]
+    },
+    {
+      "w": "подвижный",
+      "p": "adjective",
+      "st": "подви́жный",
+      "tr": "serharakat",
+      "a1": [
+        "Мой сын очень подвижный.",
+        "O'g'lim juda serharakat."
+      ],
+      "syn": [],
+      "ant": [
+        "малоподвижный"
+      ]
+    },
+    {
+      "w": "выносливый",
+      "p": "adjective",
+      "st": "выно́сливый",
+      "tr": "chidamli",
+      "a1": [
+        "Спортсмены очень выносливые.",
+        "Sportchilar juda chidamli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "энергичный",
+      "p": "adjective",
+      "st": "энерги́чный",
+      "tr": "g'ayratli, serg'ayrat",
+      "a1": [
+        "Утром я энергичный.",
+        "Ertalab men g'ayratliman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уставший",
+      "p": "adjective",
+      "st": "уста́вший",
+      "tr": "charchagan",
+      "a1": [
+        "Я пришёл домой уставший.",
+        "Uyga charchab keldim."
+      ],
+      "syn": [
+        "усталый"
+      ],
+      "ant": []
+    },
+    {
+      "w": "полезно",
+      "p": "adverb",
+      "st": "поле́зно",
+      "tr": "foydali",
+      "a1": [
+        "Гулять полезно.",
+        "Sayr qilish foydali."
+      ],
+      "syn": [],
+      "ant": [
+        "вредно"
+      ]
+    },
+    {
+      "w": "вредно",
+      "p": "adverb",
+      "st": "вре́дно",
+      "tr": "zararli",
+      "a1": [
+        "Курить вредно.",
+        "Chekish zararli."
+      ],
+      "syn": [],
+      "ant": [
+        "полезно"
+      ]
+    },
+    {
+      "w": "регулярно",
+      "p": "adverb",
+      "st": "регуля́рно",
+      "tr": "muntazam",
+      "a1": [
+        "Я регулярно хожу в спортзал.",
+        "Men muntazam sport zaliga boraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "умеренно",
+      "p": "adverb",
+      "st": "уме́ренно",
+      "tr": "me'yorida",
+      "a1": [
+        "Ешь умеренно.",
+        "Me'yorida ye."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сбросить вес",
+      "p": "phrase",
+      "st": "сбро́сить вес",
+      "tr": "vazn tashlamoq",
+      "a1": [
+        "Я хочу сбросить вес.",
+        "Men vazn tashlamoqchiman."
+      ],
+      "syn": [],
+      "ant": [
+        "набрать вес"
+      ]
+    },
+    {
+      "w": "набрать вес",
+      "p": "phrase",
+      "st": "набра́ть вес",
+      "tr": "vazn olmoq, semirmoq",
+      "a1": [
+        "Летом я набрал вес.",
+        "Yozda vazn oldim."
+      ],
+      "syn": [],
+      "ant": [
+        "сбросить вес"
+      ]
+    },
+    {
+      "w": "курить",
+      "p": "verb",
+      "st": "кури́ть",
+      "tr": "chekmoq",
+      "a1": [
+        "Мой отец не курит.",
+        "Otam chekmaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chekmoq",
+        "pres": [
+          "курю",
+          "куришь",
+          "курит",
+          "курим",
+          "курите",
+          "курят"
+        ],
+        "past": [
+          "курил",
+          "курила",
+          "курило",
+          "курили"
+        ]
+      }
+    },
+    {
+      "w": "переедать",
+      "p": "verb",
+      "st": "перееда́ть",
+      "tr": "ortiqcha yemoq",
+      "a1": [
+        "Не переедай вечером.",
+        "Kechqurun ortiqcha yema."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переесть",
+        "uz": "ortiqcha yemoq",
+        "pres": [
+          "переедаю",
+          "переедаешь",
+          "переедает",
+          "переедаем",
+          "переедаете",
+          "переедают"
+        ],
+        "past": [
+          "переедал",
+          "переедала",
+          "переедало",
+          "переедали"
+        ]
+      }
+    },
+    {
+      "w": "переесть",
+      "p": "verb",
+      "st": "перее́сть",
+      "tr": "ortiqcha yeb qo'ymoq",
+      "a1": [
+        "Вчера я переел.",
+        "Kecha ortiqcha yeb qo'ydim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переедать",
+        "uz": "ortiqcha yeb qo'ymoq",
+        "fut": [
+          "переем",
+          "переешь",
+          "переест",
+          "переедим",
+          "переедите",
+          "переедят"
+        ],
+        "past": [
+          "переел",
+          "переела",
+          "переело",
+          "переели"
+        ]
+      }
+    },
+    {
+      "w": "голодать",
+      "p": "verb",
+      "st": "голода́ть",
+      "tr": "och qolmoq",
+      "a1": [
+        "Не надо голодать.",
+        "Och qolish kerak emas."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "och qolmoq",
+        "pres": [
+          "голодаю",
+          "голодаешь",
+          "голодает",
+          "голодаем",
+          "голодаете",
+          "голодают"
+        ],
+        "past": [
+          "голодал",
+          "голодала",
+          "голодало",
+          "голодали"
+        ]
+      }
+    },
+    {
+      "w": "питаться",
+      "p": "verb",
+      "st": "пита́ться",
+      "tr": "ovqatlanmoq",
+      "a1": [
+        "Я питаюсь правильно.",
+        "Men to'g'ri ovqatlanaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ovqatlanmoq",
+        "pres": [
+          "питаюсь",
+          "питаешься",
+          "питается",
+          "питаемся",
+          "питаетесь",
+          "питаются"
+        ],
+        "past": [
+          "питался",
+          "питалась",
+          "питалось",
+          "питались"
+        ]
+      }
+    },
+    {
+      "w": "выпивать",
+      "p": "verb",
+      "st": "выпива́ть",
+      "tr": "ichmoq (spirtli ichimlik)",
+      "a1": [
+        "Он совсем не выпивает.",
+        "U umuman ichmaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выпить",
+        "uz": "ichmoq",
+        "pres": [
+          "выпиваю",
+          "выпиваешь",
+          "выпивает",
+          "выпиваем",
+          "выпиваете",
+          "выпивают"
+        ],
+        "past": [
+          "выпивал",
+          "выпивала",
+          "выпивало",
+          "выпивали"
+        ]
+      }
+    },
+    {
+      "w": "расслабляться",
+      "p": "verb",
+      "st": "расслабля́ться",
+      "tr": "bo'shashmoq, hordiq chiqarmoq",
+      "a1": [
+        "Вечером я расслабляюсь.",
+        "Kechqurun bo'shashaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "расслабиться",
+        "uz": "bo'shashmoq",
+        "pres": [
+          "расслабляюсь",
+          "расслабляешься",
+          "расслабляется",
+          "расслабляемся",
+          "расслабляетесь",
+          "расслабляются"
+        ],
+        "past": [
+          "расслаблялся",
+          "расслаблялась",
+          "расслаблялось",
+          "расслаблялись"
+        ]
+      }
+    },
+    {
+      "w": "расслабиться",
+      "p": "verb",
+      "st": "рассла́биться",
+      "tr": "bo'shashmoq, hordiq chiqarmoq",
+      "a1": [
+        "Тебе нужно расслабиться.",
+        "Senga bo'shashish kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "расслабляться",
+        "uz": "bo'shashmoq",
+        "fut": [
+          "расслаблюсь",
+          "расслабишься",
+          "расслабится",
+          "расслабимся",
+          "расслабитесь",
+          "расслабятся"
+        ],
+        "past": [
+          "расслабился",
+          "расслабилась",
+          "расслабилось",
+          "расслабились"
+        ]
+      }
+    },
+    {
+      "w": "восстанавливаться",
+      "p": "verb",
+      "st": "восстана́вливаться",
+      "tr": "tiklanmoq",
+      "a1": [
+        "Мышцы восстанавливаются во сне.",
+        "Mushaklar uyquda tiklanadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "восстановиться",
+        "uz": "tiklanmoq",
+        "pres": [
+          "восстанавливаюсь",
+          "восстанавливаешься",
+          "восстанавливается",
+          "восстанавливаемся",
+          "восстанавливаетесь",
+          "восстанавливаются"
+        ],
+        "past": [
+          "восстанавливался",
+          "восстанавливалась",
+          "восстанавливалось",
+          "восстанавливались"
+        ]
+      }
+    },
+    {
+      "w": "восстановиться",
+      "p": "verb",
+      "st": "восстанови́ться",
+      "tr": "tiklanmoq",
+      "a1": [
+        "Он быстро восстановился.",
+        "U tez tiklandi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "восстанавливаться",
+        "uz": "tiklanmoq",
+        "fut": [
+          "восстановлюсь",
+          "восстановишься",
+          "восстановится",
+          "восстановимся",
+          "восстановитесь",
+          "восстановятся"
+        ],
+        "past": [
+          "восстановился",
+          "восстановилась",
+          "восстановилось",
+          "восстановились"
+        ]
+      }
+    },
+    {
+      "w": "закаляться",
+      "p": "verb",
+      "st": "закаля́ться",
+      "tr": "chiniqmoq",
+      "a1": [
+        "Дети закаляются зимой.",
+        "Bolalar qishda chiniqadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "закалиться",
+        "uz": "chiniqmoq",
+        "pres": [
+          "закаляюсь",
+          "закаляешься",
+          "закаляется",
+          "закаляемся",
+          "закаляетесь",
+          "закаляются"
+        ],
+        "past": [
+          "закалялся",
+          "закалялась",
+          "закалялось",
+          "закалялись"
+        ]
+      }
+    },
+    {
+      "w": "укреплять",
+      "p": "verb",
+      "st": "укрепля́ть",
+      "tr": "mustahkamlamoq",
+      "a1": [
+        "Спорт укрепляет здоровье.",
+        "Sport sog'liqni mustahkamlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "укрепить",
+        "uz": "mustahkamlamoq",
+        "pres": [
+          "укрепляю",
+          "укрепляешь",
+          "укрепляет",
+          "укрепляем",
+          "укрепляете",
+          "укрепляют"
+        ],
+        "past": [
+          "укреплял",
+          "укрепляла",
+          "укрепляло",
+          "укрепляли"
+        ]
+      }
+    },
+    {
+      "w": "укрепить",
+      "p": "verb",
+      "st": "укрепи́ть",
+      "tr": "mustahkamlamoq",
+      "a1": [
+        "Как укрепить иммунитет?",
+        "Immunitetni qanday mustahkamlash mumkin?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "укреплять",
+        "uz": "mustahkamlamoq",
+        "fut": [
+          "укреплю",
+          "укрепишь",
+          "укрепит",
+          "укрепим",
+          "укрепите",
+          "укрепят"
+        ],
+        "past": [
+          "укрепил",
+          "укрепила",
+          "укрепило",
+          "укрепили"
+        ]
+      }
+    },
+    {
+      "w": "отжиматься",
+      "p": "verb",
+      "st": "отжима́ться",
+      "tr": "otjimaniya qilmoq",
+      "a1": [
+        "Он отжимается каждый день.",
+        "U har kuni otjimaniya qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "отжаться",
+        "uz": "otjimaniya qilmoq",
+        "pres": [
+          "отжимаюсь",
+          "отжимаешься",
+          "отжимается",
+          "отжимаемся",
+          "отжимаетесь",
+          "отжимаются"
+        ],
+        "past": [
+          "отжимался",
+          "отжималась",
+          "отжималось",
+          "отжимались"
+        ]
+      }
+    },
+    {
+      "w": "приседать",
+      "p": "verb",
+      "st": "приседа́ть",
+      "tr": "o'tirib-turmoq (mashq)",
+      "a1": [
+        "Я приседаю каждое утро.",
+        "Men har ertalab o'tirib-turaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "присесть",
+        "uz": "o'tirib-turmoq",
+        "pres": [
+          "приседаю",
+          "приседаешь",
+          "приседает",
+          "приседаем",
+          "приседаете",
+          "приседают"
+        ],
+        "past": [
+          "приседал",
+          "приседала",
+          "приседало",
+          "приседали"
+        ]
+      }
+    },
+    {
+      "w": "взвешиваться",
+      "p": "verb",
+      "st": "взве́шиваться",
+      "tr": "tarozida tortilmoq",
+      "a1": [
+        "Я взвешиваюсь каждое утро.",
+        "Men har ertalab tarozida tortilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "взвеситься",
+        "uz": "tarozida tortilmoq",
+        "pres": [
+          "взвешиваюсь",
+          "взвешиваешься",
+          "взвешивается",
+          "взвешиваемся",
+          "взвешиваетесь",
+          "взвешиваются"
+        ],
+        "past": [
+          "взвешивался",
+          "взвешивалась",
+          "взвешивалось",
+          "взвешивались"
+        ]
+      }
+    },
+    {
+      "w": "медитировать",
+      "p": "verb",
+      "st": "медити́ровать",
+      "tr": "meditatsiya qilmoq",
+      "a1": [
+        "Она медитирует по утрам.",
+        "U ertalablari meditatsiya qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "meditatsiya qilmoq",
+        "pres": [
+          "медитирую",
+          "медитируешь",
+          "медитирует",
+          "медитируем",
+          "медитируете",
+          "медитируют"
+        ],
+        "past": [
+          "медитировал",
+          "медитировала",
+          "медитировало",
+          "медитировали"
+        ]
+      }
+    },
+    {
+      "w": "прогуливаться",
+      "p": "verb",
+      "st": "прогу́ливаться",
+      "tr": "sayr qilmoq",
+      "a1": [
+        "Мы прогуливаемся вечером.",
+        "Biz kechqurun sayr qilamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "sayr qilmoq",
+        "pres": [
+          "прогуливаюсь",
+          "прогуливаешься",
+          "прогуливается",
+          "прогуливаемся",
+          "прогуливаетесь",
+          "прогуливаются"
+        ],
+        "past": [
+          "прогуливался",
+          "прогуливалась",
+          "прогуливалось",
+          "прогуливались"
+        ]
+      }
+    },
+    {
+      "w": "обливаться",
+      "p": "verb",
+      "st": "облива́ться",
+      "tr": "ustidan suv quymoq (chiniqish uchun)",
+      "a1": [
+        "Папа обливается холодной водой.",
+        "Dadam ustidan sovuq suv quyadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "облиться",
+        "uz": "suv quyinmoq",
+        "pres": [
+          "обливаюсь",
+          "обливаешься",
+          "обливается",
+          "обливаемся",
+          "обливаетесь",
+          "обливаются"
+        ],
+        "past": [
+          "обливался",
+          "обливалась",
+          "обливалось",
+          "обливались"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

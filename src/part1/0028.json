@@ -1,820 +1,1530 @@
 {
- "slug": "art-music-and-cinema",
- "title": "Искусство, музыка и кино",
- "title_uz": "San'at, musiqa va kino",
- "desc": "Art, music and instruments, cinema, theatre and books.",
- "words": [
-  {
-   "w": "искусство",
-   "p": "noun",
-   "g": "n",
-   "st": "иску́сство",
-   "tr": "san'at",
-   "a1": [
-    "Я очень люблю искусство.",
-    "Men san'atni juda yaxshi ko'raman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "музыка",
-   "p": "noun",
-   "g": "f",
-   "st": "му́зыка",
-   "tr": "musiqa",
-   "a1": [
-    "Какую музыку ты любишь?",
-    "Qanday musiqani yaxshi ko'rasan?"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "песня",
-   "p": "noun",
-   "g": "f",
-   "st": "пе́сня",
-   "tr": "qo'shiq",
-   "a1": [
-    "Это моя любимая песня.",
-    "Bu mening sevimli qo'shig'im."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "мелодия",
-   "p": "noun",
-   "g": "f",
-   "st": "мело́дия",
-   "tr": "kuy, ohang",
-   "a1": [
-    "Какая красивая мелодия!",
-    "Qanday chiroyli kuy!"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "гитара",
-   "p": "noun",
-   "g": "f",
-   "st": "гита́ра",
-   "tr": "gitara",
-   "a1": [
-    "Брат играет на гитаре.",
-    "Akam gitara chaladi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "пианино",
-   "p": "noun",
-   "g": "n",
-   "st": "пиани́но",
-   "tr": "pianino",
-   "a1": [
-    "Дома у нас пианино.",
-    "Uyimizda pianino bor."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "скрипка",
-   "p": "noun",
-   "g": "f",
-   "st": "скри́пка",
-   "tr": "skripka",
-   "a1": [
-    "Сестра играет на скрипке.",
-    "Opam skripka chaladi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "барабан",
-   "p": "noun",
-   "g": "m",
-   "st": "бараба́н",
-   "tr": "baraban, nog'ora",
-   "a1": [
-    "Мальчик играет на барабане.",
-    "Bola baraban chalyapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "инструмент",
-   "p": "noun",
-   "g": "m",
-   "st": "инструме́нт",
-   "tr": "cholg'u asbobi",
-   "a1": [
-    "Гитара — мой любимый инструмент.",
-    "Gitara — mening sevimli cholg'u asbobim."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "концерт",
-   "p": "noun",
-   "g": "m",
-   "st": "конце́рт",
-   "tr": "konsert",
-   "a1": [
-    "Вечером мы идём на концерт.",
-    "Kechqurun biz konsertga boramiz."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "оркестр",
-   "p": "noun",
-   "g": "m",
-   "st": "орке́стр",
-   "tr": "orkestr",
-   "a1": [
-    "Оркестр играет красиво.",
-    "Orkestr chiroyli chalyapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "танец",
-   "p": "noun",
-   "g": "m",
-   "st": "та́нец",
-   "tr": "raqs",
-   "a1": [
-    "Это узбекский танец.",
-    "Bu o'zbek raqsi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "балет",
-   "p": "noun",
-   "g": "m",
-   "st": "бале́т",
-   "tr": "balet",
-   "a1": [
-    "Я смотрю балет.",
-    "Men balet tomosha qilyapman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "опера",
-   "p": "noun",
-   "g": "f",
-   "st": "о́пера",
-   "tr": "opera",
-   "a1": [
-    "Ты любишь оперу?",
-    "Sen operani yaxshi ko'rasanmi?"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "театр",
-   "p": "noun",
-   "g": "m",
-   "st": "теа́тр",
-   "tr": "teatr",
-   "a1": [
-    "Мы идём в театр.",
-    "Biz teatrga ketyapmiz."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "спектакль",
-   "p": "noun",
-   "g": "m",
-   "st": "спекта́кль",
-   "tr": "spektakl, sahna asari",
-   "a1": [
-    "Спектакль начинается в семь.",
-    "Spektakl soat yettida boshlanadi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "сцена",
-   "p": "noun",
-   "g": "f",
-   "st": "сце́на",
-   "tr": "sahna",
-   "a1": [
-    "Актёр стоит на сцене.",
-    "Aktyor sahnada turibdi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "роль",
-   "p": "noun",
-   "g": "f",
-   "st": "роль",
-   "tr": "rol",
-   "a1": [
-    "Он играет главную роль.",
-    "U bosh rolni o'ynaydi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "актёр",
-   "p": "noun",
-   "g": "m",
-   "st": "актёр",
-   "tr": "aktyor",
-   "a1": [
-    "Мой брат — актёр.",
-    "Akam aktyor."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "певец",
-   "p": "noun",
-   "g": "m",
-   "st": "певе́ц",
-   "tr": "xonanda, qo'shiqchi",
-   "a1": [
-    "Это известный певец.",
-    "Bu mashhur xonanda."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "художник",
-   "p": "noun",
-   "g": "m",
-   "st": "худо́жник",
-   "tr": "rassom",
-   "a1": [
-    "Художник рисует портрет.",
-    "Rassom portret chizyapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "зритель",
-   "p": "noun",
-   "g": "m",
-   "st": "зри́тель",
-   "tr": "tomoshabin",
-   "a1": [
-    "В зале много зрителей.",
-    "Zalda tomoshabinlar ko'p."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "аплодисменты",
-   "p": "noun",
-   "g": "pl",
-   "st": "аплодисме́нты",
-   "tr": "qarsaklar",
-   "a1": [
-    "В зале громкие аплодисменты.",
-    "Zalda gulduros qarsaklar."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "афиша",
-   "p": "noun",
-   "g": "f",
-   "st": "афи́ша",
-   "tr": "afisha (e'lon)",
-   "a1": [
-    "Смотри, новая афиша!",
-    "Qara, yangi afisha!"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "кино",
-   "p": "noun",
-   "g": "n",
-   "st": "кино́",
-   "tr": "kino",
-   "a1": [
-    "Пойдём в кино!",
-    "Kinoga boraylik!"
-   ],
-   "syn": [
-    "фильм"
-   ],
-   "ant": []
-  },
-  {
-   "w": "фильм",
-   "p": "noun",
-   "g": "m",
-   "st": "фильм",
-   "tr": "film",
-   "a1": [
-    "Это хороший фильм.",
-    "Bu yaxshi film."
-   ],
-   "syn": [
-    "кино"
-   ],
-   "ant": []
-  },
-  {
-   "w": "мультфильм",
-   "p": "noun",
-   "g": "m",
-   "st": "мультфи́льм",
-   "tr": "multfilm",
-   "a1": [
-    "Дети смотрят мультфильм.",
-    "Bolalar multfilm ko'ryapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "комедия",
-   "p": "noun",
-   "g": "f",
-   "st": "коме́дия",
-   "tr": "komediya",
-   "a1": [
-    "Мы смотрели комедию.",
-    "Biz komediya ko'rdik."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "сериал",
-   "p": "noun",
-   "g": "m",
-   "st": "сериа́л",
-   "tr": "serial",
-   "a1": [
-    "Мама смотрит турецкий сериал.",
-    "Onam turk serialini ko'ryapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "картина",
-   "p": "noun",
-   "g": "f",
-   "st": "карти́на",
-   "tr": "rasm, kartina",
-   "a1": [
-    "Это очень красивая картина.",
-    "Bu juda chiroyli rasm."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "рисунок",
-   "p": "noun",
-   "g": "m",
-   "st": "рису́нок",
-   "tr": "rasm, chizma",
-   "a1": [
-    "Это рисунок моего сына.",
-    "Bu o'g'limning rasmi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "портрет",
-   "p": "noun",
-   "g": "m",
-   "st": "портре́т",
-   "tr": "portret",
-   "a1": [
-    "На стене портрет бабушки.",
-    "Devorda buvimning portreti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "кисть",
-   "p": "noun",
-   "g": "f",
-   "st": "кисть",
-   "tr": "mo'yqalam",
-   "a1": [
-    "У художника новая кисть.",
-    "Rassomning yangi mo'yqalami bor."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "выставка",
-   "p": "noun",
-   "g": "f",
-   "st": "вы́ставка",
-   "tr": "ko'rgazma",
-   "a1": [
-    "Мы были на выставке.",
-    "Biz ko'rgazmada bo'ldik."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "книга",
-   "p": "noun",
-   "g": "f",
-   "st": "кни́га",
-   "tr": "kitob",
-   "a1": [
-    "Я читаю интересную книгу.",
-    "Men qiziqarli kitob o'qiyapman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "роман",
-   "p": "noun",
-   "g": "m",
-   "st": "рома́н",
-   "tr": "roman",
-   "a1": [
-    "Это длинный роман.",
-    "Bu uzun roman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "рассказ",
-   "p": "noun",
-   "g": "m",
-   "st": "расска́з",
-   "tr": "hikoya",
-   "a1": [
-    "Я читаю короткий рассказ.",
-    "Men qisqa hikoya o'qiyapman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "сказка",
-   "p": "noun",
-   "g": "f",
-   "st": "ска́зка",
-   "tr": "ertak",
-   "a1": [
-    "Бабушка рассказывает сказку.",
-    "Buvim ertak aytib beryapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "стихи",
-   "p": "noun",
-   "g": "pl",
-   "st": "стихи́",
-   "tr": "she'rlar",
-   "a1": [
-    "Я люблю стихи.",
-    "Men she'rlarni yaxshi ko'raman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "автор",
-   "p": "noun",
-   "g": "m",
-   "st": "а́втор",
-   "tr": "muallif",
-   "a1": [
-    "Кто автор этой книги?",
-    "Bu kitobning muallifi kim?"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "герой",
-   "p": "noun",
-   "g": "m",
-   "st": "геро́й",
-   "tr": "qahramon",
-   "a1": [
-    "Главный герой — мальчик.",
-    "Bosh qahramon — bola."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "петь",
-   "p": "verb",
-   "st": "петь",
-   "tr": "kuylamoq, qo'shiq aytmoq",
-   "a1": [
-    "Она красиво поёт.",
-    "U chiroyli kuylaydi."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "спеть",
-    "uz": "kuylamoq",
-    "pres": [
-     "пою",
-     "поёшь",
-     "поёт",
-     "поём",
-     "поёте",
-     "поют"
-    ],
-    "past": [
-     "пел",
-     "пела",
-     "пело",
-     "пели"
-    ]
-   }
-  },
-  {
-   "w": "спеть",
-   "p": "verb",
-   "st": "спеть",
-   "tr": "kuylab bermoq, qo'shiq aytib bermoq",
-   "a1": [
-    "Я спою вам песню.",
-    "Men sizlarga qo'shiq kuylab beraman."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "pf",
-    "pair": "петь",
-    "uz": "kuylab bermoq",
-    "fut": [
-     "спою",
-     "споёшь",
-     "споёт",
-     "споём",
-     "споёте",
-     "споют"
-    ],
-    "past": [
-     "спел",
-     "спела",
-     "спело",
-     "спели"
-    ]
-   }
-  },
-  {
-   "w": "рисовать",
-   "p": "verb",
-   "st": "рисова́ть",
-   "tr": "rasm chizmoq",
-   "a1": [
-    "Мой сын хорошо рисует.",
-    "O'g'lim yaxshi rasm chizadi."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "нарисовать",
-    "uz": "rasm chizmoq",
-    "pres": [
-     "рисую",
-     "рисуешь",
-     "рисует",
-     "рисуем",
-     "рисуете",
-     "рисуют"
-    ],
-    "past": [
-     "рисовал",
-     "рисовала",
-     "рисовало",
-     "рисовали"
-    ]
-   }
-  },
-  {
-   "w": "нарисовать",
-   "p": "verb",
-   "st": "нарисова́ть",
-   "tr": "rasm chizmoq",
-   "a1": [
-    "Я нарисую кошку.",
-    "Men mushukning rasmini chizaman."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "pf",
-    "pair": "рисовать",
-    "uz": "rasm chizmoq",
-    "fut": [
-     "нарисую",
-     "нарисуешь",
-     "нарисует",
-     "нарисуем",
-     "нарисуете",
-     "нарисуют"
-    ],
-    "past": [
-     "нарисовал",
-     "нарисовала",
-     "нарисовало",
-     "нарисовали"
-    ]
-   }
-  },
-  {
-   "w": "танцевать",
-   "p": "verb",
-   "st": "танцева́ть",
-   "tr": "raqs tushmoq",
-   "a1": [
-    "Ты умеешь танцевать?",
-    "Sen raqs tusha olasanmi?"
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "станцевать",
-    "uz": "raqs tushmoq",
-    "pres": [
-     "танцую",
-     "танцуешь",
-     "танцует",
-     "танцуем",
-     "танцуете",
-     "танцуют"
-    ],
-    "past": [
-     "танцевал",
-     "танцевала",
-     "танцевало",
-     "танцевали"
-    ]
-   }
-  },
-  {
-   "w": "смотреть",
-   "p": "verb",
-   "st": "смотре́ть",
-   "tr": "ko'rmoq, tomosha qilmoq",
-   "a1": [
-    "Мы смотрим новый фильм.",
-    "Biz yangi film ko'ryapmiz."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "посмотреть",
-    "uz": "tomosha qilmoq",
-    "pres": [
-     "смотрю",
-     "смотришь",
-     "смотрит",
-     "смотрим",
-     "смотрите",
-     "смотрят"
-    ],
-    "past": [
-     "смотрел",
-     "смотрела",
-     "смотрело",
-     "смотрели"
-    ]
-   }
-  },
-  {
-   "w": "посмотреть",
-   "p": "verb",
-   "st": "посмотре́ть",
-   "tr": "ko'rmoq, tomosha qilmoq",
-   "a1": [
-    "Я посмотрю этот фильм завтра.",
-    "Men bu filmni ertaga ko'raman."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "pf",
-    "pair": "смотреть",
-    "uz": "ko'rmoq",
-    "fut": [
-     "посмотрю",
-     "посмотришь",
-     "посмотрит",
-     "посмотрим",
-     "посмотрите",
-     "посмотрят"
-    ],
-    "past": [
-     "посмотрел",
-     "посмотрела",
-     "посмотрело",
-     "посмотрели"
-    ]
-   }
-  },
-  {
-   "w": "музыкальный",
-   "p": "adjective",
-   "st": "музыка́льный",
-   "tr": "musiqa (musiqaga oid)",
-   "a1": [
-    "Это музыкальная школа.",
-    "Bu musiqa maktabi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "популярный",
-   "p": "adjective",
-   "st": "популя́рный",
-   "tr": "ommabop, mashhur",
-   "a1": [
-    "Это очень популярная песня.",
-    "Bu juda mashhur qo'shiq."
-   ],
-   "syn": [
-    "известный",
-    "знаменитый"
-   ],
-   "ant": []
-  },
-  {
-   "w": "классический",
-   "p": "adjective",
-   "st": "класси́ческий",
-   "tr": "klassik, mumtoz",
-   "a1": [
-    "Я люблю классическую музыку.",
-    "Men klassik musiqani yaxshi ko'raman."
-   ],
-   "syn": [],
-   "ant": [
-    "современный"
-   ]
+  "slug": "art-music-and-cinema",
+  "title": "Искусство, музыка и кино",
+  "title_uz": "San'at, musiqa va kino",
+  "desc": "Art, music and instruments, cinema, theatre and books.",
+  "words": [
+    {
+      "w": "искусство",
+      "p": "noun",
+      "g": "n",
+      "st": "иску́сство",
+      "tr": "san'at",
+      "a1": [
+        "Я очень люблю искусство.",
+        "Men san'atni juda yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "музыка",
+      "p": "noun",
+      "g": "f",
+      "st": "му́зыка",
+      "tr": "musiqa",
+      "a1": [
+        "Какую музыку ты любишь?",
+        "Qanday musiqani yaxshi ko'rasan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "песня",
+      "p": "noun",
+      "g": "f",
+      "st": "пе́сня",
+      "tr": "qo'shiq",
+      "a1": [
+        "Это моя любимая песня.",
+        "Bu mening sevimli qo'shig'im."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мелодия",
+      "p": "noun",
+      "g": "f",
+      "st": "мело́дия",
+      "tr": "kuy, ohang",
+      "a1": [
+        "Какая красивая мелодия!",
+        "Qanday chiroyli kuy!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гитара",
+      "p": "noun",
+      "g": "f",
+      "st": "гита́ра",
+      "tr": "gitara",
+      "a1": [
+        "Брат играет на гитаре.",
+        "Akam gitara chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пианино",
+      "p": "noun",
+      "g": "n",
+      "st": "пиани́но",
+      "tr": "pianino",
+      "a1": [
+        "Дома у нас пианино.",
+        "Uyimizda pianino bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скрипка",
+      "p": "noun",
+      "g": "f",
+      "st": "скри́пка",
+      "tr": "skripka",
+      "a1": [
+        "Сестра играет на скрипке.",
+        "Opam skripka chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "барабан",
+      "p": "noun",
+      "g": "m",
+      "st": "бараба́н",
+      "tr": "baraban, nog'ora",
+      "a1": [
+        "Мальчик играет на барабане.",
+        "Bola baraban chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инструмент",
+      "p": "noun",
+      "g": "m",
+      "st": "инструме́нт",
+      "tr": "cholg'u asbobi",
+      "a1": [
+        "Гитара — мой любимый инструмент.",
+        "Gitara — mening sevimli cholg'u asbobim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "концерт",
+      "p": "noun",
+      "g": "m",
+      "st": "конце́рт",
+      "tr": "konsert",
+      "a1": [
+        "Вечером мы идём на концерт.",
+        "Kechqurun biz konsertga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оркестр",
+      "p": "noun",
+      "g": "m",
+      "st": "орке́стр",
+      "tr": "orkestr",
+      "a1": [
+        "Оркестр играет красиво.",
+        "Orkestr chiroyli chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "танец",
+      "p": "noun",
+      "g": "m",
+      "st": "та́нец",
+      "tr": "raqs",
+      "a1": [
+        "Это узбекский танец.",
+        "Bu o'zbek raqsi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "балет",
+      "p": "noun",
+      "g": "m",
+      "st": "бале́т",
+      "tr": "balet",
+      "a1": [
+        "Я смотрю балет.",
+        "Men balet tomosha qilyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опера",
+      "p": "noun",
+      "g": "f",
+      "st": "о́пера",
+      "tr": "opera",
+      "a1": [
+        "Ты любишь оперу?",
+        "Sen operani yaxshi ko'rasanmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "театр",
+      "p": "noun",
+      "g": "m",
+      "st": "теа́тр",
+      "tr": "teatr",
+      "a1": [
+        "Мы идём в театр.",
+        "Biz teatrga ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спектакль",
+      "p": "noun",
+      "g": "m",
+      "st": "спекта́кль",
+      "tr": "spektakl, sahna asari",
+      "a1": [
+        "Спектакль начинается в семь.",
+        "Spektakl soat yettida boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сцена",
+      "p": "noun",
+      "g": "f",
+      "st": "сце́на",
+      "tr": "sahna",
+      "a1": [
+        "Актёр стоит на сцене.",
+        "Aktyor sahnada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роль",
+      "p": "noun",
+      "g": "f",
+      "st": "роль",
+      "tr": "rol",
+      "a1": [
+        "Он играет главную роль.",
+        "U bosh rolni o'ynaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "актёр",
+      "p": "noun",
+      "g": "m",
+      "st": "актёр",
+      "tr": "aktyor",
+      "a1": [
+        "Мой брат — актёр.",
+        "Akam aktyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "певец",
+      "p": "noun",
+      "g": "m",
+      "st": "певе́ц",
+      "tr": "xonanda, qo'shiqchi",
+      "a1": [
+        "Это известный певец.",
+        "Bu mashhur xonanda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "художник",
+      "p": "noun",
+      "g": "m",
+      "st": "худо́жник",
+      "tr": "rassom",
+      "a1": [
+        "Художник рисует портрет.",
+        "Rassom portret chizyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зритель",
+      "p": "noun",
+      "g": "m",
+      "st": "зри́тель",
+      "tr": "tomoshabin",
+      "a1": [
+        "В зале много зрителей.",
+        "Zalda tomoshabinlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аплодисменты",
+      "p": "noun",
+      "g": "pl",
+      "st": "аплодисме́нты",
+      "tr": "qarsaklar",
+      "a1": [
+        "В зале громкие аплодисменты.",
+        "Zalda gulduros qarsaklar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "афиша",
+      "p": "noun",
+      "g": "f",
+      "st": "афи́ша",
+      "tr": "afisha (e'lon)",
+      "a1": [
+        "Смотри, новая афиша!",
+        "Qara, yangi afisha!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кино",
+      "p": "noun",
+      "g": "n",
+      "st": "кино́",
+      "tr": "kino",
+      "a1": [
+        "Пойдём в кино!",
+        "Kinoga boraylik!"
+      ],
+      "syn": [
+        "фильм"
+      ],
+      "ant": []
+    },
+    {
+      "w": "фильм",
+      "p": "noun",
+      "g": "m",
+      "st": "фильм",
+      "tr": "film",
+      "a1": [
+        "Это хороший фильм.",
+        "Bu yaxshi film."
+      ],
+      "syn": [
+        "кино"
+      ],
+      "ant": []
+    },
+    {
+      "w": "мультфильм",
+      "p": "noun",
+      "g": "m",
+      "st": "мультфи́льм",
+      "tr": "multfilm",
+      "a1": [
+        "Дети смотрят мультфильм.",
+        "Bolalar multfilm ko'ryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комедия",
+      "p": "noun",
+      "g": "f",
+      "st": "коме́дия",
+      "tr": "komediya",
+      "a1": [
+        "Мы смотрели комедию.",
+        "Biz komediya ko'rdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сериал",
+      "p": "noun",
+      "g": "m",
+      "st": "сериа́л",
+      "tr": "serial",
+      "a1": [
+        "Мама смотрит турецкий сериал.",
+        "Onam turk serialini ko'ryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "картина",
+      "p": "noun",
+      "g": "f",
+      "st": "карти́на",
+      "tr": "rasm, kartina",
+      "a1": [
+        "Это очень красивая картина.",
+        "Bu juda chiroyli rasm."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рисунок",
+      "p": "noun",
+      "g": "m",
+      "st": "рису́нок",
+      "tr": "rasm, chizma",
+      "a1": [
+        "Это рисунок моего сына.",
+        "Bu o'g'limning rasmi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "портрет",
+      "p": "noun",
+      "g": "m",
+      "st": "портре́т",
+      "tr": "portret",
+      "a1": [
+        "На стене портрет бабушки.",
+        "Devorda buvimning portreti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кисть",
+      "p": "noun",
+      "g": "f",
+      "st": "кисть",
+      "tr": "mo'yqalam",
+      "a1": [
+        "У художника новая кисть.",
+        "Rassomning yangi mo'yqalami bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выставка",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́ставка",
+      "tr": "ko'rgazma",
+      "a1": [
+        "Мы были на выставке.",
+        "Biz ko'rgazmada bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "книга",
+      "p": "noun",
+      "g": "f",
+      "st": "кни́га",
+      "tr": "kitob",
+      "a1": [
+        "Я читаю интересную книгу.",
+        "Men qiziqarli kitob o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роман",
+      "p": "noun",
+      "g": "m",
+      "st": "рома́н",
+      "tr": "roman",
+      "a1": [
+        "Это длинный роман.",
+        "Bu uzun roman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рассказ",
+      "p": "noun",
+      "g": "m",
+      "st": "расска́з",
+      "tr": "hikoya",
+      "a1": [
+        "Я читаю короткий рассказ.",
+        "Men qisqa hikoya o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сказка",
+      "p": "noun",
+      "g": "f",
+      "st": "ска́зка",
+      "tr": "ertak",
+      "a1": [
+        "Бабушка рассказывает сказку.",
+        "Buvim ertak aytib beryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стихи",
+      "p": "noun",
+      "g": "pl",
+      "st": "стихи́",
+      "tr": "she'rlar",
+      "a1": [
+        "Я люблю стихи.",
+        "Men she'rlarni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автор",
+      "p": "noun",
+      "g": "m",
+      "st": "а́втор",
+      "tr": "muallif",
+      "a1": [
+        "Кто автор этой книги?",
+        "Bu kitobning muallifi kim?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "герой",
+      "p": "noun",
+      "g": "m",
+      "st": "геро́й",
+      "tr": "qahramon",
+      "a1": [
+        "Главный герой — мальчик.",
+        "Bosh qahramon — bola."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "петь",
+      "p": "verb",
+      "st": "петь",
+      "tr": "kuylamoq, qo'shiq aytmoq",
+      "a1": [
+        "Она красиво поёт.",
+        "U chiroyli kuylaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "спеть",
+        "uz": "kuylamoq",
+        "pres": [
+          "пою",
+          "поёшь",
+          "поёт",
+          "поём",
+          "поёте",
+          "поют"
+        ],
+        "past": [
+          "пел",
+          "пела",
+          "пело",
+          "пели"
+        ]
+      }
+    },
+    {
+      "w": "спеть",
+      "p": "verb",
+      "st": "спеть",
+      "tr": "kuylab bermoq, qo'shiq aytib bermoq",
+      "a1": [
+        "Я спою вам песню.",
+        "Men sizlarga qo'shiq kuylab beraman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "петь",
+        "uz": "kuylab bermoq",
+        "fut": [
+          "спою",
+          "споёшь",
+          "споёт",
+          "споём",
+          "споёте",
+          "споют"
+        ],
+        "past": [
+          "спел",
+          "спела",
+          "спело",
+          "спели"
+        ]
+      }
+    },
+    {
+      "w": "рисовать",
+      "p": "verb",
+      "st": "рисова́ть",
+      "tr": "rasm chizmoq",
+      "a1": [
+        "Мой сын хорошо рисует.",
+        "O'g'lim yaxshi rasm chizadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "нарисовать",
+        "uz": "rasm chizmoq",
+        "pres": [
+          "рисую",
+          "рисуешь",
+          "рисует",
+          "рисуем",
+          "рисуете",
+          "рисуют"
+        ],
+        "past": [
+          "рисовал",
+          "рисовала",
+          "рисовало",
+          "рисовали"
+        ]
+      }
+    },
+    {
+      "w": "нарисовать",
+      "p": "verb",
+      "st": "нарисова́ть",
+      "tr": "rasm chizmoq",
+      "a1": [
+        "Я нарисую кошку.",
+        "Men mushukning rasmini chizaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "рисовать",
+        "uz": "rasm chizmoq",
+        "fut": [
+          "нарисую",
+          "нарисуешь",
+          "нарисует",
+          "нарисуем",
+          "нарисуете",
+          "нарисуют"
+        ],
+        "past": [
+          "нарисовал",
+          "нарисовала",
+          "нарисовало",
+          "нарисовали"
+        ]
+      }
+    },
+    {
+      "w": "танцевать",
+      "p": "verb",
+      "st": "танцева́ть",
+      "tr": "raqs tushmoq",
+      "a1": [
+        "Ты умеешь танцевать?",
+        "Sen raqs tusha olasanmi?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "станцевать",
+        "uz": "raqs tushmoq",
+        "pres": [
+          "танцую",
+          "танцуешь",
+          "танцует",
+          "танцуем",
+          "танцуете",
+          "танцуют"
+        ],
+        "past": [
+          "танцевал",
+          "танцевала",
+          "танцевало",
+          "танцевали"
+        ]
+      }
+    },
+    {
+      "w": "смотреть",
+      "p": "verb",
+      "st": "смотре́ть",
+      "tr": "ko'rmoq, tomosha qilmoq",
+      "a1": [
+        "Мы смотрим новый фильм.",
+        "Biz yangi film ko'ryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "посмотреть",
+        "uz": "tomosha qilmoq",
+        "pres": [
+          "смотрю",
+          "смотришь",
+          "смотрит",
+          "смотрим",
+          "смотрите",
+          "смотрят"
+        ],
+        "past": [
+          "смотрел",
+          "смотрела",
+          "смотрело",
+          "смотрели"
+        ]
+      }
+    },
+    {
+      "w": "посмотреть",
+      "p": "verb",
+      "st": "посмотре́ть",
+      "tr": "ko'rmoq, tomosha qilmoq",
+      "a1": [
+        "Я посмотрю этот фильм завтра.",
+        "Men bu filmni ertaga ko'raman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "смотреть",
+        "uz": "ko'rmoq",
+        "fut": [
+          "посмотрю",
+          "посмотришь",
+          "посмотрит",
+          "посмотрим",
+          "посмотрите",
+          "посмотрят"
+        ],
+        "past": [
+          "посмотрел",
+          "посмотрела",
+          "посмотрело",
+          "посмотрели"
+        ]
+      }
+    },
+    {
+      "w": "музыкальный",
+      "p": "adjective",
+      "st": "музыка́льный",
+      "tr": "musiqa (musiqaga oid)",
+      "a1": [
+        "Это музыкальная школа.",
+        "Bu musiqa maktabi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "популярный",
+      "p": "adjective",
+      "st": "популя́рный",
+      "tr": "ommabop, mashhur",
+      "a1": [
+        "Это очень популярная песня.",
+        "Bu juda mashhur qo'shiq."
+      ],
+      "syn": [
+        "известный",
+        "знаменитый"
+      ],
+      "ant": []
+    },
+    {
+      "w": "классический",
+      "p": "adjective",
+      "st": "класси́ческий",
+      "tr": "klassik, mumtoz",
+      "a1": [
+        "Я люблю классическую музыку.",
+        "Men klassik musiqani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "современный"
+      ]
+    },
+    {
+      "w": "живопись",
+      "p": "noun",
+      "g": "f",
+      "st": "жи́вопись",
+      "tr": "rangtasvir",
+      "a1": [
+        "Я люблю русскую живопись.",
+        "Men rus rangtasvirini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скульптура",
+      "p": "noun",
+      "g": "f",
+      "st": "скульпту́ра",
+      "tr": "haykaltaroshlik, haykal",
+      "a1": [
+        "В зале стоит скульптура.",
+        "Zalda haykal turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скульптор",
+      "p": "noun",
+      "g": "m",
+      "st": "ску́льптор",
+      "tr": "haykaltarosh",
+      "a1": [
+        "Мой дядя — скульптор.",
+        "Amakim — haykaltarosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "статуя",
+      "p": "noun",
+      "g": "f",
+      "st": "ста́туя",
+      "tr": "haykal",
+      "a1": [
+        "Это старая статуя.",
+        "Bu eski haykal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шедевр",
+      "p": "noun",
+      "g": "m",
+      "st": "шеде́вр",
+      "tr": "durdona asar, shoh asar",
+      "a1": [
+        "Эта картина — шедевр.",
+        "Bu rasm — durdona asar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "натюрморт",
+      "p": "noun",
+      "g": "m",
+      "st": "натюрмо́рт",
+      "tr": "natyurmort",
+      "a1": [
+        "Художник рисует натюрморт.",
+        "Rassom natyurmort chizyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холст",
+      "p": "noun",
+      "g": "m",
+      "st": "холст",
+      "tr": "xolst, kanop mato",
+      "a1": [
+        "Он рисует на холсте.",
+        "U xolstga rasm chizyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мольберт",
+      "p": "noun",
+      "g": "m",
+      "st": "мольбе́рт",
+      "tr": "molbert",
+      "a1": [
+        "Холст стоит на мольберте.",
+        "Xolst molbertda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акварель",
+      "p": "noun",
+      "g": "f",
+      "st": "акваре́ль",
+      "tr": "akvarel",
+      "a1": [
+        "Дочь рисует акварелью.",
+        "Qizim akvarel bilan rasm chizyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экспонат",
+      "p": "noun",
+      "g": "m",
+      "st": "экспона́т",
+      "tr": "eksponat",
+      "a1": [
+        "Этот экспонат очень старый.",
+        "Bu eksponat juda qadimiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "произведение",
+      "p": "noun",
+      "g": "n",
+      "st": "произведе́ние",
+      "tr": "asar",
+      "a1": [
+        "Это известное произведение искусства.",
+        "Bu mashhur san'at asari."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "творчество",
+      "p": "noun",
+      "g": "n",
+      "st": "тво́рчество",
+      "tr": "ijod",
+      "a1": [
+        "Я люблю его творчество.",
+        "Men uning ijodini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вдохновение",
+      "p": "noun",
+      "g": "n",
+      "st": "вдохнове́ние",
+      "tr": "ilhom",
+      "a1": [
+        "Художник ищет вдохновение.",
+        "Rassom ilhom izlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "талант",
+      "p": "noun",
+      "g": "m",
+      "st": "тала́нт",
+      "tr": "iste'dod",
+      "a1": [
+        "У неё большой талант.",
+        "Unda katta iste'dod bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "художественный",
+      "p": "adjective",
+      "st": "худо́жественный",
+      "tr": "badiiy",
+      "a1": [
+        "Мы смотрели художественный фильм.",
+        "Biz badiiy film ko'rdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "документальный",
+      "p": "adjective",
+      "st": "документа́льный",
+      "tr": "hujjatli",
+      "a1": [
+        "Я люблю документальные фильмы.",
+        "Men hujjatli filmlarni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "театральный",
+      "p": "adjective",
+      "st": "театра́льный",
+      "tr": "teatr (teatrga oid)",
+      "a1": [
+        "Она учится в театральном институте.",
+        "U teatr institutida o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "режиссёр",
+      "p": "noun",
+      "g": "m",
+      "st": "режиссёр",
+      "tr": "rejissyor",
+      "a1": [
+        "Режиссёр снимает новый фильм.",
+        "Rejissyor yangi film suratga olyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "актриса",
+      "p": "noun",
+      "g": "f",
+      "st": "актри́са",
+      "tr": "aktrisa",
+      "a1": [
+        "Она очень известная актриса.",
+        "U juda mashhur aktrisa."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сценарий",
+      "p": "noun",
+      "g": "m",
+      "st": "сцена́рий",
+      "tr": "ssenariy",
+      "a1": [
+        "Сценарий фильма очень интересный.",
+        "Filmning ssenariysi juda qiziq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сценарист",
+      "p": "noun",
+      "g": "m",
+      "st": "сценари́ст",
+      "tr": "ssenariynavis",
+      "a1": [
+        "Мой брат — сценарист.",
+        "Akam — ssenariynavis."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кадр",
+      "p": "noun",
+      "g": "m",
+      "st": "кадр",
+      "tr": "kadr",
+      "a1": [
+        "Это красивый кадр.",
+        "Bu chiroyli kadr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "съёмка",
+      "p": "noun",
+      "g": "f",
+      "st": "съёмка",
+      "tr": "suratga olish, syomka",
+      "a1": [
+        "Съёмка фильма идёт в Ташкенте.",
+        "Film Toshkentda suratga olinyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сниматься",
+      "p": "verb",
+      "st": "снима́ться",
+      "tr": "(filmda) rol o'ynamoq, suratga tushmoq",
+      "a1": [
+        "Она снимается в кино.",
+        "U kinoda rol o'ynayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сняться",
+        "uz": "rol o'ynamoq",
+        "pres": [
+          "снимаюсь",
+          "снимаешься",
+          "снимается",
+          "снимаемся",
+          "снимаетесь",
+          "снимаются"
+        ],
+        "past": [
+          "снимался",
+          "снималась",
+          "снималось",
+          "снимались"
+        ]
+      }
+    },
+    {
+      "w": "кинозвезда",
+      "p": "noun",
+      "g": "f",
+      "st": "кинозвезда́",
+      "tr": "kino yulduzi",
+      "a1": [
+        "Она настоящая кинозвезда.",
+        "U haqiqiy kino yulduzi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "боевик",
+      "p": "noun",
+      "g": "m",
+      "st": "боеви́к",
+      "tr": "jangari film",
+      "a1": [
+        "Брат любит смотреть боевики.",
+        "Akam jangari filmlarni ko'rishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ужасы",
+      "p": "noun",
+      "g": "pl",
+      "st": "у́жасы",
+      "tr": "qo'rqinchli film",
+      "a1": [
+        "Я не смотрю ужасы.",
+        "Men qo'rqinchli film ko'rmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "драма",
+      "p": "noun",
+      "g": "f",
+      "st": "дра́ма",
+      "tr": "drama",
+      "a1": [
+        "Вчера мы смотрели драму.",
+        "Kecha biz drama ko'rdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трагедия",
+      "p": "noun",
+      "g": "f",
+      "st": "траге́дия",
+      "tr": "tragediya, fojia",
+      "a1": [
+        "Эта пьеса — трагедия.",
+        "Bu pyesa — tragediya."
+      ],
+      "syn": [],
+      "ant": [
+        "комедия"
+      ]
+    },
+    {
+      "w": "премьера",
+      "p": "noun",
+      "g": "f",
+      "st": "премье́ра",
+      "tr": "premyera",
+      "a1": [
+        "Завтра премьера нового фильма.",
+        "Ertaga yangi filmning premyerasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "постановка",
+      "p": "noun",
+      "g": "f",
+      "st": "постано́вка",
+      "tr": "sahnalashtirish, spektakl",
+      "a1": [
+        "Это новая постановка театра.",
+        "Bu teatrning yangi spektakli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "репетиция",
+      "p": "noun",
+      "g": "f",
+      "st": "репети́ция",
+      "tr": "repetitsiya, mashq",
+      "a1": [
+        "Репетиция начинается в шесть.",
+        "Repetitsiya soat oltida boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "репетировать",
+      "p": "verb",
+      "st": "репети́ровать",
+      "tr": "mashq qilmoq, repetitsiya qilmoq",
+      "a1": [
+        "Актёры репетируют каждый день.",
+        "Aktyorlar har kuni mashq qilishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "mashq qilmoq",
+        "pres": [
+          "репетирую",
+          "репетируешь",
+          "репетирует",
+          "репетируем",
+          "репетируете",
+          "репетируют"
+        ],
+        "past": [
+          "репетировал",
+          "репетировала",
+          "репетировало",
+          "репетировали"
+        ]
+      }
+    },
+    {
+      "w": "антракт",
+      "p": "noun",
+      "g": "m",
+      "st": "антра́кт",
+      "tr": "tanaffus (antrakt)",
+      "a1": [
+        "В антракте мы пили чай.",
+        "Tanaffusda biz choy ichdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "занавес",
+      "p": "noun",
+      "g": "m",
+      "st": "за́навес",
+      "tr": "parda (sahna pardasi)",
+      "a1": [
+        "Занавес медленно открылся.",
+        "Parda sekin ochildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зрительный зал",
+      "p": "noun",
+      "g": "m",
+      "st": "зри́тельный зал",
+      "tr": "tomosha zali",
+      "a1": [
+        "Зрительный зал был полный.",
+        "Tomosha zali to'la edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "публика",
+      "p": "noun",
+      "g": "f",
+      "st": "пу́блика",
+      "tr": "tomoshabinlar, jamoatchilik",
+      "a1": [
+        "Публика громко аплодировала.",
+        "Tomoshabinlar qattiq qarsak chalishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аплодировать",
+      "p": "verb",
+      "st": "аплоди́ровать",
+      "tr": "qarsak chalmoq",
+      "a1": [
+        "Зрители долго аплодировали.",
+        "Tomoshabinlar uzoq qarsak chalishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "qarsak chalmoq",
+        "pres": [
+          "аплодирую",
+          "аплодируешь",
+          "аплодирует",
+          "аплодируем",
+          "аплодируете",
+          "аплодируют"
+        ],
+        "past": [
+          "аплодировал",
+          "аплодировала",
+          "аплодировало",
+          "аплодировали"
+        ]
+      }
+    },
+    {
+      "w": "поклонник",
+      "p": "noun",
+      "g": "m",
+      "st": "покло́нник",
+      "tr": "muxlis",
+      "a1": [
+        "У актёра много поклонников.",
+        "Aktyorning muxlislari ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автограф",
+      "p": "noun",
+      "g": "m",
+      "st": "авто́граф",
+      "tr": "avtograf, dastxat",
+      "a1": [
+        "Я взял у актёра автограф.",
+        "Men aktyordan avtograf oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грим",
+      "p": "noun",
+      "g": "m",
+      "st": "грим",
+      "tr": "grim",
+      "a1": [
+        "Актриса сидит в гриме.",
+        "Aktrisa grimda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сыграть",
+      "p": "verb",
+      "st": "сыгра́ть",
+      "tr": "o'ynamoq, ijro etmoq",
+      "a1": [
+        "Он сыграл главную роль.",
+        "U bosh rolni o'ynadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "играть",
+        "uz": "o'ynamoq",
+        "fut": [
+          "сыграю",
+          "сыграешь",
+          "сыграет",
+          "сыграем",
+          "сыграете",
+          "сыграют"
+        ],
+        "past": [
+          "сыграл",
+          "сыграла",
+          "сыграло",
+          "сыграли"
+        ]
+      }
+    },
+    {
+      "w": "создавать",
+      "p": "verb",
+      "st": "создава́ть",
+      "tr": "yaratmoq",
+      "a1": [
+        "Художник создаёт картину.",
+        "Rassom rasm yaratyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "создать",
+        "uz": "yaratmoq",
+        "pres": [
+          "создаю",
+          "создаёшь",
+          "создаёт",
+          "создаём",
+          "создаёте",
+          "создают"
+        ],
+        "past": [
+          "создавал",
+          "создавала",
+          "создавало",
+          "создавали"
+        ]
+      }
+    },
+    {
+      "w": "создать",
+      "p": "verb",
+      "st": "созда́ть",
+      "tr": "yaratmoq",
+      "a1": [
+        "Он создал красивую статую.",
+        "U chiroyli haykal yaratdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "создавать",
+        "uz": "yaratmoq",
+        "fut": [
+          "создам",
+          "создашь",
+          "создаст",
+          "создадим",
+          "создадите",
+          "создадут"
+        ],
+        "past": [
+          "создал",
+          "создала",
+          "создало",
+          "создали"
+        ]
+      }
+    },
+    {
+      "w": "лепить",
+      "p": "verb",
+      "st": "лепи́ть",
+      "tr": "(loydan) yasamoq, haykal yasamoq",
+      "a1": [
+        "Дети лепят из глины.",
+        "Bolalar loydan narsa yasashyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "слепить",
+        "uz": "yasamoq",
+        "pres": [
+          "леплю",
+          "лепишь",
+          "лепит",
+          "лепим",
+          "лепите",
+          "лепят"
+        ],
+        "past": [
+          "лепил",
+          "лепила",
+          "лепило",
+          "лепили"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "знаменитый": {
+      "p": "adjective",
+      "st": "знамени́тый",
+      "tr": "mashhur"
+    },
+    "известный": {
+      "p": "adjective",
+      "st": "изве́стный",
+      "tr": "mashhur, taniqli"
+    },
+    "современный": {
+      "p": "adjective",
+      "st": "совреме́нный",
+      "tr": "zamonaviy"
+    }
   }
- ],
- "extra": {
-  "знаменитый": {
-   "p": "adjective",
-   "st": "знамени́тый",
-   "tr": "mashhur"
-  },
-  "известный": {
-   "p": "adjective",
-   "st": "изве́стный",
-   "tr": "mashhur, taniqli"
-  },
-  "современный": {
-   "p": "adjective",
-   "st": "совреме́нный",
-   "tr": "zamonaviy"
-  }
- }
 }

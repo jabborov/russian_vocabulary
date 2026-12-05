@@ -1,0 +1,1576 @@
+{
+  "slug": "hospital-and-treatment",
+  "title": "Больница и лечение",
+  "title_uz": "Shifoxona va davolash",
+  "desc": "Hospital and treatment: departments, surgery, nurses, injections, tests, medical specialists and recovery.",
+  "words": [
+    {
+      "w": "палата",
+      "p": "noun",
+      "g": "f",
+      "st": "пала́та",
+      "tr": "palata",
+      "a1": [
+        "Моя палата на втором этаже.",
+        "Mening palatam ikkinchi qavatda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "операция",
+      "p": "noun",
+      "g": "f",
+      "st": "опера́ция",
+      "tr": "operatsiya, jarrohlik amaliyoti",
+      "a1": [
+        "Операция прошла хорошо.",
+        "Operatsiya yaxshi o'tdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хирург",
+      "p": "noun",
+      "g": "m",
+      "st": "хиру́рг",
+      "tr": "jarroh",
+      "a1": [
+        "Хирург делает операцию.",
+        "Jarroh operatsiya qilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медбрат",
+      "p": "noun",
+      "g": "m",
+      "st": "медбра́т",
+      "tr": "hamshira (erkak)",
+      "a1": [
+        "Медбрат сделал укол.",
+        "Erkak hamshira ukol qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пациент",
+      "p": "noun",
+      "g": "m",
+      "st": "пацие́нт",
+      "tr": "bemor, patsiyent",
+      "a1": [
+        "Пациент ждёт врача.",
+        "Bemor shifokorni kutyapti."
+      ],
+      "syn": [
+        "больной"
+      ],
+      "ant": []
+    },
+    {
+      "w": "рентген",
+      "p": "noun",
+      "g": "m",
+      "st": "рентге́н",
+      "tr": "rentgen",
+      "a1": [
+        "Мне сделали рентген.",
+        "Menga rentgen qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диагноз",
+      "p": "noun",
+      "g": "m",
+      "st": "диа́гноз",
+      "tr": "tashxis",
+      "a1": [
+        "Какой у меня диагноз?",
+        "Mening tashxisim qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лечение",
+      "p": "noun",
+      "g": "n",
+      "st": "лече́ние",
+      "tr": "davolash, davolanish",
+      "a1": [
+        "Лечение помогает.",
+        "Davolash yordam beryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "капельница",
+      "p": "noun",
+      "g": "f",
+      "st": "ка́пельница",
+      "tr": "tomchilatgich, kapelnitsa",
+      "a1": [
+        "Ему поставили капельницу.",
+        "Unga tomchilatgich qo'yishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шприц",
+      "p": "noun",
+      "g": "m",
+      "st": "шприц",
+      "tr": "shprits",
+      "a1": [
+        "Медсестра взяла шприц.",
+        "Hamshira shpritsni oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "повязка",
+      "p": "noun",
+      "g": "f",
+      "st": "повя́зка",
+      "tr": "bog'lam",
+      "a1": [
+        "У него повязка на руке.",
+        "Uning qo'lida bog'lam bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "регистратура",
+      "p": "noun",
+      "g": "f",
+      "st": "регистрату́ра",
+      "tr": "registratura, qabul bo'limi",
+      "a1": [
+        "Спросите в регистратуре.",
+        "Registraturada so'rang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поликлиника",
+      "p": "noun",
+      "g": "f",
+      "st": "поликли́ника",
+      "tr": "poliklinika",
+      "a1": [
+        "Я иду в поликлинику.",
+        "Men poliklinikaga boryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "терапевт",
+      "p": "noun",
+      "g": "m",
+      "st": "терапе́вт",
+      "tr": "terapevt",
+      "a1": [
+        "Сначала идите к терапевту.",
+        "Avval terapevtga boring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "педиатр",
+      "p": "noun",
+      "g": "m",
+      "st": "педиа́тр",
+      "tr": "pediatr, bolalar shifokori",
+      "a1": [
+        "Педиатр осмотрел ребёнка.",
+        "Pediatr bolani ko'rikdan o'tkazdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кардиолог",
+      "p": "noun",
+      "g": "m",
+      "st": "кардио́лог",
+      "tr": "kardiolog, yurak shifokori",
+      "a1": [
+        "Кардиолог слушает сердце.",
+        "Kardiolog yurakni eshityapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "невролог",
+      "p": "noun",
+      "g": "m",
+      "st": "невро́лог",
+      "tr": "nevrolog, asab shifokori",
+      "a1": [
+        "Мама ходила к неврологу.",
+        "Onam nevrologga bordi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хирургия",
+      "p": "noun",
+      "g": "f",
+      "st": "хирурги́я",
+      "tr": "jarrohlik (bo'limi)",
+      "a1": [
+        "Он лежит в хирургии.",
+        "U jarrohlik bo'limida yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реанимация",
+      "p": "noun",
+      "g": "f",
+      "st": "реанима́ция",
+      "tr": "reanimatsiya",
+      "a1": [
+        "Больной в реанимации.",
+        "Bemor reanimatsiyada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "антибиотик",
+      "p": "noun",
+      "g": "m",
+      "st": "антибио́тик",
+      "tr": "antibiotik",
+      "a1": [
+        "Пейте антибиотик три дня.",
+        "Antibiotikni uch kun iching."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вакцина",
+      "p": "noun",
+      "g": "f",
+      "st": "вакци́на",
+      "tr": "vaksina",
+      "a1": [
+        "Это новая вакцина.",
+        "Bu yangi vaksina."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прививка",
+      "p": "noun",
+      "g": "f",
+      "st": "приви́вка",
+      "tr": "emlash",
+      "a1": [
+        "Ребёнку сделали прививку.",
+        "Bolani emlashdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наркоз",
+      "p": "noun",
+      "g": "m",
+      "st": "нарко́з",
+      "tr": "narkoz, umumiy og'riqsizlantirish",
+      "a1": [
+        "Операция была под наркозом.",
+        "Operatsiya narkoz ostida bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обезболивающее",
+      "p": "noun",
+      "g": "n",
+      "st": "обезбо́ливающее",
+      "tr": "og'riq qoldiruvchi dori",
+      "a1": [
+        "Дайте мне обезболивающее.",
+        "Menga og'riq qoldiruvchi dori bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обследование",
+      "p": "noun",
+      "g": "n",
+      "st": "обсле́дование",
+      "tr": "tekshiruv",
+      "a1": [
+        "Мне нужно обследование.",
+        "Menga tekshiruv kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "больничный",
+      "p": "noun",
+      "g": "m",
+      "st": "больни́чный",
+      "tr": "kasallik varaqasi, kasallik ta'tili",
+      "a1": [
+        "Я сейчас на больничном.",
+        "Men hozir kasallik ta'tilidaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "госпитализация",
+      "p": "noun",
+      "g": "f",
+      "st": "госпитализа́ция",
+      "tr": "kasalxonaga yotqizish",
+      "a1": [
+        "Нужна срочная госпитализация.",
+        "Shoshilinch kasalxonaga yotqizish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "санитар",
+      "p": "noun",
+      "g": "m",
+      "st": "санита́р",
+      "tr": "sanitar",
+      "a1": [
+        "Санитар помогает больным.",
+        "Sanitar bemorlarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сиделка",
+      "p": "noun",
+      "g": "f",
+      "st": "сиде́лка",
+      "tr": "bemorga qarovchi ayol",
+      "a1": [
+        "У деда есть сиделка.",
+        "Bobomga qarovchi ayol bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "донор",
+      "p": "noun",
+      "g": "m",
+      "st": "до́нор",
+      "tr": "donor",
+      "a1": [
+        "Мой брат — донор крови.",
+        "Akam qon donori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "операционная",
+      "p": "noun",
+      "g": "f",
+      "st": "операцио́нная",
+      "tr": "operatsiya xonasi",
+      "a1": [
+        "Врачи в операционной.",
+        "Shifokorlar operatsiya xonasida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стетоскоп",
+      "p": "noun",
+      "g": "m",
+      "st": "стетоско́п",
+      "tr": "stetoskop",
+      "a1": [
+        "У врача стетоскоп.",
+        "Shifokorda stetoskop bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вата",
+      "p": "noun",
+      "g": "f",
+      "st": "ва́та",
+      "tr": "paxta (tibbiy)",
+      "a1": [
+        "Дайте немного ваты.",
+        "Ozgina paxta bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "костыль",
+      "p": "noun",
+      "g": "m",
+      "st": "косты́ль",
+      "tr": "qo'ltiqtayoq",
+      "a1": [
+        "Он ходит на костылях.",
+        "U qo'ltiqtayoqda yuradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доза",
+      "p": "noun",
+      "g": "f",
+      "st": "до́за",
+      "tr": "doza, miqdor",
+      "a1": [
+        "Не пейте большую дозу.",
+        "Katta dozada ichmang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снимок",
+      "p": "noun",
+      "g": "m",
+      "st": "сни́мок",
+      "tr": "surat (rentgen surati)",
+      "a1": [
+        "Врач смотрит снимок.",
+        "Shifokor rentgen suratiga qarayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инфаркт",
+      "p": "noun",
+      "g": "m",
+      "st": "инфа́ркт",
+      "tr": "infarkt",
+      "a1": [
+        "У него был инфаркт.",
+        "U infarkt bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инсульт",
+      "p": "noun",
+      "g": "m",
+      "st": "инсу́льт",
+      "tr": "insult",
+      "a1": [
+        "Инсульт — опасная болезнь.",
+        "Insult — xavfli kasallik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "талон",
+      "p": "noun",
+      "g": "m",
+      "st": "тало́н",
+      "tr": "talon, navbat qog'ozi",
+      "a1": [
+        "Я взял талон к врачу.",
+        "Men shifokorga talon oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медицина",
+      "p": "noun",
+      "g": "f",
+      "st": "медици́на",
+      "tr": "tibbiyot",
+      "a1": [
+        "Медицина помогает людям.",
+        "Tibbiyot odamlarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медпункт",
+      "p": "noun",
+      "g": "m",
+      "st": "медпу́нкт",
+      "tr": "tibbiyot punkti",
+      "a1": [
+        "Медпункт находится рядом.",
+        "Tibbiyot punkti yaqinda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "главврач",
+      "p": "noun",
+      "g": "m",
+      "st": "главвра́ч",
+      "tr": "bosh shifokor",
+      "a1": [
+        "Главврач — опытный человек.",
+        "Bosh shifokor — tajribali odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "специалист",
+      "p": "noun",
+      "g": "m",
+      "st": "специали́ст",
+      "tr": "mutaxassis",
+      "a1": [
+        "Вам нужен специалист.",
+        "Sizga mutaxassis kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "здравоохранение",
+      "p": "noun",
+      "g": "n",
+      "st": "здравоохране́ние",
+      "tr": "sog'liqni saqlash",
+      "a1": [
+        "Здравоохранение важно для страны.",
+        "Sog'liqni saqlash mamlakat uchun muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "травмпункт",
+      "p": "noun",
+      "g": "m",
+      "st": "травмпу́нкт",
+      "tr": "travmpunkt, jarohatlar punkti",
+      "a1": [
+        "Мы поехали в травмпункт.",
+        "Biz travmpunktga bordik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медик",
+      "p": "noun",
+      "g": "m",
+      "st": "ме́дик",
+      "tr": "tibbiyot xodimi, medik",
+      "a1": [
+        "Медики работают и ночью.",
+        "Tibbiyot xodimlari kechasi ham ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инвалидная коляска",
+      "p": "phrase",
+      "st": "инвали́дная коля́ска",
+      "tr": "nogironlar aravachasi",
+      "a1": [
+        "Ему нужна инвалидная коляска.",
+        "Unga nogironlar aravachasi kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медицинская карта",
+      "p": "phrase",
+      "st": "медици́нская ка́рта",
+      "tr": "tibbiy karta",
+      "a1": [
+        "Возьмите медицинскую карту.",
+        "Tibbiy kartani oling."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лечь в больницу",
+      "p": "phrase",
+      "st": "лечь в больни́цу",
+      "tr": "kasalxonaga yotmoq",
+      "a1": [
+        "Дедушка лёг в больницу.",
+        "Bobom kasalxonaga yotdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдать анализы",
+      "p": "phrase",
+      "st": "сдать ана́лизы",
+      "tr": "tahlil topshirmoq",
+      "a1": [
+        "Утром надо сдать анализы.",
+        "Ertalab tahlil topshirish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поставить диагноз",
+      "p": "phrase",
+      "st": "поста́вить диа́гноз",
+      "tr": "tashxis qo'ymoq",
+      "a1": [
+        "Врач поставил диагноз.",
+        "Shifokor tashxis qo'ydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "анализ крови",
+      "p": "phrase",
+      "st": "ана́лиз кро́ви",
+      "tr": "qon tahlili",
+      "a1": [
+        "Анализ крови готов.",
+        "Qon tahlili tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гинеколог",
+      "p": "noun",
+      "g": "m",
+      "st": "гинеко́лог",
+      "tr": "ginekolog",
+      "a1": [
+        "Она пошла к гинекологу.",
+        "U ginekologga bordi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дерматолог",
+      "p": "noun",
+      "g": "m",
+      "st": "дермато́лог",
+      "tr": "dermatolog, teri shifokori",
+      "a1": [
+        "Дерматолог лечит кожу.",
+        "Dermatolog terini davolaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "психиатр",
+      "p": "noun",
+      "g": "m",
+      "st": "психиа́тр",
+      "tr": "psixiatr",
+      "a1": [
+        "Психиатр говорил с пациентом.",
+        "Psixiatr bemor bilan gaplashdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лор",
+      "p": "noun",
+      "g": "m",
+      "st": "лор",
+      "tr": "LOR shifokori (quloq, burun, tomoq)",
+      "a1": [
+        "Лор проверил мне горло.",
+        "LOR shifokori tomog'imni tekshirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "травматолог",
+      "p": "noun",
+      "g": "m",
+      "st": "травмато́лог",
+      "tr": "travmatolog",
+      "a1": [
+        "Травматолог смотрит ногу.",
+        "Travmatolog oyoqqa qarayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "анестезиолог",
+      "p": "noun",
+      "g": "m",
+      "st": "анестезио́лог",
+      "tr": "anesteziolog",
+      "a1": [
+        "Анестезиолог готовит наркоз.",
+        "Anesteziolog narkozni tayyorlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медперсонал",
+      "p": "noun",
+      "g": "m",
+      "st": "медперсона́л",
+      "tr": "tibbiyot xodimlari",
+      "a1": [
+        "Медперсонал работает хорошо.",
+        "Tibbiyot xodimlari yaxshi ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лечащий врач",
+      "p": "phrase",
+      "st": "леча́щий врач",
+      "tr": "davolovchi shifokor",
+      "a1": [
+        "Мой лечащий врач очень добрый.",
+        "Mening davolovchi shifokorim juda mehribon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дежурный врач",
+      "p": "phrase",
+      "st": "дежу́рный врач",
+      "tr": "navbatchi shifokor",
+      "a1": [
+        "Ночью работает дежурный врач.",
+        "Kechasi navbatchi shifokor ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обход",
+      "p": "noun",
+      "g": "m",
+      "st": "обхо́д",
+      "tr": "vrachlar aylanishi, obxod",
+      "a1": [
+        "Обход начинается в девять.",
+        "Obxod soat to'qqizda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "часы посещения",
+      "p": "phrase",
+      "st": "часы́ посеще́ния",
+      "tr": "ko'rish soatlari",
+      "a1": [
+        "Часы посещения с пяти до семи.",
+        "Ko'rish soatlari beshdan yettigacha."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приёмное отделение",
+      "p": "phrase",
+      "st": "приёмное отделе́ние",
+      "tr": "qabul bo'limi",
+      "a1": [
+        "Больного привезли в приёмное отделение.",
+        "Bemorni qabul bo'limiga olib kelishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стационар",
+      "p": "noun",
+      "g": "m",
+      "st": "стациона́р",
+      "tr": "statsionar",
+      "a1": [
+        "Он лечится в стационаре.",
+        "U statsionarda davolanyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "койка",
+      "p": "noun",
+      "g": "f",
+      "st": "ко́йка",
+      "tr": "kasalxona karavoti, koyka",
+      "a1": [
+        "В палате четыре койки.",
+        "Palatada to'rtta karavot bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бахилы",
+      "p": "noun",
+      "g": "pl",
+      "st": "бахи́лы",
+      "tr": "baxila (oyoq kiyim g'ilofi)",
+      "a1": [
+        "Наденьте бахилы, пожалуйста.",
+        "Iltimos, baxila kiying."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скальпель",
+      "p": "noun",
+      "g": "m",
+      "st": "ска́льпель",
+      "tr": "skalpel",
+      "a1": [
+        "Хирург взял скальпель.",
+        "Jarroh skalpelni oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кардиограмма",
+      "p": "noun",
+      "g": "f",
+      "st": "кардиогра́мма",
+      "tr": "kardiogramma",
+      "a1": [
+        "Мне сделали кардиограмму.",
+        "Menga kardiogramma qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клиника",
+      "p": "noun",
+      "g": "f",
+      "st": "кли́ника",
+      "tr": "klinika",
+      "a1": [
+        "Это хорошая клиника.",
+        "Bu yaxshi klinika."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медицинский центр",
+      "p": "phrase",
+      "st": "медици́нский центр",
+      "tr": "tibbiyot markazi",
+      "a1": [
+        "Медицинский центр работает круглосуточно.",
+        "Tibbiyot markazi kecha-kunduz ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "состояние",
+      "p": "noun",
+      "g": "n",
+      "st": "состоя́ние",
+      "tr": "holat, ahvol",
+      "a1": [
+        "Состояние больного хорошее.",
+        "Bemorning ahvoli yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выздоровление",
+      "p": "noun",
+      "g": "n",
+      "st": "выздоровле́ние",
+      "tr": "tuzalish, sog'ayish",
+      "a1": [
+        "Желаю скорого выздоровления!",
+        "Tezroq tuzalishingizni tilayman!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "осложнение",
+      "p": "noun",
+      "g": "n",
+      "st": "осложне́ние",
+      "tr": "asorat",
+      "a1": [
+        "После гриппа было осложнение.",
+        "Grippdan keyin asorat bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "улучшение",
+      "p": "noun",
+      "g": "n",
+      "st": "улучше́ние",
+      "tr": "yaxshilanish",
+      "a1": [
+        "Есть небольшое улучшение.",
+        "Biroz yaxshilanish bor."
+      ],
+      "syn": [],
+      "ant": [
+        "ухудшение"
+      ]
+    },
+    {
+      "w": "ухудшение",
+      "p": "noun",
+      "g": "n",
+      "st": "ухудше́ние",
+      "tr": "yomonlashish",
+      "a1": [
+        "Утром было ухудшение.",
+        "Ertalab ahvol yomonlashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "улучшение"
+      ]
+    },
+    {
+      "w": "инъекция",
+      "p": "noun",
+      "g": "f",
+      "st": "инъе́кция",
+      "tr": "in'eksiya, ukol",
+      "a1": [
+        "Врач сделал инъекцию.",
+        "Shifokor in'eksiya qildi."
+      ],
+      "syn": [
+        "укол"
+      ],
+      "ant": []
+    },
+    {
+      "w": "лекарственный",
+      "p": "adjective",
+      "st": "лека́рственный",
+      "tr": "dorivor, dori (oid)",
+      "a1": [
+        "Это лекарственное растение.",
+        "Bu dorivor o'simlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сделать операцию",
+      "p": "phrase",
+      "st": "сде́лать опера́цию",
+      "tr": "operatsiya qilmoq",
+      "a1": [
+        "Врач сделал операцию.",
+        "Shifokor operatsiya qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сделать прививку",
+      "p": "phrase",
+      "st": "сде́лать приви́вку",
+      "tr": "emlamoq, emlanmoq",
+      "a1": [
+        "Надо сделать прививку.",
+        "Emlanish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вызвать врача",
+      "p": "phrase",
+      "st": "вы́звать врача́",
+      "tr": "shifokor chaqirmoq",
+      "a1": [
+        "Мы вызвали врача домой.",
+        "Biz uyga shifokor chaqirdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вакцинация",
+      "p": "noun",
+      "g": "f",
+      "st": "вакцина́ция",
+      "tr": "emlash, vaksinatsiya",
+      "a1": [
+        "Вакцинация защищает детей.",
+        "Emlash bolalarni himoya qiladi."
+      ],
+      "syn": [
+        "прививка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "реабилитация",
+      "p": "noun",
+      "g": "f",
+      "st": "реабилита́ция",
+      "tr": "reabilitatsiya, tiklanish",
+      "a1": [
+        "После операции нужна реабилитация.",
+        "Operatsiyadan keyin reabilitatsiya kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "терапия",
+      "p": "noun",
+      "g": "f",
+      "st": "терапи́я",
+      "tr": "terapiya, davolash usuli",
+      "a1": [
+        "Терапия длится месяц.",
+        "Terapiya bir oy davom etadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вызвать скорую",
+      "p": "phrase",
+      "st": "вы́звать ско́рую",
+      "tr": "tez yordam chaqirmoq",
+      "a1": [
+        "Быстро вызови скорую!",
+        "Tez yordam chaqir, tezroq!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медицинский",
+      "p": "adjective",
+      "st": "медици́нский",
+      "tr": "tibbiy, tibbiyot",
+      "a1": [
+        "Это медицинский халат.",
+        "Bu tibbiy xalat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хирургический",
+      "p": "adjective",
+      "st": "хирурги́ческий",
+      "tr": "jarrohlik (oid)",
+      "a1": [
+        "Это хирургическое отделение.",
+        "Bu jarrohlik bo'limi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зубной",
+      "p": "adjective",
+      "st": "зубно́й",
+      "tr": "tish (oid)",
+      "a1": [
+        "Зубной врач принимает утром.",
+        "Tish shifokori ertalab qabul qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лечебный",
+      "p": "adjective",
+      "st": "лече́бный",
+      "tr": "shifobaxsh, davolovchi",
+      "a1": [
+        "Это лечебный чай.",
+        "Bu shifobaxsh choy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заразный",
+      "p": "adjective",
+      "st": "зара́зный",
+      "tr": "yuqumli",
+      "a1": [
+        "Эта болезнь заразная.",
+        "Bu kasallik yuqumli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хронический",
+      "p": "adjective",
+      "st": "хрони́ческий",
+      "tr": "surunkali",
+      "a1": [
+        "У него хроническая болезнь.",
+        "Unda surunkali kasallik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стерильный",
+      "p": "adjective",
+      "st": "стери́льный",
+      "tr": "steril",
+      "a1": [
+        "Бинт должен быть стерильным.",
+        "Bint steril bo'lishi kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глазной",
+      "p": "adjective",
+      "st": "глазно́й",
+      "tr": "ko'z (oid)",
+      "a1": [
+        "Глазные капли в сумке.",
+        "Ko'z tomchisi sumkada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оперировать",
+      "p": "verb",
+      "st": "опери́ровать",
+      "tr": "operatsiya qilmoq",
+      "a1": [
+        "Хирург оперирует сегодня.",
+        "Jarroh bugun operatsiya qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "прооперировать",
+        "uz": "operatsiya qilmoq",
+        "pres": [
+          "оперирую",
+          "оперируешь",
+          "оперирует",
+          "оперируем",
+          "оперируете",
+          "оперируют"
+        ],
+        "past": [
+          "оперировал",
+          "оперировала",
+          "оперировало",
+          "оперировали"
+        ]
+      }
+    },
+    {
+      "w": "прооперировать",
+      "p": "verb",
+      "st": "проопери́ровать",
+      "tr": "operatsiya qilmoq",
+      "a1": [
+        "Его прооперировали вчера.",
+        "Uni kecha operatsiya qilishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "оперировать",
+        "uz": "operatsiya qilmoq",
+        "fut": [
+          "прооперирую",
+          "прооперируешь",
+          "прооперирует",
+          "прооперируем",
+          "прооперируете",
+          "прооперируют"
+        ],
+        "past": [
+          "прооперировал",
+          "прооперировала",
+          "прооперировало",
+          "прооперировали"
+        ]
+      }
+    },
+    {
+      "w": "перевязывать",
+      "p": "verb",
+      "st": "перевя́зывать",
+      "tr": "bog'lamoq (yarani)",
+      "a1": [
+        "Медсестра перевязывает рану.",
+        "Hamshira yarani bog'layapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "перевязать",
+        "uz": "bog'lamoq",
+        "pres": [
+          "перевязываю",
+          "перевязываешь",
+          "перевязывает",
+          "перевязываем",
+          "перевязываете",
+          "перевязывают"
+        ],
+        "past": [
+          "перевязывал",
+          "перевязывала",
+          "перевязывало",
+          "перевязывали"
+        ]
+      }
+    },
+    {
+      "w": "перевязать",
+      "p": "verb",
+      "st": "перевяза́ть",
+      "tr": "bog'lamoq (yarani)",
+      "a1": [
+        "Врач перевязал мне руку.",
+        "Shifokor qo'limni bog'ladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "перевязывать",
+        "uz": "bog'lamoq",
+        "fut": [
+          "перевяжу",
+          "перевяжешь",
+          "перевяжет",
+          "перевяжем",
+          "перевяжете",
+          "перевяжут"
+        ],
+        "past": [
+          "перевязал",
+          "перевязала",
+          "перевязало",
+          "перевязали"
+        ]
+      }
+    },
+    {
+      "w": "выписывать",
+      "p": "verb",
+      "st": "выпи́сывать",
+      "tr": "yozib bermoq; kasalxonadan chiqarmoq",
+      "a1": [
+        "Врач выписывает рецепт.",
+        "Shifokor retsept yozib beryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выписать",
+        "uz": "yozib bermoq",
+        "pres": [
+          "выписываю",
+          "выписываешь",
+          "выписывает",
+          "выписываем",
+          "выписываете",
+          "выписывают"
+        ],
+        "past": [
+          "выписывал",
+          "выписывала",
+          "выписывало",
+          "выписывали"
+        ]
+      }
+    },
+    {
+      "w": "выписать",
+      "p": "verb",
+      "st": "вы́писать",
+      "tr": "yozib bermoq; kasalxonadan chiqarmoq",
+      "a1": [
+        "Меня выписали из больницы.",
+        "Meni kasalxonadan chiqarishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выписывать",
+        "uz": "yozib bermoq",
+        "fut": [
+          "выпишу",
+          "выпишешь",
+          "выпишет",
+          "выпишем",
+          "выпишете",
+          "выпишут"
+        ],
+        "past": [
+          "выписал",
+          "выписала",
+          "выписало",
+          "выписали"
+        ]
+      }
+    },
+    {
+      "w": "вылечиться",
+      "p": "verb",
+      "st": "вы́лечиться",
+      "tr": "davolanib tuzalmoq",
+      "a1": [
+        "Я быстро вылечился.",
+        "Men tez tuzaldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "лечиться",
+        "uz": "tuzalmoq",
+        "fut": [
+          "вылечусь",
+          "вылечишься",
+          "вылечится",
+          "вылечимся",
+          "вылечитесь",
+          "вылечатся"
+        ],
+        "past": [
+          "вылечился",
+          "вылечилась",
+          "вылечилось",
+          "вылечились"
+        ]
+      }
+    },
+    {
+      "w": "госпитализировать",
+      "p": "verb",
+      "st": "госпитализи́ровать",
+      "tr": "kasalxonaga yotqizmoq",
+      "a1": [
+        "Больного госпитализировали ночью.",
+        "Bemorni kechasi kasalxonaga yotqizishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "kasalxonaga yotqizmoq",
+        "pres": [
+          "госпитализирую",
+          "госпитализируешь",
+          "госпитализирует",
+          "госпитализируем",
+          "госпитализируете",
+          "госпитализируют"
+        ],
+        "past": [
+          "госпитализировал",
+          "госпитализировала",
+          "госпитализировало",
+          "госпитализировали"
+        ]
+      }
+    },
+    {
+      "w": "обследовать",
+      "p": "verb",
+      "st": "обсле́довать",
+      "tr": "tekshirmoq (tibbiy)",
+      "a1": [
+        "Врачи обследуют пациента.",
+        "Shifokorlar bemorni tekshiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tekshirmoq",
+        "pres": [
+          "обследую",
+          "обследуешь",
+          "обследует",
+          "обследуем",
+          "обследуете",
+          "обследуют"
+        ],
+        "past": [
+          "обследовал",
+          "обследовала",
+          "обследовало",
+          "обследовали"
+        ]
+      }
+    },
+    {
+      "w": "выписаться",
+      "p": "verb",
+      "st": "вы́писаться",
+      "tr": "kasalxonadan chiqmoq",
+      "a1": [
+        "Завтра я выпишусь из больницы.",
+        "Ertaga kasalxonadan chiqaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выписываться",
+        "uz": "kasalxonadan chiqmoq",
+        "fut": [
+          "выпишусь",
+          "выпишешься",
+          "выпишется",
+          "выпишемся",
+          "выпишетесь",
+          "выпишутся"
+        ],
+        "past": [
+          "выписался",
+          "выписалась",
+          "выписалось",
+          "выписались"
+        ]
+      }
+    },
+    {
+      "w": "наложить",
+      "p": "verb",
+      "st": "наложи́ть",
+      "tr": "qo'ymoq (gips, chok, bog'lam)",
+      "a1": [
+        "Врач наложил гипс.",
+        "Shifokor gips qo'ydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "накладывать",
+        "uz": "qo'ymoq",
+        "fut": [
+          "наложу",
+          "наложишь",
+          "наложит",
+          "наложим",
+          "наложите",
+          "наложат"
+        ],
+        "past": [
+          "наложил",
+          "наложила",
+          "наложило",
+          "наложили"
+        ]
+      }
+    },
+    {
+      "w": "обследоваться",
+      "p": "verb",
+      "st": "обсле́доваться",
+      "tr": "tekshiruvdan o'tmoq",
+      "a1": [
+        "Я обследуюсь каждый год.",
+        "Men har yili tekshiruvdan o'taman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tekshiruvdan o'tmoq",
+        "pres": [
+          "обследуюсь",
+          "обследуешься",
+          "обследуется",
+          "обследуемся",
+          "обследуетесь",
+          "обследуются"
+        ],
+        "past": [
+          "обследовался",
+          "обследовалась",
+          "обследовалось",
+          "обследовались"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

@@ -1,0 +1,1622 @@
+{
+  "slug": "village-and-farming",
+  "title": "Деревня и сельское хозяйство",
+  "title_uz": "Qishloq va qishloq xo'jaligi",
+  "desc": "Village life, the farm and fields: crops, harvest, tractors, livestock, farm work and farm buildings.",
+  "words": [
+    {
+      "w": "село",
+      "p": "noun",
+      "g": "n",
+      "st": "село́",
+      "tr": "qishloq",
+      "a1": [
+        "Мы живём в селе.",
+        "Biz qishloqda yashaymiz."
+      ],
+      "syn": [
+        "деревня"
+      ],
+      "ant": []
+    },
+    {
+      "w": "кишлак",
+      "p": "noun",
+      "g": "m",
+      "st": "кишла́к",
+      "tr": "qishloq (O'rta Osiyoda)",
+      "a1": [
+        "Бабушка живёт в кишлаке.",
+        "Buvim qishloqda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крестьянин",
+      "p": "noun",
+      "g": "m",
+      "st": "крестья́нин",
+      "tr": "dehqon",
+      "a1": [
+        "Крестьянин работает в поле.",
+        "Dehqon dalada ishlaydi."
+      ],
+      "syn": [
+        "дехканин"
+      ],
+      "ant": []
+    },
+    {
+      "w": "крестьянка",
+      "p": "noun",
+      "g": "f",
+      "st": "крестья́нка",
+      "tr": "dehqon ayol",
+      "a1": [
+        "Крестьянка доит корову.",
+        "Dehqon ayol sigir sog'yapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дехканин",
+      "p": "noun",
+      "g": "m",
+      "st": "дехка́нин",
+      "tr": "dehqon",
+      "a1": [
+        "Дехканин выращивает хлопок.",
+        "Dehqon paxta yetishtiradi."
+      ],
+      "syn": [
+        "крестьянин"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сельское хозяйство",
+      "p": "phrase",
+      "st": "се́льское хозя́йство",
+      "tr": "qishloq xo'jaligi",
+      "a1": [
+        "Отец работает в сельском хозяйстве.",
+        "Otam qishloq xo'jaligida ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хозяйство",
+      "p": "noun",
+      "g": "n",
+      "st": "хозя́йство",
+      "tr": "xo'jalik",
+      "a1": [
+        "У дедушки большое хозяйство.",
+        "Bobomning katta xo'jaligi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сельский житель",
+      "p": "phrase",
+      "st": "се́льский жи́тель",
+      "tr": "qishloq aholisi, qishloqlik",
+      "a1": [
+        "Мой дядя — сельский житель.",
+        "Amakim qishloqda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сельская местность",
+      "p": "phrase",
+      "st": "се́льская ме́стность",
+      "tr": "qishloq joy",
+      "a1": [
+        "Я люблю сельскую местность.",
+        "Men qishloq joylarini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трактор",
+      "p": "noun",
+      "g": "m",
+      "st": "тра́ктор",
+      "tr": "traktor",
+      "a1": [
+        "Трактор едет по полю.",
+        "Traktor dala bo'ylab ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тракторист",
+      "p": "noun",
+      "g": "m",
+      "st": "трактори́ст",
+      "tr": "traktorchi",
+      "a1": [
+        "Мой брат — тракторист.",
+        "Akam traktorchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комбайн",
+      "p": "noun",
+      "g": "m",
+      "st": "комба́йн",
+      "tr": "kombayn",
+      "a1": [
+        "Комбайн убирает пшеницу.",
+        "Kombayn bug'doyni o'ryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комбайнёр",
+      "p": "noun",
+      "g": "m",
+      "st": "комбайнёр",
+      "tr": "kombaynchi",
+      "a1": [
+        "Комбайнёр работает до вечера.",
+        "Kombaynchi kechgacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плуг",
+      "p": "noun",
+      "g": "m",
+      "st": "плуг",
+      "tr": "omoch, plug",
+      "a1": [
+        "Старый плуг стоит в сарае.",
+        "Eski omoch omborxonada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "борона",
+      "p": "noun",
+      "g": "f",
+      "st": "борона́",
+      "tr": "borona, mola",
+      "a1": [
+        "Трактор тянет борону.",
+        "Traktor boronani tortyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сеялка",
+      "p": "noun",
+      "g": "f",
+      "st": "се́ялка",
+      "tr": "seyalka, urug' sepgich",
+      "a1": [
+        "Сеялка сеет пшеницу.",
+        "Seyalka bug'doy ekyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пахарь",
+      "p": "noun",
+      "g": "m",
+      "st": "па́харь",
+      "tr": "shudgorchi, yer haydovchi",
+      "a1": [
+        "Пахарь пашет землю.",
+        "Shudgorchi yer haydayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пашня",
+      "p": "noun",
+      "g": "f",
+      "st": "па́шня",
+      "tr": "shudgor, haydalgan yer",
+      "a1": [
+        "Пашня готова к посеву.",
+        "Shudgor ekishga tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "борозда",
+      "p": "noun",
+      "g": "f",
+      "st": "борозда́",
+      "tr": "egat",
+      "a1": [
+        "Трактор делает борозду.",
+        "Traktor egat ochyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зерно",
+      "p": "noun",
+      "g": "n",
+      "st": "зерно́",
+      "tr": "don",
+      "a1": [
+        "Мы храним зерно в амбаре.",
+        "Biz donni omborda saqlaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пшеница",
+      "p": "noun",
+      "g": "f",
+      "st": "пшени́ца",
+      "tr": "bug'doy",
+      "a1": [
+        "Пшеница растёт в поле.",
+        "Bug'doy dalada o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рожь",
+      "p": "noun",
+      "g": "f",
+      "st": "рожь",
+      "tr": "javdar",
+      "a1": [
+        "Здесь растёт рожь.",
+        "Bu yerda javdar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ячмень",
+      "p": "noun",
+      "g": "m",
+      "st": "ячме́нь",
+      "tr": "arpa",
+      "a1": [
+        "Ячмень уже созрел.",
+        "Arpa allaqachon pishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овёс",
+      "p": "noun",
+      "g": "m",
+      "st": "овёс",
+      "tr": "suli",
+      "a1": [
+        "Лошадь ест овёс.",
+        "Ot suli yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хлопок",
+      "p": "noun",
+      "g": "m",
+      "st": "хло́пок",
+      "tr": "paxta",
+      "a1": [
+        "Узбекистан выращивает хлопок.",
+        "O'zbekiston paxta yetishtiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хлопкороб",
+      "p": "noun",
+      "g": "m",
+      "st": "хлопкоро́б",
+      "tr": "paxtakor",
+      "a1": [
+        "Хлопкороб работает в поле.",
+        "Paxtakor dalada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "люцерна",
+      "p": "noun",
+      "g": "f",
+      "st": "люце́рна",
+      "tr": "beda",
+      "a1": [
+        "Корова ест люцерну.",
+        "Sigir beda yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сено",
+      "p": "noun",
+      "g": "n",
+      "st": "се́но",
+      "tr": "pichan",
+      "a1": [
+        "Коровы едят сено.",
+        "Sigirlar pichan yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солома",
+      "p": "noun",
+      "g": "f",
+      "st": "соло́ма",
+      "tr": "somon",
+      "a1": [
+        "В сарае лежит солома.",
+        "Omborxonada somon yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стог",
+      "p": "noun",
+      "g": "m",
+      "st": "стог",
+      "tr": "g'aram",
+      "a1": [
+        "Это большой стог сена.",
+        "Bu katta pichan g'arami."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сноп",
+      "p": "noun",
+      "g": "m",
+      "st": "сноп",
+      "tr": "bog' (boshoq bog'lami)",
+      "a1": [
+        "Он несёт сноп пшеницы.",
+        "U bir bog' bug'doy ko'taryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колос",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́лос",
+      "tr": "boshoq",
+      "a1": [
+        "Колос пшеницы золотой.",
+        "Bug'doy boshog'i oltinrang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сарай",
+      "p": "noun",
+      "g": "m",
+      "st": "сара́й",
+      "tr": "omborxona, xo'jalik binosi",
+      "a1": [
+        "Дрова лежат в сарае.",
+        "O'tinlar omborxonada yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "амбар",
+      "p": "noun",
+      "g": "m",
+      "st": "амба́р",
+      "tr": "ombor, don ombori",
+      "a1": [
+        "Амбар полон зерна.",
+        "Ombor donga to'la."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хлев",
+      "p": "noun",
+      "g": "m",
+      "st": "хлев",
+      "tr": "molxona, og'il",
+      "a1": [
+        "Корова стоит в хлеву.",
+        "Sigir molxonada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коровник",
+      "p": "noun",
+      "g": "m",
+      "st": "коро́вник",
+      "tr": "sigirxona",
+      "a1": [
+        "Коровник очень большой.",
+        "Sigirxona juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конюшня",
+      "p": "noun",
+      "g": "f",
+      "st": "коню́шня",
+      "tr": "otxona",
+      "a1": [
+        "Лошади стоят в конюшне.",
+        "Otlar otxonada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курятник",
+      "p": "noun",
+      "g": "m",
+      "st": "куря́тник",
+      "tr": "tovuqxona",
+      "a1": [
+        "Куры спят в курятнике.",
+        "Tovuqlar tovuqxonada uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "загон",
+      "p": "noun",
+      "g": "m",
+      "st": "заго́н",
+      "tr": "qo'ra",
+      "a1": [
+        "Овцы стоят в загоне.",
+        "Qo'ylar qo'rada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "птичник",
+      "p": "noun",
+      "g": "m",
+      "st": "пти́чник",
+      "tr": "parrandaxona",
+      "a1": [
+        "Утки живут в птичнике.",
+        "O'rdaklar parrandaxonada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колодец",
+      "p": "noun",
+      "g": "m",
+      "st": "коло́дец",
+      "tr": "quduq",
+      "a1": [
+        "Мы берём воду из колодца.",
+        "Biz quduqdan suv olamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мельница",
+      "p": "noun",
+      "g": "f",
+      "st": "ме́льница",
+      "tr": "tegirmon",
+      "a1": [
+        "Мельница стоит у реки.",
+        "Tegirmon daryo yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мельник",
+      "p": "noun",
+      "g": "m",
+      "st": "ме́льник",
+      "tr": "tegirmonchi",
+      "a1": [
+        "Мельник делает муку.",
+        "Tegirmonchi un tayyorlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "погреб",
+      "p": "noun",
+      "g": "m",
+      "st": "по́греб",
+      "tr": "yerto'la",
+      "a1": [
+        "Картошка лежит в погребе.",
+        "Kartoshka yerto'lada yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пастух",
+      "p": "noun",
+      "g": "m",
+      "st": "пасту́х",
+      "tr": "cho'pon, podachi",
+      "a1": [
+        "Пастух пасёт овец.",
+        "Cho'pon qo'ylarni boqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доярка",
+      "p": "noun",
+      "g": "f",
+      "st": "доя́рка",
+      "tr": "sog'uvchi",
+      "a1": [
+        "Доярка доит коров утром.",
+        "Sog'uvchi ertalab sigirlarni sog'adi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скот",
+      "p": "noun",
+      "g": "m",
+      "st": "скот",
+      "tr": "chorva, mol",
+      "a1": [
+        "В деревне много скота.",
+        "Qishloqda chorva ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корм",
+      "p": "noun",
+      "g": "m",
+      "st": "корм",
+      "tr": "yem, ozuqa",
+      "a1": [
+        "Купи корм для кур.",
+        "Tovuqlar uchun yem sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кормушка",
+      "p": "noun",
+      "g": "f",
+      "st": "корму́шка",
+      "tr": "oxur, yemlik",
+      "a1": [
+        "Кормушка пустая.",
+        "Oxur bo'sh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пастбище",
+      "p": "noun",
+      "g": "n",
+      "st": "па́стбище",
+      "tr": "yaylov",
+      "a1": [
+        "Коровы на пастбище.",
+        "Sigirlar yaylovda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удобрение",
+      "p": "noun",
+      "g": "n",
+      "st": "удобре́ние",
+      "tr": "o'g'it",
+      "a1": [
+        "Фермер купил удобрение.",
+        "Fermer o'g'it sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "навоз",
+      "p": "noun",
+      "g": "m",
+      "st": "наво́з",
+      "tr": "go'ng",
+      "a1": [
+        "Навоз — хорошее удобрение.",
+        "Go'ng — yaxshi o'g'it."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орошение",
+      "p": "noun",
+      "g": "n",
+      "st": "ороше́ние",
+      "tr": "sug'orish, irrigatsiya",
+      "a1": [
+        "Полям нужно орошение.",
+        "Dalalarga sug'orish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арык",
+      "p": "noun",
+      "g": "m",
+      "st": "ары́к",
+      "tr": "ariq",
+      "a1": [
+        "Вода течёт по арыку.",
+        "Suv ariqdan oqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пасека",
+      "p": "noun",
+      "g": "f",
+      "st": "па́сека",
+      "tr": "asalarixona",
+      "a1": [
+        "У деда есть пасека.",
+        "Bobomning asalarixonasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пчеловод",
+      "p": "noun",
+      "g": "m",
+      "st": "пчелово́д",
+      "tr": "asalarichi",
+      "a1": [
+        "Пчеловод продаёт мёд.",
+        "Asalarichi asal sotadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "агроном",
+      "p": "noun",
+      "g": "m",
+      "st": "агроно́м",
+      "tr": "agronom",
+      "a1": [
+        "Агроном изучает почву.",
+        "Agronom tuproqni o'rganadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветеринар",
+      "p": "noun",
+      "g": "m",
+      "st": "ветерина́р",
+      "tr": "veterinar, mol doktori",
+      "a1": [
+        "Ветеринар лечит корову.",
+        "Veterinar sigirni davolayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коса",
+      "p": "noun",
+      "g": "f",
+      "st": "коса́",
+      "tr": "chalg'i",
+      "a1": [
+        "Дед косит траву косой.",
+        "Bobom o'tni chalg'i bilan o'ryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "серп",
+      "p": "noun",
+      "g": "m",
+      "st": "серп",
+      "tr": "o'roq",
+      "a1": [
+        "Серп очень острый.",
+        "O'roq juda o'tkir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вилы",
+      "p": "noun",
+      "g": "pl",
+      "st": "ви́лы",
+      "tr": "ayri, panshaxa",
+      "a1": [
+        "Он берёт сено вилами.",
+        "U pichanni ayri bilan oladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телега",
+      "p": "noun",
+      "g": "f",
+      "st": "теле́га",
+      "tr": "arava",
+      "a1": [
+        "Лошадь везёт телегу.",
+        "Ot aravani tortyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "изба",
+      "p": "noun",
+      "g": "f",
+      "st": "изба́",
+      "tr": "yog'och uy, kulba",
+      "a1": [
+        "В деревне стоит старая изба.",
+        "Qishloqda eski yog'och uy turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дрова",
+      "p": "noun",
+      "g": "pl",
+      "st": "дрова́",
+      "tr": "o'tin",
+      "a1": [
+        "Папа рубит дрова.",
+        "Dadam o'tin yoryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колхоз",
+      "p": "noun",
+      "g": "m",
+      "st": "колхо́з",
+      "tr": "kolxoz, jamoa xo'jaligi",
+      "a1": [
+        "Дедушка работал в колхозе.",
+        "Bobom kolxozda ishlagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колхозник",
+      "p": "noun",
+      "g": "m",
+      "st": "колхо́зник",
+      "tr": "kolxozchi",
+      "a1": [
+        "Бабушка была колхозницей.",
+        "Buvim kolxozchi bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "засуха",
+      "p": "noun",
+      "g": "f",
+      "st": "за́суха",
+      "tr": "qurg'oqchilik",
+      "a1": [
+        "Летом была засуха.",
+        "Yozda qurg'oqchilik bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "почва",
+      "p": "noun",
+      "g": "f",
+      "st": "по́чва",
+      "tr": "tuproq",
+      "a1": [
+        "Здесь хорошая почва.",
+        "Bu yerda tuproq yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гектар",
+      "p": "noun",
+      "g": "m",
+      "st": "гекта́р",
+      "tr": "gektar",
+      "a1": [
+        "Поле — десять гектаров.",
+        "Dala o'n gektar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жатва",
+      "p": "noun",
+      "g": "f",
+      "st": "жа́тва",
+      "tr": "o'rim-yig'im",
+      "a1": [
+        "Жатва начинается в июле.",
+        "O'rim-yig'im iyulda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уборка урожая",
+      "p": "phrase",
+      "st": "убо́рка урожа́я",
+      "tr": "hosil yig'imi",
+      "a1": [
+        "Уборка урожая идёт в сентябре.",
+        "Hosil yig'imi sentyabrda bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "собирать урожай",
+      "p": "phrase",
+      "st": "собира́ть урожа́й",
+      "tr": "hosil yig'moq",
+      "a1": [
+        "Осенью мы собираем урожай.",
+        "Kuzda biz hosil yig'amiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посев",
+      "p": "noun",
+      "g": "m",
+      "st": "посе́в",
+      "tr": "ekish, ekin",
+      "a1": [
+        "Весной начинается посев.",
+        "Bahorda ekish boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бахча",
+      "p": "noun",
+      "g": "f",
+      "st": "бахча́",
+      "tr": "poliz",
+      "a1": [
+        "На бахче растут арбузы.",
+        "Polizda tarvuzlar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "виноградник",
+      "p": "noun",
+      "g": "m",
+      "st": "виногра́дник",
+      "tr": "uzumzor",
+      "a1": [
+        "За домом есть виноградник.",
+        "Uyning orqasida uzumzor bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пугало",
+      "p": "noun",
+      "g": "n",
+      "st": "пу́гало",
+      "tr": "qo'rqinchoq",
+      "a1": [
+        "Пугало стоит в огороде.",
+        "Qo'rqinchoq polizda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тяпка",
+      "p": "noun",
+      "g": "f",
+      "st": "тя́пка",
+      "tr": "chopqi, ketmoncha",
+      "a1": [
+        "Бабушка работает тяпкой.",
+        "Buvim chopqi bilan ishlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сельский",
+      "p": "adjective",
+      "st": "се́льский",
+      "tr": "qishloq (sifat), qishloqqa oid",
+      "a1": [
+        "Это сельская школа.",
+        "Bu qishloq maktabi."
+      ],
+      "syn": [
+        "деревенский"
+      ],
+      "ant": [
+        "городской"
+      ]
+    },
+    {
+      "w": "деревенский",
+      "p": "adjective",
+      "st": "дереве́нский",
+      "tr": "qishloqqa oid, qishloq (sifat)",
+      "a1": [
+        "Я люблю деревенское молоко.",
+        "Men qishloq sutini yaxshi ko'raman."
+      ],
+      "syn": [
+        "сельский"
+      ],
+      "ant": [
+        "городской"
+      ]
+    },
+    {
+      "w": "сельскохозяйственный",
+      "p": "adjective",
+      "st": "сельскохозя́йственный",
+      "tr": "qishloq xo'jaligiga oid",
+      "a1": [
+        "Это сельскохозяйственная техника.",
+        "Bu qishloq xo'jalik texnikasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плодородный",
+      "p": "adjective",
+      "st": "плодоро́дный",
+      "tr": "unumdor",
+      "a1": [
+        "Здесь плодородная земля.",
+        "Bu yerda yer unumdor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "урожайный",
+      "p": "adjective",
+      "st": "урожа́йный",
+      "tr": "hosildor, serhosil",
+      "a1": [
+        "Это был урожайный год.",
+        "Bu hosildor yil bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "засушливый",
+      "p": "adjective",
+      "st": "засушли́вый",
+      "tr": "qurg'oqchil",
+      "a1": [
+        "Лето было засушливое.",
+        "Yoz qurg'oqchil bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фермерский",
+      "p": "adjective",
+      "st": "фе́рмерский",
+      "tr": "fermer (sifat), fermerga oid",
+      "a1": [
+        "Это фермерский сыр.",
+        "Bu fermer pishlog'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хлопковый",
+      "p": "adjective",
+      "st": "хло́пковый",
+      "tr": "paxta (sifat)",
+      "a1": [
+        "Это хлопковое поле.",
+        "Bu paxta dalasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пшеничный",
+      "p": "adjective",
+      "st": "пшени́чный",
+      "tr": "bug'doy (sifat)",
+      "a1": [
+        "Это пшеничный хлеб.",
+        "Bu bug'doy noni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зерновой",
+      "p": "adjective",
+      "st": "зерново́й",
+      "tr": "donli",
+      "a1": [
+        "Пшеница — зерновая культура.",
+        "Bug'doy — donli ekin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полевой",
+      "p": "adjective",
+      "st": "полево́й",
+      "tr": "dala (sifat)",
+      "a1": [
+        "Это полевая дорога.",
+        "Bu dala yo'li."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пахать",
+      "p": "verb",
+      "st": "паха́ть",
+      "tr": "yer haydamoq, shudgorlamoq",
+      "a1": [
+        "Трактор пашет поле.",
+        "Traktor dalani haydayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вспахать",
+        "uz": "yer haydamoq",
+        "pres": [
+          "пашу",
+          "пашешь",
+          "пашет",
+          "пашем",
+          "пашете",
+          "пашут"
+        ],
+        "past": [
+          "пахал",
+          "пахала",
+          "пахало",
+          "пахали"
+        ]
+      }
+    },
+    {
+      "w": "вспахать",
+      "p": "verb",
+      "st": "вспаха́ть",
+      "tr": "haydab chiqmoq",
+      "a1": [
+        "Отец вспахал поле.",
+        "Otam dalani haydab chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пахать",
+        "uz": "haydab chiqmoq",
+        "fut": [
+          "вспашу",
+          "вспашешь",
+          "вспашет",
+          "вспашем",
+          "вспашете",
+          "вспашут"
+        ],
+        "past": [
+          "вспахал",
+          "вспахала",
+          "вспахало",
+          "вспахали"
+        ]
+      }
+    },
+    {
+      "w": "сеять",
+      "p": "verb",
+      "st": "се́ять",
+      "tr": "ekmoq, urug' sepmoq",
+      "a1": [
+        "Весной мы сеем пшеницу.",
+        "Bahorda biz bug'doy ekamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "посеять",
+        "uz": "ekmoq",
+        "pres": [
+          "сею",
+          "сеешь",
+          "сеет",
+          "сеем",
+          "сеете",
+          "сеют"
+        ],
+        "past": [
+          "сеял",
+          "сеяла",
+          "сеяло",
+          "сеяли"
+        ]
+      }
+    },
+    {
+      "w": "посеять",
+      "p": "verb",
+      "st": "посе́ять",
+      "tr": "ekib qo'ymoq",
+      "a1": [
+        "Дед посеял ячмень.",
+        "Bobom arpa ekdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сеять",
+        "uz": "ekib qo'ymoq",
+        "fut": [
+          "посею",
+          "посеешь",
+          "посеет",
+          "посеем",
+          "посеете",
+          "посеют"
+        ],
+        "past": [
+          "посеял",
+          "посеяла",
+          "посеяло",
+          "посеяли"
+        ]
+      }
+    },
+    {
+      "w": "доить",
+      "p": "verb",
+      "st": "дои́ть",
+      "tr": "sog'moq",
+      "a1": [
+        "Мама доит корову.",
+        "Onam sigir sog'yapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подоить",
+        "uz": "sog'moq",
+        "pres": [
+          "дою",
+          "доишь",
+          "доит",
+          "доим",
+          "доите",
+          "доят"
+        ],
+        "past": [
+          "доил",
+          "доила",
+          "доило",
+          "доили"
+        ]
+      }
+    },
+    {
+      "w": "подоить",
+      "p": "verb",
+      "st": "подои́ть",
+      "tr": "sog'ib olmoq",
+      "a1": [
+        "Я подоил козу.",
+        "Men echkini sog'dim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "доить",
+        "uz": "sog'ib olmoq",
+        "fut": [
+          "подою",
+          "подоишь",
+          "подоит",
+          "подоим",
+          "подоите",
+          "подоят"
+        ],
+        "past": [
+          "подоил",
+          "подоила",
+          "подоило",
+          "подоили"
+        ]
+      }
+    },
+    {
+      "w": "пасти",
+      "p": "verb",
+      "st": "пасти́",
+      "tr": "boqmoq (yaylovda)",
+      "a1": [
+        "Мальчик пасёт коров.",
+        "Bola sigirlarni boqyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "boqmoq",
+        "pres": [
+          "пасу",
+          "пасёшь",
+          "пасёт",
+          "пасём",
+          "пасёте",
+          "пасут"
+        ],
+        "past": [
+          "пас",
+          "пасла",
+          "пасло",
+          "пасли"
+        ]
+      }
+    },
+    {
+      "w": "косить",
+      "p": "verb",
+      "st": "коси́ть",
+      "tr": "o'rmoq (o't)",
+      "a1": [
+        "Дед косит траву.",
+        "Bobom o't o'ryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "скосить",
+        "uz": "o'rmoq",
+        "pres": [
+          "кошу",
+          "косишь",
+          "косит",
+          "косим",
+          "косите",
+          "косят"
+        ],
+        "past": [
+          "косил",
+          "косила",
+          "косило",
+          "косили"
+        ]
+      }
+    },
+    {
+      "w": "скосить",
+      "p": "verb",
+      "st": "скоси́ть",
+      "tr": "o'rib olmoq",
+      "a1": [
+        "Мы скосили всё сено.",
+        "Biz hamma pichanni o'rib oldik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "косить",
+        "uz": "o'rib olmoq",
+        "fut": [
+          "скошу",
+          "скосишь",
+          "скосит",
+          "скосим",
+          "скосите",
+          "скосят"
+        ],
+        "past": [
+          "скосил",
+          "скосила",
+          "скосило",
+          "скосили"
+        ]
+      }
+    },
+    {
+      "w": "покормить",
+      "p": "verb",
+      "st": "покорми́ть",
+      "tr": "ovqat bermoq, yem bermoq",
+      "a1": [
+        "Я покормил кур.",
+        "Men tovuqlarga yem berdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "кормить",
+        "uz": "yem bermoq",
+        "fut": [
+          "покормлю",
+          "покормишь",
+          "покормит",
+          "покормим",
+          "покормите",
+          "покормят"
+        ],
+        "past": [
+          "покормил",
+          "покормила",
+          "покормило",
+          "покормили"
+        ]
+      }
+    },
+    {
+      "w": "разводить",
+      "p": "verb",
+      "st": "разводи́ть",
+      "tr": "boqmoq, ko'paytirmoq (hayvon)",
+      "a1": [
+        "Дед разводит овец.",
+        "Bobom qo'y boqadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "развести",
+        "uz": "boqmoq",
+        "pres": [
+          "развожу",
+          "разводишь",
+          "разводит",
+          "разводим",
+          "разводите",
+          "разводят"
+        ],
+        "past": [
+          "разводил",
+          "разводила",
+          "разводило",
+          "разводили"
+        ]
+      }
+    },
+    {
+      "w": "молотить",
+      "p": "verb",
+      "st": "молоти́ть",
+      "tr": "yanchmoq (don)",
+      "a1": [
+        "Крестьяне молотят пшеницу.",
+        "Dehqonlar bug'doy yanchyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обмолотить",
+        "uz": "yanchmoq",
+        "pres": [
+          "молочу",
+          "молотишь",
+          "молотит",
+          "молотим",
+          "молотите",
+          "молотят"
+        ],
+        "past": [
+          "молотил",
+          "молотила",
+          "молотило",
+          "молотили"
+        ]
+      }
+    },
+    {
+      "w": "орошать",
+      "p": "verb",
+      "st": "ороша́ть",
+      "tr": "sug'ormoq",
+      "a1": [
+        "Канал орошает поля.",
+        "Kanal dalalarni sug'oradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "оросить",
+        "uz": "sug'ormoq",
+        "pres": [
+          "орошаю",
+          "орошаешь",
+          "орошает",
+          "орошаем",
+          "орошаете",
+          "орошают"
+        ],
+        "past": [
+          "орошал",
+          "орошала",
+          "орошало",
+          "орошали"
+        ]
+      }
+    },
+    {
+      "w": "оросить",
+      "p": "verb",
+      "st": "ороси́ть",
+      "tr": "sug'orib chiqmoq",
+      "a1": [
+        "Вода оросила поле.",
+        "Suv dalani sug'ordi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "орошать",
+        "uz": "sug'orib chiqmoq",
+        "fut": [
+          "орошу",
+          "оросишь",
+          "оросит",
+          "оросим",
+          "оросите",
+          "оросят"
+        ],
+        "past": [
+          "оросил",
+          "оросила",
+          "оросило",
+          "оросили"
+        ]
+      }
+    },
+    {
+      "w": "удобрять",
+      "p": "verb",
+      "st": "удобря́ть",
+      "tr": "o'g'itlamoq",
+      "a1": [
+        "Фермер удобряет землю.",
+        "Fermer yerni o'g'itlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "удобрить",
+        "uz": "o'g'itlamoq",
+        "pres": [
+          "удобряю",
+          "удобряешь",
+          "удобряет",
+          "удобряем",
+          "удобряете",
+          "удобряют"
+        ],
+        "past": [
+          "удобрял",
+          "удобряла",
+          "удобряло",
+          "удобряли"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "городской": {
+      "p": "adjective",
+      "st": "городско́й",
+      "tr": "shahar (sifat)"
+    }
+  }
+}

@@ -911,6 +911,885 @@
           "кормили"
         ]
       }
+    },
+    {
+      "w": "супруг",
+      "p": "noun",
+      "g": "m",
+      "st": "супру́г",
+      "tr": "er, turmush o'rtog'i",
+      "a1": [
+        "Её супруг работает врачом.",
+        "Uning eri shifokor bo'lib ishlaydi."
+      ],
+      "syn": [
+        "муж"
+      ],
+      "ant": []
+    },
+    {
+      "w": "супруга",
+      "p": "noun",
+      "g": "f",
+      "st": "супру́га",
+      "tr": "xotin, rafiqa",
+      "a1": [
+        "Это моя супруга Лола.",
+        "Bu mening rafiqam Lola."
+      ],
+      "syn": [
+        "жена"
+      ],
+      "ant": []
+    },
+    {
+      "w": "брак",
+      "p": "noun",
+      "g": "m",
+      "st": "брак",
+      "tr": "nikoh",
+      "a1": [
+        "Их брак очень счастливый.",
+        "Ularning nikohi juda baxtli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "развод",
+      "p": "noun",
+      "g": "m",
+      "st": "разво́д",
+      "tr": "ajralish, ajrashish",
+      "a1": [
+        "Развод — это всегда трудно.",
+        "Ajrashish har doim qiyin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разводиться",
+      "p": "verb",
+      "st": "разводи́ться",
+      "tr": "ajrashmoq",
+      "a1": [
+        "Они не разводятся.",
+        "Ular ajrashmayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "развестись",
+        "uz": "ajrashmoq",
+        "pres": [
+          "развожусь",
+          "разводишься",
+          "разводится",
+          "разводимся",
+          "разводитесь",
+          "разводятся"
+        ],
+        "past": [
+          "разводился",
+          "разводилась",
+          "разводилось",
+          "разводились"
+        ]
+      }
+    },
+    {
+      "w": "развестись",
+      "p": "verb",
+      "st": "развести́сь",
+      "tr": "ajrashmoq",
+      "a1": [
+        "Мои соседи развелись.",
+        "Qo'shnilarim ajrashishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "разводиться",
+        "uz": "ajrashmoq",
+        "fut": [
+          "разведусь",
+          "разведёшься",
+          "разведётся",
+          "разведёмся",
+          "разведётесь",
+          "разведутся"
+        ],
+        "past": [
+          "развёлся",
+          "развелась",
+          "развелось",
+          "развелись"
+        ]
+      }
+    },
+    {
+      "w": "жениться",
+      "p": "verb",
+      "st": "жени́ться",
+      "tr": "uylanmoq",
+      "a1": [
+        "Мой брат женился весной.",
+        "Akam bahorda uylandi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "uylanmoq",
+        "pres": [
+          "женюсь",
+          "женишься",
+          "женится",
+          "женимся",
+          "женитесь",
+          "женятся"
+        ],
+        "past": [
+          "женился",
+          "женилась",
+          "женилось",
+          "женились"
+        ]
+      }
+    },
+    {
+      "w": "выйти замуж",
+      "p": "verb",
+      "st": "вы́йти за́муж",
+      "tr": "turmushga chiqmoq",
+      "a1": [
+        "Сестра вышла замуж.",
+        "Opam turmushga chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выходить замуж",
+        "uz": "turmushga chiqmoq",
+        "fut": [
+          "выйду замуж",
+          "выйдешь замуж",
+          "выйдет замуж",
+          "выйдем замуж",
+          "выйдете замуж",
+          "выйдут замуж"
+        ],
+        "past": [
+          "вышел замуж",
+          "вышла замуж",
+          "вышло замуж",
+          "вышли замуж"
+        ]
+      }
+    },
+    {
+      "w": "не замужем",
+      "p": "phrase",
+      "st": "не за́мужем",
+      "tr": "turmushga chiqmagan",
+      "a1": [
+        "Моя подруга не замужем.",
+        "Dugonam turmushga chiqmagan."
+      ],
+      "syn": [],
+      "ant": [
+        "замужем"
+      ]
+    },
+    {
+      "w": "холостой",
+      "p": "adjective",
+      "st": "холосто́й",
+      "tr": "uylanmagan, bo'ydoq",
+      "a1": [
+        "Мой дядя холостой.",
+        "Amakim uylanmagan."
+      ],
+      "syn": [],
+      "ant": [
+        "женатый"
+      ]
+    },
+    {
+      "w": "разведённый",
+      "p": "adjective",
+      "st": "разведённый",
+      "tr": "ajrashgan",
+      "a1": [
+        "Он разведённый мужчина.",
+        "U ajrashgan erkak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вдова",
+      "p": "noun",
+      "g": "f",
+      "st": "вдова́",
+      "tr": "beva ayol",
+      "a1": [
+        "Соседка — вдова.",
+        "Qo'shni ayol — beva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вдовец",
+      "p": "noun",
+      "g": "m",
+      "st": "вдове́ц",
+      "tr": "beva erkak, xotini o'lgan erkak",
+      "a1": [
+        "Дедушка давно вдовец.",
+        "Bobom ancha yildan beri beva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сирота",
+      "p": "noun",
+      "g": "m",
+      "st": "сирота́",
+      "tr": "yetim",
+      "a1": [
+        "Этот мальчик — сирота.",
+        "Bu bola — yetim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приёмный",
+      "p": "adjective",
+      "st": "приёмный",
+      "tr": "asrab olingan, asrandi",
+      "a1": [
+        "У них есть приёмный сын.",
+        "Ularning asrandi o'g'li bor."
+      ],
+      "syn": [],
+      "ant": [
+        "родной"
+      ]
+    },
+    {
+      "w": "усыновить",
+      "p": "verb",
+      "st": "усынови́ть",
+      "tr": "asrab olmoq (o'g'il qilib)",
+      "a1": [
+        "Они усыновили мальчика.",
+        "Ular bir bolani asrab olishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "усыновлять",
+        "uz": "asrab olmoq",
+        "fut": [
+          "усыновлю",
+          "усыновишь",
+          "усыновит",
+          "усыновим",
+          "усыновите",
+          "усыновят"
+        ],
+        "past": [
+          "усыновил",
+          "усыновила",
+          "усыновило",
+          "усыновили"
+        ]
+      }
+    },
+    {
+      "w": "тёща",
+      "p": "noun",
+      "g": "f",
+      "st": "тёща",
+      "tr": "qaynona (xotinning onasi)",
+      "a1": [
+        "Моя тёща хорошо готовит.",
+        "Qaynonam yaxshi ovqat pishiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тесть",
+      "p": "noun",
+      "g": "m",
+      "st": "тесть",
+      "tr": "qaynota (xotinning otasi)",
+      "a1": [
+        "Тесть живёт в Самарканде.",
+        "Qaynotam Samarqandda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свекровь",
+      "p": "noun",
+      "g": "f",
+      "st": "свекро́вь",
+      "tr": "qaynona (erning onasi)",
+      "a1": [
+        "Свекровь любит внуков.",
+        "Qaynona nevaralarini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свёкор",
+      "p": "noun",
+      "g": "m",
+      "st": "свёкор",
+      "tr": "qaynota (erning otasi)",
+      "a1": [
+        "Свёкор помогает нам.",
+        "Qaynotam bizga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зять",
+      "p": "noun",
+      "g": "m",
+      "st": "зять",
+      "tr": "kuyov (qizning eri), pochcha",
+      "a1": [
+        "Наш зять — инженер.",
+        "Kuyovimiz — muhandis."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "невестка",
+      "p": "noun",
+      "g": "f",
+      "st": "неве́стка",
+      "tr": "kelin (o'g'ilning xotini)",
+      "a1": [
+        "Невестка живёт с нами.",
+        "Kelin biz bilan yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прадедушка",
+      "p": "noun",
+      "g": "m",
+      "st": "праде́душка",
+      "tr": "katta bobo, bobokalon",
+      "a1": [
+        "Мой прадедушка был учителем.",
+        "Katta bobom o'qituvchi edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прабабушка",
+      "p": "noun",
+      "g": "f",
+      "st": "праба́бушка",
+      "tr": "katta buvi, buvikalon",
+      "a1": [
+        "Прабабушке девяносто лет.",
+        "Katta buvim to'qson yoshda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правнук",
+      "p": "noun",
+      "g": "m",
+      "st": "пра́внук",
+      "tr": "chevara",
+      "a1": [
+        "У бабушки есть правнук.",
+        "Buvimning chevarasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предок",
+      "p": "noun",
+      "g": "m",
+      "st": "пре́док",
+      "tr": "ajdod, ota-bobo",
+      "a1": [
+        "Наши предки жили здесь.",
+        "Ajdodlarimiz shu yerda yashagan."
+      ],
+      "syn": [],
+      "ant": [
+        "потомок"
+      ]
+    },
+    {
+      "w": "двоюродная сестра",
+      "p": "phrase",
+      "st": "двою́родная сестра́",
+      "tr": "amakivachcha (xolavachcha, tog'avachcha) opa yoki singil",
+      "a1": [
+        "Моя двоюродная сестра учится в Москве.",
+        "Amakivachcha singlim Moskvada o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отчим",
+      "p": "noun",
+      "g": "m",
+      "st": "о́тчим",
+      "tr": "o'gay ota",
+      "a1": [
+        "Отчим очень добрый.",
+        "O'gay otam juda mehribon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мачеха",
+      "p": "noun",
+      "g": "f",
+      "st": "ма́чеха",
+      "tr": "o'gay ona",
+      "a1": [
+        "В сказке мачеха злая.",
+        "Ertakda o'gay ona yovuz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "единственный ребёнок",
+      "p": "phrase",
+      "st": "еди́нственный ребёнок",
+      "tr": "yolg'iz farzand, yagona bola",
+      "a1": [
+        "Я единственный ребёнок в семье.",
+        "Men oiladagi yagona farzandman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сынок",
+      "p": "noun",
+      "g": "m",
+      "st": "сыно́к",
+      "tr": "o'g'ilcham, bolam",
+      "a1": [
+        "Иди сюда, сынок!",
+        "Bu yoqqa kel, o'g'ilcham!"
+      ],
+      "syn": [
+        "сын"
+      ],
+      "ant": []
+    },
+    {
+      "w": "дочка",
+      "p": "noun",
+      "g": "f",
+      "st": "до́чка",
+      "tr": "qizcham, qizim",
+      "a1": [
+        "Моя дочка ходит в школу.",
+        "Qizim maktabga boradi."
+      ],
+      "syn": [
+        "дочь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "бабуля",
+      "p": "noun",
+      "g": "f",
+      "st": "бабу́ля",
+      "tr": "buvijon",
+      "a1": [
+        "Бабуля печёт пирог.",
+        "Buvijon pirog pishiryapti."
+      ],
+      "syn": [
+        "бабушка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "дед",
+      "p": "noun",
+      "g": "m",
+      "st": "дед",
+      "tr": "bobo",
+      "a1": [
+        "Мой дед живёт в деревне.",
+        "Bobom qishloqda yashaydi."
+      ],
+      "syn": [
+        "дедушка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "братишка",
+      "p": "noun",
+      "g": "m",
+      "st": "брати́шка",
+      "tr": "ukacha, ukajon",
+      "a1": [
+        "Мой братишка ещё маленький.",
+        "Ukacham hali kichkina."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сестрёнка",
+      "p": "noun",
+      "g": "f",
+      "st": "сестрёнка",
+      "tr": "singilcha, singiljon",
+      "a1": [
+        "Сестрёнка любит рисовать.",
+        "Singilcham rasm chizishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "племянница",
+      "p": "noun",
+      "g": "f",
+      "st": "племя́нница",
+      "tr": "jiyan (qiz)",
+      "a1": [
+        "Моя племянница учится в школе.",
+        "Jiyanim maktabda o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "родственница",
+      "p": "noun",
+      "g": "f",
+      "st": "ро́дственница",
+      "tr": "qarindosh ayol",
+      "a1": [
+        "Это наша дальняя родственница.",
+        "Bu bizning uzoq qarindoshimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "родня",
+      "p": "noun",
+      "g": "f",
+      "st": "родня́",
+      "tr": "qarindosh-urug'",
+      "a1": [
+        "Вся родня пришла в гости.",
+        "Butun qarindosh-urug' mehmonga keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семьянин",
+      "p": "noun",
+      "g": "m",
+      "st": "семьяни́н",
+      "tr": "oilaparvar odam",
+      "a1": [
+        "Отец — хороший семьянин.",
+        "Otam yaxshi oilaparvar odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "домохозяйка",
+      "p": "noun",
+      "g": "f",
+      "st": "домохозя́йка",
+      "tr": "uy bekasi",
+      "a1": [
+        "Мама — домохозяйка.",
+        "Onam — uy bekasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глава семьи",
+      "p": "phrase",
+      "st": "глава́ семьи́",
+      "tr": "oila boshlig'i",
+      "a1": [
+        "Дедушка — глава семьи.",
+        "Bobom — oila boshlig'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многодетный",
+      "p": "adjective",
+      "st": "многоде́тный",
+      "tr": "ko'p bolali",
+      "a1": [
+        "Это многодетная семья.",
+        "Bu ko'p bolali oila."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семейное положение",
+      "p": "phrase",
+      "st": "семе́йное положе́ние",
+      "tr": "oilaviy ahvol",
+      "a1": [
+        "Укажите ваше семейное положение.",
+        "Oilaviy ahvolingizni ko'rsating."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "родительский",
+      "p": "adjective",
+      "st": "роди́тельский",
+      "tr": "ota-onaga oid, ota-ona",
+      "a1": [
+        "Это родительский дом.",
+        "Bu ota-ona uyi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "материнский",
+      "p": "adjective",
+      "st": "матери́нский",
+      "tr": "onalik, onaga oid",
+      "a1": [
+        "Материнская любовь сильная.",
+        "Ona mehri kuchli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отцовский",
+      "p": "adjective",
+      "st": "отцо́вский",
+      "tr": "otalik, otaga oid",
+      "a1": [
+        "Это отцовская машина.",
+        "Bu otamning mashinasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "воспитание",
+      "p": "noun",
+      "g": "n",
+      "st": "воспита́ние",
+      "tr": "tarbiya",
+      "a1": [
+        "У него хорошее воспитание.",
+        "Uning tarbiyasi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "растить",
+      "p": "verb",
+      "st": "расти́ть",
+      "tr": "o'stirmoq, voyaga yetkazmoq",
+      "a1": [
+        "Бабушка растит внука.",
+        "Buvim nevarasini o'stiryapti."
+      ],
+      "syn": [
+        "воспитывать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вырастить",
+        "uz": "o'stirmoq",
+        "pres": [
+          "ращу",
+          "растишь",
+          "растит",
+          "растим",
+          "растите",
+          "растят"
+        ],
+        "past": [
+          "растил",
+          "растила",
+          "растило",
+          "растили"
+        ]
+      }
+    },
+    {
+      "w": "вырастить",
+      "p": "verb",
+      "st": "вы́растить",
+      "tr": "voyaga yetkazmoq, o'stirmoq",
+      "a1": [
+        "Они вырастили трёх детей.",
+        "Ular uchta farzandni voyaga yetkazishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "растить",
+        "uz": "voyaga yetkazmoq",
+        "fut": [
+          "выращу",
+          "вырастишь",
+          "вырастит",
+          "вырастим",
+          "вырастите",
+          "вырастят"
+        ],
+        "past": [
+          "вырастил",
+          "вырастила",
+          "вырастило",
+          "вырастили"
+        ]
+      }
+    },
+    {
+      "w": "баловать",
+      "p": "verb",
+      "st": "балова́ть",
+      "tr": "erkalatmoq, erka qilmoq",
+      "a1": [
+        "Дедушка балует внуков.",
+        "Bobom nevaralarini erkalatadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "избаловать",
+        "uz": "erkalatmoq",
+        "pres": [
+          "балую",
+          "балуешь",
+          "балует",
+          "балуем",
+          "балуете",
+          "балуют"
+        ],
+        "past": [
+          "баловал",
+          "баловала",
+          "баловало",
+          "баловали"
+        ]
+      }
+    },
+    {
+      "w": "наказывать",
+      "p": "verb",
+      "st": "нака́зывать",
+      "tr": "jazolamoq",
+      "a1": [
+        "Мама редко наказывает детей.",
+        "Onam bolalarni kamdan-kam jazolaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "наказать",
+        "uz": "jazolamoq",
+        "pres": [
+          "наказываю",
+          "наказываешь",
+          "наказывает",
+          "наказываем",
+          "наказываете",
+          "наказывают"
+        ],
+        "past": [
+          "наказывал",
+          "наказывала",
+          "наказывало",
+          "наказывали"
+        ]
+      }
+    },
+    {
+      "w": "наказать",
+      "p": "verb",
+      "st": "наказа́ть",
+      "tr": "jazolamoq",
+      "a1": [
+        "Папа наказал сына.",
+        "Dadam o'g'lini jazoladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "наказывать",
+        "uz": "jazolamoq",
+        "fut": [
+          "накажу",
+          "накажешь",
+          "накажет",
+          "накажем",
+          "накажете",
+          "накажут"
+        ],
+        "past": [
+          "наказал",
+          "наказала",
+          "наказало",
+          "наказали"
+        ]
+      }
     }
   ],
   "extra": {
@@ -950,6 +1829,12 @@
       "p": "adjective",
       "st": "ма́ленький",
       "tr": "kichkina"
+    },
+    "потомок": {
+      "p": "noun",
+      "g": "m",
+      "st": "пото́мок",
+      "tr": "avlod, zurriyot"
     }
   }
 }

@@ -1,0 +1,2146 @@
+{
+  "slug": "relationships-and-love",
+  "title": "Отношения и любовь",
+  "title_uz": "Munosabatlar va sevgi",
+  "desc": "Love and relationships: dating, friendship, partners, trust, jealousy, quarrels, making up and breaking up.",
+  "words": [
+    {
+      "w": "отношения",
+      "p": "noun",
+      "g": "pl",
+      "st": "отноше́ния",
+      "tr": "munosabatlar",
+      "a1": [
+        "У нас хорошие отношения.",
+        "Bizning munosabatlarimiz yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дружба",
+      "p": "noun",
+      "g": "f",
+      "st": "дру́жба",
+      "tr": "do'stlik",
+      "a1": [
+        "Наша дружба очень крепкая.",
+        "Bizning do'stligimiz juda mustahkam."
+      ],
+      "syn": [],
+      "ant": [
+        "вражда"
+      ]
+    },
+    {
+      "w": "подруга",
+      "p": "noun",
+      "g": "f",
+      "st": "подру́га",
+      "tr": "dugona, qiz do'st",
+      "a1": [
+        "У неё много подруг.",
+        "Uning dugonalari ko'p."
+      ],
+      "syn": [
+        "подружка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "подружка",
+      "p": "noun",
+      "g": "f",
+      "st": "подру́жка",
+      "tr": "dugona",
+      "a1": [
+        "Она гуляет с подружкой.",
+        "U dugonasi bilan sayr qilyapti."
+      ],
+      "syn": [
+        "подруга"
+      ],
+      "ant": []
+    },
+    {
+      "w": "свидание",
+      "p": "noun",
+      "g": "n",
+      "st": "свида́ние",
+      "tr": "uchrashuv (sevishganlar uchrashuvi)",
+      "a1": [
+        "У меня сегодня свидание.",
+        "Bugun mening uchrashuvim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парень",
+      "p": "noun",
+      "g": "m",
+      "st": "па́рень",
+      "tr": "yigit",
+      "a1": [
+        "Её парень очень добрый.",
+        "Uning yigiti juda mehribon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "партнёр",
+      "p": "noun",
+      "g": "m",
+      "st": "партнёр",
+      "tr": "sherik, juft",
+      "a1": [
+        "Мой партнёр — хороший человек.",
+        "Mening sherigim — yaxshi odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доверие",
+      "p": "noun",
+      "g": "n",
+      "st": "дове́рие",
+      "tr": "ishonch",
+      "a1": [
+        "Доверие очень важно.",
+        "Ishonch juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "верность",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́рность",
+      "tr": "sadoqat, vafodorlik",
+      "a1": [
+        "Я ценю верность.",
+        "Men sadoqatni qadrlayman."
+      ],
+      "syn": [],
+      "ant": [
+        "измена"
+      ]
+    },
+    {
+      "w": "измена",
+      "p": "noun",
+      "g": "f",
+      "st": "изме́на",
+      "tr": "xiyonat",
+      "a1": [
+        "Измена разрушает семью.",
+        "Xiyonat oilani buzadi."
+      ],
+      "syn": [
+        "предательство"
+      ],
+      "ant": [
+        "верность"
+      ]
+    },
+    {
+      "w": "ревность",
+      "p": "noun",
+      "g": "f",
+      "st": "ре́вность",
+      "tr": "rashk",
+      "a1": [
+        "Ревность — плохое чувство.",
+        "Rashk — yomon tuyg'u."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поцелуй",
+      "p": "noun",
+      "g": "m",
+      "st": "поцелу́й",
+      "tr": "o'pish, bo'sa",
+      "a1": [
+        "Это был первый поцелуй.",
+        "Bu birinchi o'pish edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "объятие",
+      "p": "noun",
+      "g": "n",
+      "st": "объя́тие",
+      "tr": "quchoq, quchoqlash",
+      "a1": [
+        "Её объятия очень тёплые.",
+        "Uning quchog'i juda iliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нежность",
+      "p": "noun",
+      "g": "f",
+      "st": "не́жность",
+      "tr": "mehr, nazokat",
+      "a1": [
+        "Она смотрит на него с нежностью.",
+        "U unga mehr bilan qaraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "романтика",
+      "p": "noun",
+      "g": "f",
+      "st": "рома́нтика",
+      "tr": "romantika",
+      "a1": [
+        "Я люблю романтику.",
+        "Men romantikani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "расставание",
+      "p": "noun",
+      "g": "n",
+      "st": "расстава́ние",
+      "tr": "ajralish, xayrlashuv",
+      "a1": [
+        "Расставание всегда трудно.",
+        "Ajralish har doim qiyin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разлука",
+      "p": "noun",
+      "g": "f",
+      "st": "разлу́ка",
+      "tr": "ayriliq, judolik",
+      "a1": [
+        "Разлука была долгой.",
+        "Ayriliq uzoq davom etdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "симпатия",
+      "p": "noun",
+      "g": "f",
+      "st": "симпа́тия",
+      "tr": "xayrixohlik, yoqtirish",
+      "a1": [
+        "У меня к нему симпатия.",
+        "Men uni yoqtiraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "привязанность",
+      "p": "noun",
+      "g": "f",
+      "st": "привя́занность",
+      "tr": "bog'lanib qolish, mehr qo'yish",
+      "a1": [
+        "Это сильная привязанность.",
+        "Bu kuchli mehr qo'yish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "страсть",
+      "p": "noun",
+      "g": "f",
+      "st": "страсть",
+      "tr": "ehtiros",
+      "a1": [
+        "Между ними была страсть.",
+        "Ular o'rtasida ehtiros bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взаимность",
+      "p": "noun",
+      "g": "f",
+      "st": "взаи́мность",
+      "tr": "o'zaro his, javob sevgi",
+      "a1": [
+        "Она ответила ему взаимностью.",
+        "U uning sevgisiga javob qaytardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "близость",
+      "p": "noun",
+      "g": "f",
+      "st": "бли́зость",
+      "tr": "yaqinlik",
+      "a1": [
+        "Между нами большая близость.",
+        "Oramizda katta yaqinlik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "забота",
+      "p": "noun",
+      "g": "f",
+      "st": "забо́та",
+      "tr": "g'amxo'rlik",
+      "a1": [
+        "Спасибо за заботу.",
+        "G'amxo'rligingiz uchun rahmat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "флирт",
+      "p": "noun",
+      "g": "m",
+      "st": "флирт",
+      "tr": "flirt, noz-karashma",
+      "a1": [
+        "Это просто флирт.",
+        "Bu shunchaki flirt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отказ",
+      "p": "noun",
+      "g": "m",
+      "st": "отка́з",
+      "tr": "rad javobi",
+      "a1": [
+        "Он получил отказ.",
+        "U rad javobini oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "одиночество",
+      "p": "noun",
+      "g": "n",
+      "st": "одино́чество",
+      "tr": "yolg'izlik",
+      "a1": [
+        "Я не люблю одиночество.",
+        "Men yolg'izlikni yoqtirmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приятель",
+      "p": "noun",
+      "g": "m",
+      "st": "прия́тель",
+      "tr": "oshna, tanish do'st",
+      "a1": [
+        "Это мой старый приятель.",
+        "Bu mening eski oshnam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "враг",
+      "p": "noun",
+      "g": "m",
+      "st": "враг",
+      "tr": "dushman",
+      "a1": [
+        "У него нет врагов.",
+        "Uning dushmanlari yo'q."
+      ],
+      "syn": [],
+      "ant": [
+        "друг"
+      ]
+    },
+    {
+      "w": "вражда",
+      "p": "noun",
+      "g": "f",
+      "st": "вражда́",
+      "tr": "adovat, dushmanlik",
+      "a1": [
+        "Их вражда длилась годами.",
+        "Ularning adovati yillar davom etdi."
+      ],
+      "syn": [],
+      "ant": [
+        "дружба"
+      ]
+    },
+    {
+      "w": "предательство",
+      "p": "noun",
+      "g": "n",
+      "st": "преда́тельство",
+      "tr": "xoinlik, sotqinlik",
+      "a1": [
+        "Предательство трудно простить.",
+        "Xoinlikni kechirish qiyin."
+      ],
+      "syn": [
+        "измена"
+      ],
+      "ant": []
+    },
+    {
+      "w": "секрет",
+      "p": "noun",
+      "g": "m",
+      "st": "секре́т",
+      "tr": "sir",
+      "a1": [
+        "Я знаю твой секрет.",
+        "Men sening siringni bilaman."
+      ],
+      "syn": [
+        "тайна"
+      ],
+      "ant": []
+    },
+    {
+      "w": "возлюбленный",
+      "p": "noun",
+      "g": "m",
+      "st": "возлю́бленный",
+      "tr": "sevgili, mahbub",
+      "a1": [
+        "Она ждёт возлюбленного.",
+        "U sevgilisini kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ласка",
+      "p": "noun",
+      "g": "f",
+      "st": "ла́ска",
+      "tr": "erkalash, mehr",
+      "a1": [
+        "Детям нужна ласка.",
+        "Bolalarga mehr kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "влюблённость",
+      "p": "noun",
+      "g": "f",
+      "st": "влюблённость",
+      "tr": "oshiqlik",
+      "a1": [
+        "Это первая влюблённость.",
+        "Bu birinchi oshiqlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ухажёр",
+      "p": "noun",
+      "g": "m",
+      "st": "ухажёр",
+      "tr": "xushtor",
+      "a1": [
+        "У неё новый ухажёр.",
+        "Uning yangi xushtori bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взаимопонимание",
+      "p": "noun",
+      "g": "n",
+      "st": "взаимопонима́ние",
+      "tr": "o'zaro tushunish",
+      "a1": [
+        "В семье важно взаимопонимание.",
+        "Oilada o'zaro tushunish muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "компромисс",
+      "p": "noun",
+      "g": "m",
+      "st": "компроми́сс",
+      "tr": "murosa",
+      "a1": [
+        "Мы нашли компромисс.",
+        "Biz murosa topdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прощение",
+      "p": "noun",
+      "g": "n",
+      "st": "проще́ние",
+      "tr": "kechirim",
+      "a1": [
+        "Он просит прощения.",
+        "U kechirim so'rayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "влюблённый",
+      "p": "adjective",
+      "st": "влюблённый",
+      "tr": "oshiq, sevib qolgan",
+      "a1": [
+        "Они выглядят влюблёнными.",
+        "Ular oshiq ko'rinishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "романтичный",
+      "p": "adjective",
+      "st": "романти́чный",
+      "tr": "romantik",
+      "a1": [
+        "Он очень романтичный.",
+        "U juda romantik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ревнивый",
+      "p": "adjective",
+      "st": "ревни́вый",
+      "tr": "rashkchi",
+      "a1": [
+        "Мой муж ревнивый.",
+        "Erim rashkchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взаимный",
+      "p": "adjective",
+      "st": "взаи́мный",
+      "tr": "o'zaro",
+      "a1": [
+        "Их любовь взаимная.",
+        "Ularning sevgisi o'zaro."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "милый",
+      "p": "adjective",
+      "st": "ми́лый",
+      "tr": "yoqimli, shirin, aziz",
+      "a1": [
+        "Какой милый парень!",
+        "Qanday yoqimli yigit!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "близкий",
+      "p": "adjective",
+      "st": "бли́зкий",
+      "tr": "yaqin",
+      "a1": [
+        "Он мой близкий друг.",
+        "U mening yaqin do'stim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дружеский",
+      "p": "adjective",
+      "st": "дру́жеский",
+      "tr": "do'stona",
+      "a1": [
+        "Это дружеский совет.",
+        "Bu do'stona maslahat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "преданный",
+      "p": "adjective",
+      "st": "пре́данный",
+      "tr": "sodiq, vafodor",
+      "a1": [
+        "Он преданный друг.",
+        "U sodiq do'st."
+      ],
+      "syn": [
+        "верный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "доверчивый",
+      "p": "adjective",
+      "st": "дове́рчивый",
+      "tr": "ishonuvchan",
+      "a1": [
+        "Она очень доверчивая.",
+        "U juda ishonuvchan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вдвоём",
+      "p": "adverb",
+      "st": "вдвоём",
+      "tr": "ikkovlon, ikki kishi bo'lib",
+      "a1": [
+        "Мы гуляем вдвоём.",
+        "Biz ikkovimiz sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "первая любовь",
+      "p": "phrase",
+      "st": "пе́рвая любо́вь",
+      "tr": "birinchi muhabbat",
+      "a1": [
+        "Первая любовь не забывается.",
+        "Birinchi muhabbat unutilmaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лучший друг",
+      "p": "phrase",
+      "st": "лу́чший друг",
+      "tr": "eng yaqin do'st",
+      "a1": [
+        "Он мой лучший друг.",
+        "U mening eng yaqin do'stim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "с первого взгляда",
+      "p": "phrase",
+      "st": "с пе́рвого взгля́да",
+      "tr": "bir ko'rishda",
+      "a1": [
+        "Это любовь с первого взгляда.",
+        "Bu bir ko'rishdagi sevgi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вторая половинка",
+      "p": "phrase",
+      "st": "втора́я полови́нка",
+      "tr": "umr yo'ldoshi",
+      "a1": [
+        "Я нашёл свою вторую половинку.",
+        "Men umr yo'ldoshimni topdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сделать предложение",
+      "p": "phrase",
+      "st": "сде́лать предложе́ние",
+      "tr": "turmush qurishni taklif qilmoq",
+      "a1": [
+        "Он сделал ей предложение.",
+        "U unga turmush qurishni taklif qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полюбить",
+      "p": "verb",
+      "st": "полюби́ть",
+      "tr": "sevib qolmoq",
+      "a1": [
+        "Она полюбила его.",
+        "U uni sevib qoldi."
+      ],
+      "syn": [],
+      "ant": [
+        "разлюбить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "любить",
+        "uz": "sevib qolmoq",
+        "fut": [
+          "полюблю",
+          "полюбишь",
+          "полюбит",
+          "полюбим",
+          "полюбите",
+          "полюбят"
+        ],
+        "past": [
+          "полюбил",
+          "полюбила",
+          "полюбило",
+          "полюбили"
+        ]
+      }
+    },
+    {
+      "w": "влюбиться",
+      "p": "verb",
+      "st": "влюби́ться",
+      "tr": "oshiq bo'lmoq, sevib qolmoq",
+      "a1": [
+        "Он влюбился в неё.",
+        "U unga oshiq bo'ldi."
+      ],
+      "syn": [
+        "полюбить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "влюбляться",
+        "uz": "oshiq bo'lmoq",
+        "fut": [
+          "влюблюсь",
+          "влюбишься",
+          "влюбится",
+          "влюбимся",
+          "влюбитесь",
+          "влюбятся"
+        ],
+        "past": [
+          "влюбился",
+          "влюбилась",
+          "влюбилось",
+          "влюбились"
+        ]
+      }
+    },
+    {
+      "w": "дружить",
+      "p": "verb",
+      "st": "дружи́ть",
+      "tr": "do'st bo'lmoq, do'stlashib yurmoq",
+      "a1": [
+        "Мы дружим с детства.",
+        "Biz bolalikdan do'stmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подружиться",
+        "uz": "do'st bo'lmoq",
+        "pres": [
+          "дружу",
+          "дружишь",
+          "дружит",
+          "дружим",
+          "дружите",
+          "дружат"
+        ],
+        "past": [
+          "дружил",
+          "дружила",
+          "дружило",
+          "дружили"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men do'stman",
+            "sen do'stsan",
+            "u do'st",
+            "biz do'stmiz",
+            "siz do'stsiz",
+            "ular do'stlar"
+          ],
+          "past": [
+            "men do'st edim",
+            "sen do'st eding",
+            "u do'st edi",
+            "biz do'st edik",
+            "siz do'st edingiz",
+            "ular do'st edilar"
+          ],
+          "fut": [
+            "men do'st bo'laman",
+            "sen do'st bo'lasan",
+            "u do'st bo'ladi",
+            "biz do'st bo'lamiz",
+            "siz do'st bo'lasiz",
+            "ular do'st bo'ladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "подружиться",
+      "p": "verb",
+      "st": "подружи́ться",
+      "tr": "do'stlashmoq",
+      "a1": [
+        "Мы быстро подружились.",
+        "Biz tez do'stlashdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "дружить",
+        "uz": "do'stlashmoq",
+        "fut": [
+          "подружусь",
+          "подружишься",
+          "подружится",
+          "подружимся",
+          "подружитесь",
+          "подружатся"
+        ],
+        "past": [
+          "подружился",
+          "подружилась",
+          "подружилось",
+          "подружились"
+        ]
+      }
+    },
+    {
+      "w": "встречаться",
+      "p": "verb",
+      "st": "встреча́ться",
+      "tr": "uchrashmoq, uchrashib yurmoq",
+      "a1": [
+        "Они встречаются два года.",
+        "Ular ikki yildan beri uchrashib yurishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "встретиться",
+        "uz": "uchrashmoq",
+        "pres": [
+          "встречаюсь",
+          "встречаешься",
+          "встречается",
+          "встречаемся",
+          "встречаетесь",
+          "встречаются"
+        ],
+        "past": [
+          "встречался",
+          "встречалась",
+          "встречалось",
+          "встречались"
+        ]
+      }
+    },
+    {
+      "w": "поссориться",
+      "p": "verb",
+      "st": "поссо́риться",
+      "tr": "urishib qolmoq, arazlashmoq",
+      "a1": [
+        "Мы вчера поссорились.",
+        "Biz kecha urishib qoldik."
+      ],
+      "syn": [],
+      "ant": [
+        "помириться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "ссориться",
+        "uz": "urishib qolmoq",
+        "fut": [
+          "поссорюсь",
+          "поссоришься",
+          "поссорится",
+          "поссоримся",
+          "поссоритесь",
+          "поссорятся"
+        ],
+        "past": [
+          "поссорился",
+          "поссорилась",
+          "поссорилось",
+          "поссорились"
+        ]
+      }
+    },
+    {
+      "w": "мириться",
+      "p": "verb",
+      "st": "мири́ться",
+      "tr": "yarashmoq",
+      "a1": [
+        "Они быстро мирятся.",
+        "Ular tez yarashadi."
+      ],
+      "syn": [],
+      "ant": [
+        "ссориться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "помириться",
+        "uz": "yarashmoq",
+        "pres": [
+          "мирюсь",
+          "миришься",
+          "мирится",
+          "миримся",
+          "миритесь",
+          "мирятся"
+        ],
+        "past": [
+          "мирился",
+          "мирилась",
+          "мирилось",
+          "мирились"
+        ]
+      }
+    },
+    {
+      "w": "помириться",
+      "p": "verb",
+      "st": "помири́ться",
+      "tr": "yarashmoq",
+      "a1": [
+        "Друзья помирились.",
+        "Do'stlar yarashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "поссориться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "мириться",
+        "uz": "yarashmoq",
+        "fut": [
+          "помирюсь",
+          "помиришься",
+          "помирится",
+          "помиримся",
+          "помиритесь",
+          "помирятся"
+        ],
+        "past": [
+          "помирился",
+          "помирилась",
+          "помирилось",
+          "помирились"
+        ]
+      }
+    },
+    {
+      "w": "доверять",
+      "p": "verb",
+      "st": "доверя́ть",
+      "tr": "ishonmoq, ishonch bildirmoq",
+      "a1": [
+        "Я доверяю тебе.",
+        "Men senga ishonaman."
+      ],
+      "syn": [
+        "верить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ishonmoq",
+        "pres": [
+          "доверяю",
+          "доверяешь",
+          "доверяет",
+          "доверяем",
+          "доверяете",
+          "доверяют"
+        ],
+        "past": [
+          "доверял",
+          "доверяла",
+          "доверяло",
+          "доверяли"
+        ]
+      }
+    },
+    {
+      "w": "изменять",
+      "p": "verb",
+      "st": "изменя́ть",
+      "tr": "xiyonat qilmoq (sevgida)",
+      "a1": [
+        "Он никогда не изменял жене.",
+        "U hech qachon xotiniga xiyonat qilmagan."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "изменить",
+        "uz": "xiyonat qilmoq",
+        "pres": [
+          "изменяю",
+          "изменяешь",
+          "изменяет",
+          "изменяем",
+          "изменяете",
+          "изменяют"
+        ],
+        "past": [
+          "изменял",
+          "изменяла",
+          "изменяло",
+          "изменяли"
+        ]
+      }
+    },
+    {
+      "w": "ревновать",
+      "p": "verb",
+      "st": "ревнова́ть",
+      "tr": "rashk qilmoq",
+      "a1": [
+        "Она ревнует мужа.",
+        "U erini rashk qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "rashk qilmoq",
+        "pres": [
+          "ревную",
+          "ревнуешь",
+          "ревнует",
+          "ревнуем",
+          "ревнуете",
+          "ревнуют"
+        ],
+        "past": [
+          "ревновал",
+          "ревновала",
+          "ревновало",
+          "ревновали"
+        ]
+      }
+    },
+    {
+      "w": "целовать",
+      "p": "verb",
+      "st": "целова́ть",
+      "tr": "o'pmoq",
+      "a1": [
+        "Мама целует ребёнка.",
+        "Onam bolani o'pyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поцеловать",
+        "uz": "o'pmoq",
+        "pres": [
+          "целую",
+          "целуешь",
+          "целует",
+          "целуем",
+          "целуете",
+          "целуют"
+        ],
+        "past": [
+          "целовал",
+          "целовала",
+          "целовало",
+          "целовали"
+        ]
+      }
+    },
+    {
+      "w": "поцеловать",
+      "p": "verb",
+      "st": "поцелова́ть",
+      "tr": "o'pmoq",
+      "a1": [
+        "Он поцеловал её.",
+        "U uni o'pdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "целовать",
+        "uz": "o'pmoq",
+        "fut": [
+          "поцелую",
+          "поцелуешь",
+          "поцелует",
+          "поцелуем",
+          "поцелуете",
+          "поцелуют"
+        ],
+        "past": [
+          "поцеловал",
+          "поцеловала",
+          "поцеловало",
+          "поцеловали"
+        ]
+      }
+    },
+    {
+      "w": "обнять",
+      "p": "verb",
+      "st": "обня́ть",
+      "tr": "quchoqlamoq",
+      "a1": [
+        "Мама обняла сына.",
+        "Onam o'g'lini quchoqladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обнимать",
+        "uz": "quchoqlamoq",
+        "fut": [
+          "обниму",
+          "обнимешь",
+          "обнимет",
+          "обнимем",
+          "обнимете",
+          "обнимут"
+        ],
+        "past": [
+          "обнял",
+          "обняла",
+          "обняло",
+          "обняли"
+        ]
+      }
+    },
+    {
+      "w": "расставаться",
+      "p": "verb",
+      "st": "расстава́ться",
+      "tr": "ajralishmoq, xayrlashmoq",
+      "a1": [
+        "Мы не хотим расставаться.",
+        "Biz ajralishni xohlamaymiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "расстаться",
+        "uz": "ajralishmoq",
+        "pres": [
+          "расстаюсь",
+          "расстаёшься",
+          "расстаётся",
+          "расстаёмся",
+          "расстаётесь",
+          "расстаются"
+        ],
+        "past": [
+          "расставался",
+          "расставалась",
+          "расставалось",
+          "расставались"
+        ]
+      }
+    },
+    {
+      "w": "расстаться",
+      "p": "verb",
+      "st": "расста́ться",
+      "tr": "ajralishmoq",
+      "a1": [
+        "Они расстались весной.",
+        "Ular bahorda ajralishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "расставаться",
+        "uz": "ajralishmoq",
+        "fut": [
+          "расстанусь",
+          "расстанешься",
+          "расстанется",
+          "расстанемся",
+          "расстанетесь",
+          "расстанутся"
+        ],
+        "past": [
+          "расстался",
+          "рассталась",
+          "рассталось",
+          "расстались"
+        ]
+      }
+    },
+    {
+      "w": "соскучиться",
+      "p": "verb",
+      "st": "соску́читься",
+      "tr": "sog'inmoq",
+      "a1": [
+        "Я соскучился по тебе.",
+        "Men seni sog'indim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "скучать",
+        "uz": "sog'inmoq",
+        "fut": [
+          "соскучусь",
+          "соскучишься",
+          "соскучится",
+          "соскучимся",
+          "соскучитесь",
+          "соскучатся"
+        ],
+        "past": [
+          "соскучился",
+          "соскучилась",
+          "соскучилось",
+          "соскучились"
+        ]
+      }
+    },
+    {
+      "w": "понравиться",
+      "p": "verb",
+      "st": "понра́виться",
+      "tr": "yoqib qolmoq",
+      "a1": [
+        "Она мне понравилась.",
+        "U menga yoqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "нравиться",
+        "uz": "yoqib qolmoq",
+        "fut": [
+          "понравлюсь",
+          "понравишься",
+          "понравится",
+          "понравимся",
+          "понравитесь",
+          "понравятся"
+        ],
+        "past": [
+          "понравился",
+          "понравилась",
+          "понравилось",
+          "понравились"
+        ]
+      }
+    },
+    {
+      "w": "флиртовать",
+      "p": "verb",
+      "st": "флиртова́ть",
+      "tr": "flirt qilmoq, noz-karashma qilmoq",
+      "a1": [
+        "Он флиртует с ней.",
+        "U u bilan flirt qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "flirt qilmoq",
+        "pres": [
+          "флиртую",
+          "флиртуешь",
+          "флиртует",
+          "флиртуем",
+          "флиртуете",
+          "флиртуют"
+        ],
+        "past": [
+          "флиртовал",
+          "флиртовала",
+          "флиртовало",
+          "флиртовали"
+        ]
+      }
+    },
+    {
+      "w": "отказать",
+      "p": "verb",
+      "st": "отказа́ть",
+      "tr": "rad etmoq, yo'q demoq",
+      "a1": [
+        "Она ему отказала.",
+        "U unga rad javobini berdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отказывать",
+        "uz": "rad etmoq",
+        "fut": [
+          "откажу",
+          "откажешь",
+          "откажет",
+          "откажем",
+          "откажете",
+          "откажут"
+        ],
+        "past": [
+          "отказал",
+          "отказала",
+          "отказало",
+          "отказали"
+        ]
+      }
+    },
+    {
+      "w": "обижать",
+      "p": "verb",
+      "st": "обижа́ть",
+      "tr": "xafa qilmoq",
+      "a1": [
+        "Не обижай сестру.",
+        "Singlingni xafa qilma."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обидеть",
+        "uz": "xafa qilmoq",
+        "pres": [
+          "обижаю",
+          "обижаешь",
+          "обижает",
+          "обижаем",
+          "обижаете",
+          "обижают"
+        ],
+        "past": [
+          "обижал",
+          "обижала",
+          "обижало",
+          "обижали"
+        ]
+      }
+    },
+    {
+      "w": "обидеться",
+      "p": "verb",
+      "st": "оби́деться",
+      "tr": "xafa bo'lmoq, arazlamoq",
+      "a1": [
+        "Она на меня обиделась.",
+        "U mendan xafa bo'ldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обижаться",
+        "uz": "xafa bo'lmoq",
+        "fut": [
+          "обижусь",
+          "обидишься",
+          "обидится",
+          "обидимся",
+          "обидитесь",
+          "обидятся"
+        ],
+        "past": [
+          "обиделся",
+          "обиделась",
+          "обиделось",
+          "обиделись"
+        ]
+      }
+    },
+    {
+      "w": "прощать",
+      "p": "verb",
+      "st": "проща́ть",
+      "tr": "kechirmoq",
+      "a1": [
+        "Мама всегда нас прощает.",
+        "Onam bizni doim kechiradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "простить",
+        "uz": "kechirmoq",
+        "pres": [
+          "прощаю",
+          "прощаешь",
+          "прощает",
+          "прощаем",
+          "прощаете",
+          "прощают"
+        ],
+        "past": [
+          "прощал",
+          "прощала",
+          "прощало",
+          "прощали"
+        ]
+      }
+    },
+    {
+      "w": "простить",
+      "p": "verb",
+      "st": "прости́ть",
+      "tr": "kechirmoq",
+      "a1": [
+        "Прости меня, пожалуйста.",
+        "Meni kechir, iltimos."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "прощать",
+        "uz": "kechirmoq",
+        "fut": [
+          "прощу",
+          "простишь",
+          "простит",
+          "простим",
+          "простите",
+          "простят"
+        ],
+        "past": [
+          "простил",
+          "простила",
+          "простило",
+          "простили"
+        ]
+      }
+    },
+    {
+      "w": "предать",
+      "p": "verb",
+      "st": "преда́ть",
+      "tr": "xoinlik qilmoq, sotmoq",
+      "a1": [
+        "Он предал друга.",
+        "U do'stiga xoinlik qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "предавать",
+        "uz": "xoinlik qilmoq",
+        "fut": [
+          "предам",
+          "предашь",
+          "предаст",
+          "предадим",
+          "предадите",
+          "предадут"
+        ],
+        "past": [
+          "предал",
+          "предала",
+          "предало",
+          "предали"
+        ]
+      }
+    },
+    {
+      "w": "обожать",
+      "p": "verb",
+      "st": "обожа́ть",
+      "tr": "juda yaxshi ko'rmoq",
+      "a1": [
+        "Она обожает своего мужа.",
+        "U erini juda yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "juda yaxshi ko'rmoq",
+        "pres": [
+          "обожаю",
+          "обожаешь",
+          "обожает",
+          "обожаем",
+          "обожаете",
+          "обожают"
+        ],
+        "past": [
+          "обожал",
+          "обожала",
+          "обожало",
+          "обожали"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men juda yaxshi ko'raman",
+            "sen juda yaxshi ko'rasan",
+            "u juda yaxshi ko'radi",
+            "biz juda yaxshi ko'ramiz",
+            "siz juda yaxshi ko'rasiz",
+            "ular juda yaxshi ko'radilar"
+          ],
+          "past": [
+            "men juda yaxshi ko'rardim",
+            "sen juda yaxshi ko'rarding",
+            "u juda yaxshi ko'rardi",
+            "biz juda yaxshi ko'rardik",
+            "siz juda yaxshi ko'rardingiz",
+            "ular juda yaxshi ko'rardilar"
+          ],
+          "fut": [
+            "men juda yaxshi ko'raman",
+            "sen juda yaxshi ko'rasan",
+            "u juda yaxshi ko'radi",
+            "biz juda yaxshi ko'ramiz",
+            "siz juda yaxshi ko'rasiz",
+            "ular juda yaxshi ko'radilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "разлюбить",
+      "p": "verb",
+      "st": "разлюби́ть",
+      "tr": "sevmay qo'ymoq",
+      "a1": [
+        "Она его разлюбила.",
+        "U uni sevmay qo'ydi."
+      ],
+      "syn": [],
+      "ant": [
+        "полюбить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "sevmay qo'ymoq",
+        "fut": [
+          "разлюблю",
+          "разлюбишь",
+          "разлюбит",
+          "разлюбим",
+          "разлюбите",
+          "разлюбят"
+        ],
+        "past": [
+          "разлюбил",
+          "разлюбила",
+          "разлюбило",
+          "разлюбили"
+        ]
+      }
+    },
+    {
+      "w": "признаваться",
+      "p": "verb",
+      "st": "признава́ться",
+      "tr": "tan olmoq, izhor qilmoq",
+      "a1": [
+        "Он никогда не признаётся.",
+        "U hech qachon tan olmaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "признаться",
+        "uz": "tan olmoq",
+        "pres": [
+          "признаюсь",
+          "признаёшься",
+          "признаётся",
+          "признаёмся",
+          "признаётесь",
+          "признаются"
+        ],
+        "past": [
+          "признавался",
+          "признавалась",
+          "признавалось",
+          "признавались"
+        ]
+      }
+    },
+    {
+      "w": "ругаться",
+      "p": "verb",
+      "st": "руга́ться",
+      "tr": "janjallashmoq, so'kishmoq",
+      "a1": [
+        "Соседи часто ругаются.",
+        "Qo'shnilar tez-tez janjallashadi."
+      ],
+      "syn": [
+        "ссориться"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поругаться",
+        "uz": "janjallashmoq",
+        "pres": [
+          "ругаюсь",
+          "ругаешься",
+          "ругается",
+          "ругаемся",
+          "ругаетесь",
+          "ругаются"
+        ],
+        "past": [
+          "ругался",
+          "ругалась",
+          "ругалось",
+          "ругались"
+        ]
+      }
+    },
+    {
+      "w": "любящий",
+      "p": "adjective",
+      "st": "любя́щий",
+      "tr": "mehribon, sevuvchi",
+      "a1": [
+        "У него любящая жена.",
+        "Uning mehribon xotini bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "страстный",
+      "p": "adjective",
+      "st": "стра́стный",
+      "tr": "ehtirosli",
+      "a1": [
+        "Это была страстная любовь.",
+        "Bu ehtirosli sevgi edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ревнивец",
+      "p": "noun",
+      "g": "m",
+      "st": "ревни́вец",
+      "tr": "rashkchi odam",
+      "a1": [
+        "Её муж — ревнивец.",
+        "Uning eri — rashkchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предатель",
+      "p": "noun",
+      "g": "m",
+      "st": "преда́тель",
+      "tr": "xoin, sotqin",
+      "a1": [
+        "Он оказался предателем.",
+        "U xoin bo'lib chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лучшая подруга",
+      "p": "phrase",
+      "st": "лу́чшая подру́га",
+      "tr": "eng yaqin dugona",
+      "a1": [
+        "Маша — моя лучшая подруга.",
+        "Masha — mening eng yaqin dugonam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разбитое сердце",
+      "p": "phrase",
+      "st": "разби́тое се́рдце",
+      "tr": "sinik yurak, vayron qalb",
+      "a1": [
+        "У него разбитое сердце.",
+        "Uning yuragi sinik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "держаться за руки",
+      "p": "phrase",
+      "st": "держа́ться за ру́ки",
+      "tr": "qo'l ushlashmoq",
+      "a1": [
+        "Они держатся за руки.",
+        "Ular qo'l ushlashib turishibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безответная любовь",
+      "p": "phrase",
+      "st": "безотве́тная любо́вь",
+      "tr": "javobsiz sevgi",
+      "a1": [
+        "Это была безответная любовь.",
+        "Bu javobsiz sevgi edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "я тебя люблю",
+      "p": "phrase",
+      "st": "я тебя́ люблю́",
+      "tr": "men seni sevaman",
+      "a1": [
+        "Он сказал: «Я тебя люблю».",
+        "U: «Men seni sevaman», — dedi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поругаться",
+      "p": "verb",
+      "st": "поруга́ться",
+      "tr": "janjallashib qolmoq",
+      "a1": [
+        "Они поругались из-за денег.",
+        "Ular pul tufayli janjallashib qolishdi."
+      ],
+      "syn": [
+        "поссориться"
+      ],
+      "ant": [
+        "помириться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "ругаться",
+        "uz": "janjallashib qolmoq",
+        "fut": [
+          "поругаюсь",
+          "поругаешься",
+          "поругается",
+          "поругаемся",
+          "поругаетесь",
+          "поругаются"
+        ],
+        "past": [
+          "поругался",
+          "поругалась",
+          "поругалось",
+          "поругались"
+        ]
+      }
+    },
+    {
+      "w": "разрыв",
+      "p": "noun",
+      "g": "m",
+      "st": "разры́в",
+      "tr": "uzilish, ajralish",
+      "a1": [
+        "После разрыва ему было грустно.",
+        "Ajralishdan keyin u xafa edi."
+      ],
+      "syn": [
+        "расставание"
+      ],
+      "ant": []
+    },
+    {
+      "w": "относиться",
+      "p": "verb",
+      "st": "относи́ться",
+      "tr": "munosabatda bo'lmoq",
+      "a1": [
+        "Он хорошо относится ко мне.",
+        "U menga yaxshi munosabatda."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "отнестись",
+        "uz": "munosabatda bo'lmoq",
+        "pres": [
+          "отношусь",
+          "относишься",
+          "относится",
+          "относимся",
+          "относитесь",
+          "относятся"
+        ],
+        "past": [
+          "относился",
+          "относилась",
+          "относилось",
+          "относились"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men munosabatdaman",
+            "sen munosabatdasan",
+            "u munosabatda",
+            "biz munosabatdamiz",
+            "siz munosabatdasiz",
+            "ular munosabatdalar"
+          ],
+          "past": [
+            "men munosabatda edim",
+            "sen munosabatda eding",
+            "u munosabatda edi",
+            "biz munosabatda edik",
+            "siz munosabatda edingiz",
+            "ular munosabatda edilar"
+          ],
+          "fut": [
+            "men munosabatda bo'laman",
+            "sen munosabatda bo'lasan",
+            "u munosabatda bo'ladi",
+            "biz munosabatda bo'lamiz",
+            "siz munosabatda bo'lasiz",
+            "ular munosabatda bo'ladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "ухаживание",
+      "p": "noun",
+      "g": "n",
+      "st": "уха́живание",
+      "tr": "xushtorlik",
+      "a1": [
+        "Ей нравится его ухаживание.",
+        "Unga uning xushtorligi yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "целоваться",
+      "p": "verb",
+      "st": "целова́ться",
+      "tr": "o'pishmoq",
+      "a1": [
+        "Влюблённые целуются в парке.",
+        "Oshiqlar bog'da o'pishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поцеловаться",
+        "uz": "o'pishmoq",
+        "pres": [
+          "целуюсь",
+          "целуешься",
+          "целуется",
+          "целуемся",
+          "целуетесь",
+          "целуются"
+        ],
+        "past": [
+          "целовался",
+          "целовалась",
+          "целовалось",
+          "целовались"
+        ]
+      }
+    },
+    {
+      "w": "обниматься",
+      "p": "verb",
+      "st": "обнима́ться",
+      "tr": "quchoqlashmoq",
+      "a1": [
+        "Друзья обнимаются при встрече.",
+        "Do'stlar uchrashganda quchoqlashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обняться",
+        "uz": "quchoqlashmoq",
+        "pres": [
+          "обнимаюсь",
+          "обнимаешься",
+          "обнимается",
+          "обнимаемся",
+          "обнимаетесь",
+          "обнимаются"
+        ],
+        "past": [
+          "обнимался",
+          "обнималась",
+          "обнималось",
+          "обнимались"
+        ]
+      }
+    },
+    {
+      "w": "примирение",
+      "p": "noun",
+      "g": "n",
+      "st": "примире́ние",
+      "tr": "yarashuv",
+      "a1": [
+        "Примирение было трудным.",
+        "Yarashuv qiyin bo'ldi."
+      ],
+      "syn": [],
+      "ant": [
+        "ссора"
+      ]
+    },
+    {
+      "w": "недоверие",
+      "p": "noun",
+      "g": "n",
+      "st": "недове́рие",
+      "tr": "ishonchsizlik",
+      "a1": [
+        "Между ними есть недоверие.",
+        "Ular o'rtasida ishonchsizlik bor."
+      ],
+      "syn": [],
+      "ant": [
+        "доверие"
+      ]
+    },
+    {
+      "w": "ценить",
+      "p": "verb",
+      "st": "цени́ть",
+      "tr": "qadrlamoq",
+      "a1": [
+        "Я ценю нашу дружбу.",
+        "Men do'stligimizni qadrlayman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "оценить",
+        "uz": "qadrlamoq",
+        "pres": [
+          "ценю",
+          "ценишь",
+          "ценит",
+          "ценим",
+          "цените",
+          "ценят"
+        ],
+        "past": [
+          "ценил",
+          "ценила",
+          "ценило",
+          "ценили"
+        ]
+      }
+    },
+    {
+      "w": "сблизиться",
+      "p": "verb",
+      "st": "сбли́зиться",
+      "tr": "yaqinlashmoq, yaqin bo'lib qolmoq",
+      "a1": [
+        "За лето они сблизились.",
+        "Yoz davomida ular yaqinlashib qolishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сближаться",
+        "uz": "yaqinlashmoq",
+        "fut": [
+          "сближусь",
+          "сблизишься",
+          "сблизится",
+          "сблизимся",
+          "сблизитесь",
+          "сблизятся"
+        ],
+        "past": [
+          "сблизился",
+          "сблизилась",
+          "сблизилось",
+          "сблизились"
+        ]
+      }
+    },
+    {
+      "w": "избранник",
+      "p": "noun",
+      "g": "m",
+      "st": "избра́нник",
+      "tr": "tanlagan yigit, umr yo'ldoshi",
+      "a1": [
+        "Её избранник — хороший парень.",
+        "Uning tanlagan yigiti — yaxshi yigit."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приятельница",
+      "p": "noun",
+      "g": "f",
+      "st": "прия́тельница",
+      "tr": "tanish ayol, dugona",
+      "a1": [
+        "Это моя старая приятельница.",
+        "Bu mening eski tanishim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "влюбляться",
+      "p": "verb",
+      "st": "влюбля́ться",
+      "tr": "oshiq bo'lmoq",
+      "a1": [
+        "Он часто влюбляется.",
+        "U tez-tez oshiq bo'ladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "влюбиться",
+        "uz": "oshiq bo'lmoq",
+        "pres": [
+          "влюбляюсь",
+          "влюбляешься",
+          "влюбляется",
+          "влюбляемся",
+          "влюбляетесь",
+          "влюбляются"
+        ],
+        "past": [
+          "влюблялся",
+          "влюблялась",
+          "влюблялось",
+          "влюблялись"
+        ]
+      }
+    },
+    {
+      "w": "положиться",
+      "p": "verb",
+      "st": "положи́ться",
+      "tr": "tayanmoq, ishonmoq",
+      "a1": [
+        "На него можно положиться.",
+        "Unga tayansa bo'ladi."
+      ],
+      "syn": [
+        "доверять"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "полагаться",
+        "uz": "tayanmoq",
+        "fut": [
+          "положусь",
+          "положишься",
+          "положится",
+          "положимся",
+          "положитесь",
+          "положатся"
+        ],
+        "past": [
+          "положился",
+          "положилась",
+          "положилось",
+          "положились"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

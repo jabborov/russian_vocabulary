@@ -1,0 +1,1563 @@
+{
+  "slug": "history-and-the-past",
+  "title": "История и прошлое",
+  "title_uz": "Tarix va o'tmish",
+  "desc": "History and the past: ancient times, kings and empires, archaeology, historical events, monuments and centuries.",
+  "words": [
+    {
+      "w": "древность",
+      "p": "noun",
+      "g": "f",
+      "st": "дре́вность",
+      "tr": "qadimiyat, qadim zamon",
+      "a1": [
+        "В древности не было машин.",
+        "Qadimda mashinalar bo'lmagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "древний",
+      "p": "adjective",
+      "st": "дре́вний",
+      "tr": "qadimiy, qadimgi",
+      "a1": [
+        "Это древний город.",
+        "Bu qadimiy shahar."
+      ],
+      "syn": [
+        "старинный"
+      ],
+      "ant": [
+        "современный"
+      ]
+    },
+    {
+      "w": "эпоха",
+      "p": "noun",
+      "g": "f",
+      "st": "эпо́ха",
+      "tr": "davr",
+      "a1": [
+        "Это была трудная эпоха.",
+        "Bu qiyin davr edi."
+      ],
+      "syn": [
+        "период"
+      ],
+      "ant": []
+    },
+    {
+      "w": "эра",
+      "p": "noun",
+      "g": "f",
+      "st": "э́ра",
+      "tr": "era, davr",
+      "a1": [
+        "Началась новая эра.",
+        "Yangi davr boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "до нашей эры",
+      "p": "phrase",
+      "st": "до на́шей э́ры",
+      "tr": "miloddan avvalgi",
+      "a1": [
+        "Это было до нашей эры.",
+        "Bu miloddan avvalgi davrda bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тысячелетие",
+      "p": "noun",
+      "g": "n",
+      "st": "тысячеле́тие",
+      "tr": "ming yillik",
+      "a1": [
+        "Городу больше одного тысячелетия.",
+        "Shahar ming yildan ham qadimiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хронология",
+      "p": "noun",
+      "g": "f",
+      "st": "хроноло́гия",
+      "tr": "xronologiya",
+      "a1": [
+        "Учитель объяснил хронологию войны.",
+        "O'qituvchi urush xronologiyasini tushuntirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "историк",
+      "p": "noun",
+      "g": "m",
+      "st": "исто́рик",
+      "tr": "tarixchi",
+      "a1": [
+        "Мой дядя — историк.",
+        "Amakim — tarixchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "археология",
+      "p": "noun",
+      "g": "f",
+      "st": "археоло́гия",
+      "tr": "arxeologiya",
+      "a1": [
+        "Я люблю археологию.",
+        "Men arxeologiyani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "археолог",
+      "p": "noun",
+      "g": "m",
+      "st": "археоло́г",
+      "tr": "arxeolog",
+      "a1": [
+        "Археолог нашёл старую монету.",
+        "Arxeolog eski tanga topdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "раскопки",
+      "p": "noun",
+      "g": "pl",
+      "st": "раско́пки",
+      "tr": "qazishmalar",
+      "a1": [
+        "Летом мы были на раскопках.",
+        "Yozda biz qazishmalarda bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "артефакт",
+      "p": "noun",
+      "g": "m",
+      "st": "артефа́кт",
+      "tr": "artefakt",
+      "a1": [
+        "В музее много артефактов.",
+        "Muzeyda artefaktlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "руины",
+      "p": "noun",
+      "g": "pl",
+      "st": "руи́ны",
+      "tr": "xarobalar",
+      "a1": [
+        "Мы видели руины крепости.",
+        "Biz qal'a xarobalarini ko'rdik."
+      ],
+      "syn": [
+        "развалины"
+      ],
+      "ant": []
+    },
+    {
+      "w": "развалины",
+      "p": "noun",
+      "g": "pl",
+      "st": "разва́лины",
+      "tr": "vayronalar, xarobalar",
+      "a1": [
+        "Здесь развалины старого дворца.",
+        "Bu yerda eski saroy xarobalari bor."
+      ],
+      "syn": [
+        "руины"
+      ],
+      "ant": []
+    },
+    {
+      "w": "курган",
+      "p": "noun",
+      "g": "m",
+      "st": "курга́н",
+      "tr": "qo'rg'on, tepa",
+      "a1": [
+        "Учёные раскопали древний курган.",
+        "Olimlar qadimiy qo'rg'onni qazib ochdilar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гробница",
+      "p": "noun",
+      "g": "f",
+      "st": "гробни́ца",
+      "tr": "maqbara, sag'ana",
+      "a1": [
+        "Это гробница царя.",
+        "Bu podshohning maqbarasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "монумент",
+      "p": "noun",
+      "g": "m",
+      "st": "монуме́нт",
+      "tr": "monument, yodgorlik",
+      "a1": [
+        "На площади стоит монумент.",
+        "Maydonda monument turibdi."
+      ],
+      "syn": [
+        "памятник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "летопись",
+      "p": "noun",
+      "g": "f",
+      "st": "ле́топись",
+      "tr": "yilnoma",
+      "a1": [
+        "Монах писал летопись.",
+        "Rohib yilnoma yozgan."
+      ],
+      "syn": [
+        "хроника"
+      ],
+      "ant": []
+    },
+    {
+      "w": "хроника",
+      "p": "noun",
+      "g": "f",
+      "st": "хро́ника",
+      "tr": "xronika, yilnoma",
+      "a1": [
+        "Мы смотрим хронику войны.",
+        "Biz urush xronikasini ko'ryapmiz."
+      ],
+      "syn": [
+        "летопись"
+      ],
+      "ant": []
+    },
+    {
+      "w": "цивилизация",
+      "p": "noun",
+      "g": "f",
+      "st": "цивилиза́ция",
+      "tr": "sivilizatsiya",
+      "a1": [
+        "Египет — древняя цивилизация.",
+        "Misr — qadimiy sivilizatsiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "племя",
+      "p": "noun",
+      "g": "n",
+      "st": "пле́мя",
+      "tr": "qabila",
+      "a1": [
+        "Племя жило у реки.",
+        "Qabila daryo bo'yida yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вождь",
+      "p": "noun",
+      "g": "m",
+      "st": "вождь",
+      "tr": "sardor, yo'lboshchi",
+      "a1": [
+        "Вождь племени был старым.",
+        "Qabila sardori keksa edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предшественник",
+      "p": "noun",
+      "g": "m",
+      "st": "предше́ственник",
+      "tr": "salaf, o'tmishdosh",
+      "a1": [
+        "Его предшественник был слабым.",
+        "Uning salafi zaif edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наследие",
+      "p": "noun",
+      "g": "n",
+      "st": "насле́дие",
+      "tr": "meros",
+      "a1": [
+        "Это наше культурное наследие.",
+        "Bu bizning madaniy merosimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "происхождение",
+      "p": "noun",
+      "g": "n",
+      "st": "происхожде́ние",
+      "tr": "kelib chiqish",
+      "a1": [
+        "Какое у него происхождение?",
+        "Uning kelib chiqishi qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кочевник",
+      "p": "noun",
+      "g": "m",
+      "st": "коче́вник",
+      "tr": "ko'chmanchi",
+      "a1": [
+        "Кочевники жили в юртах.",
+        "Ko'chmanchilar o'tovlarda yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кочевой",
+      "p": "adjective",
+      "st": "коче́вой",
+      "tr": "ko'chmanchi",
+      "a1": [
+        "Это был кочевой народ.",
+        "Bu ko'chmanchi xalq edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "первобытный",
+      "p": "adjective",
+      "st": "первобы́тный",
+      "tr": "ibtidoiy",
+      "a1": [
+        "Первобытные люди жили в пещерах.",
+        "Ibtidoiy odamlar g'orlarda yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "царь",
+      "p": "noun",
+      "g": "m",
+      "st": "царь",
+      "tr": "podshoh",
+      "a1": [
+        "Царь жил во дворце.",
+        "Podshoh saroyda yashagan."
+      ],
+      "syn": [
+        "король"
+      ],
+      "ant": []
+    },
+    {
+      "w": "царица",
+      "p": "noun",
+      "g": "f",
+      "st": "цари́ца",
+      "tr": "malika, podshoh xotini",
+      "a1": [
+        "Царица была умной.",
+        "Malika aqlli edi."
+      ],
+      "syn": [
+        "королева"
+      ],
+      "ant": []
+    },
+    {
+      "w": "король",
+      "p": "noun",
+      "g": "m",
+      "st": "коро́ль",
+      "tr": "qirol",
+      "a1": [
+        "Король сидит на троне.",
+        "Qirol taxtda o'tiribdi."
+      ],
+      "syn": [
+        "царь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "королева",
+      "p": "noun",
+      "g": "f",
+      "st": "короле́ва",
+      "tr": "qirolicha",
+      "a1": [
+        "Королева носит корону.",
+        "Qirolicha toj kiyadi."
+      ],
+      "syn": [
+        "царица"
+      ],
+      "ant": []
+    },
+    {
+      "w": "королевство",
+      "p": "noun",
+      "g": "n",
+      "st": "короле́вство",
+      "tr": "qirollik",
+      "a1": [
+        "Это было маленькое королевство.",
+        "Bu kichik qirollik edi."
+      ],
+      "syn": [
+        "царство"
+      ],
+      "ant": []
+    },
+    {
+      "w": "царство",
+      "p": "noun",
+      "g": "n",
+      "st": "ца́рство",
+      "tr": "podshohlik",
+      "a1": [
+        "Это древнее царство.",
+        "Bu qadimiy podshohlik."
+      ],
+      "syn": [
+        "королевство"
+      ],
+      "ant": []
+    },
+    {
+      "w": "принц",
+      "p": "noun",
+      "g": "m",
+      "st": "принц",
+      "tr": "shahzoda",
+      "a1": [
+        "Принц был молодым.",
+        "Shahzoda yosh edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "принцесса",
+      "p": "noun",
+      "g": "f",
+      "st": "принце́сса",
+      "tr": "malika, shahzoda qiz",
+      "a1": [
+        "Принцесса жила во дворце.",
+        "Malika saroyda yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "император",
+      "p": "noun",
+      "g": "m",
+      "st": "импера́тор",
+      "tr": "imperator",
+      "a1": [
+        "Император правил долго.",
+        "Imperator uzoq hukmronlik qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "империя",
+      "p": "noun",
+      "g": "f",
+      "st": "импе́рия",
+      "tr": "imperiya",
+      "a1": [
+        "Это была большая империя.",
+        "Bu katta imperiya edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "держава",
+      "p": "noun",
+      "g": "f",
+      "st": "держа́ва",
+      "tr": "qudratli davlat",
+      "a1": [
+        "Это была великая держава.",
+        "Bu buyuk davlat edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "князь",
+      "p": "noun",
+      "g": "m",
+      "st": "князь",
+      "tr": "knyaz",
+      "a1": [
+        "Князь построил город.",
+        "Knyaz shahar qurdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хан",
+      "p": "noun",
+      "g": "m",
+      "st": "хан",
+      "tr": "xon",
+      "a1": [
+        "Хан жил в Хиве.",
+        "Xon Xivada yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эмир",
+      "p": "noun",
+      "g": "m",
+      "st": "эми́р",
+      "tr": "amir",
+      "a1": [
+        "Эмир правил Бухарой.",
+        "Amir Buxoroni boshqargan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "султан",
+      "p": "noun",
+      "g": "m",
+      "st": "султа́н",
+      "tr": "sulton",
+      "a1": [
+        "Султан дал приказ.",
+        "Sulton buyruq berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шах",
+      "p": "noun",
+      "g": "m",
+      "st": "шах",
+      "tr": "shoh",
+      "a1": [
+        "Шах жил в большом дворце.",
+        "Shoh katta saroyda yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фараон",
+      "p": "noun",
+      "g": "m",
+      "st": "фарао́н",
+      "tr": "fir'avn",
+      "a1": [
+        "Фараон построил пирамиду.",
+        "Fir'avn piramida qurdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "династия",
+      "p": "noun",
+      "g": "f",
+      "st": "дина́стия",
+      "tr": "sulola",
+      "a1": [
+        "Эта династия правила двести лет.",
+        "Bu sulola ikki yuz yil hukmronlik qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трон",
+      "p": "noun",
+      "g": "m",
+      "st": "трон",
+      "tr": "taxt",
+      "a1": [
+        "Новый король сел на трон.",
+        "Yangi qirol taxtga o'tirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корона",
+      "p": "noun",
+      "g": "f",
+      "st": "коро́на",
+      "tr": "toj",
+      "a1": [
+        "Корона сделана из золота.",
+        "Toj oltindan yasalgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правитель",
+      "p": "noun",
+      "g": "m",
+      "st": "прави́тель",
+      "tr": "hukmdor",
+      "a1": [
+        "Он был мудрым правителем.",
+        "U dono hukmdor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правление",
+      "p": "noun",
+      "g": "n",
+      "st": "правле́ние",
+      "tr": "hukmronlik",
+      "a1": [
+        "Его правление было долгим.",
+        "Uning hukmronligi uzoq davom etgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гонец",
+      "p": "noun",
+      "g": "m",
+      "st": "гоне́ц",
+      "tr": "chopar",
+      "a1": [
+        "Гонец привёз письмо.",
+        "Chopar xat olib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыцарь",
+      "p": "noun",
+      "g": "m",
+      "st": "ры́царь",
+      "tr": "ritsar",
+      "a1": [
+        "Рыцарь сел на коня.",
+        "Ritsar otga mindi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "воин",
+      "p": "noun",
+      "g": "m",
+      "st": "во́ин",
+      "tr": "jangchi, botir",
+      "a1": [
+        "Воин взял меч.",
+        "Jangchi qilichni oldi."
+      ],
+      "syn": [
+        "боец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "войско",
+      "p": "noun",
+      "g": "n",
+      "st": "во́йско",
+      "tr": "qo'shin",
+      "a1": [
+        "Войско хана было большим.",
+        "Xonning qo'shini katta edi."
+      ],
+      "syn": [
+        "армия"
+      ],
+      "ant": []
+    },
+    {
+      "w": "меч",
+      "p": "noun",
+      "g": "m",
+      "st": "меч",
+      "tr": "qilich",
+      "a1": [
+        "У рыцаря длинный меч.",
+        "Ritsarning qilichi uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сабля",
+      "p": "noun",
+      "g": "f",
+      "st": "са́бля",
+      "tr": "qilich, shamshir",
+      "a1": [
+        "Это старая сабля.",
+        "Bu eski shamshir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "щит",
+      "p": "noun",
+      "g": "m",
+      "st": "щит",
+      "tr": "qalqon",
+      "a1": [
+        "Воин держит щит.",
+        "Jangchi qalqonni ushlab turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "копьё",
+      "p": "noun",
+      "g": "n",
+      "st": "копьё",
+      "tr": "nayza",
+      "a1": [
+        "У воина было копьё.",
+        "Jangchining nayzasi bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стрела",
+      "p": "noun",
+      "g": "f",
+      "st": "стрела́",
+      "tr": "o'q, kamon o'qi",
+      "a1": [
+        "Стрела попала в цель.",
+        "O'q nishonga tegdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доспехи",
+      "p": "noun",
+      "g": "pl",
+      "st": "доспе́хи",
+      "tr": "sovut",
+      "a1": [
+        "Рыцарь носил тяжёлые доспехи.",
+        "Ritsar og'ir sovut kiygan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "осада",
+      "p": "noun",
+      "g": "f",
+      "st": "оса́да",
+      "tr": "qamal",
+      "a1": [
+        "Осада длилась месяц.",
+        "Qamal bir oy davom etdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "завоевание",
+      "p": "noun",
+      "g": "n",
+      "st": "завоева́ние",
+      "tr": "bosib olish, istilo",
+      "a1": [
+        "Это было время завоеваний.",
+        "Bu istilolar davri edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "завоеватель",
+      "p": "noun",
+      "g": "m",
+      "st": "завоева́тель",
+      "tr": "bosqinchi, istilochi",
+      "a1": [
+        "Завоеватель пришёл с востока.",
+        "Bosqinchi sharqdan keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "восстание",
+      "p": "noun",
+      "g": "n",
+      "st": "восста́ние",
+      "tr": "qo'zg'olon",
+      "a1": [
+        "Народ поднял восстание.",
+        "Xalq qo'zg'olon ko'tardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "раб",
+      "p": "noun",
+      "g": "m",
+      "st": "раб",
+      "tr": "qul",
+      "a1": [
+        "Раб работал весь день.",
+        "Qul kun bo'yi ishladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рабство",
+      "p": "noun",
+      "g": "n",
+      "st": "ра́бство",
+      "tr": "qullik",
+      "a1": [
+        "Рабство — это зло.",
+        "Qullik — bu yovuzlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дворянин",
+      "p": "noun",
+      "g": "m",
+      "st": "дворяни́н",
+      "tr": "zodagon",
+      "a1": [
+        "Его прадед был дворянином.",
+        "Uning katta bobosi zodagon bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средневековье",
+      "p": "noun",
+      "g": "n",
+      "st": "средневеко́вье",
+      "tr": "o'rta asrlar",
+      "a1": [
+        "В средневековье были рыцари.",
+        "O'rta asrlarda ritsarlar bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средневековый",
+      "p": "adjective",
+      "st": "средневеко́вый",
+      "tr": "o'rta asrlarga oid",
+      "a1": [
+        "Это средневековый город.",
+        "Bu o'rta asrlar shahri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Шёлковый путь",
+      "p": "phrase",
+      "st": "Шёлковый путь",
+      "tr": "Buyuk ipak yo'li",
+      "a1": [
+        "Самарканд стоял на Шёлковом пути.",
+        "Samarqand Ipak yo'lida joylashgan edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прежний",
+      "p": "adjective",
+      "st": "пре́жний",
+      "tr": "avvalgi, oldingi",
+      "a1": [
+        "Прежний правитель был добрым.",
+        "Avvalgi hukmdor mehribon edi."
+      ],
+      "syn": [
+        "бывший"
+      ],
+      "ant": []
+    },
+    {
+      "w": "в старину",
+      "p": "phrase",
+      "st": "в старину́",
+      "tr": "qadimda, qadim zamonlarda",
+      "a1": [
+        "В старину люди жили иначе.",
+        "Qadimda odamlar boshqacha yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "основатель",
+      "p": "noun",
+      "g": "m",
+      "st": "основа́тель",
+      "tr": "asoschi",
+      "a1": [
+        "Он основатель этого города.",
+        "U bu shaharning asoschisi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "завоевать",
+      "p": "verb",
+      "st": "завоева́ть",
+      "tr": "bosib olmoq, zabt etmoq",
+      "a1": [
+        "Армия завоевала город.",
+        "Qo'shin shaharni bosib oldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "завоёвывать",
+        "uz": "bosib olmoq",
+        "fut": [
+          "завоюю",
+          "завоюешь",
+          "завоюет",
+          "завоюем",
+          "завоюете",
+          "завоюют"
+        ],
+        "past": [
+          "завоевал",
+          "завоевала",
+          "завоевало",
+          "завоевали"
+        ]
+      }
+    },
+    {
+      "w": "завоёвывать",
+      "p": "verb",
+      "st": "завоёвывать",
+      "tr": "bosib olmoq, zabt etmoq",
+      "a1": [
+        "Империя завоёвывала новые земли.",
+        "Imperiya yangi yerlarni bosib olardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "завоевать",
+        "uz": "bosib olmoq",
+        "pres": [
+          "завоёвываю",
+          "завоёвываешь",
+          "завоёвывает",
+          "завоёвываем",
+          "завоёвываете",
+          "завоёвывают"
+        ],
+        "past": [
+          "завоёвывал",
+          "завоёвывала",
+          "завоёвывало",
+          "завоёвывали"
+        ]
+      }
+    },
+    {
+      "w": "свергнуть",
+      "p": "verb",
+      "st": "све́ргнуть",
+      "tr": "ag'darmoq, taxtdan tushirmoq",
+      "a1": [
+        "Народ сверг царя.",
+        "Xalq podshohni ag'dardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "свергать",
+        "uz": "ag'darmoq",
+        "fut": [
+          "свергну",
+          "свергнешь",
+          "свергнет",
+          "свергнем",
+          "свергнете",
+          "свергнут"
+        ],
+        "past": [
+          "сверг",
+          "свергла",
+          "свергло",
+          "свергли"
+        ]
+      }
+    },
+    {
+      "w": "наследовать",
+      "p": "verb",
+      "st": "насле́довать",
+      "tr": "meros qilib olmoq",
+      "a1": [
+        "Сын наследует трон отца.",
+        "O'g'il otasining taxtini meros qilib oladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "унаследовать",
+        "uz": "meros qilib olmoq",
+        "pres": [
+          "наследую",
+          "наследуешь",
+          "наследует",
+          "наследуем",
+          "наследуете",
+          "наследуют"
+        ],
+        "past": [
+          "наследовал",
+          "наследовала",
+          "наследовало",
+          "наследовали"
+        ]
+      }
+    },
+    {
+      "w": "раскапывать",
+      "p": "verb",
+      "st": "раска́пывать",
+      "tr": "qazib ochmoq",
+      "a1": [
+        "Археологи раскапывают древний город.",
+        "Arxeologlar qadimiy shaharni qazishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "раскопать",
+        "uz": "qazimoq",
+        "pres": [
+          "раскапываю",
+          "раскапываешь",
+          "раскапывает",
+          "раскапываем",
+          "раскапываете",
+          "раскапывают"
+        ],
+        "past": [
+          "раскапывал",
+          "раскапывала",
+          "раскапывало",
+          "раскапывали"
+        ]
+      }
+    },
+    {
+      "w": "античность",
+      "p": "noun",
+      "g": "f",
+      "st": "анти́чность",
+      "tr": "antik davr",
+      "a1": [
+        "Он любит историю античности.",
+        "U antik davr tarixini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "античный",
+      "p": "adjective",
+      "st": "анти́чный",
+      "tr": "antik, qadimgi",
+      "a1": [
+        "Это античный театр.",
+        "Bu antik teatr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каменный век",
+      "p": "phrase",
+      "st": "ка́менный век",
+      "tr": "tosh davri",
+      "a1": [
+        "В каменном веке не было металла.",
+        "Tosh davrida metall bo'lmagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бронзовый век",
+      "p": "phrase",
+      "st": "бро́нзовый век",
+      "tr": "bronza davri",
+      "a1": [
+        "Этот нож из бронзового века.",
+        "Bu pichoq bronza davridan qolgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в прошлом",
+      "p": "phrase",
+      "st": "в про́шлом",
+      "tr": "o'tmishda",
+      "a1": [
+        "В прошлом здесь был лес.",
+        "O'tmishda bu yerda o'rmon bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в древности",
+      "p": "phrase",
+      "st": "в дре́вности",
+      "tr": "qadimda",
+      "a1": [
+        "В древности здесь жили кочевники.",
+        "Qadimda bu yerda ko'chmanchilar yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "издавна",
+      "p": "adverb",
+      "st": "и́здавна",
+      "tr": "qadimdan, azaldan",
+      "a1": [
+        "Здесь издавна живут люди.",
+        "Bu yerda qadimdan odamlar yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "историческое событие",
+      "p": "phrase",
+      "st": "истори́ческое собы́тие",
+      "tr": "tarixiy voqea",
+      "a1": [
+        "Это было историческое событие.",
+        "Bu tarixiy voqea edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "летописец",
+      "p": "noun",
+      "g": "m",
+      "st": "летопи́сец",
+      "tr": "yilnomachi",
+      "a1": [
+        "Летописец записал эту историю.",
+        "Yilnomachi bu voqeani yozib qoldirgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предание",
+      "p": "noun",
+      "g": "n",
+      "st": "преда́ние",
+      "tr": "rivoyat, naql",
+      "a1": [
+        "Это старое народное предание.",
+        "Bu qadimiy xalq rivoyati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реликвия",
+      "p": "noun",
+      "g": "f",
+      "st": "рели́квия",
+      "tr": "muqaddas yodgorlik, relikviya",
+      "a1": [
+        "Эта сабля — семейная реликвия.",
+        "Bu qilich — oilaviy yodgorlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свиток",
+      "p": "noun",
+      "g": "m",
+      "st": "сви́ток",
+      "tr": "o'ram, qadimiy o'ralgan qo'lyozma",
+      "a1": [
+        "Учёные читают древний свиток.",
+        "Olimlar qadimiy o'ramni o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "надпись",
+      "p": "noun",
+      "g": "f",
+      "st": "на́дпись",
+      "tr": "yozuv, bitik",
+      "a1": [
+        "На камне есть древняя надпись.",
+        "Toshda qadimiy yozuv bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купец",
+      "p": "noun",
+      "g": "m",
+      "st": "купе́ц",
+      "tr": "savdogar",
+      "a1": [
+        "Купец ехал с караваном.",
+        "Savdogar karvon bilan ketayotgan edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орда",
+      "p": "noun",
+      "g": "f",
+      "st": "орда́",
+      "tr": "o'rda",
+      "a1": [
+        "Орда пришла с востока.",
+        "O'rda sharqdan keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Чингисхан",
+      "p": "phrase",
+      "st": "Чингисха́н",
+      "tr": "Chingizxon",
+      "a1": [
+        "Чингисхан создал большую империю.",
+        "Chingizxon katta imperiya tuzgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "визирь",
+      "p": "noun",
+      "g": "m",
+      "st": "визи́рь",
+      "tr": "vazir",
+      "a1": [
+        "Визирь дал совет хану.",
+        "Vazir xonga maslahat berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "придворный",
+      "p": "noun",
+      "g": "m",
+      "st": "придво́рный",
+      "tr": "saroy a'yoni",
+      "a1": [
+        "Придворные ждали короля.",
+        "Saroy a'yonlari qirolni kutishardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подданный",
+      "p": "noun",
+      "g": "m",
+      "st": "по́дданный",
+      "tr": "fuqaro, tobe odam",
+      "a1": [
+        "Король любил своих подданных.",
+        "Qirol o'z fuqarolarini sevardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дань",
+      "p": "noun",
+      "g": "f",
+      "st": "дань",
+      "tr": "o'lpon, soliq",
+      "a1": [
+        "Город платил дань хану.",
+        "Shahar xonga o'lpon to'lardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колесница",
+      "p": "noun",
+      "g": "f",
+      "st": "колесни́ца",
+      "tr": "jang aravasi",
+      "a1": [
+        "Царь ехал на колеснице.",
+        "Podshoh jang aravasida ketardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "казнь",
+      "p": "noun",
+      "g": "f",
+      "st": "казнь",
+      "tr": "qatl",
+      "a1": [
+        "Царь приказал казнь.",
+        "Podshoh qatlga buyruq berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бунт",
+      "p": "noun",
+      "g": "m",
+      "st": "бунт",
+      "tr": "isyon, g'alayon",
+      "a1": [
+        "В городе начался бунт.",
+        "Shaharda isyon boshlandi."
+      ],
+      "syn": [
+        "восстание"
+      ],
+      "ant": []
+    },
+    {
+      "w": "крепостная стена",
+      "p": "phrase",
+      "st": "крепостна́я стена́",
+      "tr": "qal'a devori",
+      "a1": [
+        "Крепостная стена очень высокая.",
+        "Qal'a devori juda baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "царствование",
+      "p": "noun",
+      "g": "n",
+      "st": "ца́рствование",
+      "tr": "podshohlik davri, hukmronlik",
+      "a1": [
+        "Его царствование было мирным.",
+        "Uning hukmronligi tinch o'tdi."
+      ],
+      "syn": [
+        "правление"
+      ],
+      "ant": []
+    },
+    {
+      "w": "царствовать",
+      "p": "verb",
+      "st": "ца́рствовать",
+      "tr": "podshohlik qilmoq",
+      "a1": [
+        "Царь царствовал двадцать лет.",
+        "Podshoh yigirma yil podshohlik qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "podshohlik qilmoq",
+        "pres": [
+          "царствую",
+          "царствуешь",
+          "царствует",
+          "царствуем",
+          "царствуете",
+          "царствуют"
+        ],
+        "past": [
+          "царствовал",
+          "царствовала",
+          "царствовало",
+          "царствовали"
+        ]
+      }
+    },
+    {
+      "w": "покорить",
+      "p": "verb",
+      "st": "покори́ть",
+      "tr": "bo'ysundirmoq, zabt etmoq",
+      "a1": [
+        "Хан покорил много народов.",
+        "Xon ko'p xalqlarni bo'ysundirdi."
+      ],
+      "syn": [
+        "завоевать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "покорять",
+        "uz": "bo'ysundirmoq",
+        "fut": [
+          "покорю",
+          "покоришь",
+          "покорит",
+          "покорим",
+          "покорите",
+          "покорят"
+        ],
+        "past": [
+          "покорил",
+          "покорила",
+          "покорило",
+          "покорили"
+        ]
+      }
+    },
+    {
+      "w": "покорять",
+      "p": "verb",
+      "st": "покоря́ть",
+      "tr": "bo'ysundirmoq, zabt etmoq",
+      "a1": [
+        "Империя покоряла соседей.",
+        "Imperiya qo'shnilarini bo'ysundirardi."
+      ],
+      "syn": [
+        "завоёвывать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "покорить",
+        "uz": "bo'ysundirmoq",
+        "pres": [
+          "покоряю",
+          "покоряешь",
+          "покоряет",
+          "покоряем",
+          "покоряете",
+          "покоряют"
+        ],
+        "past": [
+          "покорял",
+          "покоряла",
+          "покоряло",
+          "покоряли"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "будущее": {
+      "p": "noun",
+      "g": "n",
+      "st": "бу́дущее",
+      "tr": "kelajak"
+    }
+  }
+}

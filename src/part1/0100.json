@@ -1,0 +1,1498 @@
+{
+  "slug": "music-and-instruments",
+  "title": "Музыка и инструменты",
+  "title_uz": "Musiqa va cholg'u asboblari",
+  "desc": "Music, songs, singers and musicians, musical instruments including Uzbek ones (dutar, rubab, doira), genres and concerts.",
+  "words": [
+    {
+      "w": "певица",
+      "p": "noun",
+      "g": "f",
+      "st": "певи́ца",
+      "tr": "qo'shiqchi (ayol), xonanda ayol",
+      "a1": [
+        "Певица поёт очень красиво.",
+        "Qo'shiqchi ayol juda chiroyli kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "музыкант",
+      "p": "noun",
+      "g": "m",
+      "st": "музыка́нт",
+      "tr": "musiqachi, sozanda",
+      "a1": [
+        "Мой брат — музыкант.",
+        "Akam — musiqachi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "исполнитель",
+      "p": "noun",
+      "g": "m",
+      "st": "исполни́тель",
+      "tr": "ijrochi",
+      "a1": [
+        "Это мой любимый исполнитель.",
+        "Bu mening sevimli ijrochim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "композитор",
+      "p": "noun",
+      "g": "m",
+      "st": "компози́тор",
+      "tr": "bastakor",
+      "a1": [
+        "Композитор написал новую песню.",
+        "Bastakor yangi qo'shiq yozdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дирижёр",
+      "p": "noun",
+      "g": "m",
+      "st": "дирижёр",
+      "tr": "dirijyor",
+      "a1": [
+        "Дирижёр стоит перед оркестром.",
+        "Dirijyor orkestr oldida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солист",
+      "p": "noun",
+      "g": "m",
+      "st": "соли́ст",
+      "tr": "yakkaxon ijrochi, solist",
+      "a1": [
+        "Солист вышел на сцену.",
+        "Solist sahnaga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солистка",
+      "p": "noun",
+      "g": "f",
+      "st": "соли́стка",
+      "tr": "yakkaxon ijrochi (ayol), solistka",
+      "a1": [
+        "Солистка группы очень молодая.",
+        "Guruh solistkasi juda yosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гитарист",
+      "p": "noun",
+      "g": "m",
+      "st": "гитари́ст",
+      "tr": "gitarachi",
+      "a1": [
+        "Гитарист играет на сцене.",
+        "Gitarachi sahnada chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пианист",
+      "p": "noun",
+      "g": "m",
+      "st": "пиани́ст",
+      "tr": "pianinochi, pianist",
+      "a1": [
+        "Пианист играет Моцарта.",
+        "Pianist Motsartni chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скрипач",
+      "p": "noun",
+      "g": "m",
+      "st": "скрипа́ч",
+      "tr": "skripkachi",
+      "a1": [
+        "Скрипач играет очень тихо.",
+        "Skripkachi juda sekin chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "барабанщик",
+      "p": "noun",
+      "g": "m",
+      "st": "бараба́нщик",
+      "tr": "nog'orachi, barabanchi",
+      "a1": [
+        "Барабанщик играет громко.",
+        "Barabanchi baland chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "меломан",
+      "p": "noun",
+      "g": "m",
+      "st": "мелома́н",
+      "tr": "musiqa ishqibozi",
+      "a1": [
+        "Мой друг — большой меломан.",
+        "Do'stim — katta musiqa ishqibozi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рокер",
+      "p": "noun",
+      "g": "m",
+      "st": "ро́кер",
+      "tr": "rok ijrochisi, rok muxlisi",
+      "a1": [
+        "Мой дядя был рокером.",
+        "Amakim rokchi edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поклонница",
+      "p": "noun",
+      "g": "f",
+      "st": "покло́нница",
+      "tr": "muxlis (ayol)",
+      "a1": [
+        "Она поклонница этого певца.",
+        "U bu qo'shiqchining muxlisi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медиатор",
+      "p": "noun",
+      "g": "m",
+      "st": "медиа́тор",
+      "tr": "mediator (gitara chalish uchun plastinka)",
+      "a1": [
+        "Я потерял медиатор для гитары.",
+        "Men gitara mediatorini yo'qotib qo'ydim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хор",
+      "p": "noun",
+      "g": "m",
+      "st": "хор",
+      "tr": "xor",
+      "a1": [
+        "Дети поют в хоре.",
+        "Bolalar xorda kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ансамбль",
+      "p": "noun",
+      "g": "m",
+      "st": "анса́мбль",
+      "tr": "ansambl",
+      "a1": [
+        "Ансамбль играет народную музыку.",
+        "Ansambl xalq musiqasini chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дуэт",
+      "p": "noun",
+      "g": "m",
+      "st": "дуэ́т",
+      "tr": "duet",
+      "a1": [
+        "Они поют дуэтом.",
+        "Ular duet bo'lib kuylashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рок-группа",
+      "p": "noun",
+      "g": "f",
+      "st": "рок-гру́ппа",
+      "tr": "rok guruhi",
+      "a1": [
+        "Мой друг играет в рок-группе.",
+        "Do'stim rok guruhida chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бард",
+      "p": "noun",
+      "g": "m",
+      "st": "бард",
+      "tr": "bard, o'z qo'shig'ini gitarada ijro etuvchi",
+      "a1": [
+        "Бард поёт под гитару.",
+        "Bard gitara jo'rligida kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рояль",
+      "p": "noun",
+      "g": "m",
+      "st": "роя́ль",
+      "tr": "royal",
+      "a1": [
+        "В зале стоит рояль.",
+        "Zalda royal turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фортепиано",
+      "p": "noun",
+      "g": "n",
+      "st": "фортепиа́но",
+      "tr": "fortepiano",
+      "a1": [
+        "Я учусь играть на фортепиано.",
+        "Men fortepiano chalishni o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "флейта",
+      "p": "noun",
+      "g": "f",
+      "st": "фле́йта",
+      "tr": "fleyta",
+      "a1": [
+        "Девочка играет на флейте.",
+        "Qizcha fleyta chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "саксофонист",
+      "p": "noun",
+      "g": "m",
+      "st": "саксофони́ст",
+      "tr": "saksofonchi",
+      "a1": [
+        "Саксофонист играет джаз.",
+        "Saksofonchi jaz chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "саксофон",
+      "p": "noun",
+      "g": "m",
+      "st": "саксофо́н",
+      "tr": "saksofon",
+      "a1": [
+        "Саксофон звучит красиво.",
+        "Saksofon chiroyli yangraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кларнет",
+      "p": "noun",
+      "g": "m",
+      "st": "кларне́т",
+      "tr": "klarnet",
+      "a1": [
+        "Мой сын играет на кларнете.",
+        "O'g'lim klarnet chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аккордеон",
+      "p": "noun",
+      "g": "m",
+      "st": "аккордео́н",
+      "tr": "akkordeon",
+      "a1": [
+        "Дедушка играет на аккордеоне.",
+        "Bobom akkordeon chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трио",
+      "p": "noun",
+      "g": "n",
+      "st": "три́о",
+      "tr": "trio",
+      "a1": [
+        "Трио играет в кафе.",
+        "Trio kafeda chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оркестровый",
+      "p": "adjective",
+      "st": "оркестро́вый",
+      "tr": "orkestr (...)",
+      "a1": [
+        "Это оркестровая музыка.",
+        "Bu orkestr musiqasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "композиция",
+      "p": "noun",
+      "g": "f",
+      "st": "компози́ция",
+      "tr": "kompozitsiya, musiqa asari",
+      "a1": [
+        "Это новая композиция группы.",
+        "Bu guruhning yangi kompozitsiyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арфа",
+      "p": "noun",
+      "g": "f",
+      "st": "а́рфа",
+      "tr": "arfa",
+      "a1": [
+        "Арфа — большой инструмент.",
+        "Arfa — katta cholg'u."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "виолончель",
+      "p": "noun",
+      "g": "f",
+      "st": "виолонче́ль",
+      "tr": "violonchel",
+      "a1": [
+        "Виолончель звучит низко.",
+        "Violonchel past ovozda yangraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "синтезатор",
+      "p": "noun",
+      "g": "m",
+      "st": "синтеза́тор",
+      "tr": "sintezator",
+      "a1": [
+        "Я купил новый синтезатор.",
+        "Men yangi sintezator sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бубен",
+      "p": "noun",
+      "g": "m",
+      "st": "бу́бен",
+      "tr": "childirma, bubn",
+      "a1": [
+        "Мальчик бьёт в бубен.",
+        "Bola childirma chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дутар",
+      "p": "noun",
+      "g": "m",
+      "st": "дута́р",
+      "tr": "dutor",
+      "a1": [
+        "Отец играет на дутаре.",
+        "Otam dutor chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рубаб",
+      "p": "noun",
+      "g": "m",
+      "st": "руба́б",
+      "tr": "rubob",
+      "a1": [
+        "Рубаб звучит очень красиво.",
+        "Rubob juda chiroyli yangraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дойра",
+      "p": "noun",
+      "g": "f",
+      "st": "дойра́",
+      "tr": "doira",
+      "a1": [
+        "Он хорошо играет на дойре.",
+        "U doirani yaxshi chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карнай",
+      "p": "noun",
+      "g": "m",
+      "st": "карна́й",
+      "tr": "karnay",
+      "a1": [
+        "На свадьбе играет карнай.",
+        "To'yda karnay chalinyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сурнай",
+      "p": "noun",
+      "g": "m",
+      "st": "сурна́й",
+      "tr": "surnay",
+      "a1": [
+        "Сурнай звучит громко.",
+        "Surnay baland yangraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чанг",
+      "p": "noun",
+      "g": "m",
+      "st": "чанг",
+      "tr": "chang (cholg'u asbob)",
+      "a1": [
+        "Моя сестра играет на чанге.",
+        "Singlim chang chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гиджак",
+      "p": "noun",
+      "g": "m",
+      "st": "гиджа́к",
+      "tr": "g'ijjak",
+      "a1": [
+        "Гиджак похож на скрипку.",
+        "G'ijjak skripkaga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "най",
+      "p": "noun",
+      "g": "m",
+      "st": "най",
+      "tr": "nay",
+      "a1": [
+        "Старик играет на нае.",
+        "Chol nay chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "струна",
+      "p": "noun",
+      "g": "f",
+      "st": "струна́",
+      "tr": "tor (cholg'u tori)",
+      "a1": [
+        "На гитаре шесть струн.",
+        "Gitarada oltita tor bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смычок",
+      "p": "noun",
+      "g": "m",
+      "st": "смычо́к",
+      "tr": "kamon (skripka kamoni)",
+      "a1": [
+        "Возьми смычок в руку.",
+        "Kamonni qo'lingga ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вокалист",
+      "p": "noun",
+      "g": "m",
+      "st": "вокали́ст",
+      "tr": "vokalchi, qo'shiqchi",
+      "a1": [
+        "Вокалист группы поёт громко.",
+        "Guruh vokalchisi baland kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вокалистка",
+      "p": "noun",
+      "g": "f",
+      "st": "вокали́стка",
+      "tr": "vokalchi (ayol)",
+      "a1": [
+        "Вокалистка поёт на английском.",
+        "Vokalchi qiz ingliz tilida kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нота",
+      "p": "noun",
+      "g": "f",
+      "st": "но́та",
+      "tr": "nota",
+      "a1": [
+        "Я знаю все ноты.",
+        "Men hamma notalarni bilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аккорд",
+      "p": "noun",
+      "g": "m",
+      "st": "акко́рд",
+      "tr": "akkord",
+      "a1": [
+        "Это простой аккорд.",
+        "Bu oddiy akkord."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вокал",
+      "p": "noun",
+      "g": "m",
+      "st": "вока́л",
+      "tr": "vokal, qo'shiq aytish",
+      "a1": [
+        "Она занимается вокалом.",
+        "U vokal bilan shug'ullanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куплет",
+      "p": "noun",
+      "g": "m",
+      "st": "купле́т",
+      "tr": "kuplet, qo'shiq bandi",
+      "a1": [
+        "В песне три куплета.",
+        "Qo'shiqda uchta band bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "припев",
+      "p": "noun",
+      "g": "m",
+      "st": "припе́в",
+      "tr": "naqarot",
+      "a1": [
+        "Припев очень простой.",
+        "Naqarot juda oddiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "текст песни",
+      "p": "noun",
+      "g": "f",
+      "st": "текст пе́сни",
+      "tr": "qo'shiq matni",
+      "a1": [
+        "Я не знаю текст песни.",
+        "Men qo'shiq matnini bilmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "песенка",
+      "p": "noun",
+      "g": "f",
+      "st": "пе́сенка",
+      "tr": "qo'shiqcha",
+      "a1": [
+        "Дети поют весёлую песенку.",
+        "Bolalar quvnoq qo'shiqcha kuylashyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рэпер",
+      "p": "noun",
+      "g": "m",
+      "st": "рэ́пер",
+      "tr": "reper",
+      "a1": [
+        "Этот рэпер очень популярен.",
+        "Bu reper juda mashhur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "народная песня",
+      "p": "noun",
+      "g": "f",
+      "st": "наро́дная пе́сня",
+      "tr": "xalq qo'shig'i",
+      "a1": [
+        "Это старая народная песня.",
+        "Bu eski xalq qo'shig'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "караоке",
+      "p": "noun",
+      "g": "n",
+      "st": "карао́ке",
+      "tr": "karaoke",
+      "a1": [
+        "Вечером мы пели караоке.",
+        "Kechqurun biz karaoke kuyladik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "маком",
+      "p": "noun",
+      "g": "m",
+      "st": "мако́м",
+      "tr": "maqom",
+      "a1": [
+        "Он поёт узбекский маком.",
+        "U o'zbek maqomini kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хит",
+      "p": "noun",
+      "g": "m",
+      "st": "хит",
+      "tr": "xit, mashhur qo'shiq",
+      "a1": [
+        "Эта песня — новый хит.",
+        "Bu qo'shiq — yangi xit."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "альбом",
+      "p": "noun",
+      "g": "m",
+      "st": "альбо́м",
+      "tr": "albom",
+      "a1": [
+        "Группа выпустила новый альбом.",
+        "Guruh yangi albom chiqardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трек",
+      "p": "noun",
+      "g": "m",
+      "st": "трек",
+      "tr": "trek, qo'shiq (yozuv)",
+      "a1": [
+        "Мне нравится этот трек.",
+        "Menga bu trek yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плейлист",
+      "p": "noun",
+      "g": "m",
+      "st": "плейли́ст",
+      "tr": "pleylist, qo'shiqlar ro'yxati",
+      "a1": [
+        "Это мой плейлист для спорта.",
+        "Bu sport uchun pleylistim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кавер",
+      "p": "noun",
+      "g": "m",
+      "st": "ка́вер",
+      "tr": "kaver, boshqa ijrochi qo'shig'ining yangi ijrosi",
+      "a1": [
+        "Они сделали кавер на старую песню.",
+        "Ular eski qo'shiqqa kaver qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пластинка",
+      "p": "noun",
+      "g": "f",
+      "st": "пласти́нка",
+      "tr": "plastinka",
+      "a1": [
+        "У деда много пластинок.",
+        "Bobomning plastinkalari ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звукозапись",
+      "p": "noun",
+      "g": "f",
+      "st": "звукоза́пись",
+      "tr": "ovoz yozish",
+      "a1": [
+        "Здесь студия звукозаписи.",
+        "Bu yerda ovoz yozish studiyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "репертуар",
+      "p": "noun",
+      "g": "m",
+      "st": "репертуа́р",
+      "tr": "repertuar",
+      "a1": [
+        "У певца большой репертуар.",
+        "Qo'shiqchining repertuari katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диджей",
+      "p": "noun",
+      "g": "m",
+      "st": "дидже́й",
+      "tr": "dijey",
+      "a1": [
+        "Диджей включил весёлую музыку.",
+        "Dijey quvnoq musiqa qo'ydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рок",
+      "p": "noun",
+      "g": "m",
+      "st": "рок",
+      "tr": "rok (musiqa)",
+      "a1": [
+        "Мой брат любит рок.",
+        "Akam rokni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джаз",
+      "p": "noun",
+      "g": "m",
+      "st": "джаз",
+      "tr": "jaz",
+      "a1": [
+        "Вечером мы слушали джаз.",
+        "Kechqurun biz jaz tingladik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поп-музыка",
+      "p": "noun",
+      "g": "f",
+      "st": "поп-му́зыка",
+      "tr": "pop musiqa",
+      "a1": [
+        "Сестра слушает поп-музыку.",
+        "Opam pop musiqa tinglaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квартет",
+      "p": "noun",
+      "g": "m",
+      "st": "кварте́т",
+      "tr": "kvartet",
+      "a1": [
+        "В квартете четыре музыканта.",
+        "Kvartetda to'rtta musiqachi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рэп",
+      "p": "noun",
+      "g": "m",
+      "st": "рэп",
+      "tr": "rep",
+      "a1": [
+        "Молодёжь любит рэп.",
+        "Yoshlar repni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эстрада",
+      "p": "noun",
+      "g": "f",
+      "st": "эстра́да",
+      "tr": "estrada",
+      "a1": [
+        "Он звезда эстрады.",
+        "U estrada yulduzi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мюзикл",
+      "p": "noun",
+      "g": "m",
+      "st": "мю́зикл",
+      "tr": "myuzikl",
+      "a1": [
+        "Вчера мы смотрели мюзикл.",
+        "Kecha biz myuzikl tomosha qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сопрано",
+      "p": "noun",
+      "g": "n",
+      "st": "сопра́но",
+      "tr": "soprano",
+      "a1": [
+        "У певицы красивое сопрано.",
+        "Qo'shiqchi ayolning sopranosi chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соло",
+      "p": "noun",
+      "g": "n",
+      "st": "со́ло",
+      "tr": "solo, yakkaxon ijro",
+      "a1": [
+        "Гитарист играет соло.",
+        "Gitarachi solo chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гастроли",
+      "p": "noun",
+      "g": "pl",
+      "st": "гастро́ли",
+      "tr": "gastrol",
+      "a1": [
+        "Группа едет на гастроли.",
+        "Guruh gastrolga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фонограмма",
+      "p": "noun",
+      "g": "f",
+      "st": "фоногра́мма",
+      "tr": "fonogramma",
+      "a1": [
+        "Певец поёт под фонограмму.",
+        "Qo'shiqchi fonogramma ostida kuylayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "музыкальная школа",
+      "p": "noun",
+      "g": "f",
+      "st": "музыка́льная шко́ла",
+      "tr": "musiqa maktabi",
+      "a1": [
+        "Сын ходит в музыкальную школу.",
+        "O'g'lim musiqa maktabiga qatnaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мелодичный",
+      "p": "adjective",
+      "st": "мелоди́чный",
+      "tr": "ohangdor, yoqimli",
+      "a1": [
+        "У неё мелодичный голос.",
+        "Uning ovozi ohangdor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "струнный",
+      "p": "adjective",
+      "st": "стру́нный",
+      "tr": "torli (cholg'u)",
+      "a1": [
+        "Гитара — струнный инструмент.",
+        "Gitara — torli cholg'u."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "духовой",
+      "p": "adjective",
+      "st": "духово́й",
+      "tr": "puflab chalinadigan, damli",
+      "a1": [
+        "Флейта — духовой инструмент.",
+        "Fleyta — damli cholg'u."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ударный",
+      "p": "adjective",
+      "st": "уда́рный",
+      "tr": "zarbli (cholg'u)",
+      "a1": [
+        "Барабан — ударный инструмент.",
+        "Baraban — zarbli cholg'u."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клавишный",
+      "p": "adjective",
+      "st": "кла́вишный",
+      "tr": "klavishli",
+      "a1": [
+        "Рояль — клавишный инструмент.",
+        "Royal — klavishli cholg'u."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вокальный",
+      "p": "adjective",
+      "st": "вока́льный",
+      "tr": "vokal, ashula (...)",
+      "a1": [
+        "Это вокальный конкурс.",
+        "Bu vokal tanlovi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "концертный",
+      "p": "adjective",
+      "st": "конце́ртный",
+      "tr": "konsert (...)",
+      "a1": [
+        "Концертный зал очень большой.",
+        "Konsert zali juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джазовый",
+      "p": "adjective",
+      "st": "джа́зовый",
+      "tr": "jaz (...)",
+      "a1": [
+        "Мы были в джазовом клубе.",
+        "Biz jaz klubida bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вживую",
+      "p": "adverb",
+      "st": "вживу́ю",
+      "tr": "jonli (ijroda)",
+      "a1": [
+        "Группа играет вживую.",
+        "Guruh jonli ijroda chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "исполнять",
+      "p": "verb",
+      "st": "исполня́ть",
+      "tr": "ijro etmoq",
+      "a1": [
+        "Она исполняет старые песни.",
+        "U eski qo'shiqlarni ijro etadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "исполнить",
+        "uz": "ijro etmoq",
+        "pres": [
+          "исполняю",
+          "исполняешь",
+          "исполняет",
+          "исполняем",
+          "исполняете",
+          "исполняют"
+        ],
+        "past": [
+          "исполнял",
+          "исполняла",
+          "исполняло",
+          "исполняли"
+        ]
+      }
+    },
+    {
+      "w": "исполнить",
+      "p": "verb",
+      "st": "испо́лнить",
+      "tr": "ijro etmoq (bir marta)",
+      "a1": [
+        "Он исполнил новую песню.",
+        "U yangi qo'shiqni ijro etdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "исполнять",
+        "uz": "ijro etmoq",
+        "fut": [
+          "исполню",
+          "исполнишь",
+          "исполнит",
+          "исполним",
+          "исполните",
+          "исполнят"
+        ],
+        "past": [
+          "исполнил",
+          "исполнила",
+          "исполнило",
+          "исполнили"
+        ]
+      }
+    },
+    {
+      "w": "разучивать",
+      "p": "verb",
+      "st": "разу́чивать",
+      "tr": "yod olmoq, o'rganmoq (qo'shiq, kuy)",
+      "a1": [
+        "Дети разучивают новую песню.",
+        "Bolalar yangi qo'shiqni yod olishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разучить",
+        "uz": "yod olmoq",
+        "pres": [
+          "разучиваю",
+          "разучиваешь",
+          "разучивает",
+          "разучиваем",
+          "разучиваете",
+          "разучивают"
+        ],
+        "past": [
+          "разучивал",
+          "разучивала",
+          "разучивало",
+          "разучивали"
+        ]
+      }
+    },
+    {
+      "w": "разучить",
+      "p": "verb",
+      "st": "разучи́ть",
+      "tr": "yod olib bo'lmoq, o'rganib olmoq",
+      "a1": [
+        "Я разучил эту мелодию.",
+        "Men bu kuyni o'rganib oldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "разучивать",
+        "uz": "o'rganib olmoq",
+        "fut": [
+          "разучу",
+          "разучишь",
+          "разучит",
+          "разучим",
+          "разучите",
+          "разучат"
+        ],
+        "past": [
+          "разучил",
+          "разучила",
+          "разучило",
+          "разучили"
+        ]
+      }
+    },
+    {
+      "w": "подпевать",
+      "p": "verb",
+      "st": "подпева́ть",
+      "tr": "jo'r bo'lib kuylamoq",
+      "a1": [
+        "Все подпевают певцу.",
+        "Hamma qo'shiqchiga jo'r bo'lib kuylayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "jo'r bo'lib kuylamoq",
+        "pres": [
+          "подпеваю",
+          "подпеваешь",
+          "подпевает",
+          "подпеваем",
+          "подпеваете",
+          "подпевают"
+        ],
+        "past": [
+          "подпевал",
+          "подпевала",
+          "подпевало",
+          "подпевали"
+        ]
+      }
+    },
+    {
+      "w": "напевать",
+      "p": "verb",
+      "st": "напева́ть",
+      "tr": "xirgoyi qilmoq",
+      "a1": [
+        "Бабушка напевает песню.",
+        "Buvim qo'shiq xirgoyi qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "xirgoyi qilmoq",
+        "pres": [
+          "напеваю",
+          "напеваешь",
+          "напевает",
+          "напеваем",
+          "напеваете",
+          "напевают"
+        ],
+        "past": [
+          "напевал",
+          "напевала",
+          "напевало",
+          "напевали"
+        ]
+      }
+    },
+    {
+      "w": "сольный концерт",
+      "p": "noun",
+      "g": "m",
+      "st": "со́льный конце́рт",
+      "tr": "yakkaxon konsert",
+      "a1": [
+        "У певицы скоро сольный концерт.",
+        "Qo'shiqchi ayolning yaqinda yakkaxon konserti bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "на бис",
+      "p": "phrase",
+      "st": "на бис",
+      "tr": "yana bir bor (ijroni takrorlashni so'rab)",
+      "a1": [
+        "Зрители кричат: «На бис!»",
+        "Tomoshabinlar: «Yana!» deb baqirishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фальшиво",
+      "p": "adverb",
+      "st": "фальши́во",
+      "tr": "noto'g'ri (ohangdan chiqib), soxta",
+      "a1": [
+        "Он поёт фальшиво.",
+        "U ohangdan chiqib kuylaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "музыкальный слух",
+      "p": "noun",
+      "g": "m",
+      "st": "музыка́льный слух",
+      "tr": "musiqiy eshitish qobiliyati",
+      "a1": [
+        "У девочки хороший музыкальный слух.",
+        "Qizchaning musiqiy eshitish qobiliyati yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "настраивать",
+      "p": "verb",
+      "st": "настра́ивать",
+      "tr": "sozlamoq (cholg'uni)",
+      "a1": [
+        "Он настраивает гитару.",
+        "U gitarani sozlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "настроить",
+        "uz": "sozlamoq",
+        "pres": [
+          "настраиваю",
+          "настраиваешь",
+          "настраивает",
+          "настраиваем",
+          "настраиваете",
+          "настраивают"
+        ],
+        "past": [
+          "настраивал",
+          "настраивала",
+          "настраивало",
+          "настраивали"
+        ]
+      }
+    },
+    {
+      "w": "тенор",
+      "p": "noun",
+      "g": "m",
+      "st": "те́нор",
+      "tr": "tenor",
+      "a1": [
+        "У него красивый тенор.",
+        "Uning tenori chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дирижировать",
+      "p": "verb",
+      "st": "дирижи́ровать",
+      "tr": "dirijyorlik qilmoq",
+      "a1": [
+        "Он дирижирует оркестром.",
+        "U orkestrga dirijyorlik qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "dirijyorlik qilmoq",
+        "pres": [
+          "дирижирую",
+          "дирижируешь",
+          "дирижирует",
+          "дирижируем",
+          "дирижируете",
+          "дирижируют"
+        ],
+        "past": [
+          "дирижировал",
+          "дирижировала",
+          "дирижировало",
+          "дирижировали"
+        ]
+      }
+    },
+    {
+      "w": "аккомпанировать",
+      "p": "verb",
+      "st": "аккомпани́ровать",
+      "tr": "jo'rnavozlik qilmoq, jo'r bo'lmoq",
+      "a1": [
+        "Я аккомпанирую сестре.",
+        "Men singlimga jo'rnavozlik qilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "jo'rnavozlik qilmoq",
+        "pres": [
+          "аккомпанирую",
+          "аккомпанируешь",
+          "аккомпанирует",
+          "аккомпанируем",
+          "аккомпанируете",
+          "аккомпанируют"
+        ],
+        "past": [
+          "аккомпанировал",
+          "аккомпанировала",
+          "аккомпанировало",
+          "аккомпанировали"
+        ]
+      }
+    },
+    {
+      "w": "ксилофон",
+      "p": "noun",
+      "g": "m",
+      "st": "ксилофо́н",
+      "tr": "ksilofon",
+      "a1": [
+        "Ребёнок играет на ксилофоне.",
+        "Bola ksilofon chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "губная гармошка",
+      "p": "noun",
+      "g": "f",
+      "st": "губна́я гармо́шка",
+      "tr": "lab garmoni, gubnaya garmoshka",
+      "a1": [
+        "Дедушка играет на губной гармошке.",
+        "Bobom lab garmonini chaladi."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

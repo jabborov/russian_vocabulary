@@ -1,0 +1,1719 @@
+{
+  "slug": "religion-and-spirituality",
+  "title": "Религия и духовность",
+  "title_uz": "Din va ma'naviyat",
+  "desc": "Religion and spiritual life: faith, mosque and prayer, fasting, holy books, holidays, charity, soul and moral values.",
+  "words": [
+    {
+      "w": "религия",
+      "p": "noun",
+      "g": "f",
+      "st": "рели́гия",
+      "tr": "din",
+      "a1": [
+        "Ислам — религия моих родителей.",
+        "Islom — ota-onamning dini."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вера",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́ра",
+      "tr": "imon, e'tiqod",
+      "a1": [
+        "У него сильная вера.",
+        "Uning imoni kuchli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "верующий",
+      "p": "noun",
+      "g": "m",
+      "st": "ве́рующий",
+      "tr": "dindor, imonli odam",
+      "a1": [
+        "Мой дедушка — верующий человек.",
+        "Bobom — imonli odam."
+      ],
+      "syn": [],
+      "ant": [
+        "атеист"
+      ]
+    },
+    {
+      "w": "неверующий",
+      "p": "noun",
+      "g": "m",
+      "st": "неве́рующий",
+      "tr": "dinsiz, imonsiz odam",
+      "a1": [
+        "Мой коллега — неверующий.",
+        "Hamkasbim — dinsiz."
+      ],
+      "syn": [
+        "атеист"
+      ],
+      "ant": [
+        "верующий"
+      ]
+    },
+    {
+      "w": "атеист",
+      "p": "noun",
+      "g": "m",
+      "st": "атеи́ст",
+      "tr": "ateist, xudosiz",
+      "a1": [
+        "Он не верит в бога, он атеист.",
+        "U xudoga ishonmaydi, u ateist."
+      ],
+      "syn": [
+        "неверующий"
+      ],
+      "ant": [
+        "верующий"
+      ]
+    },
+    {
+      "w": "бог",
+      "p": "noun",
+      "g": "m",
+      "st": "бог",
+      "tr": "xudo, tangri",
+      "a1": [
+        "Он верит в бога.",
+        "U xudoga ishonadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Аллах",
+      "p": "noun",
+      "g": "m",
+      "st": "Алла́х",
+      "tr": "Alloh",
+      "a1": [
+        "Мусульмане верят в Аллаха.",
+        "Musulmonlar Allohga ishonadilar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "творец",
+      "p": "noun",
+      "g": "m",
+      "st": "творе́ц",
+      "tr": "yaratuvchi, Yaratgan",
+      "a1": [
+        "Творец создал этот мир.",
+        "Yaratgan bu dunyoni yaratdi."
+      ],
+      "syn": [
+        "создатель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "создатель",
+      "p": "noun",
+      "g": "m",
+      "st": "созда́тель",
+      "tr": "yaratuvchi",
+      "a1": [
+        "Мы благодарим Создателя.",
+        "Biz Yaratuvchiga shukr qilamiz."
+      ],
+      "syn": [
+        "творец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "пророк",
+      "p": "noun",
+      "g": "m",
+      "st": "проро́к",
+      "tr": "payg'ambar",
+      "a1": [
+        "Пророк учил людей добру.",
+        "Payg'ambar odamlarga yaxshilikni o'rgatdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Мухаммад",
+      "p": "noun",
+      "g": "m",
+      "st": "Муха́ммад",
+      "tr": "Muhammad (payg'ambar)",
+      "a1": [
+        "Мухаммад — пророк ислама.",
+        "Muhammad — islom payg'ambari."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ангел",
+      "p": "noun",
+      "g": "m",
+      "st": "а́нгел",
+      "tr": "farishta",
+      "a1": [
+        "Дети похожи на ангелов.",
+        "Bolalar farishtalarga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "дьявол"
+      ]
+    },
+    {
+      "w": "дьявол",
+      "p": "noun",
+      "g": "m",
+      "st": "дья́вол",
+      "tr": "iblis",
+      "a1": [
+        "Дьявол — враг человека.",
+        "Iblis — insonning dushmani."
+      ],
+      "syn": [
+        "шайтан"
+      ],
+      "ant": [
+        "ангел"
+      ]
+    },
+    {
+      "w": "шайтан",
+      "p": "noun",
+      "g": "m",
+      "st": "шайта́н",
+      "tr": "shayton",
+      "a1": [
+        "Шайтан мешает людям молиться.",
+        "Shayton odamlarga ibodat qilishga xalaqit beradi."
+      ],
+      "syn": [
+        "дьявол"
+      ],
+      "ant": []
+    },
+    {
+      "w": "ислам",
+      "p": "noun",
+      "g": "m",
+      "st": "исла́м",
+      "tr": "islom",
+      "a1": [
+        "Он принял ислам.",
+        "U islomni qabul qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мусульманин",
+      "p": "noun",
+      "g": "m",
+      "st": "мусульма́нин",
+      "tr": "musulmon (erkak)",
+      "a1": [
+        "Мой отец — мусульманин.",
+        "Otam — musulmon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мусульманка",
+      "p": "noun",
+      "g": "f",
+      "st": "мусульма́нка",
+      "tr": "musulmon ayol",
+      "a1": [
+        "Моя мама — мусульманка.",
+        "Onam — musulmon ayol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "христианство",
+      "p": "noun",
+      "g": "n",
+      "st": "христиа́нство",
+      "tr": "xristianlik",
+      "a1": [
+        "Христианство — большая религия.",
+        "Xristianlik — katta din."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "христианин",
+      "p": "noun",
+      "g": "m",
+      "st": "христиани́н",
+      "tr": "xristian",
+      "a1": [
+        "Мой друг — христианин.",
+        "Do'stim — xristian."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "православие",
+      "p": "noun",
+      "g": "n",
+      "st": "правосла́вие",
+      "tr": "pravoslavlik",
+      "a1": [
+        "В России много людей исповедуют православие.",
+        "Rossiyada ko'p odamlar pravoslavlikka e'tiqod qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "буддизм",
+      "p": "noun",
+      "g": "m",
+      "st": "будди́зм",
+      "tr": "buddizm",
+      "a1": [
+        "Буддизм популярен в Азии.",
+        "Buddizm Osiyoda mashhur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иудаизм",
+      "p": "noun",
+      "g": "m",
+      "st": "иудаи́зм",
+      "tr": "iudaizm, yahudiylik",
+      "a1": [
+        "Иудаизм — очень древняя религия.",
+        "Iudaizm — juda qadimiy din."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "суфизм",
+      "p": "noun",
+      "g": "m",
+      "st": "суфи́зм",
+      "tr": "tasavvuf, so'fiylik",
+      "a1": [
+        "Суфизм известен в Бухаре.",
+        "Tasavvuf Buxoroda mashhur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "суфий",
+      "p": "noun",
+      "g": "m",
+      "st": "су́фий",
+      "tr": "so'fiy",
+      "a1": [
+        "Этот суфий жил в Бухаре.",
+        "Bu so'fiy Buxoroda yashagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дервиш",
+      "p": "noun",
+      "g": "m",
+      "st": "дерви́ш",
+      "tr": "darvesh",
+      "a1": [
+        "Дервиш жил очень скромно.",
+        "Darvesh juda kamtarona yashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "имам",
+      "p": "noun",
+      "g": "m",
+      "st": "има́м",
+      "tr": "imom",
+      "a1": [
+        "Имам читает молитву.",
+        "Imom duo o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мулла",
+      "p": "noun",
+      "g": "m",
+      "st": "мулла́",
+      "tr": "mulla",
+      "a1": [
+        "Мулла учит детей Корану.",
+        "Mulla bolalarga Qur'on o'rgatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "муфтий",
+      "p": "noun",
+      "g": "m",
+      "st": "му́фтий",
+      "tr": "muftiy",
+      "a1": [
+        "Муфтий выступил в мечети.",
+        "Muftiy masjidda nutq so'zladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шейх",
+      "p": "noun",
+      "g": "m",
+      "st": "шейх",
+      "tr": "shayx",
+      "a1": [
+        "Шейх — уважаемый человек.",
+        "Shayx — hurmatli odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "священник",
+      "p": "noun",
+      "g": "m",
+      "st": "свяще́нник",
+      "tr": "ruhoniy",
+      "a1": [
+        "Священник стоит у церкви.",
+        "Ruhoniy cherkov oldida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "монах",
+      "p": "noun",
+      "g": "m",
+      "st": "мона́х",
+      "tr": "rohib",
+      "a1": [
+        "Монах живёт в монастыре.",
+        "Rohib monastirda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "монастырь",
+      "p": "noun",
+      "g": "m",
+      "st": "монасты́рь",
+      "tr": "monastir",
+      "a1": [
+        "Этот монастырь очень старый.",
+        "Bu monastir juda qadimiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "синагога",
+      "p": "noun",
+      "g": "f",
+      "st": "синаго́га",
+      "tr": "sinagoga",
+      "a1": [
+        "Синагога находится на этой улице.",
+        "Sinagoga shu ko'chada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "святыня",
+      "p": "noun",
+      "g": "f",
+      "st": "святы́ня",
+      "tr": "muqaddas joy, qadamjo",
+      "a1": [
+        "Для нас это святыня.",
+        "Biz uchun bu muqaddas joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Коран",
+      "p": "noun",
+      "g": "m",
+      "st": "Кора́н",
+      "tr": "Qur'on",
+      "a1": [
+        "Дедушка читает Коран.",
+        "Bobom Qur'on o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Библия",
+      "p": "noun",
+      "g": "f",
+      "st": "Би́блия",
+      "tr": "Bibliya",
+      "a1": [
+        "На столе лежит Библия.",
+        "Stol ustida Bibliya turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Евангелие",
+      "p": "noun",
+      "g": "n",
+      "st": "Ева́нгелие",
+      "tr": "Injil",
+      "a1": [
+        "Священник читает Евангелие.",
+        "Ruhoniy Injil o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заповедь",
+      "p": "noun",
+      "g": "f",
+      "st": "за́поведь",
+      "tr": "ilohiy amr, o'git",
+      "a1": [
+        "Это главная заповедь.",
+        "Bu asosiy amr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молитва",
+      "p": "noun",
+      "g": "f",
+      "st": "моли́тва",
+      "tr": "duo, ibodat",
+      "a1": [
+        "Бабушка знает много молитв.",
+        "Buvim ko'p duolarni biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "намаз",
+      "p": "noun",
+      "g": "m",
+      "st": "нама́з",
+      "tr": "namoz",
+      "a1": [
+        "Отец читает намаз пять раз в день.",
+        "Otam kuniga besh mahal namoz o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джума",
+      "p": "noun",
+      "g": "f",
+      "st": "джума́",
+      "tr": "juma namozi",
+      "a1": [
+        "В пятницу мужчины идут на джуму.",
+        "Juma kuni erkaklar juma namoziga boradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "азан",
+      "p": "noun",
+      "g": "m",
+      "st": "аза́н",
+      "tr": "azon",
+      "a1": [
+        "Утром мы слышим азан.",
+        "Ertalab biz azonni eshitamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "омовение",
+      "p": "noun",
+      "g": "n",
+      "st": "омове́ние",
+      "tr": "tahorat",
+      "a1": [
+        "Перед намазом делают омовение.",
+        "Namozdan oldin tahorat olinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молитвенный коврик",
+      "p": "noun",
+      "g": "m",
+      "st": "моли́твенный ко́врик",
+      "tr": "joynamoz",
+      "a1": [
+        "У дедушки новый молитвенный коврик.",
+        "Bobomning yangi joynamozi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чётки",
+      "p": "noun",
+      "g": "pl",
+      "st": "чётки",
+      "tr": "tasbeh",
+      "a1": [
+        "Дедушка держит в руках чётки.",
+        "Bobom qo'lida tasbeh ushlab turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поклон",
+      "p": "noun",
+      "g": "m",
+      "st": "покло́н",
+      "tr": "ta'zim, sajda",
+      "a1": [
+        "Он сделал низкий поклон.",
+        "U past egilib ta'zim qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проповедь",
+      "p": "noun",
+      "g": "f",
+      "st": "про́поведь",
+      "tr": "va'z",
+      "a1": [
+        "Имам читает проповедь.",
+        "Imom va'z o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ураза",
+      "p": "noun",
+      "g": "f",
+      "st": "ура́за",
+      "tr": "ro'za (Ramazon ro'zasi)",
+      "a1": [
+        "Мы держим уразу.",
+        "Biz ro'za tutyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Рамадан",
+      "p": "noun",
+      "g": "m",
+      "st": "Рамада́н",
+      "tr": "Ramazon",
+      "a1": [
+        "Рамадан длится один месяц.",
+        "Ramazon bir oy davom etadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ифтар",
+      "p": "noun",
+      "g": "m",
+      "st": "ифта́р",
+      "tr": "iftor",
+      "a1": [
+        "Вечером у нас ифтар.",
+        "Kechqurun bizda iftor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сухур",
+      "p": "noun",
+      "g": "m",
+      "st": "суху́р",
+      "tr": "saharlik",
+      "a1": [
+        "Мы встаём рано на сухур.",
+        "Biz saharlikka erta turamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Ураза-байрам",
+      "p": "noun",
+      "g": "m",
+      "st": "Ура́за-байра́м",
+      "tr": "Ramazon hayiti",
+      "a1": [
+        "Скоро Ураза-байрам.",
+        "Tez orada Ramazon hayiti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Курбан-байрам",
+      "p": "noun",
+      "g": "m",
+      "st": "Курба́н-байра́м",
+      "tr": "Qurbon hayiti",
+      "a1": [
+        "На Курбан-байрам мы ходим в гости.",
+        "Qurbon hayitida biz mehmonga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жертвоприношение",
+      "p": "noun",
+      "g": "n",
+      "st": "жертвоприноше́ние",
+      "tr": "qurbonlik qilish",
+      "a1": [
+        "Жертвоприношение — важный обряд.",
+        "Qurbonlik — muhim marosim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обряд",
+      "p": "noun",
+      "g": "m",
+      "st": "обря́д",
+      "tr": "marosim, rasm-rusum",
+      "a1": [
+        "Это старый религиозный обряд.",
+        "Bu qadimiy diniy marosim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хадж",
+      "p": "noun",
+      "g": "m",
+      "st": "хадж",
+      "tr": "haj",
+      "a1": [
+        "Дедушка совершил хадж.",
+        "Bobom hajni ado etdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Мекка",
+      "p": "noun",
+      "g": "f",
+      "st": "Ме́кка",
+      "tr": "Makka",
+      "a1": [
+        "Каждый год люди едут в Мекку.",
+        "Har yili odamlar Makkaga boradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Кааба",
+      "p": "noun",
+      "g": "f",
+      "st": "Каа́ба",
+      "tr": "Ka'ba",
+      "a1": [
+        "Кааба находится в Мекке.",
+        "Ka'ba Makkada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паломник",
+      "p": "noun",
+      "g": "m",
+      "st": "пало́мник",
+      "tr": "ziyoratchi, hoji",
+      "a1": [
+        "Паломники приехали в Бухару.",
+        "Ziyoratchilar Buxoroga kelishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паломничество",
+      "p": "noun",
+      "g": "n",
+      "st": "пало́мничество",
+      "tr": "ziyorat",
+      "a1": [
+        "Это было долгое паломничество.",
+        "Bu uzoq ziyorat edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "милостыня",
+      "p": "noun",
+      "g": "f",
+      "st": "ми́лостыня",
+      "tr": "sadaqa",
+      "a1": [
+        "Он дал бедному милостыню.",
+        "U kambag'alga sadaqa berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "закят",
+      "p": "noun",
+      "g": "m",
+      "st": "закя́т",
+      "tr": "zakot",
+      "a1": [
+        "Богатые люди платят закят.",
+        "Boy odamlar zakot to'laydilar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благотворительность",
+      "p": "noun",
+      "g": "f",
+      "st": "благотвори́тельность",
+      "tr": "xayriya",
+      "a1": [
+        "Он занимается благотворительностью.",
+        "U xayriya ishlari bilan shug'ullanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пожертвование",
+      "p": "noun",
+      "g": "n",
+      "st": "пожертвова́ние",
+      "tr": "xayr-ehson",
+      "a1": [
+        "Мы сделали пожертвование для детей.",
+        "Biz bolalar uchun xayr-ehson qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "душа",
+      "p": "noun",
+      "g": "f",
+      "st": "душа́",
+      "tr": "ruh, jon",
+      "a1": [
+        "У него добрая душа.",
+        "Uning qalbi mehribon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дух",
+      "p": "noun",
+      "g": "m",
+      "st": "дух",
+      "tr": "ruh",
+      "a1": [
+        "Дух сильнее тела.",
+        "Ruh tanadan kuchliroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "духовность",
+      "p": "noun",
+      "g": "f",
+      "st": "духо́вность",
+      "tr": "ma'naviyat",
+      "a1": [
+        "Духовность очень важна для человека.",
+        "Ma'naviyat inson uchun juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нравственность",
+      "p": "noun",
+      "g": "f",
+      "st": "нра́вственность",
+      "tr": "axloq",
+      "a1": [
+        "Родители учат детей нравственности.",
+        "Ota-onalar bolalarga axloqni o'rgatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "добро",
+      "p": "noun",
+      "g": "n",
+      "st": "добро́",
+      "tr": "yaxshilik, ezgulik",
+      "a1": [
+        "Делай людям добро.",
+        "Odamlarga yaxshilik qil."
+      ],
+      "syn": [],
+      "ant": [
+        "зло"
+      ]
+    },
+    {
+      "w": "зло",
+      "p": "noun",
+      "g": "n",
+      "st": "зло",
+      "tr": "yomonlik, yovuzlik",
+      "a1": [
+        "Добро всегда побеждает зло.",
+        "Yaxshilik doim yomonlikni yengadi."
+      ],
+      "syn": [],
+      "ant": [
+        "добро"
+      ]
+    },
+    {
+      "w": "грех",
+      "p": "noun",
+      "g": "m",
+      "st": "грех",
+      "tr": "gunoh",
+      "a1": [
+        "Лгать — это грех.",
+        "Yolg'on gapirish — gunoh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грешник",
+      "p": "noun",
+      "g": "m",
+      "st": "гре́шник",
+      "tr": "gunohkor",
+      "a1": [
+        "Все мы грешники.",
+        "Hammamiz gunohkormiz."
+      ],
+      "syn": [],
+      "ant": [
+        "праведник"
+      ]
+    },
+    {
+      "w": "праведник",
+      "p": "noun",
+      "g": "m",
+      "st": "пра́ведник",
+      "tr": "solih odam, taqvodor",
+      "a1": [
+        "Мой дедушка был праведником.",
+        "Bobom solih odam edi."
+      ],
+      "syn": [],
+      "ant": [
+        "грешник"
+      ]
+    },
+    {
+      "w": "покаяние",
+      "p": "noun",
+      "g": "n",
+      "st": "покая́ние",
+      "tr": "tavba",
+      "a1": [
+        "Покаяние очищает душу.",
+        "Tavba qalbni poklaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благословение",
+      "p": "noun",
+      "g": "n",
+      "st": "благослове́ние",
+      "tr": "oq fotiha, duo",
+      "a1": [
+        "Отец дал мне своё благословение.",
+        "Otam menga oq fotiha berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "милосердие",
+      "p": "noun",
+      "g": "n",
+      "st": "милосе́рдие",
+      "tr": "rahm-shafqat",
+      "a1": [
+        "Милосердие — большая добродетель.",
+        "Rahm-shafqat — katta fazilat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сострадание",
+      "p": "noun",
+      "g": "n",
+      "st": "сострада́ние",
+      "tr": "hamdardlik",
+      "a1": [
+        "Он чувствует сострадание к бедным.",
+        "U kambag'allarga hamdardlik his qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смирение",
+      "p": "noun",
+      "g": "n",
+      "st": "смире́ние",
+      "tr": "kamtarlik, itoatkorlik",
+      "a1": [
+        "Смирение — важное качество.",
+        "Kamtarlik — muhim fazilat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "терпение",
+      "p": "noun",
+      "g": "n",
+      "st": "терпе́ние",
+      "tr": "sabr",
+      "a1": [
+        "Терпение — ключ к радости.",
+        "Sabr — quvonch kaliti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чудо",
+      "p": "noun",
+      "g": "n",
+      "st": "чу́до",
+      "tr": "mo'jiza",
+      "a1": [
+        "Это настоящее чудо!",
+        "Bu haqiqiy mo'jiza!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "судьба",
+      "p": "noun",
+      "g": "f",
+      "st": "судьба́",
+      "tr": "taqdir",
+      "a1": [
+        "Такая у него судьба.",
+        "Uning taqdiri shunday."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рай",
+      "p": "noun",
+      "g": "m",
+      "st": "рай",
+      "tr": "jannat",
+      "a1": [
+        "Хорошие люди попадут в рай.",
+        "Yaxshi odamlar jannatga tushadi."
+      ],
+      "syn": [],
+      "ant": [
+        "ад"
+      ]
+    },
+    {
+      "w": "ад",
+      "p": "noun",
+      "g": "m",
+      "st": "ад",
+      "tr": "do'zax",
+      "a1": [
+        "Грешники боятся ада.",
+        "Gunohkorlar do'zaxdan qo'rqadi."
+      ],
+      "syn": [],
+      "ant": [
+        "рай"
+      ]
+    },
+    {
+      "w": "Судный день",
+      "p": "noun",
+      "g": "m",
+      "st": "Су́дный день",
+      "tr": "Qiyomat kuni",
+      "a1": [
+        "Мусульмане верят в Судный день.",
+        "Musulmonlar Qiyomat kuniga ishonadilar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вечность",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́чность",
+      "tr": "abadiyat",
+      "a1": [
+        "Душа живёт вечность.",
+        "Ruh abadiy yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "икона",
+      "p": "noun",
+      "g": "f",
+      "st": "ико́на",
+      "tr": "ikona (muqaddas surat)",
+      "a1": [
+        "В углу висит икона.",
+        "Burchakda ikona osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хиджаб",
+      "p": "noun",
+      "g": "m",
+      "st": "хиджа́б",
+      "tr": "hijob",
+      "a1": [
+        "Девушка носит хиджаб.",
+        "Qiz hijob kiyadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "религиозный",
+      "p": "adjective",
+      "st": "религио́зный",
+      "tr": "diniy, dindor",
+      "a1": [
+        "Он религиозный человек.",
+        "U dindor odam."
+      ],
+      "syn": [],
+      "ant": [
+        "светский"
+      ]
+    },
+    {
+      "w": "светский",
+      "p": "adjective",
+      "st": "све́тский",
+      "tr": "dunyoviy",
+      "a1": [
+        "Узбекистан — светское государство.",
+        "O'zbekiston — dunyoviy davlat."
+      ],
+      "syn": [],
+      "ant": [
+        "религиозный"
+      ]
+    },
+    {
+      "w": "священный",
+      "p": "adjective",
+      "st": "свяще́нный",
+      "tr": "muqaddas",
+      "a1": [
+        "Коран — священная книга.",
+        "Qur'on — muqaddas kitob."
+      ],
+      "syn": [
+        "святой"
+      ],
+      "ant": []
+    },
+    {
+      "w": "святой",
+      "p": "adjective",
+      "st": "свято́й",
+      "tr": "muqaddas, avliyo",
+      "a1": [
+        "Это святое место.",
+        "Bu muqaddas joy."
+      ],
+      "syn": [
+        "священный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "духовный",
+      "p": "adjective",
+      "st": "духо́вный",
+      "tr": "ma'naviy, ruhiy",
+      "a1": [
+        "Это мой духовный учитель.",
+        "Bu mening ma'naviy ustozim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мусульманский",
+      "p": "adjective",
+      "st": "мусульма́нский",
+      "tr": "musulmon, musulmonlarga oid",
+      "a1": [
+        "Сегодня мусульманский праздник.",
+        "Bugun musulmonlar bayrami."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "христианский",
+      "p": "adjective",
+      "st": "христиа́нский",
+      "tr": "xristian, xristianlarga oid",
+      "a1": [
+        "Это христианская церковь.",
+        "Bu xristian cherkovi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "православный",
+      "p": "adjective",
+      "st": "правосла́вный",
+      "tr": "pravoslav",
+      "a1": [
+        "Это православный храм.",
+        "Bu pravoslav ibodatxonasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "набожный",
+      "p": "adjective",
+      "st": "на́божный",
+      "tr": "taqvodor, dindor",
+      "a1": [
+        "Моя бабушка очень набожная.",
+        "Buvim juda taqvodor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "праведный",
+      "p": "adjective",
+      "st": "пра́ведный",
+      "tr": "solih, to'g'ri",
+      "a1": [
+        "Он жил праведной жизнью.",
+        "U solih hayot kechirdi."
+      ],
+      "syn": [],
+      "ant": [
+        "грешный"
+      ]
+    },
+    {
+      "w": "грешный",
+      "p": "adjective",
+      "st": "гре́шный",
+      "tr": "gunohkor",
+      "a1": [
+        "Человек слаб и грешен.",
+        "Inson zaif va gunohkor."
+      ],
+      "syn": [],
+      "ant": [
+        "праведный"
+      ]
+    },
+    {
+      "w": "аминь",
+      "p": "interjection",
+      "st": "ами́нь",
+      "tr": "omin",
+      "a1": [
+        "Аминь, сказал дедушка.",
+        "Omin, dedi bobom."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иншаллах",
+      "p": "interjection",
+      "st": "иншалла́х",
+      "tr": "inshoolloh",
+      "a1": [
+        "Завтра приеду, иншаллах.",
+        "Ertaga kelaman, inshoolloh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слава богу",
+      "p": "phrase",
+      "st": "сла́ва бо́гу",
+      "tr": "xudoga shukur",
+      "a1": [
+        "Все живы, слава богу.",
+        "Hamma tirik, xudoga shukur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дай бог",
+      "p": "phrase",
+      "st": "дай бог",
+      "tr": "ilohim, xudo xohlasa",
+      "a1": [
+        "Дай бог тебе здоровья!",
+        "Ilohim, sog'-salomat bo'l!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ради бога",
+      "p": "phrase",
+      "st": "ра́ди бо́га",
+      "tr": "xudo haqqi",
+      "a1": [
+        "Помоги мне, ради бога!",
+        "Xudo haqqi, menga yordam ber!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "помолиться",
+      "p": "verb",
+      "st": "помоли́ться",
+      "tr": "duo qilmoq, ibodat qilmoq",
+      "a1": [
+        "Мы помолились перед едой.",
+        "Biz ovqatdan oldin duo qildik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "молиться",
+        "uz": "duo qilmoq",
+        "fut": [
+          "помолюсь",
+          "помолишься",
+          "помолится",
+          "помолимся",
+          "помолитесь",
+          "помолятся"
+        ],
+        "past": [
+          "помолился",
+          "помолилась",
+          "помолилось",
+          "помолились"
+        ]
+      }
+    },
+    {
+      "w": "поститься",
+      "p": "verb",
+      "st": "пости́ться",
+      "tr": "ro'za tutmoq",
+      "a1": [
+        "В Рамадан мы постимся.",
+        "Ramazonda biz ro'za tutamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ro'za tutmoq",
+        "pres": [
+          "пощусь",
+          "постишься",
+          "постится",
+          "постимся",
+          "поститесь",
+          "постятся"
+        ],
+        "past": [
+          "постился",
+          "постилась",
+          "постилось",
+          "постились"
+        ]
+      }
+    },
+    {
+      "w": "разговляться",
+      "p": "verb",
+      "st": "разговля́ться",
+      "tr": "og'iz ochmoq (ro'zadan keyin)",
+      "a1": [
+        "Вечером мы разговляемся финиками.",
+        "Kechqurun biz xurmo bilan og'iz ochamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разговеться",
+        "uz": "og'iz ochmoq",
+        "pres": [
+          "разговляюсь",
+          "разговляешься",
+          "разговляется",
+          "разговляемся",
+          "разговляетесь",
+          "разговляются"
+        ],
+        "past": [
+          "разговлялся",
+          "разговлялась",
+          "разговлялось",
+          "разговлялись"
+        ]
+      }
+    },
+    {
+      "w": "каяться",
+      "p": "verb",
+      "st": "ка́яться",
+      "tr": "tavba qilmoq",
+      "a1": [
+        "Он искренне кается.",
+        "U chin dildan tavba qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "покаяться",
+        "uz": "tavba qilmoq",
+        "pres": [
+          "каюсь",
+          "каешься",
+          "кается",
+          "каемся",
+          "каетесь",
+          "каются"
+        ],
+        "past": [
+          "каялся",
+          "каялась",
+          "каялось",
+          "каялись"
+        ]
+      }
+    },
+    {
+      "w": "покаяться",
+      "p": "verb",
+      "st": "покая́ться",
+      "tr": "tavba qilmoq (bir marta)",
+      "a1": [
+        "Он покаялся в грехах.",
+        "U gunohlaridan tavba qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "каяться",
+        "uz": "tavba qilmoq",
+        "fut": [
+          "покаюсь",
+          "покаешься",
+          "покается",
+          "покаемся",
+          "покаетесь",
+          "покаются"
+        ],
+        "past": [
+          "покаялся",
+          "покаялась",
+          "покаялось",
+          "покаялись"
+        ]
+      }
+    },
+    {
+      "w": "грешить",
+      "p": "verb",
+      "st": "греши́ть",
+      "tr": "gunoh qilmoq",
+      "a1": [
+        "Не надо грешить.",
+        "Gunoh qilmaslik kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "согрешить",
+        "uz": "gunoh qilmoq",
+        "pres": [
+          "грешу",
+          "грешишь",
+          "грешит",
+          "грешим",
+          "грешите",
+          "грешат"
+        ],
+        "past": [
+          "грешил",
+          "грешила",
+          "грешило",
+          "грешили"
+        ]
+      }
+    },
+    {
+      "w": "поклоняться",
+      "p": "verb",
+      "st": "поклоня́ться",
+      "tr": "sig'inmoq",
+      "a1": [
+        "Мусульмане поклоняются Аллаху.",
+        "Musulmonlar Allohga sig'inadilar."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "sig'inmoq",
+        "pres": [
+          "поклоняюсь",
+          "поклоняешься",
+          "поклоняется",
+          "поклоняемся",
+          "поклоняетесь",
+          "поклоняются"
+        ],
+        "past": [
+          "поклонялся",
+          "поклонялась",
+          "поклонялось",
+          "поклонялись"
+        ]
+      }
+    },
+    {
+      "w": "благословлять",
+      "p": "verb",
+      "st": "благословля́ть",
+      "tr": "oq fotiha bermoq, duo qilmoq",
+      "a1": [
+        "Родители благословляют детей.",
+        "Ota-onalar bolalarga oq fotiha beradilar."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "благословить",
+        "uz": "oq fotiha bermoq",
+        "pres": [
+          "благословляю",
+          "благословляешь",
+          "благословляет",
+          "благословляем",
+          "благословляете",
+          "благословляют"
+        ],
+        "past": [
+          "благословлял",
+          "благословляла",
+          "благословляло",
+          "благословляли"
+        ]
+      }
+    },
+    {
+      "w": "благословить",
+      "p": "verb",
+      "st": "благослови́ть",
+      "tr": "oq fotiha bermoq",
+      "a1": [
+        "Мама благословила нас.",
+        "Onam bizga oq fotiha berdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "благословлять",
+        "uz": "oq fotiha bermoq",
+        "fut": [
+          "благословлю",
+          "благословишь",
+          "благословит",
+          "благословим",
+          "благословите",
+          "благословят"
+        ],
+        "past": [
+          "благословил",
+          "благословила",
+          "благословило",
+          "благословили"
+        ]
+      }
+    },
+    {
+      "w": "жертвовать",
+      "p": "verb",
+      "st": "же́ртвовать",
+      "tr": "xayr-ehson qilmoq",
+      "a1": [
+        "Он жертвует деньги мечети.",
+        "U masjidga pul xayr qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пожертвовать",
+        "uz": "xayr-ehson qilmoq",
+        "pres": [
+          "жертвую",
+          "жертвуешь",
+          "жертвует",
+          "жертвуем",
+          "жертвуете",
+          "жертвуют"
+        ],
+        "past": [
+          "жертвовал",
+          "жертвовала",
+          "жертвовало",
+          "жертвовали"
+        ]
+      }
+    },
+    {
+      "w": "пожертвовать",
+      "p": "verb",
+      "st": "поже́ртвовать",
+      "tr": "xayr-ehson qilmoq (bir marta)",
+      "a1": [
+        "Я пожертвовал деньги детскому дому.",
+        "Men bolalar uyiga pul xayr qildim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "жертвовать",
+        "uz": "xayr-ehson qilmoq",
+        "fut": [
+          "пожертвую",
+          "пожертвуешь",
+          "пожертвует",
+          "пожертвуем",
+          "пожертвуете",
+          "пожертвуют"
+        ],
+        "past": [
+          "пожертвовал",
+          "пожертвовала",
+          "пожертвовало",
+          "пожертвовали"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

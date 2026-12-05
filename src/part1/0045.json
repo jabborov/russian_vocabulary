@@ -1,0 +1,1528 @@
+{
+  "slug": "garden-flowers-and-trees",
+  "title": "Сад, цветы и деревья",
+  "title_uz": "Bog', gullar va daraxtlar",
+  "desc": "The garden and gardening: flowers, trees, bushes, plant parts, garden tools, planting and watering.",
+  "words": [
+    {
+      "w": "сад",
+      "p": "noun",
+      "g": "m",
+      "st": "сад",
+      "tr": "bog'",
+      "a1": [
+        "У нас красивый сад.",
+        "Bizning chiroyli bog'imiz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "садовник",
+      "p": "noun",
+      "g": "m",
+      "st": "садо́вник",
+      "tr": "bog'bon",
+      "a1": [
+        "Садовник поливает цветы.",
+        "Bog'bon gullarni sug'oryapti."
+      ],
+      "syn": [
+        "садовод"
+      ],
+      "ant": []
+    },
+    {
+      "w": "садовод",
+      "p": "noun",
+      "g": "m",
+      "st": "садо́вод",
+      "tr": "bog'bon, bog'dorchi",
+      "a1": [
+        "Мой дед — опытный садовод.",
+        "Bobom tajribali bog'bon."
+      ],
+      "syn": [
+        "садовник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "садоводство",
+      "p": "noun",
+      "g": "n",
+      "st": "садо́водство",
+      "tr": "bog'dorchilik",
+      "a1": [
+        "Садоводство — его хобби.",
+        "Bog'dorchilik — uning sevimli mashg'uloti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грядка",
+      "p": "noun",
+      "g": "f",
+      "st": "гря́дка",
+      "tr": "jo'yak, pol",
+      "a1": [
+        "Морковь растёт на грядке.",
+        "Sabzi jo'yakda o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клумба",
+      "p": "noun",
+      "g": "f",
+      "st": "клу́мба",
+      "tr": "gulzor (gul ekilgan joy)",
+      "a1": [
+        "Перед домом большая клумба.",
+        "Uy oldida katta gulzor bor."
+      ],
+      "syn": [
+        "цветник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "цветник",
+      "p": "noun",
+      "g": "m",
+      "st": "цветни́к",
+      "tr": "gulzor",
+      "a1": [
+        "В саду красивый цветник.",
+        "Bog'da chiroyli gulzor bor."
+      ],
+      "syn": [
+        "клумба"
+      ],
+      "ant": []
+    },
+    {
+      "w": "оранжерея",
+      "p": "noun",
+      "g": "f",
+      "st": "оранжере́я",
+      "tr": "oranjereya, gulxona",
+      "a1": [
+        "В оранжерее растут орхидеи.",
+        "Oranjereyada orxideyalar o'sadi."
+      ],
+      "syn": [
+        "теплица"
+      ],
+      "ant": []
+    },
+    {
+      "w": "теплица",
+      "p": "noun",
+      "g": "f",
+      "st": "тепли́ца",
+      "tr": "issiqxona",
+      "a1": [
+        "Помидоры растут в теплице.",
+        "Pomidorlar issiqxonada o'sadi."
+      ],
+      "syn": [
+        "оранжерея"
+      ],
+      "ant": []
+    },
+    {
+      "w": "рассада",
+      "p": "noun",
+      "g": "f",
+      "st": "расса́да",
+      "tr": "ko'chat (sabzavot, gul)",
+      "a1": [
+        "Мама купила рассаду.",
+        "Onam ko'chat sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "саженец",
+      "p": "noun",
+      "g": "m",
+      "st": "са́женец",
+      "tr": "nihol, ko'chat (daraxt)",
+      "a1": [
+        "Мы купили саженец яблони.",
+        "Biz olma nihol sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семя",
+      "p": "noun",
+      "g": "n",
+      "st": "се́мя",
+      "tr": "urug'",
+      "a1": [
+        "Посади семя в землю.",
+        "Urug'ni yerga ek."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "росток",
+      "p": "noun",
+      "g": "m",
+      "st": "росто́к",
+      "tr": "maysa, nish",
+      "a1": [
+        "Из земли появился росток.",
+        "Yerdan maysa chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бутон",
+      "p": "noun",
+      "g": "m",
+      "st": "буто́н",
+      "tr": "g'uncha",
+      "a1": [
+        "Бутон розы ещё закрыт.",
+        "Atirgul g'unchasi hali yopiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лепесток",
+      "p": "noun",
+      "g": "m",
+      "st": "лепесто́к",
+      "tr": "gulbarg",
+      "a1": [
+        "У ромашки белые лепестки.",
+        "Moychechakning gulbarglari oq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стебель",
+      "p": "noun",
+      "g": "m",
+      "st": "сте́бель",
+      "tr": "poya",
+      "a1": [
+        "У розы длинный стебель.",
+        "Atirgulning poyasi uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корень",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́рень",
+      "tr": "ildiz",
+      "a1": [
+        "У дерева глубокие корни.",
+        "Daraxtning ildizlari chuqur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветка",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́тка",
+      "tr": "shox, novda",
+      "a1": [
+        "Птица сидит на ветке.",
+        "Qush shoxda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ствол",
+      "p": "noun",
+      "g": "m",
+      "st": "ствол",
+      "tr": "tana (daraxt tanasi)",
+      "a1": [
+        "У дуба толстый ствол.",
+        "Emanning tanasi yo'g'on."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крона",
+      "p": "noun",
+      "g": "f",
+      "st": "кро́на",
+      "tr": "shox-shabba",
+      "a1": [
+        "У липы густая крона.",
+        "Jo'kaning shox-shabbasi qalin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кора",
+      "p": "noun",
+      "g": "f",
+      "st": "кора́",
+      "tr": "po'stloq",
+      "a1": [
+        "У берёзы белая кора.",
+        "Qayinning po'stlog'i oq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пень",
+      "p": "noun",
+      "g": "m",
+      "st": "пень",
+      "tr": "to'nka",
+      "a1": [
+        "Это старый пень.",
+        "Bu eski to'nka."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шишка",
+      "p": "noun",
+      "g": "f",
+      "st": "ши́шка",
+      "tr": "qubba (qarag'ay mevasi)",
+      "a1": [
+        "Под сосной лежат шишки.",
+        "Qarag'ay tagida qubbalar yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жёлудь",
+      "p": "noun",
+      "g": "m",
+      "st": "жёлудь",
+      "tr": "eman yong'og'i",
+      "a1": [
+        "Белка нашла жёлудь.",
+        "Olmaxon eman yong'og'ini topdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хвоя",
+      "p": "noun",
+      "g": "f",
+      "st": "хво́я",
+      "tr": "igna barglar",
+      "a1": [
+        "У ели зелёная хвоя.",
+        "Qoraqarag'ayning igna barglari yashil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куст",
+      "p": "noun",
+      "g": "m",
+      "st": "куст",
+      "tr": "buta",
+      "a1": [
+        "У дома растёт куст.",
+        "Uy yonida buta o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кустарник",
+      "p": "noun",
+      "g": "m",
+      "st": "куста́рник",
+      "tr": "butazor, butalar",
+      "a1": [
+        "Вдоль забора растёт кустарник.",
+        "Devor bo'ylab butalar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дуб",
+      "p": "noun",
+      "g": "m",
+      "st": "дуб",
+      "tr": "eman",
+      "a1": [
+        "Дуб — сильное дерево.",
+        "Eman — kuchli daraxt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "берёза",
+      "p": "noun",
+      "g": "f",
+      "st": "берёза",
+      "tr": "qayin",
+      "a1": [
+        "Берёза — символ России.",
+        "Qayin — Rossiya ramzi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сосна",
+      "p": "noun",
+      "g": "f",
+      "st": "сосна́",
+      "tr": "qarag'ay",
+      "a1": [
+        "Сосна высокая и зелёная.",
+        "Qarag'ay baland va yashil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ель",
+      "p": "noun",
+      "g": "f",
+      "st": "ель",
+      "tr": "qoraqarag'ay, archa",
+      "a1": [
+        "Ель зелёная даже зимой.",
+        "Qoraqarag'ay qishda ham yashil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клён",
+      "p": "noun",
+      "g": "m",
+      "st": "клён",
+      "tr": "zarang",
+      "a1": [
+        "Осенью клён красный.",
+        "Kuzda zarang qizil bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тополь",
+      "p": "noun",
+      "g": "m",
+      "st": "то́поль",
+      "tr": "terak",
+      "a1": [
+        "У дороги растут тополя.",
+        "Yo'l bo'yida teraklar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ива",
+      "p": "noun",
+      "g": "f",
+      "st": "и́ва",
+      "tr": "tol",
+      "a1": [
+        "Ива растёт у реки.",
+        "Tol daryo bo'yida o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "липа",
+      "p": "noun",
+      "g": "f",
+      "st": "ли́па",
+      "tr": "jo'ka",
+      "a1": [
+        "Липа цветёт летом.",
+        "Jo'ka yozda gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каштан",
+      "p": "noun",
+      "g": "m",
+      "st": "кашта́н",
+      "tr": "kashtan",
+      "a1": [
+        "В парке растут каштаны.",
+        "Bog'da kashtanlar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чинара",
+      "p": "noun",
+      "g": "f",
+      "st": "чина́ра",
+      "tr": "chinor",
+      "a1": [
+        "Старая чинара стоит у мечети.",
+        "Keksa chinor masjid yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акация",
+      "p": "noun",
+      "g": "f",
+      "st": "ака́ция",
+      "tr": "akatsiya",
+      "a1": [
+        "Акация цветёт в мае.",
+        "Akatsiya mayda gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пальма",
+      "p": "noun",
+      "g": "f",
+      "st": "па́льма",
+      "tr": "palma",
+      "a1": [
+        "Пальма растёт на юге.",
+        "Palma janubda o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кипарис",
+      "p": "noun",
+      "g": "m",
+      "st": "кипари́с",
+      "tr": "sarv",
+      "a1": [
+        "Кипарис высокий и стройный.",
+        "Sarv baland va tik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "яблоня",
+      "p": "noun",
+      "g": "f",
+      "st": "я́блоня",
+      "tr": "olma daraxti",
+      "a1": [
+        "Яблоня цветёт весной.",
+        "Olma daraxti bahorda gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тутовник",
+      "p": "noun",
+      "g": "m",
+      "st": "туто́вник",
+      "tr": "tut daraxti",
+      "a1": [
+        "Во дворе растёт тутовник.",
+        "Hovlida tut daraxti o'sadi."
+      ],
+      "syn": [
+        "шелковица"
+      ],
+      "ant": []
+    },
+    {
+      "w": "бамбук",
+      "p": "noun",
+      "g": "m",
+      "st": "бамбу́к",
+      "tr": "bambuk",
+      "a1": [
+        "Бамбук растёт очень быстро.",
+        "Bambuk juda tez o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плющ",
+      "p": "noun",
+      "g": "m",
+      "st": "плющ",
+      "tr": "pechak, chirmoviq",
+      "a1": [
+        "Плющ растёт на стене.",
+        "Pechak devorda o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мох",
+      "p": "noun",
+      "g": "m",
+      "st": "мох",
+      "tr": "yo'sin, mox",
+      "a1": [
+        "На камне растёт мох.",
+        "Toshda yo'sin o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роща",
+      "p": "noun",
+      "g": "f",
+      "st": "ро́ща",
+      "tr": "daraxtzor, kichik o'rmon",
+      "a1": [
+        "За селом есть берёзовая роща.",
+        "Qishloq ortida qayinzor bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аллея",
+      "p": "noun",
+      "g": "f",
+      "st": "алле́я",
+      "tr": "xiyobon",
+      "a1": [
+        "Мы гуляем по аллее.",
+        "Biz xiyobonda sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "газон",
+      "p": "noun",
+      "g": "m",
+      "st": "газо́н",
+      "tr": "maysazor, gazon",
+      "a1": [
+        "Не ходи по газону!",
+        "Maysazorda yurma!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сорняк",
+      "p": "noun",
+      "g": "m",
+      "st": "сорня́к",
+      "tr": "begona o't",
+      "a1": [
+        "В огороде много сорняков.",
+        "Polizda begona o'tlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "растение",
+      "p": "noun",
+      "g": "n",
+      "st": "расте́ние",
+      "tr": "o'simlik",
+      "a1": [
+        "Растению нужна вода.",
+        "O'simlikka suv kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цветение",
+      "p": "noun",
+      "g": "n",
+      "st": "цвете́ние",
+      "tr": "gullash",
+      "a1": [
+        "Весной начинается цветение.",
+        "Bahorda gullash boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пыльца",
+      "p": "noun",
+      "g": "f",
+      "st": "пыльца́",
+      "tr": "gulchang",
+      "a1": [
+        "Пчёлы собирают пыльцу.",
+        "Asalarilar gulchang yig'adi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шип",
+      "p": "noun",
+      "g": "m",
+      "st": "шип",
+      "tr": "tikan",
+      "a1": [
+        "У розы есть шипы.",
+        "Atirgulning tikanlari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "венок",
+      "p": "noun",
+      "g": "m",
+      "st": "вено́к",
+      "tr": "gulchambar",
+      "a1": [
+        "Девочка сделала венок.",
+        "Qizcha gulchambar yasadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горшок",
+      "p": "noun",
+      "g": "m",
+      "st": "горшо́к",
+      "tr": "tuvak",
+      "a1": [
+        "Цветок стоит в горшке.",
+        "Gul tuvakda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лейка",
+      "p": "noun",
+      "g": "f",
+      "st": "ле́йка",
+      "tr": "leyka, suv sepgich",
+      "a1": [
+        "Возьми лейку и полей цветы.",
+        "Leykani ol va gullarni sug'or."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шланг",
+      "p": "noun",
+      "g": "m",
+      "st": "шланг",
+      "tr": "shlang",
+      "a1": [
+        "Папа поливает сад из шланга.",
+        "Dadam bog'ni shlangdan sug'oryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грабли",
+      "p": "noun",
+      "g": "pl",
+      "st": "гра́бли",
+      "tr": "xaskash, tirma",
+      "a1": [
+        "Собери листья граблями.",
+        "Barglarni xaskash bilan yig'."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лопата",
+      "p": "noun",
+      "g": "f",
+      "st": "лопа́та",
+      "tr": "belkurak",
+      "a1": [
+        "Дед копает землю лопатой.",
+        "Bobom yerni belkurak bilan qazyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беседка",
+      "p": "noun",
+      "g": "f",
+      "st": "бесе́дка",
+      "tr": "shiypon",
+      "a1": [
+        "Мы пьём чай в беседке.",
+        "Biz shiyponda choy ichamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роза",
+      "p": "noun",
+      "g": "f",
+      "st": "ро́за",
+      "tr": "atirgul",
+      "a1": [
+        "Я подарила маме розу.",
+        "Men onamga atirgul sovg'a qildim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тюльпан",
+      "p": "noun",
+      "g": "m",
+      "st": "тюльпа́н",
+      "tr": "lola",
+      "a1": [
+        "Весной цветут тюльпаны.",
+        "Bahorda lolalar gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ромашка",
+      "p": "noun",
+      "g": "f",
+      "st": "рома́шка",
+      "tr": "moychechak",
+      "a1": [
+        "Ромашка — белый цветок.",
+        "Moychechak — oq gul."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лилия",
+      "p": "noun",
+      "g": "f",
+      "st": "ли́лия",
+      "tr": "savsan, liliya",
+      "a1": [
+        "Лилия очень красивая.",
+        "Savsan juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мак",
+      "p": "noun",
+      "g": "m",
+      "st": "мак",
+      "tr": "ko'knori, lolaqizg'aldoq",
+      "a1": [
+        "В поле растут красные маки.",
+        "Dalada qizil lolaqizg'aldoqlar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подсолнух",
+      "p": "noun",
+      "g": "m",
+      "st": "подсо́лнух",
+      "tr": "kungaboqar",
+      "a1": [
+        "Подсолнух любит солнце.",
+        "Kungaboqar quyoshni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фиалка",
+      "p": "noun",
+      "g": "f",
+      "st": "фиа́лка",
+      "tr": "binafsha",
+      "a1": [
+        "На окне стоит фиалка.",
+        "Derazada binafsha turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сирень",
+      "p": "noun",
+      "g": "f",
+      "st": "сире́нь",
+      "tr": "nastarin",
+      "a1": [
+        "Сирень цветёт в мае.",
+        "Nastarin mayda gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гвоздика",
+      "p": "noun",
+      "g": "f",
+      "st": "гвозди́ка",
+      "tr": "chinnigul",
+      "a1": [
+        "Он купил красные гвоздики.",
+        "U qizil chinnigullar sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нарцисс",
+      "p": "noun",
+      "g": "m",
+      "st": "нарци́сс",
+      "tr": "nargis",
+      "a1": [
+        "Нарцисс — весенний цветок.",
+        "Nargis — bahor guli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ландыш",
+      "p": "noun",
+      "g": "m",
+      "st": "ла́ндыш",
+      "tr": "marvaridgul",
+      "a1": [
+        "Ландыш пахнет нежно.",
+        "Marvaridgulning hidi nozik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "одуванчик",
+      "p": "noun",
+      "g": "m",
+      "st": "одува́нчик",
+      "tr": "qoqio't",
+      "a1": [
+        "Одуванчик жёлтый.",
+        "Qoqio't sariq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "василёк",
+      "p": "noun",
+      "g": "m",
+      "st": "василёк",
+      "tr": "bo'tako'z",
+      "a1": [
+        "Василёк — синий цветок.",
+        "Bo'tako'z — ko'k gul."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пион",
+      "p": "noun",
+      "g": "m",
+      "st": "пио́н",
+      "tr": "pion, saflor",
+      "a1": [
+        "Пионы цветут в июне.",
+        "Pionlar iyunda gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хризантема",
+      "p": "noun",
+      "g": "f",
+      "st": "хризанте́ма",
+      "tr": "xrizantema",
+      "a1": [
+        "Осенью цветут хризантемы.",
+        "Kuzda xrizantemalar gullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кактус",
+      "p": "noun",
+      "g": "m",
+      "st": "ка́ктус",
+      "tr": "kaktus",
+      "a1": [
+        "Кактус пьёт мало воды.",
+        "Kaktus kam suv ichadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орхидея",
+      "p": "noun",
+      "g": "f",
+      "st": "орхиде́я",
+      "tr": "orxideya",
+      "a1": [
+        "Орхидея стоит на окне.",
+        "Orxideya derazada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жасмин",
+      "p": "noun",
+      "g": "m",
+      "st": "жасми́н",
+      "tr": "yasmin",
+      "a1": [
+        "Жасмин пахнет сладко.",
+        "Yasminning hidi shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лаванда",
+      "p": "noun",
+      "g": "f",
+      "st": "лава́нда",
+      "tr": "lavanda",
+      "a1": [
+        "Лаванда — фиолетовый цветок.",
+        "Lavanda — binafsharang gul."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "герань",
+      "p": "noun",
+      "g": "f",
+      "st": "гера́нь",
+      "tr": "yorongul",
+      "a1": [
+        "Бабушка любит герань.",
+        "Buvim yorongulni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "садовый",
+      "p": "adjective",
+      "st": "садо́вый",
+      "tr": "bog' (sifat), bog'ga oid",
+      "a1": [
+        "Это садовый стол.",
+        "Bu bog' stoli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цветочный",
+      "p": "adjective",
+      "st": "цвето́чный",
+      "tr": "gul (sifat)",
+      "a1": [
+        "Здесь цветочный магазин.",
+        "Bu yerda gul do'koni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плодовый",
+      "p": "adjective",
+      "st": "плодо́вый",
+      "tr": "mevali",
+      "a1": [
+        "Это плодовое дерево.",
+        "Bu mevali daraxt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хвойный",
+      "p": "adjective",
+      "st": "хво́йный",
+      "tr": "igna bargli",
+      "a1": [
+        "Сосна — хвойное дерево.",
+        "Qarag'ay — igna bargli daraxt."
+      ],
+      "syn": [],
+      "ant": [
+        "лиственный"
+      ]
+    },
+    {
+      "w": "лиственный",
+      "p": "adjective",
+      "st": "ли́ственный",
+      "tr": "bargli",
+      "a1": [
+        "Дуб — лиственное дерево.",
+        "Eman — bargli daraxt."
+      ],
+      "syn": [],
+      "ant": [
+        "хвойный"
+      ]
+    },
+    {
+      "w": "вечнозелёный",
+      "p": "adjective",
+      "st": "вечнозелёный",
+      "tr": "doim yashil",
+      "a1": [
+        "Ель — вечнозелёное дерево.",
+        "Qoraqarag'ay — doim yashil daraxt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колючий",
+      "p": "adjective",
+      "st": "колю́чий",
+      "tr": "tikanli",
+      "a1": [
+        "Кактус очень колючий.",
+        "Kaktus juda tikanli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "душистый",
+      "p": "adjective",
+      "st": "души́стый",
+      "tr": "xushbo'y",
+      "a1": [
+        "Сирень очень душистая.",
+        "Nastarin juda xushbo'y."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цветущий",
+      "p": "adjective",
+      "st": "цвету́щий",
+      "tr": "gullagan, gullayotgan",
+      "a1": [
+        "Весной сад цветущий.",
+        "Bahorda bog' gullagan bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "увядший",
+      "p": "adjective",
+      "st": "увя́дший",
+      "tr": "so'lgan",
+      "a1": [
+        "Выбрось увядшие цветы.",
+        "So'lgan gullarni tashla."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полоть",
+      "p": "verb",
+      "st": "поло́ть",
+      "tr": "o'tamoq, begona o't yulmoq",
+      "a1": [
+        "Бабушка полет грядки.",
+        "Buvim jo'yaklarni o'tayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "прополоть",
+        "uz": "o'tamoq",
+        "pres": [
+          "полю",
+          "полешь",
+          "полет",
+          "полем",
+          "полете",
+          "полют"
+        ],
+        "past": [
+          "полол",
+          "полола",
+          "пололо",
+          "пололи"
+        ]
+      }
+    },
+    {
+      "w": "прополоть",
+      "p": "verb",
+      "st": "прополо́ть",
+      "tr": "o'tab chiqmoq",
+      "a1": [
+        "Мы пропололи огород.",
+        "Biz polizni o'tab chiqdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "полоть",
+        "uz": "o'tab chiqmoq",
+        "fut": [
+          "прополю",
+          "прополешь",
+          "прополет",
+          "прополем",
+          "прополете",
+          "прополют"
+        ],
+        "past": [
+          "прополол",
+          "прополола",
+          "пропололо",
+          "пропололи"
+        ]
+      }
+    },
+    {
+      "w": "вырасти",
+      "p": "verb",
+      "st": "вы́расти",
+      "tr": "o'smoq, o'sib chiqmoq",
+      "a1": [
+        "Дерево выросло большое.",
+        "Daraxt katta bo'lib o'sdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "расти",
+        "uz": "o'smoq",
+        "fut": [
+          "вырасту",
+          "вырастешь",
+          "вырастет",
+          "вырастем",
+          "вырастете",
+          "вырастут"
+        ],
+        "past": [
+          "вырос",
+          "выросла",
+          "выросло",
+          "выросли"
+        ]
+      }
+    },
+    {
+      "w": "расцвести",
+      "p": "verb",
+      "st": "расцвести́",
+      "tr": "gullamoq, gullab ketmoq",
+      "a1": [
+        "Роза расцвела вчера.",
+        "Atirgul kecha gulladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "цвести",
+        "uz": "gullamoq",
+        "fut": [
+          "расцвету",
+          "расцветёшь",
+          "расцветёт",
+          "расцветём",
+          "расцветёте",
+          "расцветут"
+        ],
+        "past": [
+          "расцвёл",
+          "расцвела",
+          "расцвело",
+          "расцвели"
+        ]
+      }
+    },
+    {
+      "w": "вянуть",
+      "p": "verb",
+      "st": "вя́нуть",
+      "tr": "so'limoq",
+      "a1": [
+        "Цветы вянут без воды.",
+        "Gullar suvsiz so'liydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "завянуть",
+        "uz": "so'limoq",
+        "pres": [
+          "вяну",
+          "вянешь",
+          "вянет",
+          "вянем",
+          "вянете",
+          "вянут"
+        ],
+        "past": [
+          "вял",
+          "вяла",
+          "вяло",
+          "вяли"
+        ]
+      }
+    },
+    {
+      "w": "завянуть",
+      "p": "verb",
+      "st": "завя́нуть",
+      "tr": "so'lib qolmoq",
+      "a1": [
+        "Розы уже завяли.",
+        "Atirgullar allaqachon so'lib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вянуть",
+        "uz": "so'lib qolmoq",
+        "fut": [
+          "завяну",
+          "завянешь",
+          "завянет",
+          "завянем",
+          "завянете",
+          "завянут"
+        ],
+        "past": [
+          "завял",
+          "завяла",
+          "завяло",
+          "завяли"
+        ]
+      }
+    },
+    {
+      "w": "копать",
+      "p": "verb",
+      "st": "копа́ть",
+      "tr": "qazimoq, chopmoq",
+      "a1": [
+        "Папа копает грядку.",
+        "Dadam jo'yak qazyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выкопать",
+        "uz": "qazimoq",
+        "pres": [
+          "копаю",
+          "копаешь",
+          "копает",
+          "копаем",
+          "копаете",
+          "копают"
+        ],
+        "past": [
+          "копал",
+          "копала",
+          "копало",
+          "копали"
+        ]
+      }
+    },
+    {
+      "w": "выкопать",
+      "p": "verb",
+      "st": "вы́копать",
+      "tr": "qazib olmoq",
+      "a1": [
+        "Мы выкопали яму.",
+        "Biz chuqur qazidik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "копать",
+        "uz": "qazib olmoq",
+        "fut": [
+          "выкопаю",
+          "выкопаешь",
+          "выкопает",
+          "выкопаем",
+          "выкопаете",
+          "выкопают"
+        ],
+        "past": [
+          "выкопал",
+          "выкопала",
+          "выкопало",
+          "выкопали"
+        ]
+      }
+    },
+    {
+      "w": "распускаться",
+      "p": "verb",
+      "st": "распуска́ться",
+      "tr": "ochilmoq (gul, barg)",
+      "a1": [
+        "Весной распускаются листья.",
+        "Bahorda barglar ochiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "распуститься",
+        "uz": "ochilmoq",
+        "pres": [
+          "распускаюсь",
+          "распускаешься",
+          "распускается",
+          "распускаемся",
+          "распускаетесь",
+          "распускаются"
+        ],
+        "past": [
+          "распускался",
+          "распускалась",
+          "распускалось",
+          "распускались"
+        ]
+      }
+    },
+    {
+      "w": "срубить",
+      "p": "verb",
+      "st": "сруби́ть",
+      "tr": "kesib tashlamoq (daraxt)",
+      "a1": [
+        "Отец срубил старое дерево.",
+        "Dadam eski daraxtni kesib tashladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "рубить",
+        "uz": "kesib tashlamoq",
+        "fut": [
+          "срублю",
+          "срубишь",
+          "срубит",
+          "срубим",
+          "срубите",
+          "срубят"
+        ],
+        "past": [
+          "срубил",
+          "срубила",
+          "срубило",
+          "срубили"
+        ]
+      }
+    },
+    {
+      "w": "подстригать",
+      "p": "verb",
+      "st": "подстрига́ть",
+      "tr": "butamoq, qirqmoq",
+      "a1": [
+        "Садовник подстригает кусты.",
+        "Bog'bon butalarni butayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подстричь",
+        "uz": "butamoq",
+        "pres": [
+          "подстригаю",
+          "подстригаешь",
+          "подстригает",
+          "подстригаем",
+          "подстригаете",
+          "подстригают"
+        ],
+        "past": [
+          "подстригал",
+          "подстригала",
+          "подстригало",
+          "подстригали"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

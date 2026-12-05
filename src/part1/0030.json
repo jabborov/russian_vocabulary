@@ -1,790 +1,1458 @@
 {
- "slug": "countries-and-languages",
- "title": "Страны и языки",
- "title_uz": "Mamlakatlar va tillar",
- "desc": "Countries, continents, nationalities, languages and speaking them.",
- "words": [
-  {
-   "w": "Россия",
-   "p": "noun",
-   "g": "f",
-   "st": "Росси́я",
-   "tr": "Rossiya",
-   "a1": [
-    "Россия — очень большая страна.",
-    "Rossiya — juda katta mamlakat."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Узбекистан",
-   "p": "noun",
-   "g": "m",
-   "st": "Узбекиста́н",
-   "tr": "O'zbekiston",
-   "a1": [
-    "Я живу в Узбекистане.",
-    "Men O'zbekistonda yashayman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Казахстан",
-   "p": "noun",
-   "g": "m",
-   "st": "Казахста́н",
-   "tr": "Qozog'iston",
-   "a1": [
-    "Мой друг из Казахстана.",
-    "Do'stim Qozog'istondan."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Кыргызстан",
-   "p": "noun",
-   "g": "m",
-   "st": "Кыргызста́н",
-   "tr": "Qirg'iziston",
-   "a1": [
-    "В Кыргызстане много гор.",
-    "Qirg'izistonda tog'lar ko'p."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Таджикистан",
-   "p": "noun",
-   "g": "m",
-   "st": "Таджикиста́н",
-   "tr": "Tojikiston",
-   "a1": [
-    "Таджикистан — наш сосед.",
-    "Tojikiston — bizning qo'shnimiz."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Туркменистан",
-   "p": "noun",
-   "g": "m",
-   "st": "Туркмениста́н",
-   "tr": "Turkmaniston",
-   "a1": [
-    "Туркменистан — тёплая страна.",
-    "Turkmaniston — iliq mamlakat."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Турция",
-   "p": "noun",
-   "g": "f",
-   "st": "Ту́рция",
-   "tr": "Turkiya",
-   "a1": [
-    "Летом мы едем в Турцию.",
-    "Yozda biz Turkiyaga boramiz."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Китай",
-   "p": "noun",
-   "g": "m",
-   "st": "Кита́й",
-   "tr": "Xitoy",
-   "a1": [
-    "Китай — большая страна.",
-    "Xitoy — katta mamlakat."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Япония",
-   "p": "noun",
-   "g": "f",
-   "st": "Япо́ния",
-   "tr": "Yaponiya",
-   "a1": [
-    "Япония находится на островах.",
-    "Yaponiya orollarda joylashgan."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Корея",
-   "p": "noun",
-   "g": "f",
-   "st": "Коре́я",
-   "tr": "Koreya",
-   "a1": [
-    "Моя сестра работает в Корее.",
-    "Opam Koreyada ishlaydi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Германия",
-   "p": "noun",
-   "g": "f",
-   "st": "Герма́ния",
-   "tr": "Germaniya",
-   "a1": [
-    "Мой брат учится в Германии.",
-    "Akam Germaniyada o'qiydi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Франция",
-   "p": "noun",
-   "g": "f",
-   "st": "Фра́нция",
-   "tr": "Fransiya",
-   "a1": [
-    "Париж — столица Франции.",
-    "Parij — Fransiya poytaxti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Англия",
-   "p": "noun",
-   "g": "f",
-   "st": "А́нглия",
-   "tr": "Angliya",
-   "a1": [
-    "Он живёт в Англии.",
-    "U Angliyada yashaydi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Америка",
-   "p": "noun",
-   "g": "f",
-   "st": "Аме́рика",
-   "tr": "Amerika",
-   "a1": [
-    "Америка очень далеко.",
-    "Amerika juda uzoqda."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Индия",
-   "p": "noun",
-   "g": "f",
-   "st": "И́ндия",
-   "tr": "Hindiston",
-   "a1": [
-    "Я хочу поехать в Индию.",
-    "Men Hindistonga borishni xohlayman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Италия",
-   "p": "noun",
-   "g": "f",
-   "st": "Ита́лия",
-   "tr": "Italiya",
-   "a1": [
-    "Рим — столица Италии.",
-    "Rim — Italiya poytaxti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Испания",
-   "p": "noun",
-   "g": "f",
-   "st": "Испа́ния",
-   "tr": "Ispaniya",
-   "a1": [
-    "Летом в Испании очень жарко.",
-    "Yozda Ispaniyada juda issiq."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Европа",
-   "p": "noun",
-   "g": "f",
-   "st": "Евро́па",
-   "tr": "Yevropa",
-   "a1": [
-    "Франция находится в Европе.",
-    "Fransiya Yevropada joylashgan."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Азия",
-   "p": "noun",
-   "g": "f",
-   "st": "А́зия",
-   "tr": "Osiyo",
-   "a1": [
-    "Узбекистан находится в Азии.",
-    "O'zbekiston Osiyoda joylashgan."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "Африка",
-   "p": "noun",
-   "g": "f",
-   "st": "А́фрика",
-   "tr": "Afrika",
-   "a1": [
-    "Египет находится в Африке.",
-    "Misr Afrikada joylashgan."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "русский",
-   "p": "adjective",
-   "st": "ру́сский",
-   "tr": "rus, ruscha (rus tili)",
-   "a1": [
-    "Русский язык очень красивый.",
-    "Rus tili juda chiroyli."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "узбекский",
-   "p": "adjective",
-   "st": "узбе́кский",
-   "tr": "o'zbek, o'zbekcha (o'zbek tili)",
-   "a1": [
-    "Мой родной язык — узбекский.",
-    "Mening ona tilim — o'zbek tili."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "английский",
-   "p": "adjective",
-   "st": "англи́йский",
-   "tr": "ingliz, inglizcha (ingliz tili)",
-   "a1": [
-    "Я изучаю английский язык.",
-    "Men ingliz tilini o'rganyapman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "немецкий",
-   "p": "adjective",
-   "st": "неме́цкий",
-   "tr": "nemis, nemischa (nemis tili)",
-   "a1": [
-    "Немецкий язык трудный.",
-    "Nemis tili qiyin."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "французский",
-   "p": "adjective",
-   "st": "францу́зский",
-   "tr": "fransuz, fransuzcha (fransuz tili)",
-   "a1": [
-    "Она знает французский язык.",
-    "U fransuz tilini biladi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "китайский",
-   "p": "adjective",
-   "st": "кита́йский",
-   "tr": "xitoy, xitoycha (xitoy tili)",
-   "a1": [
-    "Китайский язык очень трудный.",
-    "Xitoy tili juda qiyin."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "турецкий",
-   "p": "adjective",
-   "st": "туре́цкий",
-   "tr": "turk, turkcha (turk tili)",
-   "a1": [
-    "Я понимаю турецкий язык.",
-    "Men turk tilini tushunaman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "арабский",
-   "p": "adjective",
-   "st": "ара́бский",
-   "tr": "arab, arabcha (arab tili)",
-   "a1": [
-    "Брат изучает арабский язык.",
-    "Akam arab tilini o'rganyapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "по-русски",
-   "p": "adverb",
-   "st": "по-ру́сски",
-   "tr": "ruscha, rus tilida",
-   "a1": [
-    "Вы говорите по-русски?",
-    "Siz ruscha gaplashasizmi?"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "по-узбекски",
-   "p": "adverb",
-   "st": "по-узбе́кски",
-   "tr": "o'zbekcha, o'zbek tilida",
-   "a1": [
-    "Мама говорит по-узбекски.",
-    "Onam o'zbekcha gapiradi."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "по-английски",
-   "p": "adverb",
-   "st": "по-англи́йски",
-   "tr": "inglizcha, ingliz tilida",
-   "a1": [
-    "Я немного говорю по-английски.",
-    "Men biroz inglizcha gapiraman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "узбек",
-   "p": "noun",
-   "g": "m",
-   "st": "узбе́к",
-   "tr": "o'zbek",
-   "a1": [
-    "Мой друг — узбек.",
-    "Do'stim — o'zbek."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "иностранец",
-   "p": "noun",
-   "g": "m",
-   "st": "иностра́нец",
-   "tr": "chet ellik, xorijlik",
-   "a1": [
-    "В городе много иностранцев.",
-    "Shaharda chet elliklar ko'p."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "мир",
-   "p": "noun",
-   "g": "m",
-   "st": "мир",
-   "tr": "dunyo; tinchlik",
-   "a1": [
-    "Мир очень большой.",
-    "Dunyo juda katta."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "государство",
-   "p": "noun",
-   "g": "n",
-   "st": "госуда́рство",
-   "tr": "davlat",
-   "a1": [
-    "Узбекистан — молодое государство.",
-    "O'zbekiston — yosh davlat."
-   ],
-   "syn": [
-    "страна"
-   ],
-   "ant": []
-  },
-  {
-   "w": "столица",
-   "p": "noun",
-   "g": "f",
-   "st": "столи́ца",
-   "tr": "poytaxt",
-   "a1": [
-    "Ташкент — столица Узбекистана.",
-    "Toshkent — O'zbekiston poytaxti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "родина",
-   "p": "noun",
-   "g": "f",
-   "st": "ро́дина",
-   "tr": "vatan, ona yurt",
-   "a1": [
-    "Узбекистан — моя родина.",
-    "O'zbekiston — mening vatanim."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "народ",
-   "p": "noun",
-   "g": "m",
-   "st": "наро́д",
-   "tr": "xalq",
-   "a1": [
-    "Это добрый народ.",
-    "Bu mehribon xalq."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "национальность",
-   "p": "noun",
-   "g": "f",
-   "st": "национа́льность",
-   "tr": "millat",
-   "a1": [
-    "Кто вы по национальности?",
-    "Siz qaysi millatdansiz?"
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "язык",
-   "p": "noun",
-   "g": "m",
-   "st": "язы́к",
-   "tr": "til",
-   "a1": [
-    "Я знаю два языка.",
-    "Men ikki tilni bilaman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "население",
-   "p": "noun",
-   "g": "n",
-   "st": "населе́ние",
-   "tr": "aholi",
-   "a1": [
-    "В Китае большое население.",
-    "Xitoyda aholi juda ko'p."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "флаг",
-   "p": "noun",
-   "g": "m",
-   "st": "флаг",
-   "tr": "bayroq",
-   "a1": [
-    "Это флаг Узбекистана.",
-    "Bu O'zbekiston bayrog'i."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "гражданин",
-   "p": "noun",
-   "g": "m",
-   "st": "граждани́н",
-   "tr": "fuqaro",
-   "a1": [
-    "Я гражданин Узбекистана.",
-    "Men O'zbekiston fuqarosiman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "алфавит",
-   "p": "noun",
-   "g": "m",
-   "st": "алфави́т",
-   "tr": "alifbo",
-   "a1": [
-    "В русском алфавите тридцать три буквы.",
-    "Rus alifbosida o'ttiz uchta harf bor."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "акцент",
-   "p": "noun",
-   "g": "m",
-   "st": "акце́нт",
-   "tr": "aksent, chetcha talaffuz",
-   "a1": [
-    "У него сильный акцент.",
-    "Uning aksenti kuchli."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "иностранный",
-   "p": "adjective",
-   "st": "иностра́нный",
-   "tr": "chet el, xorijiy",
-   "a1": [
-    "Я изучаю иностранный язык.",
-    "Men chet tilini o'rganyapman."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "государственный",
-   "p": "adjective",
-   "st": "госуда́рственный",
-   "tr": "davlat (davlatga oid)",
-   "a1": [
-    "Узбекский — государственный язык.",
-    "O'zbek tili — davlat tili."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "местный",
-   "p": "adjective",
-   "st": "ме́стный",
-   "tr": "mahalliy",
-   "a1": [
-    "Это местный рынок.",
-    "Bu mahalliy bozor."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "японский",
-   "p": "adjective",
-   "st": "япо́нский",
-   "tr": "yapon, yaponcha (yapon tili)",
-   "a1": [
-    "Он изучает японский язык.",
-    "U yapon tilini o'rganyapti."
-   ],
-   "syn": [],
-   "ant": []
-  },
-  {
-   "w": "называться",
-   "p": "verb",
-   "st": "называ́ться",
-   "tr": "deb atalmoq, nomlanmoq",
-   "a1": [
-    "Как называется эта страна?",
-    "Bu mamlakat qanday ataladi?"
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "",
-    "uz": "deb atalmoq",
-    "pres": [
-     "называюсь",
-     "называешься",
-     "называется",
-     "называемся",
-     "называетесь",
-     "называются"
-    ],
-    "past": [
-     "назывался",
-     "называлась",
-     "называлось",
-     "назывались"
-    ],
-    "uz_forms": {
-     "pres": [
-      "men … deb atalaman",
-      "sen … deb atalasan",
-      "u … deb ataladi",
-      "biz … deb atalamiz",
-      "siz … deb atalasiz",
-      "ular … deb ataladilar"
-     ],
-     "past": [
-      "men … deb atalardim",
-      "sen … deb atalarding",
-      "u … deb atalardi",
-      "biz … deb atalardik",
-      "siz … deb atalardingiz",
-      "ular … deb atalardilar"
-     ],
-     "fut": [
-      "men … deb ataladigan bo'laman",
-      "sen … deb ataladigan bo'lasan",
-      "u … deb ataladigan bo'ladi",
-      "biz … deb ataladigan bo'lamiz",
-      "siz … deb ataladigan bo'lasiz",
-      "ular … deb ataladigan bo'ladilar"
-     ]
+  "slug": "countries-and-languages",
+  "title": "Страны и языки",
+  "title_uz": "Mamlakatlar va tillar",
+  "desc": "Countries, continents, nationalities, languages and speaking them.",
+  "words": [
+    {
+      "w": "Россия",
+      "p": "noun",
+      "g": "f",
+      "st": "Росси́я",
+      "tr": "Rossiya",
+      "a1": [
+        "Россия — очень большая страна.",
+        "Rossiya — juda katta mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Узбекистан",
+      "p": "noun",
+      "g": "m",
+      "st": "Узбекиста́н",
+      "tr": "O'zbekiston",
+      "a1": [
+        "Я живу в Узбекистане.",
+        "Men O'zbekistonda yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Казахстан",
+      "p": "noun",
+      "g": "m",
+      "st": "Казахста́н",
+      "tr": "Qozog'iston",
+      "a1": [
+        "Мой друг из Казахстана.",
+        "Do'stim Qozog'istondan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Кыргызстан",
+      "p": "noun",
+      "g": "m",
+      "st": "Кыргызста́н",
+      "tr": "Qirg'iziston",
+      "a1": [
+        "В Кыргызстане много гор.",
+        "Qirg'izistonda tog'lar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Таджикистан",
+      "p": "noun",
+      "g": "m",
+      "st": "Таджикиста́н",
+      "tr": "Tojikiston",
+      "a1": [
+        "Таджикистан — наш сосед.",
+        "Tojikiston — bizning qo'shnimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Туркменистан",
+      "p": "noun",
+      "g": "m",
+      "st": "Туркмениста́н",
+      "tr": "Turkmaniston",
+      "a1": [
+        "Туркменистан — тёплая страна.",
+        "Turkmaniston — iliq mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Турция",
+      "p": "noun",
+      "g": "f",
+      "st": "Ту́рция",
+      "tr": "Turkiya",
+      "a1": [
+        "Летом мы едем в Турцию.",
+        "Yozda biz Turkiyaga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Китай",
+      "p": "noun",
+      "g": "m",
+      "st": "Кита́й",
+      "tr": "Xitoy",
+      "a1": [
+        "Китай — большая страна.",
+        "Xitoy — katta mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Япония",
+      "p": "noun",
+      "g": "f",
+      "st": "Япо́ния",
+      "tr": "Yaponiya",
+      "a1": [
+        "Япония находится на островах.",
+        "Yaponiya orollarda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Корея",
+      "p": "noun",
+      "g": "f",
+      "st": "Коре́я",
+      "tr": "Koreya",
+      "a1": [
+        "Моя сестра работает в Корее.",
+        "Opam Koreyada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Германия",
+      "p": "noun",
+      "g": "f",
+      "st": "Герма́ния",
+      "tr": "Germaniya",
+      "a1": [
+        "Мой брат учится в Германии.",
+        "Akam Germaniyada o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Франция",
+      "p": "noun",
+      "g": "f",
+      "st": "Фра́нция",
+      "tr": "Fransiya",
+      "a1": [
+        "Париж — столица Франции.",
+        "Parij — Fransiya poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Англия",
+      "p": "noun",
+      "g": "f",
+      "st": "А́нглия",
+      "tr": "Angliya",
+      "a1": [
+        "Он живёт в Англии.",
+        "U Angliyada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Америка",
+      "p": "noun",
+      "g": "f",
+      "st": "Аме́рика",
+      "tr": "Amerika",
+      "a1": [
+        "Америка очень далеко.",
+        "Amerika juda uzoqda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Индия",
+      "p": "noun",
+      "g": "f",
+      "st": "И́ндия",
+      "tr": "Hindiston",
+      "a1": [
+        "Я хочу поехать в Индию.",
+        "Men Hindistonga borishni xohlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Италия",
+      "p": "noun",
+      "g": "f",
+      "st": "Ита́лия",
+      "tr": "Italiya",
+      "a1": [
+        "Рим — столица Италии.",
+        "Rim — Italiya poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Испания",
+      "p": "noun",
+      "g": "f",
+      "st": "Испа́ния",
+      "tr": "Ispaniya",
+      "a1": [
+        "Летом в Испании очень жарко.",
+        "Yozda Ispaniyada juda issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Европа",
+      "p": "noun",
+      "g": "f",
+      "st": "Евро́па",
+      "tr": "Yevropa",
+      "a1": [
+        "Франция находится в Европе.",
+        "Fransiya Yevropada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Азия",
+      "p": "noun",
+      "g": "f",
+      "st": "А́зия",
+      "tr": "Osiyo",
+      "a1": [
+        "Узбекистан находится в Азии.",
+        "O'zbekiston Osiyoda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Африка",
+      "p": "noun",
+      "g": "f",
+      "st": "А́фрика",
+      "tr": "Afrika",
+      "a1": [
+        "Египет находится в Африке.",
+        "Misr Afrikada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "русский",
+      "p": "adjective",
+      "st": "ру́сский",
+      "tr": "rus, ruscha (rus tili)",
+      "a1": [
+        "Русский язык очень красивый.",
+        "Rus tili juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "узбекский",
+      "p": "adjective",
+      "st": "узбе́кский",
+      "tr": "o'zbek, o'zbekcha (o'zbek tili)",
+      "a1": [
+        "Мой родной язык — узбекский.",
+        "Mening ona tilim — o'zbek tili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "английский",
+      "p": "adjective",
+      "st": "англи́йский",
+      "tr": "ingliz, inglizcha (ingliz tili)",
+      "a1": [
+        "Я изучаю английский язык.",
+        "Men ingliz tilini o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "немецкий",
+      "p": "adjective",
+      "st": "неме́цкий",
+      "tr": "nemis, nemischa (nemis tili)",
+      "a1": [
+        "Немецкий язык трудный.",
+        "Nemis tili qiyin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "французский",
+      "p": "adjective",
+      "st": "францу́зский",
+      "tr": "fransuz, fransuzcha (fransuz tili)",
+      "a1": [
+        "Она знает французский язык.",
+        "U fransuz tilini biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "китайский",
+      "p": "adjective",
+      "st": "кита́йский",
+      "tr": "xitoy, xitoycha (xitoy tili)",
+      "a1": [
+        "Китайский язык очень трудный.",
+        "Xitoy tili juda qiyin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "турецкий",
+      "p": "adjective",
+      "st": "туре́цкий",
+      "tr": "turk, turkcha (turk tili)",
+      "a1": [
+        "Я понимаю турецкий язык.",
+        "Men turk tilini tushunaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арабский",
+      "p": "adjective",
+      "st": "ара́бский",
+      "tr": "arab, arabcha (arab tili)",
+      "a1": [
+        "Брат изучает арабский язык.",
+        "Akam arab tilini o'rganyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по-русски",
+      "p": "adverb",
+      "st": "по-ру́сски",
+      "tr": "ruscha, rus tilida",
+      "a1": [
+        "Вы говорите по-русски?",
+        "Siz ruscha gaplashasizmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по-узбекски",
+      "p": "adverb",
+      "st": "по-узбе́кски",
+      "tr": "o'zbekcha, o'zbek tilida",
+      "a1": [
+        "Мама говорит по-узбекски.",
+        "Onam o'zbekcha gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по-английски",
+      "p": "adverb",
+      "st": "по-англи́йски",
+      "tr": "inglizcha, ingliz tilida",
+      "a1": [
+        "Я немного говорю по-английски.",
+        "Men biroz inglizcha gapiraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "узбек",
+      "p": "noun",
+      "g": "m",
+      "st": "узбе́к",
+      "tr": "o'zbek",
+      "a1": [
+        "Мой друг — узбек.",
+        "Do'stim — o'zbek."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иностранец",
+      "p": "noun",
+      "g": "m",
+      "st": "иностра́нец",
+      "tr": "chet ellik, xorijlik",
+      "a1": [
+        "В городе много иностранцев.",
+        "Shaharda chet elliklar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мир",
+      "p": "noun",
+      "g": "m",
+      "st": "мир",
+      "tr": "dunyo; tinchlik",
+      "a1": [
+        "Мир очень большой.",
+        "Dunyo juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "государство",
+      "p": "noun",
+      "g": "n",
+      "st": "госуда́рство",
+      "tr": "davlat",
+      "a1": [
+        "Узбекистан — молодое государство.",
+        "O'zbekiston — yosh davlat."
+      ],
+      "syn": [
+        "страна"
+      ],
+      "ant": []
+    },
+    {
+      "w": "столица",
+      "p": "noun",
+      "g": "f",
+      "st": "столи́ца",
+      "tr": "poytaxt",
+      "a1": [
+        "Ташкент — столица Узбекистана.",
+        "Toshkent — O'zbekiston poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "родина",
+      "p": "noun",
+      "g": "f",
+      "st": "ро́дина",
+      "tr": "vatan, ona yurt",
+      "a1": [
+        "Узбекистан — моя родина.",
+        "O'zbekiston — mening vatanim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "народ",
+      "p": "noun",
+      "g": "m",
+      "st": "наро́д",
+      "tr": "xalq",
+      "a1": [
+        "Это добрый народ.",
+        "Bu mehribon xalq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "национальность",
+      "p": "noun",
+      "g": "f",
+      "st": "национа́льность",
+      "tr": "millat",
+      "a1": [
+        "Кто вы по национальности?",
+        "Siz qaysi millatdansiz?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "язык",
+      "p": "noun",
+      "g": "m",
+      "st": "язы́к",
+      "tr": "til",
+      "a1": [
+        "Я знаю два языка.",
+        "Men ikki tilni bilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "население",
+      "p": "noun",
+      "g": "n",
+      "st": "населе́ние",
+      "tr": "aholi",
+      "a1": [
+        "В Китае большое население.",
+        "Xitoyda aholi juda ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "флаг",
+      "p": "noun",
+      "g": "m",
+      "st": "флаг",
+      "tr": "bayroq",
+      "a1": [
+        "Это флаг Узбекистана.",
+        "Bu O'zbekiston bayrog'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гражданин",
+      "p": "noun",
+      "g": "m",
+      "st": "граждани́н",
+      "tr": "fuqaro",
+      "a1": [
+        "Я гражданин Узбекистана.",
+        "Men O'zbekiston fuqarosiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "алфавит",
+      "p": "noun",
+      "g": "m",
+      "st": "алфави́т",
+      "tr": "alifbo",
+      "a1": [
+        "В русском алфавите тридцать три буквы.",
+        "Rus alifbosida o'ttiz uchta harf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акцент",
+      "p": "noun",
+      "g": "m",
+      "st": "акце́нт",
+      "tr": "aksent, chetcha talaffuz",
+      "a1": [
+        "У него сильный акцент.",
+        "Uning aksenti kuchli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иностранный",
+      "p": "adjective",
+      "st": "иностра́нный",
+      "tr": "chet el, xorijiy",
+      "a1": [
+        "Я изучаю иностранный язык.",
+        "Men chet tilini o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "государственный",
+      "p": "adjective",
+      "st": "госуда́рственный",
+      "tr": "davlat (davlatga oid)",
+      "a1": [
+        "Узбекский — государственный язык.",
+        "O'zbek tili — davlat tili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "местный",
+      "p": "adjective",
+      "st": "ме́стный",
+      "tr": "mahalliy",
+      "a1": [
+        "Это местный рынок.",
+        "Bu mahalliy bozor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "японский",
+      "p": "adjective",
+      "st": "япо́нский",
+      "tr": "yapon, yaponcha (yapon tili)",
+      "a1": [
+        "Он изучает японский язык.",
+        "U yapon tilini o'rganyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "называться",
+      "p": "verb",
+      "st": "называ́ться",
+      "tr": "deb atalmoq, nomlanmoq",
+      "a1": [
+        "Как называется эта страна?",
+        "Bu mamlakat qanday ataladi?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "deb atalmoq",
+        "pres": [
+          "называюсь",
+          "называешься",
+          "называется",
+          "называемся",
+          "называетесь",
+          "называются"
+        ],
+        "past": [
+          "назывался",
+          "называлась",
+          "называлось",
+          "назывались"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men … deb atalaman",
+            "sen … deb atalasan",
+            "u … deb ataladi",
+            "biz … deb atalamiz",
+            "siz … deb atalasiz",
+            "ular … deb ataladilar"
+          ],
+          "past": [
+            "men … deb atalardim",
+            "sen … deb atalarding",
+            "u … deb atalardi",
+            "biz … deb atalardik",
+            "siz … deb atalardingiz",
+            "ular … deb atalardilar"
+          ],
+          "fut": [
+            "men … deb ataladigan bo'laman",
+            "sen … deb ataladigan bo'lasan",
+            "u … deb ataladigan bo'ladi",
+            "biz … deb ataladigan bo'lamiz",
+            "siz … deb ataladigan bo'lasiz",
+            "ular … deb ataladigan bo'ladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "граничить",
+      "p": "verb",
+      "st": "грани́чить",
+      "tr": "chegaradosh bo'lmoq",
+      "a1": [
+        "Узбекистан граничит с Казахстаном.",
+        "O'zbekiston Qozog'iston bilan chegaradosh."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chegaradosh bo'lmoq",
+        "pres": [
+          "граничу",
+          "граничишь",
+          "граничит",
+          "граничим",
+          "граничите",
+          "граничат"
+        ],
+        "past": [
+          "граничил",
+          "граничила",
+          "граничило",
+          "граничили"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men chegaradoshman",
+            "sen chegaradoshsan",
+            "u chegaradosh",
+            "biz chegaradoshmiz",
+            "siz chegaradoshsiz",
+            "ular chegaradoshlar"
+          ],
+          "past": [
+            "men chegaradosh edim",
+            "sen chegaradosh eding",
+            "u chegaradosh edi",
+            "biz chegaradosh edik",
+            "siz chegaradosh edingiz",
+            "ular chegaradosh edilar"
+          ],
+          "fut": [
+            "men chegaradosh bo'laman",
+            "sen chegaradosh bo'lasan",
+            "u chegaradosh bo'ladi",
+            "biz chegaradosh bo'lamiz",
+            "siz chegaradosh bo'lasiz",
+            "ular chegaradosh bo'ladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "произносить",
+      "p": "verb",
+      "st": "произноси́ть",
+      "tr": "talaffuz qilmoq",
+      "a1": [
+        "Как произносить это слово?",
+        "Bu so'z qanday talaffuz qilinadi?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "произнести",
+        "uz": "talaffuz qilmoq",
+        "pres": [
+          "произношу",
+          "произносишь",
+          "произносит",
+          "произносим",
+          "произносите",
+          "произносят"
+        ],
+        "past": [
+          "произносил",
+          "произносила",
+          "произносило",
+          "произносили"
+        ]
+      }
+    },
+    {
+      "w": "свободно",
+      "p": "adverb",
+      "st": "свобо́дно",
+      "tr": "erkin, ravon (gapirmoq)",
+      "a1": [
+        "Он свободно говорит по-русски.",
+        "U ruscha ravon gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Афганистан",
+      "p": "noun",
+      "g": "m",
+      "st": "Афганиста́н",
+      "tr": "Afg'oniston",
+      "a1": [
+        "Афганистан граничит с Узбекистаном.",
+        "Afg'oniston O'zbekiston bilan chegaradosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Пакистан",
+      "p": "noun",
+      "g": "m",
+      "st": "Пакиста́н",
+      "tr": "Pokiston",
+      "a1": [
+        "Пакистан находится в Азии.",
+        "Pokiston Osiyoda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Иран",
+      "p": "noun",
+      "g": "m",
+      "st": "Ира́н",
+      "tr": "Eron",
+      "a1": [
+        "Мой друг был в Иране.",
+        "Do'stim Eronda bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Египет",
+      "p": "noun",
+      "g": "m",
+      "st": "Еги́пет",
+      "tr": "Misr",
+      "a1": [
+        "В Египте очень жарко.",
+        "Misrda juda issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Канада",
+      "p": "noun",
+      "g": "f",
+      "st": "Кана́да",
+      "tr": "Kanada",
+      "a1": [
+        "Канада — большая страна.",
+        "Kanada — katta mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Бразилия",
+      "p": "noun",
+      "g": "f",
+      "st": "Брази́лия",
+      "tr": "Braziliya",
+      "a1": [
+        "Бразилия находится в Америке.",
+        "Braziliya Amerikada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Австралия",
+      "p": "noun",
+      "g": "f",
+      "st": "Австра́лия",
+      "tr": "Avstraliya",
+      "a1": [
+        "Австралия очень далеко.",
+        "Avstraliya juda uzoqda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Украина",
+      "p": "noun",
+      "g": "f",
+      "st": "Украи́на",
+      "tr": "Ukraina",
+      "a1": [
+        "Мой дядя живёт в Украине.",
+        "Amakim Ukrainada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Беларусь",
+      "p": "noun",
+      "g": "f",
+      "st": "Белару́сь",
+      "tr": "Belarus",
+      "a1": [
+        "Беларусь находится в Европе.",
+        "Belarus Yevropada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Азербайджан",
+      "p": "noun",
+      "g": "m",
+      "st": "Азербайджа́н",
+      "tr": "Ozarbayjon",
+      "a1": [
+        "Я был в Азербайджане.",
+        "Men Ozarbayjonda bo'lganman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Грузия",
+      "p": "noun",
+      "g": "f",
+      "st": "Гру́зия",
+      "tr": "Gruziya",
+      "a1": [
+        "Грузия — красивая страна.",
+        "Gruziya — chiroyli mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Армения",
+      "p": "noun",
+      "g": "f",
+      "st": "Арме́ния",
+      "tr": "Armaniston",
+      "a1": [
+        "Армения — маленькая страна.",
+        "Armaniston — kichik mamlakat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Польша",
+      "p": "noun",
+      "g": "f",
+      "st": "По́льша",
+      "tr": "Polsha",
+      "a1": [
+        "Сестра учится в Польше.",
+        "Opam Polshada o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Монголия",
+      "p": "noun",
+      "g": "f",
+      "st": "Монго́лия",
+      "tr": "Mo'g'uliston",
+      "a1": [
+        "Монголия граничит с Китаем.",
+        "Mo'g'uliston Xitoy bilan chegaradosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Великобритания",
+      "p": "noun",
+      "g": "f",
+      "st": "Великобрита́ния",
+      "tr": "Buyuk Britaniya",
+      "a1": [
+        "Он живёт в Великобритании.",
+        "U Buyuk Britaniyada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Лондон",
+      "p": "noun",
+      "g": "m",
+      "st": "Ло́ндон",
+      "tr": "London",
+      "a1": [
+        "Лондон — столица Англии.",
+        "London — Angliyaning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Париж",
+      "p": "noun",
+      "g": "m",
+      "st": "Пари́ж",
+      "tr": "Parij",
+      "a1": [
+        "Париж — очень красивый город.",
+        "Parij — juda chiroyli shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Берлин",
+      "p": "noun",
+      "g": "m",
+      "st": "Берли́н",
+      "tr": "Berlin",
+      "a1": [
+        "Берлин — столица Германии.",
+        "Berlin — Germaniyaning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Пекин",
+      "p": "noun",
+      "g": "m",
+      "st": "Пеки́н",
+      "tr": "Pekin",
+      "a1": [
+        "Пекин — столица Китая.",
+        "Pekin — Xitoyning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Токио",
+      "p": "noun",
+      "g": "m",
+      "st": "То́кио",
+      "tr": "Tokio",
+      "a1": [
+        "Токио — очень большой город.",
+        "Tokio — juda katta shahar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Сеул",
+      "p": "noun",
+      "g": "m",
+      "st": "Сеу́л",
+      "tr": "Seul",
+      "a1": [
+        "Мой брат работает в Сеуле.",
+        "Akam Seulda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Анкара",
+      "p": "noun",
+      "g": "f",
+      "st": "Анкара́",
+      "tr": "Anqara",
+      "a1": [
+        "Анкара — столица Турции.",
+        "Anqara — Turkiyaning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Астана",
+      "p": "noun",
+      "g": "f",
+      "st": "Аста́на",
+      "tr": "Astana",
+      "a1": [
+        "Астана — столица Казахстана.",
+        "Astana — Qozog'istonning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Бишкек",
+      "p": "noun",
+      "g": "m",
+      "st": "Бишке́к",
+      "tr": "Bishkek",
+      "a1": [
+        "Бишкек — столица Кыргызстана.",
+        "Bishkek — Qirg'izistonning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Душанбе",
+      "p": "noun",
+      "g": "m",
+      "st": "Душанбе́",
+      "tr": "Dushanbe",
+      "a1": [
+        "Душанбе — столица Таджикистана.",
+        "Dushanbe — Tojikistonning poytaxti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "американец",
+      "p": "noun",
+      "g": "m",
+      "st": "америка́нец",
+      "tr": "amerikalik",
+      "a1": [
+        "Мой сосед — американец.",
+        "Qo'shnim — amerikalik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "англичанин",
+      "p": "noun",
+      "g": "m",
+      "st": "англича́нин",
+      "tr": "ingliz",
+      "a1": [
+        "Он англичанин из Лондона.",
+        "U londonlik ingliz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "немец",
+      "p": "noun",
+      "g": "m",
+      "st": "не́мец",
+      "tr": "nemis",
+      "a1": [
+        "Наш учитель — немец.",
+        "O'qituvchimiz — nemis."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "француз",
+      "p": "noun",
+      "g": "m",
+      "st": "францу́з",
+      "tr": "fransuz",
+      "a1": [
+        "Этот француз говорит по-русски.",
+        "Bu fransuz ruscha gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "китаец",
+      "p": "noun",
+      "g": "m",
+      "st": "кита́ец",
+      "tr": "xitoylik",
+      "a1": [
+        "Китаец продаёт чай.",
+        "Xitoylik choy sotyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "японец",
+      "p": "noun",
+      "g": "m",
+      "st": "япо́нец",
+      "tr": "yapon",
+      "a1": [
+        "Японец живёт в Токио.",
+        "Yapon Tokioda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кореец",
+      "p": "noun",
+      "g": "m",
+      "st": "коре́ец",
+      "tr": "koreys",
+      "a1": [
+        "Мой друг — кореец.",
+        "Do'stim — koreys."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "казах",
+      "p": "noun",
+      "g": "m",
+      "st": "каза́х",
+      "tr": "qozoq",
+      "a1": [
+        "Он казах из Астаны.",
+        "U astanalik qozoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таджик",
+      "p": "noun",
+      "g": "m",
+      "st": "таджи́к",
+      "tr": "tojik",
+      "a1": [
+        "Мой сосед — таджик.",
+        "Qo'shnim — tojik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "турок",
+      "p": "noun",
+      "g": "m",
+      "st": "ту́рок",
+      "tr": "turk",
+      "a1": [
+        "Этот турок работает здесь.",
+        "Bu turk shu yerda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "араб",
+      "p": "noun",
+      "g": "m",
+      "st": "ара́б",
+      "tr": "arab",
+      "a1": [
+        "Араб говорит по-арабски.",
+        "Arab arabcha gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "узбечка",
+      "p": "noun",
+      "g": "f",
+      "st": "узбе́чка",
+      "tr": "o'zbek ayol, o'zbek qiz",
+      "a1": [
+        "Моя мама — узбечка.",
+        "Onam — o'zbek ayol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "россиянин",
+      "p": "noun",
+      "g": "m",
+      "st": "россия́нин",
+      "tr": "rossiyalik, Rossiya fuqarosi",
+      "a1": [
+        "Он россиянин, но живёт здесь.",
+        "U rossiyalik, lekin shu yerda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иностранка",
+      "p": "noun",
+      "g": "f",
+      "st": "иностра́нка",
+      "tr": "chet ellik ayol",
+      "a1": [
+        "Эта иностранка говорит по-узбекски.",
+        "Bu chet ellik ayol o'zbekcha gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "испанский",
+      "p": "adjective",
+      "st": "испа́нский",
+      "tr": "ispan, ispancha (ispan tili)",
+      "a1": [
+        "Я учу испанский язык.",
+        "Men ispan tilini o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "итальянский",
+      "p": "adjective",
+      "st": "италья́нский",
+      "tr": "italyan, italyancha (italyan tili)",
+      "a1": [
+        "Итальянский язык очень красивый.",
+        "Italyan tili juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корейский",
+      "p": "adjective",
+      "st": "коре́йский",
+      "tr": "koreys, koreyscha (koreys tili)",
+      "a1": [
+        "Сестра знает корейский язык.",
+        "Opam koreys tilini biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "казахский",
+      "p": "adjective",
+      "st": "каза́хский",
+      "tr": "qozoq, qozoqcha (qozoq tili)",
+      "a1": [
+        "Казахский язык похож на узбекский.",
+        "Qozoq tili o'zbek tiliga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таджикский",
+      "p": "adjective",
+      "st": "таджи́кский",
+      "tr": "tojik, tojikcha (tojik tili)",
+      "a1": [
+        "Бабушка говорит на таджикском языке.",
+        "Buvim tojik tilida gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "персидский",
+      "p": "adjective",
+      "st": "перси́дский",
+      "tr": "fors, forscha (fors tili)",
+      "a1": [
+        "Он учит персидский язык.",
+        "U fors tilini o'rganyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "родной язык",
+      "p": "noun",
+      "g": "m",
+      "st": "родно́й язы́к",
+      "tr": "ona tili",
+      "a1": [
+        "Мой родной язык — узбекский.",
+        "Mening ona tilim — o'zbek tili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Средняя Азия",
+      "p": "noun",
+      "g": "f",
+      "st": "Сре́дняя А́зия",
+      "tr": "O'rta Osiyo",
+      "a1": [
+        "Узбекистан находится в Средней Азии.",
+        "O'zbekiston O'rta Osiyoda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Южная Америка",
+      "p": "noun",
+      "g": "f",
+      "st": "Ю́жная Аме́рика",
+      "tr": "Janubiy Amerika",
+      "a1": [
+        "Бразилия находится в Южной Америке.",
+        "Braziliya Janubiy Amerikada joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "европейский",
+      "p": "adjective",
+      "st": "европе́йский",
+      "tr": "Yevropa (Yevropaga oid), yevropacha",
+      "a1": [
+        "Париж — европейский город.",
+        "Parij — Yevropa shahri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "азиатский",
+      "p": "adjective",
+      "st": "азиа́тский",
+      "tr": "Osiyo (Osiyoga oid)",
+      "a1": [
+        "Китай — азиатская страна.",
+        "Xitoy — Osiyo mamlakati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мировой",
+      "p": "adjective",
+      "st": "мирово́й",
+      "tr": "jahon, dunyo (dunyoga oid)",
+      "a1": [
+        "Английский — мировой язык.",
+        "Ingliz tili — jahon tili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зарубежный",
+      "p": "adjective",
+      "st": "зарубе́жный",
+      "tr": "xorijiy, chet el",
+      "a1": [
+        "Я люблю зарубежные фильмы.",
+        "Men xorijiy filmlarni yaxshi ko'raman."
+      ],
+      "syn": [
+        "иностранный"
+      ],
+      "ant": []
     }
-   }
-  },
-  {
-   "w": "граничить",
-   "p": "verb",
-   "st": "грани́чить",
-   "tr": "chegaradosh bo'lmoq",
-   "a1": [
-    "Узбекистан граничит с Казахстаном.",
-    "O'zbekiston Qozog'iston bilan chegaradosh."
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "",
-    "uz": "chegaradosh bo'lmoq",
-    "pres": [
-     "граничу",
-     "граничишь",
-     "граничит",
-     "граничим",
-     "граничите",
-     "граничат"
-    ],
-    "past": [
-     "граничил",
-     "граничила",
-     "граничило",
-     "граничили"
-    ],
-    "uz_forms": {
-     "pres": [
-      "men chegaradoshman",
-      "sen chegaradoshsan",
-      "u chegaradosh",
-      "biz chegaradoshmiz",
-      "siz chegaradoshsiz",
-      "ular chegaradoshlar"
-     ],
-     "past": [
-      "men chegaradosh edim",
-      "sen chegaradosh eding",
-      "u chegaradosh edi",
-      "biz chegaradosh edik",
-      "siz chegaradosh edingiz",
-      "ular chegaradosh edilar"
-     ],
-     "fut": [
-      "men chegaradosh bo'laman",
-      "sen chegaradosh bo'lasan",
-      "u chegaradosh bo'ladi",
-      "biz chegaradosh bo'lamiz",
-      "siz chegaradosh bo'lasiz",
-      "ular chegaradosh bo'ladilar"
-     ]
-    }
-   }
-  },
-  {
-   "w": "произносить",
-   "p": "verb",
-   "st": "произноси́ть",
-   "tr": "talaffuz qilmoq",
-   "a1": [
-    "Как произносить это слово?",
-    "Bu so'z qanday talaffuz qilinadi?"
-   ],
-   "syn": [],
-   "ant": [],
-   "verb": {
-    "asp": "impf",
-    "pair": "произнести",
-    "uz": "talaffuz qilmoq",
-    "pres": [
-     "произношу",
-     "произносишь",
-     "произносит",
-     "произносим",
-     "произносите",
-     "произносят"
-    ],
-    "past": [
-     "произносил",
-     "произносила",
-     "произносило",
-     "произносили"
-    ]
-   }
-  },
-  {
-   "w": "свободно",
-   "p": "adverb",
-   "st": "свобо́дно",
-   "tr": "erkin, ravon (gapirmoq)",
-   "a1": [
-    "Он свободно говорит по-русски.",
-    "U ruscha ravon gapiradi."
-   ],
-   "syn": [],
-   "ant": []
-  }
- ],
- "extra": {}
+  ],
+  "extra": {}
 }

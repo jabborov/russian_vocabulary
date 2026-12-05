@@ -786,6 +786,748 @@
           "спешили"
         ]
       }
+    },
+    {
+      "w": "полночь",
+      "p": "noun",
+      "g": "f",
+      "st": "по́лночь",
+      "tr": "yarim tun",
+      "a1": [
+        "Он пришёл в полночь.",
+        "U yarim tunda keldi."
+      ],
+      "syn": [],
+      "ant": [
+        "полдень"
+      ]
+    },
+    {
+      "w": "рассвет",
+      "p": "noun",
+      "g": "m",
+      "st": "рассве́т",
+      "tr": "tong, tong otishi",
+      "a1": [
+        "Мы встали на рассвете.",
+        "Biz tong otganda turdik."
+      ],
+      "syn": [],
+      "ant": [
+        "закат"
+      ]
+    },
+    {
+      "w": "закат",
+      "p": "noun",
+      "g": "m",
+      "st": "зака́т",
+      "tr": "quyosh botishi, shom",
+      "a1": [
+        "Закат очень красивый.",
+        "Quyosh botishi juda chiroyli."
+      ],
+      "syn": [],
+      "ant": [
+        "рассвет"
+      ]
+    },
+    {
+      "w": "сутки",
+      "p": "noun",
+      "g": "pl",
+      "st": "су́тки",
+      "tr": "sutka, bir kecha-kunduz",
+      "a1": [
+        "В сутках двадцать четыре часа.",
+        "Bir sutkada yigirma to'rt soat bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полчаса",
+      "p": "noun",
+      "g": "m",
+      "st": "полчаса́",
+      "tr": "yarim soat",
+      "a1": [
+        "Я ждал полчаса.",
+        "Men yarim soat kutdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "век",
+      "p": "noun",
+      "g": "m",
+      "st": "век",
+      "tr": "asr",
+      "a1": [
+        "Сейчас двадцать первый век.",
+        "Hozir yigirma birinchi asr."
+      ],
+      "syn": [
+        "столетие"
+      ],
+      "ant": []
+    },
+    {
+      "w": "столетие",
+      "p": "noun",
+      "g": "n",
+      "st": "столе́тие",
+      "tr": "yuz yil, asr",
+      "a1": [
+        "Прошло целое столетие.",
+        "Butun bir asr o'tdi."
+      ],
+      "syn": [
+        "век"
+      ],
+      "ant": []
+    },
+    {
+      "w": "десятилетие",
+      "p": "noun",
+      "g": "n",
+      "st": "десятиле́тие",
+      "tr": "o'n yillik",
+      "a1": [
+        "Прошло десятилетие.",
+        "O'n yil o'tdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сезон",
+      "p": "noun",
+      "g": "m",
+      "st": "сезо́н",
+      "tr": "mavsum, fasl",
+      "a1": [
+        "Лето — мой любимый сезон.",
+        "Yoz — mening sevimli faslim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дата",
+      "p": "noun",
+      "g": "f",
+      "st": "да́та",
+      "tr": "sana",
+      "a1": [
+        "Напиши дату в тетради.",
+        "Daftarga sanani yoz."
+      ],
+      "syn": [
+        "число"
+      ],
+      "ant": []
+    },
+    {
+      "w": "момент",
+      "p": "noun",
+      "g": "m",
+      "st": "моме́нт",
+      "tr": "lahza, payt",
+      "a1": [
+        "Подожди один момент.",
+        "Bir lahza kut."
+      ],
+      "syn": [
+        "мгновение"
+      ],
+      "ant": []
+    },
+    {
+      "w": "мгновение",
+      "p": "noun",
+      "g": "n",
+      "st": "мгнове́ние",
+      "tr": "lahza, on",
+      "a1": [
+        "Всё случилось в одно мгновение.",
+        "Hammasi bir lahzada sodir bo'ldi."
+      ],
+      "syn": [
+        "момент"
+      ],
+      "ant": []
+    },
+    {
+      "w": "период",
+      "p": "noun",
+      "g": "m",
+      "st": "пери́од",
+      "tr": "davr, muddat",
+      "a1": [
+        "Это был трудный период.",
+        "Bu qiyin davr edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прошлое",
+      "p": "noun",
+      "g": "n",
+      "st": "про́шлое",
+      "tr": "o'tmish",
+      "a1": [
+        "Забудь прошлое.",
+        "O'tmishni unut."
+      ],
+      "syn": [],
+      "ant": [
+        "будущее"
+      ]
+    },
+    {
+      "w": "будущее",
+      "p": "noun",
+      "g": "n",
+      "st": "бу́дущее",
+      "tr": "kelajak",
+      "a1": [
+        "Я думаю о будущем.",
+        "Men kelajak haqida o'ylayman."
+      ],
+      "syn": [],
+      "ant": [
+        "прошлое"
+      ]
+    },
+    {
+      "w": "настоящее",
+      "p": "noun",
+      "g": "n",
+      "st": "настоя́щее",
+      "tr": "hozirgi vaqt, hozir",
+      "a1": [
+        "Живи в настоящем.",
+        "Hozirgi kun bilan yasha."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "часы",
+      "p": "noun",
+      "g": "pl",
+      "st": "часы́",
+      "tr": "soat (asbob)",
+      "a1": [
+        "У меня новые часы.",
+        "Menda yangi soat bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "начало",
+      "p": "noun",
+      "g": "n",
+      "st": "нача́ло",
+      "tr": "boshlanish, bosh",
+      "a1": [
+        "Начало фильма было скучным.",
+        "Filmning boshi zerikarli edi."
+      ],
+      "syn": [],
+      "ant": [
+        "конец"
+      ]
+    },
+    {
+      "w": "конец",
+      "p": "noun",
+      "g": "m",
+      "st": "коне́ц",
+      "tr": "oxir, tugash",
+      "a1": [
+        "В конце дня я устал.",
+        "Kun oxirida men charchadim."
+      ],
+      "syn": [],
+      "ant": [
+        "начало"
+      ]
+    },
+    {
+      "w": "полгода",
+      "p": "noun",
+      "g": "m",
+      "st": "полго́да",
+      "tr": "yarim yil",
+      "a1": [
+        "Я жил там полгода.",
+        "Men u yerda yarim yil yashadim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "циферблат",
+      "p": "noun",
+      "g": "m",
+      "st": "цифербла́т",
+      "tr": "siferblat, soat yuzi",
+      "a1": [
+        "У часов большой циферблат.",
+        "Soatning siferblati katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стрелка",
+      "p": "noun",
+      "g": "f",
+      "st": "стре́лка",
+      "tr": "soat mili, strelka",
+      "a1": [
+        "Маленькая стрелка показывает час.",
+        "Kichik mil soatni ko'rsatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "послезавтра",
+      "p": "adverb",
+      "st": "послеза́втра",
+      "tr": "indinga",
+      "a1": [
+        "Послезавтра будет суббота.",
+        "Indinga shanba bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "позавчера",
+      "p": "adverb",
+      "st": "позавчера́",
+      "tr": "o'tgan kuni, kechadan oldingi kun",
+      "a1": [
+        "Позавчера шёл дождь.",
+        "O'tgan kuni yomg'ir yog'di."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "теперь",
+      "p": "adverb",
+      "st": "тепе́рь",
+      "tr": "endi, hozir",
+      "a1": [
+        "Теперь я живу здесь.",
+        "Endi men shu yerda yashayman."
+      ],
+      "syn": [
+        "сейчас"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сейчас",
+      "p": "adverb",
+      "st": "сейча́с",
+      "tr": "hozir",
+      "a1": [
+        "Сейчас десять часов.",
+        "Hozir soat o'n."
+      ],
+      "syn": [
+        "теперь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "скоро",
+      "p": "adverb",
+      "st": "ско́ро",
+      "tr": "tez orada, yaqinda",
+      "a1": [
+        "Скоро будет лето.",
+        "Tez orada yoz bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "недавно",
+      "p": "adverb",
+      "st": "неда́вно",
+      "tr": "yaqinda, yaqin orada",
+      "a1": [
+        "Я недавно был в Ташкенте.",
+        "Men yaqinda Toshkentda bo'ldim."
+      ],
+      "syn": [],
+      "ant": [
+        "давно"
+      ]
+    },
+    {
+      "w": "давно",
+      "p": "adverb",
+      "st": "давно́",
+      "tr": "ancha oldin, ko'pdan beri",
+      "a1": [
+        "Я давно его не видел.",
+        "Men uni ko'pdan beri ko'rmadim."
+      ],
+      "syn": [],
+      "ant": [
+        "недавно"
+      ]
+    },
+    {
+      "w": "иногда",
+      "p": "adverb",
+      "st": "иногда́",
+      "tr": "ba'zan",
+      "a1": [
+        "Иногда я гуляю вечером.",
+        "Ba'zan men kechqurun sayr qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обычно",
+      "p": "adverb",
+      "st": "обы́чно",
+      "tr": "odatda",
+      "a1": [
+        "Обычно я встаю в семь.",
+        "Odatda men yettida turaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ежедневно",
+      "p": "adverb",
+      "st": "ежедне́вно",
+      "tr": "har kuni",
+      "a1": [
+        "Я ежедневно читаю газету.",
+        "Men har kuni gazeta o'qiyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "раньше",
+      "p": "adverb",
+      "st": "ра́ньше",
+      "tr": "oldin, ilgari",
+      "a1": [
+        "Раньше я жил в деревне.",
+        "Ilgari men qishloqda yashardim."
+      ],
+      "syn": [],
+      "ant": [
+        "позже"
+      ]
+    },
+    {
+      "w": "позже",
+      "p": "adverb",
+      "st": "по́зже",
+      "tr": "keyinroq",
+      "a1": [
+        "Позвони мне позже.",
+        "Menga keyinroq qo'ng'iroq qil."
+      ],
+      "syn": [],
+      "ant": [
+        "раньше"
+      ]
+    },
+    {
+      "w": "сразу",
+      "p": "adverb",
+      "st": "сра́зу",
+      "tr": "darhol, birdaniga",
+      "a1": [
+        "Я сразу понял.",
+        "Men darhol tushundim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уже",
+      "p": "adverb",
+      "st": "уже́",
+      "tr": "allaqachon, endi",
+      "a1": [
+        "Я уже поел.",
+        "Men allaqachon ovqatlandim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "днём",
+      "p": "adverb",
+      "st": "днём",
+      "tr": "kunduzi",
+      "a1": [
+        "Днём я работаю.",
+        "Kunduzi men ishlayman."
+      ],
+      "syn": [],
+      "ant": [
+        "ночью"
+      ]
+    },
+    {
+      "w": "утром",
+      "p": "adverb",
+      "st": "у́тром",
+      "tr": "ertalab",
+      "a1": [
+        "Утром я пью чай.",
+        "Ertalab men choy ichaman."
+      ],
+      "syn": [],
+      "ant": [
+        "вечером"
+      ]
+    },
+    {
+      "w": "вечером",
+      "p": "adverb",
+      "st": "ве́чером",
+      "tr": "kechqurun",
+      "a1": [
+        "Вечером я смотрю телевизор.",
+        "Kechqurun men televizor ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "утром"
+      ]
+    },
+    {
+      "w": "ночью",
+      "p": "adverb",
+      "st": "но́чью",
+      "tr": "kechasi, tunda",
+      "a1": [
+        "Ночью я сплю.",
+        "Kechasi men uxlayman."
+      ],
+      "syn": [],
+      "ant": [
+        "днём"
+      ]
+    },
+    {
+      "w": "навсегда",
+      "p": "adverb",
+      "st": "навсегда́",
+      "tr": "abadiy, butunlay",
+      "a1": [
+        "Он уехал навсегда.",
+        "U butunlay ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "еженедельный",
+      "p": "adjective",
+      "st": "еженеде́льный",
+      "tr": "haftalik, har haftalik",
+      "a1": [
+        "У нас еженедельное собрание.",
+        "Bizda haftalik yig'ilish bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ежемесячный",
+      "p": "adjective",
+      "st": "ежеме́сячный",
+      "tr": "oylik, har oylik",
+      "a1": [
+        "Это ежемесячный журнал.",
+        "Bu oylik jurnal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ежегодный",
+      "p": "adjective",
+      "st": "ежего́дный",
+      "tr": "yillik, har yilgi",
+      "a1": [
+        "Это ежегодный праздник.",
+        "Bu har yilgi bayram."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вечный",
+      "p": "adjective",
+      "st": "ве́чный",
+      "tr": "abadiy, mangu",
+      "a1": [
+        "Нет ничего вечного.",
+        "Hech narsa abadiy emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "долгий",
+      "p": "adjective",
+      "st": "до́лгий",
+      "tr": "uzoq (vaqt), uzun",
+      "a1": [
+        "Это был долгий день.",
+        "Bu uzoq kun edi."
+      ],
+      "syn": [],
+      "ant": [
+        "короткий"
+      ]
+    },
+    {
+      "w": "вчерашний",
+      "p": "adjective",
+      "st": "вчера́шний",
+      "tr": "kechagi",
+      "a1": [
+        "Это вчерашний хлеб.",
+        "Bu kechagi non."
+      ],
+      "syn": [],
+      "ant": [
+        "завтрашний"
+      ]
+    },
+    {
+      "w": "сегодняшний",
+      "p": "adjective",
+      "st": "сего́дняшний",
+      "tr": "bugungi",
+      "a1": [
+        "Ты читал сегодняшнюю газету?",
+        "Sen bugungi gazetani o'qidingmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "завтрашний",
+      "p": "adjective",
+      "st": "за́втрашний",
+      "tr": "ertangi",
+      "a1": [
+        "Я готовлюсь к завтрашнему уроку.",
+        "Men ertangi darsga tayyorlanyapman."
+      ],
+      "syn": [],
+      "ant": [
+        "вчерашний"
+      ]
+    },
+    {
+      "w": "ночной",
+      "p": "adjective",
+      "st": "ночно́й",
+      "tr": "tungi",
+      "a1": [
+        "Я люблю ночной город.",
+        "Men tungi shaharni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "дневной"
+      ]
+    },
+    {
+      "w": "длиться",
+      "p": "verb",
+      "st": "дли́ться",
+      "tr": "davom etmoq, cho'zilmoq",
+      "a1": [
+        "Урок длится час.",
+        "Dars bir soat davom etadi."
+      ],
+      "syn": [
+        "продолжаться"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "продлиться",
+        "uz": "davom etmoq",
+        "pres": [
+          "длюсь",
+          "длишься",
+          "длится",
+          "длимся",
+          "длитесь",
+          "длятся"
+        ],
+        "past": [
+          "длился",
+          "длилась",
+          "длилось",
+          "длились"
+        ]
+      }
+    },
+    {
+      "w": "продолжаться",
+      "p": "verb",
+      "st": "продолжа́ться",
+      "tr": "davom etmoq",
+      "a1": [
+        "Фильм продолжается два часа.",
+        "Film ikki soat davom etadi."
+      ],
+      "syn": [
+        "длиться"
+      ],
+      "ant": [
+        "кончаться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "продолжиться",
+        "uz": "davom etmoq",
+        "pres": [
+          "продолжаюсь",
+          "продолжаешься",
+          "продолжается",
+          "продолжаемся",
+          "продолжаетесь",
+          "продолжаются"
+        ],
+        "past": [
+          "продолжался",
+          "продолжалась",
+          "продолжалось",
+          "продолжались"
+        ]
+      }
     }
   ],
   "extra": {
@@ -808,6 +1550,11 @@
       "p": "adverb",
       "st": "вчера́",
       "tr": "kecha"
+    },
+    "дневной": {
+      "p": "adjective",
+      "st": "дневно́й",
+      "tr": "kunduzgi"
     }
   }
 }

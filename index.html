@@ -332,7 +332,7 @@
   function runSearch(){
     const q = norm(searchInput.value.trim());
     if(!q){ resultsEl.hidden = true; resultsEl.innerHTML = ''; return; }
-    // Rank: exact word, word starts with, word contains, then Uzbek translation matches.
+    // Rank: exact word, word starts with, word contains, then Uzbek: whole translation, translation word starts with, contains.
     const hits = [];
     index.forEach(e => {
       const w = norm(e.item.w);
@@ -340,7 +340,15 @@
       if(w === q) rank = 0;
       else if(w.startsWith(q)) rank = 1;
       else if(w.includes(q)) rank = 2;
-      else if(norm(e.item.tr).includes(q)) rank = 3;
+      else {
+        // Uzbek: a whole translation ("ona" in "ona, oyi") first, then a word that starts with q, then any match.
+        const tr = norm(e.item.tr);
+        if(tr.includes(q)){
+          if(tr.split(/[,;()]/).some(s => s.trim() === q)) rank = 3;
+          else if(tr.split(/[^a-z'ʻʼ‘’-]+/).some(s => s.startsWith(q))) rank = 4;
+          else rank = 5;
+        }
+      }
       if(rank >= 0) hits.push({ e, rank });
     });
     // Same rank: the part that is open now comes first.

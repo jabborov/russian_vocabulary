@@ -1,0 +1,1757 @@
+{
+  "slug": "natural-disasters-and-climate",
+  "title": "Стихийные бедствия и климат",
+  "title_uz": "Tabiiy ofatlar va iqlim",
+  "desc": "Natural disasters and climate: earthquakes, floods, droughts, storms, climate change and temperature extremes.",
+  "words": [
+    {
+      "w": "стихийное бедствие",
+      "p": "phrase",
+      "st": "стихи́йное бе́дствие",
+      "tr": "tabiiy ofat",
+      "a1": [
+        "Землетрясение — это стихийное бедствие.",
+        "Zilzila — bu tabiiy ofat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бедствие",
+      "p": "noun",
+      "g": "n",
+      "st": "бе́дствие",
+      "tr": "ofat, falokat",
+      "a1": [
+        "Засуха — большое бедствие.",
+        "Qurg'oqchilik — katta ofat."
+      ],
+      "syn": [
+        "катастрофа"
+      ],
+      "ant": []
+    },
+    {
+      "w": "катастрофа",
+      "p": "noun",
+      "g": "f",
+      "st": "катастро́фа",
+      "tr": "halokat, falokat",
+      "a1": [
+        "Это была настоящая катастрофа.",
+        "Bu haqiqiy falokat edi."
+      ],
+      "syn": [
+        "бедствие"
+      ],
+      "ant": []
+    },
+    {
+      "w": "катаклизм",
+      "p": "noun",
+      "g": "m",
+      "st": "катакли́зм",
+      "tr": "kataklizm, katta tabiiy falokat",
+      "a1": [
+        "Это был природный катаклизм.",
+        "Bu tabiiy kataklizm edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стихия",
+      "p": "noun",
+      "g": "f",
+      "st": "стихи́я",
+      "tr": "stixiya, tabiat kuchi",
+      "a1": [
+        "Человек не может победить стихию.",
+        "Inson tabiat kuchini yengolmaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "буря",
+      "p": "noun",
+      "g": "f",
+      "st": "бу́ря",
+      "tr": "bo'ron",
+      "a1": [
+        "Ночью была сильная буря.",
+        "Kechasi kuchli bo'ron bo'ldi."
+      ],
+      "syn": [
+        "шторм"
+      ],
+      "ant": []
+    },
+    {
+      "w": "шторм",
+      "p": "noun",
+      "g": "m",
+      "st": "шторм",
+      "tr": "shtorm, dengiz bo'roni",
+      "a1": [
+        "На море сильный шторм.",
+        "Dengizda kuchli shtorm."
+      ],
+      "syn": [
+        "буря"
+      ],
+      "ant": [
+        "штиль"
+      ]
+    },
+    {
+      "w": "ураган",
+      "p": "noun",
+      "g": "m",
+      "st": "урага́н",
+      "tr": "dovul, kuchli bo'ron",
+      "a1": [
+        "Ураган разрушил много домов.",
+        "Dovul ko'p uylarni vayron qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торнадо",
+      "p": "noun",
+      "g": "m",
+      "st": "торна́до",
+      "tr": "tornado",
+      "a1": [
+        "Торнадо идёт к городу.",
+        "Tornado shahar tomon kelyapti."
+      ],
+      "syn": [
+        "смерч"
+      ],
+      "ant": []
+    },
+    {
+      "w": "смерч",
+      "p": "noun",
+      "g": "m",
+      "st": "смерч",
+      "tr": "quyun",
+      "a1": [
+        "Смерч поднял машину.",
+        "Quyun mashinani ko'tarib ketdi."
+      ],
+      "syn": [
+        "торнадо"
+      ],
+      "ant": []
+    },
+    {
+      "w": "цунами",
+      "p": "noun",
+      "g": "n",
+      "st": "цуна́ми",
+      "tr": "sunami",
+      "a1": [
+        "Цунами пришло после землетрясения.",
+        "Sunami zilziladan keyin keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тайфун",
+      "p": "noun",
+      "g": "m",
+      "st": "тайфу́н",
+      "tr": "tayfun",
+      "a1": [
+        "В Японии был сильный тайфун.",
+        "Yaponiyada kuchli tayfun bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "циклон",
+      "p": "noun",
+      "g": "m",
+      "st": "цикло́н",
+      "tr": "siklon",
+      "a1": [
+        "Циклон принёс дожди.",
+        "Siklon yomg'irlar olib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "муссон",
+      "p": "noun",
+      "g": "m",
+      "st": "муссо́н",
+      "tr": "musson",
+      "a1": [
+        "Муссон приносит сильные дожди.",
+        "Musson kuchli yomg'irlar olib keladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "извержение",
+      "p": "noun",
+      "g": "n",
+      "st": "изверже́ние",
+      "tr": "otilish (vulqon)",
+      "a1": [
+        "Извержение вулкана было ночью.",
+        "Vulqon otilishi kechasi bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лава",
+      "p": "noun",
+      "g": "f",
+      "st": "ла́ва",
+      "tr": "lava",
+      "a1": [
+        "Лава течёт с горы.",
+        "Lava tog'dan oqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оползень",
+      "p": "noun",
+      "g": "m",
+      "st": "о́ползень",
+      "tr": "yer surilishi, ko'chki",
+      "a1": [
+        "Дождь вызвал оползень.",
+        "Yomg'ir yer ko'chkisiga sabab bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сель",
+      "p": "noun",
+      "g": "m",
+      "st": "сель",
+      "tr": "sel",
+      "a1": [
+        "После дождя пришёл сель.",
+        "Yomg'irdan keyin sel keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паводок",
+      "p": "noun",
+      "g": "m",
+      "st": "па́водок",
+      "tr": "toshqin (suv ko'payishi)",
+      "a1": [
+        "Весной на реке паводок.",
+        "Bahorda daryoda toshqin bo'ladi."
+      ],
+      "syn": [
+        "наводнение"
+      ],
+      "ant": []
+    },
+    {
+      "w": "зной",
+      "p": "noun",
+      "g": "m",
+      "st": "зной",
+      "tr": "jazirama",
+      "a1": [
+        "Летом в Ташкенте зной.",
+        "Yozda Toshkentda jazirama bo'ladi."
+      ],
+      "syn": [
+        "жара"
+      ],
+      "ant": []
+    },
+    {
+      "w": "суховей",
+      "p": "noun",
+      "g": "m",
+      "st": "сухове́й",
+      "tr": "garmsel, issiq quruq shamol",
+      "a1": [
+        "Суховей сушит поля.",
+        "Garmsel dalalarni quritadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "порыв ветра",
+      "p": "phrase",
+      "st": "поры́в ве́тра",
+      "tr": "shamolning kuchli esishi",
+      "a1": [
+        "Порыв ветра сломал дерево.",
+        "Kuchli shamol daraxtni sindirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пыльная буря",
+      "p": "phrase",
+      "st": "пы́льная бу́ря",
+      "tr": "chang bo'roni",
+      "a1": [
+        "В пустыне началась пыльная буря.",
+        "Cho'lda chang bo'roni boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лесной пожар",
+      "p": "phrase",
+      "st": "лесно́й пожа́р",
+      "tr": "o'rmon yong'ini",
+      "a1": [
+        "Лесной пожар горел неделю.",
+        "O'rmon yong'ini bir hafta davom etdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "климат",
+      "p": "noun",
+      "g": "m",
+      "st": "кли́мат",
+      "tr": "iqlim",
+      "a1": [
+        "В Узбекистане сухой климат.",
+        "O'zbekistonda iqlim quruq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "изменение климата",
+      "p": "phrase",
+      "st": "измене́ние кли́мата",
+      "tr": "iqlim o'zgarishi",
+      "a1": [
+        "Изменение климата касается всех.",
+        "Iqlim o'zgarishi hammaga taalluqli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "похолодание",
+      "p": "noun",
+      "g": "n",
+      "st": "похолода́ние",
+      "tr": "sovish",
+      "a1": [
+        "Завтра будет похолодание.",
+        "Ertaga havo soviydi."
+      ],
+      "syn": [],
+      "ant": [
+        "потепление"
+      ]
+    },
+    {
+      "w": "осадки",
+      "p": "noun",
+      "g": "pl",
+      "st": "оса́дки",
+      "tr": "yog'ingarchilik",
+      "a1": [
+        "Завтра будут осадки.",
+        "Ertaga yog'ingarchilik bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "атмосферное давление",
+      "p": "phrase",
+      "st": "атмосфе́рное давле́ние",
+      "tr": "atmosfera bosimi",
+      "a1": [
+        "Атмосферное давление падает.",
+        "Atmosfera bosimi tushyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "айсберг",
+      "p": "noun",
+      "g": "m",
+      "st": "а́йсберг",
+      "tr": "aysberg",
+      "a1": [
+        "Корабль увидел айсберг.",
+        "Kema aysbergni ko'rdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уровень моря",
+      "p": "phrase",
+      "st": "у́ровень мо́ря",
+      "tr": "dengiz sathi",
+      "a1": [
+        "Уровень моря растёт.",
+        "Dengiz sathi ko'tarilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "метеоролог",
+      "p": "noun",
+      "g": "m",
+      "st": "метеоро́лог",
+      "tr": "meteorolog",
+      "a1": [
+        "Метеорологи ждут сильный ветер.",
+        "Meteorologlar kuchli shamol kutishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выживший",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́живший",
+      "tr": "omon qolgan odam",
+      "a1": [
+        "Спасатели ищут выживших.",
+        "Qutqaruvchilar omon qolganlarni qidiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беженец",
+      "p": "noun",
+      "g": "m",
+      "st": "бе́женец",
+      "tr": "qochqin",
+      "a1": [
+        "Беженцы живут в палатках.",
+        "Qochqinlar chodirlarda yashashyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разрушение",
+      "p": "noun",
+      "g": "n",
+      "st": "разруше́ние",
+      "tr": "vayronagarchilik",
+      "a1": [
+        "После землетрясения везде разрушения.",
+        "Zilziladan keyin hamma joyda vayronagarchilik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эпицентр",
+      "p": "noun",
+      "g": "m",
+      "st": "эпице́нтр",
+      "tr": "epitsentr",
+      "a1": [
+        "Эпицентр был в горах.",
+        "Epitsentr tog'larda edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "завал",
+      "p": "noun",
+      "g": "m",
+      "st": "зава́л",
+      "tr": "vayrona uyumi",
+      "a1": [
+        "Под завалами есть люди.",
+        "Vayronalar ostida odamlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "убежище",
+      "p": "noun",
+      "g": "n",
+      "st": "убе́жище",
+      "tr": "boshpana",
+      "a1": [
+        "Люди нашли убежище в школе.",
+        "Odamlar maktabda boshpana topdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "затопление",
+      "p": "noun",
+      "g": "n",
+      "st": "затопле́ние",
+      "tr": "suv bosishi",
+      "a1": [
+        "После ливня было затопление улиц.",
+        "Jaladan keyin ko'chalarni suv bosdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дамба",
+      "p": "noun",
+      "g": "f",
+      "st": "да́мба",
+      "tr": "damba, to'g'on",
+      "a1": [
+        "Дамба защищает город.",
+        "Damba shaharni himoya qiladi."
+      ],
+      "syn": [
+        "плотина"
+      ],
+      "ant": []
+    },
+    {
+      "w": "неурожай",
+      "p": "noun",
+      "g": "m",
+      "st": "неурожа́й",
+      "tr": "hosilsizlik",
+      "a1": [
+        "Из-за засухи был неурожай.",
+        "Qurg'oqchilik tufayli hosil bo'lmadi."
+      ],
+      "syn": [],
+      "ant": [
+        "урожай"
+      ]
+    },
+    {
+      "w": "восстановление",
+      "p": "noun",
+      "g": "n",
+      "st": "восстановле́ние",
+      "tr": "tiklash, qayta qurish",
+      "a1": [
+        "Восстановление города идёт медленно.",
+        "Shaharni tiklash sekin ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гуманитарная помощь",
+      "p": "phrase",
+      "st": "гуманита́рная по́мощь",
+      "tr": "insonparvarlik yordami",
+      "a1": [
+        "Пострадавшие получили гуманитарную помощь.",
+        "Jabrlanganlar insonparvarlik yordamini oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "климатический",
+      "p": "adjective",
+      "st": "климати́ческий",
+      "tr": "iqlimga oid, iqlim …",
+      "a1": [
+        "Это климатическая проблема.",
+        "Bu iqlim muammosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экстремальный",
+      "p": "adjective",
+      "st": "экстрема́льный",
+      "tr": "ekstremal, haddan tashqari",
+      "a1": [
+        "Экстремальная жара опасна.",
+        "Haddan tashqari issiq xavfli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аномальный",
+      "p": "adjective",
+      "st": "анома́льный",
+      "tr": "g'ayrioddiy, anomal",
+      "a1": [
+        "Летом была аномальная жара.",
+        "Yozda g'ayrioddiy issiq bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "знойный",
+      "p": "adjective",
+      "st": "зно́йный",
+      "tr": "jazirama, o'ta issiq",
+      "a1": [
+        "Был знойный день.",
+        "Jazirama kun edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разрушительный",
+      "p": "adjective",
+      "st": "разруши́тельный",
+      "tr": "vayronkor",
+      "a1": [
+        "Ураган был разрушительный.",
+        "Dovul vayronkor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сейсмический",
+      "p": "adjective",
+      "st": "сейсми́ческий",
+      "tr": "seysmik",
+      "a1": [
+        "Ташкент — сейсмическая зона.",
+        "Toshkent — seysmik hudud."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пересохнуть",
+      "p": "verb",
+      "st": "пересо́хнуть",
+      "tr": "qurib qolmoq",
+      "a1": [
+        "Летом река пересохла.",
+        "Yozda daryo qurib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пересыхать",
+        "uz": "qurib qolmoq",
+        "fut": [
+          "пересохну",
+          "пересохнешь",
+          "пересохнет",
+          "пересохнем",
+          "пересохнете",
+          "пересохнут"
+        ],
+        "past": [
+          "пересох",
+          "пересохла",
+          "пересохло",
+          "пересохли"
+        ]
+      }
+    },
+    {
+      "w": "бушевать",
+      "p": "verb",
+      "st": "бушева́ть",
+      "tr": "avj olmoq, qutirmoq (bo'ron)",
+      "a1": [
+        "На море бушует шторм.",
+        "Dengizda shtorm avj olyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разбушеваться",
+        "uz": "avj olmoq",
+        "pres": [
+          "бушую",
+          "бушуешь",
+          "бушует",
+          "бушуем",
+          "бушуете",
+          "бушуют"
+        ],
+        "past": [
+          "бушевал",
+          "бушевала",
+          "бушевало",
+          "бушевали"
+        ]
+      }
+    },
+    {
+      "w": "трястись",
+      "p": "verb",
+      "st": "трясти́сь",
+      "tr": "silkinmoq, titramoq",
+      "a1": [
+        "Весь дом трясётся.",
+        "Butun uy silkinyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "silkinmoq",
+        "pres": [
+          "трясусь",
+          "трясёшься",
+          "трясётся",
+          "трясёмся",
+          "трясётесь",
+          "трясутся"
+        ],
+        "past": [
+          "трясся",
+          "тряслась",
+          "тряслось",
+          "тряслись"
+        ]
+      }
+    },
+    {
+      "w": "рухнуть",
+      "p": "verb",
+      "st": "ру́хнуть",
+      "tr": "qulab tushmoq",
+      "a1": [
+        "Старый мост рухнул.",
+        "Eski ko'prik qulab tushdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "рушиться",
+        "uz": "qulab tushmoq",
+        "fut": [
+          "рухну",
+          "рухнешь",
+          "рухнет",
+          "рухнем",
+          "рухнете",
+          "рухнут"
+        ],
+        "past": [
+          "рухнул",
+          "рухнула",
+          "рухнуло",
+          "рухнули"
+        ]
+      }
+    },
+    {
+      "w": "уничтожить",
+      "p": "verb",
+      "st": "уничто́жить",
+      "tr": "yo'q qilmoq",
+      "a1": [
+        "Пожар уничтожил лес.",
+        "Yong'in o'rmonni yo'q qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "уничтожать",
+        "uz": "yo'q qilmoq",
+        "fut": [
+          "уничтожу",
+          "уничтожишь",
+          "уничтожит",
+          "уничтожим",
+          "уничтожите",
+          "уничтожат"
+        ],
+        "past": [
+          "уничтожил",
+          "уничтожила",
+          "уничтожило",
+          "уничтожили"
+        ]
+      }
+    },
+    {
+      "w": "предсказать",
+      "p": "verb",
+      "st": "предсказа́ть",
+      "tr": "oldindan aytmoq, bashorat qilmoq",
+      "a1": [
+        "Синоптик предсказал бурю.",
+        "Sinoptik bo'ronni oldindan aytdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "предсказывать",
+        "uz": "oldindan aytmoq",
+        "fut": [
+          "предскажу",
+          "предскажешь",
+          "предскажет",
+          "предскажем",
+          "предскажете",
+          "предскажут"
+        ],
+        "past": [
+          "предсказал",
+          "предсказала",
+          "предсказало",
+          "предсказали"
+        ]
+      }
+    },
+    {
+      "w": "сейсмолог",
+      "p": "noun",
+      "g": "m",
+      "st": "сейсмо́лог",
+      "tr": "seysmolog",
+      "a1": [
+        "Сейсмолог изучает землетрясения.",
+        "Seysmolog zilzilalarni o'rganadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сейсмостойкий",
+      "p": "adjective",
+      "st": "сейсмосто́йкий",
+      "tr": "zilzilabardosh",
+      "a1": [
+        "Это сейсмостойкий дом.",
+        "Bu zilzilabardosh uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "магнитуда",
+      "p": "noun",
+      "g": "f",
+      "st": "магниту́да",
+      "tr": "magnituda (zilzila kuchi)",
+      "a1": [
+        "Магнитуда землетрясения была пять.",
+        "Zilzila magnitudasi besh edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "афтершок",
+      "p": "noun",
+      "g": "m",
+      "st": "афтершо́к",
+      "tr": "takroriy silkinish (zilziladan keyin)",
+      "a1": [
+        "Ночью был ещё один афтершок.",
+        "Kechasi yana bitta takroriy silkinish bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подземный толчок",
+      "p": "phrase",
+      "st": "подзе́мный толчо́к",
+      "tr": "yer osti silkinishi",
+      "a1": [
+        "Ночью был подземный толчок.",
+        "Kechasi yer silkindi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "действующий вулкан",
+      "p": "phrase",
+      "st": "де́йствующий вулка́н",
+      "tr": "faol vulqon",
+      "a1": [
+        "Это действующий вулкан.",
+        "Bu faol vulqon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вулканический",
+      "p": "adjective",
+      "st": "вулкани́ческий",
+      "tr": "vulqon …, vulqonga oid",
+      "a1": [
+        "Это вулканический остров.",
+        "Bu vulqon oroli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ураганный ветер",
+      "p": "phrase",
+      "st": "урага́нный ве́тер",
+      "tr": "dovul shamoli",
+      "a1": [
+        "Дул ураганный ветер.",
+        "Dovul shamoli esdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штормовое предупреждение",
+      "p": "phrase",
+      "st": "штормово́е предупрежде́ние",
+      "tr": "bo'ron haqida ogohlantirish",
+      "a1": [
+        "Сегодня штормовое предупреждение.",
+        "Bugun bo'ron haqida ogohlantirish bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снежная буря",
+      "p": "phrase",
+      "st": "сне́жная бу́ря",
+      "tr": "qor bo'roni",
+      "a1": [
+        "Вчера была снежная буря.",
+        "Kecha qor bo'roni bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ледяной дождь",
+      "p": "phrase",
+      "st": "ледя́ной дождь",
+      "tr": "muzli yomg'ir",
+      "a1": [
+        "Ночью шёл ледяной дождь.",
+        "Kechasi muzli yomg'ir yog'di."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "песчаная буря",
+      "p": "phrase",
+      "st": "песча́ная бу́ря",
+      "tr": "qum bo'roni",
+      "a1": [
+        "В пустыне была песчаная буря.",
+        "Cho'lda qum bo'roni bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уровень воды",
+      "p": "phrase",
+      "st": "у́ровень воды́",
+      "tr": "suv sathi",
+      "a1": [
+        "Уровень воды в реке растёт.",
+        "Daryoda suv sathi ko'tarilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выйти из берегов",
+      "p": "phrase",
+      "st": "вы́йти из берего́в",
+      "tr": "qirg'oqdan toshmoq",
+      "a1": [
+        "Река вышла из берегов.",
+        "Daryo qirg'oqlaridan toshdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разлив",
+      "p": "noun",
+      "g": "m",
+      "st": "разли́в",
+      "tr": "daryo toshishi",
+      "a1": [
+        "Весной был большой разлив реки.",
+        "Bahorda daryo qattiq toshdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "половодье",
+      "p": "noun",
+      "g": "n",
+      "st": "полово́дье",
+      "tr": "bahorgi toshqin",
+      "a1": [
+        "Весной начинается половодье.",
+        "Bahorda toshqin boshlanadi."
+      ],
+      "syn": [
+        "паводок"
+      ],
+      "ant": []
+    },
+    {
+      "w": "подтопление",
+      "p": "noun",
+      "g": "n",
+      "st": "подтопле́ние",
+      "tr": "suv bosishi (qisman)",
+      "a1": [
+        "В селе подтопление домов.",
+        "Qishloqda uylarni suv bosgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нехватка воды",
+      "p": "phrase",
+      "st": "нехва́тка воды́",
+      "tr": "suv tanqisligi",
+      "a1": [
+        "В регионе нехватка воды.",
+        "Hududda suv tanqisligi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средняя температура",
+      "p": "phrase",
+      "st": "сре́дняя температу́ра",
+      "tr": "o'rtacha harorat",
+      "a1": [
+        "Средняя температура растёт.",
+        "O'rtacha harorat ko'tarilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рекордная жара",
+      "p": "phrase",
+      "st": "реко́рдная жара́",
+      "tr": "rekord darajadagi issiq",
+      "a1": [
+        "В июле была рекордная жара.",
+        "Iyulda rekord darajadagi issiq bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рекордный",
+      "p": "adjective",
+      "st": "реко́рдный",
+      "tr": "rekord, eng yuqori",
+      "a1": [
+        "Это рекордный холод.",
+        "Bu rekord darajadagi sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аномалия",
+      "p": "noun",
+      "g": "f",
+      "st": "анома́лия",
+      "tr": "anomaliya, g'ayrioddiy hodisa",
+      "a1": [
+        "Такая жара — это аномалия.",
+        "Bunday issiq — bu anomaliya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "континентальный",
+      "p": "adjective",
+      "st": "континента́льный",
+      "tr": "kontinental",
+      "a1": [
+        "Здесь континентальный климат.",
+        "Bu yerda kontinental iqlim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "субтропический",
+      "p": "adjective",
+      "st": "субтропи́ческий",
+      "tr": "subtropik",
+      "a1": [
+        "Это субтропический климат.",
+        "Bu subtropik iqlim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арктический",
+      "p": "adjective",
+      "st": "аркти́ческий",
+      "tr": "arktika …, arktik",
+      "a1": [
+        "Пришёл арктический холод.",
+        "Arktika sovug'i keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мягкий климат",
+      "p": "phrase",
+      "st": "мя́гкий кли́мат",
+      "tr": "yumshoq iqlim",
+      "a1": [
+        "У моря мягкий климат.",
+        "Dengiz bo'yida iqlim yumshoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "суровый",
+      "p": "adjective",
+      "st": "суро́вый",
+      "tr": "qattiq, og'ir (iqlim)",
+      "a1": [
+        "В Сибири суровый климат.",
+        "Sibirda iqlim qattiq."
+      ],
+      "syn": [],
+      "ant": [
+        "мягкий"
+      ]
+    },
+    {
+      "w": "климатический пояс",
+      "p": "phrase",
+      "st": "климати́ческий по́яс",
+      "tr": "iqlim mintaqasi",
+      "a1": [
+        "Мы живём в умеренном климатическом поясе.",
+        "Biz mo'tadil iqlim mintaqasida yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "духота",
+      "p": "noun",
+      "g": "f",
+      "st": "духота́",
+      "tr": "dim, bo'g'iq havo",
+      "a1": [
+        "В городе ужасная духота.",
+        "Shaharda havo juda dim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тепловой удар",
+      "p": "phrase",
+      "st": "теплово́й уда́р",
+      "tr": "issiq urishi",
+      "a1": [
+        "В жару легко получить тепловой удар.",
+        "Jaziramada issiq urishi oson."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обморожение",
+      "p": "noun",
+      "g": "n",
+      "st": "обмороже́ние",
+      "tr": "sovuq urishi (tanani)",
+      "a1": [
+        "У него обморожение рук.",
+        "Uning qo'llarini sovuq urgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вечная мерзлота",
+      "p": "phrase",
+      "st": "ве́чная мерзлота́",
+      "tr": "abadiy muzlik (yer)",
+      "a1": [
+        "На севере вечная мерзлота.",
+        "Shimolda abadiy muzlagan yer bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ледниковый период",
+      "p": "phrase",
+      "st": "леднико́вый пери́од",
+      "tr": "muzlik davri",
+      "a1": [
+        "Ледниковый период был давно.",
+        "Muzlik davri ancha oldin bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таяние",
+      "p": "noun",
+      "g": "n",
+      "st": "та́яние",
+      "tr": "erish",
+      "a1": [
+        "Таяние ледников — большая проблема.",
+        "Muzliklarning erishi — katta muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спасательная операция",
+      "p": "phrase",
+      "st": "спаса́тельная опера́ция",
+      "tr": "qutqaruv operatsiyasi",
+      "a1": [
+        "Спасательная операция идёт второй день.",
+        "Qutqaruv operatsiyasi ikkinchi kun davom etyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "палаточный лагерь",
+      "p": "phrase",
+      "st": "пала́точный ла́герь",
+      "tr": "chodir lageri",
+      "a1": [
+        "Люди живут в палаточном лагере.",
+        "Odamlar chodir lagerida yashashyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "последствия",
+      "p": "noun",
+      "g": "pl",
+      "st": "после́дствия",
+      "tr": "oqibatlar",
+      "a1": [
+        "Последствия урагана очень серьёзные.",
+        "Dovul oqibatlari juda jiddiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тревожный чемоданчик",
+      "p": "phrase",
+      "st": "трево́жный чемода́нчик",
+      "tr": "favqulodda holat sumkasi",
+      "a1": [
+        "Дома у нас есть тревожный чемоданчик.",
+        "Uyda bizning favqulodda holat sumkamiz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "метеостанция",
+      "p": "noun",
+      "g": "f",
+      "st": "метеоста́нция",
+      "tr": "meteostansiya, ob-havo stansiyasi",
+      "a1": [
+        "Метеостанция стоит в горах.",
+        "Meteostansiya tog'da joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "катастрофический",
+      "p": "adjective",
+      "st": "катастрофи́ческий",
+      "tr": "halokatli, falokatli",
+      "a1": [
+        "Засуха была катастрофическая.",
+        "Qurg'oqchilik halokatli edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штормовой",
+      "p": "adjective",
+      "st": "штормово́й",
+      "tr": "shtormli, bo'ronli",
+      "a1": [
+        "Дул штормовой ветер.",
+        "Bo'ronli shamol esdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "извергаться",
+      "p": "verb",
+      "st": "изверга́ться",
+      "tr": "otilmoq (vulqon)",
+      "a1": [
+        "Вулкан извергается уже неделю.",
+        "Vulqon bir haftadan beri otilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "извергнуться",
+        "uz": "otilmoq",
+        "pres": [
+          "извергаюсь",
+          "извергаешься",
+          "извергается",
+          "извергаемся",
+          "извергаетесь",
+          "извергаются"
+        ],
+        "past": [
+          "извергался",
+          "извергалась",
+          "извергалось",
+          "извергались"
+        ]
+      }
+    },
+    {
+      "w": "повалить",
+      "p": "verb",
+      "st": "повали́ть",
+      "tr": "qulatmoq, yiqitmoq",
+      "a1": [
+        "Ветер повалил деревья.",
+        "Shamol daraxtlarni qulatdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "валить",
+        "uz": "qulatmoq",
+        "fut": [
+          "повалю",
+          "повалишь",
+          "повалит",
+          "повалим",
+          "повалите",
+          "повалят"
+        ],
+        "past": [
+          "повалил",
+          "повалила",
+          "повалило",
+          "повалили"
+        ]
+      }
+    },
+    {
+      "w": "обрушиться",
+      "p": "verb",
+      "st": "обру́шиться",
+      "tr": "qulab tushmoq",
+      "a1": [
+        "Крыша дома обрушилась.",
+        "Uyning tomi qulab tushdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обрушиваться",
+        "uz": "qulab tushmoq",
+        "fut": [
+          "обрушусь",
+          "обрушишься",
+          "обрушится",
+          "обрушимся",
+          "обрушитесь",
+          "обрушатся"
+        ],
+        "past": [
+          "обрушился",
+          "обрушилась",
+          "обрушилось",
+          "обрушились"
+        ]
+      }
+    },
+    {
+      "w": "рушиться",
+      "p": "verb",
+      "st": "ру́шиться",
+      "tr": "qulamoq, buzilmoq",
+      "a1": [
+        "Старые дома рушатся.",
+        "Eski uylar qulayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "рухнуть",
+        "uz": "qulamoq",
+        "pres": [
+          "рушусь",
+          "рушишься",
+          "рушится",
+          "рушимся",
+          "рушитесь",
+          "рушатся"
+        ],
+        "past": [
+          "рушился",
+          "рушилась",
+          "рушилось",
+          "рушились"
+        ]
+      }
+    },
+    {
+      "w": "пересыхать",
+      "p": "verb",
+      "st": "пересыха́ть",
+      "tr": "qurib qolmoq",
+      "a1": [
+        "Летом озеро пересыхает.",
+        "Yozda ko'l qurib qoladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пересохнуть",
+        "uz": "qurib qolmoq",
+        "pres": [
+          "пересыхаю",
+          "пересыхаешь",
+          "пересыхает",
+          "пересыхаем",
+          "пересыхаете",
+          "пересыхают"
+        ],
+        "past": [
+          "пересыхал",
+          "пересыхала",
+          "пересыхало",
+          "пересыхали"
+        ]
+      }
+    },
+    {
+      "w": "трескаться",
+      "p": "verb",
+      "st": "тре́скаться",
+      "tr": "yorilmoq",
+      "a1": [
+        "От жары земля трескается.",
+        "Issiqdan yer yorilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "треснуть",
+        "uz": "yorilmoq",
+        "pres": [
+          "трескаюсь",
+          "трескаешься",
+          "трескается",
+          "трескаемся",
+          "трескаетесь",
+          "трескаются"
+        ],
+        "past": [
+          "трескался",
+          "трескалась",
+          "трескалось",
+          "трескались"
+        ]
+      }
+    },
+    {
+      "w": "перегреться",
+      "p": "verb",
+      "st": "перегре́ться",
+      "tr": "qizib ketmoq",
+      "a1": [
+        "Ребёнок перегрелся на жаре.",
+        "Bola jaziramada qizib ketdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "перегреваться",
+        "uz": "qizib ketmoq",
+        "fut": [
+          "перегреюсь",
+          "перегреешься",
+          "перегреется",
+          "перегреемся",
+          "перегреетесь",
+          "перегреются"
+        ],
+        "past": [
+          "перегрелся",
+          "перегрелась",
+          "перегрелось",
+          "перегрелись"
+        ]
+      }
+    },
+    {
+      "w": "эвакуироваться",
+      "p": "verb",
+      "st": "эвакуи́роваться",
+      "tr": "evakuatsiya qilinmoq",
+      "a1": [
+        "Жители быстро эвакуировались.",
+        "Aholi tezda evakuatsiya qilindi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "evakuatsiya qilinmoq",
+        "pres": [
+          "эвакуируюсь",
+          "эвакуируешься",
+          "эвакуируется",
+          "эвакуируемся",
+          "эвакуируетесь",
+          "эвакуируются"
+        ],
+        "past": [
+          "эвакуировался",
+          "эвакуировалась",
+          "эвакуировалось",
+          "эвакуировались"
+        ]
+      }
+    },
+    {
+      "w": "прогнозировать",
+      "p": "verb",
+      "st": "прогнози́ровать",
+      "tr": "bashorat qilmoq",
+      "a1": [
+        "Синоптики прогнозируют сильную жару.",
+        "Sinoptiklar kuchli issiqni bashorat qilishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "спрогнозировать",
+        "uz": "bashorat qilmoq",
+        "pres": [
+          "прогнозирую",
+          "прогнозируешь",
+          "прогнозирует",
+          "прогнозируем",
+          "прогнозируете",
+          "прогнозируют"
+        ],
+        "past": [
+          "прогнозировал",
+          "прогнозировала",
+          "прогнозировало",
+          "прогнозировали"
+        ]
+      }
+    },
+    {
+      "w": "разбушеваться",
+      "p": "verb",
+      "st": "разбушева́ться",
+      "tr": "avjiga chiqmoq (bo'ron)",
+      "a1": [
+        "Ночью разбушевалась буря.",
+        "Kechasi bo'ron avjiga chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "бушевать",
+        "uz": "avjiga chiqmoq",
+        "fut": [
+          "разбушуюсь",
+          "разбушуешься",
+          "разбушуется",
+          "разбушуемся",
+          "разбушуетесь",
+          "разбушуются"
+        ],
+        "past": [
+          "разбушевался",
+          "разбушевалась",
+          "разбушевалось",
+          "разбушевались"
+        ]
+      }
+    },
+    {
+      "w": "утихнуть",
+      "p": "verb",
+      "st": "ути́хнуть",
+      "tr": "tinchimoq, bosilmoq",
+      "a1": [
+        "К утру буря утихла.",
+        "Tongga borib bo'ron bosildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "утихать",
+        "uz": "bosilmoq",
+        "fut": [
+          "утихну",
+          "утихнешь",
+          "утихнет",
+          "утихнем",
+          "утихнете",
+          "утихнут"
+        ],
+        "past": [
+          "утих",
+          "утихла",
+          "утихло",
+          "утихли"
+        ]
+      }
+    },
+    {
+      "w": "надвигаться",
+      "p": "verb",
+      "st": "надвига́ться",
+      "tr": "yaqinlashib kelmoq",
+      "a1": [
+        "На город надвигается буря.",
+        "Shaharga bo'ron yaqinlashib kelyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "надвинуться",
+        "uz": "yaqinlashmoq",
+        "pres": [
+          "надвигаюсь",
+          "надвигаешься",
+          "надвигается",
+          "надвигаемся",
+          "надвигаетесь",
+          "надвигаются"
+        ],
+        "past": [
+          "надвигался",
+          "надвигалась",
+          "надвигалось",
+          "надвигались"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "штиль": {
+      "p": "noun",
+      "g": "m",
+      "st": "штиль",
+      "tr": "shtil, dengizdagi sokinlik"
+    },
+    "наводнение": {
+      "p": "noun",
+      "g": "n",
+      "st": "наводне́ние",
+      "tr": "toshqin, suv toshqini"
+    },
+    "жара": {
+      "p": "noun",
+      "g": "f",
+      "st": "жара́",
+      "tr": "issiq, jazirama"
+    },
+    "сухой": {
+      "p": "adjective",
+      "st": "сухо́й",
+      "tr": "quruq"
+    },
+    "мягкий": {
+      "p": "adjective",
+      "st": "мя́гкий",
+      "tr": "yumshoq"
+    },
+    "урожай": {
+      "p": "noun",
+      "g": "m",
+      "st": "урожа́й",
+      "tr": "hosil"
+    }
+  }
+}

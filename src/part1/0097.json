@@ -1,0 +1,1647 @@
+{
+  "slug": "birds-and-insects",
+  "title": "Птицы и насекомые",
+  "title_uz": "Qushlar va hasharotlar",
+  "desc": "Birds and insects: common bird and insect names, feathers, beaks, nests, flying, bees and beekeeping, bites and stings.",
+  "words": [
+    {
+      "w": "воробей",
+      "p": "noun",
+      "g": "m",
+      "st": "воробе́й",
+      "tr": "chumchuq",
+      "a1": [
+        "Воробей сидит на крыше.",
+        "Chumchuq tomda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ворона",
+      "p": "noun",
+      "g": "f",
+      "st": "воро́на",
+      "tr": "qarg'a",
+      "a1": [
+        "Ворона громко кричит.",
+        "Qarg'a baland ovozda qichqiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ласточка",
+      "p": "noun",
+      "g": "f",
+      "st": "ла́сточка",
+      "tr": "qaldirg'och",
+      "a1": [
+        "Ласточка летает низко.",
+        "Qaldirg'och past uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сова",
+      "p": "noun",
+      "g": "f",
+      "st": "сова́",
+      "tr": "boyqush",
+      "a1": [
+        "Сова не спит ночью.",
+        "Boyqush kechasi uxlamaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аист",
+      "p": "noun",
+      "g": "m",
+      "st": "а́ист",
+      "tr": "laylak",
+      "a1": [
+        "Аист стоит на одной ноге.",
+        "Laylak bir oyog'ida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лебедь",
+      "p": "noun",
+      "g": "m",
+      "st": "ле́бедь",
+      "tr": "oqqush",
+      "a1": [
+        "Белый лебедь плавает в озере.",
+        "Oq oqqush ko'lda suzyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гусь",
+      "p": "noun",
+      "g": "m",
+      "st": "гусь",
+      "tr": "g'oz",
+      "a1": [
+        "Гусь идёт к воде.",
+        "G'oz suvga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "индюк",
+      "p": "noun",
+      "g": "m",
+      "st": "индю́к",
+      "tr": "kurka (erkagi)",
+      "a1": [
+        "У бабушки есть индюк.",
+        "Buvimning kurkasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "павлин",
+      "p": "noun",
+      "g": "m",
+      "st": "павли́н",
+      "tr": "tovus",
+      "a1": [
+        "У павлина красивый хвост.",
+        "Tovusning dumi chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соловей",
+      "p": "noun",
+      "g": "m",
+      "st": "солове́й",
+      "tr": "bulbul",
+      "a1": [
+        "Соловей поёт в саду.",
+        "Bulbul bog'da sayrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кукушка",
+      "p": "noun",
+      "g": "f",
+      "st": "куку́шка",
+      "tr": "kakku",
+      "a1": [
+        "В лесу кричит кукушка.",
+        "O'rmonda kakku kukulayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дятел",
+      "p": "noun",
+      "g": "m",
+      "st": "дя́тел",
+      "tr": "qizilishton",
+      "a1": [
+        "Дятел стучит по дереву.",
+        "Qizilishton daraxtni taqillatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "синица",
+      "p": "noun",
+      "g": "f",
+      "st": "сини́ца",
+      "tr": "chittak",
+      "a1": [
+        "Синица ест семечки.",
+        "Chittak pista yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чайка",
+      "p": "noun",
+      "g": "f",
+      "st": "ча́йка",
+      "tr": "chayka, baliqchi qush",
+      "a1": [
+        "Чайка летает над морем.",
+        "Chayka dengiz ustida uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "журавль",
+      "p": "noun",
+      "g": "m",
+      "st": "жура́вль",
+      "tr": "turna",
+      "a1": [
+        "Журавль — очень высокая птица.",
+        "Turna — juda baland qush."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цапля",
+      "p": "noun",
+      "g": "f",
+      "st": "ца́пля",
+      "tr": "qarqara",
+      "a1": [
+        "Цапля ловит рыбу.",
+        "Qarqara baliq tutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фазан",
+      "p": "noun",
+      "g": "m",
+      "st": "фаза́н",
+      "tr": "qirg'ovul",
+      "a1": [
+        "Фазан живёт в поле.",
+        "Qirg'ovul dalada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перепёлка",
+      "p": "noun",
+      "g": "f",
+      "st": "перепёлка",
+      "tr": "bedana",
+      "a1": [
+        "Перепёлка — маленькая птица.",
+        "Bedana — kichkina qush."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сокол",
+      "p": "noun",
+      "g": "m",
+      "st": "со́кол",
+      "tr": "lochin",
+      "a1": [
+        "Сокол летает очень быстро.",
+        "Lochin juda tez uchadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ястреб",
+      "p": "noun",
+      "g": "m",
+      "st": "я́стреб",
+      "tr": "qirg'iy",
+      "a1": [
+        "Ястреб видит мышь.",
+        "Qirg'iy sichqonni ko'ryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "страус",
+      "p": "noun",
+      "g": "m",
+      "st": "стра́ус",
+      "tr": "tuyaqush",
+      "a1": [
+        "Страус не умеет летать.",
+        "Tuyaqush ucha olmaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пингвин",
+      "p": "noun",
+      "g": "m",
+      "st": "пингви́н",
+      "tr": "pingvin",
+      "a1": [
+        "Пингвин живёт на льду.",
+        "Pingvin muz ustida yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фламинго",
+      "p": "noun",
+      "g": "m",
+      "st": "флами́нго",
+      "tr": "flamingo",
+      "a1": [
+        "Фламинго розового цвета.",
+        "Flamingo pushti rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сорока",
+      "p": "noun",
+      "g": "f",
+      "st": "соро́ка",
+      "tr": "zag'izg'on",
+      "a1": [
+        "Сорока любит блестящие вещи.",
+        "Zag'izg'on yaltiroq narsalarni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скворец",
+      "p": "noun",
+      "g": "m",
+      "st": "скворе́ц",
+      "tr": "chug'urchuq",
+      "a1": [
+        "Скворец прилетел весной.",
+        "Chug'urchuq bahorda uchib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колибри",
+      "p": "noun",
+      "g": "m",
+      "st": "коли́бри",
+      "tr": "kolibri",
+      "a1": [
+        "Колибри — очень маленькая птица.",
+        "Kolibri — juda kichkina qush."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "филин",
+      "p": "noun",
+      "g": "m",
+      "st": "фи́лин",
+      "tr": "ukki, katta boyqush",
+      "a1": [
+        "Филин спит днём.",
+        "Ukki kunduzi uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снегирь",
+      "p": "noun",
+      "g": "m",
+      "st": "снеги́рь",
+      "tr": "qizilto'sh",
+      "a1": [
+        "Снегирь сидит на ветке.",
+        "Qizilto'sh shoxda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "утёнок",
+      "p": "noun",
+      "g": "m",
+      "st": "утёнок",
+      "tr": "o'rdakcha, o'rdak bolasi",
+      "a1": [
+        "Утёнок плывёт за мамой.",
+        "O'rdakcha onasining ortidan suzyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цыплёнок",
+      "p": "noun",
+      "g": "m",
+      "st": "цыплёнок",
+      "tr": "jo'ja",
+      "a1": [
+        "Цыплёнок жёлтый и маленький.",
+        "Jo'ja sariq va kichkina."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "птенец",
+      "p": "noun",
+      "g": "m",
+      "st": "птене́ц",
+      "tr": "polapon, qush bolasi",
+      "a1": [
+        "Птенец сидит в гнезде.",
+        "Polapon inda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перо",
+      "p": "noun",
+      "g": "n",
+      "st": "перо́",
+      "tr": "pat",
+      "a1": [
+        "Я нашёл белое перо.",
+        "Men oq pat topdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клюв",
+      "p": "noun",
+      "g": "m",
+      "st": "клюв",
+      "tr": "tumshuq",
+      "a1": [
+        "У дятла крепкий клюв.",
+        "Qizilishtonning tumshug'i mustahkam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пух",
+      "p": "noun",
+      "g": "m",
+      "st": "пух",
+      "tr": "par, mayin pat",
+      "a1": [
+        "Подушка из гусиного пуха.",
+        "Yostiq g'oz paridan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скворечник",
+      "p": "noun",
+      "g": "m",
+      "st": "скворе́чник",
+      "tr": "qushxona, qush uychasi",
+      "a1": [
+        "Папа повесил скворечник.",
+        "Dadam qushxona osdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орнитолог",
+      "p": "noun",
+      "g": "m",
+      "st": "орнито́лог",
+      "tr": "ornitolog, qushshunos",
+      "a1": [
+        "Мой дядя — орнитолог.",
+        "Amakim — ornitolog."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "миграция",
+      "p": "noun",
+      "g": "f",
+      "st": "мигра́ция",
+      "tr": "migratsiya, ko'chish",
+      "a1": [
+        "Осенью начинается миграция птиц.",
+        "Kuzda qushlarning ko'chishi boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "насекомое",
+      "p": "noun",
+      "g": "n",
+      "st": "насеко́мое",
+      "tr": "hasharot",
+      "a1": [
+        "Муравей — это насекомое.",
+        "Chumoli — bu hasharot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жук",
+      "p": "noun",
+      "g": "m",
+      "st": "жук",
+      "tr": "qo'ng'iz",
+      "a1": [
+        "На листе сидит жук.",
+        "Barg ustida qo'ng'iz o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "божья коровка",
+      "p": "noun",
+      "g": "f",
+      "st": "бо́жья коро́вка",
+      "tr": "xonqizi",
+      "a1": [
+        "Божья коровка красная.",
+        "Xonqizi qizil rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стрекоза",
+      "p": "noun",
+      "g": "f",
+      "st": "стрекоза́",
+      "tr": "ninachi",
+      "a1": [
+        "Стрекоза летает над рекой.",
+        "Ninachi daryo ustida uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кузнечик",
+      "p": "noun",
+      "g": "m",
+      "st": "кузне́чик",
+      "tr": "chigirtka",
+      "a1": [
+        "Кузнечик прыгает в траве.",
+        "Chigirtka o'tda sakrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таракан",
+      "p": "noun",
+      "g": "m",
+      "st": "тарака́н",
+      "tr": "suvarak",
+      "a1": [
+        "На кухне был таракан.",
+        "Oshxonada suvarak bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паук",
+      "p": "noun",
+      "g": "m",
+      "st": "пау́к",
+      "tr": "o'rgimchak",
+      "a1": [
+        "Я боюсь пауков.",
+        "Men o'rgimchaklardan qo'rqaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оса",
+      "p": "noun",
+      "g": "f",
+      "st": "оса́",
+      "tr": "qovoq ari",
+      "a1": [
+        "Оса летает над вареньем.",
+        "Qovoq ari murabbo ustida uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шмель",
+      "p": "noun",
+      "g": "m",
+      "st": "шмель",
+      "tr": "tukli ari",
+      "a1": [
+        "Шмель большой и пушистый.",
+        "Tukli ari katta va mayin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мотылёк",
+      "p": "noun",
+      "g": "m",
+      "st": "мотылёк",
+      "tr": "tungi kapalak",
+      "a1": [
+        "Мотылёк летит к лампе.",
+        "Tungi kapalak chiroqqa uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "моль",
+      "p": "noun",
+      "g": "f",
+      "st": "моль",
+      "tr": "kuya",
+      "a1": [
+        "Моль съела мой свитер.",
+        "Kuya sviterimni yeb qo'ydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блоха",
+      "p": "noun",
+      "g": "f",
+      "st": "блоха́",
+      "tr": "burga",
+      "a1": [
+        "У собаки блохи.",
+        "Itda burga bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клоп",
+      "p": "noun",
+      "g": "m",
+      "st": "клоп",
+      "tr": "qandala",
+      "a1": [
+        "В старой кровати жили клопы.",
+        "Eski karavotda qandalalar yashardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вошь",
+      "p": "noun",
+      "g": "f",
+      "st": "вошь",
+      "tr": "bit",
+      "a1": [
+        "Вошь — маленькое насекомое.",
+        "Bit — kichkina hasharot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гусеница",
+      "p": "noun",
+      "g": "f",
+      "st": "гу́сеница",
+      "tr": "qurt, kapalak qurti",
+      "a1": [
+        "Гусеница ест листья.",
+        "Qurt barglarni yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "червяк",
+      "p": "noun",
+      "g": "m",
+      "st": "червя́к",
+      "tr": "chuvalchang",
+      "a1": [
+        "После дождя много червяков.",
+        "Yomg'irdan keyin chuvalchang ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "улитка",
+      "p": "noun",
+      "g": "f",
+      "st": "ули́тка",
+      "tr": "shilliqqurt",
+      "a1": [
+        "Улитка живёт в домике.",
+        "Shilliqqurt uychasida yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "светлячок",
+      "p": "noun",
+      "g": "m",
+      "st": "светлячо́к",
+      "tr": "yaltiroq qo'ng'iz",
+      "a1": [
+        "Ночью светится светлячок.",
+        "Kechasi yaltiroq qo'ng'iz yonib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "личинка",
+      "p": "noun",
+      "g": "f",
+      "st": "личи́нка",
+      "tr": "lichinka, qurtcha",
+      "a1": [
+        "Из яйца вышла личинка.",
+        "Tuxumdan lichinka chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кокон",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́кон",
+      "tr": "pilla, g'umbak",
+      "a1": [
+        "Шёлк делают из кокона.",
+        "Ipak pilladan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "улей",
+      "p": "noun",
+      "g": "m",
+      "st": "у́лей",
+      "tr": "ari uyasi, ari qutisi",
+      "a1": [
+        "В саду стоит улей.",
+        "Bog'da ari qutisi turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рой",
+      "p": "noun",
+      "g": "m",
+      "st": "рой",
+      "tr": "to'da, gala (ari)",
+      "a1": [
+        "Над ульем летает рой пчёл.",
+        "Ari qutisi ustida arilar to'dasi uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "усики",
+      "p": "noun",
+      "g": "pl",
+      "st": "у́сики",
+      "tr": "mo'ylovchalar (hasharotda)",
+      "a1": [
+        "У жука длинные усики.",
+        "Qo'ng'izning mo'ylovchalari uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жало",
+      "p": "noun",
+      "g": "n",
+      "st": "жа́ло",
+      "tr": "nish",
+      "a1": [
+        "У пчелы есть жало.",
+        "Arining nishi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "укус",
+      "p": "noun",
+      "g": "m",
+      "st": "уку́с",
+      "tr": "chaqish, tishlash izi",
+      "a1": [
+        "Укус комара чешется.",
+        "Chivin chaqqan joy qichiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сверчок",
+      "p": "noun",
+      "g": "m",
+      "st": "сверчо́к",
+      "tr": "chirildoq",
+      "a1": [
+        "Ночью поёт сверчок.",
+        "Kechasi chirildoq sayrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сороконожка",
+      "p": "noun",
+      "g": "f",
+      "st": "сороконо́жка",
+      "tr": "qirqoyoq",
+      "a1": [
+        "Сороконожка бежит по стене.",
+        "Qirqoyoq devor bo'ylab yuguryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скорпион",
+      "p": "noun",
+      "g": "m",
+      "st": "скорпио́н",
+      "tr": "chayon",
+      "a1": [
+        "Скорпион живёт в пустыне.",
+        "Chayon cho'lda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мошка",
+      "p": "noun",
+      "g": "f",
+      "st": "мо́шка",
+      "tr": "mayda pashsha, mosh pashsha",
+      "a1": [
+        "Мошка попала в глаз.",
+        "Ko'zimga mayda pashsha tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сачок",
+      "p": "noun",
+      "g": "m",
+      "st": "сачо́к",
+      "tr": "to'rcha (kapalak tutadigan)",
+      "a1": [
+        "Мальчик ловит бабочек сачком.",
+        "Bola to'rcha bilan kapalak tutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нектар",
+      "p": "noun",
+      "g": "m",
+      "st": "некта́р",
+      "tr": "nektar, gul shirasi",
+      "a1": [
+        "Пчела пьёт нектар.",
+        "Ari nektar ichyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средство от комаров",
+      "p": "noun",
+      "g": "n",
+      "st": "сре́дство от комаро́в",
+      "tr": "chivinga qarshi vosita",
+      "a1": [
+        "Купи средство от комаров.",
+        "Chivinga qarshi vosita sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "москитная сетка",
+      "p": "noun",
+      "g": "f",
+      "st": "моски́тная се́тка",
+      "tr": "chivin to'ri",
+      "a1": [
+        "На окне есть москитная сетка.",
+        "Derazada chivin to'ri bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грач",
+      "p": "noun",
+      "g": "m",
+      "st": "грач",
+      "tr": "qora qarg'a, grach",
+      "a1": [
+        "Весной прилетели грачи.",
+        "Bahorda qora qarg'alar uchib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дрозд",
+      "p": "noun",
+      "g": "m",
+      "st": "дрозд",
+      "tr": "qoraqush, drozd",
+      "a1": [
+        "Дрозд поёт в лесу.",
+        "Qoraqush o'rmonda sayrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жаворонок",
+      "p": "noun",
+      "g": "m",
+      "st": "жа́воронок",
+      "tr": "to'rg'ay",
+      "a1": [
+        "Жаворонок поёт высоко в небе.",
+        "To'rg'ay osmonda baland sayrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удод",
+      "p": "noun",
+      "g": "m",
+      "st": "удо́д",
+      "tr": "popishak",
+      "a1": [
+        "На дереве сидит удод.",
+        "Daraxtda popishak o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беркут",
+      "p": "noun",
+      "g": "m",
+      "st": "бе́ркут",
+      "tr": "burkut",
+      "a1": [
+        "Беркут — сильная птица.",
+        "Burkut — kuchli qush."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ворон",
+      "p": "noun",
+      "g": "m",
+      "st": "во́рон",
+      "tr": "quzg'un",
+      "a1": [
+        "Чёрный ворон сидит на ветке.",
+        "Qora quzg'un shoxda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куропатка",
+      "p": "noun",
+      "g": "f",
+      "st": "куропа́тка",
+      "tr": "kaklik",
+      "a1": [
+        "Куропатка живёт в горах.",
+        "Kaklik tog'da yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пеликан",
+      "p": "noun",
+      "g": "m",
+      "st": "пелика́н",
+      "tr": "saqoqush, pelikan",
+      "a1": [
+        "У пеликана большой клюв.",
+        "Saqoqushning tumshug'i katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гусёнок",
+      "p": "noun",
+      "g": "m",
+      "st": "гусёнок",
+      "tr": "g'ozcha, g'oz bolasi",
+      "a1": [
+        "Гусёнок идёт за мамой.",
+        "G'ozcha onasining ortidan ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хохолок",
+      "p": "noun",
+      "g": "m",
+      "st": "хохоло́к",
+      "tr": "kokil (qushda)",
+      "a1": [
+        "У удода красивый хохолок.",
+        "Popishakning kokili chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оперение",
+      "p": "noun",
+      "g": "n",
+      "st": "опере́ние",
+      "tr": "qush patlari",
+      "a1": [
+        "У павлина яркое оперение.",
+        "Tovusning patlari yorqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вредитель",
+      "p": "noun",
+      "g": "m",
+      "st": "вреди́тель",
+      "tr": "zararkunanda",
+      "a1": [
+        "Тля — опасный вредитель.",
+        "Shira — xavfli zararkunanda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "майский жук",
+      "p": "noun",
+      "g": "m",
+      "st": "ма́йский жук",
+      "tr": "may qo'ng'izi",
+      "a1": [
+        "Майский жук летит к дереву.",
+        "May qo'ng'izi daraxtga uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "богомол",
+      "p": "noun",
+      "g": "m",
+      "st": "богомо́л",
+      "tr": "beshiktervatar",
+      "a1": [
+        "Богомол сидит на траве.",
+        "Beshiktervatar o'tda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тля",
+      "p": "noun",
+      "g": "f",
+      "st": "тля",
+      "tr": "shira (o'simlik zararkunandasi)",
+      "a1": [
+        "На розе много тли.",
+        "Atirgulda shira ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шершень",
+      "p": "noun",
+      "g": "m",
+      "st": "ше́ршень",
+      "tr": "yirik qovoq ari",
+      "a1": [
+        "Шершень больше осы.",
+        "Yirik qovoq ari oddiy aridan katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овод",
+      "p": "noun",
+      "g": "m",
+      "st": "о́вод",
+      "tr": "so'na",
+      "a1": [
+        "Овод кусает корову.",
+        "So'na sigirni chaqyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перелёт",
+      "p": "noun",
+      "g": "m",
+      "st": "перелёт",
+      "tr": "(qushlarning) uchib o'tishi",
+      "a1": [
+        "Перелёт птиц начинается осенью.",
+        "Qushlarning uchib ketishi kuzda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свить",
+      "p": "verb",
+      "st": "свить",
+      "tr": "(in) qurmoq",
+      "a1": [
+        "Ласточка свила гнездо.",
+        "Qaldirg'och in qurdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вить",
+        "uz": "in qurmoq",
+        "fut": [
+          "совью",
+          "совьёшь",
+          "совьёт",
+          "совьём",
+          "совьёте",
+          "совьют"
+        ],
+        "past": [
+          "свил",
+          "свила",
+          "свило",
+          "свили"
+        ]
+      }
+    },
+    {
+      "w": "клюнуть",
+      "p": "verb",
+      "st": "клю́нуть",
+      "tr": "cho'qib olmoq; (baliq) ilinmoq",
+      "a1": [
+        "Петух клюнул меня.",
+        "Xo'roz meni cho'qib oldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "клевать",
+        "uz": "cho'qib olmoq",
+        "fut": [
+          "клюну",
+          "клюнешь",
+          "клюнет",
+          "клюнем",
+          "клюнете",
+          "клюнут"
+        ],
+        "past": [
+          "клюнул",
+          "клюнула",
+          "клюнуло",
+          "клюнули"
+        ]
+      }
+    },
+    {
+      "w": "вить",
+      "p": "verb",
+      "st": "вить",
+      "tr": "(in) qurmoq, eshmoq",
+      "a1": [
+        "Птицы вьют гнездо.",
+        "Qushlar in quryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "свить",
+        "uz": "in qurmoq",
+        "pres": [
+          "вью",
+          "вьёшь",
+          "вьёт",
+          "вьём",
+          "вьёте",
+          "вьют"
+        ],
+        "past": [
+          "вил",
+          "вила",
+          "вило",
+          "вили"
+        ]
+      }
+    },
+    {
+      "w": "клевать",
+      "p": "verb",
+      "st": "клева́ть",
+      "tr": "cho'qimoq; (baliq) ilinmoq",
+      "a1": [
+        "Курица клюёт зерно.",
+        "Tovuq don cho'qiyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "клюнуть",
+        "uz": "cho'qimoq",
+        "pres": [
+          "клюю",
+          "клюёшь",
+          "клюёт",
+          "клюём",
+          "клюёте",
+          "клюют"
+        ],
+        "past": [
+          "клевал",
+          "клевала",
+          "клевало",
+          "клевали"
+        ]
+      }
+    },
+    {
+      "w": "высиживать",
+      "p": "verb",
+      "st": "выси́живать",
+      "tr": "(tuxum) bosib yotmoq",
+      "a1": [
+        "Утка высиживает яйца.",
+        "O'rdak tuxum bosib yotibdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "высидеть",
+        "uz": "tuxum bosmoq",
+        "pres": [
+          "высиживаю",
+          "высиживаешь",
+          "высиживает",
+          "высиживаем",
+          "высиживаете",
+          "высиживают"
+        ],
+        "past": [
+          "высиживал",
+          "высиживала",
+          "высиживало",
+          "высиживали"
+        ]
+      }
+    },
+    {
+      "w": "вылупиться",
+      "p": "verb",
+      "st": "вы́лупиться",
+      "tr": "tuxumdan chiqmoq",
+      "a1": [
+        "Птенцы вылупились утром.",
+        "Polaponlar ertalab tuxumdan chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вылупляться",
+        "uz": "tuxumdan chiqmoq",
+        "fut": [
+          "вылуплюсь",
+          "вылупишься",
+          "вылупится",
+          "вылупимся",
+          "вылупитесь",
+          "вылупятся"
+        ],
+        "past": [
+          "вылупился",
+          "вылупилась",
+          "вылупилось",
+          "вылупились"
+        ]
+      }
+    },
+    {
+      "w": "порхать",
+      "p": "verb",
+      "st": "порха́ть",
+      "tr": "pirpirab uchmoq",
+      "a1": [
+        "Бабочка порхает над цветком.",
+        "Kapalak gul ustida pirpirab uchyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "pirpirab uchmoq",
+        "pres": [
+          "порхаю",
+          "порхаешь",
+          "порхает",
+          "порхаем",
+          "порхаете",
+          "порхают"
+        ],
+        "past": [
+          "порхал",
+          "порхала",
+          "порхало",
+          "порхали"
+        ]
+      }
+    },
+    {
+      "w": "кружить",
+      "p": "verb",
+      "st": "кружи́ть",
+      "tr": "aylanib uchmoq, aylanmoq",
+      "a1": [
+        "Орёл кружит над полем.",
+        "Burgut dala ustida aylanib uchyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "aylanib uchmoq",
+        "pres": [
+          "кружу",
+          "кружишь",
+          "кружит",
+          "кружим",
+          "кружите",
+          "кружат"
+        ],
+        "past": [
+          "кружил",
+          "кружила",
+          "кружило",
+          "кружили"
+        ]
+      }
+    },
+    {
+      "w": "взлететь",
+      "p": "verb",
+      "st": "взлете́ть",
+      "tr": "uchib ko'tarilmoq",
+      "a1": [
+        "Птица взлетела на дерево.",
+        "Qush daraxtga uchib chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "взлетать",
+        "uz": "uchib ko'tarilmoq",
+        "fut": [
+          "взлечу",
+          "взлетишь",
+          "взлетит",
+          "взлетим",
+          "взлетите",
+          "взлетят"
+        ],
+        "past": [
+          "взлетел",
+          "взлетела",
+          "взлетело",
+          "взлетели"
+        ]
+      }
+    },
+    {
+      "w": "взлетать",
+      "p": "verb",
+      "st": "взлета́ть",
+      "tr": "uchib ko'tarilmoq",
+      "a1": [
+        "Утки взлетают с воды.",
+        "O'rdaklar suvdan uchib ko'tarilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "взлететь",
+        "uz": "uchib ko'tarilmoq",
+        "pres": [
+          "взлетаю",
+          "взлетаешь",
+          "взлетает",
+          "взлетаем",
+          "взлетаете",
+          "взлетают"
+        ],
+        "past": [
+          "взлетал",
+          "взлетала",
+          "взлетало",
+          "взлетали"
+        ]
+      }
+    },
+    {
+      "w": "жалить",
+      "p": "verb",
+      "st": "жа́лить",
+      "tr": "chaqmoq (ari, chayon)",
+      "a1": [
+        "Оса жалит больно.",
+        "Qovoq ari qattiq chaqadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "ужалить",
+        "uz": "chaqmoq",
+        "pres": [
+          "жалю",
+          "жалишь",
+          "жалит",
+          "жалим",
+          "жалите",
+          "жалят"
+        ],
+        "past": [
+          "жалил",
+          "жалила",
+          "жалило",
+          "жалили"
+        ]
+      }
+    },
+    {
+      "w": "ужалить",
+      "p": "verb",
+      "st": "ужа́лить",
+      "tr": "chaqib olmoq",
+      "a1": [
+        "Меня ужалила пчела.",
+        "Meni ari chaqib oldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "жалить",
+        "uz": "chaqib olmoq",
+        "fut": [
+          "ужалю",
+          "ужалишь",
+          "ужалит",
+          "ужалим",
+          "ужалите",
+          "ужалят"
+        ],
+        "past": [
+          "ужалил",
+          "ужалила",
+          "ужалило",
+          "ужалили"
+        ]
+      }
+    },
+    {
+      "w": "парить",
+      "p": "verb",
+      "st": "пари́ть",
+      "tr": "havoda suzib uchmoq, parvoz qilmoq",
+      "a1": [
+        "Орёл парит в небе.",
+        "Burgut osmonda parvoz qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "parvoz qilmoq",
+        "pres": [
+          "парю",
+          "паришь",
+          "парит",
+          "парим",
+          "парите",
+          "парят"
+        ],
+        "past": [
+          "парил",
+          "парила",
+          "парило",
+          "парили"
+        ]
+      }
+    },
+    {
+      "w": "зимовать",
+      "p": "verb",
+      "st": "зимова́ть",
+      "tr": "qishlamoq",
+      "a1": [
+        "Воробьи зимуют в городе.",
+        "Chumchuqlar shaharda qishlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "перезимовать",
+        "uz": "qishlamoq",
+        "pres": [
+          "зимую",
+          "зимуешь",
+          "зимует",
+          "зимуем",
+          "зимуете",
+          "зимуют"
+        ],
+        "past": [
+          "зимовал",
+          "зимовала",
+          "зимовало",
+          "зимовали"
+        ]
+      }
+    },
+    {
+      "w": "перелётный",
+      "p": "adjective",
+      "st": "перелётный",
+      "tr": "ko'chmanchi, uchib ketadigan (qush)",
+      "a1": [
+        "Аист — перелётная птица.",
+        "Laylak — ko'chmanchi qush."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "певчий",
+      "p": "adjective",
+      "st": "пе́вчий",
+      "tr": "sayroqi",
+      "a1": [
+        "Соловей — певчая птица.",
+        "Bulbul — sayroqi qush."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крылатый",
+      "p": "adjective",
+      "st": "крыла́тый",
+      "tr": "qanotli",
+      "a1": [
+        "Это крылатое насекомое.",
+        "Bu qanotli hasharot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "птичий",
+      "p": "adjective",
+      "st": "пти́чий",
+      "tr": "qush (-ning), qushlarga oid",
+      "a1": [
+        "Я слышу птичий голос.",
+        "Men qush ovozini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пчелиный",
+      "p": "adjective",
+      "st": "пчели́ный",
+      "tr": "ari (-ning), arilarga oid",
+      "a1": [
+        "Пчелиный мёд очень полезный.",
+        "Ari asali juda foydali."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

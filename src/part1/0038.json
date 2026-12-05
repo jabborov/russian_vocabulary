@@ -817,6 +817,760 @@
       ],
       "syn": [],
       "ant": []
+    },
+    {
+      "w": "бесполезный",
+      "p": "adjective",
+      "st": "бесполе́зный",
+      "tr": "foydasiz",
+      "a1": [
+        "Это бесполезный совет.",
+        "Bu foydasiz maslahat."
+      ],
+      "syn": [],
+      "ant": [
+        "полезный"
+      ]
+    },
+    {
+      "w": "пустой",
+      "p": "adjective",
+      "st": "пусто́й",
+      "tr": "bo'sh",
+      "a1": [
+        "Стакан пустой.",
+        "Stakan bo'sh."
+      ],
+      "syn": [],
+      "ant": [
+        "полный"
+      ]
+    },
+    {
+      "w": "неизвестный",
+      "p": "adjective",
+      "st": "неизве́стный",
+      "tr": "noma'lum",
+      "a1": [
+        "Мне звонил неизвестный номер.",
+        "Menga noma'lum raqam qo'ng'iroq qildi."
+      ],
+      "syn": [],
+      "ant": [
+        "известный"
+      ]
+    },
+    {
+      "w": "обыкновенный",
+      "p": "adjective",
+      "st": "обыкнове́нный",
+      "tr": "oddiy",
+      "a1": [
+        "Он обыкновенный человек.",
+        "U oddiy odam."
+      ],
+      "syn": [
+        "обычный"
+      ],
+      "ant": [
+        "необычный"
+      ]
+    },
+    {
+      "w": "особый",
+      "p": "adjective",
+      "st": "осо́бый",
+      "tr": "alohida, maxsus",
+      "a1": [
+        "Сегодня особый день.",
+        "Bugun alohida kun."
+      ],
+      "syn": [
+        "особенный"
+      ],
+      "ant": [
+        "обычный"
+      ]
+    },
+    {
+      "w": "точный",
+      "p": "adjective",
+      "st": "то́чный",
+      "tr": "aniq",
+      "a1": [
+        "Скажи точное время.",
+        "Aniq vaqtni ayt."
+      ],
+      "syn": [],
+      "ant": [
+        "неточный"
+      ]
+    },
+    {
+      "w": "неточный",
+      "p": "adjective",
+      "st": "нето́чный",
+      "tr": "noaniq",
+      "a1": [
+        "Это неточный ответ.",
+        "Bu noaniq javob."
+      ],
+      "syn": [],
+      "ant": [
+        "точный"
+      ]
+    },
+    {
+      "w": "готовый",
+      "p": "adjective",
+      "st": "гото́вый",
+      "tr": "tayyor",
+      "a1": [
+        "Ужин уже готов.",
+        "Kechki ovqat allaqachon tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крепкий",
+      "p": "adjective",
+      "st": "кре́пкий",
+      "tr": "mustahkam, kuchli; quyuq (choy)",
+      "a1": [
+        "Я люблю крепкий чай.",
+        "Men quyuq choyni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ненужный",
+      "p": "adjective",
+      "st": "нену́жный",
+      "tr": "keraksiz",
+      "a1": [
+        "Выбрось ненужные вещи.",
+        "Keraksiz narsalarni tashla."
+      ],
+      "syn": [
+        "лишний"
+      ],
+      "ant": [
+        "нужный"
+      ]
+    },
+    {
+      "w": "неприятный",
+      "p": "adjective",
+      "st": "неприя́тный",
+      "tr": "yoqimsiz",
+      "a1": [
+        "Какой неприятный запах!",
+        "Qanday yoqimsiz hid!"
+      ],
+      "syn": [],
+      "ant": [
+        "приятный"
+      ]
+    },
+    {
+      "w": "частный",
+      "p": "adjective",
+      "st": "ча́стный",
+      "tr": "xususiy",
+      "a1": [
+        "Это частный дом.",
+        "Bu xususiy uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "личный",
+      "p": "adjective",
+      "st": "ли́чный",
+      "tr": "shaxsiy",
+      "a1": [
+        "Это мой личный телефон.",
+        "Bu mening shaxsiy telefonim."
+      ],
+      "syn": [
+        "собственный"
+      ],
+      "ant": [
+        "общий"
+      ]
+    },
+    {
+      "w": "искусственный",
+      "p": "adjective",
+      "st": "иску́сственный",
+      "tr": "sun'iy",
+      "a1": [
+        "Это искусственные цветы.",
+        "Bular sun'iy gullar."
+      ],
+      "syn": [],
+      "ant": [
+        "натуральный"
+      ]
+    },
+    {
+      "w": "натуральный",
+      "p": "adjective",
+      "st": "натура́льный",
+      "tr": "tabiiy",
+      "a1": [
+        "Это натуральный сок.",
+        "Bu tabiiy sharbat."
+      ],
+      "syn": [],
+      "ant": [
+        "искусственный"
+      ]
+    },
+    {
+      "w": "постоянный",
+      "p": "adjective",
+      "st": "постоя́нный",
+      "tr": "doimiy",
+      "a1": [
+        "У меня постоянная работа.",
+        "Mening doimiy ishim bor."
+      ],
+      "syn": [],
+      "ant": [
+        "временный"
+      ]
+    },
+    {
+      "w": "временный",
+      "p": "adjective",
+      "st": "вре́менный",
+      "tr": "vaqtinchalik",
+      "a1": [
+        "Это временная работа.",
+        "Bu vaqtinchalik ish."
+      ],
+      "syn": [],
+      "ant": [
+        "постоянный"
+      ]
+    },
+    {
+      "w": "срочный",
+      "p": "adjective",
+      "st": "сро́чный",
+      "tr": "shoshilinch",
+      "a1": [
+        "У меня срочное дело.",
+        "Mening shoshilinch ishim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отдельный",
+      "p": "adjective",
+      "st": "отде́льный",
+      "tr": "alohida",
+      "a1": [
+        "У него отдельная комната.",
+        "Uning alohida xonasi bor."
+      ],
+      "syn": [],
+      "ant": [
+        "общий"
+      ]
+    },
+    {
+      "w": "единственный",
+      "p": "adjective",
+      "st": "еди́нственный",
+      "tr": "yagona",
+      "a1": [
+        "Он мой единственный брат.",
+        "U mening yagona akam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бывший",
+      "p": "adjective",
+      "st": "бы́вший",
+      "tr": "sobiq, avvalgi",
+      "a1": [
+        "Это мой бывший учитель.",
+        "Bu mening sobiq o'qituvchim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "равный",
+      "p": "adjective",
+      "st": "ра́вный",
+      "tr": "teng",
+      "a1": [
+        "У нас равные права.",
+        "Bizning huquqlarimiz teng."
+      ],
+      "syn": [
+        "одинаковый"
+      ],
+      "ant": []
+    },
+    {
+      "w": "удачный",
+      "p": "adjective",
+      "st": "уда́чный",
+      "tr": "muvaffaqiyatli, omadli",
+      "a1": [
+        "Это был удачный день.",
+        "Bu omadli kun edi."
+      ],
+      "syn": [],
+      "ant": [
+        "неудачный"
+      ]
+    },
+    {
+      "w": "неудачный",
+      "p": "adjective",
+      "st": "неуда́чный",
+      "tr": "muvaffaqiyatsiz, omadsiz",
+      "a1": [
+        "Это неудачная идея.",
+        "Bu muvaffaqiyatsiz g'oya."
+      ],
+      "syn": [],
+      "ant": [
+        "удачный"
+      ]
+    },
+    {
+      "w": "заметный",
+      "p": "adjective",
+      "st": "заме́тный",
+      "tr": "sezilarli, ko'zga tashlanadigan",
+      "a1": [
+        "Это заметная разница.",
+        "Bu sezilarli farq."
+      ],
+      "syn": [],
+      "ant": [
+        "незаметный"
+      ]
+    },
+    {
+      "w": "незаметный",
+      "p": "adjective",
+      "st": "незаме́тный",
+      "tr": "sezilmas, ko'zga tashlanmaydigan",
+      "a1": [
+        "Это незаметная ошибка.",
+        "Bu sezilmas xato."
+      ],
+      "syn": [],
+      "ant": [
+        "заметный"
+      ]
+    },
+    {
+      "w": "ценный",
+      "p": "adjective",
+      "st": "це́нный",
+      "tr": "qimmatli",
+      "a1": [
+        "Это ценный подарок.",
+        "Bu qimmatli sovg'a."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ненадёжный",
+      "p": "adjective",
+      "st": "ненадёжный",
+      "tr": "ishonchsiz",
+      "a1": [
+        "Это ненадёжная машина.",
+        "Bu ishonchsiz mashina."
+      ],
+      "syn": [],
+      "ant": [
+        "надёжный"
+      ]
+    },
+    {
+      "w": "чудесный",
+      "p": "adjective",
+      "st": "чуде́сный",
+      "tr": "ajoyib, mo'jizaviy",
+      "a1": [
+        "Какой чудесный день!",
+        "Qanday ajoyib kun!"
+      ],
+      "syn": [
+        "прекрасный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "замечательный",
+      "p": "adjective",
+      "st": "замеча́тельный",
+      "tr": "ajoyib, zo'r",
+      "a1": [
+        "Это замечательная идея.",
+        "Bu ajoyib g'oya."
+      ],
+      "syn": [
+        "отличный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "великолепный",
+      "p": "adjective",
+      "st": "великоле́пный",
+      "tr": "ajoyib, muhtasham",
+      "a1": [
+        "Из окна великолепный вид.",
+        "Derazadan ajoyib manzara ko'rinadi."
+      ],
+      "syn": [
+        "прекрасный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "отвратительный",
+      "p": "adjective",
+      "st": "отврати́тельный",
+      "tr": "jirkanch, juda yomon",
+      "a1": [
+        "Погода отвратительная.",
+        "Ob-havo juda yomon."
+      ],
+      "syn": [
+        "ужасный"
+      ],
+      "ant": [
+        "прекрасный"
+      ]
+    },
+    {
+      "w": "приличный",
+      "p": "adjective",
+      "st": "прили́чный",
+      "tr": "odobli, durust",
+      "a1": [
+        "Это приличный ресторан.",
+        "Bu durust restoran."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ложный",
+      "p": "adjective",
+      "st": "ло́жный",
+      "tr": "yolg'on, soxta",
+      "a1": [
+        "Это ложная информация.",
+        "Bu yolg'on ma'lumot."
+      ],
+      "syn": [],
+      "ant": [
+        "верный"
+      ]
+    },
+    {
+      "w": "случайный",
+      "p": "adjective",
+      "st": "случа́йный",
+      "tr": "tasodifiy",
+      "a1": [
+        "Это была случайная встреча.",
+        "Bu tasodifiy uchrashuv edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неожиданный",
+      "p": "adjective",
+      "st": "неожи́данный",
+      "tr": "kutilmagan",
+      "a1": [
+        "Это неожиданный подарок.",
+        "Bu kutilmagan sovg'a."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чужой",
+      "p": "adjective",
+      "st": "чужо́й",
+      "tr": "begona, o'zganing",
+      "a1": [
+        "Это чужая сумка.",
+        "Bu birovning sumkasi."
+      ],
+      "syn": [],
+      "ant": [
+        "свой"
+      ]
+    },
+    {
+      "w": "собственный",
+      "p": "adjective",
+      "st": "со́бственный",
+      "tr": "o'z, shaxsiy",
+      "a1": [
+        "У него собственный дом.",
+        "Uning o'z uyi bor."
+      ],
+      "syn": [
+        "личный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "подробный",
+      "p": "adjective",
+      "st": "подро́бный",
+      "tr": "batafsil",
+      "a1": [
+        "Дайте подробный ответ.",
+        "Batafsil javob bering."
+      ],
+      "syn": [],
+      "ant": [
+        "краткий"
+      ]
+    },
+    {
+      "w": "краткий",
+      "p": "adjective",
+      "st": "кра́ткий",
+      "tr": "qisqa",
+      "a1": [
+        "Это краткий рассказ.",
+        "Bu qisqa hikoya."
+      ],
+      "syn": [
+        "короткий"
+      ],
+      "ant": [
+        "подробный"
+      ]
+    },
+    {
+      "w": "неинтересный",
+      "p": "adjective",
+      "st": "неинтере́сный",
+      "tr": "qiziqarsiz",
+      "a1": [
+        "Это неинтересная книга.",
+        "Bu qiziqarsiz kitob."
+      ],
+      "syn": [
+        "скучный"
+      ],
+      "ant": [
+        "интересный"
+      ]
+    },
+    {
+      "w": "уникальный",
+      "p": "adjective",
+      "st": "уника́льный",
+      "tr": "noyob, betakror",
+      "a1": [
+        "Это уникальное место.",
+        "Bu noyob joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "идеальный",
+      "p": "adjective",
+      "st": "идеа́льный",
+      "tr": "ideal, mukammal",
+      "a1": [
+        "Это идеальное место для отдыха.",
+        "Bu dam olish uchun ideal joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "необязательный",
+      "p": "adjective",
+      "st": "необяза́тельный",
+      "tr": "majburiy emas, ixtiyoriy",
+      "a1": [
+        "Этот урок необязательный.",
+        "Bu dars majburiy emas."
+      ],
+      "syn": [],
+      "ant": [
+        "обязательный"
+      ]
+    },
+    {
+      "w": "значительный",
+      "p": "adjective",
+      "st": "значи́тельный",
+      "tr": "sezilarli, katta, muhim",
+      "a1": [
+        "Это значительная сумма.",
+        "Bu katta summa."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неважный",
+      "p": "adjective",
+      "st": "нева́жный",
+      "tr": "muhim emas; unchalik yaxshi emas",
+      "a1": [
+        "Это неважный вопрос.",
+        "Bu muhim bo'lmagan savol."
+      ],
+      "syn": [],
+      "ant": [
+        "важный"
+      ]
+    },
+    {
+      "w": "второстепенный",
+      "p": "adjective",
+      "st": "второстепе́нный",
+      "tr": "ikkinchi darajali",
+      "a1": [
+        "Это второстепенный вопрос.",
+        "Bu ikkinchi darajali savol."
+      ],
+      "syn": [],
+      "ant": [
+        "главный"
+      ]
+    },
+    {
+      "w": "типичный",
+      "p": "adjective",
+      "st": "типи́чный",
+      "tr": "odatiy, tipik",
+      "a1": [
+        "Это типичная ошибка.",
+        "Bu odatiy xato."
+      ],
+      "syn": [
+        "обычный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "дополнительный",
+      "p": "adjective",
+      "st": "дополни́тельный",
+      "tr": "qo'shimcha",
+      "a1": [
+        "Мне нужно дополнительное время.",
+        "Menga qo'shimcha vaqt kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "легко",
+      "p": "adverb",
+      "st": "легко́",
+      "tr": "oson",
+      "a1": [
+        "Это легко сделать.",
+        "Buni qilish oson."
+      ],
+      "syn": [],
+      "ant": [
+        "трудно"
+      ]
+    },
+    {
+      "w": "трудно",
+      "p": "adverb",
+      "st": "тру́дно",
+      "tr": "qiyin",
+      "a1": [
+        "Мне трудно говорить.",
+        "Menga gapirish qiyin."
+      ],
+      "syn": [
+        "сложно"
+      ],
+      "ant": [
+        "легко"
+      ]
+    },
+    {
+      "w": "сложно",
+      "p": "adverb",
+      "st": "сло́жно",
+      "tr": "qiyin, murakkab",
+      "a1": [
+        "Это очень сложно.",
+        "Bu juda qiyin."
+      ],
+      "syn": [
+        "трудно"
+      ],
+      "ant": [
+        "легко"
+      ]
+    },
+    {
+      "w": "интересно",
+      "p": "adverb",
+      "st": "интере́сно",
+      "tr": "qiziq, qiziqarli",
+      "a1": [
+        "Мне очень интересно.",
+        "Menga juda qiziq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удобно",
+      "p": "adverb",
+      "st": "удо́бно",
+      "tr": "qulay",
+      "a1": [
+        "Здесь удобно сидеть.",
+        "Bu yerda o'tirish qulay."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "странно",
+      "p": "adverb",
+      "st": "стра́нно",
+      "tr": "g'alati",
+      "a1": [
+        "Это очень странно.",
+        "Bu juda g'alati."
+      ],
+      "syn": [],
+      "ant": []
     }
   ],
   "extra": {

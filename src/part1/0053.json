@@ -1,0 +1,1479 @@
+{
+  "slug": "state-and-politics",
+  "title": "Государство и политика",
+  "title_uz": "Davlat va siyosat",
+  "desc": "State and government, president and ministers, elections and voting, parliament, parties, citizens and power.",
+  "words": [
+    {
+      "w": "власть",
+      "p": "noun",
+      "g": "f",
+      "st": "вла́сть",
+      "tr": "hokimiyat",
+      "a1": [
+        "Власть принадлежит народу.",
+        "Hokimiyat xalqqa tegishli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правительство",
+      "p": "noun",
+      "g": "n",
+      "st": "прави́тельство",
+      "tr": "hukumat",
+      "a1": [
+        "Правительство работает в столице.",
+        "Hukumat poytaxtda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "президент",
+      "p": "noun",
+      "g": "m",
+      "st": "президе́нт",
+      "tr": "prezident",
+      "a1": [
+        "Президент выступает по телевизору.",
+        "Prezident televizorda nutq so'zlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вице-президент",
+      "p": "noun",
+      "g": "m",
+      "st": "ви́це-президе́нт",
+      "tr": "vitse-prezident",
+      "a1": [
+        "Вице-президент приехал вчера.",
+        "Vitse-prezident kecha keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "министр",
+      "p": "noun",
+      "g": "m",
+      "st": "мини́стр",
+      "tr": "vazir",
+      "a1": [
+        "Министр дал интервью.",
+        "Vazir intervyu berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "министерство",
+      "p": "noun",
+      "g": "n",
+      "st": "министе́рство",
+      "tr": "vazirlik",
+      "a1": [
+        "Мой брат работает в министерстве.",
+        "Akam vazirlikda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "премьер-министр",
+      "p": "noun",
+      "g": "m",
+      "st": "премье́р-мини́стр",
+      "tr": "bosh vazir",
+      "a1": [
+        "Премьер-министр встретил гостей.",
+        "Bosh vazir mehmonlarni kutib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парламент",
+      "p": "noun",
+      "g": "m",
+      "st": "парла́мент",
+      "tr": "parlament",
+      "a1": [
+        "Парламент принял новый закон.",
+        "Parlament yangi qonun qabul qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "депутат",
+      "p": "noun",
+      "g": "m",
+      "st": "депута́т",
+      "tr": "deputat",
+      "a1": [
+        "Он депутат парламента.",
+        "U parlament deputati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сенат",
+      "p": "noun",
+      "g": "m",
+      "st": "сена́т",
+      "tr": "senat",
+      "a1": [
+        "Сенат собрался утром.",
+        "Senat ertalab yig'ildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сенатор",
+      "p": "noun",
+      "g": "m",
+      "st": "сена́тор",
+      "tr": "senator",
+      "a1": [
+        "Сенатор ответил на вопросы.",
+        "Senator savollarga javob berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выборы",
+      "p": "noun",
+      "g": "pl",
+      "st": "вы́боры",
+      "tr": "saylov",
+      "a1": [
+        "Выборы будут в декабре.",
+        "Saylov dekabrda bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голосование",
+      "p": "noun",
+      "g": "n",
+      "st": "голосова́ние",
+      "tr": "ovoz berish",
+      "a1": [
+        "Голосование началось утром.",
+        "Ovoz berish ertalab boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "избиратель",
+      "p": "noun",
+      "g": "m",
+      "st": "избира́тель",
+      "tr": "saylovchi",
+      "a1": [
+        "Каждый избиратель получил бюллетень.",
+        "Har bir saylovchi byulleten oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бюллетень",
+      "p": "noun",
+      "g": "m",
+      "st": "бюллете́нь",
+      "tr": "byulleten",
+      "a1": [
+        "Возьмите ваш бюллетень.",
+        "Byulleteningizni oling."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кандидат",
+      "p": "noun",
+      "g": "m",
+      "st": "кандида́т",
+      "tr": "nomzod",
+      "a1": [
+        "Он хороший кандидат.",
+        "U yaxshi nomzod."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "партия",
+      "p": "noun",
+      "g": "f",
+      "st": "па́ртия",
+      "tr": "partiya",
+      "a1": [
+        "Это большая партия.",
+        "Bu katta partiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "политика",
+      "p": "noun",
+      "g": "f",
+      "st": "поли́тика",
+      "tr": "siyosat",
+      "a1": [
+        "Я не люблю политику.",
+        "Men siyosatni yoqtirmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "политик",
+      "p": "noun",
+      "g": "m",
+      "st": "поли́тик",
+      "tr": "siyosatchi",
+      "a1": [
+        "Мой дядя — политик.",
+        "Amakim siyosatchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "демократия",
+      "p": "noun",
+      "g": "f",
+      "st": "демокра́тия",
+      "tr": "demokratiya",
+      "a1": [
+        "Демократия — это власть народа.",
+        "Demokratiya — bu xalq hokimiyati."
+      ],
+      "syn": [],
+      "ant": [
+        "диктатура"
+      ]
+    },
+    {
+      "w": "республика",
+      "p": "noun",
+      "g": "f",
+      "st": "респу́блика",
+      "tr": "respublika",
+      "a1": [
+        "Узбекистан — это республика.",
+        "O'zbekiston — bu respublika."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "монархия",
+      "p": "noun",
+      "g": "f",
+      "st": "мона́рхия",
+      "tr": "monarxiya",
+      "a1": [
+        "В Англии монархия.",
+        "Angliyada monarxiya bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диктатура",
+      "p": "noun",
+      "g": "f",
+      "st": "дикта́тура",
+      "tr": "diktatura",
+      "a1": [
+        "Люди не хотят диктатуру.",
+        "Odamlar diktaturani xohlamaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "демократия"
+      ]
+    },
+    {
+      "w": "диктатор",
+      "p": "noun",
+      "g": "m",
+      "st": "дикта́тор",
+      "tr": "diktator",
+      "a1": [
+        "Диктатор правил долго.",
+        "Diktator uzoq hukmronlik qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "федерация",
+      "p": "noun",
+      "g": "f",
+      "st": "федера́ция",
+      "tr": "federatsiya",
+      "a1": [
+        "Россия — это федерация.",
+        "Rossiya — bu federatsiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "герб",
+      "p": "noun",
+      "g": "m",
+      "st": "герб",
+      "tr": "gerb",
+      "a1": [
+        "Это герб нашей страны.",
+        "Bu mamlakatimiz gerbi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гимн",
+      "p": "noun",
+      "g": "m",
+      "st": "гимн",
+      "tr": "madhiya",
+      "a1": [
+        "Мы поём гимн.",
+        "Biz madhiya kuylaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конституция",
+      "p": "noun",
+      "g": "f",
+      "st": "конститу́ция",
+      "tr": "konstitutsiya",
+      "a1": [
+        "Конституция — главный закон.",
+        "Konstitutsiya — asosiy qonun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мэр",
+      "p": "noun",
+      "g": "m",
+      "st": "мэр",
+      "tr": "mer, shahar hokimi",
+      "a1": [
+        "Мэр открыл новый парк.",
+        "Mer yangi bog'ni ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "губернатор",
+      "p": "noun",
+      "g": "m",
+      "st": "губерна́тор",
+      "tr": "gubernator",
+      "a1": [
+        "Губернатор приехал в город.",
+        "Gubernator shaharga keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хоким",
+      "p": "noun",
+      "g": "m",
+      "st": "хоки́м",
+      "tr": "hokim",
+      "a1": [
+        "Хоким встретился с людьми.",
+        "Hokim odamlar bilan uchrashdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хокимият",
+      "p": "noun",
+      "g": "m",
+      "st": "хокимия́т",
+      "tr": "hokimiyat (idora)",
+      "a1": [
+        "Я иду в хокимият.",
+        "Men hokimiyatga ketyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "администрация",
+      "p": "noun",
+      "g": "f",
+      "st": "администра́ция",
+      "tr": "ma'muriyat",
+      "a1": [
+        "Администрация города работает здесь.",
+        "Shahar ma'muriyati shu yerda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чиновник",
+      "p": "noun",
+      "g": "m",
+      "st": "чино́вник",
+      "tr": "amaldor",
+      "a1": [
+        "Чиновник подписал документ.",
+        "Amaldor hujjatga imzo chekdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лидер",
+      "p": "noun",
+      "g": "m",
+      "st": "ли́дер",
+      "tr": "yetakchi, lider",
+      "a1": [
+        "Он лидер партии.",
+        "U partiya yetakchisi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оппозиция",
+      "p": "noun",
+      "g": "f",
+      "st": "оппози́ция",
+      "tr": "muxolifat",
+      "a1": [
+        "Оппозиция критикует правительство.",
+        "Muxolifat hukumatni tanqid qilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реформа",
+      "p": "noun",
+      "g": "f",
+      "st": "рефо́рма",
+      "tr": "islohot",
+      "a1": [
+        "Это важная реформа.",
+        "Bu muhim islohot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "указ",
+      "p": "noun",
+      "g": "m",
+      "st": "ука́з",
+      "tr": "farmon",
+      "a1": [
+        "Президент подписал указ.",
+        "Prezident farmonga imzo chekdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "референдум",
+      "p": "noun",
+      "g": "m",
+      "st": "рефере́ндум",
+      "tr": "referendum",
+      "a1": [
+        "Завтра будет референдум.",
+        "Ertaga referendum bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дипломат",
+      "p": "noun",
+      "g": "m",
+      "st": "диплома́т",
+      "tr": "diplomat",
+      "a1": [
+        "Мой отец — дипломат.",
+        "Otam diplomat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посол",
+      "p": "noun",
+      "g": "m",
+      "st": "посо́л",
+      "tr": "elchi",
+      "a1": [
+        "Посол живёт в Ташкенте.",
+        "Elchi Toshkentda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переговоры",
+      "p": "noun",
+      "g": "pl",
+      "st": "перегово́ры",
+      "tr": "muzokaralar",
+      "a1": [
+        "Переговоры шли три дня.",
+        "Muzokaralar uch kun davom etdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "союз",
+      "p": "noun",
+      "g": "m",
+      "st": "сою́з",
+      "tr": "ittifoq",
+      "a1": [
+        "Это союз двух стран.",
+        "Bu ikki davlat ittifoqi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "независимость",
+      "p": "noun",
+      "g": "f",
+      "st": "незави́симость",
+      "tr": "mustaqillik",
+      "a1": [
+        "Мы празднуем День независимости.",
+        "Biz Mustaqillik kunini nishonlaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свобода",
+      "p": "noun",
+      "g": "f",
+      "st": "свобо́да",
+      "tr": "erkinlik, ozodlik",
+      "a1": [
+        "Свобода очень важна.",
+        "Erkinlik juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "область",
+      "p": "noun",
+      "g": "f",
+      "st": "о́бласть",
+      "tr": "viloyat",
+      "a1": [
+        "Я живу в Самаркандской области.",
+        "Men Samarqand viloyatida yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "регион",
+      "p": "noun",
+      "g": "m",
+      "st": "регио́н",
+      "tr": "hudud, mintaqa",
+      "a1": [
+        "Это богатый регион.",
+        "Bu boy hudud."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "территория",
+      "p": "noun",
+      "g": "f",
+      "st": "террито́рия",
+      "tr": "hudud",
+      "a1": [
+        "Это территория нашей страны.",
+        "Bu mamlakatimiz hududi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "революция",
+      "p": "noun",
+      "g": "f",
+      "st": "револю́ция",
+      "tr": "inqilob",
+      "a1": [
+        "Революция была давно.",
+        "Inqilob ancha oldin bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "протест",
+      "p": "noun",
+      "g": "m",
+      "st": "проте́ст",
+      "tr": "norozilik",
+      "a1": [
+        "Это был мирный протест.",
+        "Bu tinch norozilik edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "митинг",
+      "p": "noun",
+      "g": "m",
+      "st": "ми́тинг",
+      "tr": "miting",
+      "a1": [
+        "На площади был митинг.",
+        "Maydonda miting bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "демонстрация",
+      "p": "noun",
+      "g": "f",
+      "st": "демонстра́ция",
+      "tr": "namoyish",
+      "a1": [
+        "Люди пошли на демонстрацию.",
+        "Odamlar namoyishga borishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нация",
+      "p": "noun",
+      "g": "f",
+      "st": "на́ция",
+      "tr": "millat",
+      "a1": [
+        "Мы одна нация.",
+        "Biz bitta millatmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "патриот",
+      "p": "noun",
+      "g": "m",
+      "st": "патрио́т",
+      "tr": "vatanparvar",
+      "a1": [
+        "Он настоящий патриот.",
+        "U haqiqiy vatanparvar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кампания",
+      "p": "noun",
+      "g": "f",
+      "st": "кампа́ния",
+      "tr": "kampaniya",
+      "a1": [
+        "Кампания начинается в мае.",
+        "Kampaniya mayda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "член",
+      "p": "noun",
+      "g": "m",
+      "st": "член",
+      "tr": "a'zo",
+      "a1": [
+        "Он член партии.",
+        "U partiya a'zosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отставка",
+      "p": "noun",
+      "g": "f",
+      "st": "отста́вка",
+      "tr": "iste'fo",
+      "a1": [
+        "Министр ушёл в отставку.",
+        "Vazir iste'foga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коалиция",
+      "p": "noun",
+      "g": "f",
+      "st": "коали́ция",
+      "tr": "koalitsiya",
+      "a1": [
+        "Три партии создали коалицию.",
+        "Uchta partiya koalitsiya tuzdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соглашение",
+      "p": "noun",
+      "g": "n",
+      "st": "соглаше́ние",
+      "tr": "kelishuv",
+      "a1": [
+        "Страны подписали соглашение.",
+        "Davlatlar kelishuvni imzolashdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "визит",
+      "p": "noun",
+      "g": "m",
+      "st": "визи́т",
+      "tr": "tashrif",
+      "a1": [
+        "Визит президента был коротким.",
+        "Prezident tashrifi qisqa bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "саммит",
+      "p": "noun",
+      "g": "m",
+      "st": "са́ммит",
+      "tr": "sammit",
+      "a1": [
+        "Саммит прошёл в Ташкенте.",
+        "Sammit Toshkentda o'tdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сторонник",
+      "p": "noun",
+      "g": "m",
+      "st": "сторо́нник",
+      "tr": "tarafdor",
+      "a1": [
+        "Он сторонник реформ.",
+        "U islohotlar tarafdori."
+      ],
+      "syn": [],
+      "ant": [
+        "противник"
+      ]
+    },
+    {
+      "w": "противник",
+      "p": "noun",
+      "g": "m",
+      "st": "проти́вник",
+      "tr": "raqib, muxolif",
+      "a1": [
+        "Он противник этой идеи.",
+        "U bu g'oyaning muxolifi."
+      ],
+      "syn": [],
+      "ant": [
+        "сторонник"
+      ]
+    },
+    {
+      "w": "меньшинство",
+      "p": "noun",
+      "g": "n",
+      "st": "меньшинство́",
+      "tr": "ozchilik",
+      "a1": [
+        "Меньшинство было против.",
+        "Ozchilik qarshi edi."
+      ],
+      "syn": [],
+      "ant": [
+        "большинство"
+      ]
+    },
+    {
+      "w": "кризис",
+      "p": "noun",
+      "g": "m",
+      "st": "кри́зис",
+      "tr": "inqiroz",
+      "a1": [
+        "В стране политический кризис.",
+        "Mamlakatda siyosiy inqiroz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конфликт",
+      "p": "noun",
+      "g": "m",
+      "st": "конфли́кт",
+      "tr": "nizo, mojaro",
+      "a1": [
+        "Конфликт быстро закончился.",
+        "Nizo tez tugadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "активист",
+      "p": "noun",
+      "g": "m",
+      "st": "активи́ст",
+      "tr": "faol",
+      "a1": [
+        "Мой друг — активист.",
+        "Do'stim — faol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лозунг",
+      "p": "noun",
+      "g": "m",
+      "st": "ло́зунг",
+      "tr": "shior",
+      "a1": [
+        "У них был новый лозунг.",
+        "Ularning yangi shiori bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заседание",
+      "p": "noun",
+      "g": "n",
+      "st": "заседа́ние",
+      "tr": "majlis",
+      "a1": [
+        "Заседание началось в десять.",
+        "Majlis soat o'nda boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "руководитель",
+      "p": "noun",
+      "g": "m",
+      "st": "руководи́тель",
+      "tr": "rahbar",
+      "a1": [
+        "Руководитель страны выступил.",
+        "Mamlakat rahbari nutq so'zladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "руководство",
+      "p": "noun",
+      "g": "n",
+      "st": "руково́дство",
+      "tr": "rahbariyat",
+      "a1": [
+        "Руководство приняло решение.",
+        "Rahbariyat qaror qabul qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "единство",
+      "p": "noun",
+      "g": "n",
+      "st": "еди́нство",
+      "tr": "birlik",
+      "a1": [
+        "Единство — наша сила.",
+        "Birlik — bizning kuchimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "законопроект",
+      "p": "noun",
+      "g": "m",
+      "st": "законопрое́кт",
+      "tr": "qonun loyihasi",
+      "a1": [
+        "Депутаты читают законопроект.",
+        "Deputatlar qonun loyihasini o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штат",
+      "p": "noun",
+      "g": "m",
+      "st": "штат",
+      "tr": "shtat",
+      "a1": [
+        "Техас — большой штат.",
+        "Texas — katta shtat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глава государства",
+      "p": "phrase",
+      "st": "глава́ госуда́рства",
+      "tr": "davlat rahbari",
+      "a1": [
+        "Президент — глава государства.",
+        "Prezident — davlat rahbari."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "внешняя политика",
+      "p": "phrase",
+      "st": "вне́шняя поли́тика",
+      "tr": "tashqi siyosat",
+      "a1": [
+        "Это вопрос внешней политики.",
+        "Bu tashqi siyosat masalasi."
+      ],
+      "syn": [],
+      "ant": [
+        "внутренняя политика"
+      ]
+    },
+    {
+      "w": "избирательный участок",
+      "p": "phrase",
+      "st": "избира́тельный уча́сток",
+      "tr": "saylov uchastkasi",
+      "a1": [
+        "Избирательный участок открыт.",
+        "Saylov uchastkasi ochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "государственный язык",
+      "p": "phrase",
+      "st": "госуда́рственный язы́к",
+      "tr": "davlat tili",
+      "a1": [
+        "Узбекский — государственный язык.",
+        "O'zbek tili — davlat tili."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "министр иностранных дел",
+      "p": "phrase",
+      "st": "мини́стр иностра́нных дел",
+      "tr": "tashqi ishlar vaziri",
+      "a1": [
+        "Министр иностранных дел прилетел.",
+        "Tashqi ishlar vaziri uchib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "политический",
+      "p": "adjective",
+      "st": "полити́ческий",
+      "tr": "siyosiy",
+      "a1": [
+        "Это политический вопрос.",
+        "Bu siyosiy masala."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "президентский",
+      "p": "adjective",
+      "st": "президе́нтский",
+      "tr": "prezidentlik, prezident(ga oid)",
+      "a1": [
+        "Скоро президентские выборы.",
+        "Tez orada prezidentlik saylovi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правительственный",
+      "p": "adjective",
+      "st": "прави́тельственный",
+      "tr": "hukumat(ga oid)",
+      "a1": [
+        "Это правительственное здание.",
+        "Bu hukumat binosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "демократический",
+      "p": "adjective",
+      "st": "демократи́ческий",
+      "tr": "demokratik",
+      "a1": [
+        "У нас демократическая страна.",
+        "Bizning mamlakat demokratik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "независимый",
+      "p": "adjective",
+      "st": "незави́симый",
+      "tr": "mustaqil",
+      "a1": [
+        "Узбекистан — независимое государство.",
+        "O'zbekiston — mustaqil davlat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гражданский",
+      "p": "adjective",
+      "st": "гражда́нский",
+      "tr": "fuqarolik",
+      "a1": [
+        "Это наш гражданский долг.",
+        "Bu bizning fuqarolik burchimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "национальный",
+      "p": "adjective",
+      "st": "национа́льный",
+      "tr": "milliy",
+      "a1": [
+        "Это национальный праздник.",
+        "Bu milliy bayram."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предвыборный",
+      "p": "adjective",
+      "st": "предвы́борный",
+      "tr": "saylovoldi",
+      "a1": [
+        "Начался предвыборный период.",
+        "Saylovoldi davri boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правящий",
+      "p": "adjective",
+      "st": "пра́вящий",
+      "tr": "hukmron",
+      "a1": [
+        "Это правящая партия.",
+        "Bu hukmron partiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "официально",
+      "p": "adverb",
+      "st": "официа́льно",
+      "tr": "rasmiy ravishda",
+      "a1": [
+        "Президент официально объявил результат.",
+        "Prezident natijani rasman e'lon qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голосовать",
+      "p": "verb",
+      "st": "голосова́ть",
+      "tr": "ovoz bermoq",
+      "a1": [
+        "Мы голосуем за него.",
+        "Biz unga ovoz beryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "проголосовать",
+        "uz": "ovoz bermoq",
+        "pres": [
+          "голосую",
+          "голосуешь",
+          "голосует",
+          "голосуем",
+          "голосуете",
+          "голосуют"
+        ],
+        "past": [
+          "голосовал",
+          "голосовала",
+          "голосовало",
+          "голосовали"
+        ]
+      }
+    },
+    {
+      "w": "проголосовать",
+      "p": "verb",
+      "st": "проголосова́ть",
+      "tr": "ovoz bermoq",
+      "a1": [
+        "Я проголосовал утром.",
+        "Men ertalab ovoz berdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "голосовать",
+        "uz": "ovoz bermoq",
+        "fut": [
+          "проголосую",
+          "проголосуешь",
+          "проголосует",
+          "проголосуем",
+          "проголосуете",
+          "проголосуют"
+        ],
+        "past": [
+          "проголосовал",
+          "проголосовала",
+          "проголосовало",
+          "проголосовали"
+        ]
+      }
+    },
+    {
+      "w": "избирать",
+      "p": "verb",
+      "st": "избира́ть",
+      "tr": "saylamoq",
+      "a1": [
+        "Народ избирает президента.",
+        "Xalq prezidentni saylaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "избрать",
+        "uz": "saylamoq",
+        "pres": [
+          "избираю",
+          "избираешь",
+          "избирает",
+          "избираем",
+          "избираете",
+          "избирают"
+        ],
+        "past": [
+          "избирал",
+          "избирала",
+          "избирало",
+          "избирали"
+        ]
+      }
+    },
+    {
+      "w": "избрать",
+      "p": "verb",
+      "st": "избра́ть",
+      "tr": "saylamoq",
+      "a1": [
+        "Его избрали мэром.",
+        "Uni mer qilib saylashdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "избирать",
+        "uz": "saylamoq",
+        "fut": [
+          "изберу",
+          "изберёшь",
+          "изберёт",
+          "изберём",
+          "изберёте",
+          "изберут"
+        ],
+        "past": [
+          "избрал",
+          "избрала",
+          "избрало",
+          "избрали"
+        ]
+      }
+    },
+    {
+      "w": "править",
+      "p": "verb",
+      "st": "пра́вить",
+      "tr": "hukmronlik qilmoq, boshqarmoq",
+      "a1": [
+        "Он правил страной десять лет.",
+        "U mamlakatni o'n yil boshqardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "boshqarmoq",
+        "pres": [
+          "правлю",
+          "правишь",
+          "правит",
+          "правим",
+          "правите",
+          "правят"
+        ],
+        "past": [
+          "правил",
+          "правила",
+          "правило",
+          "правили"
+        ]
+      }
+    },
+    {
+      "w": "руководить",
+      "p": "verb",
+      "st": "руководи́ть",
+      "tr": "rahbarlik qilmoq",
+      "a1": [
+        "Она руководит министерством.",
+        "U vazirlikka rahbarlik qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "rahbarlik qilmoq",
+        "pres": [
+          "руковожу",
+          "руководишь",
+          "руководит",
+          "руководим",
+          "руководите",
+          "руководят"
+        ],
+        "past": [
+          "руководил",
+          "руководила",
+          "руководило",
+          "руководили"
+        ]
+      }
+    },
+    {
+      "w": "назначать",
+      "p": "verb",
+      "st": "назнача́ть",
+      "tr": "tayinlamoq",
+      "a1": [
+        "Президент назначает министров.",
+        "Prezident vazirlarni tayinlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "назначить",
+        "uz": "tayinlamoq",
+        "pres": [
+          "назначаю",
+          "назначаешь",
+          "назначает",
+          "назначаем",
+          "назначаете",
+          "назначают"
+        ],
+        "past": [
+          "назначал",
+          "назначала",
+          "назначало",
+          "назначали"
+        ]
+      }
+    },
+    {
+      "w": "назначить",
+      "p": "verb",
+      "st": "назна́чить",
+      "tr": "tayinlamoq",
+      "a1": [
+        "Его назначили послом.",
+        "Uni elchi qilib tayinlashdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "назначать",
+        "uz": "tayinlamoq",
+        "fut": [
+          "назначу",
+          "назначишь",
+          "назначит",
+          "назначим",
+          "назначите",
+          "назначат"
+        ],
+        "past": [
+          "назначил",
+          "назначила",
+          "назначило",
+          "назначили"
+        ]
+      }
+    },
+    {
+      "w": "выступить",
+      "p": "verb",
+      "st": "вы́ступить",
+      "tr": "nutq so'zlamoq, chiqish qilmoq",
+      "a1": [
+        "Президент выступил вечером.",
+        "Prezident kechqurun nutq so'zladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выступать",
+        "uz": "nutq so'zlamoq",
+        "fut": [
+          "выступлю",
+          "выступишь",
+          "выступит",
+          "выступим",
+          "выступите",
+          "выступят"
+        ],
+        "past": [
+          "выступил",
+          "выступила",
+          "выступило",
+          "выступили"
+        ]
+      }
+    },
+    {
+      "w": "протестовать",
+      "p": "verb",
+      "st": "протестова́ть",
+      "tr": "norozilik bildirmoq",
+      "a1": [
+        "Студенты протестуют на улице.",
+        "Talabalar ko'chada norozilik bildiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "norozilik bildirmoq",
+        "pres": [
+          "протестую",
+          "протестуешь",
+          "протестует",
+          "протестуем",
+          "протестуете",
+          "протестуют"
+        ],
+        "past": [
+          "протестовал",
+          "протестовала",
+          "протестовало",
+          "протестовали"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "внутренняя политика": {
+      "p": "phrase",
+      "st": "вну́тренняя поли́тика",
+      "tr": "ichki siyosat"
+    }
+  }
+}

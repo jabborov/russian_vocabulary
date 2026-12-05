@@ -633,6 +633,528 @@
       ],
       "syn": [],
       "ant": []
+    },
+    {
+      "w": "ничто",
+      "p": "pronoun",
+      "st": "ничто́",
+      "tr": "hech narsa",
+      "a1": [
+        "Ничто не помогло.",
+        "Hech narsa yordam bermadi."
+      ],
+      "syn": [],
+      "ant": [
+        "всё"
+      ]
+    },
+    {
+      "w": "кто-нибудь",
+      "p": "pronoun",
+      "st": "кто́-нибудь",
+      "tr": "kimdir, biror kishi",
+      "a1": [
+        "Кто-нибудь знает ответ?",
+        "Kimdir javobni biladimi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "что-нибудь",
+      "p": "pronoun",
+      "st": "что́-нибудь",
+      "tr": "biror narsa",
+      "a1": [
+        "Хочешь что-нибудь выпить?",
+        "Biror narsa ichishni xohlaysanmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "какой-нибудь",
+      "p": "pronoun",
+      "st": "како́й-нибудь",
+      "tr": "biror, qandaydir",
+      "a1": [
+        "Дай мне какую-нибудь книгу.",
+        "Menga biror kitob ber."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чей-нибудь",
+      "p": "pronoun",
+      "st": "че́й-нибудь",
+      "tr": "birovning, kimningdir",
+      "a1": [
+        "Возьми чей-нибудь зонт.",
+        "Birovning soyabonini ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "где-нибудь",
+      "p": "adverb",
+      "st": "где́-нибудь",
+      "tr": "biror joyda",
+      "a1": [
+        "Давай поедим где-нибудь.",
+        "Keling, biror joyda ovqatlanaylik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куда-нибудь",
+      "p": "adverb",
+      "st": "куда́-нибудь",
+      "tr": "biror joyga",
+      "a1": [
+        "Летом поедем куда-нибудь.",
+        "Yozda biror joyga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "когда-нибудь",
+      "p": "adverb",
+      "st": "когда́-нибудь",
+      "tr": "qachondir, biror kun",
+      "a1": [
+        "Ты когда-нибудь был в Москве?",
+        "Sen qachondir Moskvada bo'lganmisan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "как-нибудь",
+      "p": "adverb",
+      "st": "ка́к-нибудь",
+      "tr": "bir amallab, qandaydir yo'l bilan",
+      "a1": [
+        "Я как-нибудь сделаю это.",
+        "Men buni bir amallab qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кто-либо",
+      "p": "pronoun",
+      "st": "кто́-либо",
+      "tr": "kimdir, biror kishi",
+      "a1": [
+        "Кто-либо может помочь?",
+        "Biror kishi yordam bera oladimi?"
+      ],
+      "syn": [
+        "кто-нибудь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "что-либо",
+      "p": "pronoun",
+      "st": "что́-либо",
+      "tr": "biror narsa",
+      "a1": [
+        "Он не сказал что-либо новое.",
+        "U biror yangi narsa aytmadi."
+      ],
+      "syn": [
+        "что-нибудь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "когда-то",
+      "p": "adverb",
+      "st": "когда́-то",
+      "tr": "bir vaqtlar",
+      "a1": [
+        "Когда-то здесь был лес.",
+        "Bir vaqtlar bu yerda o'rmon bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "как-то",
+      "p": "adverb",
+      "st": "ка́к-то",
+      "tr": "qandaydir, negadir; bir kuni",
+      "a1": [
+        "Как-то раз я его видел.",
+        "Bir kuni men uni ko'rdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кое-что",
+      "p": "pronoun",
+      "st": "ко́е-что",
+      "tr": "bir narsa",
+      "a1": [
+        "Я хочу кое-что сказать.",
+        "Men bir narsa aytmoqchiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кое-кто",
+      "p": "pronoun",
+      "st": "ко́е-кто",
+      "tr": "ba'zi kishilar, kimdir",
+      "a1": [
+        "Кое-кто уже пришёл.",
+        "Ba'zilar allaqachon keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "некоторый",
+      "p": "pronoun",
+      "st": "неко́торый",
+      "tr": "ba'zi, ayrim",
+      "a1": [
+        "Некоторые люди любят зиму.",
+        "Ba'zi odamlar qishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "всё",
+      "p": "pronoun",
+      "st": "всё",
+      "tr": "hamma narsa, hammasi",
+      "a1": [
+        "Я всё понял.",
+        "Men hammasini tushundim."
+      ],
+      "syn": [],
+      "ant": [
+        "ничто"
+      ]
+    },
+    {
+      "w": "всякий",
+      "p": "pronoun",
+      "st": "вся́кий",
+      "tr": "har qanday, har xil",
+      "a1": [
+        "Всякий человек хочет счастья.",
+        "Har qanday odam baxtni xohlaydi."
+      ],
+      "syn": [
+        "любой"
+      ],
+      "ant": []
+    },
+    {
+      "w": "иной",
+      "p": "pronoun",
+      "st": "ино́й",
+      "tr": "boshqa, o'zga",
+      "a1": [
+        "У меня иное мнение.",
+        "Mening boshqacha fikrim bor."
+      ],
+      "syn": [
+        "другой"
+      ],
+      "ant": []
+    },
+    {
+      "w": "самый",
+      "p": "pronoun",
+      "st": "са́мый",
+      "tr": "eng; xuddi o'sha",
+      "a1": [
+        "Это самый большой дом.",
+        "Bu eng katta uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нечего",
+      "p": "pronoun",
+      "st": "не́чего",
+      "tr": "hech narsa yo'q (qilishga, aytishga)",
+      "a1": [
+        "Мне нечего делать.",
+        "Menga qiladigan ish yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "некогда",
+      "p": "adverb",
+      "st": "не́когда",
+      "tr": "vaqt yo'q",
+      "a1": [
+        "Мне некогда отдыхать.",
+        "Menga dam olishga vaqt yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "негде",
+      "p": "adverb",
+      "st": "не́где",
+      "tr": "hech joy yo'q",
+      "a1": [
+        "Здесь негде сесть.",
+        "Bu yerda o'tiradigan joy yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чей-то",
+      "p": "pronoun",
+      "st": "чей-то",
+      "tr": "kimningdir",
+      "a1": [
+        "Это чей-то телефон.",
+        "Bu kimningdir telefoni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "откуда-то",
+      "p": "adverb",
+      "st": "отку́да-то",
+      "tr": "qayerdandir",
+      "a1": [
+        "Откуда-то слышна музыка.",
+        "Qayerdandir musiqa eshitilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "никак",
+      "p": "adverb",
+      "st": "ника́к",
+      "tr": "hech qanday, sira",
+      "a1": [
+        "Я никак не могу понять.",
+        "Men sira tushuna olmayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отчего",
+      "p": "adverb",
+      "st": "отчего́",
+      "tr": "nega, nimadan",
+      "a1": [
+        "Отчего ты плачешь?",
+        "Nega yig'layapsan?"
+      ],
+      "syn": [
+        "почему"
+      ],
+      "ant": []
+    },
+    {
+      "w": "насколько",
+      "p": "adverb",
+      "st": "наско́лько",
+      "tr": "qanchalik",
+      "a1": [
+        "Насколько это важно?",
+        "Bu qanchalik muhim?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "такой же",
+      "p": "pronoun",
+      "st": "тако́й же",
+      "tr": "xuddi shunday",
+      "a1": [
+        "У меня такой же телефон.",
+        "Menda ham xuddi shunday telefon bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тот же",
+      "p": "pronoun",
+      "st": "тот же",
+      "tr": "xuddi o'sha",
+      "a1": [
+        "Он сидит на том же месте.",
+        "U o'sha joyda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "что случилось",
+      "p": "phrase",
+      "st": "что случи́лось",
+      "tr": "nima bo'ldi",
+      "a1": [
+        "Что случилось с тобой?",
+        "Senga nima bo'ldi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "что такое",
+      "p": "phrase",
+      "st": "что тако́е",
+      "tr": "... nima, nima o'zi",
+      "a1": [
+        "Что такое счастье?",
+        "Baxt nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кто это",
+      "p": "phrase",
+      "st": "кто э́то",
+      "tr": "bu kim",
+      "a1": [
+        "Кто это на фото?",
+        "Suratdagi bu kim?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "что это",
+      "p": "phrase",
+      "st": "что э́то",
+      "tr": "bu nima",
+      "a1": [
+        "Что это у тебя?",
+        "Senda bu nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "для чего",
+      "p": "phrase",
+      "st": "для чего́",
+      "tr": "nima uchun",
+      "a1": [
+        "Для чего нужен этот ключ?",
+        "Bu kalit nima uchun kerak?"
+      ],
+      "syn": [
+        "зачем"
+      ],
+      "ant": []
+    },
+    {
+      "w": "в чём дело",
+      "p": "phrase",
+      "st": "в чём де́ло",
+      "tr": "gap nimada",
+      "a1": [
+        "В чём дело, Анна?",
+        "Gap nimada, Anna?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "некого",
+      "p": "pronoun",
+      "st": "не́кого",
+      "tr": "hech kim yo'q",
+      "a1": [
+        "Мне некого спросить.",
+        "Men so'raydigan hech kim yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каким образом",
+      "p": "phrase",
+      "st": "ка́ким о́бразом",
+      "tr": "qanday qilib",
+      "a1": [
+        "Каким образом ты это сделал?",
+        "Buni qanday qilib qilding?"
+      ],
+      "syn": [
+        "как"
+      ],
+      "ant": []
+    },
+    {
+      "w": "что за",
+      "p": "phrase",
+      "st": "что за",
+      "tr": "qanday, bu qanaqa",
+      "a1": [
+        "Что за шум на улице?",
+        "Ko'chada bu qanaqa shovqin?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "как долго",
+      "p": "phrase",
+      "st": "как до́лго",
+      "tr": "qancha vaqt",
+      "a1": [
+        "Как долго ты ждал?",
+        "Qancha vaqt kutding?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кто такой",
+      "p": "phrase",
+      "st": "кто тако́й",
+      "tr": "kim u, kim o'zi",
+      "a1": [
+        "Кто такой этот человек?",
+        "Bu odam kim o'zi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "почему нет",
+      "p": "phrase",
+      "st": "почему́ нет",
+      "tr": "nega endi yo'q, bo'pti",
+      "a1": [
+        "Пойдём в кино? Почему нет?",
+        "Kinoga boramizmi? Nega endi yo'q?"
+      ],
+      "syn": [],
+      "ant": []
     }
   ],
   "extra": {

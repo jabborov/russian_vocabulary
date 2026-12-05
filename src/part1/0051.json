@@ -1,0 +1,1477 @@
+{
+  "slug": "literature-and-books",
+  "title": "Литература и книги",
+  "title_uz": "Adabiyot va kitoblar",
+  "desc": "Books and reading: writers and poets, poems and stories, parts of a book, genres, the library and publishing.",
+  "words": [
+    {
+      "w": "книжка",
+      "p": "noun",
+      "g": "f",
+      "st": "кни́жка",
+      "tr": "kitobcha",
+      "a1": [
+        "У меня новая книжка.",
+        "Menda yangi kitobcha bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "читатель",
+      "p": "noun",
+      "g": "m",
+      "st": "чита́тель",
+      "tr": "kitobxon, o'quvchi",
+      "a1": [
+        "Он активный читатель.",
+        "U faol kitobxon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "писатель",
+      "p": "noun",
+      "g": "m",
+      "st": "писа́тель",
+      "tr": "yozuvchi",
+      "a1": [
+        "Мой папа — писатель.",
+        "Mening dadam yozuvchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "писательница",
+      "p": "noun",
+      "g": "f",
+      "st": "писа́тельница",
+      "tr": "yozuvchi (ayol)",
+      "a1": [
+        "Она известная писательница.",
+        "U taniqli yozuvchi ayol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поэт",
+      "p": "noun",
+      "g": "m",
+      "st": "поэ́т",
+      "tr": "shoir",
+      "a1": [
+        "Навои — великий поэт.",
+        "Navoiy — buyuk shoir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поэтесса",
+      "p": "noun",
+      "g": "f",
+      "st": "поэте́сса",
+      "tr": "shoira",
+      "a1": [
+        "Зульфия — узбекская поэтесса.",
+        "Zulfiya — o'zbek shoirasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стихотворение",
+      "p": "noun",
+      "g": "n",
+      "st": "стихотворе́ние",
+      "tr": "she'r",
+      "a1": [
+        "Я учу стихотворение.",
+        "Men she'r yodlayapman."
+      ],
+      "syn": [
+        "стих"
+      ],
+      "ant": []
+    },
+    {
+      "w": "стих",
+      "p": "noun",
+      "g": "m",
+      "st": "стих",
+      "tr": "she'r, misra",
+      "a1": [
+        "Он пишет стихи.",
+        "U she'rlar yozadi."
+      ],
+      "syn": [
+        "стихотворение"
+      ],
+      "ant": []
+    },
+    {
+      "w": "поэма",
+      "p": "noun",
+      "g": "f",
+      "st": "поэ́ма",
+      "tr": "doston, poema",
+      "a1": [
+        "Это очень длинная поэма.",
+        "Bu juda uzun doston."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "повесть",
+      "p": "noun",
+      "g": "f",
+      "st": "по́весть",
+      "tr": "qissa",
+      "a1": [
+        "Я прочитал эту повесть.",
+        "Men bu qissani o'qib chiqdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "басня",
+      "p": "noun",
+      "g": "f",
+      "st": "ба́сня",
+      "tr": "masal",
+      "a1": [
+        "Дети читают басню.",
+        "Bolalar masal o'qishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пьеса",
+      "p": "noun",
+      "g": "f",
+      "st": "пье́са",
+      "tr": "pyesa",
+      "a1": [
+        "Он написал новую пьесу.",
+        "U yangi pyesa yozdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детектив",
+      "p": "noun",
+      "g": "m",
+      "st": "детекти́в",
+      "tr": "detektiv (asar)",
+      "a1": [
+        "Я люблю читать детективы.",
+        "Men detektiv o'qishni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фантастика",
+      "p": "noun",
+      "g": "f",
+      "st": "фанта́стика",
+      "tr": "fantastika",
+      "a1": [
+        "Сын любит фантастику.",
+        "O'g'lim fantastikani yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приключение",
+      "p": "noun",
+      "g": "n",
+      "st": "приключе́ние",
+      "tr": "sarguzasht",
+      "a1": [
+        "Это книга о приключениях.",
+        "Bu sarguzashtlar haqidagi kitob."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жанр",
+      "p": "noun",
+      "g": "m",
+      "st": "жанр",
+      "tr": "janr",
+      "a1": [
+        "Какой твой любимый жанр?",
+        "Sening sevimli janring qaysi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сюжет",
+      "p": "noun",
+      "g": "m",
+      "st": "сюже́т",
+      "tr": "syujet, voqealar rivoji",
+      "a1": [
+        "У книги интересный сюжет.",
+        "Kitobning syujeti qiziq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "героиня",
+      "p": "noun",
+      "g": "f",
+      "st": "герои́ня",
+      "tr": "qahramon (ayol)",
+      "a1": [
+        "Героиня книги очень смелая.",
+        "Kitob qahramoni juda jasur."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "персонаж",
+      "p": "noun",
+      "g": "m",
+      "st": "персона́ж",
+      "tr": "personaj, qahramon",
+      "a1": [
+        "Это мой любимый персонаж.",
+        "Bu mening sevimli personajim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "образ",
+      "p": "noun",
+      "g": "m",
+      "st": "о́браз",
+      "tr": "obraz, timsol",
+      "a1": [
+        "Это яркий образ.",
+        "Bu yorqin obraz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мораль",
+      "p": "noun",
+      "g": "f",
+      "st": "мора́ль",
+      "tr": "ibrat, xulosa",
+      "a1": [
+        "У басни есть мораль.",
+        "Masalda ibrat bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эпизод",
+      "p": "noun",
+      "g": "m",
+      "st": "эпизо́д",
+      "tr": "epizod, lavha",
+      "a1": [
+        "Это смешной эпизод.",
+        "Bu kulgili lavha."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продолжение",
+      "p": "noun",
+      "g": "n",
+      "st": "продолже́ние",
+      "tr": "davomi",
+      "a1": [
+        "Я жду продолжение книги.",
+        "Men kitobning davomini kutyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "серия",
+      "p": "noun",
+      "g": "f",
+      "st": "се́рия",
+      "tr": "turkum, seriya",
+      "a1": [
+        "Это новая серия книг.",
+        "Bu yangi kitoblar turkumi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "глава",
+      "p": "noun",
+      "g": "f",
+      "st": "глава́",
+      "tr": "bob",
+      "a1": [
+        "Я читаю третью главу.",
+        "Men uchinchi bobni o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "абзац",
+      "p": "noun",
+      "g": "m",
+      "st": "абза́ц",
+      "tr": "xatboshi",
+      "a1": [
+        "Прочитай первый абзац.",
+        "Birinchi xatboshini o'qi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "строка",
+      "p": "noun",
+      "g": "f",
+      "st": "строка́",
+      "tr": "satr, qator",
+      "a1": [
+        "Прочитай эту строку.",
+        "Bu satrni o'qi."
+      ],
+      "syn": [
+        "строчка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "текст",
+      "p": "noun",
+      "g": "m",
+      "st": "текст",
+      "tr": "matn",
+      "a1": [
+        "Это короткий текст.",
+        "Bu qisqa matn."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обложка",
+      "p": "noun",
+      "g": "f",
+      "st": "обло́жка",
+      "tr": "muqova",
+      "a1": [
+        "У книги красная обложка.",
+        "Kitobning muqovasi qizil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переплёт",
+      "p": "noun",
+      "g": "m",
+      "st": "переплёт",
+      "tr": "jild, qattiq muqova",
+      "a1": [
+        "Книга в твёрдом переплёте.",
+        "Kitob qattiq jildda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "том",
+      "p": "noun",
+      "g": "m",
+      "st": "том",
+      "tr": "jild, tom (kitob qismi)",
+      "a1": [
+        "Это первый том романа.",
+        "Bu romanning birinchi jildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предисловие",
+      "p": "noun",
+      "g": "n",
+      "st": "предисло́вие",
+      "tr": "so'zboshi",
+      "a1": [
+        "Я прочитал предисловие.",
+        "Men so'zboshini o'qidim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оглавление",
+      "p": "noun",
+      "g": "n",
+      "st": "оглавле́ние",
+      "tr": "mundarija",
+      "a1": [
+        "Оглавление в конце книги.",
+        "Mundarija kitobning oxirida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "содержание",
+      "p": "noun",
+      "g": "n",
+      "st": "содержа́ние",
+      "tr": "mazmun",
+      "a1": [
+        "Расскажи содержание книги.",
+        "Kitob mazmunini aytib ber."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "закладка",
+      "p": "noun",
+      "g": "f",
+      "st": "закла́дка",
+      "tr": "xatcho'p",
+      "a1": [
+        "Где моя закладка?",
+        "Mening xatcho'pim qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цитата",
+      "p": "noun",
+      "g": "f",
+      "st": "цита́та",
+      "tr": "iqtibos, sitata",
+      "a1": [
+        "Это цитата из книги.",
+        "Bu kitobdan iqtibos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рукопись",
+      "p": "noun",
+      "g": "f",
+      "st": "ру́копись",
+      "tr": "qo'lyozma",
+      "a1": [
+        "Это старая рукопись.",
+        "Bu eski qo'lyozma."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сборник",
+      "p": "noun",
+      "g": "m",
+      "st": "сбо́рник",
+      "tr": "to'plam",
+      "a1": [
+        "Я купил сборник стихов.",
+        "Men she'rlar to'plamini sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "классика",
+      "p": "noun",
+      "g": "f",
+      "st": "кла́ссика",
+      "tr": "klassika, mumtoz adabiyot",
+      "a1": [
+        "Я люблю читать классику.",
+        "Men klassikani o'qishni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проза",
+      "p": "noun",
+      "g": "f",
+      "st": "про́за",
+      "tr": "nasr",
+      "a1": [
+        "Он пишет прозу.",
+        "U nasr yozadi."
+      ],
+      "syn": [],
+      "ant": [
+        "поэзия"
+      ]
+    },
+    {
+      "w": "поэзия",
+      "p": "noun",
+      "g": "f",
+      "st": "поэ́зия",
+      "tr": "she'riyat",
+      "a1": [
+        "Я люблю поэзию.",
+        "Men she'riyatni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "проза"
+      ]
+    },
+    {
+      "w": "рифма",
+      "p": "noun",
+      "g": "f",
+      "st": "ри́фма",
+      "tr": "qofiya",
+      "a1": [
+        "Здесь нет рифмы.",
+        "Bu yerda qofiya yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "биография",
+      "p": "noun",
+      "g": "f",
+      "st": "биогра́фия",
+      "tr": "tarjimai hol, biografiya",
+      "a1": [
+        "Я читаю биографию поэта.",
+        "Men shoirning tarjimai holini o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автобиография",
+      "p": "noun",
+      "g": "f",
+      "st": "автобиогра́фия",
+      "tr": "avtobiografiya",
+      "a1": [
+        "Он написал автобиографию.",
+        "U avtobiografiya yozdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мемуары",
+      "p": "noun",
+      "g": "pl",
+      "st": "мемуа́ры",
+      "tr": "xotiralar, memuarlar",
+      "a1": [
+        "Дедушка пишет мемуары.",
+        "Bobom xotiralar yozyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "легенда",
+      "p": "noun",
+      "g": "f",
+      "st": "леге́нда",
+      "tr": "afsona, rivoyat",
+      "a1": [
+        "Это старая легенда.",
+        "Bu qadimiy afsona."
+      ],
+      "syn": [
+        "миф"
+      ],
+      "ant": []
+    },
+    {
+      "w": "миф",
+      "p": "noun",
+      "g": "m",
+      "st": "миф",
+      "tr": "afsona, mif",
+      "a1": [
+        "Это древнегреческий миф.",
+        "Bu qadimgi yunon afsonasi."
+      ],
+      "syn": [
+        "легенда"
+      ],
+      "ant": []
+    },
+    {
+      "w": "эпос",
+      "p": "noun",
+      "g": "m",
+      "st": "э́пос",
+      "tr": "epos, xalq dostoni",
+      "a1": [
+        "«Алпамыш» — узбекский эпос.",
+        "«Alpomish» — o'zbek xalq dostoni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "загадка",
+      "p": "noun",
+      "g": "f",
+      "st": "зага́дка",
+      "tr": "topishmoq",
+      "a1": [
+        "Отгадай загадку!",
+        "Topishmoqni top!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пословица",
+      "p": "noun",
+      "g": "f",
+      "st": "посло́вица",
+      "tr": "maqol",
+      "a1": [
+        "Это узбекская пословица.",
+        "Bu o'zbek maqoli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поговорка",
+      "p": "noun",
+      "g": "f",
+      "st": "погово́рка",
+      "tr": "matal",
+      "a1": [
+        "Я знаю эту поговорку.",
+        "Men bu matalni bilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "критик",
+      "p": "noun",
+      "g": "m",
+      "st": "кри́тик",
+      "tr": "tanqidchi",
+      "a1": [
+        "Критик похвалил роман.",
+        "Tanqidchi romanni maqtadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "критика",
+      "p": "noun",
+      "g": "f",
+      "st": "кри́тика",
+      "tr": "tanqid",
+      "a1": [
+        "Критика была хорошая.",
+        "Tanqid yaxshi bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рецензия",
+      "p": "noun",
+      "g": "f",
+      "st": "реце́нзия",
+      "tr": "taqriz",
+      "a1": [
+        "Я написал рецензию на книгу.",
+        "Men kitobga taqriz yozdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бестселлер",
+      "p": "noun",
+      "g": "m",
+      "st": "бестсе́ллер",
+      "tr": "bestseller, eng ko'p sotilgan kitob",
+      "a1": [
+        "Эта книга — бестселлер.",
+        "Bu kitob — bestseller."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "энциклопедия",
+      "p": "noun",
+      "g": "f",
+      "st": "энциклопе́дия",
+      "tr": "ensiklopediya, qomus",
+      "a1": [
+        "У нас есть энциклопедия.",
+        "Bizda ensiklopediya bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "справочник",
+      "p": "noun",
+      "g": "m",
+      "st": "спра́вочник",
+      "tr": "ma'lumotnoma",
+      "a1": [
+        "Возьми этот справочник.",
+        "Bu ma'lumotnomani ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комикс",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́микс",
+      "tr": "komiks",
+      "a1": [
+        "Брат читает комиксы.",
+        "Akam komikslar o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аудиокнига",
+      "p": "noun",
+      "g": "f",
+      "st": "аудиокни́га",
+      "tr": "audiokitob",
+      "a1": [
+        "Я слушаю аудиокнигу.",
+        "Men audiokitob tinglayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иллюстрация",
+      "p": "noun",
+      "g": "f",
+      "st": "иллюстра́ция",
+      "tr": "rasm, illyustratsiya",
+      "a1": [
+        "В книге красивые иллюстрации.",
+        "Kitobda chiroyli rasmlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "иллюстратор",
+      "p": "noun",
+      "g": "m",
+      "st": "иллюстра́тор",
+      "tr": "illyustrator, kitob rassomi",
+      "a1": [
+        "Иллюстратор нарисовал обложку.",
+        "Illyustrator muqovani chizdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "псевдоним",
+      "p": "noun",
+      "g": "m",
+      "st": "псевдони́м",
+      "tr": "taxallus",
+      "a1": [
+        "У поэта есть псевдоним.",
+        "Shoirning taxallusi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "книголюб",
+      "p": "noun",
+      "g": "m",
+      "st": "книголю́б",
+      "tr": "kitobsevar",
+      "a1": [
+        "Мой друг — книголюб.",
+        "Do'stim — kitobsevar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сказочник",
+      "p": "noun",
+      "g": "m",
+      "st": "ска́зочник",
+      "tr": "ertakchi",
+      "a1": [
+        "Андерсен — известный сказочник.",
+        "Andersen — mashhur ertakchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рассказчик",
+      "p": "noun",
+      "g": "m",
+      "st": "расска́зчик",
+      "tr": "hikoyachi",
+      "a1": [
+        "Дедушка — хороший рассказчик.",
+        "Bobom — yaxshi hikoyachi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "библиотекарь",
+      "p": "noun",
+      "g": "m",
+      "st": "библиоте́карь",
+      "tr": "kutubxonachi",
+      "a1": [
+        "Библиотекарь дал мне книгу.",
+        "Kutubxonachi menga kitob berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каталог",
+      "p": "noun",
+      "g": "m",
+      "st": "катало́г",
+      "tr": "katalog",
+      "a1": [
+        "Найди книгу в каталоге.",
+        "Kitobni katalogdan top."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "издательство",
+      "p": "noun",
+      "g": "n",
+      "st": "изда́тельство",
+      "tr": "nashriyot",
+      "a1": [
+        "Он работает в издательстве.",
+        "U nashriyotda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "издатель",
+      "p": "noun",
+      "g": "m",
+      "st": "изда́тель",
+      "tr": "noshir",
+      "a1": [
+        "Издатель купил рукопись.",
+        "Noshir qo'lyozmani sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тираж",
+      "p": "noun",
+      "g": "m",
+      "st": "тира́ж",
+      "tr": "adad, tiraj",
+      "a1": [
+        "У книги большой тираж.",
+        "Kitobning adadi katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "читательский билет",
+      "p": "phrase",
+      "st": "чита́тельский биле́т",
+      "tr": "kutubxona guvohnomasi",
+      "a1": [
+        "Вот мой читательский билет.",
+        "Mana mening kutubxona guvohnomam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "читальный зал",
+      "p": "phrase",
+      "st": "чита́льный зал",
+      "tr": "o'quv zali",
+      "a1": [
+        "Я сижу в читальном зале.",
+        "Men o'quv zalida o'tiribman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "книжный магазин",
+      "p": "phrase",
+      "st": "кни́жный магази́н",
+      "tr": "kitob do'koni",
+      "a1": [
+        "Рядом есть книжный магазин.",
+        "Yaqinda kitob do'koni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "литературный",
+      "p": "adjective",
+      "st": "литерату́рный",
+      "tr": "adabiy",
+      "a1": [
+        "Это литературный журнал.",
+        "Bu adabiy jurnal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поэтический",
+      "p": "adjective",
+      "st": "поэти́ческий",
+      "tr": "she'riy",
+      "a1": [
+        "У него поэтический талант.",
+        "Unda she'riy iste'dod bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "книжный",
+      "p": "adjective",
+      "st": "кни́жный",
+      "tr": "kitob (sifat), kitobga oid",
+      "a1": [
+        "Это книжный шкаф.",
+        "Bu kitob javoni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "увлекательный",
+      "p": "adjective",
+      "st": "увлека́тельный",
+      "tr": "maroqli, qiziqarli",
+      "a1": [
+        "Это увлекательная книга.",
+        "Bu maroqli kitob."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "любовный",
+      "p": "adjective",
+      "st": "любо́вный",
+      "tr": "ishqiy, sevgi haqidagi",
+      "a1": [
+        "Она читает любовный роман.",
+        "U ishqiy roman o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "исторический",
+      "p": "adjective",
+      "st": "истори́ческий",
+      "tr": "tarixiy",
+      "a1": [
+        "Это исторический роман.",
+        "Bu tarixiy roman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фантастический",
+      "p": "adjective",
+      "st": "фантасти́ческий",
+      "tr": "fantastik",
+      "a1": [
+        "Мне нравится фантастический рассказ.",
+        "Menga fantastik hikoya yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "про себя",
+      "p": "phrase",
+      "st": "про себя́",
+      "tr": "ichida (ovoz chiqarmay)",
+      "a1": [
+        "Читай про себя.",
+        "Ichingda o'qi."
+      ],
+      "syn": [],
+      "ant": [
+        "вслух"
+      ]
+    },
+    {
+      "w": "прочитать",
+      "p": "verb",
+      "st": "прочита́ть",
+      "tr": "o'qib chiqmoq",
+      "a1": [
+        "Я прочитал эту книгу.",
+        "Men bu kitobni o'qib chiqdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "читать",
+        "uz": "o'qib chiqmoq",
+        "fut": [
+          "прочитаю",
+          "прочитаешь",
+          "прочитает",
+          "прочитаем",
+          "прочитаете",
+          "прочитают"
+        ],
+        "past": [
+          "прочитал",
+          "прочитала",
+          "прочитало",
+          "прочитали"
+        ]
+      }
+    },
+    {
+      "w": "дочитать",
+      "p": "verb",
+      "st": "дочита́ть",
+      "tr": "o'qib tugatmoq",
+      "a1": [
+        "Я дочитал роман.",
+        "Men romanni o'qib tugatdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "o'qib tugatmoq",
+        "fut": [
+          "дочитаю",
+          "дочитаешь",
+          "дочитает",
+          "дочитаем",
+          "дочитаете",
+          "дочитают"
+        ],
+        "past": [
+          "дочитал",
+          "дочитала",
+          "дочитало",
+          "дочитали"
+        ]
+      }
+    },
+    {
+      "w": "перечитывать",
+      "p": "verb",
+      "st": "перечи́тывать",
+      "tr": "qayta o'qimoq",
+      "a1": [
+        "Я часто перечитываю эту книгу.",
+        "Men bu kitobni tez-tez qayta o'qiyman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "перечитать",
+        "uz": "qayta o'qimoq",
+        "pres": [
+          "перечитываю",
+          "перечитываешь",
+          "перечитывает",
+          "перечитываем",
+          "перечитываете",
+          "перечитывают"
+        ],
+        "past": [
+          "перечитывал",
+          "перечитывала",
+          "перечитывало",
+          "перечитывали"
+        ]
+      }
+    },
+    {
+      "w": "перечитать",
+      "p": "verb",
+      "st": "перечита́ть",
+      "tr": "qayta o'qib chiqmoq",
+      "a1": [
+        "Я перечитал письмо.",
+        "Men xatni qayta o'qib chiqdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "перечитывать",
+        "uz": "qayta o'qib chiqmoq",
+        "fut": [
+          "перечитаю",
+          "перечитаешь",
+          "перечитает",
+          "перечитаем",
+          "перечитаете",
+          "перечитают"
+        ],
+        "past": [
+          "перечитал",
+          "перечитала",
+          "перечитало",
+          "перечитали"
+        ]
+      }
+    },
+    {
+      "w": "написать",
+      "p": "verb",
+      "st": "написа́ть",
+      "tr": "yozmoq, yozib bermoq",
+      "a1": [
+        "Он написал роман.",
+        "U roman yozdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "писать",
+        "uz": "yozmoq",
+        "fut": [
+          "напишу",
+          "напишешь",
+          "напишет",
+          "напишем",
+          "напишете",
+          "напишут"
+        ],
+        "past": [
+          "написал",
+          "написала",
+          "написало",
+          "написали"
+        ]
+      }
+    },
+    {
+      "w": "сочинять",
+      "p": "verb",
+      "st": "сочиня́ть",
+      "tr": "to'qimoq, ijod qilmoq",
+      "a1": [
+        "Он сочиняет стихи.",
+        "U she'rlar to'qiydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сочинить",
+        "uz": "to'qimoq",
+        "pres": [
+          "сочиняю",
+          "сочиняешь",
+          "сочиняет",
+          "сочиняем",
+          "сочиняете",
+          "сочиняют"
+        ],
+        "past": [
+          "сочинял",
+          "сочиняла",
+          "сочиняло",
+          "сочиняли"
+        ]
+      }
+    },
+    {
+      "w": "сочинить",
+      "p": "verb",
+      "st": "сочини́ть",
+      "tr": "to'qib chiqmoq",
+      "a1": [
+        "Она сочинила сказку.",
+        "U ertak to'qib chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сочинять",
+        "uz": "to'qib chiqmoq",
+        "fut": [
+          "сочиню",
+          "сочинишь",
+          "сочинит",
+          "сочиним",
+          "сочините",
+          "сочинят"
+        ],
+        "past": [
+          "сочинил",
+          "сочинила",
+          "сочинило",
+          "сочинили"
+        ]
+      }
+    },
+    {
+      "w": "листать",
+      "p": "verb",
+      "st": "листа́ть",
+      "tr": "varaqlamoq",
+      "a1": [
+        "Я листаю журнал.",
+        "Men jurnalni varaqlayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "varaqlamoq",
+        "pres": [
+          "листаю",
+          "листаешь",
+          "листает",
+          "листаем",
+          "листаете",
+          "листают"
+        ],
+        "past": [
+          "листал",
+          "листала",
+          "листало",
+          "листали"
+        ]
+      }
+    },
+    {
+      "w": "издавать",
+      "p": "verb",
+      "st": "издава́ть",
+      "tr": "nashr etmoq",
+      "a1": [
+        "Они издают детские книги.",
+        "Ular bolalar kitoblarini nashr etadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "издать",
+        "uz": "nashr etmoq",
+        "pres": [
+          "издаю",
+          "издаёшь",
+          "издаёт",
+          "издаём",
+          "издаёте",
+          "издают"
+        ],
+        "past": [
+          "издавал",
+          "издавала",
+          "издавало",
+          "издавали"
+        ]
+      }
+    },
+    {
+      "w": "издать",
+      "p": "verb",
+      "st": "изда́ть",
+      "tr": "nashr etmoq, chop etmoq",
+      "a1": [
+        "Он издал новую книгу.",
+        "U yangi kitob nashr etdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "издавать",
+        "uz": "nashr etmoq",
+        "fut": [
+          "издам",
+          "издашь",
+          "издаст",
+          "издадим",
+          "издадите",
+          "издадут"
+        ],
+        "past": [
+          "издал",
+          "издала",
+          "издало",
+          "издали"
+        ]
+      }
+    },
+    {
+      "w": "цитировать",
+      "p": "verb",
+      "st": "цити́ровать",
+      "tr": "iqtibos keltirmoq",
+      "a1": [
+        "Учитель цитирует поэта.",
+        "O'qituvchi shoirdan iqtibos keltiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "процитировать",
+        "uz": "iqtibos keltirmoq",
+        "pres": [
+          "цитирую",
+          "цитируешь",
+          "цитирует",
+          "цитируем",
+          "цитируете",
+          "цитируют"
+        ],
+        "past": [
+          "цитировал",
+          "цитировала",
+          "цитировало",
+          "цитировали"
+        ]
+      }
+    },
+    {
+      "w": "процитировать",
+      "p": "verb",
+      "st": "процити́ровать",
+      "tr": "iqtibos keltirib o'tmoq",
+      "a1": [
+        "Он процитировал Навои.",
+        "U Navoiydan iqtibos keltirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "цитировать",
+        "uz": "iqtibos keltirmoq",
+        "fut": [
+          "процитирую",
+          "процитируешь",
+          "процитирует",
+          "процитируем",
+          "процитируете",
+          "процитируют"
+        ],
+        "past": [
+          "процитировал",
+          "процитировала",
+          "процитировало",
+          "процитировали"
+        ]
+      }
+    },
+    {
+      "w": "выдавать",
+      "p": "verb",
+      "st": "выдава́ть",
+      "tr": "bermoq (foydalanishga)",
+      "a1": [
+        "Библиотека выдаёт книги.",
+        "Kutubxona kitoblar beradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выдать",
+        "uz": "bermoq",
+        "pres": [
+          "выдаю",
+          "выдаёшь",
+          "выдаёт",
+          "выдаём",
+          "выдаёте",
+          "выдают"
+        ],
+        "past": [
+          "выдавал",
+          "выдавала",
+          "выдавало",
+          "выдавали"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "строчка": {
+      "p": "noun",
+      "g": "f",
+      "st": "стро́чка",
+      "tr": "satr, qator"
+    }
+  }
+}

@@ -814,7 +814,508 @@
       "ant": [
         "больше"
       ]
+    },
+    {
+      "w": "тринадцать",
+      "p": "numeral",
+      "st": "трина́дцать",
+      "tr": "o'n uch",
+      "a1": [
+        "Мне тринадцать лет.",
+        "Men o'n uch yoshdaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "четырнадцать",
+      "p": "numeral",
+      "st": "четы́рнадцать",
+      "tr": "o'n to'rt",
+      "a1": [
+        "В классе четырнадцать девочек.",
+        "Sinfda o'n to'rtta qiz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шестнадцать",
+      "p": "numeral",
+      "st": "шестна́дцать",
+      "tr": "o'n olti",
+      "a1": [
+        "Ей шестнадцать лет.",
+        "U o'n olti yoshda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семнадцать",
+      "p": "numeral",
+      "st": "семна́дцать",
+      "tr": "o'n yetti",
+      "a1": [
+        "Я живу в квартире семнадцать.",
+        "Men o'n yettinchi xonadonda yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "восемнадцать",
+      "p": "numeral",
+      "st": "восемна́дцать",
+      "tr": "o'n sakkiz",
+      "a1": [
+        "Брату восемнадцать лет.",
+        "Akamga o'n sakkiz yosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "девятнадцать",
+      "p": "numeral",
+      "st": "девятна́дцать",
+      "tr": "o'n to'qqiz",
+      "a1": [
+        "Здесь девятнадцать студентов.",
+        "Bu yerda o'n to'qqizta talaba bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шестьдесят",
+      "p": "numeral",
+      "st": "шестьдеся́т",
+      "tr": "oltmish",
+      "a1": [
+        "Дедушке шестьдесят лет.",
+        "Bobomga oltmish yosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семьдесят",
+      "p": "numeral",
+      "st": "се́мьдесят",
+      "tr": "yetmish",
+      "a1": [
+        "В книге семьдесят страниц.",
+        "Kitobda yetmish sahifa bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "восемьдесят",
+      "p": "numeral",
+      "st": "во́семьдесят",
+      "tr": "sakson",
+      "a1": [
+        "Бабушке восемьдесят лет.",
+        "Buvimga sakson yosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "девяносто",
+      "p": "numeral",
+      "st": "девяно́сто",
+      "tr": "to'qson",
+      "a1": [
+        "Он получил девяносто баллов.",
+        "U to'qson ball oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двести",
+      "p": "numeral",
+      "st": "две́сти",
+      "tr": "ikki yuz",
+      "a1": [
+        "Это стоит двести рублей.",
+        "Bu ikki yuz rubl turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "триста",
+      "p": "numeral",
+      "st": "три́ста",
+      "tr": "uch yuz",
+      "a1": [
+        "В школе триста учеников.",
+        "Maktabda uch yuz o'quvchi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "четыреста",
+      "p": "numeral",
+      "st": "четы́реста",
+      "tr": "to'rt yuz",
+      "a1": [
+        "До дома четыреста метров.",
+        "Uygacha to'rt yuz metr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пятьсот",
+      "p": "numeral",
+      "st": "пятьсо́т",
+      "tr": "besh yuz",
+      "a1": [
+        "У меня пятьсот рублей.",
+        "Menda besh yuz rubl bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шестьсот",
+      "p": "numeral",
+      "st": "шестьсо́т",
+      "tr": "olti yuz",
+      "a1": [
+        "В зале шестьсот мест.",
+        "Zalda olti yuzta o'rin bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семьсот",
+      "p": "numeral",
+      "st": "семьсо́т",
+      "tr": "yetti yuz",
+      "a1": [
+        "Книга стоит семьсот рублей.",
+        "Kitob yetti yuz rubl turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "восемьсот",
+      "p": "numeral",
+      "st": "восемьсо́т",
+      "tr": "sakkiz yuz",
+      "a1": [
+        "Здесь восемьсот человек.",
+        "Bu yerda sakkiz yuz kishi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "девятьсот",
+      "p": "numeral",
+      "st": "девятьсо́т",
+      "tr": "to'qqiz yuz",
+      "a1": [
+        "Этому городу девятьсот лет.",
+        "Bu shaharga to'qqiz yuz yil bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "миллиард",
+      "p": "numeral",
+      "st": "миллиа́рд",
+      "tr": "milliard",
+      "a1": [
+        "В Китае больше миллиарда людей.",
+        "Xitoyda bir milliarddan ko'p odam bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шестой",
+      "p": "numeral",
+      "st": "шесто́й",
+      "tr": "oltinchi",
+      "a1": [
+        "Я живу на шестом этаже.",
+        "Men oltinchi qavatda yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "седьмой",
+      "p": "numeral",
+      "st": "седьмо́й",
+      "tr": "yettinchi",
+      "a1": [
+        "Мой сын в седьмом классе.",
+        "O'g'lim yettinchi sinfda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "восьмой",
+      "p": "numeral",
+      "st": "восьмо́й",
+      "tr": "sakkizinchi",
+      "a1": [
+        "Восьмое марта — праздник.",
+        "Sakkizinchi mart — bayram."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "девятый",
+      "p": "numeral",
+      "st": "девя́тый",
+      "tr": "to'qqizinchi",
+      "a1": [
+        "Урок в девятом кабинете.",
+        "Dars to'qqizinchi xonada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "одиннадцатый",
+      "p": "numeral",
+      "st": "оди́ннадцатый",
+      "tr": "o'n birinchi",
+      "a1": [
+        "Он в одиннадцатом классе.",
+        "U o'n birinchi sinfda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двадцатый",
+      "p": "numeral",
+      "st": "двадца́тый",
+      "tr": "yigirmanchi",
+      "a1": [
+        "Сегодня двадцатое мая.",
+        "Bugun yigirmanchi may."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сотый",
+      "p": "numeral",
+      "st": "со́тый",
+      "tr": "yuzinchi",
+      "a1": [
+        "Это мой сотый урок.",
+        "Bu mening yuzinchi darsim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тысячный",
+      "p": "numeral",
+      "st": "ты́сячный",
+      "tr": "minginchi",
+      "a1": [
+        "Он наш тысячный покупатель.",
+        "U bizning minginchi xaridorimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двое",
+      "p": "numeral",
+      "st": "дво́е",
+      "tr": "ikki (kishi), ikkovi",
+      "a1": [
+        "У нас двое детей.",
+        "Bizning ikki farzandimiz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трое",
+      "p": "numeral",
+      "st": "тро́е",
+      "tr": "uch (kishi), uchovi",
+      "a1": [
+        "Нас было трое.",
+        "Biz uch kishi edik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "четверо",
+      "p": "numeral",
+      "st": "че́тверо",
+      "tr": "to'rt (kishi), to'rtovi",
+      "a1": [
+        "У них четверо детей.",
+        "Ularning to'rtta farzandi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оба",
+      "p": "numeral",
+      "st": "о́ба",
+      "tr": "ikkalasi, ikkala",
+      "a1": [
+        "Оба брата учатся в школе.",
+        "Ikkala aka-uka maktabda o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полтора",
+      "p": "numeral",
+      "st": "полтора́",
+      "tr": "bir yarim",
+      "a1": [
+        "Я ждал полтора часа.",
+        "Men bir yarim soat kutdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "десяток",
+      "p": "noun",
+      "g": "m",
+      "st": "деся́ток",
+      "tr": "o'nta, o'nlik",
+      "a1": [
+        "Купи десяток яиц.",
+        "O'nta tuxum sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дюжина",
+      "p": "noun",
+      "g": "f",
+      "st": "дю́жина",
+      "tr": "dyujina, o'n ikkita",
+      "a1": [
+        "Дюжина — это двенадцать.",
+        "Dyujina — bu o'n ikkita."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сотня",
+      "p": "noun",
+      "g": "f",
+      "st": "со́тня",
+      "tr": "yuzta, yuzlik",
+      "a1": [
+        "Пришли сотни людей.",
+        "Yuzlab odamlar keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "множество",
+      "p": "noun",
+      "g": "n",
+      "st": "мно́жество",
+      "tr": "ko'plik, juda ko'p",
+      "a1": [
+        "В парке множество цветов.",
+        "Bog'da juda ko'p gullar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "большинство",
+      "p": "noun",
+      "g": "n",
+      "st": "большинство́",
+      "tr": "ko'pchilik",
+      "a1": [
+        "Большинство студентов сдали экзамен.",
+        "Talabalarning ko'pchiligi imtihon topshirdi."
+      ],
+      "syn": [],
+      "ant": [
+        "меньшинство"
+      ]
+    },
+    {
+      "w": "достаточно",
+      "p": "adverb",
+      "st": "доста́точно",
+      "tr": "yetarli, yetarlicha",
+      "a1": [
+        "У меня достаточно денег.",
+        "Menda yetarlicha pul bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посчитать",
+      "p": "verb",
+      "st": "посчита́ть",
+      "tr": "sanab chiqmoq, hisoblamoq",
+      "a1": [
+        "Посчитай деньги, пожалуйста.",
+        "Iltimos, pulni sanab chiq."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "считать",
+        "uz": "sanab chiqmoq",
+        "fut": [
+          "посчитаю",
+          "посчитаешь",
+          "посчитает",
+          "посчитаем",
+          "посчитаете",
+          "посчитают"
+        ],
+        "past": [
+          "посчитал",
+          "посчитала",
+          "посчитало",
+          "посчитали"
+        ]
+      }
     }
   ],
-  "extra": {}
+  "extra": {
+    "меньшинство": {
+      "p": "noun",
+      "g": "n",
+      "st": "меньшинство́",
+      "tr": "ozchilik"
+    }
+  }
 }

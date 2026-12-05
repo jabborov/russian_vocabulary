@@ -1,0 +1,1321 @@
+{
+  "slug": "energy-and-electricity",
+  "title": "Энергия и электричество",
+  "title_uz": "Energiya va elektr",
+  "desc": "Energy and electricity: power, batteries, light, wires and sockets, power stations, oil, gas, coal and solar energy.",
+  "words": [
+    {
+      "w": "энергия",
+      "p": "noun",
+      "g": "f",
+      "st": "эне́ргия",
+      "tr": "energiya",
+      "a1": [
+        "Солнце даёт нам энергию.",
+        "Quyosh bizga energiya beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электроэнергия",
+      "p": "noun",
+      "g": "f",
+      "st": "электроэне́ргия",
+      "tr": "elektr energiyasi",
+      "a1": [
+        "Электроэнергия стала дороже.",
+        "Elektr energiyasi qimmatlashdi."
+      ],
+      "syn": [
+        "электричество"
+      ],
+      "ant": []
+    },
+    {
+      "w": "энергетика",
+      "p": "noun",
+      "g": "f",
+      "st": "энерге́тика",
+      "tr": "energetika",
+      "a1": [
+        "Мой брат работает в энергетике.",
+        "Akam energetikada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ток",
+      "p": "noun",
+      "g": "m",
+      "st": "ток",
+      "tr": "tok, elektr toki",
+      "a1": [
+        "В проводе есть ток.",
+        "Simda tok bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "напряжение",
+      "p": "noun",
+      "g": "n",
+      "st": "напряже́ние",
+      "tr": "kuchlanish",
+      "a1": [
+        "Напряжение в сети — двести двадцать вольт.",
+        "Tarmoqdagi kuchlanish — ikki yuz yigirma volt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вольт",
+      "p": "noun",
+      "g": "m",
+      "st": "вольт",
+      "tr": "volt",
+      "a1": [
+        "Батарейка на три вольта.",
+        "Batareyka uch voltli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ватт",
+      "p": "noun",
+      "g": "m",
+      "st": "ватт",
+      "tr": "vatt",
+      "a1": [
+        "Это лампочка на сорок ватт.",
+        "Bu qirq vattli lampochka."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "киловатт",
+      "p": "noun",
+      "g": "m",
+      "st": "килова́тт",
+      "tr": "kilovatt",
+      "a1": [
+        "Мы платим за киловатты.",
+        "Biz kilovattlar uchun to'laymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ампер",
+      "p": "noun",
+      "g": "m",
+      "st": "ампе́р",
+      "tr": "amper",
+      "a1": [
+        "Ток — десять ампер.",
+        "Tok — o'n amper."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "батарейка",
+      "p": "noun",
+      "g": "f",
+      "st": "батаре́йка",
+      "tr": "batareyka",
+      "a1": [
+        "В пульте нет батарейки.",
+        "Pultda batareyka yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "батарея",
+      "p": "noun",
+      "g": "f",
+      "st": "батаре́я",
+      "tr": "batareya",
+      "a1": [
+        "Батарея телефона слабая.",
+        "Telefon batareyasi kuchsiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заряд",
+      "p": "noun",
+      "g": "m",
+      "st": "заря́д",
+      "tr": "zaryad",
+      "a1": [
+        "У меня мало заряда.",
+        "Menda zaryad kam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лампочка",
+      "p": "noun",
+      "g": "f",
+      "st": "ла́мпочка",
+      "tr": "lampochka",
+      "a1": [
+        "Лампочка перегорела.",
+        "Lampochka kuyib qoldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прожектор",
+      "p": "noun",
+      "g": "m",
+      "st": "проже́ктор",
+      "tr": "projektor",
+      "a1": [
+        "На стадионе яркие прожекторы.",
+        "Stadionda yorqin projektorlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "светодиод",
+      "p": "noun",
+      "g": "m",
+      "st": "светодио́д",
+      "tr": "svetodiod",
+      "a1": [
+        "Светодиоды экономят энергию.",
+        "Svetodiodlar energiyani tejaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выключатель",
+      "p": "noun",
+      "g": "m",
+      "st": "выключа́тель",
+      "tr": "o'chirgich",
+      "a1": [
+        "Выключатель у двери.",
+        "O'chirgich eshik yonida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "розетка",
+      "p": "noun",
+      "g": "f",
+      "st": "розе́тка",
+      "tr": "rozetka",
+      "a1": [
+        "Розетка не работает.",
+        "Rozetka ishlamayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кабель",
+      "p": "noun",
+      "g": "m",
+      "st": "ка́бель",
+      "tr": "kabel",
+      "a1": [
+        "Это длинный кабель.",
+        "Bu uzun kabel."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удлинитель",
+      "p": "noun",
+      "g": "m",
+      "st": "удлини́тель",
+      "tr": "uzaytirgich",
+      "a1": [
+        "Мне нужен удлинитель.",
+        "Menga uzaytirgich kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проводка",
+      "p": "noun",
+      "g": "f",
+      "st": "прово́дка",
+      "tr": "elektr simlari, provodka",
+      "a1": [
+        "В доме новая проводка.",
+        "Uyda yangi elektr simlari."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "щиток",
+      "p": "noun",
+      "g": "m",
+      "st": "щито́к",
+      "tr": "elektr shiti",
+      "a1": [
+        "Щиток в коридоре.",
+        "Elektr shiti yo'lakda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "счётчик",
+      "p": "noun",
+      "g": "m",
+      "st": "счётчик",
+      "tr": "hisoblagich",
+      "a1": [
+        "Посмотри на счётчик.",
+        "Hisoblagichga qara."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предохранитель",
+      "p": "noun",
+      "g": "m",
+      "st": "предохрани́тель",
+      "tr": "saqlagich",
+      "a1": [
+        "Предохранитель сгорел.",
+        "Saqlagich kuyib qoldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "замыкание",
+      "p": "noun",
+      "g": "n",
+      "st": "замыка́ние",
+      "tr": "tutashuv",
+      "a1": [
+        "Было замыкание в проводке.",
+        "Simlarda tutashuv bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "генератор",
+      "p": "noun",
+      "g": "m",
+      "st": "генера́тор",
+      "tr": "generator",
+      "a1": [
+        "У нас есть генератор.",
+        "Bizda generator bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электростанция",
+      "p": "noun",
+      "g": "f",
+      "st": "электроста́нция",
+      "tr": "elektr stansiyasi",
+      "a1": [
+        "Отец работает на электростанции.",
+        "Otam elektr stansiyasida ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гидроэлектростанция",
+      "p": "noun",
+      "g": "f",
+      "st": "гидроэлектроста́нция",
+      "tr": "gidroelektr stansiyasi",
+      "a1": [
+        "На реке построили гидроэлектростанцию.",
+        "Daryoda gidroelektr stansiyasi qurildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "турбина",
+      "p": "noun",
+      "g": "f",
+      "st": "турби́на",
+      "tr": "turbina",
+      "a1": [
+        "Вода крутит турбину.",
+        "Suv turbinani aylantiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветряк",
+      "p": "noun",
+      "g": "m",
+      "st": "ветря́к",
+      "tr": "shamol tegirmoni, shamol generatori",
+      "a1": [
+        "В поле стоят ветряки.",
+        "Dalada shamol generatorlari turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "панель",
+      "p": "noun",
+      "g": "f",
+      "st": "пане́ль",
+      "tr": "panel",
+      "a1": [
+        "На крыше солнечные панели.",
+        "Tomda quyosh panellari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электросеть",
+      "p": "noun",
+      "g": "f",
+      "st": "электросе́ть",
+      "tr": "elektr tarmog'i",
+      "a1": [
+        "Электросеть не работает.",
+        "Elektr tarmog'i ishlamayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нефть",
+      "p": "noun",
+      "g": "f",
+      "st": "нефть",
+      "tr": "neft",
+      "a1": [
+        "Здесь добывают нефть.",
+        "Bu yerda neft qazib olinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "топливо",
+      "p": "noun",
+      "g": "n",
+      "st": "то́пливо",
+      "tr": "yoqilg'i",
+      "a1": [
+        "Газ — дешёвое топливо.",
+        "Gaz — arzon yoqilg'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "газопровод",
+      "p": "noun",
+      "g": "m",
+      "st": "газопрово́д",
+      "tr": "gaz quvuri",
+      "a1": [
+        "Газопровод идёт через пустыню.",
+        "Gaz quvuri cho'l orqali o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нефтепровод",
+      "p": "noun",
+      "g": "m",
+      "st": "нефтепрово́д",
+      "tr": "neft quvuri",
+      "a1": [
+        "Это очень длинный нефтепровод.",
+        "Bu juda uzun neft quvuri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скважина",
+      "p": "noun",
+      "g": "f",
+      "st": "сква́жина",
+      "tr": "quduq (burg'ilangan)",
+      "a1": [
+        "Здесь новая нефтяная скважина.",
+        "Bu yerda yangi neft qudug'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "энергетик",
+      "p": "noun",
+      "g": "m",
+      "st": "энерге́тик",
+      "tr": "energetik",
+      "a1": [
+        "Энергетик чинит линию.",
+        "Energetik liniyani tuzatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "месторождение",
+      "p": "noun",
+      "g": "n",
+      "st": "месторожде́ние",
+      "tr": "kon, kon maydoni",
+      "a1": [
+        "Нашли новое месторождение газа.",
+        "Yangi gaz koni topildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реактор",
+      "p": "noun",
+      "g": "m",
+      "st": "реа́ктор",
+      "tr": "reaktor",
+      "a1": [
+        "Реактор работает днём и ночью.",
+        "Reaktor kecha-kunduz ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "энергосбережение",
+      "p": "noun",
+      "g": "n",
+      "st": "энергосбереже́ние",
+      "tr": "energiyani tejash",
+      "a1": [
+        "Энергосбережение помогает природе.",
+        "Energiyani tejash tabiatga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "потребление",
+      "p": "noun",
+      "g": "n",
+      "st": "потребле́ние",
+      "tr": "iste'mol",
+      "a1": [
+        "Потребление газа зимой растёт.",
+        "Qishda gaz iste'moli o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отключение",
+      "p": "noun",
+      "g": "n",
+      "st": "отключе́ние",
+      "tr": "o'chirish, uzilish",
+      "a1": [
+        "Завтра будет отключение света.",
+        "Ertaga chiroq o'chiriladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подключение",
+      "p": "noun",
+      "g": "n",
+      "st": "подключе́ние",
+      "tr": "ulanish, ulash",
+      "a1": [
+        "Подключение стоит недорого.",
+        "Ulanish arzon turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "столб",
+      "p": "noun",
+      "g": "m",
+      "st": "столб",
+      "tr": "ustun",
+      "a1": [
+        "Провода висят на столбах.",
+        "Simlar ustunlarda osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "изоляция",
+      "p": "noun",
+      "g": "f",
+      "st": "изоля́ция",
+      "tr": "izolyatsiya",
+      "a1": [
+        "Изоляция провода повреждена.",
+        "Sim izolyatsiyasi shikastlangan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заземление",
+      "p": "noun",
+      "g": "n",
+      "st": "заземле́ние",
+      "tr": "yerga ulash",
+      "a1": [
+        "В доме нет заземления.",
+        "Uyda yerga ulash yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вспышка",
+      "p": "noun",
+      "g": "f",
+      "st": "вспы́шка",
+      "tr": "chaqnash",
+      "a1": [
+        "Я увидел яркую вспышку.",
+        "Men yorqin chaqnashni ko'rdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электроприбор",
+      "p": "noun",
+      "g": "m",
+      "st": "электроприбо́р",
+      "tr": "elektr asbobi",
+      "a1": [
+        "Выключи все электроприборы.",
+        "Barcha elektr asboblarini o'chir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электромобиль",
+      "p": "noun",
+      "g": "m",
+      "st": "электромоби́ль",
+      "tr": "elektromobil",
+      "a1": [
+        "Электромобиль не нужен бензин.",
+        "Elektromobilga benzin kerak emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "короткое замыкание",
+      "p": "phrase",
+      "st": "коро́ткое замыка́ние",
+      "tr": "qisqa tutashuv",
+      "a1": [
+        "Было короткое замыкание.",
+        "Qisqa tutashuv bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солнечная батарея",
+      "p": "phrase",
+      "st": "со́лнечная батаре́я",
+      "tr": "quyosh batareyasi",
+      "a1": [
+        "На доме солнечная батарея.",
+        "Uyda quyosh batareyasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "атомная электростанция",
+      "p": "phrase",
+      "st": "а́томная электроста́нция",
+      "tr": "atom elektr stansiyasi",
+      "a1": [
+        "Атомная электростанция очень большая.",
+        "Atom elektr stansiyasi juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "линия электропередачи",
+      "p": "phrase",
+      "st": "ли́ния электропереда́чи",
+      "tr": "elektr uzatish liniyasi",
+      "a1": [
+        "Рядом идёт линия электропередачи.",
+        "Yaqinda elektr uzatish liniyasi o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "источник энергии",
+      "p": "phrase",
+      "st": "исто́чник эне́ргии",
+      "tr": "energiya manbai",
+      "a1": [
+        "Солнце — источник энергии.",
+        "Quyosh — energiya manbai."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электрический",
+      "p": "adjective",
+      "st": "электри́ческий",
+      "tr": "elektr, elektrli",
+      "a1": [
+        "У нас электрический чайник.",
+        "Bizda elektr choynak bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "энергетический",
+      "p": "adjective",
+      "st": "энергети́ческий",
+      "tr": "energetik, energiya",
+      "a1": [
+        "Это энергетическая компания.",
+        "Bu energetika kompaniyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "газовый",
+      "p": "adjective",
+      "st": "га́зовый",
+      "tr": "gaz",
+      "a1": [
+        "На кухне газовая плита.",
+        "Oshxonada gaz plita bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нефтяной",
+      "p": "adjective",
+      "st": "нефтяно́й",
+      "tr": "neft",
+      "a1": [
+        "Это нефтяная компания.",
+        "Bu neft kompaniyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "угольный",
+      "p": "adjective",
+      "st": "у́гольный",
+      "tr": "ko'mir",
+      "a1": [
+        "Здесь угольная шахта.",
+        "Bu yerda ko'mir shaxtasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "атомный",
+      "p": "adjective",
+      "st": "а́томный",
+      "tr": "atom",
+      "a1": [
+        "Это атомный реактор.",
+        "Bu atom reaktori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ядерный",
+      "p": "adjective",
+      "st": "я́дерный",
+      "tr": "yadro, yadroviy",
+      "a1": [
+        "Ядерная энергия очень сильная.",
+        "Yadro energiyasi juda kuchli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тепловой",
+      "p": "adjective",
+      "st": "теплово́й",
+      "tr": "issiqlik",
+      "a1": [
+        "Тут тепловая электростанция.",
+        "Bu yerda issiqlik elektr stansiyasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переменный",
+      "p": "adjective",
+      "st": "переме́нный",
+      "tr": "o'zgaruvchan",
+      "a1": [
+        "В розетке переменный ток.",
+        "Rozetkada o'zgaruvchan tok."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "возобновляемый",
+      "p": "adjective",
+      "st": "возобновля́емый",
+      "tr": "qayta tiklanadigan",
+      "a1": [
+        "Ветер — возобновляемая энергия.",
+        "Shamol — qayta tiklanadigan energiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "альтернативный",
+      "p": "adjective",
+      "st": "альтернати́вный",
+      "tr": "muqobil",
+      "a1": [
+        "Солнце — альтернативный источник энергии.",
+        "Quyosh — muqobil energiya manbai."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветровой",
+      "p": "adjective",
+      "st": "ветрово́й",
+      "tr": "shamol",
+      "a1": [
+        "Это ветровая электростанция.",
+        "Bu shamol elektr stansiyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тусклый",
+      "p": "adjective",
+      "st": "ту́склый",
+      "tr": "xira",
+      "a1": [
+        "Свет очень тусклый.",
+        "Chiroq juda xira."
+      ],
+      "syn": [],
+      "ant": [
+        "яркий"
+      ]
+    },
+    {
+      "w": "заряженный",
+      "p": "adjective",
+      "st": "заря́женный",
+      "tr": "zaryadlangan",
+      "a1": [
+        "Телефон заряженный.",
+        "Telefon zaryadlangan."
+      ],
+      "syn": [],
+      "ant": [
+        "разряженный"
+      ]
+    },
+    {
+      "w": "разряженный",
+      "p": "adjective",
+      "st": "разря́женный",
+      "tr": "zaryadi tugagan",
+      "a1": [
+        "Батарейка разряженная.",
+        "Batareykaning zaryadi tugagan."
+      ],
+      "syn": [],
+      "ant": [
+        "заряженный"
+      ]
+    },
+    {
+      "w": "энергосберегающий",
+      "p": "adjective",
+      "st": "энергосберега́ющий",
+      "tr": "energiya tejaydigan",
+      "a1": [
+        "Купи энергосберегающую лампочку.",
+        "Energiya tejaydigan lampochka sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зажигать",
+      "p": "verb",
+      "st": "зажига́ть",
+      "tr": "yoqmoq",
+      "a1": [
+        "Вечером мы зажигаем свет.",
+        "Kechqurun biz chiroq yoqamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "зажечь",
+        "uz": "yoqmoq",
+        "pres": [
+          "зажигаю",
+          "зажигаешь",
+          "зажигает",
+          "зажигаем",
+          "зажигаете",
+          "зажигают"
+        ],
+        "past": [
+          "зажигал",
+          "зажигала",
+          "зажигало",
+          "зажигали"
+        ]
+      }
+    },
+    {
+      "w": "зажечь",
+      "p": "verb",
+      "st": "заже́чь",
+      "tr": "yoqmoq",
+      "a1": [
+        "Зажги свет, пожалуйста.",
+        "Chiroqni yoq, iltimos."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "зажигать",
+        "uz": "yoqmoq",
+        "fut": [
+          "зажгу",
+          "зажжёшь",
+          "зажжёт",
+          "зажжём",
+          "зажжёте",
+          "зажгут"
+        ],
+        "past": [
+          "зажёг",
+          "зажгла",
+          "зажгло",
+          "зажгли"
+        ]
+      }
+    },
+    {
+      "w": "гаснуть",
+      "p": "verb",
+      "st": "га́снуть",
+      "tr": "o'chmoq",
+      "a1": [
+        "Свет часто гаснет.",
+        "Chiroq tez-tez o'chadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "погаснуть",
+        "uz": "o'chmoq",
+        "pres": [
+          "гасну",
+          "гаснешь",
+          "гаснет",
+          "гаснем",
+          "гаснете",
+          "гаснут"
+        ],
+        "past": [
+          "гас",
+          "гасла",
+          "гасло",
+          "гасли"
+        ]
+      }
+    },
+    {
+      "w": "погаснуть",
+      "p": "verb",
+      "st": "пога́снуть",
+      "tr": "o'chib qolmoq",
+      "a1": [
+        "Вдруг погас свет.",
+        "To'satdan chiroq o'chib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "гаснуть",
+        "uz": "o'chib qolmoq",
+        "fut": [
+          "погасну",
+          "погаснешь",
+          "погаснет",
+          "погаснем",
+          "погаснете",
+          "погаснут"
+        ],
+        "past": [
+          "погас",
+          "погасла",
+          "погасло",
+          "погасли"
+        ]
+      }
+    },
+    {
+      "w": "мигать",
+      "p": "verb",
+      "st": "мига́ть",
+      "tr": "miltillamoq",
+      "a1": [
+        "Лампочка мигает.",
+        "Lampochka miltillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "miltillamoq",
+        "pres": [
+          "мигаю",
+          "мигаешь",
+          "мигает",
+          "мигаем",
+          "мигаете",
+          "мигают"
+        ],
+        "past": [
+          "мигал",
+          "мигала",
+          "мигало",
+          "мигали"
+        ]
+      }
+    },
+    {
+      "w": "разряжаться",
+      "p": "verb",
+      "st": "разряжа́ться",
+      "tr": "zaryadsizlanmoq",
+      "a1": [
+        "Телефон быстро разряжается.",
+        "Telefon tez zaryadsizlanadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разрядиться",
+        "uz": "zaryadsizlanmoq",
+        "pres": [
+          "разряжаюсь",
+          "разряжаешься",
+          "разряжается",
+          "разряжаемся",
+          "разряжаетесь",
+          "разряжаются"
+        ],
+        "past": [
+          "разряжался",
+          "разряжалась",
+          "разряжалось",
+          "разряжались"
+        ]
+      }
+    },
+    {
+      "w": "разрядиться",
+      "p": "verb",
+      "st": "разряди́ться",
+      "tr": "zaryadsizlanmoq",
+      "a1": [
+        "Батарейка разрядилась.",
+        "Batareyka zaryadsizlandi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "разряжаться",
+        "uz": "zaryadsizlanmoq",
+        "fut": [
+          "разряжусь",
+          "разрядишься",
+          "разрядится",
+          "разрядимся",
+          "разрядитесь",
+          "разрядятся"
+        ],
+        "past": [
+          "разрядился",
+          "разрядилась",
+          "разрядилось",
+          "разрядились"
+        ]
+      }
+    },
+    {
+      "w": "потреблять",
+      "p": "verb",
+      "st": "потребля́ть",
+      "tr": "iste'mol qilmoq",
+      "a1": [
+        "Холодильник потребляет много энергии.",
+        "Muzlatgich ko'p energiya iste'mol qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "iste'mol qilmoq",
+        "pres": [
+          "потребляю",
+          "потребляешь",
+          "потребляет",
+          "потребляем",
+          "потребляете",
+          "потребляют"
+        ],
+        "past": [
+          "потреблял",
+          "потребляла",
+          "потребляло",
+          "потребляли"
+        ]
+      }
+    },
+    {
+      "w": "вырабатывать",
+      "p": "verb",
+      "st": "выраба́тывать",
+      "tr": "ishlab chiqarmoq",
+      "a1": [
+        "Станция вырабатывает электричество.",
+        "Stansiya elektr ishlab chiqaradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выработать",
+        "uz": "ishlab chiqarmoq",
+        "pres": [
+          "вырабатываю",
+          "вырабатываешь",
+          "вырабатывает",
+          "вырабатываем",
+          "вырабатываете",
+          "вырабатывают"
+        ],
+        "past": [
+          "вырабатывал",
+          "вырабатывала",
+          "вырабатывало",
+          "вырабатывали"
+        ]
+      }
+    },
+    {
+      "w": "перегореть",
+      "p": "verb",
+      "st": "перегоре́ть",
+      "tr": "kuyib qolmoq",
+      "a1": [
+        "Лампочка перегорела.",
+        "Lampochka kuyib qoldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "перегорать",
+        "uz": "kuyib qolmoq",
+        "fut": [
+          "перегорю",
+          "перегоришь",
+          "перегорит",
+          "перегорим",
+          "перегорите",
+          "перегорят"
+        ],
+        "past": [
+          "перегорел",
+          "перегорела",
+          "перегорело",
+          "перегорели"
+        ]
+      }
+    },
+    {
+      "w": "перегорать",
+      "p": "verb",
+      "st": "перегора́ть",
+      "tr": "kuyib qolmoq",
+      "a1": [
+        "Лампочки часто перегорают.",
+        "Lampochkalar tez-tez kuyib qoladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "перегореть",
+        "uz": "kuyib qolmoq",
+        "pres": [
+          "перегораю",
+          "перегораешь",
+          "перегорает",
+          "перегораем",
+          "перегораете",
+          "перегорают"
+        ],
+        "past": [
+          "перегорал",
+          "перегорала",
+          "перегорало",
+          "перегорали"
+        ]
+      }
+    },
+    {
+      "w": "выработать",
+      "p": "verb",
+      "st": "вы́работать",
+      "tr": "ishlab chiqarmoq",
+      "a1": [
+        "Станция выработала много энергии.",
+        "Stansiya ko'p energiya ishlab chiqardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вырабатывать",
+        "uz": "ishlab chiqarmoq",
+        "fut": [
+          "выработаю",
+          "выработаешь",
+          "выработает",
+          "выработаем",
+          "выработаете",
+          "выработают"
+        ],
+        "past": [
+          "выработал",
+          "выработала",
+          "выработало",
+          "выработали"
+        ]
+      }
+    },
+    {
+      "w": "бурить",
+      "p": "verb",
+      "st": "бури́ть",
+      "tr": "burg'ulamoq",
+      "a1": [
+        "Рабочие бурят скважину.",
+        "Ishchilar quduq burg'ulayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "burg'ulamoq",
+        "pres": [
+          "бурю",
+          "буришь",
+          "бурит",
+          "бурим",
+          "бурите",
+          "бурят"
+        ],
+        "past": [
+          "бурил",
+          "бурила",
+          "бурило",
+          "бурили"
+        ]
+      }
+    },
+    {
+      "w": "нефтяная вышка",
+      "p": "phrase",
+      "st": "нефтяна́я вы́шка",
+      "tr": "neft minorasi",
+      "a1": [
+        "В пустыне стоит нефтяная вышка.",
+        "Cho'lda neft minorasi turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

@@ -838,6 +838,660 @@
       ],
       "syn": [],
       "ant": []
+    },
+    {
+      "w": "хребет",
+      "p": "noun",
+      "g": "m",
+      "st": "хребе́т",
+      "tr": "tog' tizmasi",
+      "a1": [
+        "Это высокий горный хребет.",
+        "Bu baland tog' tizmasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перевал",
+      "p": "noun",
+      "g": "m",
+      "st": "перева́л",
+      "tr": "dovon",
+      "a1": [
+        "Дорога идёт через перевал.",
+        "Yo'l dovondan o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "склон",
+      "p": "noun",
+      "g": "m",
+      "st": "склон",
+      "tr": "yonbag'ir",
+      "a1": [
+        "На склоне горы растут деревья.",
+        "Tog' yonbag'rida daraxtlar o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подножие",
+      "p": "noun",
+      "g": "n",
+      "st": "подно́жие",
+      "tr": "etak (tog' etagi)",
+      "a1": [
+        "Деревня стоит у подножия горы.",
+        "Qishloq tog' etagida joylashgan."
+      ],
+      "syn": [],
+      "ant": [
+        "вершина"
+      ]
+    },
+    {
+      "w": "плато",
+      "p": "noun",
+      "g": "n",
+      "st": "плато́",
+      "tr": "yassi tog'lik, plato",
+      "a1": [
+        "Мы поднялись на плато.",
+        "Biz yassi tog'likka chiqdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ледник",
+      "p": "noun",
+      "g": "m",
+      "st": "ледни́к",
+      "tr": "muzlik",
+      "a1": [
+        "В горах есть ледник.",
+        "Tog'larda muzlik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пролив",
+      "p": "noun",
+      "g": "m",
+      "st": "проли́в",
+      "tr": "bo'g'oz",
+      "a1": [
+        "Корабль плывёт через пролив.",
+        "Kema bo'g'ozdan suzib o'tyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полуостров",
+      "p": "noun",
+      "g": "m",
+      "st": "полуо́стров",
+      "tr": "yarim orol",
+      "a1": [
+        "Крым — это полуостров.",
+        "Qrim — yarim orol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мыс",
+      "p": "noun",
+      "g": "m",
+      "st": "мыс",
+      "tr": "burun (dengizga chiqqan quruqlik)",
+      "a1": [
+        "На мысе стоит маяк.",
+        "Burunda mayoq turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бухта",
+      "p": "noun",
+      "g": "f",
+      "st": "бу́хта",
+      "tr": "qo'ltiq, ko'rfazcha",
+      "a1": [
+        "Лодка стоит в бухте.",
+        "Qayiq qo'ltiqda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "устье",
+      "p": "noun",
+      "g": "n",
+      "st": "у́стье",
+      "tr": "daryo quyilishi, daryo og'zi",
+      "a1": [
+        "Мы живём у устья реки.",
+        "Biz daryo quyiladigan joy yonida yashaymiz."
+      ],
+      "syn": [],
+      "ant": [
+        "исток"
+      ]
+    },
+    {
+      "w": "исток",
+      "p": "noun",
+      "g": "m",
+      "st": "исто́к",
+      "tr": "daryo boshi, manba",
+      "a1": [
+        "Исток реки в горах.",
+        "Daryoning boshi tog'larda."
+      ],
+      "syn": [],
+      "ant": [
+        "устье"
+      ]
+    },
+    {
+      "w": "приток",
+      "p": "noun",
+      "g": "m",
+      "st": "прито́к",
+      "tr": "irmoq",
+      "a1": [
+        "У этой реки много притоков.",
+        "Bu daryoning irmoqlari ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "канал",
+      "p": "noun",
+      "g": "m",
+      "st": "кана́л",
+      "tr": "kanal",
+      "a1": [
+        "Вдоль поля идёт канал.",
+        "Dala bo'ylab kanal o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "водохранилище",
+      "p": "noun",
+      "g": "n",
+      "st": "водохрани́лище",
+      "tr": "suv ombori",
+      "a1": [
+        "За городом большое водохранилище.",
+        "Shahar tashqarisida katta suv ombori bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плотина",
+      "p": "noun",
+      "g": "f",
+      "st": "плоти́на",
+      "tr": "to'g'on",
+      "a1": [
+        "На реке построили плотину.",
+        "Daryoda to'g'on qurishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "побережье",
+      "p": "noun",
+      "g": "n",
+      "st": "побере́жье",
+      "tr": "sohil, qirg'oq bo'yi",
+      "a1": [
+        "Летом мы ездим на побережье.",
+        "Yozda biz sohilga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овраг",
+      "p": "noun",
+      "g": "m",
+      "st": "овра́г",
+      "tr": "jarlik, jar",
+      "a1": [
+        "За деревней глубокий овраг.",
+        "Qishloq ortida chuqur jar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обрыв",
+      "p": "noun",
+      "g": "m",
+      "st": "обры́в",
+      "tr": "jarlik, tik qoya",
+      "a1": [
+        "Не подходи к обрыву!",
+        "Jarlikka yaqinlashma!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тундра",
+      "p": "noun",
+      "g": "f",
+      "st": "ту́ндра",
+      "tr": "tundra",
+      "a1": [
+        "В тундре очень холодно.",
+        "Tundrada juda sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тайга",
+      "p": "noun",
+      "g": "f",
+      "st": "тайга́",
+      "tr": "tayga",
+      "a1": [
+        "Тайга находится в Сибири.",
+        "Tayga Sibirda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джунгли",
+      "p": "noun",
+      "g": "pl",
+      "st": "джу́нгли",
+      "tr": "changalzor, jungli",
+      "a1": [
+        "В джунглях жарко и влажно.",
+        "Changalzorda issiq va nam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "саванна",
+      "p": "noun",
+      "g": "f",
+      "st": "сава́нна",
+      "tr": "savanna",
+      "a1": [
+        "Жирафы живут в саванне.",
+        "Jirafalar savannada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "материк",
+      "p": "noun",
+      "g": "m",
+      "st": "матери́к",
+      "tr": "materik",
+      "a1": [
+        "Африка — большой материк.",
+        "Afrika — katta materik."
+      ],
+      "syn": [
+        "континент"
+      ],
+      "ant": []
+    },
+    {
+      "w": "часть света",
+      "p": "noun",
+      "g": "f",
+      "st": "часть све́та",
+      "tr": "dunyo qismi",
+      "a1": [
+        "Европа — это часть света.",
+        "Yevropa — dunyo qismi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экватор",
+      "p": "noun",
+      "g": "m",
+      "st": "эква́тор",
+      "tr": "ekvator",
+      "a1": [
+        "На экваторе всегда жарко.",
+        "Ekvatorda doim issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полюс",
+      "p": "noun",
+      "g": "m",
+      "st": "по́люс",
+      "tr": "qutb",
+      "a1": [
+        "На полюсе лежит лёд.",
+        "Qutbda muz yotadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рельеф",
+      "p": "noun",
+      "g": "m",
+      "st": "релье́ф",
+      "tr": "relyef, yer yuzasi shakli",
+      "a1": [
+        "Рельеф здесь горный.",
+        "Bu yerning relyefi tog'li."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "местность",
+      "p": "noun",
+      "g": "f",
+      "st": "ме́стность",
+      "tr": "joy, hudud",
+      "a1": [
+        "Это красивая местность.",
+        "Bu chiroyli joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ландшафт",
+      "p": "noun",
+      "g": "m",
+      "st": "ландша́фт",
+      "tr": "landshaft, manzara",
+      "a1": [
+        "Ландшафт здесь очень красивый.",
+        "Bu yerdagi manzara juda chiroyli."
+      ],
+      "syn": [
+        "пейзаж"
+      ],
+      "ant": []
+    },
+    {
+      "w": "горизонт",
+      "p": "noun",
+      "g": "m",
+      "st": "горизо́нт",
+      "tr": "ufq",
+      "a1": [
+        "Солнце ушло за горизонт.",
+        "Quyosh ufq ortiga botdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "суша",
+      "p": "noun",
+      "g": "f",
+      "st": "су́ша",
+      "tr": "quruqlik",
+      "a1": [
+        "Черепаха вышла на сушу.",
+        "Toshbaqa quruqlikka chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "архипелаг",
+      "p": "noun",
+      "g": "m",
+      "st": "архипела́г",
+      "tr": "arxipelag, orollar guruhi",
+      "a1": [
+        "Архипелаг — это группа островов.",
+        "Arxipelag — orollar guruhi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бархан",
+      "p": "noun",
+      "g": "m",
+      "st": "барха́н",
+      "tr": "barxan, qum tepa",
+      "a1": [
+        "В пустыне много барханов.",
+        "Cho'lda barxanlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "речка",
+      "p": "noun",
+      "g": "f",
+      "st": "ре́чка",
+      "tr": "soy, kichik daryo",
+      "a1": [
+        "За домом течёт речка.",
+        "Uy ortida soy oqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "низина",
+      "p": "noun",
+      "g": "f",
+      "st": "низи́на",
+      "tr": "pastlik, botiq joy",
+      "a1": [
+        "Деревня стоит в низине.",
+        "Qishloq pastlikda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крутой",
+      "p": "adjective",
+      "st": "круто́й",
+      "tr": "tik",
+      "a1": [
+        "Это очень крутой склон.",
+        "Bu juda tik yonbag'ir."
+      ],
+      "syn": [],
+      "ant": [
+        "пологий"
+      ]
+    },
+    {
+      "w": "речной",
+      "p": "adjective",
+      "st": "речно́й",
+      "tr": "daryo (daryoga oid)",
+      "a1": [
+        "Здесь чистая речная вода.",
+        "Bu yerda daryo suvi toza."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пустынный",
+      "p": "adjective",
+      "st": "пусты́нный",
+      "tr": "cho'l, sahroga oid; kimsasiz",
+      "a1": [
+        "Это пустынный берег.",
+        "Bu kimsasiz sohil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скалистый",
+      "p": "adjective",
+      "st": "скали́стый",
+      "tr": "qoyali",
+      "a1": [
+        "Здесь скалистый берег.",
+        "Bu yerda qirg'oq qoyali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холмистый",
+      "p": "adjective",
+      "st": "холми́стый",
+      "tr": "tepalikli, adirli",
+      "a1": [
+        "Это холмистая местность.",
+        "Bu adirli joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "западный",
+      "p": "adjective",
+      "st": "за́падный",
+      "tr": "g'arbiy",
+      "a1": [
+        "Это западный берег реки.",
+        "Bu daryoning g'arbiy qirg'og'i."
+      ],
+      "syn": [],
+      "ant": [
+        "восточный"
+      ]
+    },
+    {
+      "w": "восточный",
+      "p": "adjective",
+      "st": "восто́чный",
+      "tr": "sharqiy",
+      "a1": [
+        "Мы живём в восточной части.",
+        "Biz sharqiy qismda yashaymiz."
+      ],
+      "syn": [],
+      "ant": [
+        "западный"
+      ]
+    },
+    {
+      "w": "тропический",
+      "p": "adjective",
+      "st": "тропи́ческий",
+      "tr": "tropik",
+      "a1": [
+        "Здесь тропический лес.",
+        "Bu yerda tropik o'rmon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полярный",
+      "p": "adjective",
+      "st": "поля́рный",
+      "tr": "qutb (qutbga oid)",
+      "a1": [
+        "Белый медведь — полярный зверь.",
+        "Oq ayiq — qutb hayvoni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "протекать",
+      "p": "verb",
+      "st": "протека́ть",
+      "tr": "oqib o'tmoq",
+      "a1": [
+        "Река протекает через город.",
+        "Daryo shahar orqali oqib o'tadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "протечь",
+        "uz": "oqib o'tmoq",
+        "pres": [
+          "протекаю",
+          "протекаешь",
+          "протекает",
+          "протекаем",
+          "протекаете",
+          "протекают"
+        ],
+        "past": [
+          "протекал",
+          "протекала",
+          "протекало",
+          "протекали"
+        ]
+      }
+    },
+    {
+      "w": "омывать",
+      "p": "verb",
+      "st": "омыва́ть",
+      "tr": "yuvmoq (dengiz haqida)",
+      "a1": [
+        "Море омывает берег.",
+        "Dengiz qirg'oqni yuvadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "омыть",
+        "uz": "yuvmoq",
+        "pres": [
+          "омываю",
+          "омываешь",
+          "омывает",
+          "омываем",
+          "омываете",
+          "омывают"
+        ],
+        "past": [
+          "омывал",
+          "омывала",
+          "омывало",
+          "омывали"
+        ]
+      }
     }
   ],
   "extra": {
@@ -861,6 +1515,11 @@
       "p": "adjective",
       "st": "глубо́кий",
       "tr": "chuqur"
+    },
+    "пологий": {
+      "p": "adjective",
+      "st": "поло́гий",
+      "tr": "qiya, yotiq"
     }
   }
 }

@@ -1,0 +1,1673 @@
+{
+  "slug": "fashion-and-style",
+  "title": "Мода и стиль",
+  "title_uz": "Moda va uslub",
+  "desc": "Fashion and style: trends, designers and fashion shows, looks and outfits, describing and matching clothes.",
+  "words": [
+    {
+      "w": "мода",
+      "p": "noun",
+      "g": "f",
+      "st": "мо́да",
+      "tr": "moda",
+      "a1": [
+        "Мода быстро меняется.",
+        "Moda tez o'zgaradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в моде",
+      "p": "phrase",
+      "st": "в мо́де",
+      "tr": "modada",
+      "a1": [
+        "Сейчас это в моде.",
+        "Hozir bu modada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стиль",
+      "p": "noun",
+      "g": "m",
+      "st": "стиль",
+      "tr": "uslub, stil",
+      "a1": [
+        "У неё хороший стиль.",
+        "Uning uslubi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тренд",
+      "p": "noun",
+      "g": "m",
+      "st": "тренд",
+      "tr": "trend",
+      "a1": [
+        "Это главный тренд года.",
+        "Bu yilning asosiy trendi."
+      ],
+      "syn": [
+        "тенденция"
+      ],
+      "ant": []
+    },
+    {
+      "w": "тенденция",
+      "p": "noun",
+      "g": "f",
+      "st": "тенде́нция",
+      "tr": "tendensiya, yo'nalish",
+      "a1": [
+        "Это новая тенденция в моде.",
+        "Bu modadagi yangi tendensiya."
+      ],
+      "syn": [
+        "тренд"
+      ],
+      "ant": []
+    },
+    {
+      "w": "модельер",
+      "p": "noun",
+      "g": "m",
+      "st": "моделье́р",
+      "tr": "modelyer, kiyim dizayneri",
+      "a1": [
+        "Модельер создал новую коллекцию.",
+        "Modelyer yangi kolleksiya yaratdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "манекенщица",
+      "p": "noun",
+      "g": "f",
+      "st": "манеке́нщица",
+      "tr": "model qiz",
+      "a1": [
+        "Манекенщица очень высокая.",
+        "Model qiz juda baland bo'yli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "показ",
+      "p": "noun",
+      "g": "m",
+      "st": "пока́з",
+      "tr": "namoyish, ko'rsatuv",
+      "a1": [
+        "Вчера был показ мод.",
+        "Kecha moda namoyishi bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подиум",
+      "p": "noun",
+      "g": "m",
+      "st": "по́диум",
+      "tr": "podium",
+      "a1": [
+        "Модели вышли на подиум.",
+        "Modellar podiumga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коллекция",
+      "p": "noun",
+      "g": "f",
+      "st": "колле́кция",
+      "tr": "kolleksiya",
+      "a1": [
+        "Это летняя коллекция.",
+        "Bu yozgi kolleksiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "имидж",
+      "p": "noun",
+      "g": "m",
+      "st": "и́мидж",
+      "tr": "imij",
+      "a1": [
+        "Имидж очень важен.",
+        "Imij juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "элегантность",
+      "p": "noun",
+      "g": "f",
+      "st": "элега́нтность",
+      "tr": "nafislik",
+      "a1": [
+        "Её элегантность всем нравится.",
+        "Uning nafisligi hammaga yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наряд",
+      "p": "noun",
+      "g": "m",
+      "st": "наря́д",
+      "tr": "libos, kiyim",
+      "a1": [
+        "У тебя красивый наряд.",
+        "Sening libosing chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гармония",
+      "p": "noun",
+      "g": "f",
+      "st": "гармо́ния",
+      "tr": "uyg'unlik",
+      "a1": [
+        "В одежде важна гармония.",
+        "Kiyimda uyg'unlik muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "контраст",
+      "p": "noun",
+      "g": "m",
+      "st": "контра́ст",
+      "tr": "kontrast, zidlik",
+      "a1": [
+        "Чёрное и белое — контраст.",
+        "Qora va oq — kontrast."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сочетание",
+      "p": "noun",
+      "g": "n",
+      "st": "сочета́ние",
+      "tr": "uyg'unlik, birikma",
+      "a1": [
+        "Это хорошее сочетание цветов.",
+        "Bu ranglarning yaxshi uyg'unligi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "винтаж",
+      "p": "noun",
+      "g": "m",
+      "st": "винта́ж",
+      "tr": "vintaj",
+      "a1": [
+        "Она любит винтаж.",
+        "U vintajni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ретро",
+      "p": "noun",
+      "g": "n",
+      "st": "ре́тро",
+      "tr": "retro",
+      "a1": [
+        "Мне нравится стиль ретро.",
+        "Menga retro uslubi yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фотосессия",
+      "p": "noun",
+      "g": "f",
+      "st": "фотосе́ссия",
+      "tr": "fotosessiya",
+      "a1": [
+        "Завтра у модели фотосессия.",
+        "Ertaga modelning fotosessiyasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гардероб",
+      "p": "noun",
+      "g": "m",
+      "st": "гардеро́б",
+      "tr": "garderob, kiyimlar to'plami",
+      "a1": [
+        "У неё большой гардероб.",
+        "Uning kiyimlari juda ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вещь",
+      "p": "noun",
+      "g": "f",
+      "st": "вещь",
+      "tr": "narsa, buyum",
+      "a1": [
+        "Это моя любимая вещь.",
+        "Bu mening sevimli narsam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аксессуар",
+      "p": "noun",
+      "g": "m",
+      "st": "аксессуа́р",
+      "tr": "aksessuar",
+      "a1": [
+        "Сумка — важный аксессуар.",
+        "Sumka — muhim aksessuar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стилист",
+      "p": "noun",
+      "g": "m",
+      "st": "стили́ст",
+      "tr": "stilist",
+      "a1": [
+        "Стилист выбрал мне костюм.",
+        "Stilist menga kostyum tanladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бутик",
+      "p": "noun",
+      "g": "m",
+      "st": "бути́к",
+      "tr": "butik",
+      "a1": [
+        "Она купила платье в бутике.",
+        "U ko'ylakni butikdan sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "силуэт",
+      "p": "noun",
+      "g": "m",
+      "st": "силуэ́т",
+      "tr": "siluet",
+      "a1": [
+        "У платья красивый силуэт.",
+        "Ko'ylakning silueti chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фасон",
+      "p": "noun",
+      "g": "m",
+      "st": "фасо́н",
+      "tr": "fason, bichim",
+      "a1": [
+        "Мне нравится фасон этого платья.",
+        "Menga bu ko'ylakning fasoni yoqadi."
+      ],
+      "syn": [
+        "покрой"
+      ],
+      "ant": []
+    },
+    {
+      "w": "покрой",
+      "p": "noun",
+      "g": "m",
+      "st": "покро́й",
+      "tr": "bichim",
+      "a1": [
+        "У пиджака простой покрой.",
+        "Pidjakning bichimi oddiy."
+      ],
+      "syn": [
+        "фасон"
+      ],
+      "ant": []
+    },
+    {
+      "w": "новинка",
+      "p": "noun",
+      "g": "f",
+      "st": "нови́нка",
+      "tr": "yangilik, yangi mahsulot",
+      "a1": [
+        "Это новинка сезона.",
+        "Bu mavsumning yangiligi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дизайн",
+      "p": "noun",
+      "g": "m",
+      "st": "диза́йн",
+      "tr": "dizayn",
+      "a1": [
+        "У сумки модный дизайн.",
+        "Sumkaning dizayni zamonaviy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эскиз",
+      "p": "noun",
+      "g": "m",
+      "st": "эски́з",
+      "tr": "eskiz, chizma",
+      "a1": [
+        "Дизайнер рисует эскиз.",
+        "Dizayner eskiz chizyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "модница",
+      "p": "noun",
+      "g": "f",
+      "st": "мо́дница",
+      "tr": "modaparast (ayol)",
+      "a1": [
+        "Моя сестра — большая модница.",
+        "Opam katta modaparast."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "модник",
+      "p": "noun",
+      "g": "m",
+      "st": "мо́дник",
+      "tr": "modaparast (erkak)",
+      "a1": [
+        "Мой брат — модник.",
+        "Akam modaparast."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "принт",
+      "p": "noun",
+      "g": "m",
+      "st": "принт",
+      "tr": "print, bosma naqsh",
+      "a1": [
+        "На футболке яркий принт.",
+        "Futbolkada yorqin print bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "логотип",
+      "p": "noun",
+      "g": "m",
+      "st": "логоти́п",
+      "tr": "logotip",
+      "a1": [
+        "На сумке большой логотип.",
+        "Sumkada katta logotip bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бирка",
+      "p": "noun",
+      "g": "f",
+      "st": "би́рка",
+      "tr": "yorliq",
+      "a1": [
+        "На платье ещё висит бирка.",
+        "Ko'ylakda hali yorliq osilib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "униформа",
+      "p": "noun",
+      "g": "f",
+      "st": "унифо́рма",
+      "tr": "forma kiyim",
+      "a1": [
+        "Официанты носят униформу.",
+        "Ofitsiantlar forma kiyim kiyadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "модный журнал",
+      "p": "phrase",
+      "st": "мо́дный журна́л",
+      "tr": "moda jurnali",
+      "a1": [
+        "Она читает модный журнал.",
+        "U moda jurnalini o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "индивидуальность",
+      "p": "noun",
+      "g": "f",
+      "st": "индивидуа́льность",
+      "tr": "o'ziga xoslik",
+      "a1": [
+        "Одежда показывает индивидуальность.",
+        "Kiyim o'ziga xoslikni ko'rsatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шпилька",
+      "p": "noun",
+      "g": "f",
+      "st": "шпи́лька",
+      "tr": "ingichka baland poshna",
+      "a1": [
+        "Она ходит на шпильках.",
+        "U ingichka baland poshnali tuflida yuradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неделя моды",
+      "p": "phrase",
+      "st": "неде́ля мо́ды",
+      "tr": "moda haftaligi",
+      "a1": [
+        "В Париже неделя моды.",
+        "Parijda moda haftaligi bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дресс-код",
+      "p": "noun",
+      "g": "m",
+      "st": "дресс-ко́д",
+      "tr": "dress-kod, kiyinish qoidasi",
+      "a1": [
+        "В офисе строгий дресс-код.",
+        "Ofisda qat'iy dress-kod bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "со вкусом",
+      "p": "phrase",
+      "st": "со вку́сом",
+      "tr": "did bilan",
+      "a1": [
+        "Она одевается со вкусом.",
+        "U did bilan kiyinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "к лицу",
+      "p": "phrase",
+      "st": "к лицу́",
+      "tr": "yarashadi",
+      "a1": [
+        "Тебе это платье к лицу.",
+        "Bu ko'ylak senga yarashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выйти из моды",
+      "p": "phrase",
+      "st": "вы́йти из мо́ды",
+      "tr": "modadan chiqmoq",
+      "a1": [
+        "Эта юбка вышла из моды.",
+        "Bu yubka modadan chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комплект",
+      "p": "noun",
+      "g": "m",
+      "st": "компле́кт",
+      "tr": "to'plam, komplekt",
+      "a1": [
+        "Юбка и блузка — красивый комплект.",
+        "Yubka va bluzka — chiroyli komplekt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "минимализм",
+      "p": "noun",
+      "g": "m",
+      "st": "минимали́зм",
+      "tr": "minimalizm",
+      "a1": [
+        "Я люблю минимализм в одежде.",
+        "Men kiyimda minimalizmni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стильный",
+      "p": "adjective",
+      "st": "сти́льный",
+      "tr": "didli, zamonaviy",
+      "a1": [
+        "У тебя стильная сумка.",
+        "Sening sumkang juda didli."
+      ],
+      "syn": [
+        "модный"
+      ],
+      "ant": [
+        "старомодный"
+      ]
+    },
+    {
+      "w": "элегантный",
+      "p": "adjective",
+      "st": "элега́нтный",
+      "tr": "nafis, xushbichim",
+      "a1": [
+        "Она в элегантном платье.",
+        "U nafis ko'ylakda."
+      ],
+      "syn": [
+        "изящный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "изящный",
+      "p": "adjective",
+      "st": "изя́щный",
+      "tr": "nafis",
+      "a1": [
+        "Это изящное платье.",
+        "Bu nafis ko'ylak."
+      ],
+      "syn": [
+        "элегантный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "матовый",
+      "p": "adjective",
+      "st": "ма́товый",
+      "tr": "xira, yaltiramaydigan",
+      "a1": [
+        "Эта сумка из матовой кожи.",
+        "Bu sumka xira teridan."
+      ],
+      "syn": [],
+      "ant": [
+        "блестящий"
+      ]
+    },
+    {
+      "w": "облегающий",
+      "p": "adjective",
+      "st": "облега́ющий",
+      "tr": "tanaga yopishib turadigan",
+      "a1": [
+        "Она носит облегающее платье.",
+        "U tanaga yopishib turadigan ko'ylak kiyadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мешковатый",
+      "p": "adjective",
+      "st": "мешкова́тый",
+      "tr": "haddan tashqari keng",
+      "a1": [
+        "Это мешковатый свитер.",
+        "Bu juda keng sviter."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приталенный",
+      "p": "adjective",
+      "st": "прита́ленный",
+      "tr": "belga moslab tikilgan",
+      "a1": [
+        "Это приталенный пиджак.",
+        "Bu belga moslab tikilgan pidjak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старомодный",
+      "p": "adjective",
+      "st": "старомо́дный",
+      "tr": "eskicha, modadan qolgan",
+      "a1": [
+        "Это пальто старомодное.",
+        "Bu palto eskicha."
+      ],
+      "syn": [
+        "устаревший"
+      ],
+      "ant": [
+        "модный"
+      ]
+    },
+    {
+      "w": "устаревший",
+      "p": "adjective",
+      "st": "устаре́вший",
+      "tr": "eskirgan",
+      "a1": [
+        "Это устаревший стиль.",
+        "Bu eskirgan uslub."
+      ],
+      "syn": [
+        "старомодный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "винтажный",
+      "p": "adjective",
+      "st": "винта́жный",
+      "tr": "vintaj",
+      "a1": [
+        "У неё винтажная сумка.",
+        "Uning vintaj sumkasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оригинальный",
+      "p": "adjective",
+      "st": "оригина́льный",
+      "tr": "o'ziga xos, original",
+      "a1": [
+        "У тебя оригинальный стиль.",
+        "Sening uslubing o'ziga xos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роскошный",
+      "p": "adjective",
+      "st": "роско́шный",
+      "tr": "hashamatli",
+      "a1": [
+        "Это роскошное вечернее платье.",
+        "Bu hashamatli kechki ko'ylak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "актуальный",
+      "p": "adjective",
+      "st": "актуа́льный",
+      "tr": "dolzarb",
+      "a1": [
+        "Этот цвет сейчас актуальный.",
+        "Bu rang hozir dolzarb."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "небрежный",
+      "p": "adjective",
+      "st": "небре́жный",
+      "tr": "beparvo",
+      "a1": [
+        "У него небрежный стиль.",
+        "Uning uslubi beparvo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "броский",
+      "p": "adjective",
+      "st": "бро́ский",
+      "tr": "ko'zga tashlanadigan",
+      "a1": [
+        "Это очень броский цвет.",
+        "Bu juda ko'zga tashlanadigan rang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нейтральный",
+      "p": "adjective",
+      "st": "нейтра́льный",
+      "tr": "neytral",
+      "a1": [
+        "Я выбираю нейтральные цвета.",
+        "Men neytral ranglarni tanlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пастельный",
+      "p": "adjective",
+      "st": "пасте́льный",
+      "tr": "pastel, och",
+      "a1": [
+        "Весной модны пастельные цвета.",
+        "Bahorda pastel ranglar modada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "универсальный",
+      "p": "adjective",
+      "st": "универса́льный",
+      "tr": "universal",
+      "a1": [
+        "Чёрное платье — универсальная вещь.",
+        "Qora ko'ylak — universal narsa."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "практичный",
+      "p": "adjective",
+      "st": "практи́чный",
+      "tr": "amaliy, qulay",
+      "a1": [
+        "Джинсы — практичная одежда.",
+        "Jinsi shim — amaliy kiyim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эффектный",
+      "p": "adjective",
+      "st": "эффе́ктный",
+      "tr": "ko'zni oladigan",
+      "a1": [
+        "Это эффектный наряд.",
+        "Bu ko'zni oladigan libos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "женственный",
+      "p": "adjective",
+      "st": "же́нственный",
+      "tr": "nazokatli, ayollarga xos",
+      "a1": [
+        "Это женственное платье.",
+        "Bu nazokatli ko'ylak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безвкусный",
+      "p": "adjective",
+      "st": "безвку́сный",
+      "tr": "didsiz",
+      "a1": [
+        "Это безвкусный наряд.",
+        "Bu didsiz libos."
+      ],
+      "syn": [],
+      "ant": [
+        "стильный"
+      ]
+    },
+    {
+      "w": "дизайнерский",
+      "p": "adjective",
+      "st": "диза́йнерский",
+      "tr": "dizaynerlik",
+      "a1": [
+        "Это дизайнерская сумка.",
+        "Bu dizaynerlik sumkasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эксклюзивный",
+      "p": "adjective",
+      "st": "эксклюзи́вный",
+      "tr": "eksklyuziv, noyob",
+      "a1": [
+        "У неё эксклюзивное платье.",
+        "Uning eksklyuziv ko'ylagi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сезонный",
+      "p": "adjective",
+      "st": "сезо́нный",
+      "tr": "mavsumiy",
+      "a1": [
+        "Это сезонная коллекция.",
+        "Bu mavsumiy kolleksiya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "модно",
+      "p": "adverb",
+      "st": "мо́дно",
+      "tr": "zamonaviy, modaga mos",
+      "a1": [
+        "Она всегда модно одевается.",
+        "U doim zamonaviy kiyinadi."
+      ],
+      "syn": [
+        "стильно"
+      ],
+      "ant": []
+    },
+    {
+      "w": "стильно",
+      "p": "adverb",
+      "st": "сти́льно",
+      "tr": "didli",
+      "a1": [
+        "Ты сегодня стильно выглядишь.",
+        "Bugun didli ko'rinyapsan."
+      ],
+      "syn": [
+        "модно"
+      ],
+      "ant": []
+    },
+    {
+      "w": "наряжаться",
+      "p": "verb",
+      "st": "наряжа́ться",
+      "tr": "yasanmoq",
+      "a1": [
+        "Девочки любят наряжаться.",
+        "Qizlar yasanishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "нарядиться",
+        "uz": "yasanmoq",
+        "pres": [
+          "наряжаюсь",
+          "наряжаешься",
+          "наряжается",
+          "наряжаемся",
+          "наряжаетесь",
+          "наряжаются"
+        ],
+        "past": [
+          "наряжался",
+          "наряжалась",
+          "наряжалось",
+          "наряжались"
+        ]
+      }
+    },
+    {
+      "w": "нарядиться",
+      "p": "verb",
+      "st": "наряди́ться",
+      "tr": "yasanmoq",
+      "a1": [
+        "Она нарядилась на праздник.",
+        "U bayramga yasandi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "наряжаться",
+        "uz": "yasanmoq",
+        "fut": [
+          "наряжусь",
+          "нарядишься",
+          "нарядится",
+          "нарядимся",
+          "нарядитесь",
+          "нарядятся"
+        ],
+        "past": [
+          "нарядился",
+          "нарядилась",
+          "нарядилось",
+          "нарядились"
+        ]
+      }
+    },
+    {
+      "w": "сочетать",
+      "p": "verb",
+      "st": "сочета́ть",
+      "tr": "uyg'unlashtirmoq",
+      "a1": [
+        "Она умеет сочетать цвета.",
+        "U ranglarni uyg'unlashtirishni biladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "uyg'unlashtirmoq",
+        "pres": [
+          "сочетаю",
+          "сочетаешь",
+          "сочетает",
+          "сочетаем",
+          "сочетаете",
+          "сочетают"
+        ],
+        "past": [
+          "сочетал",
+          "сочетала",
+          "сочетало",
+          "сочетали"
+        ]
+      }
+    },
+    {
+      "w": "сочетаться",
+      "p": "verb",
+      "st": "сочета́ться",
+      "tr": "mos kelmoq",
+      "a1": [
+        "Эти цвета хорошо сочетаются.",
+        "Bu ranglar bir-biriga yaxshi mos keladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "mos kelmoq",
+        "pres": [
+          "сочетаюсь",
+          "сочетаешься",
+          "сочетается",
+          "сочетаемся",
+          "сочетаетесь",
+          "сочетаются"
+        ],
+        "past": [
+          "сочетался",
+          "сочеталась",
+          "сочеталось",
+          "сочетались"
+        ]
+      }
+    },
+    {
+      "w": "подбирать",
+      "p": "verb",
+      "st": "подбира́ть",
+      "tr": "tanlamoq, moslab tanlamoq",
+      "a1": [
+        "Стилист подбирает мне одежду.",
+        "Stilist menga kiyim tanlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подобрать",
+        "uz": "tanlamoq",
+        "pres": [
+          "подбираю",
+          "подбираешь",
+          "подбирает",
+          "подбираем",
+          "подбираете",
+          "подбирают"
+        ],
+        "past": [
+          "подбирал",
+          "подбирала",
+          "подбирало",
+          "подбирали"
+        ]
+      }
+    },
+    {
+      "w": "подобрать",
+      "p": "verb",
+      "st": "подобра́ть",
+      "tr": "tanlamoq, moslab tanlamoq",
+      "a1": [
+        "Я подобрала туфли к платью.",
+        "Men ko'ylakka mos tufli tanladim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "подбирать",
+        "uz": "tanlamoq",
+        "fut": [
+          "подберу",
+          "подберёшь",
+          "подберёт",
+          "подберём",
+          "подберёте",
+          "подберут"
+        ],
+        "past": [
+          "подобрал",
+          "подобрала",
+          "подобрало",
+          "подобрали"
+        ]
+      }
+    },
+    {
+      "w": "смотреться",
+      "p": "verb",
+      "st": "смотре́ться",
+      "tr": "ko'rinmoq",
+      "a1": [
+        "Платье хорошо смотрится.",
+        "Ko'ylak chiroyli ko'rinadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ko'rinmoq",
+        "pres": [
+          "смотрюсь",
+          "смотришься",
+          "смотрится",
+          "смотримся",
+          "смотритесь",
+          "смотрятся"
+        ],
+        "past": [
+          "смотрелся",
+          "смотрелась",
+          "смотрелось",
+          "смотрелись"
+        ]
+      }
+    },
+    {
+      "w": "выделяться",
+      "p": "verb",
+      "st": "выделя́ться",
+      "tr": "ajralib turmoq",
+      "a1": [
+        "Она всегда выделяется.",
+        "U doim ajralib turadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выделиться",
+        "uz": "ajralib turmoq",
+        "pres": [
+          "выделяюсь",
+          "выделяешься",
+          "выделяется",
+          "выделяемся",
+          "выделяетесь",
+          "выделяются"
+        ],
+        "past": [
+          "выделялся",
+          "выделялась",
+          "выделялось",
+          "выделялись"
+        ]
+      }
+    },
+    {
+      "w": "подчеркнуть",
+      "p": "verb",
+      "st": "подчеркну́ть",
+      "tr": "ochib ko'rsatmoq, ta'kidlamoq",
+      "a1": [
+        "Платье подчеркнуло её фигуру.",
+        "Ko'ylak uning qomatini ochib ko'rsatdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "подчёркивать",
+        "uz": "ochib ko'rsatmoq",
+        "fut": [
+          "подчеркну",
+          "подчеркнёшь",
+          "подчеркнёт",
+          "подчеркнём",
+          "подчеркнёте",
+          "подчеркнут"
+        ],
+        "past": [
+          "подчеркнул",
+          "подчеркнула",
+          "подчеркнуло",
+          "подчеркнули"
+        ]
+      }
+    },
+    {
+      "w": "следить",
+      "p": "verb",
+      "st": "следи́ть",
+      "tr": "kuzatmoq, kuzatib bormoq",
+      "a1": [
+        "Она следит за модой.",
+        "U modani kuzatib boradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "kuzatmoq",
+        "pres": [
+          "слежу",
+          "следишь",
+          "следит",
+          "следим",
+          "следите",
+          "следят"
+        ],
+        "past": [
+          "следил",
+          "следила",
+          "следило",
+          "следили"
+        ]
+      }
+    },
+    {
+      "w": "разбираться",
+      "p": "verb",
+      "st": "разбира́ться",
+      "tr": "yaxshi tushunmoq",
+      "a1": [
+        "Он хорошо разбирается в моде.",
+        "U modani yaxshi tushunadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разобраться",
+        "uz": "tushunmoq",
+        "pres": [
+          "разбираюсь",
+          "разбираешься",
+          "разбирается",
+          "разбираемся",
+          "разбираетесь",
+          "разбираются"
+        ],
+        "past": [
+          "разбирался",
+          "разбиралась",
+          "разбиралось",
+          "разбирались"
+        ]
+      }
+    },
+    {
+      "w": "высокая мода",
+      "p": "phrase",
+      "st": "высо́кая мо́да",
+      "tr": "yuqori moda",
+      "a1": [
+        "Это платье — высокая мода.",
+        "Bu ko'ylak — yuqori moda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шик",
+      "p": "noun",
+      "g": "m",
+      "st": "шик",
+      "tr": "hashamat, ko'rkamlik",
+      "a1": [
+        "В этом наряде есть шик.",
+        "Bu libosda hashamat bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шикарный",
+      "p": "adjective",
+      "st": "шика́рный",
+      "tr": "ajoyib, hashamatli",
+      "a1": [
+        "У неё шикарное платье.",
+        "Uning ajoyib ko'ylagi bor."
+      ],
+      "syn": [
+        "роскошный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "гламурный",
+      "p": "adjective",
+      "st": "гламу́рный",
+      "tr": "glamur",
+      "a1": [
+        "Она любит гламурный стиль.",
+        "U glamur uslubini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фотомодель",
+      "p": "noun",
+      "g": "f",
+      "st": "фотомоде́ль",
+      "tr": "fotomodel",
+      "a1": [
+        "Моя подруга — фотомодель.",
+        "Dugonam — fotomodel."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кастинг",
+      "p": "noun",
+      "g": "m",
+      "st": "ка́стинг",
+      "tr": "kasting, tanlov",
+      "a1": [
+        "Завтра кастинг для моделей.",
+        "Ertaga modellar uchun kasting bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уместный",
+      "p": "adjective",
+      "st": "уме́стный",
+      "tr": "o'rinli, mos",
+      "a1": [
+        "Этот наряд здесь уместен.",
+        "Bu libos bu yerda o'rinli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдержанный",
+      "p": "adjective",
+      "st": "сде́ржанный",
+      "tr": "vazmin, bosiq",
+      "a1": [
+        "Она любит сдержанный стиль.",
+        "U vazmin uslubni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вызывающий",
+      "p": "adjective",
+      "st": "вызыва́ющий",
+      "tr": "haddan tashqari ko'zga tashlanadigan",
+      "a1": [
+        "На ней вызывающий наряд.",
+        "U haddan tashqari ko'zga tashlanadigan libosda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "элегантно",
+      "p": "adverb",
+      "st": "элега́нтно",
+      "tr": "nafis",
+      "a1": [
+        "Он одет элегантно.",
+        "U nafis kiyingan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нарядно",
+      "p": "adverb",
+      "st": "наря́дно",
+      "tr": "bayramona, yasanib",
+      "a1": [
+        "Дети одеты нарядно.",
+        "Bolalar bayramona kiyingan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "базовый",
+      "p": "adjective",
+      "st": "ба́зовый",
+      "tr": "asosiy, bazaviy",
+      "a1": [
+        "Это базовая вещь гардероба.",
+        "Bu garderobning asosiy narsasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "изысканный",
+      "p": "adjective",
+      "st": "изы́сканный",
+      "tr": "nafis, nozik",
+      "a1": [
+        "У неё изысканный вкус.",
+        "Uning nozik didi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безупречный",
+      "p": "adjective",
+      "st": "безупре́чный",
+      "tr": "benuqson",
+      "a1": [
+        "У него безупречный стиль.",
+        "Uning uslubi benuqson."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кутюрье",
+      "p": "noun",
+      "g": "m",
+      "st": "кутюрье́",
+      "tr": "kutyurye, moda ustasi",
+      "a1": [
+        "Кутюрье показал новую коллекцию.",
+        "Kutyurye yangi kolleksiyani ko'rsatdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "модный дом",
+      "p": "phrase",
+      "st": "мо́дный дом",
+      "tr": "moda uyi",
+      "a1": [
+        "Это известный модный дом.",
+        "Bu mashhur moda uyi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уличный стиль",
+      "p": "phrase",
+      "st": "у́личный стиль",
+      "tr": "ko'cha uslubi",
+      "a1": [
+        "Мне нравится уличный стиль.",
+        "Menga ko'cha uslubi yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вечерний наряд",
+      "p": "phrase",
+      "st": "вече́рний наря́д",
+      "tr": "kechki libos",
+      "a1": [
+        "Она купила вечерний наряд.",
+        "U kechki libos sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "модничать",
+      "p": "verb",
+      "st": "мо́дничать",
+      "tr": "modaga berilmoq",
+      "a1": [
+        "Моя сестра любит модничать.",
+        "Opam modaga berilishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "modaga berilmoq",
+        "pres": [
+          "модничаю",
+          "модничаешь",
+          "модничает",
+          "модничаем",
+          "модничаете",
+          "модничают"
+        ],
+        "past": [
+          "модничал",
+          "модничала",
+          "модничало",
+          "модничали"
+        ]
+      }
+    },
+    {
+      "w": "красоваться",
+      "p": "verb",
+      "st": "красова́ться",
+      "tr": "o'zini ko'z-ko'z qilmoq",
+      "a1": [
+        "Она красуется перед зеркалом.",
+        "U oyna oldida o'zini ko'z-ko'z qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "o'zini ko'z-ko'z qilmoq",
+        "pres": [
+          "красуюсь",
+          "красуешься",
+          "красуется",
+          "красуемся",
+          "красуетесь",
+          "красуются"
+        ],
+        "past": [
+          "красовался",
+          "красовалась",
+          "красовалось",
+          "красовались"
+        ]
+      }
+    },
+    {
+      "w": "выделиться",
+      "p": "verb",
+      "st": "вы́делиться",
+      "tr": "ajralib turmoq",
+      "a1": [
+        "Она хотела выделиться.",
+        "U ajralib turishni xohladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выделяться",
+        "uz": "ajralib turmoq",
+        "fut": [
+          "выделюсь",
+          "выделишься",
+          "выделится",
+          "выделимся",
+          "выделитесь",
+          "выделятся"
+        ],
+        "past": [
+          "выделился",
+          "выделилась",
+          "выделилось",
+          "выделились"
+        ]
+      }
+    },
+    {
+      "w": "комбинировать",
+      "p": "verb",
+      "st": "комбини́ровать",
+      "tr": "birlashtirmoq, uyg'unlashtirmoq",
+      "a1": [
+        "Я комбинирую разные стили.",
+        "Men turli uslublarni birlashtiraman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "birlashtirmoq",
+        "pres": [
+          "комбинирую",
+          "комбинируешь",
+          "комбинирует",
+          "комбинируем",
+          "комбинируете",
+          "комбинируют"
+        ],
+        "past": [
+          "комбинировал",
+          "комбинировала",
+          "комбинировало",
+          "комбинировали"
+        ]
+      }
+    },
+    {
+      "w": "подражать",
+      "p": "verb",
+      "st": "подража́ть",
+      "tr": "taqlid qilmoq",
+      "a1": [
+        "Она подражает звёздам.",
+        "U yulduzlarga taqlid qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "taqlid qilmoq",
+        "pres": [
+          "подражаю",
+          "подражаешь",
+          "подражает",
+          "подражаем",
+          "подражаете",
+          "подражают"
+        ],
+        "past": [
+          "подражал",
+          "подражала",
+          "подражало",
+          "подражали"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

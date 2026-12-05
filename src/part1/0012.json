@@ -716,6 +716,616 @@
           "раскрашивали"
         ]
       }
+    },
+    {
+      "w": "бежевый",
+      "p": "adjective",
+      "st": "бе́жевый",
+      "tr": "bej rang, och jigarrang",
+      "a1": [
+        "У неё бежевое пальто.",
+        "Uning bej rangli paltosi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бирюзовый",
+      "p": "adjective",
+      "st": "бирюзо́вый",
+      "tr": "feruza rang",
+      "a1": [
+        "Море бирюзового цвета.",
+        "Dengiz feruza rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бордовый",
+      "p": "adjective",
+      "st": "бордо́вый",
+      "tr": "bordo, to'q qizil",
+      "a1": [
+        "Я купил бордовый свитер.",
+        "Men bordo rangli sviter sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "малиновый",
+      "p": "adjective",
+      "st": "мали́новый",
+      "tr": "malina rang, to'q pushti",
+      "a1": [
+        "У неё малиновая шапка.",
+        "Uning malina rangli shapkasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сиреневый",
+      "p": "adjective",
+      "st": "сире́невый",
+      "tr": "och binafsha, siren rang",
+      "a1": [
+        "Это сиреневое платье.",
+        "Bu och binafsha rangli ko'ylak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "салатовый",
+      "p": "adjective",
+      "st": "сала́товый",
+      "tr": "och yashil",
+      "a1": [
+        "Стены салатового цвета.",
+        "Devorlar och yashil rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "золотистый",
+      "p": "adjective",
+      "st": "золоти́стый",
+      "tr": "tilla rang, oltinrang",
+      "a1": [
+        "У неё золотистые волосы.",
+        "Uning sochlari tilla rang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "серебристый",
+      "p": "adjective",
+      "st": "серебри́стый",
+      "tr": "kumushrang",
+      "a1": [
+        "У него серебристая машина.",
+        "Uning kumushrang mashinasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кремовый",
+      "p": "adjective",
+      "st": "кре́мовый",
+      "tr": "krem rang",
+      "a1": [
+        "Я люблю кремовый цвет.",
+        "Men krem rangni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тёмно-синий",
+      "p": "adjective",
+      "st": "тёмно-си́ний",
+      "tr": "to'q ko'k",
+      "a1": [
+        "Он в тёмно-синем костюме.",
+        "U to'q ko'k kostyumda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разноцветный",
+      "p": "adjective",
+      "st": "разноцве́тный",
+      "tr": "rang-barang",
+      "a1": [
+        "У ребёнка разноцветные шары.",
+        "Bolaning rang-barang sharlari bor."
+      ],
+      "syn": [
+        "пёстрый"
+      ],
+      "ant": [
+        "однотонный"
+      ]
+    },
+    {
+      "w": "пёстрый",
+      "p": "adjective",
+      "st": "пёстрый",
+      "tr": "ola-bula, rang-barang",
+      "a1": [
+        "Она носит пёстрое платье.",
+        "U ola-bula ko'ylak kiyadi."
+      ],
+      "syn": [
+        "разноцветный"
+      ],
+      "ant": [
+        "однотонный"
+      ]
+    },
+    {
+      "w": "клетчатый",
+      "p": "adjective",
+      "st": "кле́тчатый",
+      "tr": "katakli",
+      "a1": [
+        "Он носит клетчатый шарф.",
+        "U katakli sharf taqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "однотонный",
+      "p": "adjective",
+      "st": "одното́нный",
+      "tr": "bir rangli",
+      "a1": [
+        "Я люблю однотонные рубашки.",
+        "Men bir rangli ko'ylaklarni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "пёстрый",
+        "разноцветный"
+      ]
+    },
+    {
+      "w": "зеленоватый",
+      "p": "adjective",
+      "st": "зеленова́тый",
+      "tr": "yashilroq, yashilsimon",
+      "a1": [
+        "Вода в реке зеленоватая.",
+        "Daryodagi suv yashilroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блестящий",
+      "p": "adjective",
+      "st": "блестя́щий",
+      "tr": "yaltiroq, yaltiroqli",
+      "a1": [
+        "У неё блестящие туфли.",
+        "Uning tuflisi yaltiroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оттенок",
+      "p": "noun",
+      "g": "m",
+      "st": "отте́нок",
+      "tr": "tus, rang tusi",
+      "a1": [
+        "Мне нравится этот оттенок.",
+        "Menga bu tus yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пятно",
+      "p": "noun",
+      "g": "n",
+      "st": "пятно́",
+      "tr": "dog'",
+      "a1": [
+        "На рубашке пятно.",
+        "Ko'ylakda dog' bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полоска",
+      "p": "noun",
+      "g": "f",
+      "st": "поло́ска",
+      "tr": "chiziq, yo'l",
+      "a1": [
+        "На флаге три полоски.",
+        "Bayroqda uchta chiziq bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клетка",
+      "p": "noun",
+      "g": "f",
+      "st": "кле́тка",
+      "tr": "katak",
+      "a1": [
+        "Я купил тетрадь в клетку.",
+        "Men katakli daftar sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "узор",
+      "p": "noun",
+      "g": "m",
+      "st": "узо́р",
+      "tr": "naqsh",
+      "a1": [
+        "На ковре красивый узор.",
+        "Gilamda chiroyli naqsh bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овал",
+      "p": "noun",
+      "g": "m",
+      "st": "ова́л",
+      "tr": "oval",
+      "a1": [
+        "Нарисуй овал.",
+        "Oval chiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овальный",
+      "p": "adjective",
+      "st": "ова́льный",
+      "tr": "oval, tuxumsimon",
+      "a1": [
+        "У нас овальный стол.",
+        "Bizda oval stol bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ромб",
+      "p": "noun",
+      "g": "m",
+      "st": "ромб",
+      "tr": "romb",
+      "a1": [
+        "Ромб похож на квадрат.",
+        "Romb kvadratga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шар",
+      "p": "noun",
+      "g": "m",
+      "st": "шар",
+      "tr": "shar",
+      "a1": [
+        "Дети купили воздушный шар.",
+        "Bolalar havo shari sotib olishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куб",
+      "p": "noun",
+      "g": "m",
+      "st": "куб",
+      "tr": "kub",
+      "a1": [
+        "У куба шесть сторон.",
+        "Kubning oltita tomoni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пирамида",
+      "p": "noun",
+      "g": "f",
+      "st": "пирами́да",
+      "tr": "piramida",
+      "a1": [
+        "Дети строят пирамиду из кубиков.",
+        "Bolalar kubiklardan piramida qurishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "треугольный",
+      "p": "adjective",
+      "st": "треуго́льный",
+      "tr": "uchburchak shaklidagi",
+      "a1": [
+        "Это треугольный знак.",
+        "Bu uchburchak belgi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прямоугольный",
+      "p": "adjective",
+      "st": "прямоуго́льный",
+      "tr": "to'rtburchak shaklidagi",
+      "a1": [
+        "Это прямоугольная коробка.",
+        "Bu to'rtburchak quti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спираль",
+      "p": "noun",
+      "g": "f",
+      "st": "спира́ль",
+      "tr": "spiral",
+      "a1": [
+        "Нарисуй спираль на бумаге.",
+        "Qog'ozga spiral chiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крест",
+      "p": "noun",
+      "g": "m",
+      "st": "крест",
+      "tr": "xoch, kesishgan chiziq belgisi",
+      "a1": [
+        "Поставь крест в квадрате.",
+        "Kvadratga xoch belgisini qo'y."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крошечный",
+      "p": "adjective",
+      "st": "кро́шечный",
+      "tr": "juda kichkina, mitti",
+      "a1": [
+        "У котёнка крошечные лапки.",
+        "Mushukchaning panjalari mitti."
+      ],
+      "syn": [],
+      "ant": [
+        "гигантский"
+      ]
+    },
+    {
+      "w": "гигантский",
+      "p": "adjective",
+      "st": "гига́нтский",
+      "tr": "ulkan, bahaybat",
+      "a1": [
+        "Это гигантский дом.",
+        "Bu ulkan uy."
+      ],
+      "syn": [
+        "огромный"
+      ],
+      "ant": [
+        "крошечный"
+      ]
+    },
+    {
+      "w": "плоский",
+      "p": "adjective",
+      "st": "пло́ский",
+      "tr": "yassi, tekis",
+      "a1": [
+        "Это плоская коробка.",
+        "Bu yassi quti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кривой",
+      "p": "adjective",
+      "st": "криво́й",
+      "tr": "egri, qiyshiq",
+      "a1": [
+        "Это кривая линия.",
+        "Bu egri chiziq."
+      ],
+      "syn": [],
+      "ant": [
+        "прямой",
+        "ровный"
+      ]
+    },
+    {
+      "w": "ровный",
+      "p": "adjective",
+      "st": "ро́вный",
+      "tr": "tekis, to'g'ri",
+      "a1": [
+        "Нарисуй ровную линию.",
+        "To'g'ri chiziq chiz."
+      ],
+      "syn": [],
+      "ant": [
+        "кривой"
+      ]
+    },
+    {
+      "w": "крупный",
+      "p": "adjective",
+      "st": "кру́пный",
+      "tr": "yirik",
+      "a1": [
+        "Это крупные яблоки.",
+        "Bu yirik olmalar."
+      ],
+      "syn": [],
+      "ant": [
+        "мелкий"
+      ]
+    },
+    {
+      "w": "величина",
+      "p": "noun",
+      "g": "f",
+      "st": "величина́",
+      "tr": "kattalik, hajm",
+      "a1": [
+        "Здесь камни разной величины.",
+        "Bu yerda turli kattalikdagi toshlar bor."
+      ],
+      "syn": [
+        "размер"
+      ],
+      "ant": []
+    },
+    {
+      "w": "ширина",
+      "p": "noun",
+      "g": "f",
+      "st": "ширина́",
+      "tr": "en, kenglik",
+      "a1": [
+        "Ширина стола — один метр.",
+        "Stolning eni — bir metr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "длина",
+      "p": "noun",
+      "g": "f",
+      "st": "длина́",
+      "tr": "uzunlik",
+      "a1": [
+        "Какая длина у реки?",
+        "Daryoning uzunligi qancha?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "толщина",
+      "p": "noun",
+      "g": "f",
+      "st": "толщина́",
+      "tr": "qalinlik",
+      "a1": [
+        "Толщина книги — два сантиметра.",
+        "Kitobning qalinligi — ikki santimetr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "покраснеть",
+      "p": "verb",
+      "st": "покрасне́ть",
+      "tr": "qizarmoq",
+      "a1": [
+        "Девочка покраснела.",
+        "Qizcha qizarib ketdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "краснеть",
+        "uz": "qizarmoq",
+        "fut": [
+          "покраснею",
+          "покраснеешь",
+          "покраснеет",
+          "покраснеем",
+          "покраснеете",
+          "покраснеют"
+        ],
+        "past": [
+          "покраснел",
+          "покраснела",
+          "покраснело",
+          "покраснели"
+        ]
+      }
+    },
+    {
+      "w": "красноватый",
+      "p": "adjective",
+      "st": "краснова́тый",
+      "tr": "qizg'ish, qizilroq",
+      "a1": [
+        "Небо вечером красноватое.",
+        "Kechqurun osmon qizg'ish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "светлеть",
+      "p": "verb",
+      "st": "светле́ть",
+      "tr": "yorishmoq, oqarmoq",
+      "a1": [
+        "Утром небо светлеет.",
+        "Ertalab osmon yorishadi."
+      ],
+      "syn": [],
+      "ant": [
+        "темнеть"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "посветлеть",
+        "uz": "yorishmoq",
+        "pres": [
+          "светлею",
+          "светлеешь",
+          "светлеет",
+          "светлеем",
+          "светлеете",
+          "светлеют"
+        ],
+        "past": [
+          "светлел",
+          "светлела",
+          "светлело",
+          "светлели"
+        ]
+      }
     }
   ],
   "extra": {

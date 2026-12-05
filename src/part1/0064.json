@@ -1,0 +1,1649 @@
+{
+  "slug": "age-and-life-stages",
+  "title": "Возраст и этапы жизни",
+  "title_uz": "Yosh va hayot bosqichlari",
+  "desc": "Age and the stages of life: birth, babies, childhood, youth, adulthood, old age, death and generations.",
+  "words": [
+    {
+      "w": "жизнь",
+      "p": "noun",
+      "g": "f",
+      "st": "жи́знь",
+      "tr": "hayot, umr",
+      "a1": [
+        "Жизнь очень интересная.",
+        "Hayot juda qiziq."
+      ],
+      "syn": [],
+      "ant": [
+        "смерть"
+      ]
+    },
+    {
+      "w": "смерть",
+      "p": "noun",
+      "g": "f",
+      "st": "смерть",
+      "tr": "o'lim, vafot",
+      "a1": [
+        "Смерть деда — большое горе.",
+        "Bobomning vafoti — katta qayg'u."
+      ],
+      "syn": [],
+      "ant": [
+        "жизнь",
+        "рождение"
+      ]
+    },
+    {
+      "w": "рождение",
+      "p": "noun",
+      "g": "n",
+      "st": "рожде́ние",
+      "tr": "tug'ilish",
+      "a1": [
+        "Рождение сына — большая радость.",
+        "O'g'il tug'ilishi — katta quvonch."
+      ],
+      "syn": [],
+      "ant": [
+        "смерть"
+      ]
+    },
+    {
+      "w": "младенчество",
+      "p": "noun",
+      "g": "n",
+      "st": "младе́нчество",
+      "tr": "go'daklik",
+      "a1": [
+        "Он болел в младенчестве.",
+        "U go'dakligida kasal bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "юность",
+      "p": "noun",
+      "g": "f",
+      "st": "ю́ность",
+      "tr": "o'smirlik, yoshlik",
+      "a1": [
+        "В юности я много читал.",
+        "Yoshligimda ko'p kitob o'qidim."
+      ],
+      "syn": [
+        "молодость"
+      ],
+      "ant": [
+        "старость"
+      ]
+    },
+    {
+      "w": "молодость",
+      "p": "noun",
+      "g": "f",
+      "st": "мо́лодость",
+      "tr": "yoshlik",
+      "a1": [
+        "Молодость быстро проходит.",
+        "Yoshlik tez o'tadi."
+      ],
+      "syn": [
+        "юность"
+      ],
+      "ant": [
+        "старость"
+      ]
+    },
+    {
+      "w": "зрелость",
+      "p": "noun",
+      "g": "f",
+      "st": "зре́лость",
+      "tr": "yetuklik",
+      "a1": [
+        "Зрелость приходит с опытом.",
+        "Yetuklik tajriba bilan keladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старость",
+      "p": "noun",
+      "g": "f",
+      "st": "ста́рость",
+      "tr": "qarilik, keksalik",
+      "a1": [
+        "Старость — это не болезнь.",
+        "Qarilik — bu kasallik emas."
+      ],
+      "syn": [],
+      "ant": [
+        "молодость",
+        "юность"
+      ]
+    },
+    {
+      "w": "младенец",
+      "p": "noun",
+      "g": "m",
+      "st": "младе́нец",
+      "tr": "go'dak, chaqaloq",
+      "a1": [
+        "Младенец спит в кроватке.",
+        "Chaqaloq karavotchada uxlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новорождённый",
+      "p": "noun",
+      "g": "m",
+      "st": "новорождённый",
+      "tr": "yangi tug'ilgan chaqaloq",
+      "a1": [
+        "Новорождённый весит три килограмма.",
+        "Yangi tug'ilgan chaqaloq uch kilo keladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подросток",
+      "p": "noun",
+      "g": "m",
+      "st": "подро́сток",
+      "tr": "o'smir",
+      "a1": [
+        "Мой сын уже подросток.",
+        "O'g'lim allaqachon o'smir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "юноша",
+      "p": "noun",
+      "g": "m",
+      "st": "ю́ноша",
+      "tr": "yigit, o'smir yigit",
+      "a1": [
+        "Этот юноша — мой брат.",
+        "Bu yigit — mening akam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старик",
+      "p": "noun",
+      "g": "m",
+      "st": "стари́к",
+      "tr": "chol, qariya",
+      "a1": [
+        "Старик сидит на скамейке.",
+        "Chol skameykada o'tiribdi."
+      ],
+      "syn": [],
+      "ant": [
+        "юноша"
+      ]
+    },
+    {
+      "w": "старушка",
+      "p": "noun",
+      "g": "f",
+      "st": "стару́шка",
+      "tr": "kampir, qariya ayol",
+      "a1": [
+        "Старушка кормит голубей.",
+        "Kampir kaptarlarga don beryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пенсионер",
+      "p": "noun",
+      "g": "m",
+      "st": "пенсионе́р",
+      "tr": "nafaqaxo'r",
+      "a1": [
+        "Мой дедушка — пенсионер.",
+        "Bobom — nafaqaxo'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пенсионерка",
+      "p": "noun",
+      "g": "f",
+      "st": "пенсионе́рка",
+      "tr": "nafaqaxo'r ayol",
+      "a1": [
+        "Моя бабушка давно пенсионерка.",
+        "Buvim ancha vaqtdan beri nafaqaxo'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ровесник",
+      "p": "noun",
+      "g": "m",
+      "st": "рове́сник",
+      "tr": "tengdosh",
+      "a1": [
+        "Мы с ним ровесники.",
+        "U bilan tengdoshmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ровесница",
+      "p": "noun",
+      "g": "f",
+      "st": "рове́сница",
+      "tr": "tengdosh (qiz)",
+      "a1": [
+        "Она моя ровесница.",
+        "U mening tengdoshim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поколение",
+      "p": "noun",
+      "g": "n",
+      "st": "поколе́ние",
+      "tr": "avlod",
+      "a1": [
+        "Это новое поколение.",
+        "Bu yangi avlod."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молодёжь",
+      "p": "noun",
+      "g": "f",
+      "st": "молодёжь",
+      "tr": "yoshlar",
+      "a1": [
+        "Молодёжь любит музыку.",
+        "Yoshlar musiqani yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "долгожитель",
+      "p": "noun",
+      "g": "m",
+      "st": "долгожи́тель",
+      "tr": "uzoq umr ko'rgan odam",
+      "a1": [
+        "В селе живёт долгожитель.",
+        "Qishloqda uzoq umr ko'rgan odam yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "потомок",
+      "p": "noun",
+      "g": "m",
+      "st": "пото́мок",
+      "tr": "avlod, zurriyod",
+      "a1": [
+        "Он потомок великого поэта.",
+        "U buyuk shoirning avlodi."
+      ],
+      "syn": [],
+      "ant": [
+        "предок"
+      ]
+    },
+    {
+      "w": "правнучка",
+      "p": "noun",
+      "g": "f",
+      "st": "пра́внучка",
+      "tr": "chevara (qiz)",
+      "a1": [
+        "Правнучка играет с дедом.",
+        "Chevara bobosi bilan o'ynayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беременность",
+      "p": "noun",
+      "g": "f",
+      "st": "бере́менность",
+      "tr": "homiladorlik",
+      "a1": [
+        "Беременность длится девять месяцев.",
+        "Homiladorlik to'qqiz oy davom etadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роды",
+      "p": "noun",
+      "g": "pl",
+      "st": "ро́ды",
+      "tr": "tug'ruq",
+      "a1": [
+        "Роды прошли хорошо.",
+        "Tug'ruq yaxshi o'tdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "роддом",
+      "p": "noun",
+      "g": "m",
+      "st": "роддо́м",
+      "tr": "tug'ruqxona",
+      "a1": [
+        "Мама сейчас в роддоме.",
+        "Onam hozir tug'ruqxonada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двойня",
+      "p": "noun",
+      "g": "f",
+      "st": "дво́йня",
+      "tr": "egizaklar (ikki bola)",
+      "a1": [
+        "У соседей родилась двойня.",
+        "Qo'shnilarda egizaklar tug'ildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "совершеннолетие",
+      "p": "noun",
+      "g": "n",
+      "st": "соверше́ннолетие",
+      "tr": "voyaga yetish (18 yosh)",
+      "a1": [
+        "Сегодня его совершеннолетие.",
+        "Bugun u voyaga yetdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "похороны",
+      "p": "noun",
+      "g": "pl",
+      "st": "по́хороны",
+      "tr": "dafn marosimi",
+      "a1": [
+        "Похороны были вчера.",
+        "Dafn marosimi kecha bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "могила",
+      "p": "noun",
+      "g": "f",
+      "st": "моги́ла",
+      "tr": "qabr, go'r",
+      "a1": [
+        "Мы были на могиле деда.",
+        "Bobomning qabrida bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поминки",
+      "p": "noun",
+      "g": "pl",
+      "st": "по́минки",
+      "tr": "marhumni xotirlash marosimi, ehson",
+      "a1": [
+        "Поминки будут дома.",
+        "Ehson uyda bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взросление",
+      "p": "noun",
+      "g": "n",
+      "st": "взросле́ние",
+      "tr": "ulg'ayish, voyaga yetish",
+      "a1": [
+        "Взросление — трудный период.",
+        "Ulg'ayish — qiyin davr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наследник",
+      "p": "noun",
+      "g": "m",
+      "st": "насле́дник",
+      "tr": "merosxo'r, voris",
+      "a1": [
+        "Сын — его наследник.",
+        "O'g'li — uning merosxo'ri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старение",
+      "p": "noun",
+      "g": "n",
+      "st": "старе́ние",
+      "tr": "qarish, keksayish",
+      "a1": [
+        "Старение — это естественно.",
+        "Qarish — bu tabiiy hol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "долголетие",
+      "p": "noun",
+      "g": "n",
+      "st": "долголе́тие",
+      "tr": "uzoq umr",
+      "a1": [
+        "Это секрет долголетия.",
+        "Bu uzoq umr siri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этап",
+      "p": "noun",
+      "g": "m",
+      "st": "эта́п",
+      "tr": "bosqich",
+      "a1": [
+        "Это новый этап жизни.",
+        "Bu hayotning yangi bosqichi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бессмертие",
+      "p": "noun",
+      "g": "n",
+      "st": "бессме́ртие",
+      "tr": "o'lmaslik, boqiylik",
+      "a1": [
+        "Люди мечтают о бессмертии.",
+        "Odamlar o'lmaslikni orzu qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колыбель",
+      "p": "noun",
+      "g": "f",
+      "st": "колыбе́ль",
+      "tr": "beshik",
+      "a1": [
+        "Ребёнок спит в колыбели.",
+        "Bola beshikda uxlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коляска",
+      "p": "noun",
+      "g": "f",
+      "st": "коля́ска",
+      "tr": "bolalar aravachasi",
+      "a1": [
+        "Мама гуляет с коляской.",
+        "Onam aravacha bilan sayr qilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пелёнка",
+      "p": "noun",
+      "g": "f",
+      "st": "пелёнка",
+      "tr": "yo'rgak",
+      "a1": [
+        "Мама меняет пелёнку.",
+        "Onam yo'rgakni almashtiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соска",
+      "p": "noun",
+      "g": "f",
+      "st": "со́ска",
+      "tr": "so'rg'ich",
+      "a1": [
+        "Малыш спит с соской.",
+        "Chaqaloq so'rg'ich bilan uxlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бутылочка",
+      "p": "noun",
+      "g": "f",
+      "st": "буты́лочка",
+      "tr": "shishacha (bolaning sut idishi)",
+      "a1": [
+        "В бутылочке тёплое молоко.",
+        "Shishachada iliq sut bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рождаться",
+      "p": "verb",
+      "st": "рожда́ться",
+      "tr": "tug'ilmoq",
+      "a1": [
+        "Весной рождаются ягнята.",
+        "Bahorda qo'zichoqlar tug'iladi."
+      ],
+      "syn": [],
+      "ant": [
+        "умирать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "родиться",
+        "uz": "tug'ilmoq",
+        "pres": [
+          "рождаюсь",
+          "рождаешься",
+          "рождается",
+          "рождаемся",
+          "рождаетесь",
+          "рождаются"
+        ],
+        "past": [
+          "рождался",
+          "рождалась",
+          "рождалось",
+          "рождались"
+        ]
+      }
+    },
+    {
+      "w": "умирать",
+      "p": "verb",
+      "st": "умира́ть",
+      "tr": "o'lmoq, vafot etmoq",
+      "a1": [
+        "Цветы умирают без воды.",
+        "Gullar suvsiz o'ladi."
+      ],
+      "syn": [],
+      "ant": [
+        "рождаться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "умереть",
+        "uz": "o'lmoq",
+        "pres": [
+          "умираю",
+          "умираешь",
+          "умирает",
+          "умираем",
+          "умираете",
+          "умирают"
+        ],
+        "past": [
+          "умирал",
+          "умирала",
+          "умирало",
+          "умирали"
+        ]
+      }
+    },
+    {
+      "w": "умереть",
+      "p": "verb",
+      "st": "умере́ть",
+      "tr": "o'lmoq, vafot etmoq",
+      "a1": [
+        "Его дедушка умер давно.",
+        "Uning bobosi ancha oldin vafot etgan."
+      ],
+      "syn": [],
+      "ant": [
+        "родиться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "умирать",
+        "uz": "vafot etmoq",
+        "fut": [
+          "умру",
+          "умрёшь",
+          "умрёт",
+          "умрём",
+          "умрёте",
+          "умрут"
+        ],
+        "past": [
+          "умер",
+          "умерла",
+          "умерло",
+          "умерли"
+        ]
+      }
+    },
+    {
+      "w": "рожать",
+      "p": "verb",
+      "st": "рожа́ть",
+      "tr": "tug'moq",
+      "a1": [
+        "Она рожает в этом роддоме.",
+        "U shu tug'ruqxonada tug'adi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "родить",
+        "uz": "tug'moq",
+        "pres": [
+          "рожаю",
+          "рожаешь",
+          "рожает",
+          "рожаем",
+          "рожаете",
+          "рожают"
+        ],
+        "past": [
+          "рожал",
+          "рожала",
+          "рожало",
+          "рожали"
+        ]
+      }
+    },
+    {
+      "w": "родить",
+      "p": "verb",
+      "st": "роди́ть",
+      "tr": "tug'moq, dunyoga keltirmoq",
+      "a1": [
+        "Она родила дочку.",
+        "U qiz tug'di."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "рожать",
+        "uz": "tug'moq",
+        "fut": [
+          "рожу",
+          "родишь",
+          "родит",
+          "родим",
+          "родите",
+          "родят"
+        ],
+        "past": [
+          "родил",
+          "родила",
+          "родило",
+          "родили"
+        ]
+      }
+    },
+    {
+      "w": "взрослеть",
+      "p": "verb",
+      "st": "взросле́ть",
+      "tr": "ulg'aymoq, voyaga yetmoq",
+      "a1": [
+        "Дети быстро взрослеют.",
+        "Bolalar tez ulg'ayadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "повзрослеть",
+        "uz": "ulg'aymoq",
+        "pres": [
+          "взрослею",
+          "взрослеешь",
+          "взрослеет",
+          "взрослеем",
+          "взрослеете",
+          "взрослеют"
+        ],
+        "past": [
+          "взрослел",
+          "взрослела",
+          "взрослело",
+          "взрослели"
+        ]
+      }
+    },
+    {
+      "w": "повзрослеть",
+      "p": "verb",
+      "st": "повзросле́ть",
+      "tr": "ulg'aymoq, katta bo'lmoq",
+      "a1": [
+        "Ты очень повзрослел.",
+        "Sen juda ulg'ayibsan."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "взрослеть",
+        "uz": "ulg'aymoq",
+        "fut": [
+          "повзрослею",
+          "повзрослеешь",
+          "повзрослеет",
+          "повзрослеем",
+          "повзрослеете",
+          "повзрослеют"
+        ],
+        "past": [
+          "повзрослел",
+          "повзрослела",
+          "повзрослело",
+          "повзрослели"
+        ]
+      }
+    },
+    {
+      "w": "постареть",
+      "p": "verb",
+      "st": "постаре́ть",
+      "tr": "qarimoq, keksaymoq",
+      "a1": [
+        "Отец немного постарел.",
+        "Otam biroz qaribdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "стареть",
+        "uz": "qarimoq",
+        "fut": [
+          "постарею",
+          "постареешь",
+          "постареет",
+          "постареем",
+          "постареете",
+          "постареют"
+        ],
+        "past": [
+          "постарел",
+          "постарела",
+          "постарело",
+          "постарели"
+        ]
+      }
+    },
+    {
+      "w": "прожить",
+      "p": "verb",
+      "st": "прожи́ть",
+      "tr": "umr ko'rmoq, yashamoq",
+      "a1": [
+        "Бабушка прожила долгую жизнь.",
+        "Buvim uzoq umr ko'rdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "umr ko'rmoq",
+        "fut": [
+          "проживу",
+          "проживёшь",
+          "проживёт",
+          "проживём",
+          "проживёте",
+          "проживут"
+        ],
+        "past": [
+          "прожил",
+          "прожила",
+          "прожило",
+          "прожили"
+        ]
+      }
+    },
+    {
+      "w": "дожить",
+      "p": "verb",
+      "st": "дожи́ть",
+      "tr": "(biror yoshgacha) yashamoq",
+      "a1": [
+        "Дед дожил до ста лет.",
+        "Bobom yuz yoshgacha yashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "доживать",
+        "uz": "yashamoq",
+        "fut": [
+          "доживу",
+          "доживёшь",
+          "доживёт",
+          "доживём",
+          "доживёте",
+          "доживут"
+        ],
+        "past": [
+          "дожил",
+          "дожила",
+          "дожило",
+          "дожили"
+        ]
+      }
+    },
+    {
+      "w": "исполниться",
+      "p": "verb",
+      "st": "испо́лниться",
+      "tr": "to'lmoq (yoshga)",
+      "a1": [
+        "Мне исполнилось десять лет.",
+        "Men o'n yoshga to'ldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "исполняться",
+        "uz": "to'lmoq",
+        "fut": [
+          "исполнюсь",
+          "исполнишься",
+          "исполнится",
+          "исполнимся",
+          "исполнитесь",
+          "исполнятся"
+        ],
+        "past": [
+          "исполнился",
+          "исполнилась",
+          "исполнилось",
+          "исполнились"
+        ]
+      }
+    },
+    {
+      "w": "хоронить",
+      "p": "verb",
+      "st": "хорони́ть",
+      "tr": "dafn qilmoq, ko'mmoq",
+      "a1": [
+        "Здесь хоронят героев.",
+        "Bu yerda qahramonlarni dafn qilishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "похоронить",
+        "uz": "dafn qilmoq",
+        "pres": [
+          "хороню",
+          "хоронишь",
+          "хоронит",
+          "хороним",
+          "хороните",
+          "хоронят"
+        ],
+        "past": [
+          "хоронил",
+          "хоронила",
+          "хоронило",
+          "хоронили"
+        ]
+      }
+    },
+    {
+      "w": "похоронить",
+      "p": "verb",
+      "st": "похорони́ть",
+      "tr": "dafn qilmoq",
+      "a1": [
+        "Деда похоронили в селе.",
+        "Bobomni qishloqda dafn qilishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "хоронить",
+        "uz": "dafn qilmoq",
+        "fut": [
+          "похороню",
+          "похоронишь",
+          "похоронит",
+          "похороним",
+          "похороните",
+          "похоронят"
+        ],
+        "past": [
+          "похоронил",
+          "похоронила",
+          "похоронило",
+          "похоронили"
+        ]
+      }
+    },
+    {
+      "w": "воспитать",
+      "p": "verb",
+      "st": "воспита́ть",
+      "tr": "tarbiyalab o'stirmoq",
+      "a1": [
+        "Бабушка воспитала пять детей.",
+        "Buvim besh bolani tarbiyalab o'stirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "воспитывать",
+        "uz": "tarbiyalamoq",
+        "fut": [
+          "воспитаю",
+          "воспитаешь",
+          "воспитает",
+          "воспитаем",
+          "воспитаете",
+          "воспитают"
+        ],
+        "past": [
+          "воспитал",
+          "воспитала",
+          "воспитало",
+          "воспитали"
+        ]
+      }
+    },
+    {
+      "w": "выйти на пенсию",
+      "p": "phrase",
+      "st": "вы́йти на пе́нсию",
+      "tr": "nafaqaga chiqmoq",
+      "a1": [
+        "Папа вышел на пенсию.",
+        "Dadam nafaqaga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "юный",
+      "p": "adjective",
+      "st": "ю́ный",
+      "tr": "yosh, navqiron",
+      "a1": [
+        "Это юный художник.",
+        "Bu yosh rassom."
+      ],
+      "syn": [
+        "молодой"
+      ],
+      "ant": []
+    },
+    {
+      "w": "живой",
+      "p": "adjective",
+      "st": "живо́й",
+      "tr": "tirik",
+      "a1": [
+        "Рыба ещё живая.",
+        "Baliq hali tirik."
+      ],
+      "syn": [],
+      "ant": [
+        "мёртвый"
+      ]
+    },
+    {
+      "w": "мёртвый",
+      "p": "adjective",
+      "st": "мёртвый",
+      "tr": "o'lik, jonsiz",
+      "a1": [
+        "На дороге мёртвая птица.",
+        "Yo'lda o'lik qush yotibdi."
+      ],
+      "syn": [],
+      "ant": [
+        "живой"
+      ]
+    },
+    {
+      "w": "покойный",
+      "p": "adjective",
+      "st": "поко́йный",
+      "tr": "marhum",
+      "a1": [
+        "Это фото покойного деда.",
+        "Bu marhum bobomning surati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смертный",
+      "p": "adjective",
+      "st": "сме́ртный",
+      "tr": "o'ladigan, foniy",
+      "a1": [
+        "Все люди смертны.",
+        "Hamma odamlar foniy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жизненный",
+      "p": "adjective",
+      "st": "жи́зненный",
+      "tr": "hayotiy",
+      "a1": [
+        "У него большой жизненный опыт.",
+        "Uning hayotiy tajribasi katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подростковый",
+      "p": "adjective",
+      "st": "подростко́вый",
+      "tr": "o'smirlik (sifat), o'smirlarga oid",
+      "a1": [
+        "Это подростковый журнал.",
+        "Bu o'smirlar jurnali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "возрастной",
+      "p": "adjective",
+      "st": "возрастно́й",
+      "tr": "yoshga oid",
+      "a1": [
+        "Это возрастная проблема.",
+        "Bu yoshga oid muammo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пенсионный",
+      "p": "adjective",
+      "st": "пенсио́нный",
+      "tr": "nafaqa (sifat)",
+      "a1": [
+        "У папы пенсионный возраст.",
+        "Dadam nafaqa yoshida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беременная",
+      "p": "adjective",
+      "st": "бере́менная",
+      "tr": "homilador",
+      "a1": [
+        "Моя сестра беременная.",
+        "Opam homilador."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "совершеннолетний",
+      "p": "adjective",
+      "st": "соверше́ннолетний",
+      "tr": "voyaga yetgan",
+      "a1": [
+        "Теперь он совершеннолетний.",
+        "Endi u voyaga yetgan."
+      ],
+      "syn": [],
+      "ant": [
+        "несовершеннолетний"
+      ]
+    },
+    {
+      "w": "несовершеннолетний",
+      "p": "adjective",
+      "st": "несоверше́ннолетний",
+      "tr": "voyaga yetmagan",
+      "a1": [
+        "Она ещё несовершеннолетняя.",
+        "U hali voyaga yetmagan."
+      ],
+      "syn": [],
+      "ant": [
+        "совершеннолетний"
+      ]
+    },
+    {
+      "w": "грудной",
+      "p": "adjective",
+      "st": "грудно́й",
+      "tr": "emizikli, ko'krak yoshidagi",
+      "a1": [
+        "У неё грудной ребёнок.",
+        "Uning emizikli bolasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "годовалый",
+      "p": "adjective",
+      "st": "годова́лый",
+      "tr": "bir yashar",
+      "a1": [
+        "Это мой годовалый сын.",
+        "Bu mening bir yashar o'g'lim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "столетний",
+      "p": "adjective",
+      "st": "столе́тний",
+      "tr": "yuz yillik, yuz yashar",
+      "a1": [
+        "Здесь растёт столетний дуб.",
+        "Bu yerda yuz yillik eman o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молодёжный",
+      "p": "adjective",
+      "st": "молодёжный",
+      "tr": "yoshlar (sifat), yoshlarga oid",
+      "a1": [
+        "Это молодёжный клуб.",
+        "Bu yoshlar klubi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "престарелый",
+      "p": "adjective",
+      "st": "престаре́лый",
+      "tr": "keksa, qari",
+      "a1": [
+        "Он помогает престарелым людям.",
+        "U keksa odamlarga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старше",
+      "p": "adverb",
+      "st": "ста́рше",
+      "tr": "kattaroq (yoshda)",
+      "a1": [
+        "Брат старше меня.",
+        "Akam mendan katta."
+      ],
+      "syn": [],
+      "ant": [
+        "младше",
+        "моложе"
+      ]
+    },
+    {
+      "w": "младше",
+      "p": "adverb",
+      "st": "мла́дше",
+      "tr": "kichikroq (yoshda)",
+      "a1": [
+        "Сестра младше меня.",
+        "Singlim mendan kichik."
+      ],
+      "syn": [
+        "моложе"
+      ],
+      "ant": [
+        "старше"
+      ]
+    },
+    {
+      "w": "моложе",
+      "p": "adverb",
+      "st": "моло́же",
+      "tr": "yoshroq",
+      "a1": [
+        "Мама моложе папы.",
+        "Onam dadamdan yoshroq."
+      ],
+      "syn": [
+        "младше"
+      ],
+      "ant": [
+        "старше"
+      ]
+    },
+    {
+      "w": "сколько тебе лет",
+      "p": "phrase",
+      "st": "ско́лько тебе́ лет",
+      "tr": "necha yoshdasan",
+      "a1": [
+        "Сколько тебе лет?",
+        "Necha yoshdasan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средний возраст",
+      "p": "phrase",
+      "st": "сре́дний во́зраст",
+      "tr": "o'rta yosh",
+      "a1": [
+        "Он человек среднего возраста.",
+        "U o'rta yoshli odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переходный возраст",
+      "p": "phrase",
+      "st": "перехо́дный во́зраст",
+      "tr": "o'tish davri (o'smirlik yoshi)",
+      "a1": [
+        "У сына переходный возраст.",
+        "O'g'limning o'tish davri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в детстве",
+      "p": "phrase",
+      "st": "в де́тстве",
+      "tr": "bolalikda",
+      "a1": [
+        "В детстве я жил в селе.",
+        "Bolaligimda qishloqda yashardim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в молодости",
+      "p": "phrase",
+      "st": "в мо́лодости",
+      "tr": "yoshlikda",
+      "a1": [
+        "В молодости папа играл в футбол.",
+        "Yoshligida dadam futbol o'ynagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в старости",
+      "p": "phrase",
+      "st": "в ста́рости",
+      "tr": "qariganda, qarilikda",
+      "a1": [
+        "В старости нужна забота.",
+        "Qariganda g'amxo'rlik kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "всю жизнь",
+      "p": "phrase",
+      "st": "всю жизнь",
+      "tr": "butun umr",
+      "a1": [
+        "Он всю жизнь жил здесь.",
+        "U butun umr shu yerda yashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "на пенсии",
+      "p": "phrase",
+      "st": "на пе́нсии",
+      "tr": "nafaqada",
+      "a1": [
+        "Бабушка уже на пенсии.",
+        "Buvim allaqachon nafaqada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продолжительность жизни",
+      "p": "phrase",
+      "st": "продолжи́тельность жи́зни",
+      "tr": "umr davomiyligi",
+      "a1": [
+        "Продолжительность жизни растёт.",
+        "Umr davomiyligi oshyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детский дом",
+      "p": "phrase",
+      "st": "де́тский дом",
+      "tr": "bolalar uyi (yetimxona)",
+      "a1": [
+        "Он вырос в детском доме.",
+        "U bolalar uyida o'sgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дом престарелых",
+      "p": "phrase",
+      "st": "дом престаре́лых",
+      "tr": "qariyalar uyi",
+      "a1": [
+        "Мы были в доме престарелых.",
+        "Biz qariyalar uyida bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смысл жизни",
+      "p": "phrase",
+      "st": "смысл жи́зни",
+      "tr": "hayot mazmuni",
+      "a1": [
+        "Дети — смысл моей жизни.",
+        "Bolalar — hayotimning mazmuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "образ жизни",
+      "p": "phrase",
+      "st": "о́браз жи́зни",
+      "tr": "turmush tarzi",
+      "a1": [
+        "У него здоровый образ жизни.",
+        "Uning turmush tarzi sog'lom."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кроватка",
+      "p": "noun",
+      "g": "f",
+      "st": "крова́тка",
+      "tr": "bolalar karavoti, karavotcha",
+      "a1": [
+        "Малыш спит в кроватке.",
+        "Chaqaloq karavotchada uxlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "покойник",
+      "p": "noun",
+      "g": "m",
+      "st": "поко́йник",
+      "tr": "marhum, o'lik",
+      "a1": [
+        "Покойника несут на кладбище.",
+        "Marhumni qabristonga olib borishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "надгробие",
+      "p": "noun",
+      "g": "n",
+      "st": "надгро́бие",
+      "tr": "qabr toshi",
+      "a1": [
+        "На надгробии его имя.",
+        "Qabr toshida uning ismi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молодеть",
+      "p": "verb",
+      "st": "молоде́ть",
+      "tr": "yasharmoq",
+      "a1": [
+        "Бабушка молодеет на море.",
+        "Buvim dengizda yasharadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "помолодеть",
+        "uz": "yasharmoq",
+        "pres": [
+          "молодею",
+          "молодеешь",
+          "молодеет",
+          "молодеем",
+          "молодеете",
+          "молодеют"
+        ],
+        "past": [
+          "молодел",
+          "молодела",
+          "молодело",
+          "молодели"
+        ]
+      }
+    },
+    {
+      "w": "помолодеть",
+      "p": "verb",
+      "st": "помолоде́ть",
+      "tr": "yasharmoq",
+      "a1": [
+        "Мама помолодела после отпуска.",
+        "Onam ta'tildan keyin yashardi."
+      ],
+      "syn": [],
+      "ant": [
+        "постареть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "молодеть",
+        "uz": "yasharmoq",
+        "fut": [
+          "помолодею",
+          "помолодеешь",
+          "помолодеет",
+          "помолодеем",
+          "помолодеете",
+          "помолодеют"
+        ],
+        "past": [
+          "помолодел",
+          "помолодела",
+          "помолодело",
+          "помолодели"
+        ]
+      }
+    },
+    {
+      "w": "младенческий",
+      "p": "adjective",
+      "st": "младе́нческий",
+      "tr": "go'daklik (sifat), go'dakka oid",
+      "a1": [
+        "Это младенческий возраст.",
+        "Bu go'daklik yoshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "юношеский",
+      "p": "adjective",
+      "st": "ю́ношеский",
+      "tr": "yoshlik (sifat), o'smirlik",
+      "a1": [
+        "Это мой юношеский дневник.",
+        "Bu mening yoshlik kundaligim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пожилой возраст",
+      "p": "phrase",
+      "st": "пожило́й во́зраст",
+      "tr": "keksa yosh",
+      "a1": [
+        "В пожилом возрасте нужен отдых.",
+        "Keksa yoshda dam olish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старшее поколение",
+      "p": "phrase",
+      "st": "ста́ршее поколе́ние",
+      "tr": "katta avlod",
+      "a1": [
+        "Старшее поколение любит эти песни.",
+        "Katta avlod bu qo'shiqlarni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": [
+        "молодое поколение"
+      ]
+    },
+    {
+      "w": "молодое поколение",
+      "p": "phrase",
+      "st": "молодо́е поколе́ние",
+      "tr": "yosh avlod",
+      "a1": [
+        "Молодое поколение учит языки.",
+        "Yosh avlod tillarni o'rganyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "старшее поколение"
+      ]
+    },
+    {
+      "w": "детские годы",
+      "p": "phrase",
+      "st": "де́тские го́ды",
+      "tr": "bolalik yillari",
+      "a1": [
+        "Я помню детские годы.",
+        "Bolalik yillarimni eslayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "первые шаги",
+      "p": "phrase",
+      "st": "пе́рвые шаги́",
+      "tr": "birinchi qadamlar",
+      "a1": [
+        "Малыш сделал первые шаги.",
+        "Chaqaloq birinchi qadamlarini qo'ydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детское питание",
+      "p": "phrase",
+      "st": "де́тское пита́ние",
+      "tr": "bolalar ovqati",
+      "a1": [
+        "Мама покупает детское питание.",
+        "Onam bolalar ovqatini sotib olyapti."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

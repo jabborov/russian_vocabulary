@@ -909,6 +909,854 @@
           "приглашали"
         ]
       }
+    },
+    {
+      "w": "прощание",
+      "p": "noun",
+      "g": "n",
+      "st": "проща́ние",
+      "tr": "xayrlashuv",
+      "a1": [
+        "Прощание было коротким.",
+        "Xayrlashuv qisqa bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рукопожатие",
+      "p": "noun",
+      "g": "n",
+      "st": "рукопожа́тие",
+      "tr": "qo'l berib ko'rishish",
+      "a1": [
+        "У него крепкое рукопожатие.",
+        "Uning qo'l berib ko'rishishi qattiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "визитка",
+      "p": "noun",
+      "g": "f",
+      "st": "визи́тка",
+      "tr": "tashrif qog'ozi, vizitka",
+      "a1": [
+        "Вот моя визитка.",
+        "Mana mening vizitkam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обращение",
+      "p": "noun",
+      "g": "n",
+      "st": "обраще́ние",
+      "tr": "murojaat, murojaat shakli",
+      "a1": [
+        "Это вежливое обращение.",
+        "Bu xushmuomala murojaat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дата рождения",
+      "p": "phrase",
+      "st": "да́та рожде́ния",
+      "tr": "tug'ilgan sana",
+      "a1": [
+        "Напишите вашу дату рождения.",
+        "Tug'ilgan sanangizni yozing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "место рождения",
+      "p": "phrase",
+      "st": "ме́сто рожде́ния",
+      "tr": "tug'ilgan joy",
+      "a1": [
+        "Моё место рождения — Ташкент.",
+        "Mening tug'ilgan joyim — Toshkent."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "будьте добры",
+      "p": "phrase",
+      "st": "бу́дьте добры́",
+      "tr": "marhamat qilib, iltimos",
+      "a1": [
+        "Будьте добры, дайте воды.",
+        "Iltimos, suv bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "простите",
+      "p": "phrase",
+      "st": "прости́те",
+      "tr": "kechirasiz",
+      "a1": [
+        "Простите, я опоздал.",
+        "Kechirasiz, men kechikdim."
+      ],
+      "syn": [
+        "извините"
+      ],
+      "ant": []
+    },
+    {
+      "w": "прошу прощения",
+      "p": "phrase",
+      "st": "прошу́ проще́ния",
+      "tr": "uzr so'rayman",
+      "a1": [
+        "Прошу прощения за ошибку.",
+        "Xato uchun uzr so'rayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "благодарю",
+      "p": "phrase",
+      "st": "благодарю́",
+      "tr": "minnatdorman, rahmat",
+      "a1": [
+        "Благодарю вас за помощь.",
+        "Yordamingiz uchun minnatdorman."
+      ],
+      "syn": [
+        "спасибо"
+      ],
+      "ant": []
+    },
+    {
+      "w": "большое спасибо",
+      "p": "phrase",
+      "st": "большо́е спаси́бо",
+      "tr": "katta rahmat",
+      "a1": [
+        "Большое спасибо за подарок!",
+        "Sovg'a uchun katta rahmat!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "с удовольствием",
+      "p": "phrase",
+      "st": "с удово́льствием",
+      "tr": "jon deb, mamnuniyat bilan",
+      "a1": [
+        "Я с удовольствием помогу.",
+        "Men jon deb yordam beraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "всего хорошего",
+      "p": "phrase",
+      "st": "всего́ хоро́шего",
+      "tr": "hammasi yaxshi bo'lsin, xayr",
+      "a1": [
+        "Всего хорошего, до свидания!",
+        "Hammasi yaxshi bo'lsin, xayr!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "увидимся",
+      "p": "phrase",
+      "st": "уви́димся",
+      "tr": "ko'rishguncha, ko'rishamiz",
+      "a1": [
+        "Увидимся завтра!",
+        "Ertaga ko'rishamiz!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "до завтра",
+      "p": "phrase",
+      "st": "до за́втра",
+      "tr": "ertagacha",
+      "a1": [
+        "Пока, до завтра!",
+        "Xayr, ertagacha!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "до скорой встречи",
+      "p": "phrase",
+      "st": "до ско́рой встре́чи",
+      "tr": "tez orada ko'rishguncha",
+      "a1": [
+        "До скорой встречи, друзья!",
+        "Tez orada ko'rishguncha, do'stlar!"
+      ],
+      "syn": [
+        "до встречи"
+      ],
+      "ant": []
+    },
+    {
+      "w": "как вас зовут",
+      "p": "phrase",
+      "st": "как вас зову́т",
+      "tr": "ismingiz nima",
+      "a1": [
+        "Простите, как вас зовут?",
+        "Kechirasiz, ismingiz nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "меня зовут",
+      "p": "phrase",
+      "st": "меня́ зову́т",
+      "tr": "mening ismim",
+      "a1": [
+        "Меня зовут Анвар.",
+        "Mening ismim Anvar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сколько вам лет",
+      "p": "phrase",
+      "st": "ско́лько вам лет",
+      "tr": "yoshingiz nechada",
+      "a1": [
+        "Сколько вам лет?",
+        "Yoshingiz nechada?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "как поживаете",
+      "p": "phrase",
+      "st": "как пожива́ете",
+      "tr": "qalaysiz, ahvollaringiz qanday",
+      "a1": [
+        "Здравствуйте! Как поживаете?",
+        "Assalomu alaykum! Qalaysiz?"
+      ],
+      "syn": [
+        "как дела"
+      ],
+      "ant": []
+    },
+    {
+      "w": "рад познакомиться",
+      "p": "phrase",
+      "st": "рад познако́миться",
+      "tr": "tanishganimdan xursandman",
+      "a1": [
+        "Рад познакомиться с вами!",
+        "Siz bilan tanishganimdan xursandman!"
+      ],
+      "syn": [
+        "очень приятно"
+      ],
+      "ant": []
+    },
+    {
+      "w": "взаимно",
+      "p": "adverb",
+      "st": "взаи́мно",
+      "tr": "men ham, o'zaro",
+      "a1": [
+        "Очень приятно! — Взаимно.",
+        "Juda xursandman! — Men ham."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молодой человек",
+      "p": "phrase",
+      "st": "молодо́й челове́к",
+      "tr": "yigit, yosh yigit (murojaat)",
+      "a1": [
+        "Молодой человек, помогите, пожалуйста.",
+        "Yigit, iltimos, yordam bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дама",
+      "p": "noun",
+      "g": "f",
+      "st": "да́ма",
+      "tr": "xonim",
+      "a1": [
+        "Эта дама — мой учитель.",
+        "Bu xonim — mening o'qituvchim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ребята",
+      "p": "noun",
+      "g": "pl",
+      "st": "ребя́та",
+      "tr": "bolalar, yigitlar (murojaat)",
+      "a1": [
+        "Привет, ребята!",
+        "Salom, bolalar!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "товарищ",
+      "p": "noun",
+      "g": "m",
+      "st": "това́рищ",
+      "tr": "o'rtoq",
+      "a1": [
+        "Это мой товарищ Олег.",
+        "Bu mening o'rtog'im Oleg."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "на ты",
+      "p": "phrase",
+      "st": "на ты",
+      "tr": "sen deb (murojaat)",
+      "a1": [
+        "Давай на ты!",
+        "Keling, sen deb gaplashaylik!"
+      ],
+      "syn": [],
+      "ant": [
+        "на вы"
+      ]
+    },
+    {
+      "w": "на вы",
+      "p": "phrase",
+      "st": "на вы",
+      "tr": "siz deb (murojaat)",
+      "a1": [
+        "С учителем говорят на вы.",
+        "O'qituvchi bilan siz deb gaplashiladi."
+      ],
+      "syn": [],
+      "ant": [
+        "на ты"
+      ]
+    },
+    {
+      "w": "прозвище",
+      "p": "noun",
+      "g": "n",
+      "st": "про́звище",
+      "tr": "laqab",
+      "a1": [
+        "У него смешное прозвище.",
+        "Uning kulgili laqabi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этикет",
+      "p": "noun",
+      "g": "m",
+      "st": "этике́т",
+      "tr": "odob qoidalari, etiket",
+      "a1": [
+        "Он знает этикет.",
+        "U odob qoidalarini biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вежливость",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́жливость",
+      "tr": "xushmuomalalik, odoblilik",
+      "a1": [
+        "Вежливость всем нравится.",
+        "Xushmuomalalik hammaga yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комплимент",
+      "p": "noun",
+      "g": "m",
+      "st": "комплиме́нт",
+      "tr": "maqtov so'z, kompliment",
+      "a1": [
+        "Он сказал ей комплимент.",
+        "U unga maqtov so'z aytdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "незнакомец",
+      "p": "noun",
+      "g": "m",
+      "st": "незнако́мец",
+      "tr": "notanish odam",
+      "a1": [
+        "Ко мне подошёл незнакомец.",
+        "Menga notanish odam yaqinlashdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "незнакомый",
+      "p": "adjective",
+      "st": "незнако́мый",
+      "tr": "notanish",
+      "a1": [
+        "Это незнакомый человек.",
+        "Bu notanish odam."
+      ],
+      "syn": [],
+      "ant": [
+        "знакомый"
+      ]
+    },
+    {
+      "w": "здравствуй",
+      "p": "phrase",
+      "st": "здра́вствуй",
+      "tr": "salom, assalomu alaykum (senga)",
+      "a1": [
+        "Здравствуй, Саша!",
+        "Salom, Sasha!"
+      ],
+      "syn": [
+        "привет"
+      ],
+      "ant": []
+    },
+    {
+      "w": "ничего страшного",
+      "p": "phrase",
+      "st": "ничего́ стра́шного",
+      "tr": "hechqisi yo'q",
+      "a1": [
+        "Ничего страшного, всё хорошо.",
+        "Hechqisi yo'q, hammasi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "что нового",
+      "p": "phrase",
+      "st": "что но́вого",
+      "tr": "nima yangiliklar",
+      "a1": [
+        "Привет! Что нового?",
+        "Salom! Nima yangiliklar?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "давно не виделись",
+      "p": "phrase",
+      "st": "давно́ не ви́делись",
+      "tr": "ko'rishmaganimizga ancha bo'ldi",
+      "a1": [
+        "Привет! Давно не виделись!",
+        "Salom! Ko'rishmaganimizga ancha bo'ldi!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вежливо",
+      "p": "adverb",
+      "st": "ве́жливо",
+      "tr": "xushmuomalalik bilan, odob bilan",
+      "a1": [
+        "Он говорит вежливо.",
+        "U odob bilan gapiradi."
+      ],
+      "syn": [],
+      "ant": [
+        "грубо"
+      ]
+    },
+    {
+      "w": "невежливый",
+      "p": "adjective",
+      "st": "неве́жливый",
+      "tr": "odobsiz, qo'pol",
+      "a1": [
+        "Это невежливый ответ.",
+        "Bu odobsiz javob."
+      ],
+      "syn": [
+        "грубый"
+      ],
+      "ant": [
+        "вежливый"
+      ]
+    },
+    {
+      "w": "называть",
+      "p": "verb",
+      "st": "называ́ть",
+      "tr": "atamoq, nomlamoq",
+      "a1": [
+        "Друзья называют меня Саша.",
+        "Do'stlar meni Sasha deb atashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "назвать",
+        "uz": "atamoq",
+        "pres": [
+          "называю",
+          "называешь",
+          "называет",
+          "называем",
+          "называете",
+          "называют"
+        ],
+        "past": [
+          "называл",
+          "называла",
+          "называло",
+          "называли"
+        ]
+      }
+    },
+    {
+      "w": "назвать",
+      "p": "verb",
+      "st": "назва́ть",
+      "tr": "nom qo'ymoq, atamoq",
+      "a1": [
+        "Они назвали сына Тимур.",
+        "Ular o'g'liga Temur deb nom qo'yishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "называть",
+        "uz": "nom qo'ymoq",
+        "fut": [
+          "назову",
+          "назовёшь",
+          "назовёт",
+          "назовём",
+          "назовёте",
+          "назовут"
+        ],
+        "past": [
+          "назвал",
+          "назвала",
+          "назвало",
+          "назвали"
+        ]
+      }
+    },
+    {
+      "w": "представиться",
+      "p": "verb",
+      "st": "предста́виться",
+      "tr": "o'zini tanishtirmoq",
+      "a1": [
+        "Он встал и представился.",
+        "U o'rnidan turib, o'zini tanishtirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "представляться",
+        "uz": "o'zini tanishtirmoq",
+        "fut": [
+          "представлюсь",
+          "представишься",
+          "представится",
+          "представимся",
+          "представитесь",
+          "представятся"
+        ],
+        "past": [
+          "представился",
+          "представилась",
+          "представилось",
+          "представились"
+        ],
+        "uz_forms": {
+          "past": [
+            "men o'zimni tanishtirdim",
+            "sen o'zingni tanishtirding",
+            "u o'zini tanishtirdi",
+            "biz o'zimizni tanishtirdik",
+            "siz o'zingizni tanishtirdingiz",
+            "ular o'zlarini tanishtirdilar"
+          ],
+          "fut": [
+            "men o'zimni tanishtiraman",
+            "sen o'zingni tanishtirasan",
+            "u o'zini tanishtiradi",
+            "biz o'zimizni tanishtiramiz",
+            "siz o'zingizni tanishtirasiz",
+            "ular o'zlarini tanishtiradilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "познакомиться",
+      "p": "verb",
+      "st": "познако́миться",
+      "tr": "tanishmoq",
+      "a1": [
+        "Мы познакомились в школе.",
+        "Biz maktabda tanishdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "знакомиться",
+        "uz": "tanishmoq",
+        "fut": [
+          "познакомлюсь",
+          "познакомишься",
+          "познакомится",
+          "познакомимся",
+          "познакомитесь",
+          "познакомятся"
+        ],
+        "past": [
+          "познакомился",
+          "познакомилась",
+          "познакомилось",
+          "познакомились"
+        ]
+      }
+    },
+    {
+      "w": "познакомить",
+      "p": "verb",
+      "st": "познако́мить",
+      "tr": "tanishtirmoq",
+      "a1": [
+        "Я познакомил друга с мамой.",
+        "Men do'stimni onam bilan tanishtirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "знакомить",
+        "uz": "tanishtirmoq",
+        "fut": [
+          "познакомлю",
+          "познакомишь",
+          "познакомит",
+          "познакомим",
+          "познакомите",
+          "познакомят"
+        ],
+        "past": [
+          "познакомил",
+          "познакомила",
+          "познакомило",
+          "познакомили"
+        ]
+      }
+    },
+    {
+      "w": "поздороваться",
+      "p": "verb",
+      "st": "поздоро́ваться",
+      "tr": "salomlashmoq",
+      "a1": [
+        "Он поздоровался с соседом.",
+        "U qo'shnisi bilan salomlashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "попрощаться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "здороваться",
+        "uz": "salomlashmoq",
+        "fut": [
+          "поздороваюсь",
+          "поздороваешься",
+          "поздоровается",
+          "поздороваемся",
+          "поздороваетесь",
+          "поздороваются"
+        ],
+        "past": [
+          "поздоровался",
+          "поздоровалась",
+          "поздоровалось",
+          "поздоровались"
+        ]
+      }
+    },
+    {
+      "w": "попрощаться",
+      "p": "verb",
+      "st": "попроща́ться",
+      "tr": "xayrlashmoq",
+      "a1": [
+        "Мы попрощались у двери.",
+        "Biz eshik oldida xayrlashdik."
+      ],
+      "syn": [],
+      "ant": [
+        "поздороваться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "прощаться",
+        "uz": "xayrlashmoq",
+        "fut": [
+          "попрощаюсь",
+          "попрощаешься",
+          "попрощается",
+          "попрощаемся",
+          "попрощаетесь",
+          "попрощаются"
+        ],
+        "past": [
+          "попрощался",
+          "попрощалась",
+          "попрощалось",
+          "попрощались"
+        ]
+      }
+    },
+    {
+      "w": "поблагодарить",
+      "p": "verb",
+      "st": "поблагодари́ть",
+      "tr": "rahmat aytmoq, minnatdorchilik bildirmoq",
+      "a1": [
+        "Я поблагодарил врача.",
+        "Men shifokorga rahmat aytdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "благодарить",
+        "uz": "rahmat aytmoq",
+        "fut": [
+          "поблагодарю",
+          "поблагодаришь",
+          "поблагодарит",
+          "поблагодарим",
+          "поблагодарите",
+          "поблагодарят"
+        ],
+        "past": [
+          "поблагодарил",
+          "поблагодарила",
+          "поблагодарило",
+          "поблагодарили"
+        ]
+      }
+    },
+    {
+      "w": "приветствовать",
+      "p": "verb",
+      "st": "приве́тствовать",
+      "tr": "qutlamoq, salom bermoq",
+      "a1": [
+        "Директор приветствует гостей.",
+        "Direktor mehmonlarni qutlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поприветствовать",
+        "uz": "qutlamoq",
+        "pres": [
+          "приветствую",
+          "приветствуешь",
+          "приветствует",
+          "приветствуем",
+          "приветствуете",
+          "приветствуют"
+        ],
+        "past": [
+          "приветствовал",
+          "приветствовала",
+          "приветствовало",
+          "приветствовали"
+        ]
+      }
+    },
+    {
+      "w": "обращаться",
+      "p": "verb",
+      "st": "обраща́ться",
+      "tr": "murojaat qilmoq",
+      "a1": [
+        "Он обращается ко мне на вы.",
+        "U menga siz deb murojaat qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обратиться",
+        "uz": "murojaat qilmoq",
+        "pres": [
+          "обращаюсь",
+          "обращаешься",
+          "обращается",
+          "обращаемся",
+          "обращаетесь",
+          "обращаются"
+        ],
+        "past": [
+          "обращался",
+          "обращалась",
+          "обращалось",
+          "обращались"
+        ]
+      }
     }
   ],
   "extra": {
@@ -964,6 +1812,11 @@
       "p": "verb",
       "st": "провожа́ть",
       "tr": "kuzatib qo'ymoq"
+    },
+    "грубо": {
+      "p": "adverb",
+      "st": "гру́бо",
+      "tr": "qo'pol, qo'pollik bilan"
     }
   }
 }

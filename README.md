@@ -1,6 +1,6 @@
 # Russian Vocabulary
 
-A free website for learning Russian vocabulary for Uzbek speakers. About 2,000 words, grouped by topic.
+A free website for learning Russian vocabulary for Uzbek speakers. About 10,000 words (10,525), grouped into 104 topics.
 
 For each word you get:
 - the Russian word with its stress mark (e.g. *молоко́*)
@@ -35,53 +35,117 @@ All settings are saved in the browser under `ru-vocab-*` keys, so they do not mi
 
 | Part | Topics | Words | Example sentences |
 |---|---|---|---|
-| Part 1 | **40** | **2,069** | **2,069** |
+| Part 1 | **104** | **10,525** | **10,525** |
 | Part 2 | 0 | 0 | 0 |
 
-Example sentences = one A1 sentence per word, each with its Uzbek translation. Part 1 has 444 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
+Example sentences = one A1 sentence per word, each with its Uzbek translation. Part 1 has 2,156 verbs, each with present, past and future forms and their Uzbek translations. A word appears in one topic only.
 
 | # | Topic | Uzbek | Words |
 |---|---|---|---|
-| 0001 | Знакомство и приветствие | Tanishuv va salomlashish | 50 |
-| 0002 | Семья | Oila | 50 |
-| 0003 | Еда и напитки | Ovqat va ichimliklar | 50 |
-| 0004 | Дом и квартира | Uy va kvartira | 50 |
-| 0005 | Город и транспорт | Shahar va transport | 50 |
-| 0006 | Время и календарь | Vaqt va taqvim | 50 |
-| 0007 | Работа и учёба | Ish va o'qish | 50 |
-| 0008 | Тело и здоровье | Tana va salomatlik | 50 |
-| 0009 | Погода и природа | Ob-havo va tabiat | 50 |
-| 0010 | Покупки и одежда | Xarid va kiyim | 50 |
-| 0011 | Числа и количество | Sonlar va miqdor | 55 |
-| 0012 | Цвета и формы | Ranglar va shakllar | 53 |
-| 0013 | Внешность и характер | Tashqi ko'rinish va xarakter | 49 |
-| 0014 | Чувства и эмоции | His-tuyg'ular | 52 |
-| 0015 | Профессии | Kasblar | 54 |
-| 0016 | Спорт и отдых | Sport va dam olish | 53 |
-| 0017 | Путешествия | Sayohat | 53 |
-| 0018 | Животные | Hayvonlar | 52 |
-| 0019 | Фрукты и овощи | Mevalar va sabzavotlar | 52 |
-| 0020 | Кухня и посуда | Oshxona va idishlar | 52 |
-| 0021 | Ресторан и кафе | Restoran va kafe | 52 |
-| 0022 | Школа и предметы | Maktab va fanlar | 54 |
-| 0023 | Компьютер и технологии | Kompyuter va texnologiyalar | 50 |
-| 0024 | Телефон и интернет | Telefon va internet | 50 |
-| 0025 | Банк и деньги | Bank va pul | 50 |
-| 0026 | Почта и документы | Pochta va hujjatlar | 51 |
-| 0027 | Праздники и традиции | Bayramlar va an'analar | 51 |
-| 0028 | Искусство, музыка и кино | San'at, musiqa va kino | 51 |
-| 0029 | География и ландшафт | Geografiya va landshaft | 53 |
-| 0030 | Страны и языки | Mamlakatlar va tillar | 53 |
-| 0031 | Гигиена и уход | Gigiena va parvarish | 52 |
-| 0032 | Распорядок дня | Kun tartibi | 53 |
-| 0033 | Движение и действия | Harakat va harakatlar | 54 |
-| 0034 | Общение и речь | Muloqot va nutq | 53 |
-| 0035 | Мысли и мнения | Fikrlar va qarashlar | 55 |
-| 0036 | Местоимения и вопросы | Olmoshlar va so'roq so'zlar | 51 |
-| 0037 | Служебные слова и наречия | Yordamchi so'zlar va ravishlar | 54 |
-| 0038 | Качества и описания | Sifatlar va tavsiflar | 53 |
-| 0039 | Городские здания | Shahar binolari | 53 |
-| 0040 | Безопасность и происшествия | Xavfsizlik va hodisalar | 51 |
+| 0001 | Знакомство и приветствие | Tanishuv va salomlashish | 100 |
+| 0002 | Семья | Oila | 103 |
+| 0003 | Еда и напитки | Ovqat va ichimliklar | 101 |
+| 0004 | Дом и квартира | Uy va kvartira | 107 |
+| 0005 | Город и транспорт | Shahar va transport | 106 |
+| 0006 | Время и календарь | Vaqt va taqvim | 102 |
+| 0007 | Работа и учёба | Ish va o'qish | 96 |
+| 0008 | Тело и здоровье | Tana va salomatlik | 106 |
+| 0009 | Погода и природа | Ob-havo va tabiat | 103 |
+| 0010 | Покупки и одежда | Xarid va kiyim | 102 |
+| 0011 | Числа и количество | Sonlar va miqdor | 94 |
+| 0012 | Цвета и формы | Ranglar va shakllar | 97 |
+| 0013 | Внешность и характер | Tashqi ko'rinish va xarakter | 102 |
+| 0014 | Чувства и эмоции | His-tuyg'ular | 106 |
+| 0015 | Профессии | Kasblar | 104 |
+| 0016 | Спорт и отдых | Sport va dam olish | 104 |
+| 0017 | Путешествия | Sayohat | 101 |
+| 0018 | Животные | Hayvonlar | 110 |
+| 0019 | Фрукты и овощи | Mevalar va sabzavotlar | 101 |
+| 0020 | Кухня и посуда | Oshxona va idishlar | 105 |
+| 0021 | Ресторан и кафе | Restoran va kafe | 101 |
+| 0022 | Школа и предметы | Maktab va fanlar | 101 |
+| 0023 | Компьютер и технологии | Kompyuter va texnologiyalar | 108 |
+| 0024 | Телефон и интернет | Telefon va internet | 104 |
+| 0025 | Банк и деньги | Bank va pul | 101 |
+| 0026 | Почта и документы | Pochta va hujjatlar | 102 |
+| 0027 | Праздники и традиции | Bayramlar va an'analar | 103 |
+| 0028 | Искусство, музыка и кино | San'at, musiqa va kino | 96 |
+| 0029 | География и ландшафт | Geografiya va landshaft | 100 |
+| 0030 | Страны и языки | Mamlakatlar va tillar | 105 |
+| 0031 | Гигиена и уход | Gigiena va parvarish | 108 |
+| 0032 | Распорядок дня | Kun tartibi | 109 |
+| 0033 | Движение и действия | Harakat va harakatlar | 102 |
+| 0034 | Общение и речь | Muloqot va nutq | 104 |
+| 0035 | Мысли и мнения | Fikrlar va qarashlar | 106 |
+| 0036 | Местоимения и вопросы | Olmoshlar va so'roq so'zlar | 93 |
+| 0037 | Служебные слова и наречия | Yordamchi so'zlar va ravishlar | 100 |
+| 0038 | Качества и описания | Sifatlar va tavsiflar | 108 |
+| 0039 | Городские здания | Shahar binolari | 103 |
+| 0040 | Безопасность и происшествия | Xavfsizlik va hodisalar | 103 |
+| 0041 | Автомобиль и вождение | Avtomobil va haydash | 102 |
+| 0042 | Строительство и ремонт | Qurilish va ta'mirlash | 100 |
+| 0043 | Инструменты и мастерская | Asboblar va ustaxona | 98 |
+| 0044 | Деревня и сельское хозяйство | Qishloq va qishloq xo'jaligi | 103 |
+| 0045 | Сад, цветы и деревья | Bog', gullar va daraxtlar | 101 |
+| 0046 | Лес, горы и поход | O'rmon, tog'lar va sayr | 83 |
+| 0047 | Космос и небо | Koinot va osmon | 101 |
+| 0048 | Материалы и вещества | Materiallar va moddalar | 91 |
+| 0049 | Наука и исследования | Fan va tadqiqotlar | 98 |
+| 0050 | Математика и измерения | Matematika va o'lchovlar | 82 |
+| 0051 | Литература и книги | Adabiyot va kitoblar | 94 |
+| 0052 | СМИ и новости | OAV va yangiliklar | 83 |
+| 0053 | Государство и политика | Davlat va siyosat | 99 |
+| 0054 | Закон и суд | Qonun va sud | 82 |
+| 0055 | Экономика и бизнес | Iqtisodiyot va biznes | 96 |
+| 0056 | Завод и производство | Zavod va ishlab chiqarish | 86 |
+| 0057 | Экология и окружающая среда | Ekologiya va atrof-muhit | 97 |
+| 0058 | Энергия и электричество | Energiya va elektr | 84 |
+| 0059 | Шитьё, ткани и украшения | Tikuvchilik, matolar va zargarlik | 103 |
+| 0060 | Мода и стиль | Moda va uslub | 107 |
+| 0061 | Красота и салон | Go'zallik va salon | 101 |
+| 0062 | Отношения и любовь | Munosabatlar va sevgi | 105 |
+| 0063 | Гости и гостеприимство | Mehmonlar va mehmondo'stlik | 106 |
+| 0064 | Возраст и этапы жизни | Yosh va hayot bosqichlari | 103 |
+| 0065 | Органы чувств и восприятие | Sezgi a'zolari va idrok | 105 |
+| 0066 | Звуки и голоса | Tovushlar va ovozlar | 105 |
+| 0067 | Расположение и направление | Joylashuv va yo'nalish | 107 |
+| 0068 | Глаголы движения с приставками | Old qo'shimchali harakat fe'llari | 105 |
+| 0069 | Иметь, брать и давать | Ega bo'lish, olmoq va bermoq | 100 |
+| 0070 | Начало, изменение и конец | Boshlanish, o'zgarish va tugash | 110 |
+| 0071 | Помощь и взаимодействие | Yordam va o'zaro munosabat | 106 |
+| 0072 | Узбекистан: культура и быт | O'zbekiston: madaniyat va turmush | 101 |
+| 0073 | Национальная кухня | Milliy taomlar | 103 |
+| 0074 | Россия и русская культура | Rossiya va rus madaniyati | 103 |
+| 0075 | Религия и духовность | Din va ma'naviyat | 114 |
+| 0076 | Армия и оборона | Armiya va mudofaa | 98 |
+| 0077 | История и прошлое | Tarix va o'tmish | 106 |
+| 0078 | Больница и лечение | Shifoxona va davolash | 105 |
+| 0079 | Здоровый образ жизни | Sog'lom turmush tarzi | 105 |
+| 0080 | Продукты: мясо, молоко, крупы | Mahsulotlar: go'sht, sut, don | 91 |
+| 0081 | Сладости, выпечка и десерты | Shirinliklar, pishiriqlar va desertlar | 78 |
+| 0082 | Рынок и базар | Bozor | 105 |
+| 0083 | Супермаркет и онлайн-покупки | Supermarket va onlayn xaridlar | 107 |
+| 0084 | Гостиница и сервис | Mehmonxona va xizmat | 106 |
+| 0085 | Аэропорт и полёт | Aeroport va parvoz | 112 |
+| 0086 | Аренда и коммунальные услуги | Ijara va kommunal xizmatlar | 97 |
+| 0087 | Уборка и стирка | Tozalash va kir yuvish | 105 |
+| 0088 | Мебель и интерьер | Mebel va interyer | 105 |
+| 0089 | Детство, игрушки и игры | Bolalik, o'yinchoqlar va o'yinlar | 97 |
+| 0090 | Университет | Universitet | 110 |
+| 0091 | Офис и канцелярия | Ofis va kanselyariya | 106 |
+| 0092 | Поиск работы и карьера | Ish qidirish va martaba | 102 |
+| 0093 | Мораль и ценности | Axloq va qadriyatlar | 101 |
+| 0094 | Цели, успех и трудности | Maqsadlar, muvaffaqiyat va qiyinchiliklar | 96 |
+| 0095 | Море, пляж и летний отдых | Dengiz, plyaj va yozgi dam olish | 109 |
+| 0096 | Стихийные бедствия и климат | Tabiiy ofatlar va iqlim | 108 |
+| 0097 | Птицы и насекомые | Qushlar va hasharotlar | 107 |
+| 0098 | Морские животные и рыбалка | Dengiz hayvonlari va baliq ovi | 110 |
+| 0099 | Домашние питомцы | Uy hayvonlari | 102 |
+| 0100 | Музыка и инструменты | Musiqa va cholg'u asboblari | 103 |
+| 0101 | Программирование и IT | Dasturlash va IT | 74 |
+| 0102 | Хобби и рукоделие | Xobbi va qo'l mehnati | 99 |
+| 0103 | Общество и население | Jamiyat va aholi | 105 |
+| 0104 | Поезд и автобус дальнего следования | Poyezd va shaharlararo avtobus | 105 |
 
 ## Adding or editing words
 
@@ -106,7 +170,7 @@ russian_vocabulary/
 ├── examples_part1.js      # (generated) Part 1 example sentences (A1)
 ├── data.js, examples.js   # (generated) Part 2 (empty for now)
 ├── translations/part1/    # (generated) Uzbek translations of the example sentences, one file per topic
-├── verbs-data.js          # (generated) Verb forms: present, past, future, aspect, aspect pair
+├── verbs-data.js          # (generated) Verb forms, stored compactly (verbs.js builds the Uzbek forms and буду + infinitive)
 ├── verbs.js               # Verb table and grammar notes (gender, aspect)
 ├── synonyms-data.js       # (generated) Synonyms and opposites
 ├── synonyms.js            # Synonym/opposite lookup

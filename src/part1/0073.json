@@ -1,0 +1,1581 @@
+{
+  "slug": "national-cuisine",
+  "title": "Национальная кухня",
+  "title_uz": "Milliy taomlar",
+  "desc": "Uzbek and Russian national dishes, breads, soups and salads, their ingredients, spices, cookware and ways of preparing them.",
+  "words": [
+    {
+      "w": "лепёшка",
+      "p": "noun",
+      "g": "f",
+      "st": "лепёшка",
+      "tr": "non, lepyoshka",
+      "a1": [
+        "Бабушка печёт лепёшки в тандыре.",
+        "Buvim tandirda non yopadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "патыр",
+      "p": "noun",
+      "g": "m",
+      "st": "паты́р",
+      "tr": "patir non",
+      "a1": [
+        "На свадьбу купили много патыров.",
+        "To'yga ko'p patir non olishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "катлама",
+      "p": "noun",
+      "g": "f",
+      "st": "катла́ма",
+      "tr": "qatlama",
+      "a1": [
+        "Мама испекла слоёную катламу.",
+        "Onam qatlama pishirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нарын",
+      "p": "noun",
+      "g": "m",
+      "st": "нары́н",
+      "tr": "norin",
+      "a1": [
+        "Нарын едят холодным.",
+        "Norinni sovuq holda yeyishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чучвара",
+      "p": "noun",
+      "g": "f",
+      "st": "чучва́ра",
+      "tr": "chuchvara",
+      "a1": [
+        "Мы лепим чучвару вместе.",
+        "Biz birga chuchvara tugyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "димлама",
+      "p": "noun",
+      "g": "f",
+      "st": "димлама́",
+      "tr": "dimlama",
+      "a1": [
+        "Димлама готовится в казане.",
+        "Dimlama qozonda tayyorlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мастава",
+      "p": "noun",
+      "g": "f",
+      "st": "мастава́",
+      "tr": "mastava",
+      "a1": [
+        "На обед у нас мастава.",
+        "Tushlikka bizda mastava."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "машхурда",
+      "p": "noun",
+      "g": "f",
+      "st": "машху́рда",
+      "tr": "moshxo'rda",
+      "a1": [
+        "Машхурда — суп с машем.",
+        "Moshxo'rda — moshli sho'rva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "долма",
+      "p": "noun",
+      "g": "f",
+      "st": "до́лма",
+      "tr": "do'lma",
+      "a1": [
+        "Долма — это мясо в листьях.",
+        "Do'lma — barglarga o'ralgan go'sht."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "казан-кабоб",
+      "p": "noun",
+      "g": "m",
+      "st": "каза́н-кабо́б",
+      "tr": "qozon kabob",
+      "a1": [
+        "Папа приготовил казан-кабоб.",
+        "Dadam qozon kabob pishirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тандыр-кабоб",
+      "p": "noun",
+      "g": "m",
+      "st": "танды́р-кабо́б",
+      "tr": "tandir kabob",
+      "a1": [
+        "Тандыр-кабоб готовят несколько часов.",
+        "Tandir kabobni bir necha soat pishirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ханум",
+      "p": "noun",
+      "g": "m",
+      "st": "хану́м",
+      "tr": "xonim (taom)",
+      "a1": [
+        "Ханум похож на большие манты.",
+        "Xonim katta mantiga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кавурма",
+      "p": "noun",
+      "g": "f",
+      "st": "каву́рма",
+      "tr": "qovurma",
+      "a1": [
+        "Кавурма — жареное мясо.",
+        "Qovurma — qovurilgan go'sht."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "халим",
+      "p": "noun",
+      "g": "m",
+      "st": "хали́м",
+      "tr": "halim",
+      "a1": [
+        "Зимой мы едим горячий халим.",
+        "Qishda biz issiq halim yeymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гумма",
+      "p": "noun",
+      "g": "f",
+      "st": "гу́мма",
+      "tr": "gumma",
+      "a1": [
+        "Гумму продают на базаре.",
+        "Gummani bozorda sotishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хасып",
+      "p": "noun",
+      "g": "m",
+      "st": "хасы́п",
+      "tr": "hasib",
+      "a1": [
+        "Хасып — домашняя колбаса.",
+        "Hasib — uy kolbasasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шивит-оши",
+      "p": "noun",
+      "g": "m",
+      "st": "шиви́т-оши́",
+      "tr": "shivit oshi",
+      "a1": [
+        "Шивит-оши — зелёный лагман.",
+        "Shivit oshi — yashil lag'mon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шавля",
+      "p": "noun",
+      "g": "f",
+      "st": "шавля́",
+      "tr": "shavla",
+      "a1": [
+        "Шавля похожа на жидкий плов.",
+        "Shavla suyuq oshga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тухум-барак",
+      "p": "noun",
+      "g": "m",
+      "st": "туху́м-бара́к",
+      "tr": "tuxum barak",
+      "a1": [
+        "Тухум-барак готовят в Хорезме.",
+        "Tuxum barakni Xorazmda tayyorlashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чалоп",
+      "p": "noun",
+      "g": "m",
+      "st": "чало́п",
+      "tr": "chalop",
+      "a1": [
+        "Летом приятно есть холодный чалоп.",
+        "Yozda sovuq chalop yeyish yoqimli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ачичук",
+      "p": "noun",
+      "g": "m",
+      "st": "ачичу́к",
+      "tr": "achchiq-chuchuk",
+      "a1": [
+        "К плову подают ачичук.",
+        "Oshga achchiq-chuchuk tortiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сумаляк",
+      "p": "noun",
+      "g": "m",
+      "st": "сумаля́к",
+      "tr": "sumalak",
+      "a1": [
+        "Сумаляк варят на Навруз.",
+        "Sumalakni Navro'zda pishirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бешбармак",
+      "p": "noun",
+      "g": "m",
+      "st": "бешба́рмак",
+      "tr": "beshbarmoq",
+      "a1": [
+        "Бешбармак едят руками.",
+        "Beshbarmoqni qo'l bilan yeyishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чебурек",
+      "p": "noun",
+      "g": "m",
+      "st": "чебуре́к",
+      "tr": "cheburek",
+      "a1": [
+        "Я купил горячий чебурек.",
+        "Men issiq cheburek sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беляш",
+      "p": "noun",
+      "g": "m",
+      "st": "беля́ш",
+      "tr": "belyash",
+      "a1": [
+        "Беляш жарят в масле.",
+        "Belyashni yog'da qovurishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "борщ",
+      "p": "noun",
+      "g": "m",
+      "st": "борщ",
+      "tr": "borsh",
+      "a1": [
+        "Мама варит красный борщ.",
+        "Onam qizil borsh pishiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "щи",
+      "p": "noun",
+      "g": "pl",
+      "st": "щи",
+      "tr": "shchi (karam sho'rvasi)",
+      "a1": [
+        "Щи варят из капусты.",
+        "Shchi karamdan pishiriladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "солянка",
+      "p": "noun",
+      "g": "f",
+      "st": "соля́нка",
+      "tr": "solyanka",
+      "a1": [
+        "Солянка — густой мясной суп.",
+        "Solyanka — quyuq go'shtli sho'rva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рассольник",
+      "p": "noun",
+      "g": "m",
+      "st": "рассо́льник",
+      "tr": "rassolnik",
+      "a1": [
+        "Рассольник варят с огурцами.",
+        "Rassolnikni tuzlangan bodring bilan pishirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уха",
+      "p": "noun",
+      "g": "f",
+      "st": "уха́",
+      "tr": "baliq sho'rva",
+      "a1": [
+        "Папа сварил уху на реке.",
+        "Dadam daryo bo'yida baliq sho'rva pishirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "окрошка",
+      "p": "noun",
+      "g": "f",
+      "st": "окро́шка",
+      "tr": "okroshka",
+      "a1": [
+        "Летом мы едим окрошку.",
+        "Yozda biz okroshka yeymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блины",
+      "p": "noun",
+      "g": "pl",
+      "st": "блины́",
+      "tr": "quymoq, blinlar",
+      "a1": [
+        "Бабушка печёт блины.",
+        "Buvim quymoq pishiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вареники",
+      "p": "noun",
+      "g": "pl",
+      "st": "варе́ники",
+      "tr": "vareniki",
+      "a1": [
+        "Вареники бывают с картошкой.",
+        "Varenikilar kartoshkali bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сырники",
+      "p": "noun",
+      "g": "pl",
+      "st": "сы́рники",
+      "tr": "sirniki, tvorogli quymoq",
+      "a1": [
+        "На завтрак были сырники.",
+        "Nonushtaga sirniki bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "драники",
+      "p": "noun",
+      "g": "pl",
+      "st": "дра́ники",
+      "tr": "draniki (kartoshka quymog'i)",
+      "a1": [
+        "Драники делают из картошки.",
+        "Draniki kartoshkadan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голубцы",
+      "p": "noun",
+      "g": "pl",
+      "st": "голубцы́",
+      "tr": "karam do'lma",
+      "a1": [
+        "Голубцы — это мясо в капусте.",
+        "Karam do'lma — karamga o'ralgan go'sht."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тефтели",
+      "p": "noun",
+      "g": "pl",
+      "st": "тефте́ли",
+      "tr": "tefteli",
+      "a1": [
+        "Дети любят тефтели с рисом.",
+        "Bolalar guruchli teftelini yaxshi ko'rishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бефстроганов",
+      "p": "noun",
+      "g": "m",
+      "st": "бефстро́ганов",
+      "tr": "befstroganov",
+      "a1": [
+        "Бефстроганов готовят из говядины.",
+        "Befstroganov mol go'shtidan tayyorlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "запеканка",
+      "p": "noun",
+      "g": "f",
+      "st": "запека́нка",
+      "tr": "zapekanka",
+      "a1": [
+        "Внук любит творожную запеканку.",
+        "Nevara tvorogli zapekankani yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пирожок",
+      "p": "noun",
+      "g": "m",
+      "st": "пирожо́к",
+      "tr": "pirojki",
+      "a1": [
+        "Я съел пирожок с капустой.",
+        "Men karamli pirojki yedim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "холодец",
+      "p": "noun",
+      "g": "m",
+      "st": "холоде́ц",
+      "tr": "xolodets",
+      "a1": [
+        "Холодец едят зимой.",
+        "Xolodetsni qishda yeyishadi."
+      ],
+      "syn": [
+        "студень"
+      ],
+      "ant": []
+    },
+    {
+      "w": "студень",
+      "p": "noun",
+      "g": "m",
+      "st": "сту́день",
+      "tr": "xolodets",
+      "a1": [
+        "Студень стоит в холодильнике.",
+        "Xolodets muzlatgichda turibdi."
+      ],
+      "syn": [
+        "холодец"
+      ],
+      "ant": []
+    },
+    {
+      "w": "винегрет",
+      "p": "noun",
+      "g": "m",
+      "st": "винегре́т",
+      "tr": "vinegret",
+      "a1": [
+        "Винегрет делают из свёклы.",
+        "Vinegret lavlagidan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оливье",
+      "p": "noun",
+      "g": "m",
+      "st": "оливье́",
+      "tr": "olivye salati",
+      "a1": [
+        "Оливье готовят на Новый год.",
+        "Olivyeni Yangi yilga tayyorlashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "селёдка под шубой",
+      "p": "noun",
+      "g": "f",
+      "st": "селёдка под шу́бой",
+      "tr": "\"po'stin ostidagi seld\" salati",
+      "a1": [
+        "Мама сделала селёдку под шубой.",
+        "Onam \"po'stin ostidagi seld\" salatini qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кисель",
+      "p": "noun",
+      "g": "m",
+      "st": "кисе́ль",
+      "tr": "kisel",
+      "a1": [
+        "Бабушка сварила вишнёвый кисель.",
+        "Buvim olchali kisel pishirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морс",
+      "p": "noun",
+      "g": "m",
+      "st": "морс",
+      "tr": "mors",
+      "a1": [
+        "Клюквенный морс очень полезный.",
+        "Klyukva morsi juda foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курдюк",
+      "p": "noun",
+      "g": "m",
+      "st": "курдю́к",
+      "tr": "dumba",
+      "a1": [
+        "Для плова нужен курдюк.",
+        "Osh uchun dumba kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хлопковое масло",
+      "p": "noun",
+      "g": "n",
+      "st": "хло́пковое ма́сло",
+      "tr": "paxta yog'i",
+      "a1": [
+        "Плов готовят на хлопковом масле.",
+        "Oshni paxta yog'ida pishirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зирвак",
+      "p": "noun",
+      "g": "m",
+      "st": "зирва́к",
+      "tr": "zirvak",
+      "a1": [
+        "Сначала готовят зирвак.",
+        "Avval zirvak tayyorlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зира",
+      "p": "noun",
+      "g": "f",
+      "st": "зира́",
+      "tr": "zira",
+      "a1": [
+        "Добавь в плов немного зиры.",
+        "Oshga ozroq zira qo'sh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "барбарис",
+      "p": "noun",
+      "g": "m",
+      "st": "барба́рис",
+      "tr": "zirk",
+      "a1": [
+        "Барбарис кладут в плов.",
+        "Zirkni oshga solishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кунжут",
+      "p": "noun",
+      "g": "m",
+      "st": "кунжу́т",
+      "tr": "kunjut",
+      "a1": [
+        "Лепёшку посыпают кунжутом.",
+        "Nonga kunjut sepiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рейхан",
+      "p": "noun",
+      "g": "m",
+      "st": "рейха́н",
+      "tr": "rayhon",
+      "a1": [
+        "Рейхан очень хорошо пахнет.",
+        "Rayhon juda yaxshi hid taratadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пряность",
+      "p": "noun",
+      "g": "f",
+      "st": "пря́ность",
+      "tr": "ziravor, xushbo'y ziravor",
+      "a1": [
+        "Восточные пряности очень ароматные.",
+        "Sharq ziravorlari juda xushbo'y."
+      ],
+      "syn": [
+        "специя"
+      ],
+      "ant": []
+    },
+    {
+      "w": "тесто",
+      "p": "noun",
+      "g": "n",
+      "st": "те́сто",
+      "tr": "xamir",
+      "a1": [
+        "Мама делает тесто для мантов.",
+        "Onam manti uchun xamir qilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "начинка",
+      "p": "noun",
+      "g": "f",
+      "st": "начи́нка",
+      "tr": "ichi, qiyma (ichiga solinadigan)",
+      "a1": [
+        "Начинка для самсы — мясо и лук.",
+        "Somsaning ichi — go'sht va piyoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лапша",
+      "p": "noun",
+      "g": "f",
+      "st": "лапша́",
+      "tr": "lag'mon xamiri, ugra",
+      "a1": [
+        "Лапшу для лагмана тянут руками.",
+        "Lag'mon xamirini qo'l bilan cho'zishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бульон",
+      "p": "noun",
+      "g": "m",
+      "st": "бульо́н",
+      "tr": "sho'rva suvi, bulon",
+      "a1": [
+        "Куриный бульон очень полезный.",
+        "Tovuq bulyoni juda foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тандыр",
+      "p": "noun",
+      "g": "m",
+      "st": "танды́р",
+      "tr": "tandir",
+      "a1": [
+        "Во дворе стоит тандыр.",
+        "Hovlida tandir turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ляган",
+      "p": "noun",
+      "g": "m",
+      "st": "ляга́н",
+      "tr": "lagan",
+      "a1": [
+        "Плов подают на лягане.",
+        "Oshni laganda tortishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мантоварка",
+      "p": "noun",
+      "g": "f",
+      "st": "мантова́рка",
+      "tr": "mantiqasqon",
+      "a1": [
+        "Манты варят в мантоварке.",
+        "Mantini mantiqasqonda pishirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ошпаз",
+      "p": "noun",
+      "g": "m",
+      "st": "ошпа́з",
+      "tr": "oshpaz",
+      "a1": [
+        "Ошпаз готовит плов на свадьбу.",
+        "Oshpaz to'yga osh damlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кулинар",
+      "p": "noun",
+      "g": "m",
+      "st": "кулина́р",
+      "tr": "pazanda",
+      "a1": [
+        "Моя тётя — хороший кулинар.",
+        "Xolam — yaxshi pazanda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кулинария",
+      "p": "noun",
+      "g": "f",
+      "st": "кулина́рия",
+      "tr": "pazandachilik; kulinariya do'koni",
+      "a1": [
+        "Она любит кулинарию.",
+        "U pazandachilikni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "национальное блюдо",
+      "p": "noun",
+      "g": "n",
+      "st": "национа́льное блю́до",
+      "tr": "milliy taom",
+      "a1": [
+        "Плов — наше национальное блюдо.",
+        "Osh — bizning milliy taomimiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "первое блюдо",
+      "p": "noun",
+      "g": "n",
+      "st": "пе́рвое блю́до",
+      "tr": "birinchi taom, suyuq ovqat",
+      "a1": [
+        "На первое блюдо — суп.",
+        "Birinchi taomga — sho'rva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "второе блюдо",
+      "p": "noun",
+      "g": "n",
+      "st": "второ́е блю́до",
+      "tr": "ikkinchi taom, quyuq ovqat",
+      "a1": [
+        "На второе блюдо будет плов.",
+        "Ikkinchi taomga osh bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кулинарный",
+      "p": "adjective",
+      "st": "кулина́рный",
+      "tr": "pazandalik, kulinariya",
+      "a1": [
+        "Я смотрю кулинарную передачу.",
+        "Men pazandalik ko'rsatuvini ko'ryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наваристый",
+      "p": "adjective",
+      "st": "навари́стый",
+      "tr": "quyuq, to'yimli (sho'rva)",
+      "a1": [
+        "Шурпа получилась наваристая.",
+        "Sho'rva quyuq bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рассыпчатый",
+      "p": "adjective",
+      "st": "рассы́пчатый",
+      "tr": "ochiq-sochiq, bir-biriga yopishmagan",
+      "a1": [
+        "Рис в плове рассыпчатый.",
+        "Oshdagi guruch ochiq-sochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слоёный",
+      "p": "adjective",
+      "st": "слоёный",
+      "tr": "qatlamali",
+      "a1": [
+        "Я люблю слоёную самсу.",
+        "Men qatlamali somsani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "печёный",
+      "p": "adjective",
+      "st": "печёный",
+      "tr": "pishirilgan (tandirda, pechda)",
+      "a1": [
+        "Мы ели печёную тыкву.",
+        "Biz pishirilgan oshqovoq yedik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тушёный",
+      "p": "adjective",
+      "st": "тушёный",
+      "tr": "dimlangan",
+      "a1": [
+        "Это тушёные овощи.",
+        "Bu dimlangan sabzavotlar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отварной",
+      "p": "adjective",
+      "st": "отварно́й",
+      "tr": "qaynatilgan",
+      "a1": [
+        "Я ем отварное мясо.",
+        "Men qaynatilgan go'sht yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хрустящий",
+      "p": "adjective",
+      "st": "хрустя́щий",
+      "tr": "qarsildoq",
+      "a1": [
+        "Лепёшка тёплая и хрустящая.",
+        "Non iliq va qarsildoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "запечь",
+      "p": "verb",
+      "st": "запе́чь",
+      "tr": "pechda pishirib qo'ymoq",
+      "a1": [
+        "Бабушка запекла тыкву.",
+        "Buvim oshqovoqni pechda pishirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "запекать",
+        "uz": "pechda pishirmoq",
+        "fut": [
+          "запеку",
+          "запечёшь",
+          "запечёт",
+          "запечём",
+          "запечёте",
+          "запекут"
+        ],
+        "past": [
+          "запёк",
+          "запекла",
+          "запекло",
+          "запекли"
+        ]
+      }
+    },
+    {
+      "w": "мариновать",
+      "p": "verb",
+      "st": "маринова́ть",
+      "tr": "marinadlamoq",
+      "a1": [
+        "Папа маринует мясо для шашлыка.",
+        "Dadam kabob uchun go'shtni marinadlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "замариновать",
+        "uz": "marinadlamoq",
+        "pres": [
+          "мариную",
+          "маринуешь",
+          "маринует",
+          "маринуем",
+          "маринуете",
+          "маринуют"
+        ],
+        "past": [
+          "мариновал",
+          "мариновала",
+          "мариновало",
+          "мариновали"
+        ]
+      }
+    },
+    {
+      "w": "замариновать",
+      "p": "verb",
+      "st": "замаринова́ть",
+      "tr": "marinadlab qo'ymoq",
+      "a1": [
+        "Я замариновал мясо вечером.",
+        "Men go'shtni kechqurun marinadladim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "мариновать",
+        "uz": "marinadlamoq",
+        "fut": [
+          "замариную",
+          "замаринуешь",
+          "замаринует",
+          "замаринуем",
+          "замаринуете",
+          "замаринуют"
+        ],
+        "past": [
+          "замариновал",
+          "замариновала",
+          "замариновало",
+          "замариновали"
+        ]
+      }
+    },
+    {
+      "w": "томить",
+      "p": "verb",
+      "st": "томи́ть",
+      "tr": "dimlamoq",
+      "a1": [
+        "Плов томят под крышкой.",
+        "Oshni qopqoq ostida dimlashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "dimlamoq",
+        "pres": [
+          "томлю",
+          "томишь",
+          "томит",
+          "томим",
+          "томите",
+          "томят"
+        ],
+        "past": [
+          "томил",
+          "томила",
+          "томило",
+          "томили"
+        ]
+      }
+    },
+    {
+      "w": "замешивать",
+      "p": "verb",
+      "st": "заме́шивать",
+      "tr": "qormoq (xamir)",
+      "a1": [
+        "Бабушка замешивает тесто.",
+        "Buvim xamir qoryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "замесить",
+        "uz": "xamir qormoq",
+        "pres": [
+          "замешиваю",
+          "замешиваешь",
+          "замешивает",
+          "замешиваем",
+          "замешиваете",
+          "замешивают"
+        ],
+        "past": [
+          "замешивал",
+          "замешивала",
+          "замешивало",
+          "замешивали"
+        ]
+      }
+    },
+    {
+      "w": "замесить",
+      "p": "verb",
+      "st": "замеси́ть",
+      "tr": "qorib qo'ymoq (xamir)",
+      "a1": [
+        "Мама замесила тесто для лепёшек.",
+        "Onam non uchun xamir qordi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "замешивать",
+        "uz": "xamir qormoq",
+        "fut": [
+          "замешу",
+          "замесишь",
+          "замесит",
+          "замесим",
+          "замесите",
+          "замесят"
+        ],
+        "past": [
+          "замесил",
+          "замесила",
+          "замесило",
+          "замесили"
+        ]
+      }
+    },
+    {
+      "w": "раскатывать",
+      "p": "verb",
+      "st": "раска́тывать",
+      "tr": "yoymoq (xamir)",
+      "a1": [
+        "Сестра раскатывает тесто.",
+        "Opam xamir yoyyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "раскатать",
+        "uz": "xamir yoymoq",
+        "pres": [
+          "раскатываю",
+          "раскатываешь",
+          "раскатывает",
+          "раскатываем",
+          "раскатываете",
+          "раскатывают"
+        ],
+        "past": [
+          "раскатывал",
+          "раскатывала",
+          "раскатывало",
+          "раскатывали"
+        ]
+      }
+    },
+    {
+      "w": "раскатать",
+      "p": "verb",
+      "st": "раската́ть",
+      "tr": "yoyib qo'ymoq (xamir)",
+      "a1": [
+        "Я раскатал тесто тонко.",
+        "Men xamirni yupqa qilib yoydim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "раскатывать",
+        "uz": "xamir yoymoq",
+        "fut": [
+          "раскатаю",
+          "раскатаешь",
+          "раскатает",
+          "раскатаем",
+          "раскатаете",
+          "раскатают"
+        ],
+        "past": [
+          "раскатал",
+          "раскатала",
+          "раскатало",
+          "раскатали"
+        ]
+      }
+    },
+    {
+      "w": "обжаривать",
+      "p": "verb",
+      "st": "обжа́ривать",
+      "tr": "qovurmoq",
+      "a1": [
+        "Ошпаз обжаривает мясо.",
+        "Oshpaz go'shtni qovuryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обжарить",
+        "uz": "qovurmoq",
+        "pres": [
+          "обжариваю",
+          "обжариваешь",
+          "обжаривает",
+          "обжариваем",
+          "обжариваете",
+          "обжаривают"
+        ],
+        "past": [
+          "обжаривал",
+          "обжаривала",
+          "обжаривало",
+          "обжаривали"
+        ]
+      }
+    },
+    {
+      "w": "обжарить",
+      "p": "verb",
+      "st": "обжа́рить",
+      "tr": "qovurib olmoq",
+      "a1": [
+        "Сначала обжарь лук.",
+        "Avval piyozni qovurib ol."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обжаривать",
+        "uz": "qovurmoq",
+        "fut": [
+          "обжарю",
+          "обжаришь",
+          "обжарит",
+          "обжарим",
+          "обжарите",
+          "обжарят"
+        ],
+        "past": [
+          "обжарил",
+          "обжарила",
+          "обжарило",
+          "обжарили"
+        ]
+      }
+    },
+    {
+      "w": "слепить",
+      "p": "verb",
+      "st": "слепи́ть",
+      "tr": "tugib bo'lmoq",
+      "a1": [
+        "Мы слепили сто пельменей.",
+        "Biz yuzta chuchvara tugdik."
+      ],
+      "syn": [
+        "лепить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "лепить",
+        "uz": "tugmoq",
+        "fut": [
+          "слеплю",
+          "слепишь",
+          "слепит",
+          "слепим",
+          "слепите",
+          "слепят"
+        ],
+        "past": [
+          "слепил",
+          "слепила",
+          "слепило",
+          "слепили"
+        ]
+      }
+    },
+    {
+      "w": "фаршировать",
+      "p": "verb",
+      "st": "фарширова́ть",
+      "tr": "qiyma bilan to'ldirmoq",
+      "a1": [
+        "Мама фарширует перец мясом.",
+        "Onam qalampirni go'sht bilan to'ldiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "qiyma bilan to'ldirmoq",
+        "pres": [
+          "фарширую",
+          "фаршируешь",
+          "фарширует",
+          "фаршируем",
+          "фаршируете",
+          "фаршируют"
+        ],
+        "past": [
+          "фаршировал",
+          "фаршировала",
+          "фаршировало",
+          "фаршировали"
+        ]
+      }
+    },
+    {
+      "w": "утренний плов",
+      "p": "noun",
+      "g": "m",
+      "st": "у́тренний плов",
+      "tr": "nahor osh",
+      "a1": [
+        "Утренний плов едят рано утром.",
+        "Nahor oshni erta tongda yeyishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свадебный плов",
+      "p": "noun",
+      "g": "m",
+      "st": "сва́дебный плов",
+      "tr": "to'y oshi",
+      "a1": [
+        "Свадебный плов готовят в большом казане.",
+        "To'y oshini katta qozonda damlashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мампар",
+      "p": "noun",
+      "g": "m",
+      "st": "мампа́р",
+      "tr": "mampar",
+      "a1": [
+        "Мампар — суп с кусочками теста.",
+        "Mampar — xamir bo'lakchali sho'rva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "угра",
+      "p": "noun",
+      "g": "f",
+      "st": "угра́",
+      "tr": "ugra",
+      "a1": [
+        "Бабушка режет тонкую угру.",
+        "Buvim ingichka ugra kesyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "люля-кебаб",
+      "p": "noun",
+      "g": "m",
+      "st": "лю́ля-кеба́б",
+      "tr": "lula kabob",
+      "a1": [
+        "Люля-кебаб делают из фарша.",
+        "Lula kabob qiymadan qilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курт",
+      "p": "noun",
+      "g": "m",
+      "st": "курт",
+      "tr": "qurt",
+      "a1": [
+        "Дети любят солёный курт.",
+        "Bolalar sho'r qurtni yaxshi ko'rishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чакка",
+      "p": "noun",
+      "g": "f",
+      "st": "чакка́",
+      "tr": "chakki",
+      "a1": [
+        "Чакку едят с зеленью.",
+        "Chakkini ko'katlar bilan yeyishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гречневая каша",
+      "p": "noun",
+      "g": "f",
+      "st": "гре́чневая ка́ша",
+      "tr": "grechka bo'tqasi",
+      "a1": [
+        "Я ем гречневую кашу с молоком.",
+        "Men grechka bo'tqasini sut bilan yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "манная каша",
+      "p": "noun",
+      "g": "f",
+      "st": "ма́нная ка́ша",
+      "tr": "manniy bo'tqa",
+      "a1": [
+        "Детям варят манную кашу.",
+        "Bolalarga manniy bo'tqa pishirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свекольник",
+      "p": "noun",
+      "g": "m",
+      "st": "свеко́льник",
+      "tr": "lavlagi sho'rvasi",
+      "a1": [
+        "Свекольник едят холодным.",
+        "Lavlagi sho'rvasini sovuq yeyishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квашеная капуста",
+      "p": "noun",
+      "g": "f",
+      "st": "ква́шеная капу́ста",
+      "tr": "tuzlangan karam",
+      "a1": [
+        "Бабушка делает квашеную капусту.",
+        "Buvim karam tuzlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жареная картошка",
+      "p": "noun",
+      "g": "f",
+      "st": "жа́реная карто́шка",
+      "tr": "qovurilgan kartoshka",
+      "a1": [
+        "Я люблю жареную картошку.",
+        "Men qovurilgan kartoshkani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тмин",
+      "p": "noun",
+      "g": "m",
+      "st": "тмин",
+      "tr": "zira (tmin)",
+      "a1": [
+        "Тмин кладут в хлеб.",
+        "Tminni nonga solishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фаршированный",
+      "p": "adjective",
+      "st": "фарширо́ванный",
+      "tr": "qiyma solingan, to'ldirilgan",
+      "a1": [
+        "Мы ели фаршированный перец.",
+        "Biz qiyma solingan qalampir yedik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отварить",
+      "p": "verb",
+      "st": "отвари́ть",
+      "tr": "qaynatib pishirmoq",
+      "a1": [
+        "Мама отварила картошку.",
+        "Onam kartoshkani qaynatib pishirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отваривать",
+        "uz": "qaynatmoq",
+        "fut": [
+          "отварю",
+          "отваришь",
+          "отварит",
+          "отварим",
+          "отварите",
+          "отварят"
+        ],
+        "past": [
+          "отварил",
+          "отварила",
+          "отварило",
+          "отварили"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

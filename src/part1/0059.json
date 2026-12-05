@@ -1,0 +1,1788 @@
+{
+  "slug": "sewing-fabrics-jewellery",
+  "title": "Шитьё, ткани и украшения",
+  "title_uz": "Tikuvchilik, matolar va zargarlik",
+  "desc": "Sewing and knitting, fabrics and materials, parts of clothes, and jewellery: needles, threads, buttons, rings, necklaces and precious stones.",
+  "words": [
+    {
+      "w": "шитьё",
+      "p": "noun",
+      "g": "n",
+      "st": "шитьё",
+      "tr": "tikuvchilik, tikish",
+      "a1": [
+        "Шитьё — моё хобби.",
+        "Tikuvchilik — mening sevimli mashg'ulotim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "портной",
+      "p": "noun",
+      "g": "m",
+      "st": "портно́й",
+      "tr": "tikuvchi (erkak)",
+      "a1": [
+        "Портной шьёт костюм.",
+        "Tikuvchi kostyum tikyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "портниха",
+      "p": "noun",
+      "g": "f",
+      "st": "портни́ха",
+      "tr": "tikuvchi ayol",
+      "a1": [
+        "Моя тётя — портниха.",
+        "Mening xolam — tikuvchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "швея",
+      "p": "noun",
+      "g": "f",
+      "st": "швея́",
+      "tr": "tikuvchi ayol, chevar",
+      "a1": [
+        "Швея работает на фабрике.",
+        "Chevar fabrikada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нитка",
+      "p": "noun",
+      "g": "f",
+      "st": "ни́тка",
+      "tr": "ip",
+      "a1": [
+        "Дай мне белую нитку.",
+        "Menga oq ip ber."
+      ],
+      "syn": [
+        "нить"
+      ],
+      "ant": []
+    },
+    {
+      "w": "нить",
+      "p": "noun",
+      "g": "f",
+      "st": "нить",
+      "tr": "ip",
+      "a1": [
+        "Эта нить очень тонкая.",
+        "Bu ip juda ingichka."
+      ],
+      "syn": [
+        "нитка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "иголка",
+      "p": "noun",
+      "g": "f",
+      "st": "иго́лка",
+      "tr": "igna",
+      "a1": [
+        "Иголка лежит на столе.",
+        "Igna stol ustida yotibdi."
+      ],
+      "syn": [
+        "игла"
+      ],
+      "ant": []
+    },
+    {
+      "w": "игла",
+      "p": "noun",
+      "g": "f",
+      "st": "игла́",
+      "tr": "igna",
+      "a1": [
+        "Игла очень острая.",
+        "Igna juda o'tkir."
+      ],
+      "syn": [
+        "иголка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "напёрсток",
+      "p": "noun",
+      "g": "m",
+      "st": "напёрсток",
+      "tr": "angishvona",
+      "a1": [
+        "Бабушка надела напёрсток.",
+        "Buvim angishvona taqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "булавка",
+      "p": "noun",
+      "g": "f",
+      "st": "була́вка",
+      "tr": "to'g'nag'ich",
+      "a1": [
+        "Возьми эту булавку.",
+        "Bu to'g'nag'ichni ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пуговица",
+      "p": "noun",
+      "g": "f",
+      "st": "пу́говица",
+      "tr": "tugma",
+      "a1": [
+        "Пуговица упала на пол.",
+        "Tugma polga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "застёжка",
+      "p": "noun",
+      "g": "f",
+      "st": "застёжка",
+      "tr": "ilgich, qisqich",
+      "a1": [
+        "Застёжка на сумке сломалась.",
+        "Sumkadagi ilgich sinib qoldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выкройка",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́кройка",
+      "tr": "andoza (bichish andozasi)",
+      "a1": [
+        "Мама купила выкройку платья.",
+        "Onam ko'ylak andozasini sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шов",
+      "p": "noun",
+      "g": "m",
+      "st": "шов",
+      "tr": "chok",
+      "a1": [
+        "Этот шов очень ровный.",
+        "Bu chok juda tekis."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заплатка",
+      "p": "noun",
+      "g": "f",
+      "st": "запла́тка",
+      "tr": "yamoq",
+      "a1": [
+        "На брюках новая заплатка.",
+        "Shimda yangi yamoq bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лоскут",
+      "p": "noun",
+      "g": "m",
+      "st": "лоску́т",
+      "tr": "latta, mato parchasi",
+      "a1": [
+        "Это красивый лоскут шёлка.",
+        "Bu chiroyli ipak parchasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дырка",
+      "p": "noun",
+      "g": "f",
+      "st": "ды́рка",
+      "tr": "teshik",
+      "a1": [
+        "На носке дырка.",
+        "Paypoqda teshik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подкладка",
+      "p": "noun",
+      "g": "f",
+      "st": "подкла́дка",
+      "tr": "astar",
+      "a1": [
+        "У пальто тёплая подкладка.",
+        "Paltoning astari issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мерка",
+      "p": "noun",
+      "g": "f",
+      "st": "ме́рка",
+      "tr": "o'lchov (kiyim uchun)",
+      "a1": [
+        "Портной снял мерку.",
+        "Tikuvchi o'lchov oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "примерка",
+      "p": "noun",
+      "g": "f",
+      "st": "приме́рка",
+      "tr": "kiyib ko'rish",
+      "a1": [
+        "Примерка будет завтра.",
+        "Kiyib ko'rish ertaga bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "манекен",
+      "p": "noun",
+      "g": "m",
+      "st": "манеке́н",
+      "tr": "maneken",
+      "a1": [
+        "Платье висит на манекене.",
+        "Ko'ylak manekenda osilib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вышивка",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́шивка",
+      "tr": "kashta",
+      "a1": [
+        "На платье красивая вышивка.",
+        "Ko'ylakda chiroyli kashta bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кружево",
+      "p": "noun",
+      "g": "n",
+      "st": "кру́жево",
+      "tr": "to'r, kruzheva",
+      "a1": [
+        "Это кружево очень красивое.",
+        "Bu to'r juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "швейная машина",
+      "p": "phrase",
+      "st": "шве́йная маши́на",
+      "tr": "tikuv mashinasi",
+      "a1": [
+        "У мамы есть швейная машина.",
+        "Onamning tikuv mashinasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спица",
+      "p": "noun",
+      "g": "f",
+      "st": "спи́ца",
+      "tr": "to'qish ignasi, spitsa",
+      "a1": [
+        "Бабушка вяжет на спицах.",
+        "Buvim spitsada to'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пряжа",
+      "p": "noun",
+      "g": "f",
+      "st": "пря́жа",
+      "tr": "to'qish ipi",
+      "a1": [
+        "Я купила синюю пряжу.",
+        "Men ko'k to'qish ipi sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клубок",
+      "p": "noun",
+      "g": "m",
+      "st": "клубо́к",
+      "tr": "ip koptogi",
+      "a1": [
+        "Кошка играет с клубком.",
+        "Mushuk ip koptogi bilan o'ynayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рулон",
+      "p": "noun",
+      "g": "m",
+      "st": "руло́н",
+      "tr": "o'ram, rulon",
+      "a1": [
+        "Я купила рулон ткани.",
+        "Men bir o'ram mato sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шёлк",
+      "p": "noun",
+      "g": "m",
+      "st": "шёлк",
+      "tr": "ipak",
+      "a1": [
+        "Шёлк очень мягкий.",
+        "Ipak juda yumshoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лён",
+      "p": "noun",
+      "g": "m",
+      "st": "лён",
+      "tr": "zig'ir (mato)",
+      "a1": [
+        "Летом удобно носить лён.",
+        "Yozda zig'ir mato kiyish qulay."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бархат",
+      "p": "noun",
+      "g": "m",
+      "st": "ба́рхат",
+      "tr": "baxmal",
+      "a1": [
+        "Бархат мягкий и тёплый.",
+        "Baxmal yumshoq va issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мех",
+      "p": "noun",
+      "g": "m",
+      "st": "мех",
+      "tr": "mo'yna",
+      "a1": [
+        "Эта шапка из меха.",
+        "Bu telpak mo'ynadan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ситец",
+      "p": "noun",
+      "g": "m",
+      "st": "си́тец",
+      "tr": "chit",
+      "a1": [
+        "Это платье из ситца.",
+        "Bu ko'ylak chitdan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "атлас",
+      "p": "noun",
+      "g": "m",
+      "st": "атла́с",
+      "tr": "atlas (mato)",
+      "a1": [
+        "Узбекский атлас очень яркий.",
+        "O'zbek atlasi juda yorqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трикотаж",
+      "p": "noun",
+      "g": "m",
+      "st": "трикота́ж",
+      "tr": "trikotaj",
+      "a1": [
+        "Я люблю мягкий трикотаж.",
+        "Men yumshoq trikotajni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "синтетика",
+      "p": "noun",
+      "g": "f",
+      "st": "синте́тика",
+      "tr": "sintetika",
+      "a1": [
+        "Летом синтетика неудобна.",
+        "Yozda sintetika noqulay."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джинса",
+      "p": "noun",
+      "g": "f",
+      "st": "джинса́",
+      "tr": "jinsi mato",
+      "a1": [
+        "Эта куртка из джинсы.",
+        "Bu kurtka jinsi matodan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шёлковый",
+      "p": "adjective",
+      "st": "шёлковый",
+      "tr": "ipak",
+      "a1": [
+        "Она купила шёлковый платок.",
+        "U ipak ro'mol sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "льняной",
+      "p": "adjective",
+      "st": "льняно́й",
+      "tr": "zig'ir matodan qilingan",
+      "a1": [
+        "Это льняная скатерть.",
+        "Bu zig'ir matodan dasturxon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бархатный",
+      "p": "adjective",
+      "st": "ба́рхатный",
+      "tr": "baxmal",
+      "a1": [
+        "Мне нравится бархатное платье.",
+        "Menga baxmal ko'ylak yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "меховой",
+      "p": "adjective",
+      "st": "мехово́й",
+      "tr": "mo'ynali",
+      "a1": [
+        "Это тёплая меховая шапка.",
+        "Bu issiq mo'ynali telpak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "джинсовый",
+      "p": "adjective",
+      "st": "джинсо́вый",
+      "tr": "jinsi",
+      "a1": [
+        "У него джинсовая куртка.",
+        "Uning jinsi kurtkasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вязаный",
+      "p": "adjective",
+      "st": "вя́заный",
+      "tr": "to'qilgan",
+      "a1": [
+        "Бабушка подарила вязаные носки.",
+        "Buvim to'qilgan paypoq sovg'a qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "швейный",
+      "p": "adjective",
+      "st": "шве́йный",
+      "tr": "tikuv, tikuvchilik",
+      "a1": [
+        "Это швейная фабрика.",
+        "Bu tikuv fabrikasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сшить",
+      "p": "verb",
+      "st": "сшить",
+      "tr": "tikmoq, tikib chiqmoq",
+      "a1": [
+        "Мама сшила мне платье.",
+        "Onam menga ko'ylak tikdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "шить",
+        "uz": "tikmoq",
+        "fut": [
+          "сошью",
+          "сошьёшь",
+          "сошьёт",
+          "сошьём",
+          "сошьёте",
+          "сошьют"
+        ],
+        "past": [
+          "сшил",
+          "сшила",
+          "сшило",
+          "сшили"
+        ]
+      }
+    },
+    {
+      "w": "пришивать",
+      "p": "verb",
+      "st": "пришива́ть",
+      "tr": "qadamoq, tikib qo'ymoq",
+      "a1": [
+        "Я пришиваю пуговицу.",
+        "Men tugma qadayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пришить",
+        "uz": "qadamoq",
+        "pres": [
+          "пришиваю",
+          "пришиваешь",
+          "пришивает",
+          "пришиваем",
+          "пришиваете",
+          "пришивают"
+        ],
+        "past": [
+          "пришивал",
+          "пришивала",
+          "пришивало",
+          "пришивали"
+        ]
+      }
+    },
+    {
+      "w": "пришить",
+      "p": "verb",
+      "st": "приши́ть",
+      "tr": "qadamoq, tikib qo'ymoq",
+      "a1": [
+        "Мама пришила пуговицу.",
+        "Onam tugmani qadadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пришивать",
+        "uz": "qadamoq",
+        "fut": [
+          "пришью",
+          "пришьёшь",
+          "пришьёт",
+          "пришьём",
+          "пришьёте",
+          "пришьют"
+        ],
+        "past": [
+          "пришил",
+          "пришила",
+          "пришило",
+          "пришили"
+        ]
+      }
+    },
+    {
+      "w": "зашивать",
+      "p": "verb",
+      "st": "зашива́ть",
+      "tr": "tikib qo'ymoq (teshikni)",
+      "a1": [
+        "Бабушка зашивает дырку.",
+        "Buvim teshikni tikib qo'yyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "зашить",
+        "uz": "tikib qo'ymoq",
+        "pres": [
+          "зашиваю",
+          "зашиваешь",
+          "зашивает",
+          "зашиваем",
+          "зашиваете",
+          "зашивают"
+        ],
+        "past": [
+          "зашивал",
+          "зашивала",
+          "зашивало",
+          "зашивали"
+        ]
+      }
+    },
+    {
+      "w": "зашить",
+      "p": "verb",
+      "st": "заши́ть",
+      "tr": "tikib qo'ymoq (teshikni)",
+      "a1": [
+        "Я зашила карман.",
+        "Men cho'ntakni tikib qo'ydim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "зашивать",
+        "uz": "tikib qo'ymoq",
+        "fut": [
+          "зашью",
+          "зашьёшь",
+          "зашьёт",
+          "зашьём",
+          "зашьёте",
+          "зашьют"
+        ],
+        "past": [
+          "зашил",
+          "зашила",
+          "зашило",
+          "зашили"
+        ]
+      }
+    },
+    {
+      "w": "вышивать",
+      "p": "verb",
+      "st": "вышива́ть",
+      "tr": "kashta tikmoq",
+      "a1": [
+        "Бабушка вышивает цветы.",
+        "Buvim gul kashta qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вышить",
+        "uz": "kashta tikmoq",
+        "pres": [
+          "вышиваю",
+          "вышиваешь",
+          "вышивает",
+          "вышиваем",
+          "вышиваете",
+          "вышивают"
+        ],
+        "past": [
+          "вышивал",
+          "вышивала",
+          "вышивало",
+          "вышивали"
+        ]
+      }
+    },
+    {
+      "w": "вышить",
+      "p": "verb",
+      "st": "вы́шить",
+      "tr": "kashta tikmoq",
+      "a1": [
+        "Она вышила красивый узор.",
+        "U chiroyli naqsh kashta qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вышивать",
+        "uz": "kashta tikmoq",
+        "fut": [
+          "вышью",
+          "вышьешь",
+          "вышьет",
+          "вышьем",
+          "вышьете",
+          "вышьют"
+        ],
+        "past": [
+          "вышил",
+          "вышила",
+          "вышило",
+          "вышили"
+        ]
+      }
+    },
+    {
+      "w": "вязать",
+      "p": "verb",
+      "st": "вяза́ть",
+      "tr": "to'qimoq",
+      "a1": [
+        "Бабушка вяжет шарф.",
+        "Buvim sharf to'qiyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "связать",
+        "uz": "to'qimoq",
+        "pres": [
+          "вяжу",
+          "вяжешь",
+          "вяжет",
+          "вяжем",
+          "вяжете",
+          "вяжут"
+        ],
+        "past": [
+          "вязал",
+          "вязала",
+          "вязало",
+          "вязали"
+        ]
+      }
+    },
+    {
+      "w": "связать",
+      "p": "verb",
+      "st": "связа́ть",
+      "tr": "to'qimoq, to'qib chiqmoq",
+      "a1": [
+        "Мама связала мне свитер.",
+        "Onam menga sviter to'qidi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вязать",
+        "uz": "to'qimoq",
+        "fut": [
+          "свяжу",
+          "свяжешь",
+          "свяжет",
+          "свяжем",
+          "свяжете",
+          "свяжут"
+        ],
+        "past": [
+          "связал",
+          "связала",
+          "связало",
+          "связали"
+        ]
+      }
+    },
+    {
+      "w": "кроить",
+      "p": "verb",
+      "st": "крои́ть",
+      "tr": "bichmoq",
+      "a1": [
+        "Портной кроит ткань.",
+        "Tikuvchi mato bichyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "раскроить",
+        "uz": "bichmoq",
+        "pres": [
+          "крою",
+          "кроишь",
+          "кроит",
+          "кроим",
+          "кроите",
+          "кроят"
+        ],
+        "past": [
+          "кроил",
+          "кроила",
+          "кроило",
+          "кроили"
+        ]
+      }
+    },
+    {
+      "w": "раскроить",
+      "p": "verb",
+      "st": "раскрои́ть",
+      "tr": "bichmoq, bichib chiqmoq",
+      "a1": [
+        "Она раскроила новое платье.",
+        "U yangi ko'ylakni bichdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "кроить",
+        "uz": "bichmoq",
+        "fut": [
+          "раскрою",
+          "раскроишь",
+          "раскроит",
+          "раскроим",
+          "раскроите",
+          "раскроят"
+        ],
+        "past": [
+          "раскроил",
+          "раскроила",
+          "раскроило",
+          "раскроили"
+        ]
+      }
+    },
+    {
+      "w": "штопать",
+      "p": "verb",
+      "st": "што́пать",
+      "tr": "yamamoq",
+      "a1": [
+        "Бабушка штопает носки.",
+        "Buvim paypoqlarni yamayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "заштопать",
+        "uz": "yamamoq",
+        "pres": [
+          "штопаю",
+          "штопаешь",
+          "штопает",
+          "штопаем",
+          "штопаете",
+          "штопают"
+        ],
+        "past": [
+          "штопал",
+          "штопала",
+          "штопало",
+          "штопали"
+        ]
+      }
+    },
+    {
+      "w": "заштопать",
+      "p": "verb",
+      "st": "зашто́пать",
+      "tr": "yamab qo'ymoq",
+      "a1": [
+        "Я заштопала дырку.",
+        "Men teshikni yamab qo'ydim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "штопать",
+        "uz": "yamab qo'ymoq",
+        "fut": [
+          "заштопаю",
+          "заштопаешь",
+          "заштопает",
+          "заштопаем",
+          "заштопаете",
+          "заштопают"
+        ],
+        "past": [
+          "заштопал",
+          "заштопала",
+          "заштопало",
+          "заштопали"
+        ]
+      }
+    },
+    {
+      "w": "порвать",
+      "p": "verb",
+      "st": "порва́ть",
+      "tr": "yirtmoq",
+      "a1": [
+        "Я порвал рубашку.",
+        "Men ko'ylakni yirtib oldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "рвать",
+        "uz": "yirtmoq",
+        "fut": [
+          "порву",
+          "порвёшь",
+          "порвёт",
+          "порвём",
+          "порвёте",
+          "порвут"
+        ],
+        "past": [
+          "порвал",
+          "порвала",
+          "порвало",
+          "порвали"
+        ]
+      }
+    },
+    {
+      "w": "укоротить",
+      "p": "verb",
+      "st": "укороти́ть",
+      "tr": "kalta qilmoq, kaltalatmoq",
+      "a1": [
+        "Портной укоротил брюки.",
+        "Tikuvchi shimni kalta qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "укорачивать",
+        "uz": "kalta qilmoq",
+        "fut": [
+          "укорочу",
+          "укоротишь",
+          "укоротит",
+          "укоротим",
+          "укоротите",
+          "укоротят"
+        ],
+        "past": [
+          "укоротил",
+          "укоротила",
+          "укоротило",
+          "укоротили"
+        ]
+      }
+    },
+    {
+      "w": "застёгивать",
+      "p": "verb",
+      "st": "застёгивать",
+      "tr": "tugmalamoq, qadamoq",
+      "a1": [
+        "Он застёгивает пуговицы.",
+        "U tugmalarini qadayapti."
+      ],
+      "syn": [],
+      "ant": [
+        "расстёгивать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "застегнуть",
+        "uz": "tugmalamoq",
+        "pres": [
+          "застёгиваю",
+          "застёгиваешь",
+          "застёгивает",
+          "застёгиваем",
+          "застёгиваете",
+          "застёгивают"
+        ],
+        "past": [
+          "застёгивал",
+          "застёгивала",
+          "застёгивало",
+          "застёгивали"
+        ]
+      }
+    },
+    {
+      "w": "застегнуть",
+      "p": "verb",
+      "st": "застегну́ть",
+      "tr": "tugmalamoq, qadamoq",
+      "a1": [
+        "Застегни куртку, холодно.",
+        "Kurtkangni tugmala, sovuq."
+      ],
+      "syn": [],
+      "ant": [
+        "расстегнуть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "застёгивать",
+        "uz": "tugmalamoq",
+        "fut": [
+          "застегну",
+          "застегнёшь",
+          "застегнёт",
+          "застегнём",
+          "застегнёте",
+          "застегнут"
+        ],
+        "past": [
+          "застегнул",
+          "застегнула",
+          "застегнуло",
+          "застегнули"
+        ]
+      }
+    },
+    {
+      "w": "расстегнуть",
+      "p": "verb",
+      "st": "расстегну́ть",
+      "tr": "tugmasini yechmoq",
+      "a1": [
+        "Он расстегнул пиджак.",
+        "U pidjak tugmalarini yechdi."
+      ],
+      "syn": [],
+      "ant": [
+        "застегнуть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "расстёгивать",
+        "uz": "tugmasini yechmoq",
+        "fut": [
+          "расстегну",
+          "расстегнёшь",
+          "расстегнёт",
+          "расстегнём",
+          "расстегнёте",
+          "расстегнут"
+        ],
+        "past": [
+          "расстегнул",
+          "расстегнула",
+          "расстегнуло",
+          "расстегнули"
+        ]
+      }
+    },
+    {
+      "w": "вдеть",
+      "p": "verb",
+      "st": "вдеть",
+      "tr": "o'tkazmoq (ipni ignaga)",
+      "a1": [
+        "Я вдела нитку в иголку.",
+        "Men ipni ignaga o'tkazdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вдевать",
+        "uz": "o'tkazmoq",
+        "fut": [
+          "вдену",
+          "вденешь",
+          "вденет",
+          "вденем",
+          "вденете",
+          "вденут"
+        ],
+        "past": [
+          "вдел",
+          "вдела",
+          "вдело",
+          "вдели"
+        ]
+      }
+    },
+    {
+      "w": "уколоться",
+      "p": "verb",
+      "st": "уколо́ться",
+      "tr": "sanchilib olmoq",
+      "a1": [
+        "Я укололась иголкой.",
+        "Qo'limga igna sanchildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "колоться",
+        "uz": "sanchilib olmoq",
+        "fut": [
+          "уколюсь",
+          "уколешься",
+          "уколется",
+          "уколемся",
+          "уколетесь",
+          "уколются"
+        ],
+        "past": [
+          "укололся",
+          "укололась",
+          "укололось",
+          "укололись"
+        ]
+      }
+    },
+    {
+      "w": "перстень",
+      "p": "noun",
+      "g": "m",
+      "st": "пе́рстень",
+      "tr": "ko'zli uzuk",
+      "a1": [
+        "Дедушка носит золотой перстень.",
+        "Bobom tilla uzuk taqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "серьги",
+      "p": "noun",
+      "g": "pl",
+      "st": "се́рьги",
+      "tr": "sirg'a, zirak",
+      "a1": [
+        "Мама надела серьги.",
+        "Onam sirg'alarini taqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ожерелье",
+      "p": "noun",
+      "g": "n",
+      "st": "ожере́лье",
+      "tr": "marjon, bo'yinbog'",
+      "a1": [
+        "Это ожерелье из жемчуга.",
+        "Bu marvarid marjon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бусы",
+      "p": "noun",
+      "g": "pl",
+      "st": "бу́сы",
+      "tr": "munchoq",
+      "a1": [
+        "У девочки красные бусы.",
+        "Qizchada qizil munchoq bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бусина",
+      "p": "noun",
+      "g": "f",
+      "st": "буси́на",
+      "tr": "munchoq donasi",
+      "a1": [
+        "Бусина упала на пол.",
+        "Munchoq donasi polga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "браслет",
+      "p": "noun",
+      "g": "m",
+      "st": "брасле́т",
+      "tr": "bilaguzuk",
+      "a1": [
+        "Она носит серебряный браслет.",
+        "U kumush bilaguzuk taqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цепочка",
+      "p": "noun",
+      "g": "f",
+      "st": "цепо́чка",
+      "tr": "zanjir (bo'yinga taqiladigan)",
+      "a1": [
+        "У него золотая цепочка.",
+        "Uning tilla zanjiri bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кулон",
+      "p": "noun",
+      "g": "m",
+      "st": "куло́н",
+      "tr": "kulon, osma bezak",
+      "a1": [
+        "Мне подарили красивый кулон.",
+        "Menga chiroyli kulon sovg'a qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "брошь",
+      "p": "noun",
+      "g": "f",
+      "st": "брошь",
+      "tr": "brosh",
+      "a1": [
+        "На платье красивая брошь.",
+        "Ko'ylakda chiroyli brosh bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "запонки",
+      "p": "noun",
+      "g": "pl",
+      "st": "за́понки",
+      "tr": "manjet tugmalari",
+      "a1": [
+        "Папа носит запонки.",
+        "Dadam manjet tugmalarini taqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жемчуг",
+      "p": "noun",
+      "g": "m",
+      "st": "же́мчуг",
+      "tr": "marvarid",
+      "a1": [
+        "Жемчуг очень красивый.",
+        "Marvarid juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бриллиант",
+      "p": "noun",
+      "g": "m",
+      "st": "бриллиа́нт",
+      "tr": "brilliant",
+      "a1": [
+        "В кольце большой бриллиант.",
+        "Uzukda katta brilliant bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "изумруд",
+      "p": "noun",
+      "g": "m",
+      "st": "изумру́д",
+      "tr": "zumrad",
+      "a1": [
+        "Изумруд зелёного цвета.",
+        "Zumrad yashil rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рубин",
+      "p": "noun",
+      "g": "m",
+      "st": "руби́н",
+      "tr": "yoqut",
+      "a1": [
+        "Рубин — красный камень.",
+        "Yoqut — qizil tosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "драгоценность",
+      "p": "noun",
+      "g": "f",
+      "st": "драгоце́нность",
+      "tr": "qimmatbaho buyum, taqinchoq",
+      "a1": [
+        "Мама хранит драгоценности дома.",
+        "Onam qimmatbaho buyumlarni uyda saqlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ювелир",
+      "p": "noun",
+      "g": "m",
+      "st": "ювели́р",
+      "tr": "zargar",
+      "a1": [
+        "Ювелир сделал красивое кольцо.",
+        "Zargar chiroyli uzuk yasadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ювелирный",
+      "p": "adjective",
+      "st": "ювели́рный",
+      "tr": "zargarlik",
+      "a1": [
+        "Это новый ювелирный магазин.",
+        "Bu yangi zargarlik do'koni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бижутерия",
+      "p": "noun",
+      "g": "f",
+      "st": "бижуте́рия",
+      "tr": "bijuteriya, arzon taqinchoq",
+      "a1": [
+        "Она любит яркую бижутерию.",
+        "U yorqin bijuteriyani yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шкатулка",
+      "p": "noun",
+      "g": "f",
+      "st": "шкату́лка",
+      "tr": "quticha (taqinchoq qutisi)",
+      "a1": [
+        "Серьги лежат в шкатулке.",
+        "Sirg'alar qutichada yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сапфир",
+      "p": "noun",
+      "g": "m",
+      "st": "сапфи́р",
+      "tr": "sapfir, ko'k yoqut",
+      "a1": [
+        "Сапфир — синий камень.",
+        "Sapfir — ko'k tosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медальон",
+      "p": "noun",
+      "g": "m",
+      "st": "медальо́н",
+      "tr": "medalyon",
+      "a1": [
+        "В медальоне фото мамы.",
+        "Medalyonda onamning surati bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жемчужина",
+      "p": "noun",
+      "g": "f",
+      "st": "жемчу́жина",
+      "tr": "marvarid donasi",
+      "a1": [
+        "Это большая белая жемчужина.",
+        "Bu katta oq marvarid donasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бисер",
+      "p": "noun",
+      "g": "m",
+      "st": "би́сер",
+      "tr": "mayda munchoq, biser",
+      "a1": [
+        "Она вышивает бисером.",
+        "U biser bilan kashta tikyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "складка",
+      "p": "noun",
+      "g": "f",
+      "st": "скла́дка",
+      "tr": "burma, taxlam",
+      "a1": [
+        "На юбке много складок.",
+        "Yubkada burmalar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стежок",
+      "p": "noun",
+      "g": "m",
+      "st": "стежо́к",
+      "tr": "chok (bitta), qavim",
+      "a1": [
+        "Сделай маленький стежок.",
+        "Kichkina chok tik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "замша",
+      "p": "noun",
+      "g": "f",
+      "st": "за́мша",
+      "tr": "zamsha",
+      "a1": [
+        "Эти туфли из замши.",
+        "Bu tuflilar zamshadan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кашемир",
+      "p": "noun",
+      "g": "m",
+      "st": "кашеми́р",
+      "tr": "kashmir (mato)",
+      "a1": [
+        "Шарф из кашемира очень тёплый.",
+        "Kashmir sharf juda issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подшивать",
+      "p": "verb",
+      "st": "подшива́ть",
+      "tr": "etagini bukib tikmoq",
+      "a1": [
+        "Портниха подшивает юбку.",
+        "Tikuvchi yubkaning etagini bukib tikyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подшить",
+        "uz": "etagini bukib tikmoq",
+        "pres": [
+          "подшиваю",
+          "подшиваешь",
+          "подшивает",
+          "подшиваем",
+          "подшиваете",
+          "подшивают"
+        ],
+        "past": [
+          "подшивал",
+          "подшивала",
+          "подшивало",
+          "подшивали"
+        ]
+      }
+    },
+    {
+      "w": "подшить",
+      "p": "verb",
+      "st": "подши́ть",
+      "tr": "etagini bukib tikmoq",
+      "a1": [
+        "Мама подшила мне брюки.",
+        "Onam shimimning pochasini bukib tikdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "подшивать",
+        "uz": "etagini bukib tikmoq",
+        "fut": [
+          "подошью",
+          "подошьёшь",
+          "подошьёт",
+          "подошьём",
+          "подошьёте",
+          "подошьют"
+        ],
+        "past": [
+          "подшил",
+          "подшила",
+          "подшило",
+          "подшили"
+        ]
+      }
+    },
+    {
+      "w": "вельвет",
+      "p": "noun",
+      "g": "m",
+      "st": "вельве́т",
+      "tr": "velvet (mato)",
+      "a1": [
+        "У меня брюки из вельвета.",
+        "Mening velvet shimim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нашивка",
+      "p": "noun",
+      "g": "f",
+      "st": "наши́вка",
+      "tr": "yamoq-belgi, nashivka",
+      "a1": [
+        "На куртке яркая нашивка.",
+        "Kurtkada yorqin nashivka bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диадема",
+      "p": "noun",
+      "g": "f",
+      "st": "диаде́ма",
+      "tr": "diadema, toj-bezak",
+      "a1": [
+        "Невеста надела диадему.",
+        "Kelin diadema taqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оборка",
+      "p": "noun",
+      "g": "f",
+      "st": "обо́рка",
+      "tr": "burma, jiyak",
+      "a1": [
+        "На юбке белая оборка.",
+        "Yubkada oq burma bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "липучка",
+      "p": "noun",
+      "g": "f",
+      "st": "липу́чка",
+      "tr": "yopishqoq ilgich, lipuchka",
+      "a1": [
+        "На кроссовках липучки.",
+        "Krossovkalarda lipuchka bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "атласный",
+      "p": "adjective",
+      "st": "атла́сный",
+      "tr": "atlas",
+      "a1": [
+        "Она надела атласное платье.",
+        "U atlas ko'ylak kiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кружевной",
+      "p": "adjective",
+      "st": "кружевно́й",
+      "tr": "to'rli, kruzhevali",
+      "a1": [
+        "Это красивая кружевная блузка.",
+        "Bu chiroyli to'rli bluzka."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "замшевый",
+      "p": "adjective",
+      "st": "за́мшевый",
+      "tr": "zamsha",
+      "a1": [
+        "У меня замшевые туфли.",
+        "Mening zamsha tuflim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "распороть",
+      "p": "verb",
+      "st": "распоро́ть",
+      "tr": "so'kmoq (chokni)",
+      "a1": [
+        "Портниха распорола шов.",
+        "Tikuvchi chokni so'kdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пороть",
+        "uz": "so'kmoq",
+        "fut": [
+          "распорю",
+          "распорешь",
+          "распорет",
+          "распорем",
+          "распорете",
+          "распорют"
+        ],
+        "past": [
+          "распорол",
+          "распорола",
+          "распороло",
+          "распороли"
+        ]
+      }
+    },
+    {
+      "w": "ушить",
+      "p": "verb",
+      "st": "уши́ть",
+      "tr": "torroq qilib tikmoq",
+      "a1": [
+        "Портниха ушила мне платье.",
+        "Tikuvchi ko'ylagimni torroq qilib tikdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "ушивать",
+        "uz": "torroq qilib tikmoq",
+        "fut": [
+          "ушью",
+          "ушьёшь",
+          "ушьёт",
+          "ушьём",
+          "ушьёте",
+          "ушьют"
+        ],
+        "past": [
+          "ушил",
+          "ушила",
+          "ушило",
+          "ушили"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "расстёгивать": {
+      "p": "verb",
+      "st": "расстёгивать",
+      "tr": "tugmasini yechmoq"
+    }
+  }
+}

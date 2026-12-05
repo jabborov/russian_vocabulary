@@ -1,0 +1,1676 @@
+{
+  "slug": "hotel-and-service",
+  "title": "Гостиница и сервис",
+  "title_uz": "Mehmonxona va xizmat",
+  "desc": "Hotels and service: reception, rooms and their equipment, booking, check-in and check-out, staff, prices and complaints.",
+  "words": [
+    {
+      "w": "портье",
+      "p": "noun",
+      "g": "m",
+      "st": "портье́",
+      "tr": "portye (mehmonxona navbatchisi)",
+      "a1": [
+        "Портье работает ночью.",
+        "Portye kechasi ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горничная",
+      "p": "noun",
+      "g": "f",
+      "st": "го́рничная",
+      "tr": "xona tozalovchi xodima",
+      "a1": [
+        "Горничная убирает номер.",
+        "Xodima xonani tozalayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "швейцар",
+      "p": "noun",
+      "g": "m",
+      "st": "швейца́р",
+      "tr": "eshik og'asi, shveytsar",
+      "a1": [
+        "Швейцар открыл нам дверь.",
+        "Eshik og'asi bizga eshikni ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "носильщик",
+      "p": "noun",
+      "g": "m",
+      "st": "носи́льщик",
+      "tr": "hammol, yuk tashuvchi",
+      "a1": [
+        "Носильщик несёт наши чемоданы.",
+        "Hammol chamadonlarimizni ko'taryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "консьерж",
+      "p": "noun",
+      "g": "m",
+      "st": "консье́рж",
+      "tr": "konsyerj",
+      "a1": [
+        "Консьерж знает все рестораны.",
+        "Konsyerj hamma restoranlarni biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "управляющий",
+      "p": "noun",
+      "g": "m",
+      "st": "управля́ющий",
+      "tr": "boshqaruvchi",
+      "a1": [
+        "Я хочу поговорить с управляющим.",
+        "Men boshqaruvchi bilan gaplashmoqchiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "постоялец",
+      "p": "noun",
+      "g": "m",
+      "st": "постоя́лец",
+      "tr": "mehmonxonada yashovchi, mijoz",
+      "a1": [
+        "Постоялец попросил ещё одно полотенце.",
+        "Mehmon yana bitta sochiq so'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бронь",
+      "p": "noun",
+      "g": "f",
+      "st": "бронь",
+      "tr": "bron",
+      "a1": [
+        "У меня есть бронь.",
+        "Mening bronim bor."
+      ],
+      "syn": [
+        "бронирование"
+      ],
+      "ant": []
+    },
+    {
+      "w": "бронирование",
+      "p": "noun",
+      "g": "n",
+      "st": "брони́рование",
+      "tr": "bron qilish",
+      "a1": [
+        "Бронирование прошло успешно.",
+        "Bron qilish muvaffaqiyatli o'tdi."
+      ],
+      "syn": [
+        "бронь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "заселение",
+      "p": "noun",
+      "g": "n",
+      "st": "заселе́ние",
+      "tr": "joylashish (mehmonxonaga)",
+      "a1": [
+        "Заселение начинается в два часа.",
+        "Joylashish soat ikkida boshlanadi."
+      ],
+      "syn": [],
+      "ant": [
+        "выезд"
+      ]
+    },
+    {
+      "w": "обслуживание номеров",
+      "p": "phrase",
+      "st": "обслу́живание номеро́в",
+      "tr": "xonaga xizmat ko'rsatish",
+      "a1": [
+        "Я позвонил в обслуживание номеров.",
+        "Men xonaga xizmat ko'rsatish bo'limiga qo'ng'iroq qildim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "претензия",
+      "p": "noun",
+      "g": "f",
+      "st": "прете́нзия",
+      "tr": "e'tiroz, da'vo",
+      "a1": [
+        "У гостя претензия к номеру.",
+        "Mehmonning xonaga e'tirozi bor."
+      ],
+      "syn": [
+        "жалоба"
+      ],
+      "ant": []
+    },
+    {
+      "w": "книга жалоб",
+      "p": "phrase",
+      "st": "кни́га жа́лоб",
+      "tr": "shikoyatlar daftari",
+      "a1": [
+        "Дайте мне книгу жалоб.",
+        "Menga shikoyatlar daftarini bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "компенсация",
+      "p": "noun",
+      "g": "f",
+      "st": "компенса́ция",
+      "tr": "kompensatsiya, tovon",
+      "a1": [
+        "Отель дал нам компенсацию.",
+        "Mehmonxona bizga kompensatsiya berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "люкс",
+      "p": "noun",
+      "g": "m",
+      "st": "люкс",
+      "tr": "lyuks (xona)",
+      "a1": [
+        "Мы жили в номере люкс.",
+        "Biz lyuks xonada yashadik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мини-бар",
+      "p": "noun",
+      "g": "m",
+      "st": "ми́ни-бар",
+      "tr": "mini-bar",
+      "a1": [
+        "В мини-баре есть вода.",
+        "Mini-barda suv bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "простыня",
+      "p": "noun",
+      "g": "f",
+      "st": "простыня́",
+      "tr": "choyshab",
+      "a1": [
+        "Горничная поменяла простыню.",
+        "Xodima choyshabni almashtirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ключ-карта",
+      "p": "noun",
+      "g": "f",
+      "st": "ключ-ка́рта",
+      "tr": "kalit-karta",
+      "a1": [
+        "Ключ-карта не работает.",
+        "Kalit-karta ishlamayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "не беспокоить",
+      "p": "phrase",
+      "st": "не беспоко́ить",
+      "tr": "bezovta qilmang",
+      "a1": [
+        "Я повесил табличку «Не беспокоить».",
+        "Men «Bezovta qilmang» lavhachasini osdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вестибюль",
+      "p": "noun",
+      "g": "m",
+      "st": "вестибю́ль",
+      "tr": "vestibyul, kirish zali",
+      "a1": [
+        "Мы ждём в вестибюле.",
+        "Biz vestibyulda kutyapmiz."
+      ],
+      "syn": [
+        "холл"
+      ],
+      "ant": []
+    },
+    {
+      "w": "хостел",
+      "p": "noun",
+      "g": "m",
+      "st": "хо́стел",
+      "tr": "xostel",
+      "a1": [
+        "Студенты живут в хостеле.",
+        "Talabalar xostelda yashashadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мотель",
+      "p": "noun",
+      "g": "m",
+      "st": "моте́ль",
+      "tr": "motel",
+      "a1": [
+        "Мы ночевали в мотеле.",
+        "Biz motelda tunadik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гостевой дом",
+      "p": "phrase",
+      "st": "гостево́й дом",
+      "tr": "mehmon uyi",
+      "a1": [
+        "Мы сняли гостевой дом.",
+        "Biz mehmon uyini ijaraga oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пансионат",
+      "p": "noun",
+      "g": "m",
+      "st": "пансиона́т",
+      "tr": "pansionat, dam olish uyi",
+      "a1": [
+        "Летом мы отдыхали в пансионате.",
+        "Yozda biz pansionatda dam oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "санаторий",
+      "p": "noun",
+      "g": "m",
+      "st": "санато́рий",
+      "tr": "sanatoriy",
+      "a1": [
+        "Бабушка поехала в санаторий.",
+        "Buvim sanatoriyga ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "база отдыха",
+      "p": "phrase",
+      "st": "ба́за о́тдыха",
+      "tr": "dam olish maskani",
+      "a1": [
+        "Мы поехали на базу отдыха.",
+        "Biz dam olish maskaniga bordik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проживание",
+      "p": "noun",
+      "g": "n",
+      "st": "прожива́ние",
+      "tr": "yashash, turish",
+      "a1": [
+        "Проживание стоит сто долларов.",
+        "Turish yuz dollar turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предоплата",
+      "p": "noun",
+      "g": "f",
+      "st": "предопла́та",
+      "tr": "oldindan to'lov",
+      "a1": [
+        "Нужна предоплата за одну ночь.",
+        "Bir kecha uchun oldindan to'lov kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отмена",
+      "p": "noun",
+      "g": "f",
+      "st": "отме́на",
+      "tr": "bekor qilish",
+      "a1": [
+        "Отмена брони бесплатная.",
+        "Bronni bekor qilish bepul."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подтверждение",
+      "p": "noun",
+      "g": "n",
+      "st": "подтвержде́ние",
+      "tr": "tasdiq",
+      "a1": [
+        "Я получил подтверждение по почте.",
+        "Men pochta orqali tasdiq oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продление",
+      "p": "noun",
+      "g": "n",
+      "st": "продле́ние",
+      "tr": "uzaytirish",
+      "a1": [
+        "Продление стоит недорого.",
+        "Uzaytirish qimmat emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "размещение",
+      "p": "noun",
+      "g": "n",
+      "st": "размеще́ние",
+      "tr": "joylashtirish, joylashish",
+      "a1": [
+        "Размещение гостей начинается утром.",
+        "Mehmonlarni joylashtirish ertalab boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удобства",
+      "p": "noun",
+      "g": "pl",
+      "st": "удо́бства",
+      "tr": "qulayliklar",
+      "a1": [
+        "В номере есть все удобства.",
+        "Xonada barcha qulayliklar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комфорт",
+      "p": "noun",
+      "g": "m",
+      "st": "комфо́рт",
+      "tr": "qulaylik, komfort",
+      "a1": [
+        "Мы любим комфорт.",
+        "Biz qulaylikni yaxshi ko'ramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грубость",
+      "p": "noun",
+      "g": "f",
+      "st": "гру́бость",
+      "tr": "qo'pollik",
+      "a1": [
+        "Мне не нравится грубость.",
+        "Menga qo'pollik yoqmaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "вежливость"
+      ]
+    },
+    {
+      "w": "вид на море",
+      "p": "phrase",
+      "st": "вид на мо́ре",
+      "tr": "dengiz manzarasi",
+      "a1": [
+        "Мы хотим номер с видом на море.",
+        "Biz dengiz manzarali xona istaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "всё включено",
+      "p": "phrase",
+      "st": "всё включено́",
+      "tr": "hammasi kiritilgan",
+      "a1": [
+        "Мы взяли тур «всё включено».",
+        "Biz «hammasi kiritilgan» turini oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мест нет",
+      "p": "phrase",
+      "st": "мест нет",
+      "tr": "bo'sh joy yo'q",
+      "a1": [
+        "Извините, мест нет.",
+        "Kechirasiz, bo'sh joy yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гостиничный",
+      "p": "adjective",
+      "st": "гости́ничный",
+      "tr": "mehmonxona ..., mehmonxonaga oid",
+      "a1": [
+        "Гостиничный номер был чистым.",
+        "Mehmonxona xonasi toza edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комфортабельный",
+      "p": "adjective",
+      "st": "комфорта́бельный",
+      "tr": "qulay, shinam",
+      "a1": [
+        "Это комфортабельный отель.",
+        "Bu qulay mehmonxona."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стандартный",
+      "p": "adjective",
+      "st": "станда́ртный",
+      "tr": "standart, oddiy",
+      "a1": [
+        "Я взял стандартный номер.",
+        "Men standart xona oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пятизвёздочный",
+      "p": "adjective",
+      "st": "пятизвёздочный",
+      "tr": "besh yulduzli",
+      "a1": [
+        "Это пятизвёздочный отель.",
+        "Bu besh yulduzli mehmonxona."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "недовольный",
+      "p": "adjective",
+      "st": "недово́льный",
+      "tr": "norozi",
+      "a1": [
+        "Гость был недоволен.",
+        "Mehmon norozi edi."
+      ],
+      "syn": [],
+      "ant": [
+        "довольный"
+      ]
+    },
+    {
+      "w": "приветливый",
+      "p": "adjective",
+      "st": "приве́тливый",
+      "tr": "xushmuomala, ochiq chehrali",
+      "a1": [
+        "Администратор очень приветливый.",
+        "Administrator juda xushmuomala."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "услужливый",
+      "p": "adjective",
+      "st": "услу́жливый",
+      "tr": "xizmatga tayyor, yordamga tayyor",
+      "a1": [
+        "Портье был очень услужливым.",
+        "Portye juda xizmatga tayyor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "круглосуточный",
+      "p": "adjective",
+      "st": "круглосу́точный",
+      "tr": "kecha-kunduz ishlaydigan",
+      "a1": [
+        "В отеле круглосуточный сервис.",
+        "Mehmonxonada kecha-kunduz servis bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "круглосуточно",
+      "p": "adverb",
+      "st": "круглосу́точно",
+      "tr": "kecha-kunduz",
+      "a1": [
+        "Ресепшен работает круглосуточно.",
+        "Resepshn kecha-kunduz ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грубо",
+      "p": "adverb",
+      "st": "гру́бо",
+      "tr": "qo'pol",
+      "a1": [
+        "Он говорил с нами грубо.",
+        "U biz bilan qo'pol gaplashdi."
+      ],
+      "syn": [],
+      "ant": [
+        "вежливо"
+      ]
+    },
+    {
+      "w": "забронированный",
+      "p": "adjective",
+      "st": "заброни́рованный",
+      "tr": "bron qilingan",
+      "a1": [
+        "Этот номер уже забронирован.",
+        "Bu xona allaqachon bron qilingan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свободный номер",
+      "p": "phrase",
+      "st": "свобо́дный но́мер",
+      "tr": "bo'sh xona",
+      "a1": [
+        "У вас есть свободный номер?",
+        "Sizda bo'sh xona bormi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лобби",
+      "p": "noun",
+      "g": "n",
+      "st": "ло́бби",
+      "tr": "lobbi, kirish zali",
+      "a1": [
+        "Встретимся в лобби отеля.",
+        "Mehmonxona lobbisida uchrashamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мини-отель",
+      "p": "noun",
+      "g": "m",
+      "st": "ми́ни-оте́ль",
+      "tr": "mini-mehmonxona",
+      "a1": [
+        "Мини-отель находится в центре.",
+        "Mini-mehmonxona markazda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "апартаменты",
+      "p": "noun",
+      "g": "pl",
+      "st": "апартаме́нты",
+      "tr": "apartamentlar",
+      "a1": [
+        "Мы сняли апартаменты у моря.",
+        "Biz dengiz bo'yida apartament ijaraga oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неудобство",
+      "p": "noun",
+      "g": "n",
+      "st": "неудо́бство",
+      "tr": "noqulaylik",
+      "a1": [
+        "Извините за неудобство.",
+        "Noqulaylik uchun uzr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ключ от номера",
+      "p": "phrase",
+      "st": "ключ от но́мера",
+      "tr": "xona kaliti",
+      "a1": [
+        "Я потерял ключ от номера.",
+        "Men xona kalitini yo'qotdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вид из окна",
+      "p": "phrase",
+      "st": "вид из окна́",
+      "tr": "derazadan manzara",
+      "a1": [
+        "Вид из окна прекрасный.",
+        "Derazadan manzara ajoyib."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заезд",
+      "p": "noun",
+      "g": "m",
+      "st": "зае́зд",
+      "tr": "kelib joylashish",
+      "a1": [
+        "Заезд в отель после обеда.",
+        "Mehmonxonaga joylashish tushdan keyin."
+      ],
+      "syn": [],
+      "ant": [
+        "выезд"
+      ]
+    },
+    {
+      "w": "поздний выезд",
+      "p": "phrase",
+      "st": "по́здний вы́езд",
+      "tr": "kech chiqib ketish",
+      "a1": [
+        "Можно поздний выезд?",
+        "Kech chiqib ketsam bo'ladimi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пансион",
+      "p": "noun",
+      "g": "m",
+      "st": "пансио́н",
+      "tr": "pansion (ovqat bilan turish)",
+      "a1": [
+        "Цена включает полный пансион.",
+        "Narxga to'liq pansion kiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полупансион",
+      "p": "noun",
+      "g": "m",
+      "st": "полупансио́н",
+      "tr": "yarim pansion (nonushta va kechki ovqat)",
+      "a1": [
+        "Мы взяли полупансион.",
+        "Biz yarim pansionni oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хамство",
+      "p": "noun",
+      "g": "n",
+      "st": "ха́мство",
+      "tr": "qo'pollik, surbetlik",
+      "a1": [
+        "Это настоящее хамство!",
+        "Bu haqiqiy qo'pollik!"
+      ],
+      "syn": [
+        "грубость"
+      ],
+      "ant": []
+    },
+    {
+      "w": "доплата",
+      "p": "noun",
+      "g": "f",
+      "st": "допла́та",
+      "tr": "qo'shimcha to'lov",
+      "a1": [
+        "За завтрак нужна доплата.",
+        "Nonushta uchun qo'shimcha to'lov kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звукоизоляция",
+      "p": "noun",
+      "g": "f",
+      "st": "звукоизоля́ция",
+      "tr": "tovush izolyatsiyasi",
+      "a1": [
+        "В номере плохая звукоизоляция.",
+        "Xonada tovush izolyatsiyasi yomon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "недовольство",
+      "p": "noun",
+      "g": "n",
+      "st": "недово́льство",
+      "tr": "norozilik",
+      "a1": [
+        "Гость выразил недовольство.",
+        "Mehmon norozilik bildirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приветливо",
+      "p": "adverb",
+      "st": "приве́тливо",
+      "tr": "xushmuomalalik bilan, ochiq chehra bilan",
+      "a1": [
+        "Нас встретили очень приветливо.",
+        "Bizni juda ochiq chehra bilan kutib olishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гостеприимно",
+      "p": "adverb",
+      "st": "гостеприи́мно",
+      "tr": "mehmondo'stlik bilan",
+      "a1": [
+        "Нас приняли гостеприимно.",
+        "Bizni mehmondo'stlik bilan qabul qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обслуживающий персонал",
+      "p": "phrase",
+      "st": "обслу́живающий персона́л",
+      "tr": "xizmat ko'rsatuvchi xodimlar",
+      "a1": [
+        "Обслуживающий персонал работает хорошо.",
+        "Xizmat ko'rsatuvchi xodimlar yaxshi ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отельный",
+      "p": "adjective",
+      "st": "оте́льный",
+      "tr": "mehmonxona ..., mehmonxonaga oid",
+      "a1": [
+        "Отельный пляж был чистым.",
+        "Mehmonxona plyaji toza edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отельер",
+      "p": "noun",
+      "g": "m",
+      "st": "отелье́р",
+      "tr": "mehmonxona egasi, otelyer",
+      "a1": [
+        "Отельер купил новый отель.",
+        "Otelyer yangi mehmonxona sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стойка администратора",
+      "p": "phrase",
+      "st": "сто́йка администра́тора",
+      "tr": "administrator peshtaxtasi, resepshn",
+      "a1": [
+        "Ключи лежат на стойке администратора.",
+        "Kalitlar administrator peshtaxtasida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дополнительная кровать",
+      "p": "phrase",
+      "st": "дополни́тельная крова́ть",
+      "tr": "qo'shimcha karavot",
+      "a1": [
+        "Нам нужна дополнительная кровать.",
+        "Bizga qo'shimcha karavot kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детская кроватка",
+      "p": "phrase",
+      "st": "де́тская крова́тка",
+      "tr": "bolalar karavotchasi",
+      "a1": [
+        "В номере есть детская кроватка.",
+        "Xonada bolalar karavotchasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "раскладушка",
+      "p": "noun",
+      "g": "f",
+      "st": "раскладу́шка",
+      "tr": "yig'ma karavot",
+      "a1": [
+        "Сыну дали раскладушку.",
+        "O'g'limga yig'ma karavot berishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плечики",
+      "p": "noun",
+      "g": "pl",
+      "st": "пле́чики",
+      "tr": "kiyim ilgich",
+      "a1": [
+        "В шкафу висят плечики.",
+        "Shkafda kiyim ilgichlar osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "расчётный час",
+      "p": "phrase",
+      "st": "расчётный час",
+      "tr": "xonani bo'shatish vaqti",
+      "a1": [
+        "Расчётный час — двенадцать часов.",
+        "Xonani bo'shatish vaqti — soat o'n ikki."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ранний заезд",
+      "p": "phrase",
+      "st": "ра́нний зае́зд",
+      "tr": "erta joylashish",
+      "a1": [
+        "Ранний заезд стоит дороже.",
+        "Erta joylashish qimmatroq turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аннуляция",
+      "p": "noun",
+      "g": "f",
+      "st": "аннуля́ция",
+      "tr": "bekor qilish (bron)",
+      "a1": [
+        "За аннуляцию нужно платить штраф.",
+        "Bekor qilish uchun jarima to'lash kerak."
+      ],
+      "syn": [
+        "отмена"
+      ],
+      "ant": []
+    },
+    {
+      "w": "карточка гостя",
+      "p": "phrase",
+      "st": "ка́рточка го́стя",
+      "tr": "mehmon kartochkasi",
+      "a1": [
+        "Заполните карточку гостя.",
+        "Mehmon kartochkasini to'ldiring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "учтивый",
+      "p": "adjective",
+      "st": "учти́вый",
+      "tr": "odobli, xushmuomala",
+      "a1": [
+        "Портье очень учтивый.",
+        "Portye juda odobli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "любезный",
+      "p": "adjective",
+      "st": "любе́зный",
+      "tr": "iltifotli, mehribon",
+      "a1": [
+        "Горничная была очень любезной.",
+        "Xodima juda iltifotli edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "любезность",
+      "p": "noun",
+      "g": "f",
+      "st": "любе́зность",
+      "tr": "iltifot, mehribonlik",
+      "a1": [
+        "Спасибо за любезность.",
+        "Iltifotingiz uchun rahmat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оперативно",
+      "p": "adverb",
+      "st": "операти́вно",
+      "tr": "tezkorlik bilan",
+      "a1": [
+        "Проблему решили оперативно.",
+        "Muammoni tezkorlik bilan hal qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оперативный",
+      "p": "adjective",
+      "st": "операти́вный",
+      "tr": "tezkor",
+      "a1": [
+        "Это очень оперативный сервис.",
+        "Bu juda tezkor xizmat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переполненный",
+      "p": "adjective",
+      "st": "перепо́лненный",
+      "tr": "to'lib ketgan",
+      "a1": [
+        "Летом отель переполнен.",
+        "Yozda mehmonxona to'lib ketadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высокий сезон",
+      "p": "phrase",
+      "st": "высо́кий сезо́н",
+      "tr": "yuqori mavsum",
+      "a1": [
+        "В высокий сезон цены выше.",
+        "Yuqori mavsumda narxlar balandroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "низкий сезон",
+      "p": "phrase",
+      "st": "ни́зкий сезо́н",
+      "tr": "past mavsum",
+      "a1": [
+        "В низкий сезон отели дешевле.",
+        "Past mavsumda mehmonxonalar arzonroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "межсезонье",
+      "p": "noun",
+      "g": "n",
+      "st": "межсезо́нье",
+      "tr": "mavsumlar oralig'i",
+      "a1": [
+        "В межсезонье туристов мало.",
+        "Mavsumlar oralig'ida sayyohlar kam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "туроператор",
+      "p": "noun",
+      "g": "m",
+      "st": "туропера́тор",
+      "tr": "turoperator",
+      "a1": [
+        "Туроператор забронировал нам отель.",
+        "Turoperator biz uchun mehmonxona bron qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горящий тур",
+      "p": "phrase",
+      "st": "горя́щий тур",
+      "tr": "arzonlashtirilgan so'nggi daqiqa turi",
+      "a1": [
+        "Мы купили горящий тур.",
+        "Biz so'nggi daqiqada arzon tur sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заселяться",
+      "p": "verb",
+      "st": "заселя́ться",
+      "tr": "joylashmoq (mehmonxonaga)",
+      "a1": [
+        "Гости заселяются в два часа.",
+        "Mehmonlar soat ikkida joylashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "заселиться",
+        "uz": "joylashmoq",
+        "pres": [
+          "заселяюсь",
+          "заселяешься",
+          "заселяется",
+          "заселяемся",
+          "заселяетесь",
+          "заселяются"
+        ],
+        "past": [
+          "заселялся",
+          "заселялась",
+          "заселялось",
+          "заселялись"
+        ]
+      }
+    },
+    {
+      "w": "заселиться",
+      "p": "verb",
+      "st": "засели́ться",
+      "tr": "joylashmoq (mehmonxonaga)",
+      "a1": [
+        "Мы заселились вечером.",
+        "Biz kechqurun joylashdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "заселяться",
+        "uz": "joylashmoq",
+        "fut": [
+          "заселюсь",
+          "заселишься",
+          "заселится",
+          "заселимся",
+          "заселитесь",
+          "заселятся"
+        ],
+        "past": [
+          "заселился",
+          "заселилась",
+          "заселилось",
+          "заселились"
+        ]
+      }
+    },
+    {
+      "w": "отменить",
+      "p": "verb",
+      "st": "отмени́ть",
+      "tr": "bekor qilmoq",
+      "a1": [
+        "Я отменил бронь.",
+        "Men bronni bekor qildim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отменять",
+        "uz": "bekor qilmoq",
+        "fut": [
+          "отменю",
+          "отменишь",
+          "отменит",
+          "отменим",
+          "отмените",
+          "отменят"
+        ],
+        "past": [
+          "отменил",
+          "отменила",
+          "отменило",
+          "отменили"
+        ]
+      }
+    },
+    {
+      "w": "отменять",
+      "p": "verb",
+      "st": "отменя́ть",
+      "tr": "bekor qilmoq",
+      "a1": [
+        "Почему вы отменяете бронь?",
+        "Nega bronni bekor qilyapsiz?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "отменить",
+        "uz": "bekor qilmoq",
+        "pres": [
+          "отменяю",
+          "отменяешь",
+          "отменяет",
+          "отменяем",
+          "отменяете",
+          "отменяют"
+        ],
+        "past": [
+          "отменял",
+          "отменяла",
+          "отменяло",
+          "отменяли"
+        ]
+      }
+    },
+    {
+      "w": "подтверждать",
+      "p": "verb",
+      "st": "подтвержда́ть",
+      "tr": "tasdiqlamoq",
+      "a1": [
+        "Я подтверждаю бронирование.",
+        "Men bronni tasdiqlayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подтвердить",
+        "uz": "tasdiqlamoq",
+        "pres": [
+          "подтверждаю",
+          "подтверждаешь",
+          "подтверждает",
+          "подтверждаем",
+          "подтверждаете",
+          "подтверждают"
+        ],
+        "past": [
+          "подтверждал",
+          "подтверждала",
+          "подтверждало",
+          "подтверждали"
+        ]
+      }
+    },
+    {
+      "w": "освобождать",
+      "p": "verb",
+      "st": "освобожда́ть",
+      "tr": "bo'shatmoq",
+      "a1": [
+        "Гости освобождают номер в полдень.",
+        "Mehmonlar xonani tushda bo'shatadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "освободить",
+        "uz": "bo'shatmoq",
+        "pres": [
+          "освобождаю",
+          "освобождаешь",
+          "освобождает",
+          "освобождаем",
+          "освобождаете",
+          "освобождают"
+        ],
+        "past": [
+          "освобождал",
+          "освобождала",
+          "освобождало",
+          "освобождали"
+        ]
+      }
+    },
+    {
+      "w": "обслужить",
+      "p": "verb",
+      "st": "обслужи́ть",
+      "tr": "xizmat ko'rsatmoq",
+      "a1": [
+        "Нас быстро обслужили.",
+        "Bizga tez xizmat ko'rsatishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обслуживать",
+        "uz": "xizmat ko'rsatmoq",
+        "fut": [
+          "обслужу",
+          "обслужишь",
+          "обслужит",
+          "обслужим",
+          "обслужите",
+          "обслужат"
+        ],
+        "past": [
+          "обслужил",
+          "обслужила",
+          "обслужило",
+          "обслужили"
+        ]
+      }
+    },
+    {
+      "w": "предоставлять",
+      "p": "verb",
+      "st": "предоставля́ть",
+      "tr": "taqdim etmoq, bermoq",
+      "a1": [
+        "Отель предоставляет бесплатный завтрак.",
+        "Mehmonxona bepul nonushta beradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "предоставить",
+        "uz": "taqdim etmoq",
+        "pres": [
+          "предоставляю",
+          "предоставляешь",
+          "предоставляет",
+          "предоставляем",
+          "предоставляете",
+          "предоставляют"
+        ],
+        "past": [
+          "предоставлял",
+          "предоставляла",
+          "предоставляло",
+          "предоставляли"
+        ]
+      }
+    },
+    {
+      "w": "предоставить",
+      "p": "verb",
+      "st": "предоста́вить",
+      "tr": "taqdim etmoq, bermoq",
+      "a1": [
+        "Нам предоставили другой номер.",
+        "Bizga boshqa xona berishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "предоставлять",
+        "uz": "taqdim etmoq",
+        "fut": [
+          "предоставлю",
+          "предоставишь",
+          "предоставит",
+          "предоставим",
+          "предоставите",
+          "предоставят"
+        ],
+        "past": [
+          "предоставил",
+          "предоставила",
+          "предоставило",
+          "предоставили"
+        ]
+      }
+    },
+    {
+      "w": "устранить",
+      "p": "verb",
+      "st": "устрани́ть",
+      "tr": "bartaraf etmoq, tuzatmoq",
+      "a1": [
+        "Мастер быстро устранил проблему.",
+        "Usta muammoni tezda bartaraf etdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "устранять",
+        "uz": "bartaraf etmoq",
+        "fut": [
+          "устраню",
+          "устранишь",
+          "устранит",
+          "устраним",
+          "устраните",
+          "устранят"
+        ],
+        "past": [
+          "устранил",
+          "устранила",
+          "устранило",
+          "устранили"
+        ]
+      }
+    },
+    {
+      "w": "хамить",
+      "p": "verb",
+      "st": "хами́ть",
+      "tr": "qo'pollik qilmoq",
+      "a1": [
+        "Не хамите, пожалуйста.",
+        "Iltimos, qo'pollik qilmang."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "нахамить",
+        "uz": "qo'pollik qilmoq",
+        "pres": [
+          "хамлю",
+          "хамишь",
+          "хамит",
+          "хамим",
+          "хамите",
+          "хамят"
+        ],
+        "past": [
+          "хамил",
+          "хамила",
+          "хамило",
+          "хамили"
+        ]
+      }
+    },
+    {
+      "w": "доплатить",
+      "p": "verb",
+      "st": "доплати́ть",
+      "tr": "qo'shimcha to'lamoq",
+      "a1": [
+        "Я доплатил за вид на море.",
+        "Men dengiz manzarasi uchun qo'shimcha to'ladim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "доплачивать",
+        "uz": "qo'shimcha to'lamoq",
+        "fut": [
+          "доплачу",
+          "доплатишь",
+          "доплатит",
+          "доплатим",
+          "доплатите",
+          "доплатят"
+        ],
+        "past": [
+          "доплатил",
+          "доплатила",
+          "доплатило",
+          "доплатили"
+        ]
+      }
+    },
+    {
+      "w": "доплачивать",
+      "p": "verb",
+      "st": "допла́чивать",
+      "tr": "qo'shimcha to'lamoq",
+      "a1": [
+        "Мы доплачиваем за парковку.",
+        "Biz avtoturargoh uchun qo'shimcha to'layapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "доплатить",
+        "uz": "qo'shimcha to'lamoq",
+        "pres": [
+          "доплачиваю",
+          "доплачиваешь",
+          "доплачивает",
+          "доплачиваем",
+          "доплачиваете",
+          "доплачивают"
+        ],
+        "past": [
+          "доплачивал",
+          "доплачивала",
+          "доплачивало",
+          "доплачивали"
+        ]
+      }
+    },
+    {
+      "w": "селиться",
+      "p": "verb",
+      "st": "сели́ться",
+      "tr": "joylashmoq",
+      "a1": [
+        "Туристы селятся в центре города.",
+        "Sayyohlar shahar markazida joylashadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поселиться",
+        "uz": "joylashmoq",
+        "pres": [
+          "селюсь",
+          "селишься",
+          "селится",
+          "селимся",
+          "селитесь",
+          "селятся"
+        ],
+        "past": [
+          "селился",
+          "селилась",
+          "селилось",
+          "селились"
+        ]
+      }
+    },
+    {
+      "w": "аннулировать",
+      "p": "verb",
+      "st": "аннули́ровать",
+      "tr": "bekor qilmoq",
+      "a1": [
+        "Отель аннулировал нашу бронь.",
+        "Mehmonxona bronimizni bekor qildi."
+      ],
+      "syn": [
+        "отменить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "bekor qilmoq",
+        "pres": [
+          "аннулирую",
+          "аннулируешь",
+          "аннулирует",
+          "аннулируем",
+          "аннулируете",
+          "аннулируют"
+        ],
+        "past": [
+          "аннулировал",
+          "аннулировала",
+          "аннулировало",
+          "аннулировали"
+        ]
+      }
+    },
+    {
+      "w": "заселять",
+      "p": "verb",
+      "st": "заселя́ть",
+      "tr": "joylashtirmoq",
+      "a1": [
+        "Администратор заселяет гостей.",
+        "Administrator mehmonlarni joylashtiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "заселить",
+        "uz": "joylashtirmoq",
+        "pres": [
+          "заселяю",
+          "заселяешь",
+          "заселяет",
+          "заселяем",
+          "заселяете",
+          "заселяют"
+        ],
+        "past": [
+          "заселял",
+          "заселяла",
+          "заселяло",
+          "заселяли"
+        ]
+      }
+    },
+    {
+      "w": "разместиться",
+      "p": "verb",
+      "st": "размести́ться",
+      "tr": "joylashmoq",
+      "a1": [
+        "Мы разместились в двух номерах.",
+        "Biz ikki xonaga joylashdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "размещаться",
+        "uz": "joylashmoq",
+        "fut": [
+          "размещусь",
+          "разместишься",
+          "разместится",
+          "разместимся",
+          "разместитесь",
+          "разместятся"
+        ],
+        "past": [
+          "разместился",
+          "разместилась",
+          "разместилось",
+          "разместились"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

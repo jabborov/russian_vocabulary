@@ -1,0 +1,1769 @@
+{
+  "slug": "university",
+  "title": "Университет",
+  "title_uz": "Universitet",
+  "desc": "University life: faculties, lectures, exams and tests, students and teachers, degrees, admission and graduation.",
+  "words": [
+    {
+      "w": "студентка",
+      "p": "noun",
+      "g": "f",
+      "st": "студе́нтка",
+      "tr": "talaba qiz",
+      "a1": [
+        "Моя сестра — студентка.",
+        "Singlim — talaba."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зачёт",
+      "p": "noun",
+      "g": "m",
+      "st": "зачёт",
+      "tr": "sinov (baholanmaydigan imtihon)",
+      "a1": [
+        "Завтра у нас зачёт.",
+        "Ertaga bizda sinov bor."
+      ],
+      "syn": [],
+      "ant": [
+        "незачёт"
+      ]
+    },
+    {
+      "w": "незачёт",
+      "p": "noun",
+      "g": "m",
+      "st": "незачёт",
+      "tr": "sinovdan o'tmaslik",
+      "a1": [
+        "У него незачёт по истории.",
+        "U tarixdan sinovdan o'tmadi."
+      ],
+      "syn": [],
+      "ant": [
+        "зачёт"
+      ]
+    },
+    {
+      "w": "профессор",
+      "p": "noun",
+      "g": "m",
+      "st": "профе́ссор",
+      "tr": "professor",
+      "a1": [
+        "Профессор читает лекцию.",
+        "Professor ma'ruza o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доцент",
+      "p": "noun",
+      "g": "m",
+      "st": "доце́нт",
+      "tr": "dotsent",
+      "a1": [
+        "Наш доцент очень строгий.",
+        "Dotsentimiz juda qattiqqo'l."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "декан",
+      "p": "noun",
+      "g": "m",
+      "st": "дека́н",
+      "tr": "dekan",
+      "a1": [
+        "Декан пришёл на собрание.",
+        "Dekan yig'ilishga keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ректор",
+      "p": "noun",
+      "g": "m",
+      "st": "ре́ктор",
+      "tr": "rektor",
+      "a1": [
+        "Ректор поздравил студентов.",
+        "Rektor talabalarni tabrikladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проректор",
+      "p": "noun",
+      "g": "m",
+      "st": "проре́ктор",
+      "tr": "prorektor",
+      "a1": [
+        "Проректор подписал приказ.",
+        "Prorektor buyruqni imzoladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "деканат",
+      "p": "noun",
+      "g": "m",
+      "st": "декана́т",
+      "tr": "dekanat",
+      "a1": [
+        "Иди в деканат.",
+        "Dekanatga bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кафедра",
+      "p": "noun",
+      "g": "f",
+      "st": "ка́федра",
+      "tr": "kafedra",
+      "a1": [
+        "Кафедра на третьем этаже.",
+        "Kafedra uchinchi qavatda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бакалавр",
+      "p": "noun",
+      "g": "m",
+      "st": "бакала́вр",
+      "tr": "bakalavr",
+      "a1": [
+        "Он уже бакалавр.",
+        "U allaqachon bakalavr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "магистр",
+      "p": "noun",
+      "g": "m",
+      "st": "маги́стр",
+      "tr": "magistr",
+      "a1": [
+        "Она стала магистром.",
+        "U magistr bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бакалавриат",
+      "p": "noun",
+      "g": "m",
+      "st": "бакалавриа́т",
+      "tr": "bakalavriat",
+      "a1": [
+        "Бакалавриат длится четыре года.",
+        "Bakalavriat to'rt yil davom etadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "магистратура",
+      "p": "noun",
+      "g": "f",
+      "st": "магистрату́ра",
+      "tr": "magistratura",
+      "a1": [
+        "Я учусь в магистратуре.",
+        "Men magistraturada o'qiyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "магистрант",
+      "p": "noun",
+      "g": "m",
+      "st": "магистра́нт",
+      "tr": "magistrant",
+      "a1": [
+        "Магистрант пишет диссертацию.",
+        "Magistrant dissertatsiya yozyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аспирант",
+      "p": "noun",
+      "g": "m",
+      "st": "аспира́нт",
+      "tr": "aspirant",
+      "a1": [
+        "Мой брат — аспирант.",
+        "Akam — aspirant."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аспирантура",
+      "p": "noun",
+      "g": "f",
+      "st": "аспиранту́ра",
+      "tr": "aspirantura",
+      "a1": [
+        "Он поступил в аспирантуру.",
+        "U aspiranturaga kirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диссертация",
+      "p": "noun",
+      "g": "f",
+      "st": "диссерта́ция",
+      "tr": "dissertatsiya",
+      "a1": [
+        "Диссертация почти готова.",
+        "Dissertatsiya deyarli tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курсовая",
+      "p": "noun",
+      "g": "f",
+      "st": "курсова́я",
+      "tr": "kurs ishi",
+      "a1": [
+        "Я пишу курсовую.",
+        "Men kurs ishi yozyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дипломная",
+      "p": "noun",
+      "g": "f",
+      "st": "дипло́мная",
+      "tr": "bitiruv ishi, diplom ishi",
+      "a1": [
+        "Моя дипломная готова.",
+        "Bitiruv ishim tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лабораторная",
+      "p": "noun",
+      "g": "f",
+      "st": "лаборато́рная",
+      "tr": "laboratoriya ishi",
+      "a1": [
+        "Сегодня у нас лабораторная.",
+        "Bugun bizda laboratoriya ishi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сессия",
+      "p": "noun",
+      "g": "f",
+      "st": "се́ссия",
+      "tr": "sessiya, imtihonlar davri",
+      "a1": [
+        "Сессия начинается в январе.",
+        "Sessiya yanvarda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зачётка",
+      "p": "noun",
+      "g": "f",
+      "st": "зачётка",
+      "tr": "reyting daftarchasi",
+      "a1": [
+        "Покажите вашу зачётку.",
+        "Reyting daftarchangizni ko'rsating."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конспект",
+      "p": "noun",
+      "g": "m",
+      "st": "конспе́кт",
+      "tr": "konspekt",
+      "a1": [
+        "Дай мне твой конспект.",
+        "Menga konspektingni ber."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реферат",
+      "p": "noun",
+      "g": "m",
+      "st": "рефера́т",
+      "tr": "referat",
+      "a1": [
+        "Я написал реферат.",
+        "Men referat yozdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эссе",
+      "p": "noun",
+      "g": "n",
+      "st": "эссе́",
+      "tr": "esse, insho",
+      "a1": [
+        "Напишите эссе на английском.",
+        "Ingliz tilida esse yozing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "абитуриент",
+      "p": "noun",
+      "g": "m",
+      "st": "абитурие́нт",
+      "tr": "abituriyent",
+      "a1": [
+        "Абитуриенты сдают экзамены.",
+        "Abituriyentlar imtihon topshiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пересдача",
+      "p": "noun",
+      "g": "f",
+      "st": "пересда́ча",
+      "tr": "qayta topshirish",
+      "a1": [
+        "Пересдача будет в пятницу.",
+        "Qayta topshirish juma kuni bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "балл",
+      "p": "noun",
+      "g": "m",
+      "st": "балл",
+      "tr": "ball",
+      "a1": [
+        "Я получил высокий балл.",
+        "Men yuqori ball oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лектор",
+      "p": "noun",
+      "g": "m",
+      "st": "ле́ктор",
+      "tr": "ma'ruzachi",
+      "a1": [
+        "Лектор говорит очень быстро.",
+        "Ma'ruzachi juda tez gapiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экзаменатор",
+      "p": "noun",
+      "g": "m",
+      "st": "экзамена́тор",
+      "tr": "imtihon oluvchi",
+      "a1": [
+        "Экзаменатор был добрым.",
+        "Imtihon oluvchi mehribon edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кампус",
+      "p": "noun",
+      "g": "m",
+      "st": "ка́мпус",
+      "tr": "kampus, universitet shaharchasi",
+      "a1": [
+        "Кампус очень красивый.",
+        "Kampus juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корпус",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́рпус",
+      "tr": "o'quv binosi, korpus",
+      "a1": [
+        "Лекция во втором корпусе.",
+        "Ma'ruza ikkinchi binoda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шпаргалка",
+      "p": "noun",
+      "g": "f",
+      "st": "шпарга́лка",
+      "tr": "shpargalka",
+      "a1": [
+        "У него была шпаргалка.",
+        "Unda shpargalka bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "институт",
+      "p": "noun",
+      "g": "m",
+      "st": "институ́т",
+      "tr": "institut",
+      "a1": [
+        "Я учусь в институте.",
+        "Men institutda o'qiyman."
+      ],
+      "syn": [
+        "вуз"
+      ],
+      "ant": []
+    },
+    {
+      "w": "колледж",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́лледж",
+      "tr": "kollej",
+      "a1": [
+        "Мой брат окончил колледж.",
+        "Akam kollejni tugatdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вуз",
+      "p": "noun",
+      "g": "m",
+      "st": "вуз",
+      "tr": "oliy o'quv yurti, OTM",
+      "a1": [
+        "Это лучший вуз страны.",
+        "Bu mamlakatdagi eng yaxshi OTM."
+      ],
+      "syn": [
+        "институт"
+      ],
+      "ant": []
+    },
+    {
+      "w": "грант",
+      "p": "noun",
+      "g": "m",
+      "st": "грант",
+      "tr": "grant",
+      "a1": [
+        "Она выиграла грант.",
+        "U grant yutib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стипендиат",
+      "p": "noun",
+      "g": "m",
+      "st": "стипендиа́т",
+      "tr": "stipendiat",
+      "a1": [
+        "Он стипендиат университета.",
+        "U universitet stipendiati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "первокурсник",
+      "p": "noun",
+      "g": "m",
+      "st": "первоку́рсник",
+      "tr": "birinchi kurs talabasi",
+      "a1": [
+        "Первокурсники пришли на лекцию.",
+        "Birinchi kurs talabalari ma'ruzaga kelishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "однокурсник",
+      "p": "noun",
+      "g": "m",
+      "st": "одноку́рсник",
+      "tr": "kursdosh",
+      "a1": [
+        "Это мой однокурсник.",
+        "Bu mening kursdoshim."
+      ],
+      "syn": [
+        "сокурсник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сокурсник",
+      "p": "noun",
+      "g": "m",
+      "st": "соку́рсник",
+      "tr": "kursdosh",
+      "a1": [
+        "Сокурсники помогли мне.",
+        "Kursdoshlarim menga yordam berishdi."
+      ],
+      "syn": [
+        "однокурсник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "куратор",
+      "p": "noun",
+      "g": "m",
+      "st": "курато́р",
+      "tr": "kurator, guruh rahbari",
+      "a1": [
+        "Куратор помогает нашей группе.",
+        "Kurator guruhimizga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ассистент",
+      "p": "noun",
+      "g": "m",
+      "st": "ассисте́нт",
+      "tr": "assistent",
+      "a1": [
+        "Ассистент помогает профессору.",
+        "Assistent professorga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "факультатив",
+      "p": "noun",
+      "g": "m",
+      "st": "факультати́в",
+      "tr": "fakultativ (ixtiyoriy dars)",
+      "a1": [
+        "Я хожу на факультатив.",
+        "Men fakultativga qatnashaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "практикум",
+      "p": "noun",
+      "g": "m",
+      "st": "пра́ктикум",
+      "tr": "amaliy mashg'ulot",
+      "a1": [
+        "Завтра практикум по химии.",
+        "Ertaga kimyodan amaliy mashg'ulot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тест",
+      "p": "noun",
+      "g": "m",
+      "st": "тест",
+      "tr": "test",
+      "a1": [
+        "Тест был лёгкий.",
+        "Test oson edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "специализация",
+      "p": "noun",
+      "g": "f",
+      "st": "специализа́ция",
+      "tr": "ixtisoslik",
+      "a1": [
+        "Какая у тебя специализация?",
+        "Ixtisosliging qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поступление",
+      "p": "noun",
+      "g": "n",
+      "st": "поступле́ние",
+      "tr": "o'qishga kirish",
+      "a1": [
+        "Поздравляю с поступлением!",
+        "O'qishga kirganing bilan tabriklayman!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отчисление",
+      "p": "noun",
+      "g": "n",
+      "st": "отчисле́ние",
+      "tr": "o'qishdan chetlatish",
+      "a1": [
+        "Ему грозит отчисление.",
+        "Uni o'qishdan chetlatishlari mumkin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зачисление",
+      "p": "noun",
+      "g": "n",
+      "st": "зачисле́ние",
+      "tr": "o'qishga qabul qilish",
+      "a1": [
+        "Списки на зачисление готовы.",
+        "Qabul ro'yxatlari tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "студенчество",
+      "p": "noun",
+      "g": "n",
+      "st": "студе́нчество",
+      "tr": "talabalik",
+      "a1": [
+        "Студенчество — лучшее время.",
+        "Talabalik — eng yaxshi davr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приёмная комиссия",
+      "p": "phrase",
+      "st": "приёмная коми́ссия",
+      "tr": "qabul komissiyasi",
+      "a1": [
+        "Приёмная комиссия работает до пяти.",
+        "Qabul komissiyasi soat beshgacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "научный руководитель",
+      "p": "phrase",
+      "st": "нау́чный руководи́тель",
+      "tr": "ilmiy rahbar",
+      "a1": [
+        "Мой научный руководитель — профессор.",
+        "Mening ilmiy rahbarim — professor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "студенческий билет",
+      "p": "phrase",
+      "st": "студе́нческий биле́т",
+      "tr": "talabalik guvohnomasi",
+      "a1": [
+        "Покажите студенческий билет.",
+        "Talabalik guvohnomasini ko'rsating."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высшее образование",
+      "p": "phrase",
+      "st": "вы́сшее образова́ние",
+      "tr": "oliy ta'lim, oliy ma'lumot",
+      "a1": [
+        "У неё высшее образование.",
+        "Uning oliy ma'lumoti bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "учебный год",
+      "p": "phrase",
+      "st": "уче́бный год",
+      "tr": "o'quv yili",
+      "a1": [
+        "Учебный год начинается в сентябре.",
+        "O'quv yili sentabrda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кандидат наук",
+      "p": "phrase",
+      "st": "кандида́т нау́к",
+      "tr": "fan nomzodi",
+      "a1": [
+        "Он кандидат наук.",
+        "U fan nomzodi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доктор наук",
+      "p": "phrase",
+      "st": "до́ктор нау́к",
+      "tr": "fan doktori",
+      "a1": [
+        "Мой отец — доктор наук.",
+        "Otam — fan doktori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "академический отпуск",
+      "p": "phrase",
+      "st": "академи́ческий о́тпуск",
+      "tr": "akademik ta'til",
+      "a1": [
+        "Она взяла академический отпуск.",
+        "U akademik ta'til oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плата за обучение",
+      "p": "phrase",
+      "st": "пла́та за обуче́ние",
+      "tr": "o'qish to'lovi, kontrakt puli",
+      "a1": [
+        "Плата за обучение высокая.",
+        "O'qish to'lovi baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красный диплом",
+      "p": "phrase",
+      "st": "кра́сный дипло́м",
+      "tr": "imtiyozli diplom",
+      "a1": [
+        "Он получил красный диплом.",
+        "U imtiyozli diplom oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вступительный экзамен",
+      "p": "phrase",
+      "st": "вступи́тельный экза́мен",
+      "tr": "kirish imtihoni",
+      "a1": [
+        "Вступительный экзамен был трудный.",
+        "Kirish imtihoni qiyin edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдать экзамен",
+      "p": "phrase",
+      "st": "сдать экза́мен",
+      "tr": "imtihon topshirmoq",
+      "a1": [
+        "Я сдал экзамен на пять.",
+        "Men imtihonni a'loga topshirdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "учёная степень",
+      "p": "phrase",
+      "st": "учёная сте́пень",
+      "tr": "ilmiy daraja",
+      "a1": [
+        "У него есть учёная степень.",
+        "Uning ilmiy darajasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зачётная неделя",
+      "p": "phrase",
+      "st": "зачётная неде́ля",
+      "tr": "sinovlar haftasi",
+      "a1": [
+        "Скоро зачётная неделя.",
+        "Yaqinda sinovlar haftasi boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "магистерский",
+      "p": "adjective",
+      "st": "маги́стерский",
+      "tr": "magistrlik, magistraturaga oid",
+      "a1": [
+        "Я пишу магистерскую работу.",
+        "Men magistrlik ishini yozyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бакалаврский",
+      "p": "adjective",
+      "st": "бакала́врский",
+      "tr": "bakalavrlik, bakalavriatga oid",
+      "a1": [
+        "У меня бакалаврский диплом.",
+        "Menda bakalavr diplomi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "студенческий",
+      "p": "adjective",
+      "st": "студе́нческий",
+      "tr": "talabalik, talabalarga oid",
+      "a1": [
+        "Это студенческая столовая.",
+        "Bu talabalar oshxonasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "университетский",
+      "p": "adjective",
+      "st": "университе́тский",
+      "tr": "universitetga oid",
+      "a1": [
+        "Это университетская библиотека.",
+        "Bu universitet kutubxonasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "очный",
+      "p": "adjective",
+      "st": "о́чный",
+      "tr": "kunduzgi (ta'lim)",
+      "a1": [
+        "Я учусь на очном отделении.",
+        "Men kunduzgi bo'limda o'qiyman."
+      ],
+      "syn": [],
+      "ant": [
+        "заочный"
+      ]
+    },
+    {
+      "w": "заочный",
+      "p": "adjective",
+      "st": "зао́чный",
+      "tr": "sirtqi (ta'lim)",
+      "a1": [
+        "Брат учится на заочном.",
+        "Akam sirtqi bo'limda o'qiydi."
+      ],
+      "syn": [],
+      "ant": [
+        "очный"
+      ]
+    },
+    {
+      "w": "дистанционный",
+      "p": "adjective",
+      "st": "дистанцио́нный",
+      "tr": "masofaviy",
+      "a1": [
+        "Это дистанционный курс.",
+        "Bu masofaviy kurs."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бюджетный",
+      "p": "adjective",
+      "st": "бюдже́тный",
+      "tr": "davlat granti asosidagi",
+      "a1": [
+        "У меня бюджетное место.",
+        "Mening o'rnim davlat granti asosida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экзаменационный",
+      "p": "adjective",
+      "st": "экзаменацио́нный",
+      "tr": "imtihonga oid",
+      "a1": [
+        "Возьмите экзаменационный билет.",
+        "Imtihon biletini oling."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лекционный",
+      "p": "adjective",
+      "st": "лекцио́нный",
+      "tr": "ma'ruzaga oid",
+      "a1": [
+        "Это лекционный зал.",
+        "Bu ma'ruza zali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поступать",
+      "p": "verb",
+      "st": "поступа́ть",
+      "tr": "o'qishga kirmoq",
+      "a1": [
+        "Я поступаю в университет.",
+        "Men universitetga kiryapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поступить",
+        "uz": "o'qishga kirmoq",
+        "pres": [
+          "поступаю",
+          "поступаешь",
+          "поступает",
+          "поступаем",
+          "поступаете",
+          "поступают"
+        ],
+        "past": [
+          "поступал",
+          "поступала",
+          "поступало",
+          "поступали"
+        ]
+      }
+    },
+    {
+      "w": "поступить",
+      "p": "verb",
+      "st": "поступи́ть",
+      "tr": "o'qishga kirmoq",
+      "a1": [
+        "Она поступила в институт.",
+        "U institutga o'qishga kirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "поступать",
+        "uz": "o'qishga kirmoq",
+        "fut": [
+          "поступлю",
+          "поступишь",
+          "поступит",
+          "поступим",
+          "поступите",
+          "поступят"
+        ],
+        "past": [
+          "поступил",
+          "поступила",
+          "поступило",
+          "поступили"
+        ]
+      }
+    },
+    {
+      "w": "провалиться",
+      "p": "verb",
+      "st": "провали́ться",
+      "tr": "(imtihondan) yiqilmoq",
+      "a1": [
+        "Он провалился на экзамене.",
+        "U imtihondan yiqildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "проваливаться",
+        "uz": "yiqilmoq",
+        "fut": [
+          "провалюсь",
+          "провалишься",
+          "провалится",
+          "провалимся",
+          "провалитесь",
+          "провалятся"
+        ],
+        "past": [
+          "провалился",
+          "провалилась",
+          "провалилось",
+          "провалились"
+        ]
+      }
+    },
+    {
+      "w": "пересдать",
+      "p": "verb",
+      "st": "пересда́ть",
+      "tr": "qayta topshirmoq",
+      "a1": [
+        "Я пересдал зачёт.",
+        "Men sinovni qayta topshirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пересдавать",
+        "uz": "qayta topshirmoq",
+        "fut": [
+          "пересдам",
+          "пересдашь",
+          "пересдаст",
+          "пересдадим",
+          "пересдадите",
+          "пересдадут"
+        ],
+        "past": [
+          "пересдал",
+          "пересдала",
+          "пересдало",
+          "пересдали"
+        ]
+      }
+    },
+    {
+      "w": "подготовиться",
+      "p": "verb",
+      "st": "подгото́виться",
+      "tr": "tayyorlanmoq",
+      "a1": [
+        "Я хорошо подготовился к экзамену.",
+        "Men imtihonga yaxshi tayyorlandim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "готовиться",
+        "uz": "tayyorlanmoq",
+        "fut": [
+          "подготовлюсь",
+          "подготовишься",
+          "подготовится",
+          "подготовимся",
+          "подготовитесь",
+          "подготовятся"
+        ],
+        "past": [
+          "подготовился",
+          "подготовилась",
+          "подготовилось",
+          "подготовились"
+        ]
+      }
+    },
+    {
+      "w": "конспектировать",
+      "p": "verb",
+      "st": "конспекти́ровать",
+      "tr": "konspekt qilmoq",
+      "a1": [
+        "Я конспектирую лекцию.",
+        "Men ma'ruzani konspekt qilyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "законспектировать",
+        "uz": "konspekt qilmoq",
+        "pres": [
+          "конспектирую",
+          "конспектируешь",
+          "конспектирует",
+          "конспектируем",
+          "конспектируете",
+          "конспектируют"
+        ],
+        "past": [
+          "конспектировал",
+          "конспектировала",
+          "конспектировало",
+          "конспектировали"
+        ]
+      }
+    },
+    {
+      "w": "зубрить",
+      "p": "verb",
+      "st": "зубри́ть",
+      "tr": "yodlamoq (yodlab olishga urinmoq)",
+      "a1": [
+        "Он зубрит всю ночь.",
+        "U tun bo'yi yodlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вызубрить",
+        "uz": "yodlamoq",
+        "pres": [
+          "зубрю",
+          "зубришь",
+          "зубрит",
+          "зубрим",
+          "зубрите",
+          "зубрят"
+        ],
+        "past": [
+          "зубрил",
+          "зубрила",
+          "зубрило",
+          "зубрили"
+        ]
+      }
+    },
+    {
+      "w": "отчислить",
+      "p": "verb",
+      "st": "отчи́слить",
+      "tr": "o'qishdan chetlatmoq",
+      "a1": [
+        "Его отчислили из университета.",
+        "Uni universitetdan chetlatishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отчислять",
+        "uz": "chetlatmoq",
+        "fut": [
+          "отчислю",
+          "отчислишь",
+          "отчислит",
+          "отчислим",
+          "отчислите",
+          "отчислят"
+        ],
+        "past": [
+          "отчислил",
+          "отчислила",
+          "отчислило",
+          "отчислили"
+        ]
+      }
+    },
+    {
+      "w": "зачислить",
+      "p": "verb",
+      "st": "зачи́слить",
+      "tr": "o'qishga qabul qilmoq",
+      "a1": [
+        "Меня зачислили на первый курс.",
+        "Meni birinchi kursga qabul qilishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "зачислять",
+        "uz": "qabul qilmoq",
+        "fut": [
+          "зачислю",
+          "зачислишь",
+          "зачислит",
+          "зачислим",
+          "зачислите",
+          "зачислят"
+        ],
+        "past": [
+          "зачислил",
+          "зачислила",
+          "зачислило",
+          "зачислили"
+        ]
+      }
+    },
+    {
+      "w": "списать",
+      "p": "verb",
+      "st": "списа́ть",
+      "tr": "ko'chirib olmoq",
+      "a1": [
+        "Он списал у друга.",
+        "U do'stidan ko'chirib oldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "списывать",
+        "uz": "ko'chirib olmoq",
+        "fut": [
+          "спишу",
+          "спишешь",
+          "спишет",
+          "спишем",
+          "спишете",
+          "спишут"
+        ],
+        "past": [
+          "списал",
+          "списала",
+          "списало",
+          "списали"
+        ]
+      }
+    },
+    {
+      "w": "перевестись",
+      "p": "verb",
+      "st": "перевести́сь",
+      "tr": "(boshqa joyga) o'tmoq",
+      "a1": [
+        "Я перевёлся на другой факультет.",
+        "Men boshqa fakultetga o'tdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переводиться",
+        "uz": "o'tmoq",
+        "fut": [
+          "переведусь",
+          "переведёшься",
+          "переведётся",
+          "переведёмся",
+          "переведётесь",
+          "переведутся"
+        ],
+        "past": [
+          "перевёлся",
+          "перевелась",
+          "перевелось",
+          "перевелись"
+        ]
+      }
+    },
+    {
+      "w": "выпуститься",
+      "p": "verb",
+      "st": "вы́пуститься",
+      "tr": "o'qishni bitirmoq",
+      "a1": [
+        "Я выпустился в прошлом году.",
+        "Men o'tgan yili o'qishni bitirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выпускаться",
+        "uz": "bitirmoq",
+        "fut": [
+          "выпущусь",
+          "выпустишься",
+          "выпустится",
+          "выпустимся",
+          "выпуститесь",
+          "выпустятся"
+        ],
+        "past": [
+          "выпустился",
+          "выпустилась",
+          "выпустилось",
+          "выпустились"
+        ]
+      }
+    },
+    {
+      "w": "оценивать",
+      "p": "verb",
+      "st": "оце́нивать",
+      "tr": "baholamoq",
+      "a1": [
+        "Профессор строго оценивает работы.",
+        "Professor ishlarni qattiq baholaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "оценить",
+        "uz": "baholamoq",
+        "pres": [
+          "оцениваю",
+          "оцениваешь",
+          "оценивает",
+          "оцениваем",
+          "оцениваете",
+          "оценивают"
+        ],
+        "past": [
+          "оценивал",
+          "оценивала",
+          "оценивало",
+          "оценивали"
+        ]
+      }
+    },
+    {
+      "w": "общага",
+      "p": "noun",
+      "g": "f",
+      "st": "общага́",
+      "tr": "yotoqxona (so'zlashuv)",
+      "a1": [
+        "Я живу в общаге.",
+        "Men yotoqxonada yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аспирантка",
+      "p": "noun",
+      "g": "f",
+      "st": "аспира́нтка",
+      "tr": "aspirant (ayol)",
+      "a1": [
+        "Она аспирантка нашей кафедры.",
+        "U kafedramizning aspiranti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выпускница",
+      "p": "noun",
+      "g": "f",
+      "st": "выпускни́ца",
+      "tr": "bitiruvchi qiz",
+      "a1": [
+        "Моя сестра — выпускница университета.",
+        "Singlim — universitet bitiruvchisi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "первокурсница",
+      "p": "noun",
+      "g": "f",
+      "st": "первоку́рсница",
+      "tr": "birinchi kurs talabasi (qiz)",
+      "a1": [
+        "Моя сестра — первокурсница.",
+        "Singlim birinchi kurs talabasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дипломник",
+      "p": "noun",
+      "g": "m",
+      "st": "дипло́мник",
+      "tr": "bitiruv ishini yozayotgan talaba",
+      "a1": [
+        "Дипломники пишут работы.",
+        "Bitiruvchilar diplom ishlarini yozishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "абитуриентка",
+      "p": "noun",
+      "g": "f",
+      "st": "абитурие́нтка",
+      "tr": "abituriyent qiz",
+      "a1": [
+        "Абитуриентка волнуется перед экзаменом.",
+        "Abituriyent qiz imtihon oldidan hayajonlanyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "студсовет",
+      "p": "noun",
+      "g": "m",
+      "st": "студсове́т",
+      "tr": "talabalar kengashi",
+      "a1": [
+        "Он член студсовета.",
+        "U talabalar kengashi a'zosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "студенческий городок",
+      "p": "phrase",
+      "st": "студе́нческий городо́к",
+      "tr": "talabalar shaharchasi",
+      "a1": [
+        "Студенческий городок за городом.",
+        "Talabalar shaharchasi shahar tashqarisida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "учебный план",
+      "p": "phrase",
+      "st": "уче́бный план",
+      "tr": "o'quv reja",
+      "a1": [
+        "Посмотри учебный план.",
+        "O'quv rejaga qara."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "научная работа",
+      "p": "phrase",
+      "st": "нау́чная рабо́та",
+      "tr": "ilmiy ish",
+      "a1": [
+        "Он занимается научной работой.",
+        "U ilmiy ish bilan shug'ullanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проходной балл",
+      "p": "phrase",
+      "st": "проходно́й балл",
+      "tr": "o'tish bali",
+      "a1": [
+        "Проходной балл очень высокий.",
+        "O'tish bali juda yuqori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "средний балл",
+      "p": "phrase",
+      "st": "сре́дний балл",
+      "tr": "o'rtacha ball",
+      "a1": [
+        "У меня хороший средний балл.",
+        "Mening o'rtacha balim yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "преподавательский",
+      "p": "adjective",
+      "st": "преподава́тельский",
+      "tr": "o'qituvchilarga oid",
+      "a1": [
+        "Это преподавательская комната.",
+        "Bu o'qituvchilar xonasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заочно",
+      "p": "adverb",
+      "st": "зао́чно",
+      "tr": "sirtqi tarzda",
+      "a1": [
+        "Брат учится заочно.",
+        "Akam sirtqi o'qiydi."
+      ],
+      "syn": [],
+      "ant": [
+        "очно"
+      ]
+    },
+    {
+      "w": "очно",
+      "p": "adverb",
+      "st": "о́чно",
+      "tr": "kunduzgi tarzda",
+      "a1": [
+        "Я учусь очно.",
+        "Men kunduzgi bo'limda o'qiyman."
+      ],
+      "syn": [],
+      "ant": [
+        "заочно"
+      ]
+    },
+    {
+      "w": "пересдавать",
+      "p": "verb",
+      "st": "пересдава́ть",
+      "tr": "qayta topshirmoq",
+      "a1": [
+        "Он пересдаёт экзамен.",
+        "U imtihonni qayta topshiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пересдать",
+        "uz": "qayta topshirmoq",
+        "pres": [
+          "пересдаю",
+          "пересдаёшь",
+          "пересдаёт",
+          "пересдаём",
+          "пересдаёте",
+          "пересдают"
+        ],
+        "past": [
+          "пересдавал",
+          "пересдавала",
+          "пересдавало",
+          "пересдавали"
+        ]
+      }
+    },
+    {
+      "w": "вызубрить",
+      "p": "verb",
+      "st": "вы́зубрить",
+      "tr": "yodlab olmoq",
+      "a1": [
+        "Я вызубрил все формулы.",
+        "Men hamma formulalarni yodlab oldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "зубрить",
+        "uz": "yodlab olmoq",
+        "fut": [
+          "вызубрю",
+          "вызубришь",
+          "вызубрит",
+          "вызубрим",
+          "вызубрите",
+          "вызубрят"
+        ],
+        "past": [
+          "вызубрил",
+          "вызубрила",
+          "вызубрило",
+          "вызубрили"
+        ]
+      }
+    },
+    {
+      "w": "законспектировать",
+      "p": "verb",
+      "st": "законспекти́ровать",
+      "tr": "konspekt qilib olmoq",
+      "a1": [
+        "Я законспектировал лекцию.",
+        "Men ma'ruzani konspekt qilib oldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "конспектировать",
+        "uz": "konspekt qilib olmoq",
+        "fut": [
+          "законспектирую",
+          "законспектируешь",
+          "законспектирует",
+          "законспектируем",
+          "законспектируете",
+          "законспектируют"
+        ],
+        "past": [
+          "законспектировал",
+          "законспектировала",
+          "законспектировало",
+          "законспектировали"
+        ]
+      }
+    },
+    {
+      "w": "отчислять",
+      "p": "verb",
+      "st": "отчисля́ть",
+      "tr": "o'qishdan chetlatmoq",
+      "a1": [
+        "Ленивых студентов отчисляют.",
+        "Dangasa talabalarni o'qishdan chetlatishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "отчислить",
+        "uz": "chetlatmoq",
+        "pres": [
+          "отчисляю",
+          "отчисляешь",
+          "отчисляет",
+          "отчисляем",
+          "отчисляете",
+          "отчисляют"
+        ],
+        "past": [
+          "отчислял",
+          "отчисляла",
+          "отчисляло",
+          "отчисляли"
+        ]
+      }
+    },
+    {
+      "w": "зачислять",
+      "p": "verb",
+      "st": "зачисля́ть",
+      "tr": "o'qishga qabul qilmoq",
+      "a1": [
+        "Абитуриентов зачисляют в августе.",
+        "Abituriyentlar avgustda qabul qilinadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "зачислить",
+        "uz": "qabul qilmoq",
+        "pres": [
+          "зачисляю",
+          "зачисляешь",
+          "зачисляет",
+          "зачисляем",
+          "зачисляете",
+          "зачисляют"
+        ],
+        "past": [
+          "зачислял",
+          "зачисляла",
+          "зачисляло",
+          "зачисляли"
+        ]
+      }
+    },
+    {
+      "w": "прослушать",
+      "p": "verb",
+      "st": "прослу́шать",
+      "tr": "tinglab chiqmoq",
+      "a1": [
+        "Я прослушал курс лекций.",
+        "Men ma'ruzalar kursini tinglab chiqdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "прослушивать",
+        "uz": "tinglab chiqmoq",
+        "fut": [
+          "прослушаю",
+          "прослушаешь",
+          "прослушает",
+          "прослушаем",
+          "прослушаете",
+          "прослушают"
+        ],
+        "past": [
+          "прослушал",
+          "прослушала",
+          "прослушало",
+          "прослушали"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

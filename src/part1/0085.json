@@ -1,0 +1,1634 @@
+{
+  "slug": "airport-and-flight",
+  "title": "Аэропорт и полёт",
+  "title_uz": "Aeroport va parvoz",
+  "desc": "Airports and flying: check-in, boarding, the plane and its crew, take-off and landing, luggage, customs and passport control.",
+  "words": [
+    {
+      "w": "выход на посадку",
+      "p": "phrase",
+      "st": "вы́ход на поса́дку",
+      "tr": "samolyotga chiqish joyi (geyt)",
+      "a1": [
+        "Где выход на посадку?",
+        "Samolyotga chiqish joyi qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посадочный талон",
+      "p": "phrase",
+      "st": "поса́дочный тало́н",
+      "tr": "bort taloni",
+      "a1": [
+        "Покажите посадочный талон, пожалуйста.",
+        "Bort talonini ko'rsating, iltimos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стойка регистрации",
+      "p": "phrase",
+      "st": "сто́йка регистра́ции",
+      "tr": "ro'yxatdan o'tish peshtaxtasi",
+      "a1": [
+        "Стойка регистрации уже открыта.",
+        "Ro'yxatdan o'tish peshtaxtasi allaqachon ochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "онлайн-регистрация",
+      "p": "noun",
+      "g": "f",
+      "st": "онла́йн-регистра́ция",
+      "tr": "onlayn ro'yxatdan o'tish",
+      "a1": [
+        "Я прошёл онлайн-регистрацию.",
+        "Men onlayn ro'yxatdan o'tdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиабилет",
+      "p": "noun",
+      "g": "m",
+      "st": "авиабиле́т",
+      "tr": "aviachipta",
+      "a1": [
+        "Я купил авиабилет в Москву.",
+        "Men Moskvaga aviachipta sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиакомпания",
+      "p": "noun",
+      "g": "f",
+      "st": "авиакомпа́ния",
+      "tr": "aviakompaniya",
+      "a1": [
+        "Это хорошая авиакомпания.",
+        "Bu yaxshi aviakompaniya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лётчик",
+      "p": "noun",
+      "g": "m",
+      "st": "лётчик",
+      "tr": "uchuvchi",
+      "a1": [
+        "Мой брат — лётчик.",
+        "Akam uchuvchi."
+      ],
+      "syn": [
+        "пилот"
+      ],
+      "ant": []
+    },
+    {
+      "w": "стюардесса",
+      "p": "noun",
+      "g": "f",
+      "st": "стюарде́сса",
+      "tr": "styuardessa",
+      "a1": [
+        "Стюардесса принесла воду.",
+        "Styuardessa suv olib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стюард",
+      "p": "noun",
+      "g": "m",
+      "st": "стю́ард",
+      "tr": "styuard",
+      "a1": [
+        "Стюард помог мне с сумкой.",
+        "Styuard menga sumka bilan yordam berdi."
+      ],
+      "syn": [
+        "бортпроводник"
+      ],
+      "ant": []
+    },
+    {
+      "w": "бортпроводник",
+      "p": "noun",
+      "g": "m",
+      "st": "бортпроводни́к",
+      "tr": "bort kuzatuvchisi, styuard",
+      "a1": [
+        "Бортпроводник закрыл дверь.",
+        "Bort kuzatuvchisi eshikni yopdi."
+      ],
+      "syn": [
+        "стюард"
+      ],
+      "ant": []
+    },
+    {
+      "w": "командир экипажа",
+      "p": "phrase",
+      "st": "команди́р экипа́жа",
+      "tr": "ekipaj komandiri",
+      "a1": [
+        "Говорит командир экипажа.",
+        "Ekipaj komandiri gapiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диспетчер",
+      "p": "noun",
+      "g": "m",
+      "st": "диспе́тчер",
+      "tr": "dispetcher",
+      "a1": [
+        "Диспетчер говорит с пилотом.",
+        "Dispetcher uchuvchi bilan gaplashyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таможенник",
+      "p": "noun",
+      "g": "m",
+      "st": "тамо́женник",
+      "tr": "bojxonachi",
+      "a1": [
+        "Таможенник открыл мой чемодан.",
+        "Bojxonachi chamadonimni ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "место у окна",
+      "p": "phrase",
+      "st": "ме́сто у окна́",
+      "tr": "deraza yonidagi joy",
+      "a1": [
+        "Я хочу место у окна.",
+        "Men deraza yonidagi joyni xohlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проход",
+      "p": "noun",
+      "g": "m",
+      "st": "прохо́д",
+      "tr": "o'tish joyi, yo'lak",
+      "a1": [
+        "Моё место у прохода.",
+        "Mening joyim yo'lak yonida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взлёт",
+      "p": "noun",
+      "g": "m",
+      "st": "взлёт",
+      "tr": "havoga ko'tarilish",
+      "a1": [
+        "Взлёт через пять минут.",
+        "Havoga ko'tarilish besh daqiqadan keyin."
+      ],
+      "syn": [],
+      "ant": [
+        "посадка"
+      ]
+    },
+    {
+      "w": "приземление",
+      "p": "noun",
+      "g": "n",
+      "st": "приземле́ние",
+      "tr": "qo'nish",
+      "a1": [
+        "Приземление было мягким.",
+        "Qo'nish yumshoq bo'ldi."
+      ],
+      "syn": [
+        "посадка"
+      ],
+      "ant": [
+        "взлёт"
+      ]
+    },
+    {
+      "w": "задержка",
+      "p": "noun",
+      "g": "f",
+      "st": "заде́ржка",
+      "tr": "kechikish",
+      "a1": [
+        "Рейс прилетел с задержкой.",
+        "Reys kechikib keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ручная кладь",
+      "p": "phrase",
+      "st": "ручна́я кладь",
+      "tr": "qo'l yuki",
+      "a1": [
+        "У меня только ручная кладь.",
+        "Menda faqat qo'l yuki bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перевес",
+      "p": "noun",
+      "g": "m",
+      "st": "переве́с",
+      "tr": "ortiqcha vazn",
+      "a1": [
+        "За перевес нужно платить.",
+        "Ortiqcha vazn uchun to'lash kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "багажная лента",
+      "p": "phrase",
+      "st": "бага́жная ле́нта",
+      "tr": "bagaj lentasi",
+      "a1": [
+        "Чемоданы едут по багажной ленте.",
+        "Chamadonlar bagaj lentasida kelyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "багажная тележка",
+      "p": "phrase",
+      "st": "бага́жная теле́жка",
+      "tr": "bagaj aravachasi",
+      "a1": [
+        "Возьми багажную тележку.",
+        "Bagaj aravachasini ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "багажная полка",
+      "p": "phrase",
+      "st": "бага́жная по́лка",
+      "tr": "yuk javoni (samolyotda)",
+      "a1": [
+        "Положите сумку на багажную полку.",
+        "Sumkani yuk javoniga qo'ying."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выдача багажа",
+      "p": "phrase",
+      "st": "вы́дача багажа́",
+      "tr": "bagaj berish joyi",
+      "a1": [
+        "Мы ждём в зоне выдачи багажа.",
+        "Biz bagaj berish joyida kutyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паспортный контроль",
+      "p": "phrase",
+      "st": "па́спортный контро́ль",
+      "tr": "pasport nazorati",
+      "a1": [
+        "Мы прошли паспортный контроль.",
+        "Biz pasport nazoratidan o'tdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "досмотр",
+      "p": "noun",
+      "g": "m",
+      "st": "досмо́тр",
+      "tr": "ko'rik, tekshiruv",
+      "a1": [
+        "Все пассажиры проходят досмотр.",
+        "Hamma yo'lovchilar ko'rikdan o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "табло",
+      "p": "noun",
+      "g": "n",
+      "st": "табло́",
+      "tr": "tablo",
+      "a1": [
+        "Посмотри на табло.",
+        "Tabloga qara."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "транзит",
+      "p": "noun",
+      "g": "m",
+      "st": "транзи́т",
+      "tr": "tranzit",
+      "a1": [
+        "Я лечу транзитом через Москву.",
+        "Men Moskva orqali tranzit uchyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прямой рейс",
+      "p": "phrase",
+      "st": "прямо́й рейс",
+      "tr": "to'g'ridan-to'g'ri reys",
+      "a1": [
+        "Есть прямой рейс в Ташкент?",
+        "Toshkentga to'g'ridan-to'g'ri reys bormi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бизнес-класс",
+      "p": "noun",
+      "g": "m",
+      "st": "би́знес-класс",
+      "tr": "biznes-klass",
+      "a1": [
+        "Мы летели бизнес-классом.",
+        "Biz biznes-klassda uchdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эконом-класс",
+      "p": "noun",
+      "g": "m",
+      "st": "эконо́м-класс",
+      "tr": "ekonom-klass",
+      "a1": [
+        "Билет в эконом-класс дешевле.",
+        "Ekonom-klass chiptasi arzonroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шасси",
+      "p": "noun",
+      "g": "n",
+      "st": "шасси́",
+      "tr": "shassi",
+      "a1": [
+        "Самолёт выпустил шасси.",
+        "Samolyot shassini chiqardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штурвал",
+      "p": "noun",
+      "g": "m",
+      "st": "штурва́л",
+      "tr": "shturval, boshqaruv g'ildiragi",
+      "a1": [
+        "Пилот держит штурвал.",
+        "Uchuvchi shturvalni ushlab turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "турбулентность",
+      "p": "noun",
+      "g": "f",
+      "st": "турбуле́нтность",
+      "tr": "turbulentlik, chayqalish",
+      "a1": [
+        "Самолёт попал в турбулентность.",
+        "Samolyot chayqalishga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трап",
+      "p": "noun",
+      "g": "m",
+      "st": "трап",
+      "tr": "trap, samolyot narvoni",
+      "a1": [
+        "Пассажиры спускаются по трапу.",
+        "Yo'lovchilar trapdan tushyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взлётная полоса",
+      "p": "phrase",
+      "st": "взлётная полоса́",
+      "tr": "uchish-qo'nish yo'lagi",
+      "a1": [
+        "Самолёт стоит на взлётной полосе.",
+        "Samolyot uchish-qo'nish yo'lagida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кабина",
+      "p": "noun",
+      "g": "f",
+      "st": "каби́на",
+      "tr": "kabina",
+      "a1": [
+        "Пилоты сидят в кабине.",
+        "Uchuvchilar kabinada o'tirishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "борт",
+      "p": "noun",
+      "g": "m",
+      "st": "борт",
+      "tr": "bort",
+      "a1": [
+        "Добро пожаловать на борт!",
+        "Bortga xush kelibsiz!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кислородная маска",
+      "p": "phrase",
+      "st": "кислоро́дная ма́ска",
+      "tr": "kislorod niqobi",
+      "a1": [
+        "Наденьте кислородную маску.",
+        "Kislorod niqobini taqing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аварийный выход",
+      "p": "phrase",
+      "st": "авари́йный вы́ход",
+      "tr": "favqulodda chiqish",
+      "a1": [
+        "Аварийный выход находится здесь.",
+        "Favqulodda chiqish shu yerda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "декларация",
+      "p": "noun",
+      "g": "f",
+      "st": "деклара́ция",
+      "tr": "deklaratsiya",
+      "a1": [
+        "Заполните таможенную декларацию.",
+        "Bojxona deklaratsiyasini to'ldiring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "контрабанда",
+      "p": "noun",
+      "g": "f",
+      "st": "контраба́нда",
+      "tr": "kontrabanda",
+      "a1": [
+        "Таможня нашла контрабанду.",
+        "Bojxona kontrabanda topdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отправление",
+      "p": "noun",
+      "g": "n",
+      "st": "отправле́ние",
+      "tr": "jo'nash",
+      "a1": [
+        "Отправление рейса в десять часов.",
+        "Reys soat o'nda jo'naydi."
+      ],
+      "syn": [],
+      "ant": [
+        "прибытие"
+      ]
+    },
+    {
+      "w": "аэродром",
+      "p": "noun",
+      "g": "m",
+      "st": "аэродро́м",
+      "tr": "aerodrom",
+      "a1": [
+        "Самолёт стоит на аэродроме.",
+        "Samolyot aerodromda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аэровокзал",
+      "p": "noun",
+      "g": "m",
+      "st": "аэровокза́л",
+      "tr": "aerovokzal",
+      "a1": [
+        "Новый аэровокзал очень красивый.",
+        "Yangi aerovokzal juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиалайнер",
+      "p": "noun",
+      "g": "m",
+      "st": "авиала́йнер",
+      "tr": "avialayner, katta yo'lovchi samolyoti",
+      "a1": [
+        "Это новый авиалайнер.",
+        "Bu yangi avialayner."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиация",
+      "p": "noun",
+      "g": "f",
+      "st": "авиа́ция",
+      "tr": "aviatsiya",
+      "a1": [
+        "Отец работает в авиации.",
+        "Otam aviatsiyada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дьюти-фри",
+      "p": "noun",
+      "g": "m",
+      "st": "дью́ти-фри",
+      "tr": "dyuti-fri (bojsiz do'kon)",
+      "a1": [
+        "Я купил духи в дьюти-фри.",
+        "Men dyuti-fridan atir sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зал ожидания",
+      "p": "phrase",
+      "st": "зал ожида́ния",
+      "tr": "kutish zali",
+      "a1": [
+        "Мы сидим в зале ожидания.",
+        "Biz kutish zalida o'tiribmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "встречающий",
+      "p": "noun",
+      "g": "m",
+      "st": "встреча́ющий",
+      "tr": "kutib oluvchi",
+      "a1": [
+        "Встречающие ждут у выхода.",
+        "Kutib oluvchilar chiqish oldida kutishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аэроэкспресс",
+      "p": "noun",
+      "g": "m",
+      "st": "аэроэкспре́сс",
+      "tr": "aeroekspress poyezdi",
+      "a1": [
+        "Мы поехали на аэроэкспрессе.",
+        "Biz aeroekspressda bordik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трансфер",
+      "p": "noun",
+      "g": "m",
+      "st": "трансфе́р",
+      "tr": "transfer",
+      "a1": [
+        "Отель заказал нам трансфер.",
+        "Mehmonxona bizga transfer buyurtma qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пункт назначения",
+      "p": "phrase",
+      "st": "пункт назначе́ния",
+      "tr": "borish manzili",
+      "a1": [
+        "Мы прибыли в пункт назначения.",
+        "Biz manzilga yetib keldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "часовой пояс",
+      "p": "phrase",
+      "st": "часово́й по́яс",
+      "tr": "soat mintaqasi",
+      "a1": [
+        "Здесь другой часовой пояс.",
+        "Bu yerda boshqa soat mintaqasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдать багаж",
+      "p": "phrase",
+      "st": "сдать бага́ж",
+      "tr": "bagajni topshirmoq",
+      "a1": [
+        "Сначала нужно сдать багаж.",
+        "Avval bagajni topshirish kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пассажирский",
+      "p": "adjective",
+      "st": "пассажи́рский",
+      "tr": "yo'lovchi ...",
+      "a1": [
+        "Это большой пассажирский самолёт.",
+        "Bu katta yo'lovchi samolyoti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бортовой",
+      "p": "adjective",
+      "st": "бортово́й",
+      "tr": "bort ..., samolyotdagi",
+      "a1": [
+        "Бортовое питание было вкусным.",
+        "Samolyotdagi ovqat mazali edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "багажный",
+      "p": "adjective",
+      "st": "бага́жный",
+      "tr": "bagaj ...",
+      "a1": [
+        "Где багажный зал?",
+        "Bagaj zali qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "таможенный",
+      "p": "adjective",
+      "st": "тамо́женный",
+      "tr": "bojxona ...",
+      "a1": [
+        "Таможенный контроль прошёл быстро.",
+        "Bojxona nazorati tez o'tdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беспошлинный",
+      "p": "adjective",
+      "st": "беспо́шлинный",
+      "tr": "bojsiz",
+      "a1": [
+        "Это беспошлинный магазин.",
+        "Bu bojsiz do'kon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отменённый",
+      "p": "adjective",
+      "st": "отменённый",
+      "tr": "bekor qilingan",
+      "a1": [
+        "Наш рейс отменён.",
+        "Bizning reysimiz bekor qilindi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чартерный",
+      "p": "adjective",
+      "st": "ча́ртерный",
+      "tr": "charter",
+      "a1": [
+        "Мы летели чартерным рейсом.",
+        "Biz charter reys bilan uchdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "воздушный",
+      "p": "adjective",
+      "st": "возду́шный",
+      "tr": "havo ...",
+      "a1": [
+        "Самолёт — это воздушный транспорт.",
+        "Samolyot — bu havo transporti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиарейс",
+      "p": "noun",
+      "g": "m",
+      "st": "авиаре́йс",
+      "tr": "aviareys",
+      "a1": [
+        "Авиарейс в Ташкент задерживается.",
+        "Toshkentga aviareys kechikyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "второй пилот",
+      "p": "phrase",
+      "st": "второ́й пило́т",
+      "tr": "ikkinchi uchuvchi",
+      "a1": [
+        "Второй пилот помогает командиру.",
+        "Ikkinchi uchuvchi komandirga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штурман",
+      "p": "noun",
+      "g": "m",
+      "st": "шту́рман",
+      "tr": "shturman",
+      "a1": [
+        "Штурман смотрит на карту.",
+        "Shturman xaritaga qarayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиапассажир",
+      "p": "noun",
+      "g": "m",
+      "st": "авиапассажи́р",
+      "tr": "aviayo'lovchi",
+      "a1": [
+        "Авиапассажиры ждут посадку.",
+        "Aviayo'lovchilar samolyotga chiqishni kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "номер рейса",
+      "p": "phrase",
+      "st": "но́мер ре́йса",
+      "tr": "reys raqami",
+      "a1": [
+        "Какой у вас номер рейса?",
+        "Reysingiz raqami qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "откидной столик",
+      "p": "phrase",
+      "st": "откидно́й сто́лик",
+      "tr": "yig'ma stolcha",
+      "a1": [
+        "Поднимите откидной столик.",
+        "Yig'ma stolchani ko'taring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спинка кресла",
+      "p": "phrase",
+      "st": "спи́нка кре́сла",
+      "tr": "o'rindiq suyanchig'i",
+      "a1": [
+        "Поднимите спинку кресла.",
+        "O'rindiq suyanchig'ini ko'taring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шторка",
+      "p": "noun",
+      "g": "f",
+      "st": "што́рка",
+      "tr": "pardacha",
+      "a1": [
+        "Откройте шторку иллюминатора.",
+        "Illyuminator pardachasini oching."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высота полёта",
+      "p": "phrase",
+      "st": "высота́ полёта",
+      "tr": "parvoz balandligi",
+      "a1": [
+        "Высота полёта — десять километров.",
+        "Parvoz balandligi — o'n kilometr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "воздушная яма",
+      "p": "phrase",
+      "st": "возду́шная я́ма",
+      "tr": "havo chuquri",
+      "a1": [
+        "Самолёт попал в воздушную яму.",
+        "Samolyot havo chuquriga tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гигиенический пакет",
+      "p": "phrase",
+      "st": "гигиени́ческий паке́т",
+      "tr": "gigiyenik paket",
+      "a1": [
+        "Гигиенический пакет лежит в кармане.",
+        "Gigiyenik paket cho'ntakda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "металлоискатель",
+      "p": "noun",
+      "g": "m",
+      "st": "металлоиска́тель",
+      "tr": "metall izlagich",
+      "a1": [
+        "Пройдите через металлоискатель.",
+        "Metall izlagichdan o'ting."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зелёный коридор",
+      "p": "phrase",
+      "st": "зелёный коридо́р",
+      "tr": "yashil yo'lak (bojxonada)",
+      "a1": [
+        "Мы прошли через зелёный коридор.",
+        "Biz yashil yo'lakdan o'tdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красный коридор",
+      "p": "phrase",
+      "st": "кра́сный коридо́р",
+      "tr": "qizil yo'lak (bojxonada)",
+      "a1": [
+        "С декларацией идите в красный коридор.",
+        "Deklaratsiya bilan qizil yo'lakka boring."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "багажная квитанция",
+      "p": "phrase",
+      "st": "бага́жная квита́нция",
+      "tr": "bagaj kvitansiyasi",
+      "a1": [
+        "Не теряйте багажную квитанцию.",
+        "Bagaj kvitansiyasini yo'qotmang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "норма багажа",
+      "p": "phrase",
+      "st": "но́рма багажа́",
+      "tr": "bagaj me'yori",
+      "a1": [
+        "Норма багажа — двадцать килограммов.",
+        "Bagaj me'yori — yigirma kilogramm."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ручной багаж",
+      "p": "phrase",
+      "st": "ручно́й бага́ж",
+      "tr": "qo'l yuki",
+      "a1": [
+        "Ручной багаж берите с собой.",
+        "Qo'l yukini o'zingiz bilan oling."
+      ],
+      "syn": [
+        "ручная кладь"
+      ],
+      "ant": []
+    },
+    {
+      "w": "негабаритный багаж",
+      "p": "phrase",
+      "st": "негабари́тный бага́ж",
+      "tr": "katta o'lchamli bagaj",
+      "a1": [
+        "Велосипед — это негабаритный багаж.",
+        "Velosiped — bu katta o'lchamli bagaj."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зал вылета",
+      "p": "phrase",
+      "st": "зал вы́лета",
+      "tr": "jo'nash zali",
+      "a1": [
+        "Зал вылета на втором этаже.",
+        "Jo'nash zali ikkinchi qavatda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зал прилёта",
+      "p": "phrase",
+      "st": "зал прилёта",
+      "tr": "kelish zali",
+      "a1": [
+        "Мама ждёт в зале прилёта.",
+        "Onam kelish zalida kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нелётная погода",
+      "p": "phrase",
+      "st": "нелётная пого́да",
+      "tr": "parvozga yaroqsiz ob-havo",
+      "a1": [
+        "Сегодня нелётная погода.",
+        "Bugun parvozga yaroqsiz ob-havo."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стыковка",
+      "p": "noun",
+      "g": "f",
+      "st": "стыко́вка",
+      "tr": "ulanish (reyslar orasida)",
+      "a1": [
+        "У нас короткая стыковка.",
+        "Reyslar orasidagi ulanishimiz qisqa."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиаперелёт",
+      "p": "noun",
+      "g": "m",
+      "st": "авиаперелёт",
+      "tr": "aviaparvoz",
+      "a1": [
+        "Авиаперелёт длился три часа.",
+        "Aviaparvoz uch soat davom etdi."
+      ],
+      "syn": [
+        "полёт"
+      ],
+      "ant": []
+    },
+    {
+      "w": "лётное поле",
+      "p": "phrase",
+      "st": "лётное по́ле",
+      "tr": "uchish maydoni",
+      "a1": [
+        "Автобус едет по лётному полю.",
+        "Avtobus uchish maydonida ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телетрап",
+      "p": "noun",
+      "g": "m",
+      "st": "телетра́п",
+      "tr": "teletrap (yopiq ko'prik)",
+      "a1": [
+        "Мы вышли через телетрап.",
+        "Biz teletrap orqali chiqdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аварийная посадка",
+      "p": "phrase",
+      "st": "авари́йная поса́дка",
+      "tr": "favqulodda qo'nish",
+      "a1": [
+        "Самолёт совершил аварийную посадку.",
+        "Samolyot favqulodda qo'ndi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиакатастрофа",
+      "p": "noun",
+      "g": "f",
+      "st": "авиакатастро́фа",
+      "tr": "aviahalokat",
+      "a1": [
+        "Авиакатастрофы бывают очень редко.",
+        "Aviahalokatlar juda kam bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аэрофобия",
+      "p": "noun",
+      "g": "f",
+      "st": "аэрофо́бия",
+      "tr": "uchishdan qo'rqish",
+      "a1": [
+        "У моей сестры аэрофобия.",
+        "Singlimda uchishdan qo'rqish bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фюзеляж",
+      "p": "noun",
+      "g": "m",
+      "st": "фюзеля́ж",
+      "tr": "fyuzelyaj, samolyot korpusi",
+      "a1": [
+        "Фюзеляж самолёта белый.",
+        "Samolyot fyuzelyaji oq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бизнес-зал",
+      "p": "noun",
+      "g": "m",
+      "st": "би́знес-зал",
+      "tr": "biznes-zal",
+      "a1": [
+        "Мы ждали рейс в бизнес-зале.",
+        "Biz reysni biznes-zalda kutdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ночной рейс",
+      "p": "phrase",
+      "st": "ночно́й рейс",
+      "tr": "tungi reys",
+      "a1": [
+        "Я не люблю ночные рейсы.",
+        "Men tungi reyslarni yoqtirmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обратный билет",
+      "p": "phrase",
+      "st": "обра́тный биле́т",
+      "tr": "qaytish chiptasi",
+      "a1": [
+        "Я уже купил обратный билет.",
+        "Men allaqachon qaytish chiptasini oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "туда и обратно",
+      "p": "phrase",
+      "st": "туда́ и обра́тно",
+      "tr": "borish va qaytish",
+      "a1": [
+        "Билет туда и обратно дешевле.",
+        "Borish-qaytish chiptasi arzonroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лётный",
+      "p": "adjective",
+      "st": "лётный",
+      "tr": "uchuvchilik ..., parvoz ...",
+      "a1": [
+        "Пилот в лётной форме.",
+        "Uchuvchi parvoz formasida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "межконтинентальный",
+      "p": "adjective",
+      "st": "межконтинента́льный",
+      "tr": "qit'alararo",
+      "a1": [
+        "Это межконтинентальный рейс.",
+        "Bu qit'alararo reys."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "беспосадочный",
+      "p": "adjective",
+      "st": "беспоса́дочный",
+      "tr": "qo'nishsiz, to'xtovsiz",
+      "a1": [
+        "Это беспосадочный перелёт.",
+        "Bu to'xtovsiz parvoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реактивный",
+      "p": "adjective",
+      "st": "реакти́вный",
+      "tr": "reaktiv",
+      "a1": [
+        "Это реактивный самолёт.",
+        "Bu reaktiv samolyot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авиационный",
+      "p": "adjective",
+      "st": "авиацио́нный",
+      "tr": "aviatsiya ...",
+      "a1": [
+        "Брат учится в авиационном институте.",
+        "Akam aviatsiya institutida o'qiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "регистрироваться",
+      "p": "verb",
+      "st": "регистри́роваться",
+      "tr": "ro'yxatdan o'tmoq",
+      "a1": [
+        "Пассажиры регистрируются на рейс.",
+        "Yo'lovchilar reysga ro'yxatdan o'tyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "зарегистрироваться",
+        "uz": "ro'yxatdan o'tmoq",
+        "pres": [
+          "регистрируюсь",
+          "регистрируешься",
+          "регистрируется",
+          "регистрируемся",
+          "регистрируетесь",
+          "регистрируются"
+        ],
+        "past": [
+          "регистрировался",
+          "регистрировалась",
+          "регистрировалось",
+          "регистрировались"
+        ]
+      }
+    },
+    {
+      "w": "прибывать",
+      "p": "verb",
+      "st": "прибыва́ть",
+      "tr": "yetib kelmoq",
+      "a1": [
+        "Рейс прибывает в восемь.",
+        "Reys soat sakkizda yetib keladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "прибыть",
+        "uz": "yetib kelmoq",
+        "pres": [
+          "прибываю",
+          "прибываешь",
+          "прибывает",
+          "прибываем",
+          "прибываете",
+          "прибывают"
+        ],
+        "past": [
+          "прибывал",
+          "прибывала",
+          "прибывало",
+          "прибывали"
+        ]
+      }
+    },
+    {
+      "w": "декларировать",
+      "p": "verb",
+      "st": "деклари́ровать",
+      "tr": "deklaratsiya qilmoq",
+      "a1": [
+        "Я декларирую эти деньги.",
+        "Men bu pulni deklaratsiya qilyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "deklaratsiya qilmoq",
+        "pres": [
+          "декларирую",
+          "декларируешь",
+          "декларирует",
+          "декларируем",
+          "декларируете",
+          "декларируют"
+        ],
+        "past": [
+          "декларировал",
+          "декларировала",
+          "декларировало",
+          "декларировали"
+        ]
+      }
+    },
+    {
+      "w": "предъявлять",
+      "p": "verb",
+      "st": "предъявля́ть",
+      "tr": "ko'rsatmoq, taqdim etmoq",
+      "a1": [
+        "Пассажиры предъявляют паспорта.",
+        "Yo'lovchilar pasportlarini ko'rsatyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "предъявить",
+        "uz": "ko'rsatmoq",
+        "pres": [
+          "предъявляю",
+          "предъявляешь",
+          "предъявляет",
+          "предъявляем",
+          "предъявляете",
+          "предъявляют"
+        ],
+        "past": [
+          "предъявлял",
+          "предъявляла",
+          "предъявляло",
+          "предъявляли"
+        ]
+      }
+    },
+    {
+      "w": "досматривать",
+      "p": "verb",
+      "st": "досма́тривать",
+      "tr": "ko'zdan kechirmoq, tekshirmoq",
+      "a1": [
+        "Охрана досматривает багаж.",
+        "Qo'riqchilar bagajni ko'zdan kechiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "досмотреть",
+        "uz": "ko'zdan kechirmoq",
+        "pres": [
+          "досматриваю",
+          "досматриваешь",
+          "досматривает",
+          "досматриваем",
+          "досматриваете",
+          "досматривают"
+        ],
+        "past": [
+          "досматривал",
+          "досматривала",
+          "досматривало",
+          "досматривали"
+        ]
+      }
+    },
+    {
+      "w": "досмотреть",
+      "p": "verb",
+      "st": "досмотре́ть",
+      "tr": "ko'zdan kechirmoq, tekshirmoq",
+      "a1": [
+        "Мою сумку досмотрели.",
+        "Sumkamni ko'zdan kechirishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "досматривать",
+        "uz": "ko'zdan kechirmoq",
+        "fut": [
+          "досмотрю",
+          "досмотришь",
+          "досмотрит",
+          "досмотрим",
+          "досмотрите",
+          "досмотрят"
+        ],
+        "past": [
+          "досмотрел",
+          "досмотрела",
+          "досмотрело",
+          "досмотрели"
+        ]
+      }
+    },
+    {
+      "w": "конфисковать",
+      "p": "verb",
+      "st": "конфискова́ть",
+      "tr": "musodara qilmoq",
+      "a1": [
+        "Таможня конфисковала ножи.",
+        "Bojxona pichoqlarni musodara qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "musodara qilmoq",
+        "fut": [
+          "конфискую",
+          "конфискуешь",
+          "конфискует",
+          "конфискуем",
+          "конфискуете",
+          "конфискуют"
+        ],
+        "past": [
+          "конфисковал",
+          "конфисковала",
+          "конфисковало",
+          "конфисковали"
+        ]
+      }
+    },
+    {
+      "w": "ввозить",
+      "p": "verb",
+      "st": "ввози́ть",
+      "tr": "olib kirmoq",
+      "a1": [
+        "Мы ввозим только личные вещи.",
+        "Biz faqat shaxsiy narsalarni olib kiryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "ввезти",
+        "uz": "olib kirmoq",
+        "pres": [
+          "ввожу",
+          "ввозишь",
+          "ввозит",
+          "ввозим",
+          "ввозите",
+          "ввозят"
+        ],
+        "past": [
+          "ввозил",
+          "ввозила",
+          "ввозило",
+          "ввозили"
+        ]
+      }
+    },
+    {
+      "w": "ввезти",
+      "p": "verb",
+      "st": "ввезти́",
+      "tr": "olib kirmoq",
+      "a1": [
+        "Он ввёз в страну два телефона.",
+        "U mamlakatga ikkita telefon olib kirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "ввозить",
+        "uz": "olib kirmoq",
+        "fut": [
+          "ввезу",
+          "ввезёшь",
+          "ввезёт",
+          "ввезём",
+          "ввезёте",
+          "ввезут"
+        ],
+        "past": [
+          "ввёз",
+          "ввезла",
+          "ввезло",
+          "ввезли"
+        ]
+      }
+    },
+    {
+      "w": "провозить",
+      "p": "verb",
+      "st": "провози́ть",
+      "tr": "olib o'tmoq",
+      "a1": [
+        "Нельзя провозить ножи.",
+        "Pichoqlarni olib o'tish mumkin emas."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "провезти",
+        "uz": "olib o'tmoq",
+        "pres": [
+          "провожу",
+          "провозишь",
+          "провозит",
+          "провозим",
+          "провозите",
+          "провозят"
+        ],
+        "past": [
+          "провозил",
+          "провозила",
+          "провозило",
+          "провозили"
+        ]
+      }
+    },
+    {
+      "w": "провезти",
+      "p": "verb",
+      "st": "провезти́",
+      "tr": "olib o'tmoq",
+      "a1": [
+        "Я провёз в багаже вино.",
+        "Men bagajda vino olib o'tdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "провозить",
+        "uz": "olib o'tmoq",
+        "fut": [
+          "провезу",
+          "провезёшь",
+          "провезёт",
+          "провезём",
+          "провезёте",
+          "провезут"
+        ],
+        "past": [
+          "провёз",
+          "провезла",
+          "провезло",
+          "провезли"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "разрешённый": {
+      "p": "adjective",
+      "st": "разрешённый",
+      "tr": "ruxsat etilgan"
+    }
+  }
+}

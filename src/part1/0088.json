@@ -1,0 +1,1627 @@
+{
+  "slug": "furniture-and-interior",
+  "title": "Мебель и интерьер",
+  "title_uz": "Mebel va interyer",
+  "desc": "Furniture and room design: curtains, carpets, lamps, shelves, cupboards, decoration, and arranging furniture.",
+  "words": [
+    {
+      "w": "мебель",
+      "p": "noun",
+      "g": "f",
+      "st": "ме́бель",
+      "tr": "mebel",
+      "a1": [
+        "В комнате новая мебель.",
+        "Xonada yangi mebel bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "интерьер",
+      "p": "noun",
+      "g": "m",
+      "st": "интерье́р",
+      "tr": "interyer, ichki bezak",
+      "a1": [
+        "Мне нравится этот интерьер.",
+        "Menga bu interyer yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "декор",
+      "p": "noun",
+      "g": "m",
+      "st": "деко́р",
+      "tr": "bezak, dekor",
+      "a1": [
+        "Декор комнаты простой.",
+        "Xonaning bezagi oddiy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обстановка",
+      "p": "noun",
+      "g": "f",
+      "st": "обстано́вка",
+      "tr": "jihozlar, uy jihozi",
+      "a1": [
+        "Обстановка в доме скромная.",
+        "Uydagi jihozlar kamtarona."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перестановка",
+      "p": "noun",
+      "g": "f",
+      "st": "перестано́вка",
+      "tr": "mebellar joyini o'zgartirish",
+      "a1": [
+        "Мама любит перестановку.",
+        "Onam mebellar joyini o'zgartirishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "занавеска",
+      "p": "noun",
+      "g": "f",
+      "st": "занаве́ска",
+      "tr": "parda",
+      "a1": [
+        "Занавеска белая.",
+        "Parda oq."
+      ],
+      "syn": [
+        "штора"
+      ],
+      "ant": []
+    },
+    {
+      "w": "штора",
+      "p": "noun",
+      "g": "f",
+      "st": "што́ра",
+      "tr": "parda (qalin)",
+      "a1": [
+        "Закрой шторы.",
+        "Pardalarni yop."
+      ],
+      "syn": [
+        "занавеска"
+      ],
+      "ant": []
+    },
+    {
+      "w": "тюль",
+      "p": "noun",
+      "g": "m",
+      "st": "тюль",
+      "tr": "tyul (yupqa parda)",
+      "a1": [
+        "На окне белый тюль.",
+        "Derazada oq tyul bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карниз",
+      "p": "noun",
+      "g": "m",
+      "st": "карни́з",
+      "tr": "karniz, parda osgich",
+      "a1": [
+        "Карниз висит криво.",
+        "Karniz qiyshiq osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жалюзи",
+      "p": "noun",
+      "g": "pl",
+      "st": "жалюзи́",
+      "tr": "jalyuzi",
+      "a1": [
+        "На окне жалюзи.",
+        "Derazada jalyuzi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "палас",
+      "p": "noun",
+      "g": "m",
+      "st": "пала́с",
+      "tr": "palos",
+      "a1": [
+        "На полу лежит палас.",
+        "Polda palos yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "люстра",
+      "p": "noun",
+      "g": "f",
+      "st": "лю́стра",
+      "tr": "qandil, lyustra",
+      "a1": [
+        "Люстра очень красивая.",
+        "Qandil juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "светильник",
+      "p": "noun",
+      "g": "m",
+      "st": "свети́льник",
+      "tr": "chiroq",
+      "a1": [
+        "Над столом висит светильник.",
+        "Stol ustida chiroq osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бра",
+      "p": "noun",
+      "g": "n",
+      "st": "бра",
+      "tr": "devor chirog'i",
+      "a1": [
+        "Бра висит над кроватью.",
+        "Devor chirog'i karavot ustida osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торшер",
+      "p": "noun",
+      "g": "m",
+      "st": "торше́р",
+      "tr": "torsher (tik chiroq)",
+      "a1": [
+        "Торшер стоит у дивана.",
+        "Torsher divan yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ночник",
+      "p": "noun",
+      "g": "m",
+      "st": "ночни́к",
+      "tr": "tungi chiroq",
+      "a1": [
+        "Ребёнок спит с ночником.",
+        "Bola tungi chiroq bilan uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "абажур",
+      "p": "noun",
+      "g": "m",
+      "st": "абажу́р",
+      "tr": "abajur, chiroq qalpog'i",
+      "a1": [
+        "Абажур жёлтого цвета.",
+        "Abajur sariq rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "освещение",
+      "p": "noun",
+      "g": "n",
+      "st": "освеще́ние",
+      "tr": "yoritish",
+      "a1": [
+        "В комнате мягкое освещение.",
+        "Xonada yumshoq yoritish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стеллаж",
+      "p": "noun",
+      "g": "m",
+      "st": "стелла́ж",
+      "tr": "stellaj, ochiq javon",
+      "a1": [
+        "В комнате большой стеллаж.",
+        "Xonada katta stellaj bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полочка",
+      "p": "noun",
+      "g": "f",
+      "st": "по́лочка",
+      "tr": "kichik javon, tokcha",
+      "a1": [
+        "На стене висит полочка.",
+        "Devorda kichik javon osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этажерка",
+      "p": "noun",
+      "g": "f",
+      "st": "этаже́рка",
+      "tr": "etajerka, ko'p qavatli javon",
+      "a1": [
+        "Книги стоят на этажерке.",
+        "Kitoblar etajerkada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комод",
+      "p": "noun",
+      "g": "m",
+      "st": "комо́д",
+      "tr": "komod",
+      "a1": [
+        "Одежда лежит в комоде.",
+        "Kiyimlar komodda yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тумбочка",
+      "p": "noun",
+      "g": "f",
+      "st": "ту́мбочка",
+      "tr": "tumbochka",
+      "a1": [
+        "Телефон лежит на тумбочке.",
+        "Telefon tumbochkada yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сервант",
+      "p": "noun",
+      "g": "m",
+      "st": "серва́нт",
+      "tr": "servant, idish shkafi",
+      "a1": [
+        "В серванте стоит посуда.",
+        "Servantda idishlar turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стенка",
+      "p": "noun",
+      "g": "f",
+      "st": "сте́нка",
+      "tr": "mebel devori, stenka",
+      "a1": [
+        "В гостиной большая стенка.",
+        "Mehmonxonada katta stenka bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шкаф-купе",
+      "p": "noun",
+      "g": "m",
+      "st": "шкаф-купе́",
+      "tr": "kupe shkaf",
+      "a1": [
+        "У нас большой шкаф-купе.",
+        "Bizda katta kupe shkaf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "навесной шкаф",
+      "p": "phrase",
+      "st": "навесно́й шкаф",
+      "tr": "osma shkaf",
+      "a1": [
+        "На кухне навесной шкаф.",
+        "Oshxonada osma shkaf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "антресоль",
+      "p": "noun",
+      "g": "f",
+      "st": "антресо́ль",
+      "tr": "antresol (shift ostidagi javon)",
+      "a1": [
+        "Чемодан лежит на антресоли.",
+        "Chamadon antresolda yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трюмо",
+      "p": "noun",
+      "g": "n",
+      "st": "трюмо́",
+      "tr": "tryumo, oynali stol",
+      "a1": [
+        "Мама сидит у трюмо.",
+        "Onam tryumo oldida o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рамка",
+      "p": "noun",
+      "g": "f",
+      "st": "ра́мка",
+      "tr": "ramka",
+      "a1": [
+        "Фото в красивой рамке.",
+        "Surat chiroyli ramkada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ваза",
+      "p": "noun",
+      "g": "f",
+      "st": "ва́за",
+      "tr": "vaza, guldon",
+      "a1": [
+        "Ваза стоит на столе.",
+        "Guldon stol ustida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комнатное растение",
+      "p": "phrase",
+      "st": "ко́мнатное расте́ние",
+      "tr": "xona o'simligi",
+      "a1": [
+        "У нас много комнатных растений.",
+        "Bizda xona o'simliklari ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "постер",
+      "p": "noun",
+      "g": "m",
+      "st": "по́стер",
+      "tr": "poster",
+      "a1": [
+        "На стене висит постер.",
+        "Devorda poster osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "статуэтка",
+      "p": "noun",
+      "g": "f",
+      "st": "статуэ́тка",
+      "tr": "haykalcha",
+      "a1": [
+        "На полке стоит статуэтка.",
+        "Javonda haykalcha turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подсвечник",
+      "p": "noun",
+      "g": "m",
+      "st": "подсве́чник",
+      "tr": "shamdon",
+      "a1": [
+        "На столе стоит подсвечник.",
+        "Stolda shamdon turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подставка",
+      "p": "noun",
+      "g": "f",
+      "st": "подста́вка",
+      "tr": "taglik, tayanch",
+      "a1": [
+        "Цветы стоят на подставке.",
+        "Gullar taglikda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сундук",
+      "p": "noun",
+      "g": "m",
+      "st": "сунду́к",
+      "tr": "sandiq",
+      "a1": [
+        "Бабушкин сундук стоит в углу.",
+        "Buvimning sandig'i burchakda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уголок",
+      "p": "noun",
+      "g": "m",
+      "st": "уголо́к",
+      "tr": "burchak, go'sha",
+      "a1": [
+        "Это мой любимый уголок.",
+        "Bu mening sevimli go'sham."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пуф",
+      "p": "noun",
+      "g": "m",
+      "st": "пуф",
+      "tr": "puf (yumshoq o'rindiq)",
+      "a1": [
+        "Сядь на пуф.",
+        "Pufga o'tir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "банкетка",
+      "p": "noun",
+      "g": "f",
+      "st": "банке́тка",
+      "tr": "banketka (kichik yumshoq o'rindiq)",
+      "a1": [
+        "В прихожей стоит банкетка.",
+        "Dahlizda banketka turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "табуретка",
+      "p": "noun",
+      "g": "f",
+      "st": "табуре́тка",
+      "tr": "taburetka, suyanchiqsiz stul",
+      "a1": [
+        "На кухне три табуретки.",
+        "Oshxonada uchta taburetka bor."
+      ],
+      "syn": [
+        "табурет"
+      ],
+      "ant": []
+    },
+    {
+      "w": "табурет",
+      "p": "noun",
+      "g": "m",
+      "st": "табуре́т",
+      "tr": "taburet",
+      "a1": [
+        "Табурет стоит у окна.",
+        "Taburet deraza yonida turibdi."
+      ],
+      "syn": [
+        "табуретка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "барный стул",
+      "p": "phrase",
+      "st": "ба́рный стул",
+      "tr": "bar stuli",
+      "a1": [
+        "У стойки два барных стула.",
+        "Peshtaxta yonida ikkita bar stuli bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "софа",
+      "p": "noun",
+      "g": "f",
+      "st": "софа́",
+      "tr": "sofa",
+      "a1": [
+        "Мы купили новую софу.",
+        "Biz yangi sofa sotib oldik."
+      ],
+      "syn": [
+        "диван"
+      ],
+      "ant": []
+    },
+    {
+      "w": "кушетка",
+      "p": "noun",
+      "g": "f",
+      "st": "куше́тка",
+      "tr": "kushetka",
+      "a1": [
+        "Кушетка стоит у стены.",
+        "Kushetka devor yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "матрас",
+      "p": "noun",
+      "g": "m",
+      "st": "матра́с",
+      "tr": "matras",
+      "a1": [
+        "Матрас очень мягкий.",
+        "Matras juda yumshoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двуспальная кровать",
+      "p": "phrase",
+      "st": "двуспа́льная крова́ть",
+      "tr": "ikki kishilik karavot",
+      "a1": [
+        "В спальне двуспальная кровать.",
+        "Yotoqxonada ikki kishilik karavot bor."
+      ],
+      "syn": [],
+      "ant": [
+        "односпальная кровать"
+      ]
+    },
+    {
+      "w": "односпальная кровать",
+      "p": "phrase",
+      "st": "односпа́льная крова́ть",
+      "tr": "bir kishilik karavot",
+      "a1": [
+        "В детской односпальная кровать.",
+        "Bolalar xonasida bir kishilik karavot bor."
+      ],
+      "syn": [],
+      "ant": [
+        "двуспальная кровать"
+      ]
+    },
+    {
+      "w": "письменный стол",
+      "p": "phrase",
+      "st": "пи́сьменный стол",
+      "tr": "yozuv stoli",
+      "a1": [
+        "Я работаю за письменным столом.",
+        "Men yozuv stolida ishlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "журнальный столик",
+      "p": "phrase",
+      "st": "журна́льный сто́лик",
+      "tr": "jurnal stolchasi",
+      "a1": [
+        "Журнальный столик стоит у дивана.",
+        "Jurnal stolchasi divan yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обеденный стол",
+      "p": "phrase",
+      "st": "обе́денный стол",
+      "tr": "ovqatlanish stoli",
+      "a1": [
+        "Обеденный стол стоит на кухне.",
+        "Ovqatlanish stoli oshxonada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "книжный шкаф",
+      "p": "phrase",
+      "st": "кни́жный шкаф",
+      "tr": "kitob javoni",
+      "a1": [
+        "В книжном шкафу много книг.",
+        "Kitob javonida ko'p kitob bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кухонный уголок",
+      "p": "phrase",
+      "st": "ку́хонный уголо́к",
+      "tr": "oshxona burchak divani",
+      "a1": [
+        "На кухне удобный кухонный уголок.",
+        "Oshxonada qulay burchak divan bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гарнитур",
+      "p": "noun",
+      "g": "m",
+      "st": "гарниту́р",
+      "tr": "mebel to'plami",
+      "a1": [
+        "Мы купили кухонный гарнитур.",
+        "Biz oshxona mebel to'plamini sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мягкая мебель",
+      "p": "phrase",
+      "st": "мя́гкая ме́бель",
+      "tr": "yumshoq mebel",
+      "a1": [
+        "В гостиной мягкая мебель.",
+        "Mehmonxonada yumshoq mebel bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диванная подушка",
+      "p": "phrase",
+      "st": "дива́нная поду́шка",
+      "tr": "divan yostig'i",
+      "a1": [
+        "На диване две диванные подушки.",
+        "Divanda ikkita divan yostig'i bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "покрывало",
+      "p": "noun",
+      "g": "n",
+      "st": "покрыва́ло",
+      "tr": "yopinchiq",
+      "a1": [
+        "Покрывало на кровати зелёное.",
+        "Karavotdagi yopinchiq yashil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плед",
+      "p": "noun",
+      "g": "m",
+      "st": "плед",
+      "tr": "pled, yupqa adyol",
+      "a1": [
+        "Возьми плед, холодно.",
+        "Pled ol, sovuq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ножка",
+      "p": "noun",
+      "g": "f",
+      "st": "но́жка",
+      "tr": "oyoqcha (mebel oyog'i)",
+      "a1": [
+        "У стула сломалась ножка.",
+        "Stulning oyog'i sindi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спинка",
+      "p": "noun",
+      "g": "f",
+      "st": "спи́нка",
+      "tr": "suyanchiq",
+      "a1": [
+        "У стула высокая спинка.",
+        "Stulning suyanchig'i baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подлокотник",
+      "p": "noun",
+      "g": "m",
+      "st": "подлоко́тник",
+      "tr": "qo'l tirgagi",
+      "a1": [
+        "У кресла широкие подлокотники.",
+        "Kresloning qo'l tirgaklari keng."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мебельный",
+      "p": "adjective",
+      "st": "ме́бельный",
+      "tr": "mebel",
+      "a1": [
+        "Мы пошли в мебельный магазин.",
+        "Biz mebel do'koniga bordik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "антикварный",
+      "p": "adjective",
+      "st": "антиква́рный",
+      "tr": "antiqa",
+      "a1": [
+        "У бабушки антикварный комод.",
+        "Buvimda antiqa komod bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "складной",
+      "p": "adjective",
+      "st": "складно́й",
+      "tr": "yig'ma",
+      "a1": [
+        "У нас складной стол.",
+        "Bizda yig'ma stol bor."
+      ],
+      "syn": [
+        "раскладной"
+      ],
+      "ant": []
+    },
+    {
+      "w": "раскладной",
+      "p": "adjective",
+      "st": "раскладно́й",
+      "tr": "yoyiladigan",
+      "a1": [
+        "Это раскладной диван.",
+        "Bu yoyiladigan divan."
+      ],
+      "syn": [
+        "складной"
+      ],
+      "ant": []
+    },
+    {
+      "w": "встроенный",
+      "p": "adjective",
+      "st": "встро́енный",
+      "tr": "o'rnatilgan, devorga qurilgan",
+      "a1": [
+        "В спальне встроенный шкаф.",
+        "Yotoqxonada o'rnatilgan shkaf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "декоративный",
+      "p": "adjective",
+      "st": "декорати́вный",
+      "tr": "bezak, dekorativ",
+      "a1": [
+        "Это декоративная подушка.",
+        "Bu bezak yostiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плетёный",
+      "p": "adjective",
+      "st": "плетёный",
+      "tr": "to'qilgan (savatsimon)",
+      "a1": [
+        "На балконе плетёное кресло.",
+        "Balkonda to'qilgan kreslo bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "резной",
+      "p": "adjective",
+      "st": "резно́й",
+      "tr": "o'ymakor, naqshinkor",
+      "a1": [
+        "У нас резной шкаф.",
+        "Bizda o'ymakor shkaf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "передвигать",
+      "p": "verb",
+      "st": "передвига́ть",
+      "tr": "joyini o'zgartirmoq, surmoq",
+      "a1": [
+        "Не передвигай кровать.",
+        "Karavotning joyini o'zgartirma."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "передвинуть",
+        "uz": "joyini o'zgartirmoq",
+        "pres": [
+          "передвигаю",
+          "передвигаешь",
+          "передвигает",
+          "передвигаем",
+          "передвигаете",
+          "передвигают"
+        ],
+        "past": [
+          "передвигал",
+          "передвигала",
+          "передвигало",
+          "передвигали"
+        ]
+      }
+    },
+    {
+      "w": "передвинуть",
+      "p": "verb",
+      "st": "передви́нуть",
+      "tr": "joyini o'zgartirmoq, surib qo'ymoq",
+      "a1": [
+        "Мама передвинула кресло.",
+        "Onam kreslo joyini o'zgartirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "передвигать",
+        "uz": "joyini o'zgartirmoq",
+        "fut": [
+          "передвину",
+          "передвинешь",
+          "передвинет",
+          "передвинем",
+          "передвинете",
+          "передвинут"
+        ],
+        "past": [
+          "передвинул",
+          "передвинула",
+          "передвинуло",
+          "передвинули"
+        ]
+      }
+    },
+    {
+      "w": "переставлять",
+      "p": "verb",
+      "st": "переставля́ть",
+      "tr": "joyini almashtirmoq",
+      "a1": [
+        "Я часто переставляю мебель.",
+        "Men mebel joyini tez-tez almashtiraman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переставить",
+        "uz": "joyini almashtirmoq",
+        "pres": [
+          "переставляю",
+          "переставляешь",
+          "переставляет",
+          "переставляем",
+          "переставляете",
+          "переставляют"
+        ],
+        "past": [
+          "переставлял",
+          "переставляла",
+          "переставляло",
+          "переставляли"
+        ]
+      }
+    },
+    {
+      "w": "переставить",
+      "p": "verb",
+      "st": "переста́вить",
+      "tr": "joyini almashtirmoq",
+      "a1": [
+        "Мы переставили шкаф.",
+        "Biz shkafning joyini almashtirdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переставлять",
+        "uz": "joyini almashtirmoq",
+        "fut": [
+          "переставлю",
+          "переставишь",
+          "переставит",
+          "переставим",
+          "переставите",
+          "переставят"
+        ],
+        "past": [
+          "переставил",
+          "переставила",
+          "переставило",
+          "переставили"
+        ]
+      }
+    },
+    {
+      "w": "обставлять",
+      "p": "verb",
+      "st": "обставля́ть",
+      "tr": "jihozlamoq",
+      "a1": [
+        "Мы обставляем новую квартиру.",
+        "Biz yangi kvartirani jihozlayapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обставить",
+        "uz": "jihozlamoq",
+        "pres": [
+          "обставляю",
+          "обставляешь",
+          "обставляет",
+          "обставляем",
+          "обставляете",
+          "обставляют"
+        ],
+        "past": [
+          "обставлял",
+          "обставляла",
+          "обставляло",
+          "обставляли"
+        ]
+      }
+    },
+    {
+      "w": "обставить",
+      "p": "verb",
+      "st": "обста́вить",
+      "tr": "jihozlamoq",
+      "a1": [
+        "Они красиво обставили дом.",
+        "Ular uyni chiroyli jihozlashdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обставлять",
+        "uz": "jihozlamoq",
+        "fut": [
+          "обставлю",
+          "обставишь",
+          "обставит",
+          "обставим",
+          "обставите",
+          "обставят"
+        ],
+        "past": [
+          "обставил",
+          "обставила",
+          "обставило",
+          "обставили"
+        ]
+      }
+    },
+    {
+      "w": "расставлять",
+      "p": "verb",
+      "st": "расставля́ть",
+      "tr": "joylashtirmoq, terib qo'ymoq",
+      "a1": [
+        "Мама расставляет вазы.",
+        "Onam guldonlarni terib qo'yyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "расставить",
+        "uz": "joylashtirmoq",
+        "pres": [
+          "расставляю",
+          "расставляешь",
+          "расставляет",
+          "расставляем",
+          "расставляете",
+          "расставляют"
+        ],
+        "past": [
+          "расставлял",
+          "расставляла",
+          "расставляло",
+          "расставляли"
+        ]
+      }
+    },
+    {
+      "w": "расставить",
+      "p": "verb",
+      "st": "расста́вить",
+      "tr": "joylashtirmoq, terib qo'ymoq",
+      "a1": [
+        "Мы расставили мебель.",
+        "Biz mebelni joylashtirdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "расставлять",
+        "uz": "joylashtirmoq",
+        "fut": [
+          "расставлю",
+          "расставишь",
+          "расставит",
+          "расставим",
+          "расставите",
+          "расставят"
+        ],
+        "past": [
+          "расставил",
+          "расставила",
+          "расставило",
+          "расставили"
+        ]
+      }
+    },
+    {
+      "w": "задёргивать",
+      "p": "verb",
+      "st": "задёргивать",
+      "tr": "tortib yopmoq (pardani)",
+      "a1": [
+        "Вечером я задёргиваю шторы.",
+        "Kechqurun men pardalarni tortib yopaman."
+      ],
+      "syn": [],
+      "ant": [
+        "раздвигать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "задёрнуть",
+        "uz": "tortib yopmoq",
+        "pres": [
+          "задёргиваю",
+          "задёргиваешь",
+          "задёргивает",
+          "задёргиваем",
+          "задёргиваете",
+          "задёргивают"
+        ],
+        "past": [
+          "задёргивал",
+          "задёргивала",
+          "задёргивало",
+          "задёргивали"
+        ]
+      }
+    },
+    {
+      "w": "задёрнуть",
+      "p": "verb",
+      "st": "задёрнуть",
+      "tr": "tortib yopmoq (pardani)",
+      "a1": [
+        "Задёрни шторы, пожалуйста.",
+        "Iltimos, pardalarni tortib yop."
+      ],
+      "syn": [],
+      "ant": [
+        "раздвинуть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "задёргивать",
+        "uz": "tortib yopmoq",
+        "fut": [
+          "задёрну",
+          "задёрнешь",
+          "задёрнет",
+          "задёрнем",
+          "задёрнете",
+          "задёрнут"
+        ],
+        "past": [
+          "задёрнул",
+          "задёрнула",
+          "задёрнуло",
+          "задёрнули"
+        ]
+      }
+    },
+    {
+      "w": "раздвинуть",
+      "p": "verb",
+      "st": "раздви́нуть",
+      "tr": "surib ochmoq (pardani)",
+      "a1": [
+        "Утром я раздвинул шторы.",
+        "Ertalab men pardalarni surib ochdim."
+      ],
+      "syn": [],
+      "ant": [
+        "задёрнуть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "раздвигать",
+        "uz": "surib ochmoq",
+        "fut": [
+          "раздвину",
+          "раздвинешь",
+          "раздвинет",
+          "раздвинем",
+          "раздвинете",
+          "раздвинут"
+        ],
+        "past": [
+          "раздвинул",
+          "раздвинула",
+          "раздвинуло",
+          "раздвинули"
+        ]
+      }
+    },
+    {
+      "w": "спальный гарнитур",
+      "p": "phrase",
+      "st": "спа́льный гарниту́р",
+      "tr": "yotoqxona mebel to'plami",
+      "a1": [
+        "Мы купили спальный гарнитур.",
+        "Biz yotoqxona mebel to'plamini sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детская мебель",
+      "p": "phrase",
+      "st": "де́тская ме́бель",
+      "tr": "bolalar mebeli",
+      "a1": [
+        "Детская мебель яркая.",
+        "Bolalar mebeli yorqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кухонная мебель",
+      "p": "phrase",
+      "st": "ку́хонная ме́бель",
+      "tr": "oshxona mebeli",
+      "a1": [
+        "Кухонная мебель белая.",
+        "Oshxona mebeli oq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "столешница",
+      "p": "noun",
+      "g": "f",
+      "st": "столе́шница",
+      "tr": "stol usti (taxtasi)",
+      "a1": [
+        "Столешница из камня.",
+        "Stol usti toshdan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обивка",
+      "p": "noun",
+      "g": "f",
+      "st": "оби́вка",
+      "tr": "qoplama (mebel qoplamasi)",
+      "a1": [
+        "Обивка дивана старая.",
+        "Divan qoplamasi eski."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шкафчик",
+      "p": "noun",
+      "g": "m",
+      "st": "шка́фчик",
+      "tr": "kichik shkaf",
+      "a1": [
+        "Чашки стоят в шкафчике.",
+        "Piyolalar kichik shkafda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тумба",
+      "p": "noun",
+      "g": "f",
+      "st": "ту́мба",
+      "tr": "tumba",
+      "a1": [
+        "Телевизор стоит на тумбе.",
+        "Televizor tumbada turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ширма",
+      "p": "noun",
+      "g": "f",
+      "st": "ши́рма",
+      "tr": "to'siq parda, shirma",
+      "a1": [
+        "Ширма делит комнату.",
+        "Shirma xonani bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "панно",
+      "p": "noun",
+      "g": "n",
+      "st": "панно́",
+      "tr": "panno, devor bezagi",
+      "a1": [
+        "На стене висит панно.",
+        "Devorda panno osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фоторамка",
+      "p": "noun",
+      "g": "f",
+      "st": "фотора́мка",
+      "tr": "fotoramka",
+      "a1": [
+        "Я купил новую фоторамку.",
+        "Men yangi fotoramka sotib oldim."
+      ],
+      "syn": [
+        "рамка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "настенные часы",
+      "p": "phrase",
+      "st": "насте́нные часы́",
+      "tr": "devor soati",
+      "a1": [
+        "Настенные часы висят в зале.",
+        "Devor soati zalda osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ковровая дорожка",
+      "p": "phrase",
+      "st": "ковро́вая доро́жка",
+      "tr": "yo'lak gilam",
+      "a1": [
+        "В коридоре ковровая дорожка.",
+        "Yo'lakda yo'lak gilam bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "половик",
+      "p": "noun",
+      "g": "m",
+      "st": "полови́к",
+      "tr": "poyandoz, gilamcha",
+      "a1": [
+        "У двери лежит половик.",
+        "Eshik oldida poyandoz yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гардина",
+      "p": "noun",
+      "g": "f",
+      "st": "гарди́на",
+      "tr": "parda (yupqa)",
+      "a1": [
+        "Гардины висят на окне.",
+        "Pardalar derazada osilgan."
+      ],
+      "syn": [
+        "занавеска"
+      ],
+      "ant": []
+    },
+    {
+      "w": "угловой диван",
+      "p": "phrase",
+      "st": "углово́й дива́н",
+      "tr": "burchak divan",
+      "a1": [
+        "В гостиной угловой диван.",
+        "Mehmonxonada burchak divan bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мебель на заказ",
+      "p": "phrase",
+      "st": "ме́бель на зака́з",
+      "tr": "buyurtma mebel",
+      "a1": [
+        "Мы делаем мебель на заказ.",
+        "Biz buyurtma asosida mebel qilamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "доставка мебели",
+      "p": "phrase",
+      "st": "доста́вка ме́бели",
+      "tr": "mebel yetkazib berish",
+      "a1": [
+        "Доставка мебели бесплатная.",
+        "Mebel yetkazib berish bepul."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "настенный",
+      "p": "adjective",
+      "st": "насте́нный",
+      "tr": "devorga osiladigan",
+      "a1": [
+        "Это настенный светильник.",
+        "Bu devor chirog'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "напольный",
+      "p": "adjective",
+      "st": "напо́льный",
+      "tr": "polga qo'yiladigan",
+      "a1": [
+        "У окна напольная ваза.",
+        "Deraza yonida polga qo'yiladigan vaza bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подвесной",
+      "p": "adjective",
+      "st": "подвесно́й",
+      "tr": "osma",
+      "a1": [
+        "Над столом подвесной светильник.",
+        "Stol ustida osma chiroq bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спальный",
+      "p": "adjective",
+      "st": "спа́льный",
+      "tr": "uxlash uchun, yotoq",
+      "a1": [
+        "Это спальное место.",
+        "Bu uxlash joyi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зеркальный",
+      "p": "adjective",
+      "st": "зерка́льный",
+      "tr": "oynali",
+      "a1": [
+        "У нас зеркальный шкаф.",
+        "Bizda oynali shkaf bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обустраивать",
+      "p": "verb",
+      "st": "обустра́ивать",
+      "tr": "jihozlamoq, tartibga keltirmoq",
+      "a1": [
+        "Мы обустраиваем детскую комнату.",
+        "Biz bolalar xonasini jihozlayapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обустроить",
+        "uz": "jihozlamoq",
+        "pres": [
+          "обустраиваю",
+          "обустраиваешь",
+          "обустраивает",
+          "обустраиваем",
+          "обустраиваете",
+          "обустраивают"
+        ],
+        "past": [
+          "обустраивал",
+          "обустраивала",
+          "обустраивало",
+          "обустраивали"
+        ]
+      }
+    },
+    {
+      "w": "обустроить",
+      "p": "verb",
+      "st": "обустро́ить",
+      "tr": "jihozlab qo'ymoq, tartibga keltirmoq",
+      "a1": [
+        "Они обустроили новый дом.",
+        "Ular yangi uyni jihozlab qo'yishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обустраивать",
+        "uz": "jihozlab qo'ymoq",
+        "fut": [
+          "обустрою",
+          "обустроишь",
+          "обустроит",
+          "обустроим",
+          "обустроите",
+          "обустроят"
+        ],
+        "past": [
+          "обустроил",
+          "обустроила",
+          "обустроило",
+          "обустроили"
+        ]
+      }
+    },
+    {
+      "w": "разложить",
+      "p": "verb",
+      "st": "разложи́ть",
+      "tr": "yoymoq, yozib qo'ymoq",
+      "a1": [
+        "Мы разложили диван для гостя.",
+        "Biz mehmon uchun divanni yoydik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "раскладывать",
+        "uz": "yoymoq",
+        "fut": [
+          "разложу",
+          "разложишь",
+          "разложит",
+          "разложим",
+          "разложите",
+          "разложат"
+        ],
+        "past": [
+          "разложил",
+          "разложила",
+          "разложило",
+          "разложили"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "раздвигать": {
+      "p": "verb",
+      "st": "раздвига́ть",
+      "tr": "surib ochmoq"
+    }
+  }
+}

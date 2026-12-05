@@ -1,0 +1,2106 @@
+{
+  "slug": "sounds-and-voices",
+  "title": "Звуки и голоса",
+  "title_uz": "Tovushlar va ovozlar",
+  "desc": "Sounds and voices: noise and silence, loud and quiet, human, animal and object sounds and the verbs for them.",
+  "words": [
+    {
+      "w": "шум",
+      "p": "noun",
+      "g": "m",
+      "st": "шум",
+      "tr": "shovqin",
+      "a1": [
+        "На улице большой шум.",
+        "Ko'chada katta shovqin."
+      ],
+      "syn": [],
+      "ant": [
+        "тишина"
+      ]
+    },
+    {
+      "w": "голос",
+      "p": "noun",
+      "g": "m",
+      "st": "го́лос",
+      "tr": "ovoz",
+      "a1": [
+        "У неё красивый голос.",
+        "Uning ovozi chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тишина",
+      "p": "noun",
+      "g": "f",
+      "st": "тишина́",
+      "tr": "sukunat, jimjitlik",
+      "a1": [
+        "В лесу тишина.",
+        "O'rmonda sukunat."
+      ],
+      "syn": [],
+      "ant": [
+        "шум"
+      ]
+    },
+    {
+      "w": "стук",
+      "p": "noun",
+      "g": "m",
+      "st": "стук",
+      "tr": "taqillash, taqir-tuqur",
+      "a1": [
+        "Я слышу стук в дверь.",
+        "Eshik taqillayotganini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скрип",
+      "p": "noun",
+      "g": "m",
+      "st": "скрип",
+      "tr": "g'ichirlash",
+      "a1": [
+        "Я слышу скрип двери.",
+        "Eshikning g'ichirlashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "треск",
+      "p": "noun",
+      "g": "m",
+      "st": "треск",
+      "tr": "qarsillash, chirsillash",
+      "a1": [
+        "В костре слышен треск.",
+        "Gulxanda chirsillash eshitiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грохот",
+      "p": "noun",
+      "g": "m",
+      "st": "гро́хот",
+      "tr": "gumburlash, taraq-turuq",
+      "a1": [
+        "Что это за грохот?",
+        "Bu qanaqa taraq-turuq?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свист",
+      "p": "noun",
+      "g": "m",
+      "st": "свист",
+      "tr": "hushtak ovozi, vishillash",
+      "a1": [
+        "Я слышу свист ветра.",
+        "Shamolning vishillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рёв",
+      "p": "noun",
+      "g": "m",
+      "st": "рёв",
+      "tr": "o'kirish, gurillash",
+      "a1": [
+        "Мы услышали рёв льва.",
+        "Biz sherning o'kirishini eshitdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лай",
+      "p": "noun",
+      "g": "m",
+      "st": "лай",
+      "tr": "itning hurishi",
+      "a1": [
+        "Ночью я слышал лай.",
+        "Kechasi men it hurishini eshitdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "писк",
+      "p": "noun",
+      "g": "m",
+      "st": "писк",
+      "tr": "chiyillash, ching'illash",
+      "a1": [
+        "Это писк мыши.",
+        "Bu sichqonning chiyillashi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шорох",
+      "p": "noun",
+      "g": "m",
+      "st": "шо́рох",
+      "tr": "shitir-shitir, shitirlash",
+      "a1": [
+        "Я услышал шорох в кустах.",
+        "Butalar orasida shitirlashni eshitdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плеск",
+      "p": "noun",
+      "g": "m",
+      "st": "плеск",
+      "tr": "chalpillash, shaldirash",
+      "a1": [
+        "Я слышу плеск воды.",
+        "Suvning shaldirashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вой",
+      "p": "noun",
+      "g": "m",
+      "st": "вой",
+      "tr": "uvillash",
+      "a1": [
+        "Ночью слышен вой волка.",
+        "Kechasi bo'rining uvillashi eshitiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стон",
+      "p": "noun",
+      "g": "m",
+      "st": "стон",
+      "tr": "ingrash, ingroq",
+      "a1": [
+        "Из комнаты слышен стон.",
+        "Xonadan ingrash eshitilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вздох",
+      "p": "noun",
+      "g": "m",
+      "st": "вздох",
+      "tr": "xo'rsinish, uh tortish",
+      "a1": [
+        "Она сказала это со вздохом.",
+        "U buni xo'rsinib aytdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плач",
+      "p": "noun",
+      "g": "m",
+      "st": "плач",
+      "tr": "yig'i",
+      "a1": [
+        "Я слышу плач ребёнка.",
+        "Bolaning yig'isini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "храп",
+      "p": "noun",
+      "g": "m",
+      "st": "храп",
+      "tr": "xurrak",
+      "a1": [
+        "Его храп мешает спать.",
+        "Uning xurragi uxlashga xalaqit beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "визг",
+      "p": "noun",
+      "g": "m",
+      "st": "визг",
+      "tr": "chinqiriq, chiyillash",
+      "a1": [
+        "Дети бегают с визгом.",
+        "Bolalar chinqirib yugurishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вопль",
+      "p": "noun",
+      "g": "m",
+      "st": "вопль",
+      "tr": "qichqiriq, faryod",
+      "a1": [
+        "Мы услышали громкий вопль.",
+        "Biz baland qichqiriqni eshitdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колокольчик",
+      "p": "noun",
+      "g": "m",
+      "st": "колоко́льчик",
+      "tr": "qo'ng'iroqcha",
+      "a1": [
+        "На двери висит колокольчик.",
+        "Eshikda qo'ng'iroqcha osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "громкость",
+      "p": "noun",
+      "g": "f",
+      "st": "гро́мкость",
+      "tr": "ovoz balandligi",
+      "a1": [
+        "Убавь громкость, пожалуйста.",
+        "Iltimos, ovozni pasaytir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "динамик",
+      "p": "noun",
+      "g": "m",
+      "st": "дина́мик",
+      "tr": "karnay, dinamik",
+      "a1": [
+        "В телефоне сломался динамик.",
+        "Telefonning dinamigi buzildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тон",
+      "p": "noun",
+      "g": "m",
+      "st": "тон",
+      "tr": "ohang, ton",
+      "a1": [
+        "Не говори таким тоном!",
+        "Bunday ohangda gapirma!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бас",
+      "p": "noun",
+      "g": "m",
+      "st": "бас",
+      "tr": "bas, yo'g'on ovoz",
+      "a1": [
+        "У папы низкий бас.",
+        "Dadamning ovozi yo'g'on bas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молчание",
+      "p": "noun",
+      "g": "n",
+      "st": "молча́ние",
+      "tr": "jimlik, sukut",
+      "a1": [
+        "В классе было молчание.",
+        "Sinfda jimlik edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выстрел",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́стрел",
+      "tr": "o'q ovozi, otish",
+      "a1": [
+        "Вдруг раздался выстрел.",
+        "To'satdan o'q ovozi eshitildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гул",
+      "p": "noun",
+      "g": "m",
+      "st": "гул",
+      "tr": "guvillash, g'uvillash",
+      "a1": [
+        "Я слышу гул самолёта.",
+        "Samolyotning guvillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хохот",
+      "p": "noun",
+      "g": "m",
+      "st": "хо́хот",
+      "tr": "qah-qaha",
+      "a1": [
+        "В зале был громкий хохот.",
+        "Zalda baland qah-qaha bor edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шелест",
+      "p": "noun",
+      "g": "m",
+      "st": "ше́лест",
+      "tr": "shitirlash (barg, qog'oz)",
+      "a1": [
+        "Я слышу шелест листьев.",
+        "Barglarning shitirlashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "громкоговоритель",
+      "p": "noun",
+      "g": "m",
+      "st": "громкоговори́тель",
+      "tr": "karnay, ovoz kuchaytirgich",
+      "a1": [
+        "Объявление звучит в громкоговоритель.",
+        "E'lon karnaydan yangrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звон",
+      "p": "noun",
+      "g": "m",
+      "st": "звон",
+      "tr": "jiringlash, jaranglash",
+      "a1": [
+        "Я слышу звон колоколов.",
+        "Qo'ng'iroqlarning jaranglashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гам",
+      "p": "noun",
+      "g": "m",
+      "st": "гам",
+      "tr": "g'ala-g'ovur, shovqin-suron",
+      "a1": [
+        "На перемене стоит гам.",
+        "Tanaffusda g'ala-g'ovur bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "топот",
+      "p": "noun",
+      "g": "m",
+      "st": "то́пот",
+      "tr": "oyoq dupuri, dupur-dupur",
+      "a1": [
+        "Я слышу топот ног.",
+        "Oyoq dupurini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хруст",
+      "p": "noun",
+      "g": "m",
+      "st": "хруст",
+      "tr": "qirsillash, g'archillash",
+      "a1": [
+        "Я слышу хруст снега.",
+        "Qorning g'archillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хрип",
+      "p": "noun",
+      "g": "m",
+      "st": "хрип",
+      "tr": "xirillash",
+      "a1": [
+        "У него хрип в груди.",
+        "Uning ko'kragida xirillash bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скрежет",
+      "p": "noun",
+      "g": "m",
+      "st": "скре́жет",
+      "tr": "g'ijirlash, chiyillash (temir)",
+      "a1": [
+        "Был слышен скрежет тормозов.",
+        "Tormozlarning chiyillashi eshitildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звучание",
+      "p": "noun",
+      "g": "n",
+      "st": "звуча́ние",
+      "tr": "jaranglash, yangrash, ovoz sifati",
+      "a1": [
+        "У гитары красивое звучание.",
+        "Gitaraning jarangi chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жужжание",
+      "p": "noun",
+      "g": "n",
+      "st": "жужжа́ние",
+      "tr": "g'uvillash, g'ing'illash",
+      "a1": [
+        "Я слышу жужжание пчелы.",
+        "Asalarining g'uvillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гудение",
+      "p": "noun",
+      "g": "n",
+      "st": "гуде́ние",
+      "tr": "guvillash, g'uvillash",
+      "a1": [
+        "Я слышу гудение холодильника.",
+        "Muzlatgichning guvillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звякнуть",
+      "p": "verb",
+      "st": "звя́кнуть",
+      "tr": "jarang etmoq, jaranglab ketmoq",
+      "a1": [
+        "Ключи звякнули в кармане.",
+        "Kalitlar cho'ntakda jarang etdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "звякать",
+        "uz": "jaranglamoq",
+        "fut": [
+          "звякну",
+          "звякнешь",
+          "звякнет",
+          "звякнем",
+          "звякнете",
+          "звякнут"
+        ],
+        "past": [
+          "звякнул",
+          "звякнула",
+          "звякнуло",
+          "звякнули"
+        ]
+      }
+    },
+    {
+      "w": "тиканье",
+      "p": "noun",
+      "g": "n",
+      "st": "ти́канье",
+      "tr": "chiqillash (soat)",
+      "a1": [
+        "Меня раздражает тиканье часов.",
+        "Soatning chiqillashi meni bezovta qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сопеть",
+      "p": "verb",
+      "st": "сопе́ть",
+      "tr": "pishillamoq, burnidan pishillab nafas olmoq",
+      "a1": [
+        "Малыш сопит во сне.",
+        "Chaqaloq uyquda pishillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "pishillamoq",
+        "pres": [
+          "соплю",
+          "сопишь",
+          "сопит",
+          "сопим",
+          "сопите",
+          "сопят"
+        ],
+        "past": [
+          "сопел",
+          "сопела",
+          "сопело",
+          "сопели"
+        ]
+      }
+    },
+    {
+      "w": "ахнуть",
+      "p": "verb",
+      "st": "а́хнуть",
+      "tr": "voy demoq, hayratdan voy deb yubormoq",
+      "a1": [
+        "Мама ахнула от удивления.",
+        "Onam hayratdan voy deb yubordi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "ахать",
+        "uz": "voy demoq",
+        "fut": [
+          "ахну",
+          "ахнешь",
+          "ахнет",
+          "ахнем",
+          "ахнете",
+          "ахнут"
+        ],
+        "past": [
+          "ахнул",
+          "ахнула",
+          "ахнуло",
+          "ахнули"
+        ]
+      }
+    },
+    {
+      "w": "хрустнуть",
+      "p": "verb",
+      "st": "хру́стнуть",
+      "tr": "qirs etmoq, qarsillab sinmoq",
+      "a1": [
+        "Под ногой хрустнула ветка.",
+        "Oyoq ostida shox qirs etdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "хрустеть",
+        "uz": "qirs etmoq",
+        "fut": [
+          "хрустну",
+          "хрустнешь",
+          "хрустнет",
+          "хрустнем",
+          "хрустнете",
+          "хрустнут"
+        ],
+        "past": [
+          "хрустнул",
+          "хрустнула",
+          "хрустнуло",
+          "хрустнули"
+        ]
+      }
+    },
+    {
+      "w": "хлопанье",
+      "p": "noun",
+      "g": "n",
+      "st": "хло́панье",
+      "tr": "qarsillash, qarsak tovushi",
+      "a1": [
+        "Я слышу хлопанье крыльев.",
+        "Qanotlarning qarsillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "громогласный",
+      "p": "adjective",
+      "st": "громогла́сный",
+      "tr": "baland ovozli, gumburlagan",
+      "a1": [
+        "У него громогласный голос.",
+        "Uning ovozi juda baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шуметь",
+      "p": "verb",
+      "st": "шуме́ть",
+      "tr": "shovqin qilmoq",
+      "a1": [
+        "Дети, не шумите!",
+        "Bolalar, shovqin qilmanglar!"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "shovqin qilmoq",
+        "pres": [
+          "шумлю",
+          "шумишь",
+          "шумит",
+          "шумим",
+          "шумите",
+          "шумят"
+        ],
+        "past": [
+          "шумел",
+          "шумела",
+          "шумело",
+          "шумели"
+        ]
+      }
+    },
+    {
+      "w": "звенеть",
+      "p": "verb",
+      "st": "звене́ть",
+      "tr": "jiringlamoq, jaranglamoq",
+      "a1": [
+        "Звенит звонок на урок.",
+        "Darsga qo'ng'iroq jiringlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "jiringlamoq",
+        "pres": [
+          "звеню",
+          "звенишь",
+          "звенит",
+          "звеним",
+          "звените",
+          "звенят"
+        ],
+        "past": [
+          "звенел",
+          "звенела",
+          "звенело",
+          "звенели"
+        ]
+      }
+    },
+    {
+      "w": "стукнуть",
+      "p": "verb",
+      "st": "сту́кнуть",
+      "tr": "bir urmoq, taqillatib qo'ymoq",
+      "a1": [
+        "Он стукнул кулаком по столу.",
+        "U musht bilan stolni urdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "стучать",
+        "uz": "urmoq",
+        "fut": [
+          "стукну",
+          "стукнешь",
+          "стукнет",
+          "стукнем",
+          "стукнете",
+          "стукнут"
+        ],
+        "past": [
+          "стукнул",
+          "стукнула",
+          "стукнуло",
+          "стукнули"
+        ]
+      }
+    },
+    {
+      "w": "скрипеть",
+      "p": "verb",
+      "st": "скрипе́ть",
+      "tr": "g'ichirlamoq",
+      "a1": [
+        "Старая дверь скрипит.",
+        "Eski eshik g'ichirlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "g'ichirlamoq",
+        "pres": [
+          "скриплю",
+          "скрипишь",
+          "скрипит",
+          "скрипим",
+          "скрипите",
+          "скрипят"
+        ],
+        "past": [
+          "скрипел",
+          "скрипела",
+          "скрипело",
+          "скрипели"
+        ]
+      }
+    },
+    {
+      "w": "трещать",
+      "p": "verb",
+      "st": "треща́ть",
+      "tr": "qarsillamoq, chirsillamoq",
+      "a1": [
+        "Дрова трещат в печке.",
+        "O'tinlar pechkada chirsillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chirsillamoq",
+        "pres": [
+          "трещу",
+          "трещишь",
+          "трещит",
+          "трещим",
+          "трещите",
+          "трещат"
+        ],
+        "past": [
+          "трещал",
+          "трещала",
+          "трещало",
+          "трещали"
+        ]
+      }
+    },
+    {
+      "w": "хлопнуть",
+      "p": "verb",
+      "st": "хло́пнуть",
+      "tr": "qarsillatib yopmoq, qars etib urmoq",
+      "a1": [
+        "Он хлопнул дверью.",
+        "U eshikni qarsillatib yopdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "хлопать",
+        "uz": "qarsillatib yopmoq",
+        "fut": [
+          "хлопну",
+          "хлопнешь",
+          "хлопнет",
+          "хлопнем",
+          "хлопнете",
+          "хлопнут"
+        ],
+        "past": [
+          "хлопнул",
+          "хлопнула",
+          "хлопнуло",
+          "хлопнули"
+        ]
+      }
+    },
+    {
+      "w": "гудеть",
+      "p": "verb",
+      "st": "гуде́ть",
+      "tr": "guvillamoq, signal chalmoq",
+      "a1": [
+        "Машина громко гудит.",
+        "Mashina baland signal chalyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "guvillamoq",
+        "pres": [
+          "гужу",
+          "гудишь",
+          "гудит",
+          "гудим",
+          "гудите",
+          "гудят"
+        ],
+        "past": [
+          "гудел",
+          "гудела",
+          "гудело",
+          "гудели"
+        ]
+      }
+    },
+    {
+      "w": "свистеть",
+      "p": "verb",
+      "st": "свисте́ть",
+      "tr": "hushtak chalmoq, vishillamoq",
+      "a1": [
+        "Мальчик свистит на улице.",
+        "Bola ko'chada hushtak chalyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "свистнуть",
+        "uz": "hushtak chalmoq",
+        "pres": [
+          "свищу",
+          "свистишь",
+          "свистит",
+          "свистим",
+          "свистите",
+          "свистят"
+        ],
+        "past": [
+          "свистел",
+          "свистела",
+          "свистело",
+          "свистели"
+        ]
+      }
+    },
+    {
+      "w": "свистнуть",
+      "p": "verb",
+      "st": "сви́стнуть",
+      "tr": "hushtak chalib yubormoq",
+      "a1": [
+        "Судья свистнул.",
+        "Hakam hushtak chaldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "свистеть",
+        "uz": "hushtak chalmoq",
+        "fut": [
+          "свистну",
+          "свистнешь",
+          "свистнет",
+          "свистнем",
+          "свистнете",
+          "свистнут"
+        ],
+        "past": [
+          "свистнул",
+          "свистнула",
+          "свистнуло",
+          "свистнули"
+        ]
+      }
+    },
+    {
+      "w": "реветь",
+      "p": "verb",
+      "st": "реве́ть",
+      "tr": "o'kirmoq, bo'kirmoq",
+      "a1": [
+        "В зоопарке ревёт лев.",
+        "Hayvonot bog'ida sher o'kiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "o'kirmoq",
+        "pres": [
+          "реву",
+          "ревёшь",
+          "ревёт",
+          "ревём",
+          "ревёте",
+          "ревут"
+        ],
+        "past": [
+          "ревел",
+          "ревела",
+          "ревело",
+          "ревели"
+        ]
+      }
+    },
+    {
+      "w": "мычать",
+      "p": "verb",
+      "st": "мыча́ть",
+      "tr": "mo'ramoq",
+      "a1": [
+        "Корова мычит.",
+        "Sigir mo'rayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "mo'ramoq",
+        "pres": [
+          "мычу",
+          "мычишь",
+          "мычит",
+          "мычим",
+          "мычите",
+          "мычат"
+        ],
+        "past": [
+          "мычал",
+          "мычала",
+          "мычало",
+          "мычали"
+        ]
+      }
+    },
+    {
+      "w": "кукарекать",
+      "p": "verb",
+      "st": "кукаре́кать",
+      "tr": "qichqirmoq (xo'roz)",
+      "a1": [
+        "Петух кукарекает утром.",
+        "Xo'roz ertalab qichqiradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "qichqirmoq",
+        "pres": [
+          "кукарекаю",
+          "кукарекаешь",
+          "кукарекает",
+          "кукарекаем",
+          "кукарекаете",
+          "кукарекают"
+        ],
+        "past": [
+          "кукарекал",
+          "кукарекала",
+          "кукарекало",
+          "кукарекали"
+        ]
+      }
+    },
+    {
+      "w": "чирикать",
+      "p": "verb",
+      "st": "чири́кать",
+      "tr": "chirqillamoq, chug'urlamoq",
+      "a1": [
+        "Воробьи чирикают на дереве.",
+        "Chumchuqlar daraxtda chirqillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chirqillamoq",
+        "pres": [
+          "чирикаю",
+          "чирикаешь",
+          "чирикает",
+          "чирикаем",
+          "чирикаете",
+          "чирикают"
+        ],
+        "past": [
+          "чирикал",
+          "чирикала",
+          "чирикало",
+          "чирикали"
+        ]
+      }
+    },
+    {
+      "w": "жужжать",
+      "p": "verb",
+      "st": "жужжа́ть",
+      "tr": "g'uvillamoq, g'ing'illamoq",
+      "a1": [
+        "Муха жужжит над столом.",
+        "Pashsha stol ustida g'ing'illayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "g'ing'illamoq",
+        "pres": [
+          "жужжу",
+          "жужжишь",
+          "жужжит",
+          "жужжим",
+          "жужжите",
+          "жужжат"
+        ],
+        "past": [
+          "жужжал",
+          "жужжала",
+          "жужжало",
+          "жужжали"
+        ]
+      }
+    },
+    {
+      "w": "квакать",
+      "p": "verb",
+      "st": "ква́кать",
+      "tr": "vaqillamoq",
+      "a1": [
+        "Лягушки квакают в пруду.",
+        "Qurbaqalar hovuzda vaqillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "vaqillamoq",
+        "pres": [
+          "квакаю",
+          "квакаешь",
+          "квакает",
+          "квакаем",
+          "квакаете",
+          "квакают"
+        ],
+        "past": [
+          "квакал",
+          "квакала",
+          "квакало",
+          "квакали"
+        ]
+      }
+    },
+    {
+      "w": "хрюкать",
+      "p": "verb",
+      "st": "хрю́кать",
+      "tr": "xurillamoq (cho'chqa)",
+      "a1": [
+        "Свинья хрюкает.",
+        "Cho'chqa xurillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "xurillamoq",
+        "pres": [
+          "хрюкаю",
+          "хрюкаешь",
+          "хрюкает",
+          "хрюкаем",
+          "хрюкаете",
+          "хрюкают"
+        ],
+        "past": [
+          "хрюкал",
+          "хрюкала",
+          "хрюкало",
+          "хрюкали"
+        ]
+      }
+    },
+    {
+      "w": "блеять",
+      "p": "verb",
+      "st": "бле́ять",
+      "tr": "maramoq",
+      "a1": [
+        "Овцы блеют в поле.",
+        "Qo'ylar dalada marayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "maramoq",
+        "pres": [
+          "блею",
+          "блеешь",
+          "блеет",
+          "блеем",
+          "блеете",
+          "блеют"
+        ],
+        "past": [
+          "блеял",
+          "блеяла",
+          "блеяло",
+          "блеяли"
+        ]
+      }
+    },
+    {
+      "w": "щебетать",
+      "p": "verb",
+      "st": "щебета́ть",
+      "tr": "sayramoq, chug'urlamoq",
+      "a1": [
+        "Птицы весело щебечут.",
+        "Qushlar quvnoq sayrayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "sayramoq",
+        "pres": [
+          "щебечу",
+          "щебечешь",
+          "щебечет",
+          "щебечем",
+          "щебечете",
+          "щебечут"
+        ],
+        "past": [
+          "щебетал",
+          "щебетала",
+          "щебетало",
+          "щебетали"
+        ]
+      }
+    },
+    {
+      "w": "пищать",
+      "p": "verb",
+      "st": "пища́ть",
+      "tr": "chiyillamoq, ching'illamoq",
+      "a1": [
+        "Цыплята пищат.",
+        "Jo'jalar chiyillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пискнуть",
+        "uz": "chiyillamoq",
+        "pres": [
+          "пищу",
+          "пищишь",
+          "пищит",
+          "пищим",
+          "пищите",
+          "пищат"
+        ],
+        "past": [
+          "пищал",
+          "пищала",
+          "пищало",
+          "пищали"
+        ]
+      }
+    },
+    {
+      "w": "пискнуть",
+      "p": "verb",
+      "st": "пи́скнуть",
+      "tr": "chiyillab qo'ymoq",
+      "a1": [
+        "Мышь пискнула и убежала.",
+        "Sichqon chiyillab qochib ketdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пищать",
+        "uz": "chiyillamoq",
+        "fut": [
+          "пискну",
+          "пискнешь",
+          "пискнет",
+          "пискнем",
+          "пискнете",
+          "пискнут"
+        ],
+        "past": [
+          "пискнул",
+          "пискнула",
+          "пискнуло",
+          "пискнули"
+        ]
+      }
+    },
+    {
+      "w": "шуршать",
+      "p": "verb",
+      "st": "шурша́ть",
+      "tr": "shitirlamoq",
+      "a1": [
+        "Листья шуршат под ногами.",
+        "Barglar oyoq ostida shitirlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "shitirlamoq",
+        "pres": [
+          "шуршу",
+          "шуршишь",
+          "шуршит",
+          "шуршим",
+          "шуршите",
+          "шуршат"
+        ],
+        "past": [
+          "шуршал",
+          "шуршала",
+          "шуршало",
+          "шуршали"
+        ]
+      }
+    },
+    {
+      "w": "журчать",
+      "p": "verb",
+      "st": "журча́ть",
+      "tr": "shildiramoq, sharillamoq",
+      "a1": [
+        "Ручей тихо журчит.",
+        "Soy sekin shildirayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "shildiramoq",
+        "pres": [
+          "журчу",
+          "журчишь",
+          "журчит",
+          "журчим",
+          "журчите",
+          "журчат"
+        ],
+        "past": [
+          "журчал",
+          "журчала",
+          "журчало",
+          "журчали"
+        ]
+      }
+    },
+    {
+      "w": "тикать",
+      "p": "verb",
+      "st": "ти́кать",
+      "tr": "chiqillamoq",
+      "a1": [
+        "Часы громко тикают.",
+        "Soat baland chiqillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chiqillamoq",
+        "pres": [
+          "тикаю",
+          "тикаешь",
+          "тикает",
+          "тикаем",
+          "тикаете",
+          "тикают"
+        ],
+        "past": [
+          "тикал",
+          "тикала",
+          "тикало",
+          "тикали"
+        ]
+      }
+    },
+    {
+      "w": "выть",
+      "p": "verb",
+      "st": "выть",
+      "tr": "uvillamoq",
+      "a1": [
+        "Волк воет на луну.",
+        "Bo'ri oyga qarab uvillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "uvillamoq",
+        "pres": [
+          "вою",
+          "воешь",
+          "воет",
+          "воем",
+          "воете",
+          "воют"
+        ],
+        "past": [
+          "выл",
+          "выла",
+          "выло",
+          "выли"
+        ]
+      }
+    },
+    {
+      "w": "стонать",
+      "p": "verb",
+      "st": "стона́ть",
+      "tr": "ingramoq",
+      "a1": [
+        "Больной тихо стонет.",
+        "Bemor sekin ingrayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ingramoq",
+        "pres": [
+          "стону",
+          "стонешь",
+          "стонет",
+          "стонем",
+          "стонете",
+          "стонут"
+        ],
+        "past": [
+          "стонал",
+          "стонала",
+          "стонало",
+          "стонали"
+        ]
+      }
+    },
+    {
+      "w": "вздыхать",
+      "p": "verb",
+      "st": "вздыха́ть",
+      "tr": "xo'rsinmoq, uh tortmoq",
+      "a1": [
+        "Почему ты вздыхаешь?",
+        "Nega xo'rsinyapsan?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вздохнуть",
+        "uz": "xo'rsinmoq",
+        "pres": [
+          "вздыхаю",
+          "вздыхаешь",
+          "вздыхает",
+          "вздыхаем",
+          "вздыхаете",
+          "вздыхают"
+        ],
+        "past": [
+          "вздыхал",
+          "вздыхала",
+          "вздыхало",
+          "вздыхали"
+        ]
+      }
+    },
+    {
+      "w": "храпеть",
+      "p": "verb",
+      "st": "храпе́ть",
+      "tr": "xurrak otmoq",
+      "a1": [
+        "Папа громко храпит.",
+        "Dadam qattiq xurrak otyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "xurrak otmoq",
+        "pres": [
+          "храплю",
+          "храпишь",
+          "храпит",
+          "храпим",
+          "храпите",
+          "храпят"
+        ],
+        "past": [
+          "храпел",
+          "храпела",
+          "храпело",
+          "храпели"
+        ]
+      }
+    },
+    {
+      "w": "визжать",
+      "p": "verb",
+      "st": "визжа́ть",
+      "tr": "chinqirmoq, chiyillamoq",
+      "a1": [
+        "Девочки визжат от радости.",
+        "Qizlar xursandchilikdan chinqirishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chinqirmoq",
+        "pres": [
+          "визжу",
+          "визжишь",
+          "визжит",
+          "визжим",
+          "визжите",
+          "визжат"
+        ],
+        "past": [
+          "визжал",
+          "визжала",
+          "визжало",
+          "визжали"
+        ]
+      }
+    },
+    {
+      "w": "бормотать",
+      "p": "verb",
+      "st": "бормота́ть",
+      "tr": "g'o'ldiramoq, mingirlamoq",
+      "a1": [
+        "Дедушка что-то бормочет.",
+        "Bobom nimadir g'o'ldirayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "g'o'ldiramoq",
+        "pres": [
+          "бормочу",
+          "бормочешь",
+          "бормочет",
+          "бормочем",
+          "бормочете",
+          "бормочут"
+        ],
+        "past": [
+          "бормотал",
+          "бормотала",
+          "бормотало",
+          "бормотали"
+        ]
+      }
+    },
+    {
+      "w": "ворчать",
+      "p": "verb",
+      "st": "ворча́ть",
+      "tr": "to'ng'illamoq, g'udranmoq",
+      "a1": [
+        "Бабушка всегда ворчит.",
+        "Buvim doim to'ng'illaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "to'ng'illamoq",
+        "pres": [
+          "ворчу",
+          "ворчишь",
+          "ворчит",
+          "ворчим",
+          "ворчите",
+          "ворчат"
+        ],
+        "past": [
+          "ворчал",
+          "ворчала",
+          "ворчало",
+          "ворчали"
+        ]
+      }
+    },
+    {
+      "w": "орать",
+      "p": "verb",
+      "st": "ора́ть",
+      "tr": "baqirmoq, o'shqirmoq",
+      "a1": [
+        "Не ори на меня!",
+        "Menga baqirma!"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "baqirmoq",
+        "pres": [
+          "ору",
+          "орёшь",
+          "орёт",
+          "орём",
+          "орёте",
+          "орут"
+        ],
+        "past": [
+          "орал",
+          "орала",
+          "орало",
+          "орали"
+        ]
+      }
+    },
+    {
+      "w": "звучать",
+      "p": "verb",
+      "st": "звуча́ть",
+      "tr": "yangramoq, eshitilmoq",
+      "a1": [
+        "В зале звучит музыка.",
+        "Zalda musiqa yangrayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "прозвучать",
+        "uz": "yangramoq",
+        "pres": [
+          "звучу",
+          "звучишь",
+          "звучит",
+          "звучим",
+          "звучите",
+          "звучат"
+        ],
+        "past": [
+          "звучал",
+          "звучала",
+          "звучало",
+          "звучали"
+        ]
+      }
+    },
+    {
+      "w": "прозвучать",
+      "p": "verb",
+      "st": "прозвуча́ть",
+      "tr": "yangramoq, eshitilmoq",
+      "a1": [
+        "Прозвучал последний звонок.",
+        "So'nggi qo'ng'iroq yangradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "звучать",
+        "uz": "yangramoq",
+        "fut": [
+          "прозвучу",
+          "прозвучишь",
+          "прозвучит",
+          "прозвучим",
+          "прозвучите",
+          "прозвучат"
+        ],
+        "past": [
+          "прозвучал",
+          "прозвучала",
+          "прозвучало",
+          "прозвучали"
+        ]
+      }
+    },
+    {
+      "w": "хохотать",
+      "p": "verb",
+      "st": "хохота́ть",
+      "tr": "qah-qah urib kulmoq",
+      "a1": [
+        "Они громко хохочут.",
+        "Ular qah-qah urib kulishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "qah-qah urib kulmoq",
+        "pres": [
+          "хохочу",
+          "хохочешь",
+          "хохочет",
+          "хохочем",
+          "хохочете",
+          "хохочут"
+        ],
+        "past": [
+          "хохотал",
+          "хохотала",
+          "хохотало",
+          "хохотали"
+        ]
+      }
+    },
+    {
+      "w": "греметь",
+      "p": "verb",
+      "st": "греме́ть",
+      "tr": "gumburlamoq, taraqlamoq",
+      "a1": [
+        "За окном гремит гром.",
+        "Deraza ortida momaqaldiroq gumburlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "gumburlamoq",
+        "pres": [
+          "гремлю",
+          "гремишь",
+          "гремит",
+          "гремим",
+          "гремите",
+          "гремят"
+        ],
+        "past": [
+          "гремел",
+          "гремела",
+          "гремело",
+          "гремели"
+        ]
+      }
+    },
+    {
+      "w": "хрустеть",
+      "p": "verb",
+      "st": "хрусте́ть",
+      "tr": "qirsillamoq, g'archillamoq",
+      "a1": [
+        "Снег хрустит под ногами.",
+        "Qor oyoq ostida g'archillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "g'archillamoq",
+        "pres": [
+          "хрущу",
+          "хрустишь",
+          "хрустит",
+          "хрустим",
+          "хрустите",
+          "хрустят"
+        ],
+        "past": [
+          "хрустел",
+          "хрустела",
+          "хрустело",
+          "хрустели"
+        ]
+      }
+    },
+    {
+      "w": "хрипеть",
+      "p": "verb",
+      "st": "хрипе́ть",
+      "tr": "xirillamoq",
+      "a1": [
+        "Он болеет и хрипит.",
+        "U kasal va xirillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "xirillamoq",
+        "pres": [
+          "хриплю",
+          "хрипишь",
+          "хрипит",
+          "хрипим",
+          "хрипите",
+          "хрипят"
+        ],
+        "past": [
+          "хрипел",
+          "хрипела",
+          "хрипело",
+          "хрипели"
+        ]
+      }
+    },
+    {
+      "w": "громкий",
+      "p": "adjective",
+      "st": "гро́мкий",
+      "tr": "baland (ovoz), qattiq",
+      "a1": [
+        "У него громкий голос.",
+        "Uning ovozi baland."
+      ],
+      "syn": [],
+      "ant": [
+        "тихий"
+      ]
+    },
+    {
+      "w": "звонкий",
+      "p": "adjective",
+      "st": "зво́нкий",
+      "tr": "jarangdor",
+      "a1": [
+        "У девочки звонкий смех.",
+        "Qizchaning kulgisi jarangdor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хриплый",
+      "p": "adjective",
+      "st": "хри́плый",
+      "tr": "xirildoq, bo'g'iq",
+      "a1": [
+        "У меня хриплый голос.",
+        "Ovozim xirildoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оглушительный",
+      "p": "adjective",
+      "st": "оглуши́тельный",
+      "tr": "quloqni qomatga keltiradigan",
+      "a1": [
+        "Был оглушительный взрыв.",
+        "Quloqni kar qiladigan portlash bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бесшумный",
+      "p": "adjective",
+      "st": "бесшу́мный",
+      "tr": "shovqinsiz, tovushsiz",
+      "a1": [
+        "Это бесшумный вентилятор.",
+        "Bu shovqinsiz ventilyator."
+      ],
+      "syn": [],
+      "ant": [
+        "шумный"
+      ]
+    },
+    {
+      "w": "звуковой",
+      "p": "adjective",
+      "st": "звуково́й",
+      "tr": "tovush (…i), ovozli",
+      "a1": [
+        "Я получил звуковое сообщение.",
+        "Men ovozli xabar oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "писклявый",
+      "p": "adjective",
+      "st": "пискля́вый",
+      "tr": "chiyildoq, ingichka (ovoz)",
+      "a1": [
+        "У игрушки писклявый голос.",
+        "O'yinchoqning ovozi chiyildoq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "громко",
+      "p": "adverb",
+      "st": "гро́мко",
+      "tr": "baland ovozda, qattiq",
+      "a1": [
+        "Говори громко, пожалуйста.",
+        "Iltimos, baland ovozda gapir."
+      ],
+      "syn": [],
+      "ant": [
+        "тихо"
+      ]
+    },
+    {
+      "w": "слышно",
+      "p": "adverb",
+      "st": "слы́шно",
+      "tr": "eshitiladi, eshitilyapti",
+      "a1": [
+        "Тебя плохо слышно.",
+        "Seni yomon eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неслышно",
+      "p": "adverb",
+      "st": "неслы́шно",
+      "tr": "eshitilmas holda, sezdirmay",
+      "a1": [
+        "Кошка неслышно вошла.",
+        "Mushuk sezdirmay kirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шумно",
+      "p": "adverb",
+      "st": "шу́мно",
+      "tr": "shovqinli",
+      "a1": [
+        "В классе очень шумно.",
+        "Sinfda juda shovqin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шёпотом",
+      "p": "adverb",
+      "st": "шёпотом",
+      "tr": "shivirlab, pichirlab",
+      "a1": [
+        "Он сказал это шёпотом.",
+        "U buni shivirlab aytdi."
+      ],
+      "syn": [],
+      "ant": [
+        "громко"
+      ]
+    },
+    {
+      "w": "тихонько",
+      "p": "adverb",
+      "st": "тихо́нько",
+      "tr": "sekingina, ohista",
+      "a1": [
+        "Она тихонько закрыла дверь.",
+        "U eshikni sekingina yopdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "громче",
+      "p": "adverb",
+      "st": "гро́мче",
+      "tr": "balandroq, qattiqroq",
+      "a1": [
+        "Говорите громче, пожалуйста!",
+        "Iltimos, balandroq gapiring!"
+      ],
+      "syn": [],
+      "ant": [
+        "тише"
+      ]
+    },
+    {
+      "w": "тише",
+      "p": "adverb",
+      "st": "ти́ше",
+      "tr": "sekinroq, jimroq",
+      "a1": [
+        "Тише, ребёнок спит!",
+        "Jimroq, bola uxlayapti!"
+      ],
+      "syn": [],
+      "ant": [
+        "громче"
+      ]
+    },
+    {
+      "w": "тсс",
+      "p": "interjection",
+      "st": "тсс",
+      "tr": "tss, jim!",
+      "a1": [
+        "Тсс! Не шумите.",
+        "Tss! Shovqin qilmanglar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бах",
+      "p": "interjection",
+      "st": "бах",
+      "tr": "gup, taq (zarb tovushi)",
+      "a1": [
+        "Бах! Дверь закрылась.",
+        "Taq! Eshik yopildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тук-тук",
+      "p": "interjection",
+      "st": "тук-тук",
+      "tr": "taq-taq",
+      "a1": [
+        "Тук-тук! Кто там?",
+        "Taq-taq! Kim u?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мяу",
+      "p": "interjection",
+      "st": "мя́у",
+      "tr": "miyov",
+      "a1": [
+        "Котёнок сказал: «Мяу!»",
+        "Mushukcha: «Miyov!», dedi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гав",
+      "p": "interjection",
+      "st": "гав",
+      "tr": "vov, hov (it ovozi)",
+      "a1": [
+        "Собака сказала: «Гав!»",
+        "It: «Vov!», dedi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кукареку",
+      "p": "interjection",
+      "st": "кукареку́",
+      "tr": "qu-qu-qu (xo'roz ovozi)",
+      "a1": [
+        "Петух кричит: «Кукареку!»",
+        "Xo'roz: «Qu-qu-qu!», deb qichqiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

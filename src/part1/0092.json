@@ -1,0 +1,1553 @@
+{
+  "slug": "job-search-and-career",
+  "title": "Поиск работы и карьера",
+  "title_uz": "Ish qidirish va martaba",
+  "desc": "Looking for a job and building a career: CV, interview, hiring, salary talks, promotion and quitting.",
+  "words": [
+    {
+      "w": "вакансия",
+      "p": "noun",
+      "g": "f",
+      "st": "вака́нсия",
+      "tr": "bo'sh ish o'rni, vakansiya",
+      "a1": [
+        "В газете есть вакансия.",
+        "Gazetada bo'sh ish o'rni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "резюме",
+      "p": "noun",
+      "g": "n",
+      "st": "резюме́",
+      "tr": "rezyume, tarjimai hol",
+      "a1": [
+        "Я написал резюме.",
+        "Men rezyume yozdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "собеседование",
+      "p": "noun",
+      "g": "n",
+      "st": "собесе́дование",
+      "tr": "suhbat (ishga qabul qilishda)",
+      "a1": [
+        "Завтра у меня собеседование.",
+        "Ertaga mening suhbatim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "работодатель",
+      "p": "noun",
+      "g": "m",
+      "st": "работода́тель",
+      "tr": "ish beruvchi",
+      "a1": [
+        "Работодатель позвонил мне.",
+        "Ish beruvchi menga qo'ng'iroq qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соискатель",
+      "p": "noun",
+      "g": "m",
+      "st": "соиска́тель",
+      "tr": "ishga da'vogar, nomzod",
+      "a1": [
+        "Соискатель ждёт в коридоре.",
+        "Nomzod koridorda kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кадры",
+      "p": "noun",
+      "g": "pl",
+      "st": "ка́дры",
+      "tr": "kadrlar, xodimlar",
+      "a1": [
+        "Нам нужны новые кадры.",
+        "Bizga yangi kadrlar kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стаж",
+      "p": "noun",
+      "g": "m",
+      "st": "стаж",
+      "tr": "ish staji",
+      "a1": [
+        "У меня большой стаж.",
+        "Mening ish stajim katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квалификация",
+      "p": "noun",
+      "g": "f",
+      "st": "квалифика́ция",
+      "tr": "malaka",
+      "a1": [
+        "У него высокая квалификация.",
+        "Uning malakasi yuqori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рекомендация",
+      "p": "noun",
+      "g": "f",
+      "st": "рекоменда́ция",
+      "tr": "tavsiyanoma, tavsiya",
+      "a1": [
+        "Мне дали хорошую рекомендацию.",
+        "Menga yaxshi tavsiyanoma berishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "характеристика",
+      "p": "noun",
+      "g": "f",
+      "st": "характери́стика",
+      "tr": "tavsifnoma",
+      "a1": [
+        "Директор написал характеристику.",
+        "Direktor tavsifnoma yozdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "повышение",
+      "p": "noun",
+      "g": "n",
+      "st": "повыше́ние",
+      "tr": "lavozimda ko'tarilish, oshirish",
+      "a1": [
+        "Я получил повышение.",
+        "Men lavozimda ko'tarildim."
+      ],
+      "syn": [],
+      "ant": [
+        "понижение"
+      ]
+    },
+    {
+      "w": "понижение",
+      "p": "noun",
+      "g": "n",
+      "st": "пониже́ние",
+      "tr": "lavozimni pasaytirish, kamaytirish",
+      "a1": [
+        "Это было понижение.",
+        "Bu lavozimni pasaytirish edi."
+      ],
+      "syn": [],
+      "ant": [
+        "повышение"
+      ]
+    },
+    {
+      "w": "увольнение",
+      "p": "noun",
+      "g": "n",
+      "st": "увольне́ние",
+      "tr": "ishdan bo'shatish",
+      "a1": [
+        "Увольнение было неожиданным.",
+        "Ishdan bo'shatish kutilmagan edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оклад",
+      "p": "noun",
+      "g": "m",
+      "st": "окла́д",
+      "tr": "maosh, oylik stavka",
+      "a1": [
+        "У него хороший оклад.",
+        "Uning maoshi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бонус",
+      "p": "noun",
+      "g": "m",
+      "st": "бо́нус",
+      "tr": "bonus, qo'shimcha to'lov",
+      "a1": [
+        "Это хороший бонус.",
+        "Bu yaxshi bonus."
+      ],
+      "syn": [
+        "премия"
+      ],
+      "ant": []
+    },
+    {
+      "w": "надбавка",
+      "p": "noun",
+      "g": "f",
+      "st": "надба́вка",
+      "tr": "ustama (maoshga)",
+      "a1": [
+        "Мне дали надбавку.",
+        "Menga ustama berishdi."
+      ],
+      "syn": [
+        "прибавка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "прибавка",
+      "p": "noun",
+      "g": "f",
+      "st": "приба́вка",
+      "tr": "oshirma, qo'shimcha (maoshga)",
+      "a1": [
+        "Я попросил прибавку.",
+        "Men maosh oshirishni so'radim."
+      ],
+      "syn": [
+        "надбавка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "стажировка",
+      "p": "noun",
+      "g": "f",
+      "st": "стажиро́вка",
+      "tr": "amaliyot, stajirovka",
+      "a1": [
+        "Летом у меня стажировка.",
+        "Yozda mening amaliyotim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стажёр",
+      "p": "noun",
+      "g": "m",
+      "st": "стажёр",
+      "tr": "stajyor, amaliyotchi",
+      "a1": [
+        "Он новый стажёр.",
+        "U yangi stajyor."
+      ],
+      "syn": [
+        "практикант"
+      ],
+      "ant": []
+    },
+    {
+      "w": "практикант",
+      "p": "noun",
+      "g": "m",
+      "st": "практика́нт",
+      "tr": "amaliyotchi",
+      "a1": [
+        "Практикант помогает мне.",
+        "Amaliyotchi menga yordam beryapti."
+      ],
+      "syn": [
+        "стажёр"
+      ],
+      "ant": []
+    },
+    {
+      "w": "требование",
+      "p": "noun",
+      "g": "n",
+      "st": "тре́бование",
+      "tr": "talab",
+      "a1": [
+        "Какие у вас требования?",
+        "Sizning talablaringiz qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трудоустройство",
+      "p": "noun",
+      "g": "n",
+      "st": "трудоустро́йство",
+      "tr": "ishga joylashish",
+      "a1": [
+        "Центр помогает с трудоустройством.",
+        "Markaz ishga joylashishda yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "портфолио",
+      "p": "noun",
+      "g": "n",
+      "st": "портфо́лио",
+      "tr": "portfolio",
+      "a1": [
+        "Покажите ваше портфолио.",
+        "Portfoliongizni ko'rsating."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рекрутер",
+      "p": "noun",
+      "g": "m",
+      "st": "рекру́тер",
+      "tr": "rekruter, xodim tanlovchi",
+      "a1": [
+        "Рекрутер позвонил вчера.",
+        "Rekruter kecha qo'ng'iroq qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "агентство",
+      "p": "noun",
+      "g": "n",
+      "st": "аге́нтство",
+      "tr": "agentlik",
+      "a1": [
+        "Я обратился в агентство.",
+        "Men agentlikka murojaat qildim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продвижение",
+      "p": "noun",
+      "g": "n",
+      "st": "продвиже́ние",
+      "tr": "lavozimda ko'tarilish, olg'a siljish",
+      "a1": [
+        "Здесь быстрое продвижение.",
+        "Bu yerda tez ko'tarilish mumkin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перспектива",
+      "p": "noun",
+      "g": "f",
+      "st": "перспекти́ва",
+      "tr": "istiqbol",
+      "a1": [
+        "У этой работы есть перспектива.",
+        "Bu ishning istiqboli bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подработка",
+      "p": "noun",
+      "g": "f",
+      "st": "подрабо́тка",
+      "tr": "qo'shimcha ish",
+      "a1": [
+        "Я ищу подработку.",
+        "Men qo'shimcha ish qidiryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фрилансер",
+      "p": "noun",
+      "g": "m",
+      "st": "фрила́нсер",
+      "tr": "frilanser, mustaqil ishlovchi",
+      "a1": [
+        "Мой брат — фрилансер.",
+        "Akam frilanser."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ставка",
+      "p": "noun",
+      "g": "f",
+      "st": "ста́вка",
+      "tr": "stavka (ish haqi miqdori)",
+      "a1": [
+        "Какая у вас ставка?",
+        "Sizning stavkangiz qancha?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новичок",
+      "p": "noun",
+      "g": "m",
+      "st": "новичо́к",
+      "tr": "yangi kelgan, yangi boshlovchi",
+      "a1": [
+        "Я здесь новичок.",
+        "Men bu yerda yangiman."
+      ],
+      "syn": [],
+      "ant": [
+        "профессионал"
+      ]
+    },
+    {
+      "w": "профессионал",
+      "p": "noun",
+      "g": "m",
+      "st": "профессиона́л",
+      "tr": "professional, ustasi farang",
+      "a1": [
+        "Он настоящий профессионал.",
+        "U haqiqiy professional."
+      ],
+      "syn": [],
+      "ant": [
+        "новичок"
+      ]
+    },
+    {
+      "w": "тренинг",
+      "p": "noun",
+      "g": "m",
+      "st": "тре́нинг",
+      "tr": "trening",
+      "a1": [
+        "Завтра у нас тренинг.",
+        "Ertaga bizda trening bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "курсы",
+      "p": "noun",
+      "g": "pl",
+      "st": "ку́рсы",
+      "tr": "kurslar",
+      "a1": [
+        "Я хожу на курсы.",
+        "Men kurslarga qatnayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сокращение",
+      "p": "noun",
+      "g": "n",
+      "st": "сокраще́ние",
+      "tr": "qisqartirish (xodimlarni)",
+      "a1": [
+        "В компании сокращение.",
+        "Kompaniyada xodimlar qisqartirilyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конкурс",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́нкурс",
+      "tr": "tanlov",
+      "a1": [
+        "На это место большой конкурс.",
+        "Bu o'ringa tanlov katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заработок",
+      "p": "noun",
+      "g": "m",
+      "st": "за́работок",
+      "tr": "daromad, ish haqi",
+      "a1": [
+        "У него хороший заработок.",
+        "Uning daromadi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "льгота",
+      "p": "noun",
+      "g": "f",
+      "st": "льго́та",
+      "tr": "imtiyoz",
+      "a1": [
+        "У нас есть льготы.",
+        "Bizda imtiyozlar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соцпакет",
+      "p": "noun",
+      "g": "m",
+      "st": "соцпаке́т",
+      "tr": "ijtimoiy paket",
+      "a1": [
+        "Есть полный соцпакет.",
+        "To'liq ijtimoiy paket bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "амбиции",
+      "p": "noun",
+      "g": "pl",
+      "st": "амби́ции",
+      "tr": "ambitsiyalar, katta intilishlar",
+      "a1": [
+        "У него большие амбиции.",
+        "Uning ambitsiyalari katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "начальство",
+      "p": "noun",
+      "g": "n",
+      "st": "нача́льство",
+      "tr": "rahbariyat",
+      "a1": [
+        "Начальство довольно нашей работой.",
+        "Rahbariyat ishimizdan mamnun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "назначение",
+      "p": "noun",
+      "g": "n",
+      "st": "назначе́ние",
+      "tr": "tayinlash, tayinlanish",
+      "a1": [
+        "Поздравляю с назначением!",
+        "Tayinlanishingiz bilan tabriklayman!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "преимущество",
+      "p": "noun",
+      "g": "n",
+      "st": "преиму́щество",
+      "tr": "ustunlik, afzallik",
+      "a1": [
+        "Опыт — большое преимущество.",
+        "Tajriba — katta ustunlik."
+      ],
+      "syn": [],
+      "ant": [
+        "недостаток"
+      ]
+    },
+    {
+      "w": "недостаток",
+      "p": "noun",
+      "g": "m",
+      "st": "недоста́ток",
+      "tr": "kamchilik",
+      "a1": [
+        "У каждого есть недостатки.",
+        "Har kimning kamchiliklari bor."
+      ],
+      "syn": [],
+      "ant": [
+        "преимущество"
+      ]
+    },
+    {
+      "w": "наставник",
+      "p": "noun",
+      "g": "m",
+      "st": "наста́вник",
+      "tr": "ustoz, murabbiy",
+      "a1": [
+        "Мой наставник очень опытный.",
+        "Mening ustozim juda tajribali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "призвание",
+      "p": "noun",
+      "g": "n",
+      "st": "призва́ние",
+      "tr": "kasbiy da'vat, chin yo'l",
+      "a1": [
+        "Учить детей — моё призвание.",
+        "Bolalarni o'qitish — mening chin yo'lim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "занятость",
+      "p": "noun",
+      "g": "f",
+      "st": "за́нятость",
+      "tr": "bandlik",
+      "a1": [
+        "Здесь полная занятость.",
+        "Bu yerda to'liq bandlik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заявка",
+      "p": "noun",
+      "g": "f",
+      "st": "зая́вка",
+      "tr": "ariza, so'rovnoma",
+      "a1": [
+        "Я отправил заявку.",
+        "Men ariza yubordim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трудовая книжка",
+      "p": "noun",
+      "g": "f",
+      "st": "трудова́я кни́жка",
+      "tr": "mehnat daftarchasi",
+      "a1": [
+        "Где ваша трудовая книжка?",
+        "Mehnat daftarchangiz qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "испытательный срок",
+      "p": "phrase",
+      "st": "испыта́тельный срок",
+      "tr": "sinov muddati",
+      "a1": [
+        "Испытательный срок — три месяца.",
+        "Sinov muddati — uch oy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сопроводительное письмо",
+      "p": "phrase",
+      "st": "сопроводи́тельное письмо́",
+      "tr": "ilova xati (rezyumega)",
+      "a1": [
+        "Напишите сопроводительное письмо.",
+        "Ilova xatini yozing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полный рабочий день",
+      "p": "phrase",
+      "st": "по́лный рабо́чий день",
+      "tr": "to'liq ish kuni",
+      "a1": [
+        "Я работаю полный рабочий день.",
+        "Men to'liq ish kuni ishlayman."
+      ],
+      "syn": [],
+      "ant": [
+        "неполный рабочий день"
+      ]
+    },
+    {
+      "w": "неполный рабочий день",
+      "p": "phrase",
+      "st": "непо́лный рабо́чий день",
+      "tr": "to'liq bo'lmagan ish kuni",
+      "a1": [
+        "Она работает неполный рабочий день.",
+        "U to'liq bo'lmagan ish kuni ishlaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "полный рабочий день"
+      ]
+    },
+    {
+      "w": "карьерный рост",
+      "p": "phrase",
+      "st": "карье́рный рост",
+      "tr": "martaba o'sishi",
+      "a1": [
+        "Здесь есть карьерный рост.",
+        "Bu yerda martaba o'sishi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уйти на пенсию",
+      "p": "phrase",
+      "st": "уйти́ на пе́нсию",
+      "tr": "nafaqaga chiqmoq",
+      "a1": [
+        "Дедушка ушёл на пенсию.",
+        "Bobom nafaqaga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "работа мечты",
+      "p": "phrase",
+      "st": "рабо́та мечты́",
+      "tr": "orzudagi ish",
+      "a1": [
+        "Это работа мечты!",
+        "Bu orzudagi ish!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "по собственному желанию",
+      "p": "phrase",
+      "st": "по со́бственному жела́нию",
+      "tr": "o'z xohishi bilan",
+      "a1": [
+        "Он ушёл по собственному желанию.",
+        "U o'z xohishi bilan ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "искать работу",
+      "p": "phrase",
+      "st": "иска́ть рабо́ту",
+      "tr": "ish qidirmoq",
+      "a1": [
+        "Я ищу работу.",
+        "Men ish qidiryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "найти работу",
+      "p": "phrase",
+      "st": "найти́ рабо́ту",
+      "tr": "ish topmoq",
+      "a1": [
+        "Сестра нашла работу.",
+        "Opam ish topdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "амбициозный",
+      "p": "adjective",
+      "st": "амбицио́зный",
+      "tr": "intiluvchan, shuhratparast",
+      "a1": [
+        "Она очень амбициозная.",
+        "U juda intiluvchan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вакантный",
+      "p": "adjective",
+      "st": "вака́нтный",
+      "tr": "bo'sh (lavozim haqida)",
+      "a1": [
+        "Это место вакантное.",
+        "Bu o'rin bo'sh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штатный",
+      "p": "adjective",
+      "st": "шта́тный",
+      "tr": "shtatdagi, doimiy",
+      "a1": [
+        "Он штатный сотрудник.",
+        "U shtatdagi xodim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "неопытный",
+      "p": "adjective",
+      "st": "нео́пытный",
+      "tr": "tajribasiz",
+      "a1": [
+        "Я ещё неопытный.",
+        "Men hali tajribasizman."
+      ],
+      "syn": [],
+      "ant": [
+        "опытный"
+      ]
+    },
+    {
+      "w": "начинающий",
+      "p": "adjective",
+      "st": "начина́ющий",
+      "tr": "yangi boshlovchi",
+      "a1": [
+        "Я начинающий программист.",
+        "Men yangi boshlovchi dasturchiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сменить работу",
+      "p": "phrase",
+      "st": "смени́ть рабо́ту",
+      "tr": "ishni almashtirmoq",
+      "a1": [
+        "Я хочу сменить работу.",
+        "Men ishimni almashtirmoqchiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "декретный отпуск",
+      "p": "phrase",
+      "st": "декре́тный о́тпуск",
+      "tr": "dekret ta'tili",
+      "a1": [
+        "Жена сейчас в декретном отпуске.",
+        "Xotinim hozir dekret ta'tilida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пройти собеседование",
+      "p": "phrase",
+      "st": "пройти́ собесе́дование",
+      "tr": "suhbatdan o'tmoq",
+      "a1": [
+        "Я прошёл собеседование.",
+        "Men suhbatdan o'tdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кадровое агентство",
+      "p": "phrase",
+      "st": "ка́дровое аге́нтство",
+      "tr": "kadrlar agentligi",
+      "a1": [
+        "Я позвонил в кадровое агентство.",
+        "Men kadrlar agentligiga qo'ng'iroq qildim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ярмарка вакансий",
+      "p": "phrase",
+      "st": "я́рмарка вака́нсий",
+      "tr": "vakansiyalar yarmarkasi",
+      "a1": [
+        "Завтра будет ярмарка вакансий.",
+        "Ertaga vakansiyalar yarmarkasi bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "центр занятости",
+      "p": "phrase",
+      "st": "центр за́нятости",
+      "tr": "bandlik markazi",
+      "a1": [
+        "Он пошёл в центр занятости.",
+        "U bandlik markaziga bordi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "повышение квалификации",
+      "p": "phrase",
+      "st": "повыше́ние квалифика́ции",
+      "tr": "malaka oshirish",
+      "a1": [
+        "Это курсы повышения квалификации.",
+        "Bu malaka oshirish kurslari."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "принять на работу",
+      "p": "phrase",
+      "st": "приня́ть на рабо́ту",
+      "tr": "ishga qabul qilmoq",
+      "a1": [
+        "Меня приняли на работу.",
+        "Meni ishga qabul qilishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "место работы",
+      "p": "phrase",
+      "st": "ме́сто рабо́ты",
+      "tr": "ish joyi",
+      "a1": [
+        "Где ваше место работы?",
+        "Sizning ish joyingiz qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карьерист",
+      "p": "noun",
+      "g": "m",
+      "st": "карьери́ст",
+      "tr": "martabaparast",
+      "a1": [
+        "Он настоящий карьерист.",
+        "U haqiqiy martabaparast."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трудоголик",
+      "p": "noun",
+      "g": "m",
+      "st": "трудого́лик",
+      "tr": "ishga berilgan odam, trudogolik",
+      "a1": [
+        "Мой папа — трудоголик.",
+        "Dadam ishga juda berilgan odam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выгорание",
+      "p": "noun",
+      "g": "n",
+      "st": "выгора́ние",
+      "tr": "charchab ishdan soviyish",
+      "a1": [
+        "У меня выгорание на работе.",
+        "Men ishda charchab, ishdan soviyib qoldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высокооплачиваемый",
+      "p": "adjective",
+      "st": "высокоопла́чиваемый",
+      "tr": "yuqori maoshli",
+      "a1": [
+        "Это высокооплачиваемая работа.",
+        "Bu yuqori maoshli ish."
+      ],
+      "syn": [],
+      "ant": [
+        "низкооплачиваемый"
+      ]
+    },
+    {
+      "w": "низкооплачиваемый",
+      "p": "adjective",
+      "st": "низкоопла́чиваемый",
+      "tr": "kam maoshli",
+      "a1": [
+        "Это низкооплачиваемая работа.",
+        "Bu kam maoshli ish."
+      ],
+      "syn": [],
+      "ant": [
+        "высокооплачиваемый"
+      ]
+    },
+    {
+      "w": "престижный",
+      "p": "adjective",
+      "st": "прести́жный",
+      "tr": "nufuzli, obro'li",
+      "a1": [
+        "У неё престижная работа.",
+        "Uning ishi nufuzli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квалифицированный",
+      "p": "adjective",
+      "st": "квалифици́рованный",
+      "tr": "malakali",
+      "a1": [
+        "Нам нужен квалифицированный специалист.",
+        "Bizga malakali mutaxassis kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "востребованный",
+      "p": "adjective",
+      "st": "востре́бованный",
+      "tr": "talabgir, xaridorgir",
+      "a1": [
+        "Это востребованная профессия.",
+        "Bu talabgir kasb."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стажироваться",
+      "p": "verb",
+      "st": "стажирова́ться",
+      "tr": "amaliyot o'tamoq, stajirovka qilmoq",
+      "a1": [
+        "Я стажируюсь в банке.",
+        "Men bankda amaliyot o'tayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "amaliyot o'tamoq",
+        "pres": [
+          "стажируюсь",
+          "стажируешься",
+          "стажируется",
+          "стажируемся",
+          "стажируетесь",
+          "стажируются"
+        ],
+        "past": [
+          "стажировался",
+          "стажировалась",
+          "стажировалось",
+          "стажировались"
+        ]
+      }
+    },
+    {
+      "w": "уйти с работы",
+      "p": "phrase",
+      "st": "уйти́ с рабо́ты",
+      "tr": "ishdan ketmoq",
+      "a1": [
+        "Отец ушёл с работы.",
+        "Otam ishdan ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "биржа труда",
+      "p": "phrase",
+      "st": "би́ржа труда́",
+      "tr": "mehnat birjasi",
+      "a1": [
+        "Он встал на биржу труда.",
+        "U mehnat birjasida ro'yxatga turdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мотивационное письмо",
+      "p": "phrase",
+      "st": "мотивацио́нное письмо́",
+      "tr": "motivatsion xat",
+      "a1": [
+        "Я написал мотивационное письмо.",
+        "Men motivatsion xat yozdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "взять на работу",
+      "p": "phrase",
+      "st": "взять на рабо́ту",
+      "tr": "ishga olmoq",
+      "a1": [
+        "Его взяли на работу.",
+        "Uni ishga olishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заработная плата",
+      "p": "phrase",
+      "st": "за́работная пла́та",
+      "tr": "ish haqi",
+      "a1": [
+        "Заработная плата — десятого числа.",
+        "Ish haqi — o'ninchi sanada."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опыт работы",
+      "p": "phrase",
+      "st": "о́пыт рабо́ты",
+      "tr": "ish tajribasi",
+      "a1": [
+        "У меня нет опыта работы.",
+        "Mening ish tajribam yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "должностные обязанности",
+      "p": "phrase",
+      "st": "должностны́е обя́занности",
+      "tr": "lavozim majburiyatlari",
+      "a1": [
+        "Прочитайте должностные обязанности.",
+        "Lavozim majburiyatlarini o'qing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уволенный",
+      "p": "adjective",
+      "st": "уво́ленный",
+      "tr": "ishdan bo'shatilgan",
+      "a1": [
+        "Уволенный сотрудник ушёл домой.",
+        "Ishdan bo'shatilgan xodim uyga ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оплачиваемый",
+      "p": "adjective",
+      "st": "опла́чиваемый",
+      "tr": "haq to'lanadigan",
+      "a1": [
+        "Это оплачиваемая стажировка.",
+        "Bu haq to'lanadigan amaliyot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нанимать",
+      "p": "verb",
+      "st": "нанима́ть",
+      "tr": "ishga yollamoq, ishga olmoq",
+      "a1": [
+        "Фирма нанимает людей.",
+        "Firma odamlarni ishga yollayapti."
+      ],
+      "syn": [],
+      "ant": [
+        "увольнять"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "нанять",
+        "uz": "ishga yollamoq",
+        "pres": [
+          "нанимаю",
+          "нанимаешь",
+          "нанимает",
+          "нанимаем",
+          "нанимаете",
+          "нанимают"
+        ],
+        "past": [
+          "нанимал",
+          "нанимала",
+          "нанимало",
+          "нанимали"
+        ]
+      }
+    },
+    {
+      "w": "нанять",
+      "p": "verb",
+      "st": "наня́ть",
+      "tr": "ishga yollamoq, ishga olmoq",
+      "a1": [
+        "Нас наняли вчера.",
+        "Bizni kecha ishga olishdi."
+      ],
+      "syn": [],
+      "ant": [
+        "уволить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "нанимать",
+        "uz": "ishga yollamoq",
+        "fut": [
+          "найму",
+          "наймёшь",
+          "наймёт",
+          "наймём",
+          "наймёте",
+          "наймут"
+        ],
+        "past": [
+          "нанял",
+          "наняла",
+          "наняло",
+          "наняли"
+        ]
+      }
+    },
+    {
+      "w": "увольнять",
+      "p": "verb",
+      "st": "увольня́ть",
+      "tr": "ishdan bo'shatmoq",
+      "a1": [
+        "Начальник никого не увольняет.",
+        "Boshliq hech kimni ishdan bo'shatmaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "нанимать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "уволить",
+        "uz": "ishdan bo'shatmoq",
+        "pres": [
+          "увольняю",
+          "увольняешь",
+          "увольняет",
+          "увольняем",
+          "увольняете",
+          "увольняют"
+        ],
+        "past": [
+          "увольнял",
+          "увольняла",
+          "увольняло",
+          "увольняли"
+        ]
+      }
+    },
+    {
+      "w": "уволить",
+      "p": "verb",
+      "st": "уво́лить",
+      "tr": "ishdan bo'shatmoq",
+      "a1": [
+        "Его уволили в мае.",
+        "Uni mayda ishdan bo'shatishdi."
+      ],
+      "syn": [],
+      "ant": [
+        "нанять"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "увольнять",
+        "uz": "ishdan bo'shatmoq",
+        "fut": [
+          "уволю",
+          "уволишь",
+          "уволит",
+          "уволим",
+          "уволите",
+          "уволят"
+        ],
+        "past": [
+          "уволил",
+          "уволила",
+          "уволило",
+          "уволили"
+        ]
+      }
+    },
+    {
+      "w": "уволиться",
+      "p": "verb",
+      "st": "уво́литься",
+      "tr": "ishdan ketmoq, ishdan bo'shamoq",
+      "a1": [
+        "Я уволился вчера.",
+        "Men kecha ishdan ketdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "увольняться",
+        "uz": "ishdan ketmoq",
+        "fut": [
+          "уволюсь",
+          "уволишься",
+          "уволится",
+          "уволимся",
+          "уволитесь",
+          "уволятся"
+        ],
+        "past": [
+          "уволился",
+          "уволилась",
+          "уволилось",
+          "уволились"
+        ]
+      }
+    },
+    {
+      "w": "устраиваться",
+      "p": "verb",
+      "st": "устра́иваться",
+      "tr": "ishga kirmoq, joylashmoq",
+      "a1": [
+        "Он устраивается на завод.",
+        "U zavodga ishga kiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "устроиться",
+        "uz": "ishga kirmoq",
+        "pres": [
+          "устраиваюсь",
+          "устраиваешься",
+          "устраивается",
+          "устраиваемся",
+          "устраиваетесь",
+          "устраиваются"
+        ],
+        "past": [
+          "устраивался",
+          "устраивалась",
+          "устраивалось",
+          "устраивались"
+        ]
+      }
+    },
+    {
+      "w": "устроиться",
+      "p": "verb",
+      "st": "устро́иться",
+      "tr": "ishga kirmoq, joylashmoq",
+      "a1": [
+        "Я устроился на работу.",
+        "Men ishga kirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "устраиваться",
+        "uz": "ishga kirmoq",
+        "fut": [
+          "устроюсь",
+          "устроишься",
+          "устроится",
+          "устроимся",
+          "устроитесь",
+          "устроятся"
+        ],
+        "past": [
+          "устроился",
+          "устроилась",
+          "устроилось",
+          "устроились"
+        ]
+      }
+    },
+    {
+      "w": "повышать",
+      "p": "verb",
+      "st": "повыша́ть",
+      "tr": "oshirmoq, lavozimda ko'tarmoq",
+      "a1": [
+        "Нам повышают зарплату.",
+        "Bizga maosh oshirishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "повысить",
+        "uz": "oshirmoq",
+        "pres": [
+          "повышаю",
+          "повышаешь",
+          "повышает",
+          "повышаем",
+          "повышаете",
+          "повышают"
+        ],
+        "past": [
+          "повышал",
+          "повышала",
+          "повышало",
+          "повышали"
+        ]
+      }
+    },
+    {
+      "w": "повысить",
+      "p": "verb",
+      "st": "повы́сить",
+      "tr": "oshirmoq, lavozimda ko'tarmoq",
+      "a1": [
+        "Меня повысили.",
+        "Meni lavozimda ko'tarishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "повышать",
+        "uz": "oshirmoq",
+        "fut": [
+          "повышу",
+          "повысишь",
+          "повысит",
+          "повысим",
+          "повысите",
+          "повысят"
+        ],
+        "past": [
+          "повысил",
+          "повысила",
+          "повысило",
+          "повысили"
+        ]
+      }
+    },
+    {
+      "w": "отклонить",
+      "p": "verb",
+      "st": "отклони́ть",
+      "tr": "rad etmoq, qabul qilmaslik",
+      "a1": [
+        "Я отклонил предложение.",
+        "Men taklifni rad etdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отклонять",
+        "uz": "rad etmoq",
+        "fut": [
+          "отклоню",
+          "отклонишь",
+          "отклонит",
+          "отклоним",
+          "отклоните",
+          "отклонят"
+        ],
+        "past": [
+          "отклонил",
+          "отклонила",
+          "отклонило",
+          "отклонили"
+        ]
+      }
+    },
+    {
+      "w": "откликнуться",
+      "p": "verb",
+      "st": "откли́кнуться",
+      "tr": "javob bermoq (e'longa)",
+      "a1": [
+        "Я откликнулся на вакансию.",
+        "Men vakansiyaga javob berdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "откликаться",
+        "uz": "javob bermoq",
+        "fut": [
+          "откликнусь",
+          "откликнешься",
+          "откликнется",
+          "откликнемся",
+          "откликнетесь",
+          "откликнутся"
+        ],
+        "past": [
+          "откликнулся",
+          "откликнулась",
+          "откликнулось",
+          "откликнулись"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

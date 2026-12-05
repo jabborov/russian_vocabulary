@@ -894,6 +894,796 @@
       ],
       "syn": [],
       "ant": []
+    },
+    {
+      "w": "Рождество",
+      "p": "noun",
+      "g": "n",
+      "st": "Рождество́",
+      "tr": "Rojdestvo (Isoning tug'ilgan kuni bayrami)",
+      "a1": [
+        "Рождество бывает в январе.",
+        "Rojdestvo yanvarda bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Пасха",
+      "p": "noun",
+      "g": "f",
+      "st": "Па́сха",
+      "tr": "Pasxa (xristianlar bayrami)",
+      "a1": [
+        "Пасха — весенний праздник.",
+        "Pasxa — bahor bayrami."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Навруз",
+      "p": "noun",
+      "g": "m",
+      "st": "Навру́з",
+      "tr": "Navro'z",
+      "a1": [
+        "Навруз празднуют двадцать первого марта.",
+        "Navro'z yigirma birinchi martda nishonlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "День Победы",
+      "p": "noun",
+      "g": "m",
+      "st": "День Побе́ды",
+      "tr": "G'alaba kuni",
+      "a1": [
+        "Девятого мая — День Победы.",
+        "To'qqizinchi may — G'alaba kuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "Международный женский день",
+      "p": "noun",
+      "g": "m",
+      "st": "Междунаро́дный же́нский день",
+      "tr": "Xalqaro xotin-qizlar kuni",
+      "a1": [
+        "Восьмого марта — Международный женский день.",
+        "Sakkizinchi mart — Xalqaro xotin-qizlar kuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "День учителя",
+      "p": "noun",
+      "g": "m",
+      "st": "День учи́теля",
+      "tr": "O'qituvchilar kuni",
+      "a1": [
+        "В День учителя дети дарят цветы.",
+        "O'qituvchilar kunida bolalar gul sovg'a qilishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "День Конституции",
+      "p": "noun",
+      "g": "m",
+      "st": "День Конститу́ции",
+      "tr": "Konstitutsiya kuni",
+      "a1": [
+        "Сегодня День Конституции.",
+        "Bugun Konstitutsiya kuni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "государственный праздник",
+      "p": "noun",
+      "g": "m",
+      "st": "госуда́рственный пра́здник",
+      "tr": "davlat bayrami",
+      "a1": [
+        "Навруз — государственный праздник.",
+        "Navro'z — davlat bayrami."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гирлянда",
+      "p": "noun",
+      "g": "f",
+      "st": "гирля́нда",
+      "tr": "girlyanda, chiroqlar shodasi",
+      "a1": [
+        "На ёлке горит гирлянда.",
+        "Archada girlyanda yonib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ёлочная игрушка",
+      "p": "noun",
+      "g": "f",
+      "st": "ёлочная игру́шка",
+      "tr": "archa o'yinchog'i",
+      "a1": [
+        "Дочь повесила ёлочную игрушку.",
+        "Qizim archa o'yinchog'ini osdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "маска",
+      "p": "noun",
+      "g": "f",
+      "st": "ма́ска",
+      "tr": "niqob",
+      "a1": [
+        "Мальчик надел маску.",
+        "Bola niqob taqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карнавал",
+      "p": "noun",
+      "g": "m",
+      "st": "карнава́л",
+      "tr": "karnaval",
+      "a1": [
+        "В школе был карнавал.",
+        "Maktabda karnaval bo'ldi."
+      ],
+      "syn": [
+        "маскарад"
+      ],
+      "ant": []
+    },
+    {
+      "w": "маскарад",
+      "p": "noun",
+      "g": "m",
+      "st": "маскара́д",
+      "tr": "maskarad, niqoblar bazmi",
+      "a1": [
+        "Мы идём на маскарад.",
+        "Biz maskaradga boryapmiz."
+      ],
+      "syn": [
+        "карнавал"
+      ],
+      "ant": []
+    },
+    {
+      "w": "парад",
+      "p": "noun",
+      "g": "m",
+      "st": "пара́д",
+      "tr": "parad",
+      "a1": [
+        "Мы смотрели праздничный парад.",
+        "Biz bayram paradini tomosha qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фестиваль",
+      "p": "noun",
+      "g": "m",
+      "st": "фестива́ль",
+      "tr": "festival",
+      "a1": [
+        "Летом в городе фестиваль.",
+        "Yozda shaharda festival bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "упаковка",
+      "p": "noun",
+      "g": "f",
+      "st": "упако́вка",
+      "tr": "qadoq, o'ram",
+      "a1": [
+        "Какая красивая упаковка!",
+        "Qanday chiroyli qadoq!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бант",
+      "p": "noun",
+      "g": "m",
+      "st": "бант",
+      "tr": "bant, lenta tugun",
+      "a1": [
+        "На подарке красный бант.",
+        "Sovg'ada qizil bant bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лента",
+      "p": "noun",
+      "g": "f",
+      "st": "ле́нта",
+      "tr": "lenta",
+      "a1": [
+        "Подарок завязали лентой.",
+        "Sovg'a lenta bilan bog'landi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конфетти",
+      "p": "noun",
+      "g": "n",
+      "st": "конфетти́",
+      "tr": "konfetti",
+      "a1": [
+        "На полу много конфетти.",
+        "Polda konfetti ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хлопушка",
+      "p": "noun",
+      "g": "f",
+      "st": "хлопу́шка",
+      "tr": "xlopushka (bayram mushagi)",
+      "a1": [
+        "Дети взорвали хлопушку.",
+        "Bolalar xlopushkani portlatishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бенгальский огонь",
+      "p": "noun",
+      "g": "m",
+      "st": "бенга́льский ого́нь",
+      "tr": "bengal olovi",
+      "a1": [
+        "Дети зажгли бенгальские огни.",
+        "Bolalar bengal olovlarini yoqishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торжество",
+      "p": "noun",
+      "g": "n",
+      "st": "торжество́",
+      "tr": "tantana",
+      "a1": [
+        "Торжество началось в шесть часов.",
+        "Tantana soat oltida boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "церемония",
+      "p": "noun",
+      "g": "f",
+      "st": "церемо́ния",
+      "tr": "marosim",
+      "a1": [
+        "Свадебная церемония была красивой.",
+        "To'y marosimi chiroyli bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свадебный торт",
+      "p": "noun",
+      "g": "m",
+      "st": "сва́дебный торт",
+      "tr": "to'y torti",
+      "a1": [
+        "Свадебный торт был очень большой.",
+        "To'y torti juda katta edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фата",
+      "p": "noun",
+      "g": "f",
+      "st": "фата́",
+      "tr": "fata (kelin pardasi)",
+      "a1": [
+        "У невесты длинная фата.",
+        "Kelinning fatasi uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сваты",
+      "p": "noun",
+      "g": "pl",
+      "st": "сва́ты",
+      "tr": "sovchilar",
+      "a1": [
+        "Вчера к нам пришли сваты.",
+        "Kecha bizga sovchilar keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сватовство",
+      "p": "noun",
+      "g": "n",
+      "st": "сватовство́",
+      "tr": "sovchilik",
+      "a1": [
+        "Сватовство — старый обычай.",
+        "Sovchilik — qadimiy odat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "помолвка",
+      "p": "noun",
+      "g": "f",
+      "st": "помо́лвка",
+      "tr": "unashtiruv, fotiha",
+      "a1": [
+        "Их помолвка была весной.",
+        "Ularning fotihasi bahorda bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обручальное кольцо",
+      "p": "noun",
+      "g": "n",
+      "st": "обруча́льное кольцо́",
+      "tr": "nikoh uzugi",
+      "a1": [
+        "Он купил обручальное кольцо.",
+        "U nikoh uzugini sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медовый месяц",
+      "p": "noun",
+      "g": "m",
+      "st": "медо́вый ме́сяц",
+      "tr": "asal oyi",
+      "a1": [
+        "Медовый месяц они провели в Париже.",
+        "Ular asal oyini Parijda o'tkazishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свадебное платье",
+      "p": "noun",
+      "g": "n",
+      "st": "сва́дебное пла́тье",
+      "tr": "kelinlik ko'ylagi",
+      "a1": [
+        "Невеста в белом свадебном платье.",
+        "Kelin oq kelinlik ko'ylagida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молодожёны",
+      "p": "noun",
+      "g": "pl",
+      "st": "молодожёны",
+      "tr": "yangi turmush qurganlar, kelin-kuyov",
+      "a1": [
+        "Молодожёны танцуют первый танец.",
+        "Kelin-kuyov birinchi raqsga tushyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тамада",
+      "p": "noun",
+      "g": "m",
+      "st": "тамада́",
+      "tr": "tamada, davra boshqaruvchisi",
+      "a1": [
+        "Тамада говорит красивые тосты.",
+        "Tamada chiroyli qadah so'zlari aytyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ведущий",
+      "p": "noun",
+      "g": "m",
+      "st": "веду́щий",
+      "tr": "boshlovchi",
+      "a1": [
+        "Ведущий открыл праздник.",
+        "Boshlovchi bayramni ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "празднование",
+      "p": "noun",
+      "g": "n",
+      "st": "пра́зднование",
+      "tr": "nishonlash, bayram qilish",
+      "a1": [
+        "Празднование продолжалось до утра.",
+        "Bayram tonggacha davom etdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "юбиляр",
+      "p": "noun",
+      "g": "m",
+      "st": "юбиля́р",
+      "tr": "yubilyar",
+      "a1": [
+        "Все поздравили юбиляра.",
+        "Hamma yubilyarni tabrikladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "именинник",
+      "p": "noun",
+      "g": "m",
+      "st": "имени́нник",
+      "tr": "tug'ilgan kun egasi",
+      "a1": [
+        "Именинник задул свечи.",
+        "Tug'ilgan kun egasi shamlarni puflab o'chirdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "именинница",
+      "p": "noun",
+      "g": "f",
+      "st": "имени́нница",
+      "tr": "tug'ilgan kun egasi (qiz, ayol)",
+      "a1": [
+        "Именинница получила много подарков.",
+        "Tug'ilgan kun egasi ko'p sovg'a oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пожелание",
+      "p": "noun",
+      "g": "n",
+      "st": "пожела́ние",
+      "tr": "tilak",
+      "a1": [
+        "Спасибо за добрые пожелания!",
+        "Yaxshi tilaklar uchun rahmat!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ритуал",
+      "p": "noun",
+      "g": "m",
+      "st": "ритуа́л",
+      "tr": "ritual, marosim",
+      "a1": [
+        "У каждого народа свои ритуалы.",
+        "Har bir xalqning o'z marosimlari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куранты",
+      "p": "noun",
+      "g": "pl",
+      "st": "кура́нты",
+      "tr": "kurant (minora soati)",
+      "a1": [
+        "В полночь бьют куранты.",
+        "Yarim tunda kurantlar bong uradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дискотека",
+      "p": "noun",
+      "g": "f",
+      "st": "дискоте́ка",
+      "tr": "diskoteka",
+      "a1": [
+        "Молодёжь пошла на дискотеку.",
+        "Yoshlar diskotekaga ketishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поздравительный",
+      "p": "adjective",
+      "st": "поздрави́тельный",
+      "tr": "tabrik (sifat)",
+      "a1": [
+        "Я написал поздравительную открытку.",
+        "Men tabriknoma yozdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "памятный",
+      "p": "adjective",
+      "st": "па́мятный",
+      "tr": "esdalik, esda qolarli",
+      "a1": [
+        "Это памятный день для нас.",
+        "Bu biz uchun esda qolarli kun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новогодний",
+      "p": "adjective",
+      "st": "нового́дний",
+      "tr": "yangi yil (sifat)",
+      "a1": [
+        "Мы купили новогоднюю ёлку.",
+        "Biz yangi yil archasini sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рождественский",
+      "p": "adjective",
+      "st": "рожде́ственский",
+      "tr": "Rojdestvo (sifat)",
+      "a1": [
+        "В городе рождественская ярмарка.",
+        "Shaharda Rojdestvo yarmarkasi bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отметить",
+      "p": "verb",
+      "st": "отме́тить",
+      "tr": "nishonlamoq",
+      "a1": [
+        "Мы отметили юбилей дедушки.",
+        "Biz bobomning yubileyini nishonladik."
+      ],
+      "syn": [
+        "отпраздновать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отмечать",
+        "uz": "nishonlamoq",
+        "fut": [
+          "отмечу",
+          "отметишь",
+          "отметит",
+          "отметим",
+          "отметите",
+          "отметят"
+        ],
+        "past": [
+          "отметил",
+          "отметила",
+          "отметило",
+          "отметили"
+        ]
+      }
+    },
+    {
+      "w": "задуть",
+      "p": "verb",
+      "st": "заду́ть",
+      "tr": "puflab o'chirmoq",
+      "a1": [
+        "Мальчик задул все свечи.",
+        "Bola hamma shamlarni puflab o'chirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "задувать",
+        "uz": "puflab o'chirmoq",
+        "fut": [
+          "задую",
+          "задуешь",
+          "задует",
+          "задуем",
+          "задуете",
+          "задуют"
+        ],
+        "past": [
+          "задул",
+          "задула",
+          "задуло",
+          "задули"
+        ]
+      }
+    },
+    {
+      "w": "вручать",
+      "p": "verb",
+      "st": "вруча́ть",
+      "tr": "topshirmoq (tantanali)",
+      "a1": [
+        "Директор вручает дипломы.",
+        "Direktor diplomlarni topshiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вручить",
+        "uz": "topshirmoq",
+        "pres": [
+          "вручаю",
+          "вручаешь",
+          "вручает",
+          "вручаем",
+          "вручаете",
+          "вручают"
+        ],
+        "past": [
+          "вручал",
+          "вручала",
+          "вручало",
+          "вручали"
+        ]
+      }
+    },
+    {
+      "w": "завернуть",
+      "p": "verb",
+      "st": "заверну́ть",
+      "tr": "o'ramoq",
+      "a1": [
+        "Я завернул подарок в бумагу.",
+        "Men sovg'ani qog'ozga o'radim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "заворачивать",
+        "uz": "o'ramoq",
+        "fut": [
+          "заверну",
+          "завернёшь",
+          "завернёт",
+          "завернём",
+          "завернёте",
+          "завернут"
+        ],
+        "past": [
+          "завернул",
+          "завернула",
+          "завернуло",
+          "завернули"
+        ]
+      }
+    },
+    {
+      "w": "наряжать",
+      "p": "verb",
+      "st": "наряжа́ть",
+      "tr": "bezamoq (archani), yasantirmoq",
+      "a1": [
+        "Дети наряжают ёлку.",
+        "Bolalar archani bezashyapti."
+      ],
+      "syn": [
+        "украшать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "нарядить",
+        "uz": "bezamoq",
+        "pres": [
+          "наряжаю",
+          "наряжаешь",
+          "наряжает",
+          "наряжаем",
+          "наряжаете",
+          "наряжают"
+        ],
+        "past": [
+          "наряжал",
+          "наряжала",
+          "наряжало",
+          "наряжали"
+        ]
+      }
+    },
+    {
+      "w": "нарядить",
+      "p": "verb",
+      "st": "наряди́ть",
+      "tr": "bezamoq (archani), yasantirmoq",
+      "a1": [
+        "Мы нарядили ёлку вместе.",
+        "Biz archani birga bezadik."
+      ],
+      "syn": [
+        "украсить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "наряжать",
+        "uz": "bezamoq",
+        "fut": [
+          "наряжу",
+          "нарядишь",
+          "нарядит",
+          "нарядим",
+          "нарядите",
+          "нарядят"
+        ],
+        "past": [
+          "нарядил",
+          "нарядила",
+          "нарядило",
+          "нарядили"
+        ]
+      }
     }
   ],
   "extra": {

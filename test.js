@@ -31,11 +31,11 @@ const UZ_PRON = ['men', 'sen', 'u', 'biz', 'siz', 'ular'];
 const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> Node values for deepStrictEqual
 
 (async () => {
-  // ----- Data: Part 1, about 2,000 words; every word complete -----
+  // ----- Data: Part 1, about 10,000 words; every word complete -----
   let w = await load('index.html');
   const D = w.VOCAB_DATA_PART1, EX = w.VOCAB_EXAMPLES_PART1, P1 = Object.keys(D);
   assert.deepStrictEqual(plain(w.VOCAB_LEVELS), ['A1']);          // only A1 example sentences for now
-  assert.ok(P1.length >= 40, 'topics: ' + P1.length);
+  assert.ok(P1.length >= 100, 'topics: ' + P1.length);
   assert.deepStrictEqual(P1, P1.map((_, i) => String(i + 1).padStart(4, '0')));
   assert.deepStrictEqual(Object.keys(w.VOCAB_DATA), []);            // Part 2: no topics yet
   let verbs = 0, total = 0;
@@ -43,7 +43,7 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
   P1.forEach(k => {
     const t = D[k];
     assert.ok(t.words.length >= 20, k + ': ' + t.words.length + ' words');
-    if (Number(k) <= 10) assert.ok(t.words.length > 20, k + ': more than the first 20 words');
+    if (Number(k) <= 40) assert.ok(t.words.length > 50, k + ': expanded beyond the first words');
     assert.ok(t.title && t.title_uz && t.desc, k);
     t.words.forEach(x => {
       total++;
@@ -72,8 +72,8 @@ const plain = a => JSON.parse(JSON.stringify(a));     // page (jsdom) values -> 
       if(rel) rel.syn.concat(rel.ant).forEach(s => assert.ok(w.VocabInfo.has(s) || w.VocabInfo.hasExtra(s), id + ': ' + s));
     });
   });
-  assert.ok(total >= 1900 && total <= 2200, 'words: ' + total);
-  assert.ok(verbs >= 200, 'verbs: ' + verbs);
+  assert.ok(total >= 9500 && total <= 10800, 'words: ' + total);
+  assert.ok(verbs >= 1000, 'verbs: ' + verbs);
   console.log(`data: ${P1.length} topics, ${total} words, ${verbs} verbs`);
 
   // ----- Main page: Part 1 by default, Part 2 empty, switch remembered -----

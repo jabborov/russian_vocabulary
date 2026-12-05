@@ -1,0 +1,1771 @@
+{
+  "slug": "sea-animals-and-fishing",
+  "title": "Морские животные и рыбалка",
+  "title_uz": "Dengiz hayvonlari va baliq ovi",
+  "desc": "Fish species and sea animals, their body parts, and fishing: rods, hooks, bait, nets, boats and fishing verbs.",
+  "words": [
+    {
+      "w": "карп",
+      "p": "noun",
+      "g": "m",
+      "st": "карп",
+      "tr": "karp, zog'ora baliq",
+      "a1": [
+        "Папа поймал большого карпа.",
+        "Dadam katta karp tutdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сом",
+      "p": "noun",
+      "g": "m",
+      "st": "сом",
+      "tr": "laqqa baliq",
+      "a1": [
+        "Сом живёт на дне реки.",
+        "Laqqa baliq daryo tubida yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "щука",
+      "p": "noun",
+      "g": "f",
+      "st": "щу́ка",
+      "tr": "cho'rtan baliq",
+      "a1": [
+        "У щуки острые зубы.",
+        "Cho'rtan baliqning tishlari o'tkir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "окунь",
+      "p": "noun",
+      "g": "m",
+      "st": "о́кунь",
+      "tr": "olabug'a",
+      "a1": [
+        "Окунь клюёт утром.",
+        "Olabug'a ertalab qarmoqqa ilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "акула",
+      "p": "noun",
+      "g": "f",
+      "st": "аку́ла",
+      "tr": "akula",
+      "a1": [
+        "Акула плывёт очень быстро.",
+        "Akula juda tez suzadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сардина",
+      "p": "noun",
+      "g": "f",
+      "st": "сарди́на",
+      "tr": "sardina",
+      "a1": [
+        "Я люблю сардины в банке.",
+        "Men bankadagi sardinani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "осётр",
+      "p": "noun",
+      "g": "m",
+      "st": "осётр",
+      "tr": "osyotr, baqra baliq",
+      "a1": [
+        "Осётр — очень дорогая рыба.",
+        "Osyotr — juda qimmat baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скат",
+      "p": "noun",
+      "g": "m",
+      "st": "скат",
+      "tr": "skat (baliq)",
+      "a1": [
+        "Скат лежит на дне моря.",
+        "Skat dengiz tubida yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "угорь",
+      "p": "noun",
+      "g": "m",
+      "st": "у́горь",
+      "tr": "ilonbaliq",
+      "a1": [
+        "Угорь похож на змею.",
+        "Ilonbaliq ilonga o'xshaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "камбала",
+      "p": "noun",
+      "g": "f",
+      "st": "ка́мбала",
+      "tr": "kambala",
+      "a1": [
+        "Камбала плоская рыба.",
+        "Kambala yassi baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "судак",
+      "p": "noun",
+      "g": "m",
+      "st": "суда́к",
+      "tr": "sudak (baliq)",
+      "a1": [
+        "Судак водится в реке.",
+        "Daryoda sudak uchraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "малёк",
+      "p": "noun",
+      "g": "m",
+      "st": "малёк",
+      "tr": "baliq chavog'i, mayda baliqcha",
+      "a1": [
+        "В воде плавают мальки.",
+        "Suvda baliq chavoqlari suzyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лещ",
+      "p": "noun",
+      "g": "m",
+      "st": "лещ",
+      "tr": "leshch (baliq)",
+      "a1": [
+        "Дед поймал леща.",
+        "Bobom leshch tutdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карась",
+      "p": "noun",
+      "g": "m",
+      "st": "кара́сь",
+      "tr": "tovonbaliq",
+      "a1": [
+        "Карась живёт в пруду.",
+        "Tovonbaliq hovuzda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сазан",
+      "p": "noun",
+      "g": "m",
+      "st": "саза́н",
+      "tr": "sazan",
+      "a1": [
+        "Мы ловили сазана в реке.",
+        "Biz daryoda sazan tutdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "толстолобик",
+      "p": "noun",
+      "g": "m",
+      "st": "толстоло́бик",
+      "tr": "do'ngpeshona (baliq)",
+      "a1": [
+        "Толстолобик — большая рыба.",
+        "Do'ngpeshona — katta baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "килька",
+      "p": "noun",
+      "g": "f",
+      "st": "ки́лька",
+      "tr": "kilka (mayda baliq)",
+      "a1": [
+        "Килька — маленькая рыба.",
+        "Kilka — kichkina baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кит",
+      "p": "noun",
+      "g": "m",
+      "st": "кит",
+      "tr": "kit",
+      "a1": [
+        "Кит — самое большое животное.",
+        "Kit — eng katta hayvon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дельфин",
+      "p": "noun",
+      "g": "m",
+      "st": "дельфи́н",
+      "tr": "delfin",
+      "a1": [
+        "Дельфин прыгает из воды.",
+        "Delfin suvdan sakrayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тюлень",
+      "p": "noun",
+      "g": "m",
+      "st": "тюле́нь",
+      "tr": "tyulen",
+      "a1": [
+        "Тюлень лежит на льду.",
+        "Tyulen muz ustida yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морж",
+      "p": "noun",
+      "g": "m",
+      "st": "морж",
+      "tr": "morj",
+      "a1": [
+        "У моржа длинные клыки.",
+        "Morjning qoziq tishlari uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "осьминог",
+      "p": "noun",
+      "g": "m",
+      "st": "осьмино́г",
+      "tr": "sakkizoyoq",
+      "a1": [
+        "У осьминога восемь ног.",
+        "Sakkizoyoqning sakkizta oyog'i bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медуза",
+      "p": "noun",
+      "g": "f",
+      "st": "меду́за",
+      "tr": "meduza",
+      "a1": [
+        "Медуза плавает в море.",
+        "Meduza dengizda suzyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рак",
+      "p": "noun",
+      "g": "m",
+      "st": "рак",
+      "tr": "qisqichbaqa (daryo)",
+      "a1": [
+        "В реке живут раки.",
+        "Daryoda qisqichbaqalar yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "омар",
+      "p": "noun",
+      "g": "m",
+      "st": "ома́р",
+      "tr": "omar (yirik qisqichbaqa)",
+      "a1": [
+        "Омар — очень дорогое блюдо.",
+        "Omar — juda qimmat taom."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морская звезда",
+      "p": "noun",
+      "g": "f",
+      "st": "морска́я звезда́",
+      "tr": "dengiz yulduzi",
+      "a1": [
+        "На берегу лежит морская звезда.",
+        "Qirg'oqda dengiz yulduzi yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морской конёк",
+      "p": "noun",
+      "g": "m",
+      "st": "морско́й конёк",
+      "tr": "dengiz otchasi",
+      "a1": [
+        "Морской конёк очень маленький.",
+        "Dengiz otchasi juda kichkina."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "устрица",
+      "p": "noun",
+      "g": "f",
+      "st": "у́стрица",
+      "tr": "ustritsa",
+      "a1": [
+        "Он первый раз ел устрицы.",
+        "U birinchi marta ustritsa yedi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коралл",
+      "p": "noun",
+      "g": "m",
+      "st": "кора́лл",
+      "tr": "marjon (dengiz)",
+      "a1": [
+        "Кораллы бывают разных цветов.",
+        "Marjonlar har xil rangda bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морской котик",
+      "p": "noun",
+      "g": "m",
+      "st": "морско́й ко́тик",
+      "tr": "dengiz mushugi",
+      "a1": [
+        "Морской котик хорошо плавает.",
+        "Dengiz mushugi yaxshi suzadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "касатка",
+      "p": "noun",
+      "g": "f",
+      "st": "каса́тка",
+      "tr": "kosatka, qotil kit",
+      "a1": [
+        "Касатка — опасный хищник.",
+        "Kosatka — xavfli yirtqich."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морской ёж",
+      "p": "noun",
+      "g": "m",
+      "st": "морско́й ёж",
+      "tr": "dengiz tipratikoni",
+      "a1": [
+        "Морской ёж очень колючий.",
+        "Dengiz tipratikoni juda tikanli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морской лев",
+      "p": "noun",
+      "g": "m",
+      "st": "морско́й лев",
+      "tr": "dengiz sheri",
+      "a1": [
+        "Морской лев громко ревёт.",
+        "Dengiz sheri baland ovozda o'kiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плавник",
+      "p": "noun",
+      "g": "m",
+      "st": "плавни́к",
+      "tr": "suzgich (baliqda)",
+      "a1": [
+        "У рыбы большой плавник.",
+        "Baliqning suzgichi katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чешуя",
+      "p": "noun",
+      "g": "f",
+      "st": "чешуя́",
+      "tr": "tangacha (baliqda)",
+      "a1": [
+        "Мама чистит чешую.",
+        "Onam baliq tangachasini tozalayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жабры",
+      "p": "noun",
+      "g": "pl",
+      "st": "жа́бры",
+      "tr": "jabra",
+      "a1": [
+        "Рыба дышит жабрами.",
+        "Baliq jabra bilan nafas oladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "щупальце",
+      "p": "noun",
+      "g": "n",
+      "st": "щу́пальце",
+      "tr": "paypaslagich (osminogda)",
+      "a1": [
+        "У кальмара длинные щупальца.",
+        "Kalmarning paypaslagichlari uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "панцирь",
+      "p": "noun",
+      "g": "m",
+      "st": "па́нцирь",
+      "tr": "qobiq, kosa",
+      "a1": [
+        "У краба твёрдый панцирь.",
+        "Krabning qobig'i qattiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клешня",
+      "p": "noun",
+      "g": "f",
+      "st": "клешня́",
+      "tr": "qisqich (krabda)",
+      "a1": [
+        "Рак схватил клешнёй палец.",
+        "Qisqichbaqa qisqichi bilan barmoqni qisdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбак",
+      "p": "noun",
+      "g": "m",
+      "st": "рыба́к",
+      "tr": "baliqchi",
+      "a1": [
+        "Рыбак сидит в лодке.",
+        "Baliqchi qayiqda o'tiribdi."
+      ],
+      "syn": [
+        "рыболов"
+      ],
+      "ant": []
+    },
+    {
+      "w": "рыболов",
+      "p": "noun",
+      "g": "m",
+      "st": "рыболо́в",
+      "tr": "baliqchi, baliq ovlovchi",
+      "a1": [
+        "Мой брат — опытный рыболов.",
+        "Akam — tajribali baliqchi."
+      ],
+      "syn": [
+        "рыбак"
+      ],
+      "ant": []
+    },
+    {
+      "w": "удочка",
+      "p": "noun",
+      "g": "f",
+      "st": "у́дочка",
+      "tr": "qarmoq",
+      "a1": [
+        "У меня новая удочка.",
+        "Mening yangi qarmog'im bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наживка",
+      "p": "noun",
+      "g": "f",
+      "st": "нажи́вка",
+      "tr": "xo'rak (qarmoq uchun)",
+      "a1": [
+        "Червяк — хорошая наживка.",
+        "Chuvalchang — yaxshi xo'rak."
+      ],
+      "syn": [
+        "приманка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "приманка",
+      "p": "noun",
+      "g": "f",
+      "st": "прима́нка",
+      "tr": "xo'rak, yem (jalb qilish uchun)",
+      "a1": [
+        "Хлеб — простая приманка.",
+        "Non — oddiy xo'rak."
+      ],
+      "syn": [
+        "наживка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "леска",
+      "p": "noun",
+      "g": "f",
+      "st": "ле́ска",
+      "tr": "qarmoq ipi",
+      "a1": [
+        "Леска порвалась.",
+        "Qarmoq ipi uzilib ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поплавок",
+      "p": "noun",
+      "g": "m",
+      "st": "поплаво́к",
+      "tr": "po'kak",
+      "a1": [
+        "Поплавок ушёл под воду.",
+        "Po'kak suv ostiga ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "улов",
+      "p": "noun",
+      "g": "m",
+      "st": "уло́в",
+      "tr": "ov, tutilgan baliq",
+      "a1": [
+        "Сегодня хороший улов.",
+        "Bugun ov yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клёв",
+      "p": "noun",
+      "g": "m",
+      "st": "клёв",
+      "tr": "(baliqning) ilinishi",
+      "a1": [
+        "Утром хороший клёв.",
+        "Ertalab baliq yaxshi ilinadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спиннинг",
+      "p": "noun",
+      "g": "m",
+      "st": "спи́ннинг",
+      "tr": "spinning (qarmoq turi)",
+      "a1": [
+        "Он ловит щуку на спиннинг.",
+        "U cho'rtan baliqni spinning bilan tutadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блесна",
+      "p": "noun",
+      "g": "f",
+      "st": "блесна́",
+      "tr": "blesna (sun'iy xo'rak)",
+      "a1": [
+        "Щука схватила блесну.",
+        "Cho'rtan baliq blesnani tishladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грузило",
+      "p": "noun",
+      "g": "n",
+      "st": "грузи́ло",
+      "tr": "cho'ktirgich",
+      "a1": [
+        "Грузило тянет леску вниз.",
+        "Cho'ktirgich qarmoq ipini pastga tortadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыболовная сеть",
+      "p": "noun",
+      "g": "f",
+      "st": "рыболо́вная сеть",
+      "tr": "baliq to'ri",
+      "a1": [
+        "Рыбаки тянут рыболовную сеть.",
+        "Baliqchilar baliq to'rini tortyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "косяк",
+      "p": "noun",
+      "g": "m",
+      "st": "кося́к",
+      "tr": "gala (baliqlar galasi)",
+      "a1": [
+        "Мимо плывёт косяк рыб.",
+        "Yonimizdan baliqlar galasi suzib o'tyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "якорь",
+      "p": "noun",
+      "g": "m",
+      "st": "я́корь",
+      "tr": "langar",
+      "a1": [
+        "Рыбаки бросили якорь.",
+        "Baliqchilar langar tashladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбная ловля",
+      "p": "noun",
+      "g": "f",
+      "st": "ры́бная ло́вля",
+      "tr": "baliq ovi",
+      "a1": [
+        "Рыбная ловля — моё хобби.",
+        "Baliq ovi — mening xobbim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "водоём",
+      "p": "noun",
+      "g": "m",
+      "st": "водоём",
+      "tr": "suv havzasi",
+      "a1": [
+        "Это чистый водоём.",
+        "Bu toza suv havzasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "резиновая лодка",
+      "p": "noun",
+      "g": "f",
+      "st": "рези́новая ло́дка",
+      "tr": "rezina qayiq",
+      "a1": [
+        "У нас есть резиновая лодка.",
+        "Bizda rezina qayiq bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбный рынок",
+      "p": "noun",
+      "g": "m",
+      "st": "ры́бный ры́нок",
+      "tr": "baliq bozori",
+      "a1": [
+        "Мы идём на рыбный рынок.",
+        "Biz baliq bozoriga ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыболовство",
+      "p": "noun",
+      "g": "n",
+      "st": "рыболо́вство",
+      "tr": "baliqchilik",
+      "a1": [
+        "Рыболовство — его работа.",
+        "Baliqchilik — uning ishi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лунка",
+      "p": "noun",
+      "g": "f",
+      "st": "лу́нка",
+      "tr": "muz teshigi (baliq ovi uchun)",
+      "a1": [
+        "Рыбак сделал лунку во льду.",
+        "Baliqchi muzda teshik ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сельдь",
+      "p": "noun",
+      "g": "f",
+      "st": "сельдь",
+      "tr": "seld (baliq)",
+      "a1": [
+        "Сельдь живёт в холодном море.",
+        "Seld sovuq dengizda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горбуша",
+      "p": "noun",
+      "g": "f",
+      "st": "горбу́ша",
+      "tr": "gorbusha (qizil baliq)",
+      "a1": [
+        "Горбуша — красная рыба.",
+        "Gorbusha — qizil baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плотва",
+      "p": "noun",
+      "g": "f",
+      "st": "плотва́",
+      "tr": "plotva (mayda daryo baliqi)",
+      "a1": [
+        "Мальчик поймал плотву.",
+        "Bola plotva tutdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ёрш",
+      "p": "noun",
+      "g": "m",
+      "st": "ёрш",
+      "tr": "yorsh (tikanli mayda baliq)",
+      "a1": [
+        "Ёрш — маленькая колючая рыба.",
+        "Yorsh — kichkina tikanli baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пиранья",
+      "p": "noun",
+      "g": "f",
+      "st": "пира́нья",
+      "tr": "piranya",
+      "a1": [
+        "Пиранья живёт в реке Амазонка.",
+        "Piranya Amazonka daryosida yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыба-клоун",
+      "p": "noun",
+      "g": "f",
+      "st": "ры́ба-кло́ун",
+      "tr": "masxaraboz baliq",
+      "a1": [
+        "Рыба-клоун оранжевая с белым.",
+        "Masxaraboz baliq to'q sariq va oq rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морская черепаха",
+      "p": "noun",
+      "g": "f",
+      "st": "морска́я черепа́ха",
+      "tr": "dengiz toshbaqasi",
+      "a1": [
+        "Морская черепаха плывёт к берегу.",
+        "Dengiz toshbaqasi qirg'oqqa suzyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кашалот",
+      "p": "noun",
+      "g": "m",
+      "st": "кашало́т",
+      "tr": "kashalot (kit turi)",
+      "a1": [
+        "Кашалот ныряет очень глубоко.",
+        "Kashalot juda chuqur sho'ng'iydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нерпа",
+      "p": "noun",
+      "g": "f",
+      "st": "не́рпа",
+      "tr": "nerpa (ko'l tyuleni)",
+      "a1": [
+        "Нерпа живёт в Байкале.",
+        "Nerpa Baykalda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выдра",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́дра",
+      "tr": "qunduz (suv qunduzi)",
+      "a1": [
+        "Выдра ест рыбу.",
+        "Qunduz baliq yeydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рак-отшельник",
+      "p": "noun",
+      "g": "m",
+      "st": "рак-отше́льник",
+      "tr": "zohid qisqichbaqa",
+      "a1": [
+        "Рак-отшельник живёт в ракушке.",
+        "Zohid qisqichbaqa chig'anoqda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "палтус",
+      "p": "noun",
+      "g": "m",
+      "st": "па́лтус",
+      "tr": "paltus (baliq)",
+      "a1": [
+        "Палтус — плоская морская рыба.",
+        "Paltus — yassi dengiz baliqi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "минтай",
+      "p": "noun",
+      "g": "m",
+      "st": "минта́й",
+      "tr": "mintay (baliq)",
+      "a1": [
+        "Минтай — недорогая рыба.",
+        "Mintay — arzon baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "белый амур",
+      "p": "noun",
+      "g": "m",
+      "st": "бе́лый аму́р",
+      "tr": "oq amur (baliq)",
+      "a1": [
+        "В пруду живёт белый амур.",
+        "Hovuzda oq amur yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "змееголов",
+      "p": "noun",
+      "g": "m",
+      "st": "змееголо́в",
+      "tr": "ilonbosh baliq",
+      "a1": [
+        "Змееголов живёт в Сырдарье.",
+        "Ilonbosh baliq Sirdaryoda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удилище",
+      "p": "noun",
+      "g": "n",
+      "st": "уди́лище",
+      "tr": "qarmoq dastasi",
+      "a1": [
+        "Удилище сделано из бамбука.",
+        "Qarmoq dastasi bambukdan qilingan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "катушка",
+      "p": "noun",
+      "g": "f",
+      "st": "кату́шка",
+      "tr": "g'altak (qarmoqda)",
+      "a1": [
+        "На катушке много лески.",
+        "G'altakda qarmoq ipi ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подсачек",
+      "p": "noun",
+      "g": "m",
+      "st": "подса́чек",
+      "tr": "qo'l to'ri (baliq uchun)",
+      "a1": [
+        "Дай мне подсачек!",
+        "Menga qo'l to'rini ber!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "червь",
+      "p": "noun",
+      "g": "m",
+      "st": "червь",
+      "tr": "chuvalchang (xo'rak)",
+      "a1": [
+        "Рыба любит червей.",
+        "Baliq chuvalchangni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "моторная лодка",
+      "p": "noun",
+      "g": "f",
+      "st": "мото́рная ло́дка",
+      "tr": "motorli qayiq",
+      "a1": [
+        "Мы взяли моторную лодку.",
+        "Biz motorli qayiq oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "нерест",
+      "p": "noun",
+      "g": "m",
+      "st": "не́рест",
+      "tr": "uvildiriq tashlash (baliq)",
+      "a1": [
+        "Весной у рыбы нерест.",
+        "Bahorda baliq uvildiriq tashlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбное место",
+      "p": "noun",
+      "g": "n",
+      "st": "ры́бное ме́сто",
+      "tr": "baliqli joy",
+      "a1": [
+        "Здесь хорошее рыбное место.",
+        "Bu yer yaxshi baliqli joy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хищная рыба",
+      "p": "noun",
+      "g": "f",
+      "st": "хи́щная ры́ба",
+      "tr": "yirtqich baliq",
+      "a1": [
+        "Щука — хищная рыба.",
+        "Cho'rtan baliq — yirtqich baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбий жир",
+      "p": "noun",
+      "g": "m",
+      "st": "ры́бий жир",
+      "tr": "baliq yog'i",
+      "a1": [
+        "Рыбий жир полезен детям.",
+        "Baliq yog'i bolalarga foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морское животное",
+      "p": "noun",
+      "g": "n",
+      "st": "морско́е живо́тное",
+      "tr": "dengiz hayvoni",
+      "a1": [
+        "Дельфин — умное морское животное.",
+        "Delfin — aqlli dengiz hayvoni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "удить",
+      "p": "verb",
+      "st": "уди́ть",
+      "tr": "qarmoq bilan baliq tutmoq",
+      "a1": [
+        "Дед удит рыбу на реке.",
+        "Bobom daryoda qarmoq bilan baliq tutyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "baliq tutmoq",
+        "pres": [
+          "ужу",
+          "удишь",
+          "удит",
+          "удим",
+          "удите",
+          "удят"
+        ],
+        "past": [
+          "удил",
+          "удила",
+          "удило",
+          "удили"
+        ]
+      }
+    },
+    {
+      "w": "подсекать",
+      "p": "verb",
+      "st": "подсека́ть",
+      "tr": "(qarmoqni) keskin tortmoq",
+      "a1": [
+        "Он быстро подсекает рыбу.",
+        "U baliqni tez keskin tortadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подсечь",
+        "uz": "keskin tortmoq",
+        "pres": [
+          "подсекаю",
+          "подсекаешь",
+          "подсекает",
+          "подсекаем",
+          "подсекаете",
+          "подсекают"
+        ],
+        "past": [
+          "подсекал",
+          "подсекала",
+          "подсекало",
+          "подсекали"
+        ]
+      }
+    },
+    {
+      "w": "подсечь",
+      "p": "verb",
+      "st": "подсе́чь",
+      "tr": "(qarmoqni) keskin tortmoq",
+      "a1": [
+        "Я подсёк большую рыбу.",
+        "Men katta baliqni keskin tortdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "подсекать",
+        "uz": "keskin tortmoq",
+        "fut": [
+          "подсеку",
+          "подсечёшь",
+          "подсечёт",
+          "подсечём",
+          "подсечёте",
+          "подсекут"
+        ],
+        "past": [
+          "подсёк",
+          "подсекла",
+          "подсекло",
+          "подсекли"
+        ]
+      }
+    },
+    {
+      "w": "всплывать",
+      "p": "verb",
+      "st": "всплыва́ть",
+      "tr": "suv yuziga chiqmoq",
+      "a1": [
+        "Рыба всплывает к поверхности.",
+        "Baliq suv yuziga chiqyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "всплыть",
+        "uz": "suv yuziga chiqmoq",
+        "pres": [
+          "всплываю",
+          "всплываешь",
+          "всплывает",
+          "всплываем",
+          "всплываете",
+          "всплывают"
+        ],
+        "past": [
+          "всплывал",
+          "всплывала",
+          "всплывало",
+          "всплывали"
+        ]
+      }
+    },
+    {
+      "w": "всплыть",
+      "p": "verb",
+      "st": "всплы́ть",
+      "tr": "suv yuziga chiqmoq",
+      "a1": [
+        "Кит всплыл рядом с лодкой.",
+        "Kit qayiq yonida suv yuziga chiqdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "всплывать",
+        "uz": "suv yuziga chiqmoq",
+        "fut": [
+          "всплыву",
+          "всплывёшь",
+          "всплывёт",
+          "всплывём",
+          "всплывёте",
+          "всплывут"
+        ],
+        "past": [
+          "всплыл",
+          "всплыла",
+          "всплыло",
+          "всплыли"
+        ]
+      }
+    },
+    {
+      "w": "наловить",
+      "p": "verb",
+      "st": "налови́ть",
+      "tr": "ko'p tutmoq (baliq)",
+      "a1": [
+        "Мы наловили много рыбы.",
+        "Biz ko'p baliq tutdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "ko'p tutmoq",
+        "fut": [
+          "наловлю",
+          "наловишь",
+          "наловит",
+          "наловим",
+          "наловите",
+          "наловят"
+        ],
+        "past": [
+          "наловил",
+          "наловила",
+          "наловило",
+          "наловили"
+        ]
+      }
+    },
+    {
+      "w": "обитать",
+      "p": "verb",
+      "st": "обита́ть",
+      "tr": "yashamoq (hayvon)",
+      "a1": [
+        "Киты обитают в океане.",
+        "Kitlar okeanda yashaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "yashamoq",
+        "pres": [
+          "обитаю",
+          "обитаешь",
+          "обитает",
+          "обитаем",
+          "обитаете",
+          "обитают"
+        ],
+        "past": [
+          "обитал",
+          "обитала",
+          "обитало",
+          "обитали"
+        ]
+      }
+    },
+    {
+      "w": "глубоководный",
+      "p": "adjective",
+      "st": "глубоково́дный",
+      "tr": "chuqur suvda yashovchi",
+      "a1": [
+        "Это глубоководная рыба.",
+        "Bu chuqur suvda yashovchi baliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "океанский",
+      "p": "adjective",
+      "st": "океа́нский",
+      "tr": "okean (-ga oid)",
+      "a1": [
+        "Океанская вода очень солёная.",
+        "Okean suvi juda sho'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пойманный",
+      "p": "adjective",
+      "st": "по́йманный",
+      "tr": "tutilgan",
+      "a1": [
+        "Пойманная рыба лежит в ведре.",
+        "Tutilgan baliq chelakda yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбачить",
+      "p": "verb",
+      "st": "рыба́чить",
+      "tr": "baliq ovlamoq",
+      "a1": [
+        "Дед рыбачит каждое утро.",
+        "Bobom har kuni ertalab baliq ovlaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "baliq ovlamoq",
+        "pres": [
+          "рыбачу",
+          "рыбачишь",
+          "рыбачит",
+          "рыбачим",
+          "рыбачите",
+          "рыбачат"
+        ],
+        "past": [
+          "рыбачил",
+          "рыбачила",
+          "рыбачило",
+          "рыбачили"
+        ]
+      }
+    },
+    {
+      "w": "забрасывать",
+      "p": "verb",
+      "st": "забра́сывать",
+      "tr": "(qarmoqni) tashlamoq",
+      "a1": [
+        "Он забрасывает удочку.",
+        "U qarmoqni tashlayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "забросить",
+        "uz": "tashlamoq",
+        "pres": [
+          "забрасываю",
+          "забрасываешь",
+          "забрасывает",
+          "забрасываем",
+          "забрасываете",
+          "забрасывают"
+        ],
+        "past": [
+          "забрасывал",
+          "забрасывала",
+          "забрасывало",
+          "забрасывали"
+        ]
+      }
+    },
+    {
+      "w": "забросить",
+      "p": "verb",
+      "st": "забро́сить",
+      "tr": "(qarmoqni) tashlamoq",
+      "a1": [
+        "Я забросил удочку в воду.",
+        "Men qarmoqni suvga tashladim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "забрасывать",
+        "uz": "tashlamoq",
+        "fut": [
+          "заброшу",
+          "забросишь",
+          "забросит",
+          "забросим",
+          "забросите",
+          "забросят"
+        ],
+        "past": [
+          "забросил",
+          "забросила",
+          "забросило",
+          "забросили"
+        ]
+      }
+    },
+    {
+      "w": "вытащить",
+      "p": "verb",
+      "st": "вы́тащить",
+      "tr": "tortib chiqarmoq",
+      "a1": [
+        "Он вытащил большую рыбу.",
+        "U katta baliqni tortib chiqardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вытаскивать",
+        "uz": "tortib chiqarmoq",
+        "fut": [
+          "вытащу",
+          "вытащишь",
+          "вытащит",
+          "вытащим",
+          "вытащите",
+          "вытащат"
+        ],
+        "past": [
+          "вытащил",
+          "вытащила",
+          "вытащило",
+          "вытащили"
+        ]
+      }
+    },
+    {
+      "w": "вытаскивать",
+      "p": "verb",
+      "st": "выта́скивать",
+      "tr": "tortib chiqarmoq",
+      "a1": [
+        "Рыбаки вытаскивают сеть.",
+        "Baliqchilar to'rni tortib chiqaryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вытащить",
+        "uz": "tortib chiqarmoq",
+        "pres": [
+          "вытаскиваю",
+          "вытаскиваешь",
+          "вытаскивает",
+          "вытаскиваем",
+          "вытаскиваете",
+          "вытаскивают"
+        ],
+        "past": [
+          "вытаскивал",
+          "вытаскивала",
+          "вытаскивало",
+          "вытаскивали"
+        ]
+      }
+    },
+    {
+      "w": "водиться",
+      "p": "verb",
+      "st": "води́ться",
+      "tr": "uchramoq, yashamoq (hayvon, baliq)",
+      "a1": [
+        "В этом озере водятся раки.",
+        "Bu ko'lda qisqichbaqalar uchraydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "uchramoq",
+        "pres": [
+          "вожусь",
+          "водишься",
+          "водится",
+          "водимся",
+          "водитесь",
+          "водятся"
+        ],
+        "past": [
+          "водился",
+          "водилась",
+          "водилось",
+          "водились"
+        ]
+      }
+    },
+    {
+      "w": "ловиться",
+      "p": "verb",
+      "st": "лови́ться",
+      "tr": "tutilmoq (baliq)",
+      "a1": [
+        "Сегодня рыба плохо ловится.",
+        "Bugun baliq yomon tutilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tutilmoq",
+        "pres": [
+          "ловлюсь",
+          "ловишься",
+          "ловится",
+          "ловимся",
+          "ловитесь",
+          "ловятся"
+        ],
+        "past": [
+          "ловился",
+          "ловилась",
+          "ловилось",
+          "ловились"
+        ]
+      }
+    },
+    {
+      "w": "насаживать",
+      "p": "verb",
+      "st": "наса́живать",
+      "tr": "(qarmoqqa) ilmoq",
+      "a1": [
+        "Он насаживает червяка на крючок.",
+        "U chuvalchangni ilmoqqa ilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "насадить",
+        "uz": "ilmoq",
+        "pres": [
+          "насаживаю",
+          "насаживаешь",
+          "насаживает",
+          "насаживаем",
+          "насаживаете",
+          "насаживают"
+        ],
+        "past": [
+          "насаживал",
+          "насаживала",
+          "насаживало",
+          "насаживали"
+        ]
+      }
+    },
+    {
+      "w": "насадить",
+      "p": "verb",
+      "st": "насади́ть",
+      "tr": "(qarmoqqa) ilmoq",
+      "a1": [
+        "Я насадил наживку на крючок.",
+        "Men xo'rakni ilmoqqa ildim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "насаживать",
+        "uz": "ilmoq",
+        "fut": [
+          "насажу",
+          "насадишь",
+          "насадит",
+          "насадим",
+          "насадите",
+          "насадят"
+        ],
+        "past": [
+          "насадил",
+          "насадила",
+          "насадило",
+          "насадили"
+        ]
+      }
+    },
+    {
+      "w": "выловить",
+      "p": "verb",
+      "st": "вы́ловить",
+      "tr": "tutib olmoq, ovlab olmoq",
+      "a1": [
+        "Мы выловили три рыбы.",
+        "Biz uchta baliq tutib oldik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вылавливать",
+        "uz": "tutib olmoq",
+        "fut": [
+          "выловлю",
+          "выловишь",
+          "выловит",
+          "выловим",
+          "выловите",
+          "выловят"
+        ],
+        "past": [
+          "выловил",
+          "выловила",
+          "выловило",
+          "выловили"
+        ]
+      }
+    },
+    {
+      "w": "причалить",
+      "p": "verb",
+      "st": "прича́лить",
+      "tr": "qirg'oqqa kelib to'xtamoq",
+      "a1": [
+        "Лодка причалила к берегу.",
+        "Qayiq qirg'oqqa kelib to'xtadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "причаливать",
+        "uz": "qirg'oqqa kelib to'xtamoq",
+        "fut": [
+          "причалю",
+          "причалишь",
+          "причалит",
+          "причалим",
+          "причалите",
+          "причалят"
+        ],
+        "past": [
+          "причалил",
+          "причалила",
+          "причалило",
+          "причалили"
+        ]
+      }
+    },
+    {
+      "w": "рыболовный",
+      "p": "adjective",
+      "st": "рыболо́вный",
+      "tr": "baliq oviga oid",
+      "a1": [
+        "Я купил рыболовный крючок.",
+        "Men baliq ovi ilmog'ini sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подводный",
+      "p": "adjective",
+      "st": "подво́дный",
+      "tr": "suv osti",
+      "a1": [
+        "Подводный мир очень красивый.",
+        "Suv osti dunyosi juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбацкий",
+      "p": "adjective",
+      "st": "рыба́цкий",
+      "tr": "baliqchilar (-ga oid)",
+      "a1": [
+        "Это старая рыбацкая лодка.",
+        "Bu eski baliqchilar qayig'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбий",
+      "p": "adjective",
+      "st": "ры́бий",
+      "tr": "baliq (-ning)",
+      "a1": [
+        "Кошка любит рыбий запах.",
+        "Mushuk baliq hidini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "сельдь": {
+      "p": "noun",
+      "g": "f",
+      "st": "се́льдь",
+      "tr": "seld (baliq)"
+    }
+  }
+}

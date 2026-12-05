@@ -1,0 +1,1755 @@
+{
+  "slug": "pets",
+  "title": "Домашние питомцы",
+  "title_uz": "Uy hayvonlari",
+  "desc": "Pets and their care: feeding, walking, training, the vet and the pet shop.",
+  "words": [
+    {
+      "w": "домашнее животное",
+      "p": "noun",
+      "g": "n",
+      "st": "дома́шнее живо́тное",
+      "tr": "uy hayvoni",
+      "a1": [
+        "У нас есть домашнее животное.",
+        "Bizda uy hayvoni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хомяк",
+      "p": "noun",
+      "g": "m",
+      "st": "хомя́к",
+      "tr": "hamster",
+      "a1": [
+        "Хомяк спит в клетке.",
+        "Hamster qafasda uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "морская свинка",
+      "p": "noun",
+      "g": "f",
+      "st": "морска́я сви́нка",
+      "tr": "dengiz cho'chqachasi",
+      "a1": [
+        "Морская свинка ест морковь.",
+        "Dengiz cho'chqachasi sabzi yeydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аквариум",
+      "p": "noun",
+      "g": "m",
+      "st": "аква́риум",
+      "tr": "akvarium",
+      "a1": [
+        "В аквариуме чистая вода.",
+        "Akvariumda suv toza."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбка",
+      "p": "noun",
+      "g": "f",
+      "st": "ры́бка",
+      "tr": "baliqcha",
+      "a1": [
+        "Рыбка плавает в аквариуме.",
+        "Baliqcha akvariumda suzadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поводок",
+      "p": "noun",
+      "g": "m",
+      "st": "поводо́к",
+      "tr": "tasma, bog'ich (it uchun)",
+      "a1": [
+        "Собака гуляет на поводке.",
+        "It tasmada sayr qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ошейник",
+      "p": "noun",
+      "g": "m",
+      "st": "оше́йник",
+      "tr": "bo'yinbog' (hayvon uchun)",
+      "a1": [
+        "У собаки красный ошейник.",
+        "Itning qizil bo'yinbog'i bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "намордник",
+      "p": "noun",
+      "g": "m",
+      "st": "намо́рдник",
+      "tr": "tumshuqbog'",
+      "a1": [
+        "Большая собака в наморднике.",
+        "Katta it tumshuqbog'da."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шлейка",
+      "p": "noun",
+      "g": "f",
+      "st": "шле́йка",
+      "tr": "kamarcha (hayvon uchun)",
+      "a1": [
+        "Кот гуляет в шлейке.",
+        "Mushuk kamarchada sayr qiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "витамин",
+      "p": "noun",
+      "g": "m",
+      "st": "витами́н",
+      "tr": "vitamin",
+      "a1": [
+        "Щенку нужны витамины.",
+        "Kuchukchaga vitaminlar kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наполнитель",
+      "p": "noun",
+      "g": "m",
+      "st": "наполни́тель",
+      "tr": "to'ldirgich (lotok uchun)",
+      "a1": [
+        "Мама купила наполнитель.",
+        "Onam to'ldirgich sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "будка",
+      "p": "noun",
+      "g": "f",
+      "st": "бу́дка",
+      "tr": "it uychasi",
+      "a1": [
+        "Собака живёт в будке.",
+        "It uychada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вольер",
+      "p": "noun",
+      "g": "m",
+      "st": "волье́р",
+      "tr": "volyer, to'rli qo'ra",
+      "a1": [
+        "Собаки бегают в вольере.",
+        "Itlar volyerda yuguradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лежанка",
+      "p": "noun",
+      "g": "f",
+      "st": "лежа́нка",
+      "tr": "yotoqcha (hayvon uchun)",
+      "a1": [
+        "У кота мягкая лежанка.",
+        "Mushukning yumshoq yotoqchasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "когтеточка",
+      "p": "noun",
+      "g": "f",
+      "st": "когтето́чка",
+      "tr": "tirnoq qayragich",
+      "a1": [
+        "Кот любит когтеточку.",
+        "Mushuk tirnoq qayragichni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "переноска",
+      "p": "noun",
+      "g": "f",
+      "st": "перено́ска",
+      "tr": "tashish qutisi (hayvon uchun)",
+      "a1": [
+        "Кошка сидит в переноске.",
+        "Mushuk tashish qutisida o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поилка",
+      "p": "noun",
+      "g": "f",
+      "st": "пои́лка",
+      "tr": "suv idishi, sug'orgich",
+      "a1": [
+        "В поилке нет воды.",
+        "Suv idishida suv yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветклиника",
+      "p": "noun",
+      "g": "f",
+      "st": "ветклини́ка",
+      "tr": "veterinariya klinikasi",
+      "a1": [
+        "Ветклиника работает до восьми.",
+        "Veterinariya klinikasi soat sakkizgacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "царапина",
+      "p": "noun",
+      "g": "f",
+      "st": "царапи́на",
+      "tr": "tirnalgan joy",
+      "a1": [
+        "На руке царапина.",
+        "Qo'limda tirnalgan joy bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "линька",
+      "p": "noun",
+      "g": "f",
+      "st": "ли́нька",
+      "tr": "tullash",
+      "a1": [
+        "Весной у собаки линька.",
+        "Bahorda it tullaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кличка",
+      "p": "noun",
+      "g": "f",
+      "st": "кли́чка",
+      "tr": "laqab (hayvon ismi)",
+      "a1": [
+        "Какая кличка у собаки?",
+        "Itning laqabi nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "порода",
+      "p": "noun",
+      "g": "f",
+      "st": "поро́да",
+      "tr": "zot",
+      "a1": [
+        "Какой породы ваша собака?",
+        "Itingiz qaysi zotdan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дворняга",
+      "p": "noun",
+      "g": "f",
+      "st": "дворня́га",
+      "tr": "zotsiz it",
+      "a1": [
+        "Наша дворняга очень умная.",
+        "Bizning zotsiz itimiz juda aqlli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приют",
+      "p": "noun",
+      "g": "m",
+      "st": "прию́т",
+      "tr": "boshpana (hayvonlar uchun)",
+      "a1": [
+        "Мы взяли кошку из приюта.",
+        "Biz mushukni boshpanadan oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зоомагазин",
+      "p": "noun",
+      "g": "m",
+      "st": "зоомагази́н",
+      "tr": "zoodo'kon, hayvonlar do'koni",
+      "a1": [
+        "Я купил рыбку в зоомагазине.",
+        "Men baliqchani zoodo'kondan sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дрессировка",
+      "p": "noun",
+      "g": "f",
+      "st": "дрессиро́вка",
+      "tr": "o'rgatish, dressirovka",
+      "a1": [
+        "Дрессировка идёт каждый день.",
+        "O'rgatish har kuni bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кинолог",
+      "p": "noun",
+      "g": "m",
+      "st": "кино́лог",
+      "tr": "kinolog, it mutaxassisi",
+      "a1": [
+        "Кинолог учит собак.",
+        "Kinolog itlarni o'rgatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заводчик",
+      "p": "noun",
+      "g": "m",
+      "st": "заво́дчик",
+      "tr": "zotli hayvon boquvchi",
+      "a1": [
+        "Мы купили щенка у заводчика.",
+        "Biz kuchukchani boquvchidan sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "питомник",
+      "p": "noun",
+      "g": "m",
+      "st": "пито́мник",
+      "tr": "pitomnik, itxona",
+      "a1": [
+        "В питомнике много щенков.",
+        "Pitomnikda kuchukchalar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "микрочип",
+      "p": "noun",
+      "g": "m",
+      "st": "микрочи́п",
+      "tr": "mikrochip",
+      "a1": [
+        "У кота есть микрочип.",
+        "Mushukda mikrochip bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жетон",
+      "p": "noun",
+      "g": "m",
+      "st": "жето́н",
+      "tr": "jeton, belgi",
+      "a1": [
+        "На ошейнике висит жетон.",
+        "Bo'yinbog'da jeton osilib turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "террариум",
+      "p": "noun",
+      "g": "m",
+      "st": "терра́риум",
+      "tr": "terrarium",
+      "a1": [
+        "Черепаха живёт в террариуме.",
+        "Toshbaqa terrariumda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "канарейка",
+      "p": "noun",
+      "g": "f",
+      "st": "канаре́йка",
+      "tr": "kanareyka",
+      "a1": [
+        "Канарейка красиво поёт.",
+        "Kanareyka chiroyli sayraydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хорёк",
+      "p": "noun",
+      "g": "m",
+      "st": "хорёк",
+      "tr": "xorek, sassiqko'zan",
+      "a1": [
+        "Хорёк очень любопытный.",
+        "Xorek juda qiziquvchan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шиншилла",
+      "p": "noun",
+      "g": "f",
+      "st": "шинши́лла",
+      "tr": "shinshilla",
+      "a1": [
+        "Шиншилла спит днём.",
+        "Shinshilla kunduzi uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "попугайчик",
+      "p": "noun",
+      "g": "m",
+      "st": "попуга́йчик",
+      "tr": "to'tiqushcha",
+      "a1": [
+        "Попугайчик сидит на руке.",
+        "To'tiqushcha qo'lda o'tiribdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пёс",
+      "p": "noun",
+      "g": "m",
+      "st": "пёс",
+      "tr": "it",
+      "a1": [
+        "Это мой верный пёс.",
+        "Bu mening sodiq itim."
+      ],
+      "syn": [
+        "собака"
+      ],
+      "ant": []
+    },
+    {
+      "w": "собачка",
+      "p": "noun",
+      "g": "f",
+      "st": "соба́чка",
+      "tr": "kuchukcha, itcha",
+      "a1": [
+        "Собачка бежит к маме.",
+        "Itcha onasi tomon yuguradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "котик",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́тик",
+      "tr": "mushukcha",
+      "a1": [
+        "Котик спит на диване.",
+        "Mushukcha divanda uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хвостик",
+      "p": "noun",
+      "g": "m",
+      "st": "хво́стик",
+      "tr": "dumcha",
+      "a1": [
+        "Щенок виляет хвостиком.",
+        "Kuchukcha dumchasini likillatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кормление",
+      "p": "noun",
+      "g": "n",
+      "st": "кормле́ние",
+      "tr": "ovqatlantirish, yem berish",
+      "a1": [
+        "Кормление в семь часов.",
+        "Yem berish soat yettida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выгул",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́гул",
+      "tr": "sayr qildirish",
+      "a1": [
+        "Утром у нас выгул собаки.",
+        "Ertalab itni sayr qildiramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стерилизация",
+      "p": "noun",
+      "g": "f",
+      "st": "стерилиза́ция",
+      "tr": "sterilizatsiya",
+      "a1": [
+        "Стерилизация кошки стоит дорого.",
+        "Mushukni sterilizatsiya qilish qimmat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поводырь",
+      "p": "noun",
+      "g": "m",
+      "st": "поводы́рь",
+      "tr": "yo'lboshlovchi (it)",
+      "a1": [
+        "Собака-поводырь помогает слепому.",
+        "Yo'lboshlovchi it ko'rga yordam beradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приютить",
+      "p": "verb",
+      "st": "приюти́ть",
+      "tr": "boshpana bermoq, uyiga olmoq",
+      "a1": [
+        "Мы приютили котёнка.",
+        "Biz mushukchaga boshpana berdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "boshpana bermoq",
+        "fut": [
+          "приючу",
+          "приютишь",
+          "приютит",
+          "приютим",
+          "приютите",
+          "приютят"
+        ],
+        "past": [
+          "приютил",
+          "приютила",
+          "приютило",
+          "приютили"
+        ]
+      }
+    },
+    {
+      "w": "выгуливать",
+      "p": "verb",
+      "st": "выгу́ливать",
+      "tr": "sayr qildirmoq (itni)",
+      "a1": [
+        "Папа выгуливает собаку.",
+        "Dadam itni sayr qildiryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выгулять",
+        "uz": "sayr qildirmoq",
+        "pres": [
+          "выгуливаю",
+          "выгуливаешь",
+          "выгуливает",
+          "выгуливаем",
+          "выгуливаете",
+          "выгуливают"
+        ],
+        "past": [
+          "выгуливал",
+          "выгуливала",
+          "выгуливало",
+          "выгуливали"
+        ]
+      }
+    },
+    {
+      "w": "выгулять",
+      "p": "verb",
+      "st": "вы́гулять",
+      "tr": "sayr qildirib kelmoq",
+      "a1": [
+        "Я уже выгулял собаку.",
+        "Men itni allaqachon sayr qildirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выгуливать",
+        "uz": "sayr qildirmoq",
+        "fut": [
+          "выгуляю",
+          "выгуляешь",
+          "выгуляет",
+          "выгуляем",
+          "выгуляете",
+          "выгуляют"
+        ],
+        "past": [
+          "выгулял",
+          "выгуляла",
+          "выгуляло",
+          "выгуляли"
+        ]
+      }
+    },
+    {
+      "w": "дрессировать",
+      "p": "verb",
+      "st": "дрессирова́ть",
+      "tr": "o'rgatmoq (hayvonni)",
+      "a1": [
+        "Он дрессирует собак.",
+        "U itlarni o'rgatadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выдрессировать",
+        "uz": "o'rgatmoq",
+        "pres": [
+          "дрессирую",
+          "дрессируешь",
+          "дрессирует",
+          "дрессируем",
+          "дрессируете",
+          "дрессируют"
+        ],
+        "past": [
+          "дрессировал",
+          "дрессировала",
+          "дрессировало",
+          "дрессировали"
+        ]
+      }
+    },
+    {
+      "w": "приручить",
+      "p": "verb",
+      "st": "приручи́ть",
+      "tr": "qo'lga o'rgatmoq",
+      "a1": [
+        "Мальчик приручил птицу.",
+        "Bola qushni qo'lga o'rgatdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "приручать",
+        "uz": "qo'lga o'rgatmoq",
+        "fut": [
+          "приручу",
+          "приручишь",
+          "приручит",
+          "приручим",
+          "приручите",
+          "приручат"
+        ],
+        "past": [
+          "приручил",
+          "приручила",
+          "приручило",
+          "приручили"
+        ]
+      }
+    },
+    {
+      "w": "купать",
+      "p": "verb",
+      "st": "купа́ть",
+      "tr": "cho'miltirmoq",
+      "a1": [
+        "Мы купаем собаку.",
+        "Biz itni cho'miltiryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "искупать",
+        "uz": "cho'miltirmoq",
+        "pres": [
+          "купаю",
+          "купаешь",
+          "купает",
+          "купаем",
+          "купаете",
+          "купают"
+        ],
+        "past": [
+          "купал",
+          "купала",
+          "купало",
+          "купали"
+        ]
+      }
+    },
+    {
+      "w": "искупать",
+      "p": "verb",
+      "st": "искупа́ть",
+      "tr": "cho'miltirib olmoq",
+      "a1": [
+        "Я искупал щенка.",
+        "Men kuchukchani cho'miltirdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "купать",
+        "uz": "cho'miltirmoq",
+        "fut": [
+          "искупаю",
+          "искупаешь",
+          "искупает",
+          "искупаем",
+          "искупаете",
+          "искупают"
+        ],
+        "past": [
+          "искупал",
+          "искупала",
+          "искупало",
+          "искупали"
+        ]
+      }
+    },
+    {
+      "w": "мурлыкать",
+      "p": "verb",
+      "st": "мурлы́кать",
+      "tr": "xurillamoq (mushuk)",
+      "a1": [
+        "Кошка тихо мурлычет.",
+        "Mushuk sekin xurillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "xurillamoq",
+        "pres": [
+          "мурлычу",
+          "мурлычешь",
+          "мурлычет",
+          "мурлычем",
+          "мурлычете",
+          "мурлычут"
+        ],
+        "past": [
+          "мурлыкал",
+          "мурлыкала",
+          "мурлыкало",
+          "мурлыкали"
+        ]
+      }
+    },
+    {
+      "w": "рычать",
+      "p": "verb",
+      "st": "рыча́ть",
+      "tr": "irillamoq",
+      "a1": [
+        "Собака рычит на кота.",
+        "It mushukka irillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "irillamoq",
+        "pres": [
+          "рычу",
+          "рычишь",
+          "рычит",
+          "рычим",
+          "рычите",
+          "рычат"
+        ],
+        "past": [
+          "рычал",
+          "рычала",
+          "рычало",
+          "рычали"
+        ]
+      }
+    },
+    {
+      "w": "шипеть",
+      "p": "verb",
+      "st": "шипе́ть",
+      "tr": "pishillamoq",
+      "a1": [
+        "Кошка шипит на собаку.",
+        "Mushuk itga pishillayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "pishillamoq",
+        "pres": [
+          "шиплю",
+          "шипишь",
+          "шипит",
+          "шипим",
+          "шипите",
+          "шипят"
+        ],
+        "past": [
+          "шипел",
+          "шипела",
+          "шипело",
+          "шипели"
+        ]
+      }
+    },
+    {
+      "w": "кусаться",
+      "p": "verb",
+      "st": "куса́ться",
+      "tr": "tishlamoq (odati bor)",
+      "a1": [
+        "Наш кот не кусается.",
+        "Mushugimiz tishlamaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tishlamoq",
+        "pres": [
+          "кусаюсь",
+          "кусаешься",
+          "кусается",
+          "кусаемся",
+          "кусаетесь",
+          "кусаются"
+        ],
+        "past": [
+          "кусался",
+          "кусалась",
+          "кусалось",
+          "кусались"
+        ]
+      }
+    },
+    {
+      "w": "царапаться",
+      "p": "verb",
+      "st": "цара́паться",
+      "tr": "tirnamoq (odati bor)",
+      "a1": [
+        "Котёнок царапается.",
+        "Mushukcha tirnaydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tirnamoq",
+        "pres": [
+          "царапаюсь",
+          "царапаешься",
+          "царапается",
+          "царапаемся",
+          "царапаетесь",
+          "царапаются"
+        ],
+        "past": [
+          "царапался",
+          "царапалась",
+          "царапалось",
+          "царапались"
+        ]
+      }
+    },
+    {
+      "w": "вилять",
+      "p": "verb",
+      "st": "виля́ть",
+      "tr": "likillatmoq (dum)",
+      "a1": [
+        "Собака виляет хвостом.",
+        "It dumini likillatyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "likillatmoq",
+        "pres": [
+          "виляю",
+          "виляешь",
+          "виляет",
+          "виляем",
+          "виляете",
+          "виляют"
+        ],
+        "past": [
+          "вилял",
+          "виляла",
+          "виляло",
+          "виляли"
+        ]
+      }
+    },
+    {
+      "w": "лизать",
+      "p": "verb",
+      "st": "лиза́ть",
+      "tr": "yalamoq",
+      "a1": [
+        "Щенок лижет мне руку.",
+        "Kuchukcha qo'limni yalayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "лизнуть",
+        "uz": "yalamoq",
+        "pres": [
+          "лижу",
+          "лижешь",
+          "лижет",
+          "лижем",
+          "лижете",
+          "лижут"
+        ],
+        "past": [
+          "лизал",
+          "лизала",
+          "лизало",
+          "лизали"
+        ]
+      }
+    },
+    {
+      "w": "линять",
+      "p": "verb",
+      "st": "линя́ть",
+      "tr": "tullamoq",
+      "a1": [
+        "Кошка сильно линяет.",
+        "Mushuk qattiq tullayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "полинять",
+        "uz": "tullamoq",
+        "pres": [
+          "линяю",
+          "линяешь",
+          "линяет",
+          "линяем",
+          "линяете",
+          "линяют"
+        ],
+        "past": [
+          "линял",
+          "линяла",
+          "линяло",
+          "линяли"
+        ]
+      }
+    },
+    {
+      "w": "привить",
+      "p": "verb",
+      "st": "приви́ть",
+      "tr": "emlamoq",
+      "a1": [
+        "Надо привить котёнка.",
+        "Mushukchani emlash kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "прививать",
+        "uz": "emlamoq",
+        "fut": [
+          "привью",
+          "привьёшь",
+          "привьёт",
+          "привьём",
+          "привьёте",
+          "привьют"
+        ],
+        "past": [
+          "привил",
+          "привила",
+          "привило",
+          "привили"
+        ]
+      }
+    },
+    {
+      "w": "гавкать",
+      "p": "verb",
+      "st": "га́вкать",
+      "tr": "vovullamoq",
+      "a1": [
+        "Щенок громко гавкает.",
+        "Kuchukcha baland vovullayapti."
+      ],
+      "syn": [
+        "лаять"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "гавкнуть",
+        "uz": "vovullamoq",
+        "pres": [
+          "гавкаю",
+          "гавкаешь",
+          "гавкает",
+          "гавкаем",
+          "гавкаете",
+          "гавкают"
+        ],
+        "past": [
+          "гавкал",
+          "гавкала",
+          "гавкало",
+          "гавкали"
+        ]
+      }
+    },
+    {
+      "w": "игривый",
+      "p": "adjective",
+      "st": "игри́вый",
+      "tr": "o'yinqaroq",
+      "a1": [
+        "Котёнок очень игривый.",
+        "Mushukcha juda o'yinqaroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бездомный",
+      "p": "adjective",
+      "st": "бездо́мный",
+      "tr": "uysiz, egasiz",
+      "a1": [
+        "На улице бездомная собака.",
+        "Ko'chada egasiz it bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "породистый",
+      "p": "adjective",
+      "st": "поро́дистый",
+      "tr": "zotli",
+      "a1": [
+        "У соседа породистый кот.",
+        "Qo'shnining zotli mushugi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дрессированный",
+      "p": "adjective",
+      "st": "дрессиро́ванный",
+      "tr": "o'rgatilgan",
+      "a1": [
+        "Это дрессированная собака.",
+        "Bu o'rgatilgan it."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кошачий",
+      "p": "adjective",
+      "st": "коша́чий",
+      "tr": "mushuk(ning), mushukka oid",
+      "a1": [
+        "Это кошачий корм.",
+        "Bu mushuk yemi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "собачий",
+      "p": "adjective",
+      "st": "соба́чий",
+      "tr": "it(ning), itga oid",
+      "a1": [
+        "Где собачий поводок?",
+        "It tasmasi qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветеринарный",
+      "p": "adjective",
+      "st": "ветерина́рный",
+      "tr": "veterinariya",
+      "a1": [
+        "Рядом ветеринарный кабинет.",
+        "Yaqinda veterinariya xonasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аквариумный",
+      "p": "adjective",
+      "st": "аквариу́мный",
+      "tr": "akvarium",
+      "a1": [
+        "Я люблю аквариумных рыбок.",
+        "Men akvarium baliqchalarini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "длинношёрстный",
+      "p": "adjective",
+      "st": "длинношёрстный",
+      "tr": "uzun junli",
+      "a1": [
+        "У меня длинношёрстная кошка.",
+        "Mening uzun junli mushugim bor."
+      ],
+      "syn": [],
+      "ant": [
+        "короткошёрстный"
+      ]
+    },
+    {
+      "w": "короткошёрстный",
+      "p": "adjective",
+      "st": "короткошёрстный",
+      "tr": "kalta junli",
+      "a1": [
+        "Это короткошёрстная собака.",
+        "Bu kalta junli it."
+      ],
+      "syn": [],
+      "ant": [
+        "длинношёрстный"
+      ]
+    },
+    {
+      "w": "пятнистый",
+      "p": "adjective",
+      "st": "пятни́стый",
+      "tr": "dog'li, xolli",
+      "a1": [
+        "У нас пятнистая собака.",
+        "Bizda dog'li it bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сторожевой",
+      "p": "adjective",
+      "st": "сторожево́й",
+      "tr": "qo'riqchi",
+      "a1": [
+        "Это сторожевая собака.",
+        "Bu qo'riqchi it."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "охотничий",
+      "p": "adjective",
+      "st": "охо́тничий",
+      "tr": "ovchi, ovga oid",
+      "a1": [
+        "У деда охотничья собака.",
+        "Bobomning ov iti bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "волнистый",
+      "p": "adjective",
+      "st": "волни́стый",
+      "tr": "to'lqinsimon",
+      "a1": [
+        "Я купил волнистого попугая.",
+        "Men to'lqinsimon to'tiqush sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подстилка",
+      "p": "noun",
+      "g": "f",
+      "st": "подсти́лка",
+      "tr": "to'shama, poyandoz (hayvon uchun)",
+      "a1": [
+        "Кот спит на подстилке.",
+        "Mushuk to'shamada uxlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дрессировщик",
+      "p": "noun",
+      "g": "m",
+      "st": "дрессиро́вщик",
+      "tr": "hayvon o'rgatuvchi",
+      "a1": [
+        "Дрессировщик хвалит собаку.",
+        "O'rgatuvchi itni maqtayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "передержка",
+      "p": "noun",
+      "g": "f",
+      "st": "переде́ржка",
+      "tr": "vaqtincha boqish (hayvonni)",
+      "a1": [
+        "Кошка на передержке у друга.",
+        "Mushuk do'stimda vaqtincha turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ветеринарный паспорт",
+      "p": "noun",
+      "g": "m",
+      "st": "ветерина́рный па́спорт",
+      "tr": "veterinariya pasporti",
+      "a1": [
+        "Возьми ветеринарный паспорт собаки.",
+        "Itning veterinariya pasportini ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "когтерезка",
+      "p": "noun",
+      "g": "f",
+      "st": "когтере́зка",
+      "tr": "tirnoq qisqich (hayvon uchun)",
+      "a1": [
+        "Купи когтерезку для кота.",
+        "Mushuk uchun tirnoq qisqich sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конура",
+      "p": "noun",
+      "g": "f",
+      "st": "конура́",
+      "tr": "it uychasi, it in",
+      "a1": [
+        "Собака спит в конуре.",
+        "It uychasida uxlaydi."
+      ],
+      "syn": [
+        "будка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "мурчать",
+      "p": "verb",
+      "st": "мурча́ть",
+      "tr": "xurillamoq (mushuk)",
+      "a1": [
+        "Котик громко мурчит.",
+        "Mushukcha baland xurillayapti."
+      ],
+      "syn": [
+        "мурлыкать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "xurillamoq",
+        "pres": [
+          "мурчу",
+          "мурчишь",
+          "мурчит",
+          "мурчим",
+          "мурчите",
+          "мурчат"
+        ],
+        "past": [
+          "мурчал",
+          "мурчала",
+          "мурчало",
+          "мурчали"
+        ]
+      }
+    },
+    {
+      "w": "ласкаться",
+      "p": "verb",
+      "st": "ласка́ться",
+      "tr": "erkalanmoq",
+      "a1": [
+        "Котёнок ласкается ко мне.",
+        "Mushukcha menga erkalanyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "erkalanmoq",
+        "pres": [
+          "ласкаюсь",
+          "ласкаешься",
+          "ласкается",
+          "ласкаемся",
+          "ласкаетесь",
+          "ласкаются"
+        ],
+        "past": [
+          "ласкался",
+          "ласкалась",
+          "ласкалось",
+          "ласкались"
+        ]
+      }
+    },
+    {
+      "w": "приучать",
+      "p": "verb",
+      "st": "приуча́ть",
+      "tr": "o'rgatmoq, odatlantirmoq",
+      "a1": [
+        "Мы приучаем щенка к лотку.",
+        "Biz kuchukchani lotokka o'rgatyapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "приучить",
+        "uz": "o'rgatmoq",
+        "pres": [
+          "приучаю",
+          "приучаешь",
+          "приучает",
+          "приучаем",
+          "приучаете",
+          "приучают"
+        ],
+        "past": [
+          "приучал",
+          "приучала",
+          "приучало",
+          "приучали"
+        ]
+      }
+    },
+    {
+      "w": "приучить",
+      "p": "verb",
+      "st": "приучи́ть",
+      "tr": "o'rgatib qo'ymoq, odatlantirmoq",
+      "a1": [
+        "Я приучил кота к лотку.",
+        "Men mushukni lotokka o'rgatdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "приучать",
+        "uz": "o'rgatmoq",
+        "fut": [
+          "приучу",
+          "приучишь",
+          "приучит",
+          "приучим",
+          "приучите",
+          "приучат"
+        ],
+        "past": [
+          "приучил",
+          "приучила",
+          "приучило",
+          "приучили"
+        ]
+      }
+    },
+    {
+      "w": "обнюхивать",
+      "p": "verb",
+      "st": "обню́хивать",
+      "tr": "hidlab ko'rmoq",
+      "a1": [
+        "Собака обнюхивает гостя.",
+        "It mehmonni hidlab ko'ryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обнюхать",
+        "uz": "hidlamoq",
+        "pres": [
+          "обнюхиваю",
+          "обнюхиваешь",
+          "обнюхивает",
+          "обнюхиваем",
+          "обнюхиваете",
+          "обнюхивают"
+        ],
+        "past": [
+          "обнюхивал",
+          "обнюхивала",
+          "обнюхивало",
+          "обнюхивали"
+        ]
+      }
+    },
+    {
+      "w": "вычёсывать",
+      "p": "verb",
+      "st": "вычёсывать",
+      "tr": "tarab junini olmoq",
+      "a1": [
+        "Я вычёсываю собаку.",
+        "Men itning junini tarayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вычесать",
+        "uz": "taramoq",
+        "pres": [
+          "вычёсываю",
+          "вычёсываешь",
+          "вычёсывает",
+          "вычёсываем",
+          "вычёсываете",
+          "вычёсывают"
+        ],
+        "past": [
+          "вычёсывал",
+          "вычёсывала",
+          "вычёсывало",
+          "вычёсывали"
+        ]
+      }
+    },
+    {
+      "w": "вычесать",
+      "p": "verb",
+      "st": "вы́чесать",
+      "tr": "tarab junini olmoq",
+      "a1": [
+        "Она вычесала кошку.",
+        "U mushukni taradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "вычёсывать",
+        "uz": "taramoq",
+        "fut": [
+          "вычешу",
+          "вычешешь",
+          "вычешет",
+          "вычешем",
+          "вычешете",
+          "вычешут"
+        ],
+        "past": [
+          "вычесал",
+          "вычесала",
+          "вычесало",
+          "вычесали"
+        ]
+      }
+    },
+    {
+      "w": "щенячий",
+      "p": "adjective",
+      "st": "щеня́чий",
+      "tr": "kuchukchaga oid",
+      "a1": [
+        "Это щенячий корм.",
+        "Bu kuchukcha yemi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хвостатый",
+      "p": "adjective",
+      "st": "хвоста́тый",
+      "tr": "dumli",
+      "a1": [
+        "Мой хвостатый друг спит.",
+        "Mening dumli do'stim uxlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "привитый",
+      "p": "adjective",
+      "st": "приви́тый",
+      "tr": "emlangan",
+      "a1": [
+        "Наш щенок уже привитый.",
+        "Kuchukchamiz allaqachon emlangan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карликовый",
+      "p": "adjective",
+      "st": "ка́рликовый",
+      "tr": "pakana, mitti (zot)",
+      "a1": [
+        "Это карликовый пудель.",
+        "Bu mitti pudel."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гладкошёрстный",
+      "p": "adjective",
+      "st": "гладкошёрстный",
+      "tr": "silliq junli",
+      "a1": [
+        "У меня гладкошёрстная собака.",
+        "Mening silliq junli itim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фу",
+      "p": "interjection",
+      "st": "фу",
+      "tr": "fu! mumkin emas!",
+      "a1": [
+        "Фу! Нельзя!",
+        "Fu! Mumkin emas!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ко мне",
+      "p": "phrase",
+      "st": "ко мне",
+      "tr": "yonimga kel!",
+      "a1": [
+        "Рекс, ко мне!",
+        "Reks, yonimga kel!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "к ноге",
+      "p": "phrase",
+      "st": "к ноге́",
+      "tr": "yonimda yur!",
+      "a1": [
+        "Собака идёт к ноге.",
+        "It yonimda yuradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дай лапу",
+      "p": "phrase",
+      "st": "дай ла́пу",
+      "tr": "panjangni ber!",
+      "a1": [
+        "Шарик, дай лапу!",
+        "Sharik, panjangni ber!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "апорт",
+      "p": "interjection",
+      "st": "апо́рт",
+      "tr": "olib kel!",
+      "a1": [
+        "Апорт! Неси мячик!",
+        "Olib kel! Koptokchani keltir!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зоогостиница",
+      "p": "noun",
+      "g": "f",
+      "st": "зоогости́ница",
+      "tr": "hayvonlar mehmonxonasi",
+      "a1": [
+        "Мы оставили кота в зоогостинице.",
+        "Biz mushukni hayvonlar mehmonxonasida qoldirdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "собаковод",
+      "p": "noun",
+      "g": "m",
+      "st": "собаково́д",
+      "tr": "itboqar, it boquvchi",
+      "a1": [
+        "Собаковод знает все породы.",
+        "Itboqar barcha zotlarni biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "любимец",
+      "p": "noun",
+      "g": "m",
+      "st": "люби́мец",
+      "tr": "erka, sevimli (hayvon)",
+      "a1": [
+        "Кот — любимец всей семьи.",
+        "Mushuk — butun oilaning erkasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хомячок",
+      "p": "noun",
+      "g": "m",
+      "st": "хомячо́к",
+      "tr": "hamstercha",
+      "a1": [
+        "Хомячок ест семечки.",
+        "Hamstercha pista yeydi."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {}
+}

@@ -1,0 +1,1357 @@
+{
+  "slug": "media-and-news",
+  "title": "СМИ и новости",
+  "title_uz": "OAV va yangiliklar",
+  "desc": "Mass media: newspapers, magazines, TV and radio, journalists, news and information, advertising and interviews.",
+  "words": [
+    {
+      "w": "средства массовой информации",
+      "p": "phrase",
+      "st": "сре́дства ма́ссовой информа́ции",
+      "tr": "ommaviy axborot vositalari (OAV)",
+      "a1": [
+        "Средства массовой информации очень важны.",
+        "Ommaviy axborot vositalari juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пресса",
+      "p": "noun",
+      "g": "f",
+      "st": "пре́сса",
+      "tr": "matbuot",
+      "a1": [
+        "Пресса пишет о концерте.",
+        "Matbuot konsert haqida yozyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "журналистка",
+      "p": "noun",
+      "g": "f",
+      "st": "журнали́стка",
+      "tr": "jurnalist (ayol)",
+      "a1": [
+        "Моя сестра — журналистка.",
+        "Opam jurnalist."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "журналистика",
+      "p": "noun",
+      "g": "f",
+      "st": "журнали́стика",
+      "tr": "jurnalistika",
+      "a1": [
+        "Он изучает журналистику.",
+        "U jurnalistikani o'rganyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телевидение",
+      "p": "noun",
+      "g": "n",
+      "st": "телеви́дение",
+      "tr": "televideniye",
+      "a1": [
+        "Она работает на телевидении.",
+        "U televideniyeda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телеканал",
+      "p": "noun",
+      "g": "m",
+      "st": "телекана́л",
+      "tr": "telekanal",
+      "a1": [
+        "Это новый телеканал.",
+        "Bu yangi telekanal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "передача",
+      "p": "noun",
+      "g": "f",
+      "st": "переда́ча",
+      "tr": "ko'rsatuv, eshittirish",
+      "a1": [
+        "Это интересная передача.",
+        "Bu qiziqarli ko'rsatuv."
+      ],
+      "syn": [
+        "программа"
+      ],
+      "ant": []
+    },
+    {
+      "w": "эфир",
+      "p": "noun",
+      "g": "m",
+      "st": "эфи́р",
+      "tr": "efir",
+      "a1": [
+        "Передача сейчас в эфире.",
+        "Ko'rsatuv hozir efirda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прямой эфир",
+      "p": "phrase",
+      "st": "прямо́й эфи́р",
+      "tr": "jonli efir",
+      "a1": [
+        "Сейчас идёт прямой эфир.",
+        "Hozir jonli efir ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "последние новости",
+      "p": "phrase",
+      "st": "после́дние но́вости",
+      "tr": "so'nggi yangiliklar",
+      "a1": [
+        "Слушай последние новости!",
+        "So'nggi yangiliklarni tingla!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выпуск новостей",
+      "p": "phrase",
+      "st": "вы́пуск новосте́й",
+      "tr": "yangiliklar dasturi",
+      "a1": [
+        "Выпуск новостей начинается в девять.",
+        "Yangiliklar dasturi soat to'qqizda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выпуск",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́пуск",
+      "tr": "son, nashr",
+      "a1": [
+        "Это новый выпуск журнала.",
+        "Bu jurnalning yangi soni."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ведущая",
+      "p": "noun",
+      "g": "f",
+      "st": "веду́щая",
+      "tr": "boshlovchi (ayol)",
+      "a1": [
+        "Ведущая очень красивая.",
+        "Boshlovchi ayol juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телеведущий",
+      "p": "noun",
+      "g": "m",
+      "st": "телеведу́щий",
+      "tr": "teleboshlovchi",
+      "a1": [
+        "Он известный телеведущий.",
+        "U taniqli teleboshlovchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "диктор",
+      "p": "noun",
+      "g": "m",
+      "st": "ди́ктор",
+      "tr": "diktor",
+      "a1": [
+        "Диктор читает новости.",
+        "Diktor yangiliklarni o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корреспондент",
+      "p": "noun",
+      "g": "m",
+      "st": "корреспонде́нт",
+      "tr": "muxbir",
+      "a1": [
+        "Корреспондент работает в Ташкенте.",
+        "Muxbir Toshkentda ishlaydi."
+      ],
+      "syn": [
+        "репортёр"
+      ],
+      "ant": []
+    },
+    {
+      "w": "репортёр",
+      "p": "noun",
+      "g": "m",
+      "st": "репортёр",
+      "tr": "reportyor, muxbir",
+      "a1": [
+        "Репортёр задаёт вопросы.",
+        "Reportyor savollar beryapti."
+      ],
+      "syn": [
+        "корреспондент"
+      ],
+      "ant": []
+    },
+    {
+      "w": "репортаж",
+      "p": "noun",
+      "g": "m",
+      "st": "репорта́ж",
+      "tr": "reportaj",
+      "a1": [
+        "Я смотрю репортаж.",
+        "Men reportaj ko'ryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "статья",
+      "p": "noun",
+      "g": "f",
+      "st": "статья́",
+      "tr": "maqola",
+      "a1": [
+        "Я читаю статью.",
+        "Men maqola o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заголовок",
+      "p": "noun",
+      "g": "m",
+      "st": "заголо́вок",
+      "tr": "sarlavha",
+      "a1": [
+        "Заголовок очень большой.",
+        "Sarlavha juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "интервью",
+      "p": "noun",
+      "g": "n",
+      "st": "интервью́",
+      "tr": "intervyu, suhbat",
+      "a1": [
+        "Он дал интервью.",
+        "U intervyu berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пресс-конференция",
+      "p": "noun",
+      "g": "f",
+      "st": "пресс-конфере́нция",
+      "tr": "matbuot anjumani",
+      "a1": [
+        "Пресс-конференция начинается в десять.",
+        "Matbuot anjumani soat o'nda boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пресс-секретарь",
+      "p": "noun",
+      "g": "m",
+      "st": "пресс-секрета́рь",
+      "tr": "matbuot kotibi",
+      "a1": [
+        "Пресс-секретарь ответил на вопросы.",
+        "Matbuot kotibi savollarga javob berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "редакция",
+      "p": "noun",
+      "g": "f",
+      "st": "реда́кция",
+      "tr": "tahririyat",
+      "a1": [
+        "Я работаю в редакции.",
+        "Men tahririyatda ishlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "редактор",
+      "p": "noun",
+      "g": "m",
+      "st": "реда́ктор",
+      "tr": "muharrir",
+      "a1": [
+        "Редактор читает статью.",
+        "Muharrir maqolani o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "издание",
+      "p": "noun",
+      "g": "n",
+      "st": "изда́ние",
+      "tr": "nashr",
+      "a1": [
+        "Это популярное издание.",
+        "Bu mashhur nashr."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рубрика",
+      "p": "noun",
+      "g": "f",
+      "st": "ру́брика",
+      "tr": "rubrika, ruknlar",
+      "a1": [
+        "Это моя любимая рубрика.",
+        "Bu mening sevimli rubrikam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "известие",
+      "p": "noun",
+      "g": "n",
+      "st": "изве́стие",
+      "tr": "xabar",
+      "a1": [
+        "Это хорошее известие.",
+        "Bu yaxshi xabar."
+      ],
+      "syn": [
+        "новость"
+      ],
+      "ant": []
+    },
+    {
+      "w": "событие",
+      "p": "noun",
+      "g": "n",
+      "st": "собы́тие",
+      "tr": "voqea",
+      "a1": [
+        "Это важное событие.",
+        "Bu muhim voqea."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "информация",
+      "p": "noun",
+      "g": "f",
+      "st": "информа́ция",
+      "tr": "ma'lumot, axborot",
+      "a1": [
+        "Мне нужна информация.",
+        "Menga ma'lumot kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "источник",
+      "p": "noun",
+      "g": "m",
+      "st": "исто́чник",
+      "tr": "manba",
+      "a1": [
+        "Это надёжный источник.",
+        "Bu ishonchli manba."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слух",
+      "p": "noun",
+      "g": "m",
+      "st": "слух",
+      "tr": "mish-mish",
+      "a1": [
+        "Это только слух.",
+        "Bu shunchaki mish-mish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фейк",
+      "p": "noun",
+      "g": "m",
+      "st": "фейк",
+      "tr": "soxta xabar, feyk",
+      "a1": [
+        "Эта новость — фейк.",
+        "Bu yangilik soxta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сенсация",
+      "p": "noun",
+      "g": "f",
+      "st": "сенса́ция",
+      "tr": "shov-shuvli xabar, sensatsiya",
+      "a1": [
+        "Это настоящая сенсация!",
+        "Bu haqiqiy sensatsiya!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скандал",
+      "p": "noun",
+      "g": "m",
+      "st": "сканда́л",
+      "tr": "janjal, mojaro",
+      "a1": [
+        "В газете пишут о скандале.",
+        "Gazetada mojaro haqida yozishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "расследование",
+      "p": "noun",
+      "g": "n",
+      "st": "рассле́дование",
+      "tr": "surishtiruv, tekshiruv",
+      "a1": [
+        "Журналист ведёт расследование.",
+        "Jurnalist surishtiruv olib boryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "очевидец",
+      "p": "noun",
+      "g": "m",
+      "st": "очеви́дец",
+      "tr": "voqea shohidi",
+      "a1": [
+        "Очевидец дал интервью.",
+        "Voqea shohidi intervyu berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "объявление",
+      "p": "noun",
+      "g": "n",
+      "st": "объявле́ние",
+      "tr": "e'lon",
+      "a1": [
+        "Я читаю объявления в газете.",
+        "Men gazetadagi e'lonlarni o'qiyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "анонс",
+      "p": "noun",
+      "g": "m",
+      "st": "ано́нс",
+      "tr": "anons, oldindan e'lon",
+      "a1": [
+        "Я видел анонс фильма.",
+        "Men film anonsini ko'rdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обзор",
+      "p": "noun",
+      "g": "m",
+      "st": "обзо́р",
+      "tr": "sharh, obzor",
+      "a1": [
+        "Это обзор новостей.",
+        "Bu yangiliklar sharhi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рейтинг",
+      "p": "noun",
+      "g": "m",
+      "st": "ре́йтинг",
+      "tr": "reyting",
+      "a1": [
+        "У передачи высокий рейтинг.",
+        "Ko'rsatuvning reytingi yuqori."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цензура",
+      "p": "noun",
+      "g": "f",
+      "st": "цензу́ра",
+      "tr": "senzura",
+      "a1": [
+        "Здесь нет цензуры.",
+        "Bu yerda senzura yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слоган",
+      "p": "noun",
+      "g": "m",
+      "st": "сло́ган",
+      "tr": "shior, slogan",
+      "a1": [
+        "Это хороший слоган.",
+        "Bu yaxshi shior."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ролик",
+      "p": "noun",
+      "g": "m",
+      "st": "ро́лик",
+      "tr": "rolik",
+      "a1": [
+        "Я видел рекламный ролик.",
+        "Men reklama roligini ko'rdim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клип",
+      "p": "noun",
+      "g": "m",
+      "st": "клип",
+      "tr": "klip",
+      "a1": [
+        "Это новый клип певца.",
+        "Bu xonandaning yangi klipi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "баннер",
+      "p": "noun",
+      "g": "m",
+      "st": "ба́ннер",
+      "tr": "banner",
+      "a1": [
+        "На улице большой баннер.",
+        "Ko'chada katta banner bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плакат",
+      "p": "noun",
+      "g": "m",
+      "st": "плака́т",
+      "tr": "plakat",
+      "a1": [
+        "На стене висит плакат.",
+        "Devorda plakat osilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "листовка",
+      "p": "noun",
+      "g": "f",
+      "st": "листо́вка",
+      "tr": "varaqa",
+      "a1": [
+        "Он раздаёт листовки.",
+        "U varaqalar tarqatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спонсор",
+      "p": "noun",
+      "g": "m",
+      "st": "спо́нсор",
+      "tr": "homiy",
+      "a1": [
+        "Кто спонсор передачи?",
+        "Ko'rsatuvning homiysi kim?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подкаст",
+      "p": "noun",
+      "g": "m",
+      "st": "по́дкаст",
+      "tr": "podkast",
+      "a1": [
+        "Я слушаю подкаст.",
+        "Men podkast tinglayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слушатель",
+      "p": "noun",
+      "g": "m",
+      "st": "слу́шатель",
+      "tr": "tinglovchi",
+      "a1": [
+        "Радио любит каждый слушатель.",
+        "Har bir tinglovchi radioni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "телезритель",
+      "p": "noun",
+      "g": "m",
+      "st": "телезри́тель",
+      "tr": "teletomoshabin",
+      "a1": [
+        "Телезрители звонят в студию.",
+        "Teletomoshabinlar studiyaga qo'ng'iroq qilishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аудитория",
+      "p": "noun",
+      "g": "f",
+      "st": "аудито́рия",
+      "tr": "auditoriya, tomoshabinlar",
+      "a1": [
+        "У канала большая аудитория.",
+        "Kanalning auditoriyasi katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "радиостанция",
+      "p": "noun",
+      "g": "f",
+      "st": "радиоста́нция",
+      "tr": "radiostansiya",
+      "a1": [
+        "Это моя любимая радиостанция.",
+        "Bu mening sevimli radiostansiyam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вещание",
+      "p": "noun",
+      "g": "n",
+      "st": "веща́ние",
+      "tr": "eshittirish, efirga uzatish",
+      "a1": [
+        "Вещание начинается утром.",
+        "Eshittirish ertalab boshlanadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трансляция",
+      "p": "noun",
+      "g": "f",
+      "st": "трансля́ция",
+      "tr": "translyatsiya, jonli ko'rsatuv",
+      "a1": [
+        "Мы смотрим трансляцию матча.",
+        "Biz o'yin translyatsiyasini ko'ryapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "студия",
+      "p": "noun",
+      "g": "f",
+      "st": "сту́дия",
+      "tr": "studiya",
+      "a1": [
+        "Гости сидят в студии.",
+        "Mehmonlar studiyada o'tirishibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фотограф",
+      "p": "noun",
+      "g": "m",
+      "st": "фото́граф",
+      "tr": "fotograf, suratchi",
+      "a1": [
+        "Фотограф сделал снимок.",
+        "Fotograf surat oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ток-шоу",
+      "p": "noun",
+      "g": "n",
+      "st": "ток-шо́у",
+      "tr": "tok-shou",
+      "a1": [
+        "Я не смотрю ток-шоу.",
+        "Men tok-shou ko'rmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шоу",
+      "p": "noun",
+      "g": "n",
+      "st": "шо́у",
+      "tr": "shou, tomosha",
+      "a1": [
+        "Это весёлое шоу.",
+        "Bu quvnoq shou."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "антенна",
+      "p": "noun",
+      "g": "f",
+      "st": "анте́нна",
+      "tr": "antenna",
+      "a1": [
+        "На крыше есть антенна.",
+        "Tomda antenna bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новостной",
+      "p": "adjective",
+      "st": "новостно́й",
+      "tr": "yangiliklar (sifat)",
+      "a1": [
+        "Это новостной сайт.",
+        "Bu yangiliklar sayti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "газетный",
+      "p": "adjective",
+      "st": "газе́тный",
+      "tr": "gazeta (sifat)",
+      "a1": [
+        "Это газетная статья.",
+        "Bu gazeta maqolasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "журнальный",
+      "p": "adjective",
+      "st": "журна́льный",
+      "tr": "jurnal (sifat)",
+      "a1": [
+        "Это журнальная статья.",
+        "Bu jurnal maqolasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рекламный",
+      "p": "adjective",
+      "st": "рекла́мный",
+      "tr": "reklama (sifat)",
+      "a1": [
+        "Это рекламный плакат.",
+        "Bu reklama plakati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кабельный",
+      "p": "adjective",
+      "st": "ка́бельный",
+      "tr": "kabel (sifat)",
+      "a1": [
+        "У нас кабельное телевидение.",
+        "Bizda kabel televideniyesi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спутниковый",
+      "p": "adjective",
+      "st": "спу́тниковый",
+      "tr": "sun'iy yo'ldosh (sifat)",
+      "a1": [
+        "Мы купили спутниковую антенну.",
+        "Biz sun'iy yo'ldosh antennasini sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "массовый",
+      "p": "adjective",
+      "st": "ма́ссовый",
+      "tr": "ommaviy",
+      "a1": [
+        "Это массовая культура.",
+        "Bu ommaviy madaniyat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "объявлять",
+      "p": "verb",
+      "st": "объявля́ть",
+      "tr": "e'lon qilmoq",
+      "a1": [
+        "Диктор объявляет погоду.",
+        "Diktor ob-havoni e'lon qilyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "объявить",
+        "uz": "e'lon qilmoq",
+        "pres": [
+          "объявляю",
+          "объявляешь",
+          "объявляет",
+          "объявляем",
+          "объявляете",
+          "объявляют"
+        ],
+        "past": [
+          "объявлял",
+          "объявляла",
+          "объявляло",
+          "объявляли"
+        ]
+      }
+    },
+    {
+      "w": "объявить",
+      "p": "verb",
+      "st": "объяви́ть",
+      "tr": "e'lon qilmoq",
+      "a1": [
+        "Они объявили результаты.",
+        "Ular natijalarni e'lon qilishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "объявлять",
+        "uz": "e'lon qilmoq",
+        "fut": [
+          "объявлю",
+          "объявишь",
+          "объявит",
+          "объявим",
+          "объявите",
+          "объявят"
+        ],
+        "past": [
+          "объявил",
+          "объявила",
+          "объявило",
+          "объявили"
+        ]
+      }
+    },
+    {
+      "w": "заявлять",
+      "p": "verb",
+      "st": "заявля́ть",
+      "tr": "bayonot bermoq, ma'lum qilmoq",
+      "a1": [
+        "Министр заявляет о планах.",
+        "Vazir rejalar haqida bayonot beryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "заявить",
+        "uz": "bayonot bermoq",
+        "pres": [
+          "заявляю",
+          "заявляешь",
+          "заявляет",
+          "заявляем",
+          "заявляете",
+          "заявляют"
+        ],
+        "past": [
+          "заявлял",
+          "заявляла",
+          "заявляло",
+          "заявляли"
+        ]
+      }
+    },
+    {
+      "w": "заявить",
+      "p": "verb",
+      "st": "заяви́ть",
+      "tr": "bayonot bermoq",
+      "a1": [
+        "Он заявил это журналистам.",
+        "U buni jurnalistlarga ma'lum qildi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "заявлять",
+        "uz": "bayonot bermoq",
+        "fut": [
+          "заявлю",
+          "заявишь",
+          "заявит",
+          "заявим",
+          "заявите",
+          "заявят"
+        ],
+        "past": [
+          "заявил",
+          "заявила",
+          "заявило",
+          "заявили"
+        ]
+      }
+    },
+    {
+      "w": "публиковать",
+      "p": "verb",
+      "st": "публикова́ть",
+      "tr": "chop etmoq, e'lon qilmoq",
+      "a1": [
+        "Газета публикует новости.",
+        "Gazeta yangiliklarni chop etadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "опубликовать",
+        "uz": "chop etmoq",
+        "pres": [
+          "публикую",
+          "публикуешь",
+          "публикует",
+          "публикуем",
+          "публикуете",
+          "публикуют"
+        ],
+        "past": [
+          "публиковал",
+          "публиковала",
+          "публиковало",
+          "публиковали"
+        ]
+      }
+    },
+    {
+      "w": "транслировать",
+      "p": "verb",
+      "st": "трансли́ровать",
+      "tr": "efirga uzatmoq, translyatsiya qilmoq",
+      "a1": [
+        "Канал транслирует футбол.",
+        "Kanal futbolni efirga uzatyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "efirga uzatmoq",
+        "pres": [
+          "транслирую",
+          "транслируешь",
+          "транслирует",
+          "транслируем",
+          "транслируете",
+          "транслируют"
+        ],
+        "past": [
+          "транслировал",
+          "транслировала",
+          "транслировало",
+          "транслировали"
+        ]
+      }
+    },
+    {
+      "w": "рекламировать",
+      "p": "verb",
+      "st": "реклами́ровать",
+      "tr": "reklama qilmoq",
+      "a1": [
+        "Он рекламирует телефоны.",
+        "U telefonlarni reklama qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "reklama qilmoq",
+        "pres": [
+          "рекламирую",
+          "рекламируешь",
+          "рекламирует",
+          "рекламируем",
+          "рекламируете",
+          "рекламируют"
+        ],
+        "past": [
+          "рекламировал",
+          "рекламировала",
+          "рекламировало",
+          "рекламировали"
+        ]
+      }
+    },
+    {
+      "w": "информировать",
+      "p": "verb",
+      "st": "информи́ровать",
+      "tr": "xabardor qilmoq",
+      "a1": [
+        "Мы информируем людей.",
+        "Biz odamlarni xabardor qilamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "проинформировать",
+        "uz": "xabardor qilmoq",
+        "pres": [
+          "информирую",
+          "информируешь",
+          "информирует",
+          "информируем",
+          "информируете",
+          "информируют"
+        ],
+        "past": [
+          "информировал",
+          "информировала",
+          "информировало",
+          "информировали"
+        ]
+      }
+    },
+    {
+      "w": "прокомментировать",
+      "p": "verb",
+      "st": "прокомменти́ровать",
+      "tr": "izoh berib o'tmoq",
+      "a1": [
+        "Министр не прокомментировал новость.",
+        "Vazir yangilikka izoh bermadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "комментировать",
+        "uz": "izoh bermoq",
+        "fut": [
+          "прокомментирую",
+          "прокомментируешь",
+          "прокомментирует",
+          "прокомментируем",
+          "прокомментируете",
+          "прокомментируют"
+        ],
+        "past": [
+          "прокомментировал",
+          "прокомментировала",
+          "прокомментировало",
+          "прокомментировали"
+        ]
+      }
+    },
+    {
+      "w": "критиковать",
+      "p": "verb",
+      "st": "критикова́ть",
+      "tr": "tanqid qilmoq",
+      "a1": [
+        "Газеты критикуют фильм.",
+        "Gazetalar filmni tanqid qilyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "хвалить"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "раскритиковать",
+        "uz": "tanqid qilmoq",
+        "pres": [
+          "критикую",
+          "критикуешь",
+          "критикует",
+          "критикуем",
+          "критикуете",
+          "критикуют"
+        ],
+        "past": [
+          "критиковал",
+          "критиковала",
+          "критиковало",
+          "критиковали"
+        ]
+      }
+    },
+    {
+      "w": "слушать",
+      "p": "verb",
+      "st": "слу́шать",
+      "tr": "tinglamoq, eshitmoq",
+      "a1": [
+        "Папа слушает радио.",
+        "Dadam radio tinglayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "послушать",
+        "uz": "tinglamoq",
+        "pres": [
+          "слушаю",
+          "слушаешь",
+          "слушает",
+          "слушаем",
+          "слушаете",
+          "слушают"
+        ],
+        "past": [
+          "слушал",
+          "слушала",
+          "слушало",
+          "слушали"
+        ]
+      }
+    },
+    {
+      "w": "послушать",
+      "p": "verb",
+      "st": "послу́шать",
+      "tr": "tinglab ko'rmoq",
+      "a1": [
+        "Давай послушаем новости.",
+        "Keling, yangiliklarni tinglaymiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "слушать",
+        "uz": "tinglab ko'rmoq",
+        "fut": [
+          "послушаю",
+          "послушаешь",
+          "послушает",
+          "послушаем",
+          "послушаете",
+          "послушают"
+        ],
+        "past": [
+          "послушал",
+          "послушала",
+          "послушало",
+          "послушали"
+        ]
+      }
+    },
+    {
+      "w": "вести",
+      "p": "verb",
+      "st": "вести́",
+      "tr": "olib bormoq (ko'rsatuvni)",
+      "a1": [
+        "Она ведёт передачу.",
+        "U ko'rsatuvni olib boradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "olib bormoq",
+        "pres": [
+          "веду",
+          "ведёшь",
+          "ведёт",
+          "ведём",
+          "ведёте",
+          "ведут"
+        ],
+        "past": [
+          "вёл",
+          "вела",
+          "вело",
+          "вели"
+        ]
+      }
+    },
+    {
+      "w": "переключать",
+      "p": "verb",
+      "st": "переключа́ть",
+      "tr": "almashtirmoq (kanalni)",
+      "a1": [
+        "Не переключай канал!",
+        "Kanalni almashtirma!"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переключить",
+        "uz": "almashtirmoq",
+        "pres": [
+          "переключаю",
+          "переключаешь",
+          "переключает",
+          "переключаем",
+          "переключаете",
+          "переключают"
+        ],
+        "past": [
+          "переключал",
+          "переключала",
+          "переключало",
+          "переключали"
+        ]
+      }
+    },
+    {
+      "w": "переключить",
+      "p": "verb",
+      "st": "переключи́ть",
+      "tr": "almashtirmoq (kanalni)",
+      "a1": [
+        "Он переключил канал.",
+        "U kanalni almashtirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "переключать",
+        "uz": "almashtirmoq",
+        "fut": [
+          "переключу",
+          "переключишь",
+          "переключит",
+          "переключим",
+          "переключите",
+          "переключат"
+        ],
+        "past": [
+          "переключил",
+          "переключила",
+          "переключило",
+          "переключили"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

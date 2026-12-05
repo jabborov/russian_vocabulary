@@ -1,0 +1,1426 @@
+{
+  "slug": "factory-and-production",
+  "title": "Завод и производство",
+  "title_uz": "Zavod va ishlab chiqarish",
+  "desc": "Factories and industry: workshops, machines, production and assembly, factory workers and shifts, goods, packing and loading.",
+  "words": [
+    {
+      "w": "производство",
+      "p": "noun",
+      "g": "n",
+      "st": "произво́дство",
+      "tr": "ishlab chiqarish",
+      "a1": [
+        "Производство растёт каждый год.",
+        "Ishlab chiqarish har yili o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "производить",
+      "p": "verb",
+      "st": "производи́ть",
+      "tr": "ishlab chiqarmoq",
+      "a1": [
+        "Завод производит машины.",
+        "Zavod mashinalar ishlab chiqaradi."
+      ],
+      "syn": [
+        "выпускать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "произвести",
+        "uz": "ishlab chiqarmoq",
+        "pres": [
+          "произвожу",
+          "производишь",
+          "производит",
+          "производим",
+          "производите",
+          "производят"
+        ],
+        "past": [
+          "производил",
+          "производила",
+          "производило",
+          "производили"
+        ]
+      }
+    },
+    {
+      "w": "произвести",
+      "p": "verb",
+      "st": "произвести́",
+      "tr": "ishlab chiqarmoq",
+      "a1": [
+        "Фабрика произвела много обуви.",
+        "Fabrika ko'p poyabzal ishlab chiqardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "производить",
+        "uz": "ishlab chiqarmoq",
+        "fut": [
+          "произведу",
+          "произведёшь",
+          "произведёт",
+          "произведём",
+          "произведёте",
+          "произведут"
+        ],
+        "past": [
+          "произвёл",
+          "произвела",
+          "произвело",
+          "произвели"
+        ]
+      }
+    },
+    {
+      "w": "производитель",
+      "p": "noun",
+      "g": "m",
+      "st": "производи́тель",
+      "tr": "ishlab chiqaruvchi",
+      "a1": [
+        "Это местный производитель.",
+        "Bu mahalliy ishlab chiqaruvchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "производственный",
+      "p": "adjective",
+      "st": "произво́дственный",
+      "tr": "ishlab chiqarish (sifat)",
+      "a1": [
+        "Это производственный цех.",
+        "Bu ishlab chiqarish sexi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "промышленность",
+      "p": "noun",
+      "g": "f",
+      "st": "промы́шленность",
+      "tr": "sanoat",
+      "a1": [
+        "Промышленность страны растёт.",
+        "Mamlakat sanoati o'syapti."
+      ],
+      "syn": [
+        "индустрия"
+      ],
+      "ant": []
+    },
+    {
+      "w": "промышленный",
+      "p": "adjective",
+      "st": "промы́шленный",
+      "tr": "sanoat (sifat)",
+      "a1": [
+        "Это промышленный город.",
+        "Bu sanoat shahri."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лёгкая промышленность",
+      "p": "phrase",
+      "st": "лёгкая промы́шленность",
+      "tr": "yengil sanoat",
+      "a1": [
+        "Лёгкая промышленность делает одежду.",
+        "Yengil sanoat kiyim ishlab chiqaradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тяжёлая промышленность",
+      "p": "phrase",
+      "st": "тяжёлая промы́шленность",
+      "tr": "og'ir sanoat",
+      "a1": [
+        "Тяжёлая промышленность делает станки.",
+        "Og'ir sanoat dastgohlar ishlab chiqaradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "индустрия",
+      "p": "noun",
+      "g": "f",
+      "st": "инду́стрия",
+      "tr": "industriya, sanoat",
+      "a1": [
+        "Это индустрия моды.",
+        "Bu moda industriyasi."
+      ],
+      "syn": [
+        "промышленность"
+      ],
+      "ant": []
+    },
+    {
+      "w": "отрасль",
+      "p": "noun",
+      "g": "f",
+      "st": "о́трасль",
+      "tr": "soha, tarmoq",
+      "a1": [
+        "Это важная отрасль промышленности.",
+        "Bu sanoatning muhim tarmog'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "предприятие",
+      "p": "noun",
+      "g": "n",
+      "st": "предприя́тие",
+      "tr": "korxona",
+      "a1": [
+        "Отец работает на предприятии.",
+        "Otam korxonada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "комбинат",
+      "p": "noun",
+      "g": "m",
+      "st": "комбина́т",
+      "tr": "kombinat",
+      "a1": [
+        "Мама работает на комбинате.",
+        "Onam kombinatda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автозавод",
+      "p": "noun",
+      "g": "m",
+      "st": "автозаво́д",
+      "tr": "avtomobil zavodi",
+      "a1": [
+        "В Асаке есть автозавод.",
+        "Asakada avtomobil zavodi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заводской",
+      "p": "adjective",
+      "st": "заводско́й",
+      "tr": "zavod (sifat), zavodga oid",
+      "a1": [
+        "Это заводская столовая.",
+        "Bu zavod oshxonasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фабричный",
+      "p": "adjective",
+      "st": "фабри́чный",
+      "tr": "fabrika (sifat), fabrikada yasalgan",
+      "a1": [
+        "Это фабричная обувь.",
+        "Bu fabrikada tikilgan poyabzal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цех",
+      "p": "noun",
+      "g": "m",
+      "st": "цех",
+      "tr": "sex",
+      "a1": [
+        "Цех работает днём и ночью.",
+        "Sex kechayu kunduz ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "начальник цеха",
+      "p": "phrase",
+      "st": "нача́льник це́ха",
+      "tr": "sex boshlig'i",
+      "a1": [
+        "Начальник цеха пришёл рано.",
+        "Sex boshlig'i erta keldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сборочный",
+      "p": "adjective",
+      "st": "сбо́рочный",
+      "tr": "yig'uv (sifat)",
+      "a1": [
+        "Я работаю в сборочном цехе.",
+        "Men yig'uv sexida ishlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "станок",
+      "p": "noun",
+      "g": "m",
+      "st": "стано́к",
+      "tr": "dastgoh, stanok",
+      "a1": [
+        "Рабочий стоит у станка.",
+        "Ishchi dastgoh yonida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оборудование",
+      "p": "noun",
+      "g": "n",
+      "st": "обору́дование",
+      "tr": "uskuna, jihoz",
+      "a1": [
+        "На заводе новое оборудование.",
+        "Zavodda yangi uskunalar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "механизм",
+      "p": "noun",
+      "g": "m",
+      "st": "механи́зм",
+      "tr": "mexanizm",
+      "a1": [
+        "Этот механизм работает плохо.",
+        "Bu mexanizm yomon ishlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конвейер",
+      "p": "noun",
+      "g": "m",
+      "st": "конве́йер",
+      "tr": "konveyer",
+      "a1": [
+        "Конвейер работает быстро.",
+        "Konveyer tez ishlayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "датчик",
+      "p": "noun",
+      "g": "m",
+      "st": "да́тчик",
+      "tr": "datchik, sensor",
+      "a1": [
+        "Датчик показывает температуру.",
+        "Datchik haroratni ko'rsatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подъёмный кран",
+      "p": "phrase",
+      "st": "подъёмный кран",
+      "tr": "ko'targich kran",
+      "a1": [
+        "Подъёмный кран поднимает груз.",
+        "Ko'targich kran yukni ko'taryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "погрузчик",
+      "p": "noun",
+      "g": "m",
+      "st": "погру́зчик",
+      "tr": "yuklagich",
+      "a1": [
+        "Погрузчик везёт ящики.",
+        "Yuklagich yashiklarni olib ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автоматический",
+      "p": "adjective",
+      "st": "автомати́ческий",
+      "tr": "avtomatik",
+      "a1": [
+        "Это автоматическая линия.",
+        "Bu avtomatik liniya."
+      ],
+      "syn": [],
+      "ant": [
+        "ручной"
+      ]
+    },
+    {
+      "w": "автоматизация",
+      "p": "noun",
+      "g": "f",
+      "st": "автоматиза́ция",
+      "tr": "avtomatlashtirish",
+      "a1": [
+        "Автоматизация облегчает работу.",
+        "Avtomatlashtirish ishni yengillashtiradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вручную",
+      "p": "adverb",
+      "st": "вручну́ю",
+      "tr": "qo'lda",
+      "a1": [
+        "Мы делаем это вручную.",
+        "Biz buni qo'lda qilamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продукция",
+      "p": "noun",
+      "g": "f",
+      "st": "проду́кция",
+      "tr": "mahsulot(lar)",
+      "a1": [
+        "Продукция завода хорошая.",
+        "Zavod mahsulotlari yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "изделие",
+      "p": "noun",
+      "g": "n",
+      "st": "изде́лие",
+      "tr": "buyum, mahsulot",
+      "a1": [
+        "Это изделие из металла.",
+        "Bu metalldan yasalgan buyum."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "деталь",
+      "p": "noun",
+      "g": "f",
+      "st": "дета́ль",
+      "tr": "detal, qism",
+      "a1": [
+        "Эта деталь сломалась.",
+        "Bu detal sinib qoldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "добыча",
+      "p": "noun",
+      "g": "f",
+      "st": "добы́ча",
+      "tr": "qazib olish",
+      "a1": [
+        "Добыча газа растёт.",
+        "Gaz qazib olish o'syapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "добывать",
+      "p": "verb",
+      "st": "добыва́ть",
+      "tr": "qazib olmoq",
+      "a1": [
+        "Здесь добывают золото.",
+        "Bu yerda oltin qazib olinadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "добыть",
+        "uz": "qazib olmoq",
+        "pres": [
+          "добываю",
+          "добываешь",
+          "добывает",
+          "добываем",
+          "добываете",
+          "добывают"
+        ],
+        "past": [
+          "добывал",
+          "добывала",
+          "добывало",
+          "добывали"
+        ]
+      }
+    },
+    {
+      "w": "добыть",
+      "p": "verb",
+      "st": "добы́ть",
+      "tr": "qazib olmoq",
+      "a1": [
+        "Рабочие добыли много угля.",
+        "Ishchilar ko'p ko'mir qazib olishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "добывать",
+        "uz": "qazib olmoq",
+        "fut": [
+          "добуду",
+          "добудешь",
+          "добудет",
+          "добудем",
+          "добудете",
+          "добудут"
+        ],
+        "past": [
+          "добыл",
+          "добыла",
+          "добыло",
+          "добыли"
+        ]
+      }
+    },
+    {
+      "w": "металлургия",
+      "p": "noun",
+      "g": "f",
+      "st": "металлу́ргия",
+      "tr": "metallurgiya",
+      "a1": [
+        "Металлургия — тяжёлая промышленность.",
+        "Metallurgiya — og'ir sanoat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "текстильный",
+      "p": "adjective",
+      "st": "тексти́льный",
+      "tr": "to'qimachilik (sifat)",
+      "a1": [
+        "Сестра работает на текстильной фабрике.",
+        "Opam to'qimachilik fabrikasida ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "технолог",
+      "p": "noun",
+      "g": "m",
+      "st": "техно́лог",
+      "tr": "texnolog",
+      "a1": [
+        "Технолог проверяет продукцию.",
+        "Texnolog mahsulotni tekshiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "техник",
+      "p": "noun",
+      "g": "m",
+      "st": "те́хник",
+      "tr": "texnik",
+      "a1": [
+        "Техник чинит станок.",
+        "Texnik dastgohni tuzatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рабочая сила",
+      "p": "phrase",
+      "st": "рабо́чая си́ла",
+      "tr": "ishchi kuchi",
+      "a1": [
+        "Заводу нужна рабочая сила.",
+        "Zavodga ishchi kuchi kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рабочее место",
+      "p": "phrase",
+      "st": "рабо́чее ме́сто",
+      "tr": "ish joyi",
+      "a1": [
+        "Это моё рабочее место.",
+        "Bu mening ish joyim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ночная смена",
+      "p": "phrase",
+      "st": "но́чная сме́на",
+      "tr": "tungi smena",
+      "a1": [
+        "Сегодня у меня ночная смена.",
+        "Bugun mening tungi smenam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "норма",
+      "p": "noun",
+      "g": "f",
+      "st": "но́рма",
+      "tr": "me'yor, norma",
+      "a1": [
+        "Он выполнил норму.",
+        "U me'yorni bajardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выполнить план",
+      "p": "phrase",
+      "st": "вы́полнить план",
+      "tr": "rejani bajarmoq",
+      "a1": [
+        "Завод выполнил план.",
+        "Zavod rejani bajardi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "производительность",
+      "p": "noun",
+      "g": "f",
+      "st": "производи́тельность",
+      "tr": "unumdorlik",
+      "a1": [
+        "Производительность выросла.",
+        "Unumdorlik oshdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мощность",
+      "p": "noun",
+      "g": "f",
+      "st": "мо́щность",
+      "tr": "quvvat",
+      "a1": [
+        "Какая мощность у этой машины?",
+        "Bu mashinaning quvvati qancha?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эффективный",
+      "p": "adjective",
+      "st": "эффекти́вный",
+      "tr": "samarali",
+      "a1": [
+        "Это эффективный метод.",
+        "Bu samarali usul."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трудовой",
+      "p": "adjective",
+      "st": "трудово́й",
+      "tr": "mehnat (sifat)",
+      "a1": [
+        "Это мой трудовой договор.",
+        "Bu mening mehnat shartnomam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "охрана труда",
+      "p": "phrase",
+      "st": "охра́на труда́",
+      "tr": "mehnat muhofazasi",
+      "a1": [
+        "Охрана труда очень важна.",
+        "Mehnat muhofazasi juda muhim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спецодежда",
+      "p": "noun",
+      "g": "f",
+      "st": "спецоде́жда",
+      "tr": "maxsus kiyim",
+      "a1": [
+        "Рабочие носят спецодежду.",
+        "Ishchilar maxsus kiyim kiyishadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "профсоюз",
+      "p": "noun",
+      "g": "m",
+      "st": "профсою́з",
+      "tr": "kasaba uyushmasi",
+      "a1": [
+        "Я член профсоюза.",
+        "Men kasaba uyushmasi a'zosiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "забастовка",
+      "p": "noun",
+      "g": "f",
+      "st": "забасто́вка",
+      "tr": "ish tashlash",
+      "a1": [
+        "На заводе забастовка.",
+        "Zavodda ish tashlash bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бастовать",
+      "p": "verb",
+      "st": "бастова́ть",
+      "tr": "ish tashlamoq",
+      "a1": [
+        "Рабочие бастуют три дня.",
+        "Ishchilar uch kundan beri ish tashlashyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "ish tashlamoq",
+        "pres": [
+          "бастую",
+          "бастуешь",
+          "бастует",
+          "бастуем",
+          "бастуете",
+          "бастуют"
+        ],
+        "past": [
+          "бастовал",
+          "бастовала",
+          "бастовало",
+          "бастовали"
+        ]
+      }
+    },
+    {
+      "w": "выпускать",
+      "p": "verb",
+      "st": "выпуска́ть",
+      "tr": "chiqarmoq, ishlab chiqarmoq",
+      "a1": [
+        "Фабрика выпускает игрушки.",
+        "Fabrika o'yinchoqlar chiqaradi."
+      ],
+      "syn": [
+        "производить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выпустить",
+        "uz": "chiqarmoq",
+        "pres": [
+          "выпускаю",
+          "выпускаешь",
+          "выпускает",
+          "выпускаем",
+          "выпускаете",
+          "выпускают"
+        ],
+        "past": [
+          "выпускал",
+          "выпускала",
+          "выпускало",
+          "выпускали"
+        ]
+      }
+    },
+    {
+      "w": "выпустить",
+      "p": "verb",
+      "st": "вы́пустить",
+      "tr": "chiqarmoq, ishlab chiqarmoq",
+      "a1": [
+        "Завод выпустил новую модель.",
+        "Zavod yangi model chiqardi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выпускать",
+        "uz": "chiqarmoq",
+        "fut": [
+          "выпущу",
+          "выпустишь",
+          "выпустит",
+          "выпустим",
+          "выпустите",
+          "выпустят"
+        ],
+        "past": [
+          "выпустил",
+          "выпустила",
+          "выпустило",
+          "выпустили"
+        ]
+      }
+    },
+    {
+      "w": "изготавливать",
+      "p": "verb",
+      "st": "изгота́вливать",
+      "tr": "tayyorlamoq, yasamoq",
+      "a1": [
+        "Мы изготавливаем мебель.",
+        "Biz mebel tayyorlaymiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "изготовить",
+        "uz": "tayyorlamoq",
+        "pres": [
+          "изготавливаю",
+          "изготавливаешь",
+          "изготавливает",
+          "изготавливаем",
+          "изготавливаете",
+          "изготавливают"
+        ],
+        "past": [
+          "изготавливал",
+          "изготавливала",
+          "изготавливало",
+          "изготавливали"
+        ]
+      }
+    },
+    {
+      "w": "изготовить",
+      "p": "verb",
+      "st": "изгото́вить",
+      "tr": "tayyorlamoq, yasamoq",
+      "a1": [
+        "Мастер изготовил деталь.",
+        "Usta detal yasadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "изготавливать",
+        "uz": "tayyorlamoq",
+        "fut": [
+          "изготовлю",
+          "изготовишь",
+          "изготовит",
+          "изготовим",
+          "изготовите",
+          "изготовят"
+        ],
+        "past": [
+          "изготовил",
+          "изготовила",
+          "изготовило",
+          "изготовили"
+        ]
+      }
+    },
+    {
+      "w": "изготовление",
+      "p": "noun",
+      "g": "n",
+      "st": "изготовле́ние",
+      "tr": "tayyorlash, yasash",
+      "a1": [
+        "Изготовление занимает неделю.",
+        "Tayyorlash bir hafta oladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сборка",
+      "p": "noun",
+      "g": "f",
+      "st": "сбо́рка",
+      "tr": "yig'ish (qismlardan)",
+      "a1": [
+        "Сборка идёт на конвейере.",
+        "Yig'ish konveyerda bo'lyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обрабатывать",
+      "p": "verb",
+      "st": "обраба́тывать",
+      "tr": "ishlov bermoq",
+      "a1": [
+        "Мы обрабатываем металл.",
+        "Biz metallga ishlov beramiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обработать",
+        "uz": "ishlov bermoq",
+        "pres": [
+          "обрабатываю",
+          "обрабатываешь",
+          "обрабатывает",
+          "обрабатываем",
+          "обрабатываете",
+          "обрабатывают"
+        ],
+        "past": [
+          "обрабатывал",
+          "обрабатывала",
+          "обрабатывало",
+          "обрабатывали"
+        ]
+      }
+    },
+    {
+      "w": "обработать",
+      "p": "verb",
+      "st": "обрабо́тать",
+      "tr": "ishlov bermoq",
+      "a1": [
+        "Рабочий обработал деталь.",
+        "Ishchi detalga ishlov berdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обрабатывать",
+        "uz": "ishlov bermoq",
+        "fut": [
+          "обработаю",
+          "обработаешь",
+          "обработает",
+          "обработаем",
+          "обработаете",
+          "обработают"
+        ],
+        "past": [
+          "обработал",
+          "обработала",
+          "обработало",
+          "обработали"
+        ]
+      }
+    },
+    {
+      "w": "обработка",
+      "p": "noun",
+      "g": "f",
+      "st": "обрабо́тка",
+      "tr": "ishlov berish",
+      "a1": [
+        "Обработка дерева — интересная работа.",
+        "Yog'ochga ishlov berish — qiziqarli ish."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "контроль",
+      "p": "noun",
+      "g": "m",
+      "st": "контро́ль",
+      "tr": "nazorat",
+      "a1": [
+        "Контроль качества очень строгий.",
+        "Sifat nazorati juda qattiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "качественный",
+      "p": "adjective",
+      "st": "ка́чественный",
+      "tr": "sifatli",
+      "a1": [
+        "Это качественный товар.",
+        "Bu sifatli tovar."
+      ],
+      "syn": [],
+      "ant": [
+        "некачественный"
+      ]
+    },
+    {
+      "w": "некачественный",
+      "p": "adjective",
+      "st": "нека́чественный",
+      "tr": "sifatsiz",
+      "a1": [
+        "Некачественный товар вернули.",
+        "Sifatsiz tovarni qaytarishdi."
+      ],
+      "syn": [],
+      "ant": [
+        "качественный"
+      ]
+    },
+    {
+      "w": "бракованный",
+      "p": "adjective",
+      "st": "бракова́нный",
+      "tr": "yaroqsiz, nuqsonli",
+      "a1": [
+        "Эта деталь бракованная.",
+        "Bu detal yaroqsiz."
+      ],
+      "syn": [],
+      "ant": [
+        "исправный"
+      ]
+    },
+    {
+      "w": "дефект",
+      "p": "noun",
+      "g": "m",
+      "st": "дефе́кт",
+      "tr": "nuqson, kamchilik",
+      "a1": [
+        "У машины есть дефект.",
+        "Mashinada nuqson bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этикетка",
+      "p": "noun",
+      "g": "f",
+      "st": "этике́тка",
+      "tr": "yorliq, etiketka",
+      "a1": [
+        "На этикетке есть цена.",
+        "Yorliqda narx bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грузить",
+      "p": "verb",
+      "st": "грузи́ть",
+      "tr": "yuklamoq",
+      "a1": [
+        "Рабочие грузят машину.",
+        "Ishchilar mashinani yuklashyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "разгружать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "погрузить",
+        "uz": "yuklamoq",
+        "pres": [
+          "гружу",
+          "грузишь",
+          "грузит",
+          "грузим",
+          "грузите",
+          "грузят"
+        ],
+        "past": [
+          "грузил",
+          "грузила",
+          "грузило",
+          "грузили"
+        ]
+      }
+    },
+    {
+      "w": "погрузить",
+      "p": "verb",
+      "st": "погрузи́ть",
+      "tr": "yuklamoq",
+      "a1": [
+        "Мы погрузили товар в машину.",
+        "Biz tovarni mashinaga yukladik."
+      ],
+      "syn": [],
+      "ant": [
+        "разгрузить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "грузить",
+        "uz": "yuklamoq",
+        "fut": [
+          "погружу",
+          "погрузишь",
+          "погрузит",
+          "погрузим",
+          "погрузите",
+          "погрузят"
+        ],
+        "past": [
+          "погрузил",
+          "погрузила",
+          "погрузило",
+          "погрузили"
+        ]
+      }
+    },
+    {
+      "w": "разгружать",
+      "p": "verb",
+      "st": "разгружа́ть",
+      "tr": "yuk tushirmoq",
+      "a1": [
+        "Они разгружают вагон.",
+        "Ular vagondan yuk tushiryapti."
+      ],
+      "syn": [],
+      "ant": [
+        "грузить"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "разгрузить",
+        "uz": "yuk tushirmoq",
+        "pres": [
+          "разгружаю",
+          "разгружаешь",
+          "разгружает",
+          "разгружаем",
+          "разгружаете",
+          "разгружают"
+        ],
+        "past": [
+          "разгружал",
+          "разгружала",
+          "разгружало",
+          "разгружали"
+        ]
+      }
+    },
+    {
+      "w": "разгрузить",
+      "p": "verb",
+      "st": "разгрузи́ть",
+      "tr": "yuk tushirmoq",
+      "a1": [
+        "Мы быстро разгрузили машину.",
+        "Biz mashinadan yukni tez tushirdik."
+      ],
+      "syn": [],
+      "ant": [
+        "погрузить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "разгружать",
+        "uz": "yuk tushirmoq",
+        "fut": [
+          "разгружу",
+          "разгрузишь",
+          "разгрузит",
+          "разгрузим",
+          "разгрузите",
+          "разгрузят"
+        ],
+        "past": [
+          "разгрузил",
+          "разгрузила",
+          "разгрузило",
+          "разгрузили"
+        ]
+      }
+    },
+    {
+      "w": "погрузка",
+      "p": "noun",
+      "g": "f",
+      "st": "погру́зка",
+      "tr": "yuklash",
+      "a1": [
+        "Погрузка закончилась вечером.",
+        "Yuklash kechqurun tugadi."
+      ],
+      "syn": [],
+      "ant": [
+        "разгрузка"
+      ]
+    },
+    {
+      "w": "разгрузка",
+      "p": "noun",
+      "g": "f",
+      "st": "разгру́зка",
+      "tr": "yuk tushirish",
+      "a1": [
+        "Разгрузка займёт час.",
+        "Yuk tushirish bir soat oladi."
+      ],
+      "syn": [],
+      "ant": [
+        "погрузка"
+      ]
+    },
+    {
+      "w": "пищевая промышленность",
+      "p": "phrase",
+      "st": "пищева́я промы́шленность",
+      "tr": "oziq-ovqat sanoati",
+      "a1": [
+        "Пищевая промышленность делает продукты.",
+        "Oziq-ovqat sanoati oziq-ovqat ishlab chiqaradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "промзона",
+      "p": "noun",
+      "g": "f",
+      "st": "промзо́на",
+      "tr": "sanoat zonasi",
+      "a1": [
+        "Завод находится в промзоне.",
+        "Zavod sanoat zonasida joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "технологический",
+      "p": "adjective",
+      "st": "технологи́ческий",
+      "tr": "texnologik",
+      "a1": [
+        "Это новый технологический процесс.",
+        "Bu yangi texnologik jarayon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конвейерный",
+      "p": "adjective",
+      "st": "конве́йерный",
+      "tr": "konveyer (sifat)",
+      "a1": [
+        "Это конвейерная линия.",
+        "Bu konveyer liniyasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "литейный",
+      "p": "adjective",
+      "st": "лите́йный",
+      "tr": "quyish (sifat)",
+      "a1": [
+        "Он работает в литейном цехе.",
+        "U quyish sexida ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ткацкий",
+      "p": "adjective",
+      "st": "тка́цкий",
+      "tr": "to'quv (sifat)",
+      "a1": [
+        "Это ткацкий станок.",
+        "Bu to'quv dastgohi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "станочник",
+      "p": "noun",
+      "g": "m",
+      "st": "стано́чник",
+      "tr": "dastgohchi",
+      "a1": [
+        "Станочник работает в первую смену.",
+        "Dastgohchi birinchi smenada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сталевар",
+      "p": "noun",
+      "g": "m",
+      "st": "сталева́р",
+      "tr": "po'lat quyuvchi",
+      "a1": [
+        "Мой дед был сталеваром.",
+        "Bobom po'lat quyuvchi bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наладчик",
+      "p": "noun",
+      "g": "m",
+      "st": "нала́дчик",
+      "tr": "sozlovchi (usta)",
+      "a1": [
+        "Наладчик чинит конвейер.",
+        "Sozlovchi konveyerni tuzatyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "упаковщик",
+      "p": "noun",
+      "g": "m",
+      "st": "упако́вщик",
+      "tr": "qadoqlovchi",
+      "a1": [
+        "Упаковщик работает быстро.",
+        "Qadoqlovchi tez ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "маркировка",
+      "p": "noun",
+      "g": "f",
+      "st": "маркиро́вка",
+      "tr": "markirovka, belgilash",
+      "a1": [
+        "На коробке есть маркировка.",
+        "Qutida markirovka bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "штрихкод",
+      "p": "noun",
+      "g": "m",
+      "st": "штрихко́д",
+      "tr": "shtrix-kod",
+      "a1": [
+        "Штрихкод на каждой коробке.",
+        "Har bir qutida shtrix-kod bor."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "разобрать": {
+      "p": "verb",
+      "st": "разобра́ть",
+      "tr": "qismlarga ajratmoq, sochmoq"
+    },
+    "сильный": {
+      "p": "adjective",
+      "st": "си́льный",
+      "tr": "kuchli"
+    },
+    "работа": {
+      "p": "noun",
+      "g": "f",
+      "st": "рабо́та",
+      "tr": "ish"
+    },
+    "работать": {
+      "p": "verb",
+      "st": "рабо́тать",
+      "tr": "ishlamoq"
+    },
+    "рабочий": {
+      "p": "noun",
+      "g": "m",
+      "st": "рабо́чий",
+      "tr": "ishchi"
+    }
+  }
+}

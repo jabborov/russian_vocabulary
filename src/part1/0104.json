@@ -1,0 +1,1477 @@
+{
+  "slug": "long-distance-train-and-coach",
+  "title": "Поезд и автобус дальнего следования",
+  "title_uz": "Poyezd va shaharlararo avtobus",
+  "desc": "Long-distance travel by train and coach: railway and bus stations, trains and carriages, platforms, tickets, timetables, departures and arrivals.",
+  "words": [
+    {
+      "w": "железная дорога",
+      "p": "noun",
+      "g": "f",
+      "st": "желе́зная доро́га",
+      "tr": "temir yo'l",
+      "a1": [
+        "Железная дорога идёт через степь.",
+        "Temir yo'l cho'l orqali o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "железнодорожный",
+      "p": "adjective",
+      "st": "железнодоро́жный",
+      "tr": "temir yo'l, temir yo'lga oid",
+      "a1": [
+        "Вот железнодорожный вокзал.",
+        "Mana temir yo'l vokzali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "железнодорожник",
+      "p": "noun",
+      "g": "m",
+      "st": "железнодоро́жник",
+      "tr": "temir yo'lchi",
+      "a1": [
+        "Мой дед был железнодорожником.",
+        "Bobom temir yo'lchi bo'lgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поезд дальнего следования",
+      "p": "noun",
+      "g": "m",
+      "st": "по́езд да́льнего сле́дования",
+      "tr": "uzoq qatnovli poyezd",
+      "a1": [
+        "Это поезд дальнего следования.",
+        "Bu uzoq qatnovli poyezd."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автобус дальнего следования",
+      "p": "noun",
+      "g": "m",
+      "st": "авто́бус да́льнего сле́дования",
+      "tr": "shaharlararo avtobus",
+      "a1": [
+        "Автобус дальнего следования уходит вечером.",
+        "Shaharlararo avtobus kechqurun jo'naydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рейсовый автобус",
+      "p": "noun",
+      "g": "m",
+      "st": "ре́йсовый авто́бус",
+      "tr": "qatnov avtobusi",
+      "a1": [
+        "Рейсовый автобус идёт в Самарканд.",
+        "Qatnov avtobusi Samarqandga boradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "междугородный",
+      "p": "adjective",
+      "st": "междугоро́дный",
+      "tr": "shaharlararo",
+      "a1": [
+        "Это междугородный автобус.",
+        "Bu shaharlararo avtobus."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автобусный",
+      "p": "adjective",
+      "st": "авто́бусный",
+      "tr": "avtobus, avtobusga oid",
+      "a1": [
+        "Автобусный билет стоит недорого.",
+        "Avtobus chiptasi arzon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электричка",
+      "p": "noun",
+      "g": "f",
+      "st": "электри́чка",
+      "tr": "elektrichka, shahar atrofi poyezdi",
+      "a1": [
+        "Я еду на электричке.",
+        "Men elektrichkada ketyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "экспресс",
+      "p": "noun",
+      "g": "m",
+      "st": "экспре́сс",
+      "tr": "ekspress, tezyurar poyezd",
+      "a1": [
+        "Экспресс идёт без остановок.",
+        "Ekspress to'xtovsiz yuradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скорый",
+      "p": "adjective",
+      "st": "ско́рый",
+      "tr": "tez (poyezd)",
+      "a1": [
+        "Мы едем скорым поездом.",
+        "Biz tez poyezdda ketyapmiz."
+      ],
+      "syn": [
+        "скоростной"
+      ],
+      "ant": []
+    },
+    {
+      "w": "скоростной",
+      "p": "adjective",
+      "st": "скоростно́й",
+      "tr": "tezyurar",
+      "a1": [
+        "Скоростной поезд идёт в Бухару.",
+        "Tezyurar poyezd Buxoroga boradi."
+      ],
+      "syn": [
+        "скорый"
+      ],
+      "ant": []
+    },
+    {
+      "w": "пригородный",
+      "p": "adjective",
+      "st": "при́городный",
+      "tr": "shahar atrofi",
+      "a1": [
+        "Пригородный поезд часто опаздывает.",
+        "Shahar atrofi poyezdi tez-tez kechikadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "товарный",
+      "p": "adjective",
+      "st": "това́рный",
+      "tr": "yuk (tashiydigan)",
+      "a1": [
+        "Мимо идёт товарный поезд.",
+        "Yonimizdan yuk poyezdi o'tyapti."
+      ],
+      "syn": [],
+      "ant": [
+        "пассажирский"
+      ]
+    },
+    {
+      "w": "вагон",
+      "p": "noun",
+      "g": "m",
+      "st": "ваго́н",
+      "tr": "vagon",
+      "a1": [
+        "Наш вагон номер пять.",
+        "Bizning vagonimiz beshinchi raqam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спальный вагон",
+      "p": "noun",
+      "g": "m",
+      "st": "спа́льный ваго́н",
+      "tr": "yotoqli vagon",
+      "a1": [
+        "Мы едем в спальном вагоне.",
+        "Biz yotoqli vagonda ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "общий вагон",
+      "p": "noun",
+      "g": "m",
+      "st": "о́бщий ваго́н",
+      "tr": "umumiy vagon",
+      "a1": [
+        "Общий вагон самый дешёвый.",
+        "Umumiy vagon eng arzon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вагон-ресторан",
+      "p": "noun",
+      "g": "m",
+      "st": "ваго́н-рестора́н",
+      "tr": "vagon-restoran",
+      "a1": [
+        "Пойдём в вагон-ресторан.",
+        "Vagon-restoranga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купе",
+      "p": "noun",
+      "g": "n",
+      "st": "купе́",
+      "tr": "kupe",
+      "a1": [
+        "Мы едем в купе.",
+        "Biz kupeda ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купейный",
+      "p": "adjective",
+      "st": "купе́йный",
+      "tr": "kupeli",
+      "a1": [
+        "Купейный вагон стоит дороже.",
+        "Kupeli vagon qimmatroq turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плацкарт",
+      "p": "noun",
+      "g": "m",
+      "st": "плацка́рт",
+      "tr": "platskart (umumiy yotoqli vagon)",
+      "a1": [
+        "Плацкарт дешевле, чем купе.",
+        "Platskart kupedan arzonroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "плацкартный",
+      "p": "adjective",
+      "st": "плацка́ртный",
+      "tr": "platskart",
+      "a1": [
+        "Я взял плацкартный билет.",
+        "Men platskart chipta oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "постельное бельё",
+      "p": "noun",
+      "g": "n",
+      "st": "посте́льное бельё",
+      "tr": "choyshab to'plami",
+      "a1": [
+        "Проводник дал постельное бельё.",
+        "Provodnik choyshab to'plamini berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подстаканник",
+      "p": "noun",
+      "g": "m",
+      "st": "подстака́нник",
+      "tr": "stakan tutqich",
+      "a1": [
+        "Чай в подстаканнике.",
+        "Choy stakan tutqichida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тамбур",
+      "p": "noun",
+      "g": "m",
+      "st": "та́мбур",
+      "tr": "tambur",
+      "a1": [
+        "Он стоит в тамбуре.",
+        "U tamburda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стоп-кран",
+      "p": "noun",
+      "g": "m",
+      "st": "стоп-кра́н",
+      "tr": "stop-kran",
+      "a1": [
+        "Не трогай стоп-кран!",
+        "Stop-kranga tegma!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "локомотив",
+      "p": "noun",
+      "g": "m",
+      "st": "локомоти́в",
+      "tr": "lokomotiv",
+      "a1": [
+        "Локомотив тянет вагоны.",
+        "Lokomotiv vagonlarni tortadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паровоз",
+      "p": "noun",
+      "g": "m",
+      "st": "парово́з",
+      "tr": "parovoz",
+      "a1": [
+        "Это очень старый паровоз.",
+        "Bu juda eski parovoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тепловоз",
+      "p": "noun",
+      "g": "m",
+      "st": "теплово́з",
+      "tr": "teplovoz",
+      "a1": [
+        "Тепловоз громко гудит.",
+        "Teplovoz qattiq gudok chalyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "машинист",
+      "p": "noun",
+      "g": "m",
+      "st": "машини́ст",
+      "tr": "mashinist",
+      "a1": [
+        "Машинист ведёт поезд.",
+        "Mashinist poyezdni boshqaryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проводница",
+      "p": "noun",
+      "g": "f",
+      "st": "проводни́ца",
+      "tr": "provodnitsa (ayol vagon xizmatchisi)",
+      "a1": [
+        "Проводница открыла дверь вагона.",
+        "Provodnitsa vagon eshigini ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тележка",
+      "p": "noun",
+      "g": "f",
+      "st": "теле́жка",
+      "tr": "aravacha",
+      "a1": [
+        "Положи сумки на тележку.",
+        "Sumkalarni aravachaga qo'y."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пассажирка",
+      "p": "noun",
+      "g": "f",
+      "st": "пассажи́рка",
+      "tr": "yo'lovchi (ayol)",
+      "a1": [
+        "Пассажирка ищет свой вагон.",
+        "Yo'lovchi ayol o'z vagonini qidiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "провожающий",
+      "p": "noun",
+      "g": "m",
+      "st": "провожа́ющий",
+      "tr": "kuzatuvchi",
+      "a1": [
+        "Провожающие, выйдите из вагона.",
+        "Kuzatuvchilar, vagondan chiqing."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перрон",
+      "p": "noun",
+      "g": "m",
+      "st": "перро́н",
+      "tr": "perron",
+      "a1": [
+        "Мы ждём на перроне.",
+        "Biz perronda kutyapmiz."
+      ],
+      "syn": [
+        "платформа"
+      ],
+      "ant": []
+    },
+    {
+      "w": "рельсы",
+      "p": "noun",
+      "g": "pl",
+      "st": "ре́льсы",
+      "tr": "relslar",
+      "a1": [
+        "Не ходи по рельсам!",
+        "Relslar ustida yurma!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шпала",
+      "p": "noun",
+      "g": "f",
+      "st": "шпа́ла",
+      "tr": "shpala",
+      "a1": [
+        "Рабочие меняют старые шпалы.",
+        "Ishchilar eski shpalalarni almashtiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "семафор",
+      "p": "noun",
+      "g": "m",
+      "st": "семафо́р",
+      "tr": "semafor",
+      "a1": [
+        "Семафор горит красным.",
+        "Semafor qizil yonyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шлагбаум",
+      "p": "noun",
+      "g": "m",
+      "st": "шлагба́ум",
+      "tr": "shlagbaum, to'siq",
+      "a1": [
+        "Шлагбаум закрыт.",
+        "Shlagbaum yopiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полустанок",
+      "p": "noun",
+      "g": "m",
+      "st": "полуста́нок",
+      "tr": "kichik bekat",
+      "a1": [
+        "Поезд стоит на полустанке.",
+        "Poyezd kichik bekatda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автовокзал",
+      "p": "noun",
+      "g": "m",
+      "st": "автовокза́л",
+      "tr": "avtovokzal",
+      "a1": [
+        "Автовокзал далеко от центра.",
+        "Avtovokzal markazdan uzoqda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автостанция",
+      "p": "noun",
+      "g": "f",
+      "st": "автоста́нция",
+      "tr": "avtostansiya",
+      "a1": [
+        "Автобус ждёт на автостанции.",
+        "Avtobus avtostansiyada kutyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вокзальный",
+      "p": "adjective",
+      "st": "вокза́льный",
+      "tr": "vokzal, vokzalga oid",
+      "a1": [
+        "Мы сидим в вокзальном кафе.",
+        "Biz vokzal kafesida o'tiribmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "багажное отделение",
+      "p": "noun",
+      "g": "n",
+      "st": "бага́жное отделе́ние",
+      "tr": "yuk bo'limi",
+      "a1": [
+        "Чемодан в багажном отделении.",
+        "Chamadon yuk bo'limida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "билетная касса",
+      "p": "noun",
+      "g": "f",
+      "st": "биле́тная ка́сса",
+      "tr": "chipta kassasi",
+      "a1": [
+        "Билетная касса на первом этаже.",
+        "Chipta kassasi birinchi qavatda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "билетный",
+      "p": "adjective",
+      "st": "биле́тный",
+      "tr": "chipta, chiptaga oid",
+      "a1": [
+        "Билетный автомат не работает.",
+        "Chipta avtomati ishlamayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "льготный",
+      "p": "adjective",
+      "st": "льго́тный",
+      "tr": "imtiyozli",
+      "a1": [
+        "У студента льготный билет.",
+        "Talabaning chiptasi imtiyozli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "туда-обратно",
+      "p": "adverb",
+      "st": "туда́-обра́тно",
+      "tr": "borib-kelish",
+      "a1": [
+        "Дайте билет туда-обратно.",
+        "Borib-kelish chiptasini bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в одну сторону",
+      "p": "phrase",
+      "st": "в одну́ сто́рону",
+      "tr": "bir tomonga",
+      "a1": [
+        "Билет в одну сторону, пожалуйста.",
+        "Bir tomonga chipta, iltimos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опоздание",
+      "p": "noun",
+      "g": "n",
+      "st": "опозда́ние",
+      "tr": "kechikish",
+      "a1": [
+        "Извините за опоздание.",
+        "Kechikkanim uchun uzr."
+      ],
+      "syn": [
+        "задержка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "высадка",
+      "p": "noun",
+      "g": "f",
+      "st": "вы́садка",
+      "tr": "tushish (yo'lovchilarning)",
+      "a1": [
+        "Высадка пассажиров здесь.",
+        "Yo'lovchilar shu yerda tushadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "в пути",
+      "p": "phrase",
+      "st": "в пути́",
+      "tr": "yo'lda",
+      "a1": [
+        "Мы в пути два дня.",
+        "Biz ikki kundan beri yo'ldamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трогаться",
+      "p": "verb",
+      "st": "тро́гаться",
+      "tr": "qo'zg'almoq, yurib ketmoq",
+      "a1": [
+        "Поезд медленно трогается.",
+        "Poyezd sekin qo'zg'alyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "тронуться",
+        "uz": "qo'zg'almoq",
+        "pres": [
+          "трогаюсь",
+          "трогаешься",
+          "трогается",
+          "трогаемся",
+          "трогаетесь",
+          "трогаются"
+        ],
+        "past": [
+          "трогался",
+          "трогалась",
+          "трогалось",
+          "трогались"
+        ]
+      }
+    },
+    {
+      "w": "тронуться",
+      "p": "verb",
+      "st": "тро́нуться",
+      "tr": "qo'zg'almoq, yurib ketmoq",
+      "a1": [
+        "Наконец автобус тронулся.",
+        "Nihoyat avtobus qo'zg'aldi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "трогаться",
+        "uz": "qo'zg'almoq",
+        "fut": [
+          "тронусь",
+          "тронешься",
+          "тронется",
+          "тронемся",
+          "тронетесь",
+          "тронутся"
+        ],
+        "past": [
+          "тронулся",
+          "тронулась",
+          "тронулось",
+          "тронулись"
+        ]
+      }
+    },
+    {
+      "w": "пересесть",
+      "p": "verb",
+      "st": "пересе́сть",
+      "tr": "boshqasiga o'tmoq (transportda)",
+      "a1": [
+        "В Ташкенте мы пересели на автобус.",
+        "Toshkentda biz avtobusga o'tdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "пересаживаться",
+        "uz": "boshqasiga o'tmoq",
+        "fut": [
+          "пересяду",
+          "пересядешь",
+          "пересядет",
+          "пересядем",
+          "пересядете",
+          "пересядут"
+        ],
+        "past": [
+          "пересел",
+          "пересела",
+          "пересело",
+          "пересели"
+        ]
+      }
+    },
+    {
+      "w": "предъявить",
+      "p": "verb",
+      "st": "предъяви́ть",
+      "tr": "ko'rsatmoq (hujjatni)",
+      "a1": [
+        "Предъявите ваши билеты, пожалуйста.",
+        "Iltimos, chiptalaringizni ko'rsating."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "предъявлять",
+        "uz": "ko'rsatmoq",
+        "fut": [
+          "предъявлю",
+          "предъявишь",
+          "предъявит",
+          "предъявим",
+          "предъявите",
+          "предъявят"
+        ],
+        "past": [
+          "предъявил",
+          "предъявила",
+          "предъявило",
+          "предъявили"
+        ]
+      }
+    },
+    {
+      "w": "верхняя полка",
+      "p": "noun",
+      "g": "f",
+      "st": "ве́рхняя по́лка",
+      "tr": "ustki tokcha (yotoq o'rni)",
+      "a1": [
+        "Я сплю на верхней полке.",
+        "Men ustki tokchada uxlayman."
+      ],
+      "syn": [],
+      "ant": [
+        "нижняя полка"
+      ]
+    },
+    {
+      "w": "нижняя полка",
+      "p": "noun",
+      "g": "f",
+      "st": "ни́жняя по́лка",
+      "tr": "pastki tokcha (yotoq o'rni)",
+      "a1": [
+        "У меня нижняя полка.",
+        "Mening joyim pastki tokchada."
+      ],
+      "syn": [],
+      "ant": [
+        "верхняя полка"
+      ]
+    },
+    {
+      "w": "боковое место",
+      "p": "noun",
+      "g": "n",
+      "st": "боково́е ме́сто",
+      "tr": "yon joy (vagonda)",
+      "a1": [
+        "Моё место боковое.",
+        "Mening joyim yon tomonda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спальное место",
+      "p": "noun",
+      "g": "n",
+      "st": "спа́льное ме́сто",
+      "tr": "yotoq o'rni",
+      "a1": [
+        "В купе четыре спальных места.",
+        "Kupeda to'rtta yotoq o'rni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "номер места",
+      "p": "noun",
+      "g": "m",
+      "st": "но́мер ме́ста",
+      "tr": "joy raqami",
+      "a1": [
+        "Номер места есть на билете.",
+        "Joy raqami chiptada bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "номер вагона",
+      "p": "noun",
+      "g": "m",
+      "st": "но́мер ваго́на",
+      "tr": "vagon raqami",
+      "a1": [
+        "Какой номер вагона?",
+        "Vagon raqami qanaqa?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "откидной",
+      "p": "adjective",
+      "st": "откидно́й",
+      "tr": "yig'ma, ochib-yopiladigan",
+      "a1": [
+        "В купе есть откидной столик.",
+        "Kupeda yig'ma stolcha bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подножка",
+      "p": "noun",
+      "g": "f",
+      "st": "подно́жка",
+      "tr": "vagon zinasi",
+      "a1": [
+        "У вагона высокая подножка.",
+        "Vagon zinasi baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поручень",
+      "p": "noun",
+      "g": "m",
+      "st": "по́ручень",
+      "tr": "tutqich",
+      "a1": [
+        "Держись за поручень.",
+        "Tutqichdan ushla."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голова поезда",
+      "p": "noun",
+      "g": "f",
+      "st": "голова́ по́езда",
+      "tr": "poyezd boshi",
+      "a1": [
+        "Наш вагон в голове поезда.",
+        "Vagonimiz poyezd boshida."
+      ],
+      "syn": [],
+      "ant": [
+        "хвост поезда"
+      ]
+    },
+    {
+      "w": "хвост поезда",
+      "p": "noun",
+      "g": "m",
+      "st": "хвост по́езда",
+      "tr": "poyezd oxiri",
+      "a1": [
+        "Мы сидим в хвосте поезда.",
+        "Biz poyezd oxirida o'tiribmiz."
+      ],
+      "syn": [],
+      "ant": [
+        "голова поезда"
+      ]
+    },
+    {
+      "w": "стоянка поезда",
+      "p": "noun",
+      "g": "f",
+      "st": "стоя́нка по́езда",
+      "tr": "poyezdning to'xtab turishi",
+      "a1": [
+        "Стоянка поезда десять минут.",
+        "Poyezd o'n daqiqa to'xtab turadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электропоезд",
+      "p": "noun",
+      "g": "m",
+      "st": "электропо́езд",
+      "tr": "elektropoyezd",
+      "a1": [
+        "Электропоезд идёт в пригород.",
+        "Elektropoyezd shahar atrofiga boradi."
+      ],
+      "syn": [
+        "электричка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "продажа билетов",
+      "p": "noun",
+      "g": "f",
+      "st": "прода́жа биле́тов",
+      "tr": "chipta sotuvi",
+      "a1": [
+        "Продажа билетов уже началась.",
+        "Chipta sotuvi allaqachon boshlandi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электронный билет",
+      "p": "noun",
+      "g": "m",
+      "st": "электро́нный биле́т",
+      "tr": "elektron chipta",
+      "a1": [
+        "У меня электронный билет.",
+        "Menda elektron chipta bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купить билет",
+      "p": "phrase",
+      "st": "купи́ть биле́т",
+      "tr": "chipta sotib olmoq",
+      "a1": [
+        "Я хочу купить билет.",
+        "Men chipta sotib olmoqchiman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сдать билет",
+      "p": "phrase",
+      "st": "сдать биле́т",
+      "tr": "chiptani qaytarib topshirmoq",
+      "a1": [
+        "Можно сдать билет?",
+        "Chiptani qaytarib topshirsa bo'ladimi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сесть на поезд",
+      "p": "phrase",
+      "st": "сесть на по́езд",
+      "tr": "poyezdga chiqmoq",
+      "a1": [
+        "Мы сели на поезд вечером.",
+        "Biz kechqurun poyezdga chiqdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перевозчик",
+      "p": "noun",
+      "g": "m",
+      "st": "перево́зчик",
+      "tr": "tashuvchi (kompaniya)",
+      "a1": [
+        "Это хороший перевозчик.",
+        "Bu yaxshi tashuvchi kompaniya."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колея",
+      "p": "noun",
+      "g": "f",
+      "st": "колея́",
+      "tr": "temir yo'l izi",
+      "a1": [
+        "Колея здесь широкая.",
+        "Bu yerda temir yo'l izi keng."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "депо",
+      "p": "noun",
+      "g": "n",
+      "st": "депо́",
+      "tr": "depo",
+      "a1": [
+        "Поезд ушёл в депо.",
+        "Poyezd depoga ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "справочная",
+      "p": "noun",
+      "g": "f",
+      "st": "спра́вочная",
+      "tr": "ma'lumotxona",
+      "a1": [
+        "Спросите в справочной.",
+        "Ma'lumotxonadan so'rang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "привокзальный",
+      "p": "adjective",
+      "st": "привокза́льный",
+      "tr": "vokzal oldidagi",
+      "a1": [
+        "Привокзальная площадь очень большая.",
+        "Vokzal oldidagi maydon juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ночной поезд",
+      "p": "noun",
+      "g": "m",
+      "st": "ночно́й по́езд",
+      "tr": "tungi poyezd",
+      "a1": [
+        "Ночной поезд приходит утром.",
+        "Tungi poyezd ertalab keladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "билет на поезд",
+      "p": "noun",
+      "g": "m",
+      "st": "биле́т на по́езд",
+      "tr": "poyezd chiptasi",
+      "a1": [
+        "Я купил билет на поезд.",
+        "Men poyezd chiptasini sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "контроль билетов",
+      "p": "noun",
+      "g": "m",
+      "st": "контро́ль биле́тов",
+      "tr": "chiptalar nazorati",
+      "a1": [
+        "В вагоне контроль билетов.",
+        "Vagonda chiptalar nazorati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "начальник поезда",
+      "p": "noun",
+      "g": "m",
+      "st": "нача́льник по́езда",
+      "tr": "poyezd boshlig'i",
+      "a1": [
+        "Начальник поезда идёт по вагонам.",
+        "Poyezd boshlig'i vagonlarni aylanyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "место у прохода",
+      "p": "noun",
+      "g": "n",
+      "st": "ме́сто у прохо́да",
+      "tr": "yo'lak yonidagi joy",
+      "a1": [
+        "У меня место у прохода.",
+        "Mening joyim yo'lak yonida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стук колёс",
+      "p": "noun",
+      "g": "m",
+      "st": "стук колёс",
+      "tr": "g'ildiraklar taqillashi",
+      "a1": [
+        "Я слышу стук колёс.",
+        "Men g'ildiraklar taqillashini eshityapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "железнодорожный переезд",
+      "p": "noun",
+      "g": "m",
+      "st": "железнодоро́жный перее́зд",
+      "tr": "temir yo'l kesishmasi",
+      "a1": [
+        "Машина стоит у железнодорожного переезда.",
+        "Mashina temir yo'l kesishmasi oldida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "станция назначения",
+      "p": "noun",
+      "g": "f",
+      "st": "ста́нция назначе́ния",
+      "tr": "borish bekati",
+      "a1": [
+        "Какая у вас станция назначения?",
+        "Qaysi bekatga borasiz?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "время в пути",
+      "p": "noun",
+      "g": "n",
+      "st": "вре́мя в пути́",
+      "tr": "yo'ldagi vaqt",
+      "a1": [
+        "Время в пути пять часов.",
+        "Yo'lda besh soat ketadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "водитель автобуса",
+      "p": "noun",
+      "g": "m",
+      "st": "води́тель авто́буса",
+      "tr": "avtobus haydovchisi",
+      "a1": [
+        "Водитель автобуса проверяет билеты.",
+        "Avtobus haydovchisi chiptalarni tekshiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "туристический автобус",
+      "p": "noun",
+      "g": "m",
+      "st": "туристи́ческий авто́бус",
+      "tr": "turistik avtobus",
+      "a1": [
+        "Туристический автобус едет в Хиву.",
+        "Turistik avtobus Xivaga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двухэтажный автобус",
+      "p": "noun",
+      "g": "m",
+      "st": "двухэта́жный авто́бус",
+      "tr": "ikki qavatli avtobus",
+      "a1": [
+        "Мы едем на двухэтажном автобусе.",
+        "Biz ikki qavatli avtobusda ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "товарный вагон",
+      "p": "noun",
+      "g": "m",
+      "st": "това́рный ваго́н",
+      "tr": "yuk vagoni",
+      "a1": [
+        "Товарный вагон полный угля.",
+        "Yuk vagoni ko'mirga to'la."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цистерна",
+      "p": "noun",
+      "g": "f",
+      "st": "цисте́рна",
+      "tr": "sisterna",
+      "a1": [
+        "В цистерне везут нефть.",
+        "Sisternada neft tashiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пересадочная станция",
+      "p": "noun",
+      "g": "f",
+      "st": "переса́дочная ста́нция",
+      "tr": "o'tish bekati",
+      "a1": [
+        "Это пересадочная станция.",
+        "Bu o'tish bekati."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конечная станция",
+      "p": "noun",
+      "g": "f",
+      "st": "коне́чная ста́нция",
+      "tr": "oxirgi bekat",
+      "a1": [
+        "Ташкент — конечная станция.",
+        "Toshkent — oxirgi bekat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "автобусный рейс",
+      "p": "noun",
+      "g": "m",
+      "st": "авто́бусный рейс",
+      "tr": "avtobus reysi",
+      "a1": [
+        "Автобусный рейс отменили.",
+        "Avtobus reysi bekor qilindi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "билет на автобус",
+      "p": "noun",
+      "g": "m",
+      "st": "биле́т на авто́бус",
+      "tr": "avtobus chiptasi",
+      "a1": [
+        "Билет на автобус стоит дёшево.",
+        "Avtobus chiptasi arzon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дорожная сумка",
+      "p": "noun",
+      "g": "f",
+      "st": "доро́жная су́мка",
+      "tr": "yo'l sumkasi",
+      "a1": [
+        "Моя дорожная сумка тяжёлая.",
+        "Yo'l sumkam og'ir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ехать поездом",
+      "p": "phrase",
+      "st": "е́хать по́ездом",
+      "tr": "poyezdda bormoq",
+      "a1": [
+        "Мы едем поездом в Хиву.",
+        "Biz Xivaga poyezdda ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сесть в автобус",
+      "p": "phrase",
+      "st": "сесть в авто́бус",
+      "tr": "avtobusga chiqmoq",
+      "a1": [
+        "Мама села в автобус.",
+        "Onam avtobusga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опоздать на поезд",
+      "p": "phrase",
+      "st": "опозда́ть на по́езд",
+      "tr": "poyezdga kechikmoq",
+      "a1": [
+        "Не опоздай на поезд!",
+        "Poyezdga kechikma!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отстать от поезда",
+      "p": "phrase",
+      "st": "отста́ть от по́езда",
+      "tr": "poyezddan qolib ketmoq",
+      "a1": [
+        "Он отстал от поезда.",
+        "U poyezddan qolib ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "занять место",
+      "p": "phrase",
+      "st": "заня́ть ме́сто",
+      "tr": "joy egallamoq",
+      "a1": [
+        "Займи мне место, пожалуйста.",
+        "Iltimos, menga joy egallab qo'y."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "высаживать",
+      "p": "verb",
+      "st": "выса́живать",
+      "tr": "tushirib qo'ymoq",
+      "a1": [
+        "Автобус высаживает пассажиров здесь.",
+        "Avtobus yo'lovchilarni shu yerda tushiradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "высадить",
+        "uz": "tushirib qo'ymoq",
+        "pres": [
+          "высаживаю",
+          "высаживаешь",
+          "высаживает",
+          "высаживаем",
+          "высаживаете",
+          "высаживают"
+        ],
+        "past": [
+          "высаживал",
+          "высаживала",
+          "высаживало",
+          "высаживали"
+        ]
+      }
+    },
+    {
+      "w": "высадить",
+      "p": "verb",
+      "st": "вы́садить",
+      "tr": "tushirib qo'ymoq",
+      "a1": [
+        "Водитель высадил нас у вокзала.",
+        "Haydovchi bizni vokzal oldida tushirib qo'ydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "высаживать",
+        "uz": "tushirib qo'ymoq",
+        "fut": [
+          "высажу",
+          "высадишь",
+          "высадит",
+          "высадим",
+          "высадите",
+          "высадят"
+        ],
+        "past": [
+          "высадил",
+          "высадила",
+          "высадило",
+          "высадили"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

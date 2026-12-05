@@ -1,0 +1,1284 @@
+{
+  "slug": "forest-mountains-hiking",
+  "title": "Лес, горы и поход",
+  "title_uz": "O'rmon, tog'lar va sayr",
+  "desc": "Forest, mushrooms, mountain hiking, camping, tents, campfires and outdoor gear.",
+  "words": [
+    {
+      "w": "поход",
+      "p": "noun",
+      "g": "m",
+      "st": "похо́д",
+      "tr": "sayr, piyoda sayohat",
+      "a1": [
+        "Летом мы ходили в поход.",
+        "Yozda biz sayrga chiqdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "идти в поход",
+      "p": "phrase",
+      "st": "идти́ в похо́д",
+      "tr": "sayrga chiqmoq",
+      "a1": [
+        "Завтра мы идём в поход.",
+        "Ertaga biz sayrga chiqamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "на природе",
+      "p": "phrase",
+      "st": "на приро́де",
+      "tr": "tabiat qo'ynida",
+      "a1": [
+        "Мы отдыхали на природе.",
+        "Biz tabiat qo'ynida dam oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свежий воздух",
+      "p": "phrase",
+      "st": "све́жий во́здух",
+      "tr": "toza havo",
+      "a1": [
+        "В лесу свежий воздух.",
+        "O'rmonda havo toza."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "костёр",
+      "p": "noun",
+      "g": "m",
+      "st": "костёр",
+      "tr": "gulxan",
+      "a1": [
+        "Вечером мы сидели у костра.",
+        "Kechqurun biz gulxan yonida o'tirdik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разжигать",
+      "p": "verb",
+      "st": "разжига́ть",
+      "tr": "yoqmoq, alangalatmoq",
+      "a1": [
+        "Папа разжигает костёр.",
+        "Dadam gulxan yoqyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разжечь",
+        "uz": "yoqmoq",
+        "pres": [
+          "разжигаю",
+          "разжигаешь",
+          "разжигает",
+          "разжигаем",
+          "разжигаете",
+          "разжигают"
+        ],
+        "past": [
+          "разжигал",
+          "разжигала",
+          "разжигало",
+          "разжигали"
+        ]
+      }
+    },
+    {
+      "w": "разжечь",
+      "p": "verb",
+      "st": "разже́чь",
+      "tr": "yoqmoq, alangalatmoq",
+      "a1": [
+        "Я быстро разжёг огонь.",
+        "Men tezda olov yoqdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "разжигать",
+        "uz": "yoqmoq",
+        "fut": [
+          "разожгу",
+          "разожжёшь",
+          "разожжёт",
+          "разожжём",
+          "разожжёте",
+          "разожгут"
+        ],
+        "past": [
+          "разжёг",
+          "разожгла",
+          "разожгло",
+          "разожгли"
+        ]
+      }
+    },
+    {
+      "w": "потушить",
+      "p": "verb",
+      "st": "потуши́ть",
+      "tr": "o'chirmoq",
+      "a1": [
+        "Мы потушили костёр.",
+        "Biz gulxanni o'chirdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "тушить",
+        "uz": "o'chirmoq",
+        "fut": [
+          "потушу",
+          "потушишь",
+          "потушит",
+          "потушим",
+          "потушите",
+          "потушат"
+        ],
+        "past": [
+          "потушил",
+          "потушила",
+          "потушило",
+          "потушили"
+        ]
+      }
+    },
+    {
+      "w": "хворост",
+      "p": "noun",
+      "g": "m",
+      "st": "хво́рост",
+      "tr": "quruq shox-shabba",
+      "a1": [
+        "Дети несут хворост.",
+        "Bolalar quruq shox-shabba olib kelyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спичка",
+      "p": "noun",
+      "g": "f",
+      "st": "спи́чка",
+      "tr": "gugurt (cho'pi)",
+      "a1": [
+        "У тебя есть спички?",
+        "Senda gugurt bormi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зажигалка",
+      "p": "noun",
+      "g": "f",
+      "st": "зажига́лка",
+      "tr": "zajigalka, chaqmoq",
+      "a1": [
+        "Возьми зажигалку в поход.",
+        "Sayrga zajigalka olib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пламя",
+      "p": "noun",
+      "g": "n",
+      "st": "пла́мя",
+      "tr": "alanga, olov",
+      "a1": [
+        "Пламя было очень яркое.",
+        "Alanga juda yorqin edi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "искра",
+      "p": "noun",
+      "g": "f",
+      "st": "и́скра",
+      "tr": "uchqun",
+      "a1": [
+        "Из костра летят искры.",
+        "Gulxandan uchqunlar uchyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пепел",
+      "p": "noun",
+      "g": "m",
+      "st": "пе́пел",
+      "tr": "kul",
+      "a1": [
+        "Пепел ещё тёплый.",
+        "Kul hali iliq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уголь",
+      "p": "noun",
+      "g": "m",
+      "st": "у́голь",
+      "tr": "ko'mir, cho'g'",
+      "a1": [
+        "Уголь ещё горячий.",
+        "Ko'mir hali issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мангал",
+      "p": "noun",
+      "g": "m",
+      "st": "манга́л",
+      "tr": "mangal",
+      "a1": [
+        "Мы купили новый мангал.",
+        "Biz yangi mangal sotib oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "котелок",
+      "p": "noun",
+      "g": "m",
+      "st": "котело́к",
+      "tr": "qozoncha (sayr qozoni)",
+      "a1": [
+        "Суп варится в котелке.",
+        "Sho'rva qozonchada qaynayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горелка",
+      "p": "noun",
+      "g": "f",
+      "st": "горе́лка",
+      "tr": "gorelka (sayr plitasi)",
+      "a1": [
+        "Мы готовим на горелке.",
+        "Biz gorelkada ovqat pishiramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "грибник",
+      "p": "noun",
+      "g": "m",
+      "st": "грибни́к",
+      "tr": "qo'ziqorin teruvchi",
+      "a1": [
+        "Грибник идёт в лес.",
+        "Qo'ziqorin teruvchi o'rmonga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "белый гриб",
+      "p": "noun",
+      "g": "m",
+      "st": "бе́лый гриб",
+      "tr": "oq qo'ziqorin",
+      "a1": [
+        "Я нашёл белый гриб!",
+        "Men oq qo'ziqorin topdim!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подосиновик",
+      "p": "noun",
+      "g": "m",
+      "st": "подоси́новик",
+      "tr": "qizil qalpoqli qo'ziqorin",
+      "a1": [
+        "Подосиновик растёт под осиной.",
+        "Qizil qalpoqli qo'ziqorin terak tagida o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подберёзовик",
+      "p": "noun",
+      "g": "m",
+      "st": "подберёзовик",
+      "tr": "qayin qo'ziqorini",
+      "a1": [
+        "Под берёзой растёт подберёзовик.",
+        "Qayin tagida qayin qo'ziqorini o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лисичка",
+      "p": "noun",
+      "g": "f",
+      "st": "лиси́чка",
+      "tr": "sariq qo'ziqorin (lisichka)",
+      "a1": [
+        "Лисички жёлтые и вкусные.",
+        "Lisichkalar sariq va mazali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мухомор",
+      "p": "noun",
+      "g": "m",
+      "st": "мухомо́р",
+      "tr": "zaharli qo'ziqorin (muxomor)",
+      "a1": [
+        "Мухомор нельзя есть.",
+        "Muxomorni yeb bo'lmaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опёнок",
+      "p": "noun",
+      "g": "m",
+      "st": "опёнок",
+      "tr": "to'nka qo'ziqorini",
+      "a1": [
+        "Это вкусный опёнок.",
+        "Bu mazali to'nka qo'ziqorini."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сыроежка",
+      "p": "noun",
+      "g": "f",
+      "st": "сырое́жка",
+      "tr": "siroyejka qo'ziqorini",
+      "a1": [
+        "Сыроежка — съедобный гриб.",
+        "Siroyejka — yeyiladigan qo'ziqorin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "съедобный",
+      "p": "adjective",
+      "st": "съедо́бный",
+      "tr": "yeyiladigan",
+      "a1": [
+        "Этот гриб съедобный.",
+        "Bu qo'ziqorin yeyiladigan."
+      ],
+      "syn": [],
+      "ant": [
+        "несъедобный"
+      ]
+    },
+    {
+      "w": "несъедобный",
+      "p": "adjective",
+      "st": "несъедо́бный",
+      "tr": "yeyilmaydigan",
+      "a1": [
+        "Этот гриб несъедобный.",
+        "Bu qo'ziqorin yeyilmaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "съедобный"
+      ]
+    },
+    {
+      "w": "корзина",
+      "p": "noun",
+      "g": "f",
+      "st": "корзи́на",
+      "tr": "savat",
+      "a1": [
+        "Корзина полна грибов.",
+        "Savat qo'ziqoringa to'la."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тропа",
+      "p": "noun",
+      "g": "f",
+      "st": "тропа́",
+      "tr": "so'qmoq, yo'lak",
+      "a1": [
+        "Тропа идёт в горы.",
+        "So'qmoq tog'larga boradi."
+      ],
+      "syn": [
+        "тропинка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "тропинка",
+      "p": "noun",
+      "g": "f",
+      "st": "тропи́нка",
+      "tr": "so'qmoqcha, yo'lak",
+      "a1": [
+        "Мы идём по тропинке.",
+        "Biz so'qmoqdan ketyapmiz."
+      ],
+      "syn": [
+        "тропа"
+      ],
+      "ant": []
+    },
+    {
+      "w": "спуск",
+      "p": "noun",
+      "g": "m",
+      "st": "спуск",
+      "tr": "tushish, nishablik",
+      "a1": [
+        "Спуск был трудный.",
+        "Tushish qiyin bo'ldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пик",
+      "p": "noun",
+      "g": "m",
+      "st": "пик",
+      "tr": "cho'qqi",
+      "a1": [
+        "Этот пик очень высокий.",
+        "Bu cho'qqi juda baland."
+      ],
+      "syn": [
+        "вершина"
+      ],
+      "ant": []
+    },
+    {
+      "w": "пропасть",
+      "p": "noun",
+      "g": "f",
+      "st": "про́пасть",
+      "tr": "tubsiz jarlik",
+      "a1": [
+        "Внизу глубокая пропасть.",
+        "Pastda chuqur jarlik bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лавина",
+      "p": "noun",
+      "g": "f",
+      "st": "лави́на",
+      "tr": "ko'chki, qor ko'chkisi",
+      "a1": [
+        "В горах сошла лавина.",
+        "Tog'larda qor ko'chkisi tushdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "альпинист",
+      "p": "noun",
+      "g": "m",
+      "st": "альпини́ст",
+      "tr": "alpinist",
+      "a1": [
+        "Альпинист поднялся на вершину.",
+        "Alpinist cho'qqiga chiqdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "альпинизм",
+      "p": "noun",
+      "g": "m",
+      "st": "альпини́зм",
+      "tr": "alpinizm",
+      "a1": [
+        "Альпинизм — опасный спорт.",
+        "Alpinizm — xavfli sport."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "снаряжение",
+      "p": "noun",
+      "g": "n",
+      "st": "снаряже́ние",
+      "tr": "jihozlar, anjomlar",
+      "a1": [
+        "Проверь своё снаряжение.",
+        "O'z jihozlaringni tekshir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "спальник",
+      "p": "noun",
+      "g": "m",
+      "st": "спа́льник",
+      "tr": "uyqu xaltasi",
+      "a1": [
+        "В спальнике тепло.",
+        "Uyqu xaltasida issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коврик",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́врик",
+      "tr": "gilamcha, to'shama",
+      "a1": [
+        "Положи коврик в палатку.",
+        "Gilamchani chodirga qo'y."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гамак",
+      "p": "noun",
+      "g": "m",
+      "st": "гама́к",
+      "tr": "gamak, osma to'r karavot",
+      "a1": [
+        "Я сплю в гамаке.",
+        "Men gamakda uxlayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фонарик",
+      "p": "noun",
+      "g": "m",
+      "st": "фона́рик",
+      "tr": "fonar, cho'ntak chirog'i",
+      "a1": [
+        "Ночью нужен фонарик.",
+        "Kechasi fonar kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "компас",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́мпас",
+      "tr": "kompas",
+      "a1": [
+        "Компас показывает север.",
+        "Kompas shimolni ko'rsatadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "верёвка",
+      "p": "noun",
+      "g": "f",
+      "st": "верёвка",
+      "tr": "arqon",
+      "a1": [
+        "У нас есть длинная верёвка.",
+        "Bizda uzun arqon bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фляга",
+      "p": "noun",
+      "g": "f",
+      "st": "фля́га",
+      "tr": "flyaga, suv idishi",
+      "a1": [
+        "Во фляге холодная вода.",
+        "Flyagada sovuq suv bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дождевик",
+      "p": "noun",
+      "g": "m",
+      "st": "дождеви́к",
+      "tr": "yomg'irpo'sh",
+      "a1": [
+        "Надень дождевик, идёт дождь.",
+        "Yomg'irpo'sh kiy, yomg'ir yog'yapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бинокль",
+      "p": "noun",
+      "g": "m",
+      "st": "бино́кль",
+      "tr": "durbin",
+      "a1": [
+        "Я смотрю в бинокль.",
+        "Men durbin bilan qarayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каска",
+      "p": "noun",
+      "g": "f",
+      "st": "ка́ска",
+      "tr": "kaska, dubulg'a",
+      "a1": [
+        "Альпинист надел каску.",
+        "Alpinist kaska kiydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "консервы",
+      "p": "noun",
+      "g": "pl",
+      "st": "консе́рвы",
+      "tr": "konserva",
+      "a1": [
+        "Мы взяли консервы и хлеб.",
+        "Biz konserva va non oldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тушёнка",
+      "p": "noun",
+      "g": "f",
+      "st": "тушёнка",
+      "tr": "dimlangan go'sht konservasi",
+      "a1": [
+        "На ужин у нас тушёнка.",
+        "Kechki ovqatga bizda go'sht konservasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "привал",
+      "p": "noun",
+      "g": "m",
+      "st": "прива́л",
+      "tr": "dam olish to'xtashi, qo'nalg'a",
+      "a1": [
+        "Сделаем привал у реки.",
+        "Daryo bo'yida to'xtab dam olamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ночлег",
+      "p": "noun",
+      "g": "m",
+      "st": "ночле́г",
+      "tr": "tunash joyi, tunash",
+      "a1": [
+        "Мы ищем место для ночлега.",
+        "Biz tunash uchun joy qidiryapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лагерь",
+      "p": "noun",
+      "g": "m",
+      "st": "ла́герь",
+      "tr": "lager, qarorgoh",
+      "a1": [
+        "Наш лагерь у озера.",
+        "Bizning lagerimiz ko'l bo'yida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кемпинг",
+      "p": "noun",
+      "g": "m",
+      "st": "ке́мпинг",
+      "tr": "kemping",
+      "a1": [
+        "Мы живём в кемпинге.",
+        "Biz kempingda yashayapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "турбаза",
+      "p": "noun",
+      "g": "f",
+      "st": "турба́за",
+      "tr": "turbaza, sayyohlar bazasi",
+      "a1": [
+        "Турбаза стоит в горах.",
+        "Turbaza tog'larda joylashgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шалаш",
+      "p": "noun",
+      "g": "m",
+      "st": "шала́ш",
+      "tr": "kapa, chayla",
+      "a1": [
+        "Дети построили шалаш.",
+        "Bolalar kapa qurishdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ставить палатку",
+      "p": "phrase",
+      "st": "ста́вить пала́тку",
+      "tr": "chodir tikmoq",
+      "a1": [
+        "Мы ставим палатку у реки.",
+        "Biz daryo bo'yida chodir tikyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ночевать",
+      "p": "verb",
+      "st": "ночева́ть",
+      "tr": "tunamoq",
+      "a1": [
+        "Мы ночуем в палатке.",
+        "Biz chodirda tunayapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "переночевать",
+        "uz": "tunamoq",
+        "pres": [
+          "ночую",
+          "ночуешь",
+          "ночует",
+          "ночуем",
+          "ночуете",
+          "ночуют"
+        ],
+        "past": [
+          "ночевал",
+          "ночевала",
+          "ночевало",
+          "ночевали"
+        ]
+      }
+    },
+    {
+      "w": "переночевать",
+      "p": "verb",
+      "st": "переночева́ть",
+      "tr": "tunab qolmoq",
+      "a1": [
+        "Мы переночевали в лесу.",
+        "Biz o'rmonda tunab qoldik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "ночевать",
+        "uz": "tunab qolmoq",
+        "fut": [
+          "переночую",
+          "переночуешь",
+          "переночует",
+          "переночуем",
+          "переночуете",
+          "переночуют"
+        ],
+        "past": [
+          "переночевал",
+          "переночевала",
+          "переночевало",
+          "переночевали"
+        ]
+      }
+    },
+    {
+      "w": "блуждать",
+      "p": "verb",
+      "st": "блужда́ть",
+      "tr": "adashib yurmoq, kezmoq",
+      "a1": [
+        "Мы долго блуждали по лесу.",
+        "Biz uzoq vaqt o'rmonda adashib yurdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "adashib yurmoq",
+        "pres": [
+          "блуждаю",
+          "блуждаешь",
+          "блуждает",
+          "блуждаем",
+          "блуждаете",
+          "блуждают"
+        ],
+        "past": [
+          "блуждал",
+          "блуждала",
+          "блуждало",
+          "блуждали"
+        ]
+      }
+    },
+    {
+      "w": "подняться",
+      "p": "verb",
+      "st": "подня́ться",
+      "tr": "ko'tarilmoq, chiqmoq",
+      "a1": [
+        "Мы поднялись на гору.",
+        "Biz tog'ga chiqdik."
+      ],
+      "syn": [],
+      "ant": [
+        "спуститься"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "подниматься",
+        "uz": "chiqmoq",
+        "fut": [
+          "поднимусь",
+          "поднимешься",
+          "поднимется",
+          "поднимемся",
+          "подниметесь",
+          "поднимутся"
+        ],
+        "past": [
+          "поднялся",
+          "поднялась",
+          "поднялось",
+          "поднялись"
+        ]
+      }
+    },
+    {
+      "w": "спускаться",
+      "p": "verb",
+      "st": "спуска́ться",
+      "tr": "tushmoq",
+      "a1": [
+        "Мы спускаемся с горы.",
+        "Biz tog'dan tushyapmiz."
+      ],
+      "syn": [],
+      "ant": [
+        "подниматься"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "спуститься",
+        "uz": "tushmoq",
+        "pres": [
+          "спускаюсь",
+          "спускаешься",
+          "спускается",
+          "спускаемся",
+          "спускаетесь",
+          "спускаются"
+        ],
+        "past": [
+          "спускался",
+          "спускалась",
+          "спускалось",
+          "спускались"
+        ]
+      }
+    },
+    {
+      "w": "спуститься",
+      "p": "verb",
+      "st": "спусти́ться",
+      "tr": "tushmoq",
+      "a1": [
+        "Вечером мы спустились вниз.",
+        "Kechqurun biz pastga tushdik."
+      ],
+      "syn": [],
+      "ant": [
+        "подняться"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "спускаться",
+        "uz": "tushmoq",
+        "fut": [
+          "спущусь",
+          "спустишься",
+          "спустится",
+          "спустимся",
+          "спуститесь",
+          "спустятся"
+        ],
+        "past": [
+          "спустился",
+          "спустилась",
+          "спустилось",
+          "спустились"
+        ]
+      }
+    },
+    {
+      "w": "карабкаться",
+      "p": "verb",
+      "st": "кара́бкаться",
+      "tr": "tirmashib chiqmoq",
+      "a1": [
+        "Мальчик карабкается на скалу.",
+        "Bola qoyaga tirmashib chiqyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "tirmashib chiqmoq",
+        "pres": [
+          "карабкаюсь",
+          "карабкаешься",
+          "карабкается",
+          "карабкаемся",
+          "карабкаетесь",
+          "карабкаются"
+        ],
+        "past": [
+          "карабкался",
+          "карабкалась",
+          "карабкалось",
+          "карабкались"
+        ]
+      }
+    },
+    {
+      "w": "бревно",
+      "p": "noun",
+      "g": "n",
+      "st": "бревно́",
+      "tr": "xoda, g'o'la",
+      "a1": [
+        "У костра лежит бревно.",
+        "Gulxan yonida xoda yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поляна",
+      "p": "noun",
+      "g": "f",
+      "st": "поля́на",
+      "tr": "o'rmon ochiq maydoni, yalanglik",
+      "a1": [
+        "На поляне много цветов.",
+        "Yalanglikda gullar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "опушка",
+      "p": "noun",
+      "g": "f",
+      "st": "опу́шка",
+      "tr": "o'rmon cheti",
+      "a1": [
+        "Мы отдыхаем на опушке.",
+        "Biz o'rmon chetida dam olyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чаща",
+      "p": "noun",
+      "g": "f",
+      "st": "ча́ща",
+      "tr": "changalzor, o'rmon qalin joyi",
+      "a1": [
+        "В чаще темно.",
+        "Changalzorda qorong'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бор",
+      "p": "noun",
+      "g": "m",
+      "st": "бор",
+      "tr": "qarag'ayzor",
+      "a1": [
+        "Мы гуляли в сосновом бору.",
+        "Biz qarag'ayzorda sayr qildik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "заросли",
+      "p": "noun",
+      "g": "pl",
+      "st": "за́росли",
+      "tr": "changalzor, chakalakzor",
+      "a1": [
+        "Тропа идёт через заросли.",
+        "So'qmoq chakalakzor orqali o'tadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "муравейник",
+      "p": "noun",
+      "g": "m",
+      "st": "мураве́йник",
+      "tr": "chumoli uyasi",
+      "a1": [
+        "Под деревом большой муравейник.",
+        "Daraxt tagida katta chumoli uyasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клещ",
+      "p": "noun",
+      "g": "m",
+      "st": "клещ",
+      "tr": "kana",
+      "a1": [
+        "В лесу есть клещи.",
+        "O'rmonda kanalar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "охотник",
+      "p": "noun",
+      "g": "m",
+      "st": "охо́тник",
+      "tr": "ovchi",
+      "a1": [
+        "Охотник идёт в лес.",
+        "Ovchi o'rmonga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "охота",
+      "p": "noun",
+      "g": "f",
+      "st": "охо́та",
+      "tr": "ov",
+      "a1": [
+        "Папа любит охоту.",
+        "Dadam ovni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "след",
+      "p": "noun",
+      "g": "m",
+      "st": "след",
+      "tr": "iz",
+      "a1": [
+        "На снегу следы зайца.",
+        "Qorda quyon izlari bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проводник",
+      "p": "noun",
+      "g": "m",
+      "st": "проводни́к",
+      "tr": "yo'lboshchi, gid",
+      "a1": [
+        "Проводник знает дорогу.",
+        "Yo'lboshchi yo'lni biladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "эхо",
+      "p": "noun",
+      "g": "n",
+      "st": "э́хо",
+      "tr": "aks-sado",
+      "a1": [
+        "В горах громкое эхо.",
+        "Tog'larda aks-sado baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лесной",
+      "p": "adjective",
+      "st": "лесно́й",
+      "tr": "o'rmon (sifat), o'rmonga oid",
+      "a1": [
+        "Это лесная дорога.",
+        "Bu o'rmon yo'li."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "густой",
+      "p": "adjective",
+      "st": "густо́й",
+      "tr": "qalin, zich",
+      "a1": [
+        "Здесь густой лес.",
+        "Bu yerda o'rmon qalin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дремучий",
+      "p": "adjective",
+      "st": "дрему́чий",
+      "tr": "qalin, qorong'i (o'rmon)",
+      "a1": [
+        "Это дремучий лес.",
+        "Bu qalin, qorong'i o'rmon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "походный",
+      "p": "adjective",
+      "st": "похо́дный",
+      "tr": "sayr uchun mo'ljallangan, dala",
+      "a1": [
+        "У нас походная кухня.",
+        "Bizda dala oshxonasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "непроходимый",
+      "p": "adjective",
+      "st": "непроходи́мый",
+      "tr": "o'tib bo'lmaydigan",
+      "a1": [
+        "Здесь непроходимый лес.",
+        "Bu yerda o'tib bo'lmaydigan o'rmon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скользкий",
+      "p": "adjective",
+      "st": "ско́льзкий",
+      "tr": "sirpanchiq",
+      "a1": [
+        "Тропа мокрая и скользкая.",
+        "So'qmoq ho'l va sirpanchiq."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "вершина": {
+      "p": "noun",
+      "g": "f",
+      "st": "верши́на",
+      "tr": "cho'qqi"
+    },
+    "подниматься": {
+      "p": "verb",
+      "st": "поднима́ться",
+      "tr": "ko'tarilmoq, chiqmoq"
+    }
+  }
+}

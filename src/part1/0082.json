@@ -1,0 +1,1721 @@
+{
+  "slug": "market-and-bazaar",
+  "title": "Рынок и базар",
+  "title_uz": "Bozor",
+  "desc": "At the bazaar: stalls and sellers, weighing and kilos, bargaining and prices, fresh herbs, spices and dried fruit.",
+  "words": [
+    {
+      "w": "прилавок",
+      "p": "noun",
+      "g": "m",
+      "st": "прила́вок",
+      "tr": "peshtaxta, rasta",
+      "a1": [
+        "На прилавке лежат яблоки.",
+        "Peshtaxtada olmalar yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торговка",
+      "p": "noun",
+      "g": "f",
+      "st": "торго́вка",
+      "tr": "savdogar ayol, bozorchi ayol",
+      "a1": [
+        "Торговка продаёт зелень.",
+        "Bozorchi ayol ko'kat sotyapti."
+      ],
+      "syn": [
+        "продавщица"
+      ],
+      "ant": []
+    },
+    {
+      "w": "гиря",
+      "p": "noun",
+      "g": "f",
+      "st": "ги́ря",
+      "tr": "tarozi toshi",
+      "a1": [
+        "Гиря лежит на весах.",
+        "Tarozi toshi tarozida yotibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полкило",
+      "p": "noun",
+      "g": "n",
+      "st": "полкило́",
+      "tr": "yarim kilo",
+      "a1": [
+        "Дайте полкило изюма.",
+        "Yarim kilo mayiz bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кило",
+      "p": "noun",
+      "g": "n",
+      "st": "кило́",
+      "tr": "kilo",
+      "a1": [
+        "Мне кило яблок, пожалуйста.",
+        "Menga bir kilo olma, iltimos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торг",
+      "p": "noun",
+      "g": "m",
+      "st": "торг",
+      "tr": "savdolashish",
+      "a1": [
+        "На базаре идёт торг.",
+        "Bozorda savdolashish ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кулёк",
+      "p": "noun",
+      "g": "m",
+      "st": "кулёк",
+      "tr": "qog'oz xalta",
+      "a1": [
+        "Дайте кулёк семечек.",
+        "Bir xalta pista bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ряд",
+      "p": "noun",
+      "g": "m",
+      "st": "ряд",
+      "tr": "qator, rasta",
+      "a1": [
+        "Мясо продают в этом ряду.",
+        "Go'sht shu rastada sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мясной ряд",
+      "p": "phrase",
+      "st": "мясно́й ряд",
+      "tr": "go'sht rastasi",
+      "a1": [
+        "Мясной ряд справа.",
+        "Go'sht rastasi o'ng tomonda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крытый рынок",
+      "p": "phrase",
+      "st": "кры́тый ры́нок",
+      "tr": "yopiq bozor",
+      "a1": [
+        "Зимой мы ходим на крытый рынок.",
+        "Qishda biz yopiq bozorga boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оптовый рынок",
+      "p": "phrase",
+      "st": "опто́вый ры́нок",
+      "tr": "ulgurji bozor",
+      "a1": [
+        "Оптовый рынок открывается рано.",
+        "Ulgurji bozor erta ochiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ларёк",
+      "p": "noun",
+      "g": "m",
+      "st": "ларёк",
+      "tr": "do'koncha",
+      "a1": [
+        "Он работает в ларьке.",
+        "U do'konchada ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "навес",
+      "p": "noun",
+      "g": "m",
+      "st": "наве́с",
+      "tr": "soyabon, ayvon",
+      "a1": [
+        "Продавцы стоят под навесом.",
+        "Sotuvchilar soyabon ostida turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "специи",
+      "p": "noun",
+      "g": "pl",
+      "st": "спе́ции",
+      "tr": "ziravorlar",
+      "a1": [
+        "Здесь продают специи.",
+        "Bu yerda ziravorlar sotiladi."
+      ],
+      "syn": [
+        "приправа"
+      ],
+      "ant": []
+    },
+    {
+      "w": "лавровый лист",
+      "p": "phrase",
+      "st": "лавро́вый лист",
+      "tr": "dafna bargi",
+      "a1": [
+        "Купи лавровый лист.",
+        "Dafna bargi sotib ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кишмиш",
+      "p": "noun",
+      "g": "m",
+      "st": "кишми́ш",
+      "tr": "kishmish, mayiz",
+      "a1": [
+        "Кишмиш очень сладкий.",
+        "Kishmish juda shirin."
+      ],
+      "syn": [
+        "изюм"
+      ],
+      "ant": []
+    },
+    {
+      "w": "урюк",
+      "p": "noun",
+      "g": "m",
+      "st": "урю́к",
+      "tr": "o'rik qoqisi",
+      "a1": [
+        "Бабушка любит урюк.",
+        "Buvim o'rik qoqisini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сорт",
+      "p": "noun",
+      "g": "m",
+      "st": "сорт",
+      "tr": "nav",
+      "a1": [
+        "Это лучший сорт яблок.",
+        "Bu olmaning eng yaxshi navi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "связка",
+      "p": "noun",
+      "g": "f",
+      "st": "свя́зка",
+      "tr": "bog'lam, shoda",
+      "a1": [
+        "Я купил связку лука.",
+        "Men bir bog'lam piyoz sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кучка",
+      "p": "noun",
+      "g": "f",
+      "st": "ку́чка",
+      "tr": "uyum, to'p",
+      "a1": [
+        "Эта кучка картошки дешёвая.",
+        "Bu bir uyum kartoshka arzon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горсть",
+      "p": "noun",
+      "g": "f",
+      "st": "го́рсть",
+      "tr": "hovuch",
+      "a1": [
+        "Он дал мне горсть орехов.",
+        "U menga bir hovuch yong'oq berdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "барахолка",
+      "p": "noun",
+      "g": "f",
+      "st": "барахо́лка",
+      "tr": "eski buyumlar bozori, tolkuchka",
+      "a1": [
+        "Он купил часы на барахолке.",
+        "U soatni tolkuchkadan sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зазывала",
+      "p": "noun",
+      "g": "m",
+      "st": "зазыва́ла",
+      "tr": "xaridor chaqiruvchi",
+      "a1": [
+        "Зазывала громко кричит.",
+        "Xaridor chaqiruvchi baland ovozda baqiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бакалея",
+      "p": "noun",
+      "g": "f",
+      "st": "бакале́я",
+      "tr": "baqqollik mollari",
+      "a1": [
+        "Отдел бакалеи там.",
+        "Baqqollik bo'limi u yerda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соленья",
+      "p": "noun",
+      "g": "pl",
+      "st": "соле́нья",
+      "tr": "tuzlamalar",
+      "a1": [
+        "Бабушка продаёт соленья.",
+        "Buvim tuzlama sotadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "базарный",
+      "p": "adjective",
+      "st": "база́рный",
+      "tr": "bozor (sifat), bozorga oid",
+      "a1": [
+        "Сегодня базарный день.",
+        "Bugun bozor kuni."
+      ],
+      "syn": [
+        "рыночный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сушёный",
+      "p": "adjective",
+      "st": "сушёный",
+      "tr": "quritilgan",
+      "a1": [
+        "Я люблю сушёные абрикосы.",
+        "Men quritilgan o'rikni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "свежий"
+      ]
+    },
+    {
+      "w": "маринованный",
+      "p": "adjective",
+      "st": "маринова́нный",
+      "tr": "marinadlangan",
+      "a1": [
+        "Это маринованные огурцы.",
+        "Bu marinadlangan bodringlar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "привозной",
+      "p": "adjective",
+      "st": "привозно́й",
+      "tr": "chetdan keltirilgan",
+      "a1": [
+        "Эти помидоры привозные.",
+        "Bu pomidorlar chetdan keltirilgan."
+      ],
+      "syn": [],
+      "ant": [
+        "местный"
+      ]
+    },
+    {
+      "w": "импортный",
+      "p": "adjective",
+      "st": "импо́ртный",
+      "tr": "chet eldan keltirilgan, import",
+      "a1": [
+        "Это импортный сыр.",
+        "Bu chet el pishlog'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "отборный",
+      "p": "adjective",
+      "st": "отбо́рный",
+      "tr": "saralangan",
+      "a1": [
+        "Здесь отборные яблоки.",
+        "Bu yerda saralangan olmalar."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перезрелый",
+      "p": "adjective",
+      "st": "перезре́лый",
+      "tr": "haddan tashqari pishgan",
+      "a1": [
+        "Эти бананы перезрелые.",
+        "Bu bananlar haddan tashqari pishib ketgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "недозрелый",
+      "p": "adjective",
+      "st": "недозре́лый",
+      "tr": "g'o'r, chala pishgan",
+      "a1": [
+        "Этот арбуз недозрелый.",
+        "Bu tarvuz g'o'r."
+      ],
+      "syn": [],
+      "ant": [
+        "зрелый"
+      ]
+    },
+    {
+      "w": "торговаться",
+      "p": "verb",
+      "st": "торгова́ться",
+      "tr": "savdolashmoq",
+      "a1": [
+        "Мама любит торговаться.",
+        "Onam savdolashishni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поторговаться",
+        "uz": "savdolashmoq",
+        "pres": [
+          "торгуюсь",
+          "торгуешься",
+          "торгуется",
+          "торгуемся",
+          "торгуетесь",
+          "торгуются"
+        ],
+        "past": [
+          "торговался",
+          "торговалась",
+          "торговалось",
+          "торговались"
+        ]
+      }
+    },
+    {
+      "w": "поторговаться",
+      "p": "verb",
+      "st": "поторгова́ться",
+      "tr": "biroz savdolashmoq",
+      "a1": [
+        "Я поторговался с продавцом.",
+        "Men sotuvchi bilan savdolashdim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "торговаться",
+        "uz": "savdolashib olmoq",
+        "fut": [
+          "поторгуюсь",
+          "поторгуешься",
+          "поторгуется",
+          "поторгуемся",
+          "поторгуетесь",
+          "поторгуются"
+        ],
+        "past": [
+          "поторговался",
+          "поторговалась",
+          "поторговалось",
+          "поторговались"
+        ]
+      }
+    },
+    {
+      "w": "обвешивать",
+      "p": "verb",
+      "st": "обве́шивать",
+      "tr": "kam tortmoq (tarozida aldamoq)",
+      "a1": [
+        "Этот продавец обвешивает людей.",
+        "Bu sotuvchi odamlarga kam tortadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "обвесить",
+        "uz": "kam tortmoq",
+        "pres": [
+          "обвешиваю",
+          "обвешиваешь",
+          "обвешивает",
+          "обвешиваем",
+          "обвешиваете",
+          "обвешивают"
+        ],
+        "past": [
+          "обвешивал",
+          "обвешивала",
+          "обвешивало",
+          "обвешивали"
+        ]
+      }
+    },
+    {
+      "w": "обвесить",
+      "p": "verb",
+      "st": "обве́сить",
+      "tr": "kam tortib bermoq",
+      "a1": [
+        "Меня обвесили на рынке.",
+        "Bozorda menga kam tortib berishdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "обвешивать",
+        "uz": "kam tortib bermoq",
+        "fut": [
+          "обвешу",
+          "обвесишь",
+          "обвесит",
+          "обвесим",
+          "обвесите",
+          "обвесят"
+        ],
+        "past": [
+          "обвесил",
+          "обвесила",
+          "обвесило",
+          "обвесили"
+        ]
+      }
+    },
+    {
+      "w": "сбросить",
+      "p": "verb",
+      "st": "сбро́сить",
+      "tr": "(narxni) tushirmoq",
+      "a1": [
+        "Продавец сбросил цену.",
+        "Sotuvchi narxni tushirdi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сбрасывать",
+        "uz": "tushirmoq",
+        "fut": [
+          "сброшу",
+          "сбросишь",
+          "сбросит",
+          "сбросим",
+          "сбросите",
+          "сбросят"
+        ],
+        "past": [
+          "сбросил",
+          "сбросила",
+          "сбросило",
+          "сбросили"
+        ]
+      }
+    },
+    {
+      "w": "заворачивать",
+      "p": "verb",
+      "st": "завора́чивать",
+      "tr": "o'ramoq",
+      "a1": [
+        "Продавец заворачивает мясо в бумагу.",
+        "Sotuvchi go'shtni qog'ozga o'rayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "завернуть",
+        "uz": "o'ramoq",
+        "pres": [
+          "заворачиваю",
+          "заворачиваешь",
+          "заворачивает",
+          "заворачиваем",
+          "заворачиваете",
+          "заворачивают"
+        ],
+        "past": [
+          "заворачивал",
+          "заворачивала",
+          "заворачивало",
+          "заворачивали"
+        ]
+      }
+    },
+    {
+      "w": "зазывать",
+      "p": "verb",
+      "st": "зазыва́ть",
+      "tr": "chaqirmoq (xaridorlarni)",
+      "a1": [
+        "Продавцы зазывают покупателей.",
+        "Sotuvchilar xaridorlarni chaqirishyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "chaqirmoq",
+        "pres": [
+          "зазываю",
+          "зазываешь",
+          "зазывает",
+          "зазываем",
+          "зазываете",
+          "зазывают"
+        ],
+        "past": [
+          "зазывал",
+          "зазывала",
+          "зазывало",
+          "зазывали"
+        ]
+      }
+    },
+    {
+      "w": "перебирать",
+      "p": "verb",
+      "st": "перебира́ть",
+      "tr": "saralamoq, titkilamoq",
+      "a1": [
+        "Женщина перебирает помидоры.",
+        "Ayol pomidorlarni saralayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "перебрать",
+        "uz": "saralamoq",
+        "pres": [
+          "перебираю",
+          "перебираешь",
+          "перебирает",
+          "перебираем",
+          "перебираете",
+          "перебирают"
+        ],
+        "past": [
+          "перебирал",
+          "перебирала",
+          "перебирало",
+          "перебирали"
+        ]
+      }
+    },
+    {
+      "w": "переплатить",
+      "p": "verb",
+      "st": "переплати́ть",
+      "tr": "ortiqcha to'lamoq",
+      "a1": [
+        "Я переплатил за яблоки.",
+        "Men olma uchun ortiqcha to'ladim."
+      ],
+      "syn": [],
+      "ant": [
+        "сэкономить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "переплачивать",
+        "uz": "ortiqcha to'lamoq",
+        "fut": [
+          "переплачу",
+          "переплатишь",
+          "переплатит",
+          "переплатим",
+          "переплатите",
+          "переплатят"
+        ],
+        "past": [
+          "переплатил",
+          "переплатила",
+          "переплатило",
+          "переплатили"
+        ]
+      }
+    },
+    {
+      "w": "раскладывать",
+      "p": "verb",
+      "st": "раскла́дывать",
+      "tr": "terib qo'ymoq",
+      "a1": [
+        "Продавец раскладывает фрукты.",
+        "Sotuvchi mevalarni terib qo'yyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "разложить",
+        "uz": "terib qo'ymoq",
+        "pres": [
+          "раскладываю",
+          "раскладываешь",
+          "раскладывает",
+          "раскладываем",
+          "раскладываете",
+          "раскладывают"
+        ],
+        "past": [
+          "раскладывал",
+          "раскладывала",
+          "раскладывало",
+          "раскладывали"
+        ]
+      }
+    },
+    {
+      "w": "набрать",
+      "p": "verb",
+      "st": "набра́ть",
+      "tr": "yig'ib olmoq, to'ldirmoq",
+      "a1": [
+        "Я набрал полный пакет овощей.",
+        "Men bir xalta to'la sabzavot yig'ib oldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "набирать",
+        "uz": "yig'ib olmoq",
+        "fut": [
+          "наберу",
+          "наберёшь",
+          "наберёт",
+          "наберём",
+          "наберёте",
+          "наберут"
+        ],
+        "past": [
+          "набрал",
+          "набрала",
+          "набрало",
+          "набрали"
+        ]
+      }
+    },
+    {
+      "w": "в розницу",
+      "p": "phrase",
+      "st": "в ро́зницу",
+      "tr": "chakana",
+      "a1": [
+        "Здесь продают в розницу.",
+        "Bu yerda chakana sotiladi."
+      ],
+      "syn": [],
+      "ant": [
+        "оптом"
+      ]
+    },
+    {
+      "w": "на развес",
+      "p": "phrase",
+      "st": "на разве́с",
+      "tr": "tortib (sotiladigan)",
+      "a1": [
+        "Конфеты продают на развес.",
+        "Konfetlar tortib sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "почём",
+      "p": "adverb",
+      "st": "почём",
+      "tr": "necha pul(dan)",
+      "a1": [
+        "Почём ваши яблоки?",
+        "Olmangiz necha pul?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "недорого",
+      "p": "adverb",
+      "st": "недо́рого",
+      "tr": "arzon, qimmat emas",
+      "a1": [
+        "Здесь всё недорого.",
+        "Bu yerda hamma narsa arzon."
+      ],
+      "syn": [
+        "дёшево"
+      ],
+      "ant": [
+        "дорого"
+      ]
+    },
+    {
+      "w": "сколько стоит",
+      "p": "phrase",
+      "st": "ско́лько сто́ит",
+      "tr": "necha pul turadi",
+      "a1": [
+        "Сколько стоит дыня?",
+        "Qovun necha pul turadi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "толкучка",
+      "p": "noun",
+      "g": "f",
+      "st": "толку́чка",
+      "tr": "tolkuchka, eski buyumlar bozori",
+      "a1": [
+        "В воскресенье мы идём на толкучку.",
+        "Yakshanba kuni tolkuchkaga boramiz."
+      ],
+      "syn": [
+        "барахолка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "торговые ряды",
+      "p": "phrase",
+      "st": "торго́вые ряды́",
+      "tr": "savdo rastalari",
+      "a1": [
+        "Торговые ряды очень длинные.",
+        "Savdo rastalari juda uzun."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продуктовый рынок",
+      "p": "phrase",
+      "st": "продукто́вый ры́нок",
+      "tr": "oziq-ovqat bozori",
+      "a1": [
+        "Продуктовый рынок рядом с домом.",
+        "Oziq-ovqat bozori uy yonida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овощной рынок",
+      "p": "phrase",
+      "st": "овощно́й ры́нок",
+      "tr": "sabzavot bozori",
+      "a1": [
+        "Мама идёт на овощной рынок.",
+        "Onam sabzavot bozoriga ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фруктовый ряд",
+      "p": "phrase",
+      "st": "фрукто́вый ряд",
+      "tr": "meva rastasi",
+      "a1": [
+        "В фруктовом ряду много дынь.",
+        "Meva rastasida qovun ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рыбный ряд",
+      "p": "phrase",
+      "st": "ры́бный ряд",
+      "tr": "baliq rastasi",
+      "a1": [
+        "Рыбный ряд в конце рынка.",
+        "Baliq rastasi bozor oxirida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блошиный рынок",
+      "p": "phrase",
+      "st": "блоши́ный ры́нок",
+      "tr": "eski buyumlar bozori",
+      "a1": [
+        "Я люблю блошиный рынок.",
+        "Men eski buyumlar bozorini yaxshi ko'raman."
+      ],
+      "syn": [
+        "барахолка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "восточный базар",
+      "p": "phrase",
+      "st": "восто́чный база́р",
+      "tr": "sharq bozori",
+      "a1": [
+        "Восточный базар очень шумный.",
+        "Sharq bozori juda shovqinli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торговое место",
+      "p": "phrase",
+      "st": "торго́вое ме́сто",
+      "tr": "savdo joyi",
+      "a1": [
+        "У него хорошее торговое место.",
+        "Uning savdo joyi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лавка",
+      "p": "noun",
+      "g": "f",
+      "st": "ла́вка",
+      "tr": "do'koncha, lavka",
+      "a1": [
+        "В лавке продают чай.",
+        "Do'konchada choy sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лавочник",
+      "p": "noun",
+      "g": "m",
+      "st": "ла́вочник",
+      "tr": "do'kondor, baqqol",
+      "a1": [
+        "Лавочник открыл свою лавку.",
+        "Do'kondor do'konini ochdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "развал",
+      "p": "noun",
+      "g": "m",
+      "st": "разва́л",
+      "tr": "ochiq rasta (yoyib qo'yilgan mollar)",
+      "a1": [
+        "Я купил книгу на развале.",
+        "Men kitobni ochiq rastadan sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сколько с меня",
+      "p": "phrase",
+      "st": "ско́лько с меня́",
+      "tr": "qancha to'layman",
+      "a1": [
+        "Сколько с меня за всё?",
+        "Hammasi uchun qancha to'layman?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "без сдачи",
+      "p": "phrase",
+      "st": "без сда́чи",
+      "tr": "qaytimsiz, aniq pul bilan",
+      "a1": [
+        "Дайте деньги без сдачи.",
+        "Pulni qaytimsiz, aniq bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сбавить",
+      "p": "verb",
+      "st": "сба́вить",
+      "tr": "(narxni) kamaytirmoq",
+      "a1": [
+        "Сбавьте цену, пожалуйста.",
+        "Iltimos, narxni tushiring."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "сбавлять",
+        "uz": "kamaytirmoq",
+        "fut": [
+          "сбавлю",
+          "сбавишь",
+          "сбавит",
+          "сбавим",
+          "сбавите",
+          "сбавят"
+        ],
+        "past": [
+          "сбавил",
+          "сбавила",
+          "сбавило",
+          "сбавили"
+        ]
+      }
+    },
+    {
+      "w": "сбавлять",
+      "p": "verb",
+      "st": "сбавля́ть",
+      "tr": "(narxni) kamaytirmoq",
+      "a1": [
+        "Продавец не сбавляет цену.",
+        "Sotuvchi narxni kamaytirmayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сбавить",
+        "uz": "kamaytirmoq",
+        "pres": [
+          "сбавляю",
+          "сбавляешь",
+          "сбавляет",
+          "сбавляем",
+          "сбавляете",
+          "сбавляют"
+        ],
+        "past": [
+          "сбавлял",
+          "сбавляла",
+          "сбавляло",
+          "сбавляли"
+        ]
+      }
+    },
+    {
+      "w": "скинуть",
+      "p": "verb",
+      "st": "ски́нуть",
+      "tr": "(narxni) tushirmoq (so'zlashuv)",
+      "a1": [
+        "Скиньте немного, пожалуйста!",
+        "Biroz tushiring, iltimos!"
+      ],
+      "syn": [
+        "сбавить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "скидывать",
+        "uz": "tushirib bermoq",
+        "fut": [
+          "скину",
+          "скинешь",
+          "скинет",
+          "скинем",
+          "скинете",
+          "скинут"
+        ],
+        "past": [
+          "скинул",
+          "скинула",
+          "скинуло",
+          "скинули"
+        ]
+      }
+    },
+    {
+      "w": "сторговаться",
+      "p": "verb",
+      "st": "сторгова́ться",
+      "tr": "savdolashib kelishmoq",
+      "a1": [
+        "Мы сторговались с продавцом.",
+        "Biz sotuvchi bilan savdolashib kelishdik."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "",
+        "uz": "savdolashib kelishmoq",
+        "fut": [
+          "сторгуюсь",
+          "сторгуешься",
+          "сторгуется",
+          "сторгуемся",
+          "сторгуетесь",
+          "сторгуются"
+        ],
+        "past": [
+          "сторговался",
+          "сторговалась",
+          "сторговалось",
+          "сторговались"
+        ]
+      }
+    },
+    {
+      "w": "выторговать",
+      "p": "verb",
+      "st": "вы́торговать",
+      "tr": "savdolashib olmoq",
+      "a1": [
+        "Я выторговал хорошую цену.",
+        "Men savdolashib yaxshi narx oldim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "выторговывать",
+        "uz": "savdolashib olmoq",
+        "fut": [
+          "выторгую",
+          "выторгуешь",
+          "выторгует",
+          "выторгуем",
+          "выторгуете",
+          "выторгуют"
+        ],
+        "past": [
+          "выторговал",
+          "выторговала",
+          "выторговало",
+          "выторговали"
+        ]
+      }
+    },
+    {
+      "w": "отвесить",
+      "p": "verb",
+      "st": "отве́сить",
+      "tr": "tortib bermoq (tarozida)",
+      "a1": [
+        "Отвесьте мне килограмм риса.",
+        "Menga bir kilo guruch tortib bering."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "отвешивать",
+        "uz": "tortib bermoq",
+        "fut": [
+          "отвешу",
+          "отвесишь",
+          "отвесит",
+          "отвесим",
+          "отвесите",
+          "отвесят"
+        ],
+        "past": [
+          "отвесил",
+          "отвесила",
+          "отвесило",
+          "отвесили"
+        ]
+      }
+    },
+    {
+      "w": "навалом",
+      "p": "adverb",
+      "st": "навало́м",
+      "tr": "juda ko'p, uyum-uyum (so'zlashuv)",
+      "a1": [
+        "Яблок на рынке навалом.",
+        "Bozorda olma juda ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поштучно",
+      "p": "adverb",
+      "st": "пошту́чно",
+      "tr": "donalab",
+      "a1": [
+        "Лимоны продают поштучно.",
+        "Limonlar donalab sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дешевле",
+      "p": "adverb",
+      "st": "деше́вле",
+      "tr": "arzonroq",
+      "a1": [
+        "На базаре овощи дешевле.",
+        "Bozorda sabzavotlar arzonroq."
+      ],
+      "syn": [],
+      "ant": [
+        "дороже"
+      ]
+    },
+    {
+      "w": "в сезон",
+      "p": "phrase",
+      "st": "в сезо́н",
+      "tr": "mavsumda",
+      "a1": [
+        "В сезон дыни дешёвые.",
+        "Mavsumda qovunlar arzon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пряности",
+      "p": "noun",
+      "g": "pl",
+      "st": "пря́ности",
+      "tr": "ziravorlar, xushbo'y ziravorlar",
+      "a1": [
+        "Я люблю восточные пряности.",
+        "Men sharq ziravorlarini yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чёрный перец",
+      "p": "phrase",
+      "st": "чёрный пе́рец",
+      "tr": "qora murch",
+      "a1": [
+        "Дайте сто граммов чёрного перца.",
+        "Yuz gramm qora murch bering."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красный перец",
+      "p": "phrase",
+      "st": "кра́сный пе́рец",
+      "tr": "qizil qalampir",
+      "a1": [
+        "Красный перец очень острый.",
+        "Qizil qalampir juda achchiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куркума",
+      "p": "noun",
+      "g": "f",
+      "st": "курку́ма",
+      "tr": "zarchava, kurkuma",
+      "a1": [
+        "Куркума жёлтого цвета.",
+        "Zarchava sariq rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "паприка",
+      "p": "noun",
+      "g": "f",
+      "st": "па́прика",
+      "tr": "paprika",
+      "a1": [
+        "Купи паприку для супа.",
+        "Sho'rva uchun paprika ol."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "домашнего производства",
+      "p": "phrase",
+      "st": "дома́шнего произво́дства",
+      "tr": "uyda tayyorlangan",
+      "a1": [
+        "Это сыр домашнего производства.",
+        "Bu uyda tayyorlangan pishloq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "битый",
+      "p": "adjective",
+      "st": "би́тый",
+      "tr": "singan, urilgan",
+      "a1": [
+        "Не берите битые яйца.",
+        "Singan tuxumlarni olmang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "помятый",
+      "p": "adjective",
+      "st": "помя́тый",
+      "tr": "ezilgan, majaqlangan",
+      "a1": [
+        "Эти персики помятые.",
+        "Bu shaftolilar ezilgan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подгнивший",
+      "p": "adjective",
+      "st": "подгни́вший",
+      "tr": "chiriy boshlagan",
+      "a1": [
+        "Тут есть подгнившие яблоки.",
+        "Bu yerda chiriy boshlagan olmalar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "червивый",
+      "p": "adjective",
+      "st": "черви́вый",
+      "tr": "qurtlagan",
+      "a1": [
+        "Это яблоко червивое.",
+        "Bu olma qurtlagan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "весовой",
+      "p": "adjective",
+      "st": "весово́й",
+      "tr": "tortib sotiladigan",
+      "a1": [
+        "Это весовой товар.",
+        "Bu tortib sotiladigan mahsulot."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "безмен",
+      "p": "noun",
+      "g": "m",
+      "st": "безме́н",
+      "tr": "qo'l tarozi, bezmen",
+      "a1": [
+        "Продавец взял безмен.",
+        "Sotuvchi qo'l tarozini oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электронные весы",
+      "p": "phrase",
+      "st": "электро́нные весы́",
+      "tr": "elektron tarozi",
+      "a1": [
+        "На рынке электронные весы.",
+        "Bozorda elektron tarozi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пакетик",
+      "p": "noun",
+      "g": "m",
+      "st": "паке́тик",
+      "tr": "paketcha, kichik xalta",
+      "a1": [
+        "Положите орехи в пакетик.",
+        "Yong'oqlarni paketchaga soling."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мешочек",
+      "p": "noun",
+      "g": "m",
+      "st": "мешо́чек",
+      "tr": "xaltacha",
+      "a1": [
+        "Специи лежат в мешочках.",
+        "Ziravorlar xaltachalarda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "корзинка",
+      "p": "noun",
+      "g": "f",
+      "st": "корзи́нка",
+      "tr": "savatcha",
+      "a1": [
+        "У бабушки плетёная корзинка.",
+        "Buvimda to'qilgan savatcha bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "авоська",
+      "p": "noun",
+      "g": "f",
+      "st": "аво́ська",
+      "tr": "to'r xalta",
+      "a1": [
+        "Я ношу овощи в авоське.",
+        "Men sabzavotlarni to'r xaltada olib yuraman."
+      ],
+      "syn": [
+        "сетка"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сумка-тележка",
+      "p": "noun",
+      "g": "f",
+      "st": "су́мка-теле́жка",
+      "tr": "g'ildirakli sumka",
+      "a1": [
+        "Бабушка ходит на рынок с сумкой-тележкой.",
+        "Buvim bozorga g'ildirakli sumka bilan boradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оптовик",
+      "p": "noun",
+      "g": "m",
+      "st": "оптови́к",
+      "tr": "ulgurji xaridor, ulgurjichi",
+      "a1": [
+        "Оптовик покупает много картошки.",
+        "Ulgurjichi ko'p kartoshka oladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перекупщик",
+      "p": "noun",
+      "g": "m",
+      "st": "переку́пщик",
+      "tr": "chayqovchi, qayta sotuvchi",
+      "a1": [
+        "Перекупщик продаёт дороже.",
+        "Chayqovchi qimmatroq sotadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дехканский",
+      "p": "adjective",
+      "st": "дехка́нский",
+      "tr": "dehqon (sifat)",
+      "a1": [
+        "Это дехканское молоко.",
+        "Bu dehqon suti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дехканский рынок",
+      "p": "phrase",
+      "st": "дехка́нский ры́нок",
+      "tr": "dehqon bozori",
+      "a1": [
+        "Дехканский рынок открыт каждый день.",
+        "Dehqon bozori har kuni ochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "постоянный покупатель",
+      "p": "phrase",
+      "st": "постоя́нный покупа́тель",
+      "tr": "doimiy xaridor",
+      "a1": [
+        "Я ваш постоянный покупатель.",
+        "Men sizning doimiy xaridoringizman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "давка",
+      "p": "noun",
+      "g": "f",
+      "st": "да́вка",
+      "tr": "tiqilinch",
+      "a1": [
+        "На рынке сегодня давка.",
+        "Bugun bozorda tiqilinch."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "карманник",
+      "p": "noun",
+      "g": "m",
+      "st": "карма́нник",
+      "tr": "kissavur",
+      "a1": [
+        "Осторожно, на рынке карманники!",
+        "Ehtiyot bo'ling, bozorda kissavurlar bor!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "задаром",
+      "p": "adverb",
+      "st": "задаро́м",
+      "tr": "tekinga, juda arzon",
+      "a1": [
+        "Он отдал дыню задаром.",
+        "U qovunni tekinga berdi."
+      ],
+      "syn": [
+        "даром"
+      ],
+      "ant": []
+    },
+    {
+      "w": "дешевизна",
+      "p": "noun",
+      "g": "f",
+      "st": "дешеви́зна",
+      "tr": "arzonlik",
+      "a1": [
+        "Люди любят этот рынок за дешевизну.",
+        "Odamlar bu bozorni arzonligi uchun yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": [
+        "дороговизна"
+      ]
+    },
+    {
+      "w": "дороговизна",
+      "p": "noun",
+      "g": "f",
+      "st": "дорогови́зна",
+      "tr": "qimmatchilik",
+      "a1": [
+        "Все говорят о дороговизне.",
+        "Hamma qimmatchilik haqida gapiradi."
+      ],
+      "syn": [],
+      "ant": [
+        "дешевизна"
+      ]
+    },
+    {
+      "w": "последняя цена",
+      "p": "phrase",
+      "st": "после́дняя цена́",
+      "tr": "oxirgi narx",
+      "a1": [
+        "Это ваша последняя цена?",
+        "Bu sizning oxirgi narxingizmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "без торга",
+      "p": "phrase",
+      "st": "без то́рга",
+      "tr": "savdolashmasdan",
+      "a1": [
+        "Здесь продают без торга.",
+        "Bu yerda savdolashmasdan sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крупная купюра",
+      "p": "phrase",
+      "st": "кру́пная купю́ра",
+      "tr": "yirik pul (kupyura)",
+      "a1": [
+        "У меня только крупная купюра.",
+        "Menda faqat yirik pul bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "размен",
+      "p": "noun",
+      "g": "m",
+      "st": "разме́н",
+      "tr": "pul maydalash",
+      "a1": [
+        "Мне нужен размен.",
+        "Menga pul maydalash kerak."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "купить": {
+      "p": "verb",
+      "st": "купи́ть",
+      "tr": "sotib olmoq"
+    },
+    "дороже": {
+      "p": "adverb",
+      "st": "доро́же",
+      "tr": "qimmatroq"
+    },
+    "приправа": {
+      "p": "noun",
+      "g": "f",
+      "st": "припра́ва",
+      "tr": "ziravor"
+    },
+    "изюм": {
+      "p": "noun",
+      "g": "m",
+      "st": "изю́м",
+      "tr": "mayiz"
+    },
+    "зрелый": {
+      "p": "adjective",
+      "st": "зре́лый",
+      "tr": "pishgan"
+    },
+    "продавщица": {
+      "p": "noun",
+      "g": "f",
+      "st": "продавщи́ца",
+      "tr": "sotuvchi ayol"
+    },
+    "оптовый": {
+      "p": "adjective",
+      "st": "опто́вый",
+      "tr": "ulgurji"
+    },
+    "розничный": {
+      "p": "adjective",
+      "st": "ро́зничный",
+      "tr": "chakana"
+    },
+    "барахолка": {
+      "p": "noun",
+      "g": "f",
+      "st": "барахо́лка",
+      "tr": "tolkuchka"
+    }
+  }
+}
