@@ -1,0 +1,941 @@
+{
+  "slug": "phone-and-internet",
+  "title": "Телефон и интернет",
+  "title_uz": "Telefon va internet",
+  "desc": "Phone calls, messages, the internet, social media and other means of communication.",
+  "words": [
+    {
+      "w": "телефон",
+      "p": "noun",
+      "g": "m",
+      "st": "телефо́н",
+      "tr": "telefon",
+      "a1": [
+        "Где мой телефон?",
+        "Mening telefonim qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смартфон",
+      "p": "noun",
+      "g": "m",
+      "st": "смартфо́н",
+      "tr": "smartfon",
+      "a1": [
+        "У сестры новый смартфон.",
+        "Opamning yangi smartfoni bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звонок",
+      "p": "noun",
+      "g": "m",
+      "st": "звоно́к",
+      "tr": "qo'ng'iroq",
+      "a1": [
+        "Это важный звонок.",
+        "Bu muhim qo'ng'iroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сообщение",
+      "p": "noun",
+      "g": "n",
+      "st": "сообще́ние",
+      "tr": "xabar",
+      "a1": [
+        "Я жду твоё сообщение.",
+        "Men xabaringni kutyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "интернет",
+      "p": "noun",
+      "g": "m",
+      "st": "интерне́т",
+      "tr": "internet",
+      "a1": [
+        "Дома нет интернета.",
+        "Uyda internet yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сайт",
+      "p": "noun",
+      "g": "m",
+      "st": "сайт",
+      "tr": "sayt",
+      "a1": [
+        "Это хороший сайт.",
+        "Bu yaxshi sayt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "страница",
+      "p": "noun",
+      "g": "f",
+      "st": "страни́ца",
+      "tr": "sahifa",
+      "a1": [
+        "Открой эту страницу.",
+        "Bu sahifani och."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ссылка",
+      "p": "noun",
+      "g": "f",
+      "st": "ссы́лка",
+      "tr": "havola, link",
+      "a1": [
+        "Отправь мне ссылку.",
+        "Menga havolani yubor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "приложение",
+      "p": "noun",
+      "g": "n",
+      "st": "приложе́ние",
+      "tr": "ilova",
+      "a1": [
+        "Это удобное приложение.",
+        "Bu qulay ilova."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сеть",
+      "p": "noun",
+      "g": "f",
+      "st": "сеть",
+      "tr": "tarmoq",
+      "a1": [
+        "Здесь нет сети.",
+        "Bu yerda tarmoq yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зарядка",
+      "p": "noun",
+      "g": "f",
+      "st": "заря́дка",
+      "tr": "quvvatlagich, zaryadka",
+      "a1": [
+        "У тебя есть зарядка?",
+        "Senda zaryadka bormi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фотография",
+      "p": "noun",
+      "g": "f",
+      "st": "фотогра́фия",
+      "tr": "surat, fotosurat",
+      "a1": [
+        "Это красивая фотография.",
+        "Bu chiroyli surat."
+      ],
+      "syn": [
+        "фото"
+      ],
+      "ant": []
+    },
+    {
+      "w": "видео",
+      "p": "noun",
+      "g": "n",
+      "st": "ви́део",
+      "tr": "video",
+      "a1": [
+        "Посмотри это видео.",
+        "Bu videoni ko'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чат",
+      "p": "noun",
+      "g": "m",
+      "st": "чат",
+      "tr": "chat",
+      "a1": [
+        "Напиши в чат.",
+        "Chatga yoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "связь",
+      "p": "noun",
+      "g": "f",
+      "st": "связь",
+      "tr": "aloqa",
+      "a1": [
+        "Плохая связь.",
+        "Aloqa yomon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "контакт",
+      "p": "noun",
+      "g": "m",
+      "st": "конта́кт",
+      "tr": "kontakt (telefon kitobchasida)",
+      "a1": [
+        "У меня много контактов.",
+        "Menda kontaktlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поиск",
+      "p": "noun",
+      "g": "m",
+      "st": "по́иск",
+      "tr": "qidiruv",
+      "a1": [
+        "Напиши слово в поиске.",
+        "Qidiruvga so'zni yoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "новость",
+      "p": "noun",
+      "g": "f",
+      "st": "но́вость",
+      "tr": "yangilik",
+      "a1": [
+        "Это хорошая новость!",
+        "Bu yaxshi yangilik!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "газета",
+      "p": "noun",
+      "g": "f",
+      "st": "газе́та",
+      "tr": "gazeta",
+      "a1": [
+        "Дедушка читает газету.",
+        "Bobom gazeta o'qiyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "радио",
+      "p": "noun",
+      "g": "n",
+      "st": "ра́дио",
+      "tr": "radio",
+      "a1": [
+        "Мама слушает радио.",
+        "Onam radio tinglayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сим-карта",
+      "p": "noun",
+      "g": "f",
+      "st": "сим-ка́рта",
+      "tr": "SIM-karta",
+      "a1": [
+        "Мне нужна новая сим-карта.",
+        "Menga yangi SIM-karta kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "аккаунт",
+      "p": "noun",
+      "g": "m",
+      "st": "аккау́нт",
+      "tr": "akkaunt, hisob",
+      "a1": [
+        "У меня новый аккаунт.",
+        "Mening yangi akkauntim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "смайлик",
+      "p": "noun",
+      "g": "m",
+      "st": "сма́йлик",
+      "tr": "smaylik",
+      "a1": [
+        "Он прислал смайлик.",
+        "U smaylik yubordi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "видеозвонок",
+      "p": "noun",
+      "g": "m",
+      "st": "видеозвоно́к",
+      "tr": "videoqo'ng'iroq",
+      "a1": [
+        "Это видеозвонок от мамы.",
+        "Bu onamdan videoqo'ng'iroq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тариф",
+      "p": "noun",
+      "g": "m",
+      "st": "тари́ф",
+      "tr": "tarif",
+      "a1": [
+        "Какой у тебя тариф?",
+        "Tarifing qanday?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "баланс",
+      "p": "noun",
+      "g": "m",
+      "st": "бала́нс",
+      "tr": "balans, hisobdagi mablag'",
+      "a1": [
+        "Проверь баланс телефона.",
+        "Telefon balansini tekshir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оператор",
+      "p": "noun",
+      "g": "m",
+      "st": "опера́тор",
+      "tr": "operator",
+      "a1": [
+        "Позвони оператору.",
+        "Operatorga qo'ng'iroq qil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "реклама",
+      "p": "noun",
+      "g": "f",
+      "st": "рекла́ма",
+      "tr": "reklama",
+      "a1": [
+        "Здесь много рекламы.",
+        "Bu yerda reklama ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "блог",
+      "p": "noun",
+      "g": "m",
+      "st": "блог",
+      "tr": "blog",
+      "a1": [
+        "У неё интересный блог.",
+        "Uning qiziqarli blogi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "трубка",
+      "p": "noun",
+      "g": "f",
+      "st": "тру́бка",
+      "tr": "go'shak",
+      "a1": [
+        "Возьми трубку!",
+        "Go'shakni ol!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лайк",
+      "p": "noun",
+      "g": "m",
+      "st": "лайк",
+      "tr": "layk",
+      "a1": [
+        "Спасибо за лайк!",
+        "Layk uchun rahmat!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мобильный",
+      "p": "adjective",
+      "st": "моби́льный",
+      "tr": "mobil, qo'l (telefoni)",
+      "a1": [
+        "Это мой мобильный телефон.",
+        "Bu mening mobil telefonim."
+      ],
+      "syn": [
+        "сотовый"
+      ],
+      "ant": []
+    },
+    {
+      "w": "сотовый",
+      "p": "adjective",
+      "st": "со́товый",
+      "tr": "uyali, mobil",
+      "a1": [
+        "Дай мне свой сотовый номер.",
+        "Menga mobil raqamingni ber."
+      ],
+      "syn": [
+        "мобильный"
+      ],
+      "ant": []
+    },
+    {
+      "w": "социальный",
+      "p": "adjective",
+      "st": "социа́льный",
+      "tr": "ijtimoiy",
+      "a1": [
+        "Я люблю социальные сети.",
+        "Men ijtimoiy tarmoqlarni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "онлайн",
+      "p": "adverb",
+      "st": "онла́йн",
+      "tr": "onlayn",
+      "a1": [
+        "Я сейчас онлайн.",
+        "Men hozir onlaynman."
+      ],
+      "syn": [],
+      "ant": [
+        "офлайн"
+      ]
+    },
+    {
+      "w": "алло",
+      "p": "interjection",
+      "st": "алло́",
+      "tr": "allo",
+      "a1": [
+        "Алло, кто это?",
+        "Allo, bu kim?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "электронная почта",
+      "p": "phrase",
+      "st": "электро́нная по́чта",
+      "tr": "elektron pochta",
+      "a1": [
+        "Напиши мне на электронную почту.",
+        "Menga elektron pochtaga yoz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "звонить",
+      "p": "verb",
+      "st": "звони́ть",
+      "tr": "qo'ng'iroq qilmoq",
+      "a1": [
+        "Мама звонит каждый день.",
+        "Onam har kuni qo'ng'iroq qiladi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "позвонить",
+        "uz": "qo'ng'iroq qilmoq",
+        "pres": [
+          "звоню",
+          "звонишь",
+          "звонит",
+          "звоним",
+          "звоните",
+          "звонят"
+        ],
+        "past": [
+          "звонил",
+          "звонила",
+          "звонило",
+          "звонили"
+        ]
+      }
+    },
+    {
+      "w": "позвонить",
+      "p": "verb",
+      "st": "позвони́ть",
+      "tr": "qo'ng'iroq qilmoq",
+      "a1": [
+        "Позвони мне вечером.",
+        "Menga kechqurun qo'ng'iroq qil."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "звонить",
+        "uz": "qo'ng'iroq qilmoq",
+        "fut": [
+          "позвоню",
+          "позвонишь",
+          "позвонит",
+          "позвоним",
+          "позвоните",
+          "позвонят"
+        ],
+        "past": [
+          "позвонил",
+          "позвонила",
+          "позвонило",
+          "позвонили"
+        ]
+      }
+    },
+    {
+      "w": "отправлять",
+      "p": "verb",
+      "st": "отправля́ть",
+      "tr": "yubormoq, jo'natmoq",
+      "a1": [
+        "Я отправляю фото.",
+        "Men surat yuboryapman."
+      ],
+      "syn": [],
+      "ant": [
+        "получать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "отправить",
+        "uz": "yubormoq",
+        "pres": [
+          "отправляю",
+          "отправляешь",
+          "отправляет",
+          "отправляем",
+          "отправляете",
+          "отправляют"
+        ],
+        "past": [
+          "отправлял",
+          "отправляла",
+          "отправляло",
+          "отправляли"
+        ]
+      }
+    },
+    {
+      "w": "отправить",
+      "p": "verb",
+      "st": "отпра́вить",
+      "tr": "yubormoq, jo'natmoq",
+      "a1": [
+        "Я отправил сообщение.",
+        "Men xabar yubordim."
+      ],
+      "syn": [],
+      "ant": [
+        "получить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "отправлять",
+        "uz": "yubormoq",
+        "fut": [
+          "отправлю",
+          "отправишь",
+          "отправит",
+          "отправим",
+          "отправите",
+          "отправят"
+        ],
+        "past": [
+          "отправил",
+          "отправила",
+          "отправило",
+          "отправили"
+        ]
+      }
+    },
+    {
+      "w": "получать",
+      "p": "verb",
+      "st": "получа́ть",
+      "tr": "olmoq, qabul qilmoq",
+      "a1": [
+        "Я получаю много сообщений.",
+        "Men ko'p xabar olaman."
+      ],
+      "syn": [],
+      "ant": [
+        "отправлять"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "получить",
+        "uz": "olmoq",
+        "pres": [
+          "получаю",
+          "получаешь",
+          "получает",
+          "получаем",
+          "получаете",
+          "получают"
+        ],
+        "past": [
+          "получал",
+          "получала",
+          "получало",
+          "получали"
+        ]
+      }
+    },
+    {
+      "w": "получить",
+      "p": "verb",
+      "st": "получи́ть",
+      "tr": "olmoq, qabul qilmoq",
+      "a1": [
+        "Ты получил моё письмо?",
+        "Mening xatimni oldingmi?"
+      ],
+      "syn": [],
+      "ant": [
+        "отправить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "получать",
+        "uz": "olmoq",
+        "fut": [
+          "получу",
+          "получишь",
+          "получит",
+          "получим",
+          "получите",
+          "получат"
+        ],
+        "past": [
+          "получил",
+          "получила",
+          "получило",
+          "получили"
+        ]
+      }
+    },
+    {
+      "w": "скачивать",
+      "p": "verb",
+      "st": "ска́чивать",
+      "tr": "yuklab olmoq",
+      "a1": [
+        "Я скачиваю музыку.",
+        "Men musiqa yuklab olyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "скачать",
+        "uz": "yuklab olmoq",
+        "pres": [
+          "скачиваю",
+          "скачиваешь",
+          "скачивает",
+          "скачиваем",
+          "скачиваете",
+          "скачивают"
+        ],
+        "past": [
+          "скачивал",
+          "скачивала",
+          "скачивало",
+          "скачивали"
+        ]
+      }
+    },
+    {
+      "w": "скачать",
+      "p": "verb",
+      "st": "скача́ть",
+      "tr": "yuklab olmoq",
+      "a1": [
+        "Скачай это приложение.",
+        "Bu ilovani yuklab ol."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "скачивать",
+        "uz": "yuklab olmoq",
+        "fut": [
+          "скачаю",
+          "скачаешь",
+          "скачает",
+          "скачаем",
+          "скачаете",
+          "скачают"
+        ],
+        "past": [
+          "скачал",
+          "скачала",
+          "скачало",
+          "скачали"
+        ]
+      }
+    },
+    {
+      "w": "заряжать",
+      "p": "verb",
+      "st": "заряжа́ть",
+      "tr": "quvvatlamoq, zaryadlamoq",
+      "a1": [
+        "Я заряжаю телефон.",
+        "Men telefonni zaryadlayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "зарядить",
+        "uz": "zaryadlamoq",
+        "pres": [
+          "заряжаю",
+          "заряжаешь",
+          "заряжает",
+          "заряжаем",
+          "заряжаете",
+          "заряжают"
+        ],
+        "past": [
+          "заряжал",
+          "заряжала",
+          "заряжало",
+          "заряжали"
+        ]
+      }
+    },
+    {
+      "w": "зарядить",
+      "p": "verb",
+      "st": "заряди́ть",
+      "tr": "quvvatlamoq, zaryadlamoq",
+      "a1": [
+        "Мне надо зарядить телефон.",
+        "Telefonimni zaryadlashim kerak."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "заряжать",
+        "uz": "zaryadlamoq",
+        "fut": [
+          "заряжу",
+          "зарядишь",
+          "зарядит",
+          "зарядим",
+          "зарядите",
+          "зарядят"
+        ],
+        "past": [
+          "зарядил",
+          "зарядила",
+          "зарядило",
+          "зарядили"
+        ]
+      }
+    },
+    {
+      "w": "набирать",
+      "p": "verb",
+      "st": "набира́ть",
+      "tr": "terib chiqmoq (raqamni)",
+      "a1": [
+        "Я набираю номер.",
+        "Men raqamni teryapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "набрать",
+        "uz": "raqam termoq",
+        "pres": [
+          "набираю",
+          "набираешь",
+          "набирает",
+          "набираем",
+          "набираете",
+          "набирают"
+        ],
+        "past": [
+          "набирал",
+          "набирала",
+          "набирало",
+          "набирали"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men raqam teryapman",
+            "sen raqam teryapsan",
+            "u raqam teryapti",
+            "biz raqam teryapmiz",
+            "siz raqam teryapsiz",
+            "ular raqam teryaptilar"
+          ],
+          "past": [
+            "men raqam terdim",
+            "sen raqam terding",
+            "u raqam terdi",
+            "biz raqam terdik",
+            "siz raqam terdingiz",
+            "ular raqam terdilar"
+          ],
+          "fut": [
+            "men raqam teraman",
+            "sen raqam terasan",
+            "u raqam teradi",
+            "biz raqam teramiz",
+            "siz raqam terasiz",
+            "ular raqam teradilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "перезвонить",
+      "p": "verb",
+      "st": "перезвони́ть",
+      "tr": "qayta qo'ng'iroq qilmoq",
+      "a1": [
+        "Я перезвоню через час.",
+        "Bir soatdan keyin qayta qo'ng'iroq qilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "перезванивать",
+        "uz": "qayta qo'ng'iroq qilmoq",
+        "fut": [
+          "перезвоню",
+          "перезвонишь",
+          "перезвонит",
+          "перезвоним",
+          "перезвоните",
+          "перезвонят"
+        ],
+        "past": [
+          "перезвонил",
+          "перезвонила",
+          "перезвонило",
+          "перезвонили"
+        ]
+      }
+    },
+    {
+      "w": "пользоваться",
+      "p": "verb",
+      "st": "по́льзоваться",
+      "tr": "foydalanmoq",
+      "a1": [
+        "Я пользуюсь интернетом каждый день.",
+        "Men har kuni internetdan foydalanaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "воспользоваться",
+        "uz": "foydalanmoq",
+        "pres": [
+          "пользуюсь",
+          "пользуешься",
+          "пользуется",
+          "пользуемся",
+          "пользуетесь",
+          "пользуются"
+        ],
+        "past": [
+          "пользовался",
+          "пользовалась",
+          "пользовалось",
+          "пользовались"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "фото": {
+      "p": "noun",
+      "st": "фо́то",
+      "tr": "surat, foto",
+      "g": "n"
+    },
+    "офлайн": {
+      "p": "adverb",
+      "st": "офла́йн",
+      "tr": "oflayn"
+    }
+  }
+}

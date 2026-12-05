@@ -1,0 +1,820 @@
+{
+  "slug": "city-buildings",
+  "title": "Городские здания",
+  "title_uz": "Shahar binolari",
+  "desc": "Buildings, institutions and places in a city, their parts, and what people do there.",
+  "words": [
+    {
+      "w": "здание",
+      "p": "noun",
+      "g": "n",
+      "st": "зда́ние",
+      "tr": "bino",
+      "a1": [
+        "Это высокое здание.",
+        "Bu baland bino."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "музей",
+      "p": "noun",
+      "g": "m",
+      "st": "музе́й",
+      "tr": "muzey",
+      "a1": [
+        "Мы идём в музей.",
+        "Biz muzeyga ketyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мечеть",
+      "p": "noun",
+      "g": "f",
+      "st": "мече́ть",
+      "tr": "masjid",
+      "a1": [
+        "Мечеть очень красивая.",
+        "Masjid juda chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "церковь",
+      "p": "noun",
+      "g": "f",
+      "st": "це́рковь",
+      "tr": "cherkov",
+      "a1": [
+        "Там стоит старая церковь.",
+        "U yerda eski cherkov bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "храм",
+      "p": "noun",
+      "g": "m",
+      "st": "храм",
+      "tr": "ibodatxona",
+      "a1": [
+        "Это старый храм.",
+        "Bu qadimiy ibodatxona."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "медресе",
+      "p": "noun",
+      "g": "n",
+      "st": "медресе́",
+      "tr": "madrasa",
+      "a1": [
+        "Это старое медресе.",
+        "Bu eski madrasa."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "минарет",
+      "p": "noun",
+      "g": "m",
+      "st": "минаре́т",
+      "tr": "minora (masjid minorasi)",
+      "a1": [
+        "Минарет очень высокий.",
+        "Minora juda baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "купол",
+      "p": "noun",
+      "g": "m",
+      "st": "ку́пол",
+      "tr": "gumbaz",
+      "a1": [
+        "У мечети синий купол.",
+        "Masjidning gumbazi ko'k."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мавзолей",
+      "p": "noun",
+      "g": "m",
+      "st": "мавзоле́й",
+      "tr": "maqbara",
+      "a1": [
+        "Мы были в мавзолее.",
+        "Biz maqbarada bo'ldik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "крепость",
+      "p": "noun",
+      "g": "f",
+      "st": "кре́пость",
+      "tr": "qal'a",
+      "a1": [
+        "На горе стоит крепость.",
+        "Tog'da qal'a turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дворец",
+      "p": "noun",
+      "g": "m",
+      "st": "дворе́ц",
+      "tr": "saroy",
+      "a1": [
+        "Это старый дворец.",
+        "Bu eski saroy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "башня",
+      "p": "noun",
+      "g": "f",
+      "st": "ба́шня",
+      "tr": "minora, baland inshoot",
+      "a1": [
+        "Эта башня очень высокая.",
+        "Bu minora juda baland."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "памятник",
+      "p": "noun",
+      "g": "m",
+      "st": "па́мятник",
+      "tr": "haykal, yodgorlik",
+      "a1": [
+        "Это памятник поэту.",
+        "Bu shoirga qo'yilgan haykal."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фонтан",
+      "p": "noun",
+      "g": "m",
+      "st": "фонта́н",
+      "tr": "favvora",
+      "a1": [
+        "В парке большой фонтан.",
+        "Parkda katta favvora bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "библиотека",
+      "p": "noun",
+      "g": "f",
+      "st": "библиоте́ка",
+      "tr": "kutubxona",
+      "a1": [
+        "Я читаю в библиотеке.",
+        "Men kutubxonada o'qiyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парк",
+      "p": "noun",
+      "g": "m",
+      "st": "парк",
+      "tr": "park, bog'",
+      "a1": [
+        "Мы гуляем в парке.",
+        "Biz parkda sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сквер",
+      "p": "noun",
+      "g": "m",
+      "st": "сквер",
+      "tr": "xiyobon, kichik bog'",
+      "a1": [
+        "Рядом с домом есть сквер.",
+        "Uy yonida xiyobon bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "набережная",
+      "p": "noun",
+      "g": "f",
+      "st": "на́бережная",
+      "tr": "sohil bo'yi (qirg'oq ko'chasi)",
+      "a1": [
+        "Мы гуляем по набережной.",
+        "Biz sohil bo'yida sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кинотеатр",
+      "p": "noun",
+      "g": "m",
+      "st": "кинотеа́тр",
+      "tr": "kinoteatr",
+      "a1": [
+        "Кинотеатр рядом с домом.",
+        "Kinoteatr uyning yonida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "галерея",
+      "p": "noun",
+      "g": "f",
+      "st": "галере́я",
+      "tr": "galereya",
+      "a1": [
+        "В галерее новая выставка.",
+        "Galereyada yangi ko'rgazma bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зоопарк",
+      "p": "noun",
+      "g": "m",
+      "st": "зоопа́рк",
+      "tr": "hayvonot bog'i",
+      "a1": [
+        "Дети любят зоопарк.",
+        "Bolalar hayvonot bog'ini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цирк",
+      "p": "noun",
+      "g": "m",
+      "st": "цирк",
+      "tr": "sirk",
+      "a1": [
+        "Вечером мы идём в цирк.",
+        "Kechqurun biz sirkka boramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "детский сад",
+      "p": "noun",
+      "g": "m",
+      "st": "де́тский сад",
+      "tr": "bolalar bog'chasi",
+      "a1": [
+        "Сын ходит в детский сад.",
+        "O'g'lim bog'chaga boradi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "общежитие",
+      "p": "noun",
+      "g": "n",
+      "st": "общежи́тие",
+      "tr": "yotoqxona",
+      "a1": [
+        "Студенты живут в общежитии.",
+        "Talabalar yotoqxonada yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мэрия",
+      "p": "noun",
+      "g": "f",
+      "st": "мэ́рия",
+      "tr": "shahar hokimiyati",
+      "a1": [
+        "Мэрия находится в центре.",
+        "Shahar hokimiyati markazda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "суд",
+      "p": "noun",
+      "g": "m",
+      "st": "суд",
+      "tr": "sud",
+      "a1": [
+        "Это здание суда.",
+        "Bu sud binosi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "посольство",
+      "p": "noun",
+      "g": "n",
+      "st": "посо́льство",
+      "tr": "elchixona",
+      "a1": [
+        "Где посольство Узбекистана?",
+        "O'zbekiston elchixonasi qayerda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "супермаркет",
+      "p": "noun",
+      "g": "m",
+      "st": "суперма́ркет",
+      "tr": "supermarket",
+      "a1": [
+        "Я иду в супермаркет.",
+        "Men supermarketga ketyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торговый центр",
+      "p": "noun",
+      "g": "m",
+      "st": "торго́вый центр",
+      "tr": "savdo markazi",
+      "a1": [
+        "Это большой торговый центр.",
+        "Bu katta savdo markazi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "парикмахерская",
+      "p": "noun",
+      "g": "f",
+      "st": "парикма́херская",
+      "tr": "sartaroshxona",
+      "a1": [
+        "Парикмахерская работает до семи.",
+        "Sartaroshxona soat yettigacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "киоск",
+      "p": "noun",
+      "g": "m",
+      "st": "кио́ск",
+      "tr": "kiosk",
+      "a1": [
+        "Газеты продают в киоске.",
+        "Gazetalar kioskda sotiladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "небоскрёб",
+      "p": "noun",
+      "g": "m",
+      "st": "небоскрёб",
+      "tr": "osmono'par bino",
+      "a1": [
+        "В городе много небоскрёбов.",
+        "Shaharda osmono'par binolar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кладбище",
+      "p": "noun",
+      "g": "n",
+      "st": "кла́дбище",
+      "tr": "qabriston",
+      "a1": [
+        "Кладбище за городом.",
+        "Qabriston shahar tashqarisida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "двор",
+      "p": "noun",
+      "g": "m",
+      "st": "двор",
+      "tr": "hovli",
+      "a1": [
+        "Дети играют во дворе.",
+        "Bolalar hovlida o'ynayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подъезд",
+      "p": "noun",
+      "g": "m",
+      "st": "подъе́зд",
+      "tr": "podyezd (uyning kirish yo'lagi)",
+      "a1": [
+        "Я жду у подъезда.",
+        "Men podyezd oldida kutyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "подвал",
+      "p": "noun",
+      "g": "m",
+      "st": "подва́л",
+      "tr": "yerto'la",
+      "a1": [
+        "В подвале темно.",
+        "Yerto'lada qorong'i."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вход",
+      "p": "noun",
+      "g": "m",
+      "st": "вход",
+      "tr": "kirish (joyi)",
+      "a1": [
+        "Где вход в музей?",
+        "Muzeyga kirish qayerda?"
+      ],
+      "syn": [],
+      "ant": [
+        "выход"
+      ]
+    },
+    {
+      "w": "выход",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́ход",
+      "tr": "chiqish (joyi)",
+      "a1": [
+        "Выход там, направо.",
+        "Chiqish u yerda, o'ngda."
+      ],
+      "syn": [],
+      "ant": [
+        "вход"
+      ]
+    },
+    {
+      "w": "ворота",
+      "p": "noun",
+      "g": "pl",
+      "st": "воро́та",
+      "tr": "darvoza",
+      "a1": [
+        "Ворота парка открыты.",
+        "Park darvozasi ochiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "скамейка",
+      "p": "noun",
+      "g": "f",
+      "st": "скаме́йка",
+      "tr": "o'rindiq, skameyka",
+      "a1": [
+        "Мы сидим на скамейке.",
+        "Biz o'rindiqda o'tiribmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "район",
+      "p": "noun",
+      "g": "m",
+      "st": "райо́н",
+      "tr": "tuman, mahalla",
+      "a1": [
+        "Мы живём в новом районе.",
+        "Biz yangi mahallada yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квартал",
+      "p": "noun",
+      "g": "m",
+      "st": "кварта́л",
+      "tr": "kvartal, mavze",
+      "a1": [
+        "Это тихий квартал.",
+        "Bu tinch mavze."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ремонт",
+      "p": "noun",
+      "g": "m",
+      "st": "ремо́нт",
+      "tr": "ta'mir",
+      "a1": [
+        "В школе идёт ремонт.",
+        "Maktabda ta'mir ketyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стройка",
+      "p": "noun",
+      "g": "f",
+      "st": "стро́йка",
+      "tr": "qurilish (joyi)",
+      "a1": [
+        "Рядом с домом стройка.",
+        "Uyning yonida qurilish bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "центральный",
+      "p": "adjective",
+      "st": "центра́льный",
+      "tr": "markaziy",
+      "a1": [
+        "Это центральная площадь.",
+        "Bu markaziy maydon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "многоэтажный",
+      "p": "adjective",
+      "st": "многоэта́жный",
+      "tr": "ko'p qavatli",
+      "a1": [
+        "Это многоэтажный дом.",
+        "Bu ko'p qavatli uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "старинный",
+      "p": "adjective",
+      "st": "стари́нный",
+      "tr": "qadimiy",
+      "a1": [
+        "Это старинная мечеть.",
+        "Bu qadimiy masjid."
+      ],
+      "syn": [],
+      "ant": [
+        "современный"
+      ]
+    },
+    {
+      "w": "соседний",
+      "p": "adjective",
+      "st": "сосе́дний",
+      "tr": "qo'shni",
+      "a1": [
+        "Он живёт в соседнем доме.",
+        "U qo'shni uyda yashaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "располагаться",
+      "p": "verb",
+      "st": "располага́ться",
+      "tr": "joylashmoq, joylashgan bo'lmoq",
+      "a1": [
+        "Музей располагается в центре.",
+        "Muzey markazda joylashgan."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "расположиться",
+        "uz": "joylashmoq",
+        "pres": [
+          "располагаюсь",
+          "располагаешься",
+          "располагается",
+          "располагаемся",
+          "располагаетесь",
+          "располагаются"
+        ],
+        "past": [
+          "располагался",
+          "располагалась",
+          "располагалось",
+          "располагались"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men joylashganman",
+            "sen joylashgansan",
+            "u joylashgan",
+            "biz joylashganmiz",
+            "siz joylashgansiz",
+            "ular joylashgan"
+          ],
+          "past": [
+            "men joylashgan edim",
+            "sen joylashgan eding",
+            "u joylashgan edi",
+            "biz joylashgan edik",
+            "siz joylashgan edingiz",
+            "ular joylashgan edilar"
+          ],
+          "fut": [
+            "men joylashgan bo'laman",
+            "sen joylashgan bo'lasan",
+            "u joylashgan bo'ladi",
+            "biz joylashgan bo'lamiz",
+            "siz joylashgan bo'lasiz",
+            "ular joylashgan bo'ladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "открываться",
+      "p": "verb",
+      "st": "открыва́ться",
+      "tr": "ochilmoq",
+      "a1": [
+        "Музей открывается в девять.",
+        "Muzey soat to'qqizda ochiladi."
+      ],
+      "syn": [],
+      "ant": [
+        "закрываться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "открыться",
+        "uz": "ochilmoq",
+        "pres": [
+          "открываюсь",
+          "открываешься",
+          "открывается",
+          "открываемся",
+          "открываетесь",
+          "открываются"
+        ],
+        "past": [
+          "открывался",
+          "открывалась",
+          "открывалось",
+          "открывались"
+        ]
+      }
+    },
+    {
+      "w": "закрываться",
+      "p": "verb",
+      "st": "закрыва́ться",
+      "tr": "yopilmoq",
+      "a1": [
+        "Библиотека закрывается в шесть.",
+        "Kutubxona soat oltida yopiladi."
+      ],
+      "syn": [],
+      "ant": [
+        "открываться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "закрыться",
+        "uz": "yopilmoq",
+        "pres": [
+          "закрываюсь",
+          "закрываешься",
+          "закрывается",
+          "закрываемся",
+          "закрываетесь",
+          "закрываются"
+        ],
+        "past": [
+          "закрывался",
+          "закрывалась",
+          "закрывалось",
+          "закрывались"
+        ]
+      }
+    },
+    {
+      "w": "заходить",
+      "p": "verb",
+      "st": "заходи́ть",
+      "tr": "kirmoq, kirib o'tmoq",
+      "a1": [
+        "Мы заходим в магазин.",
+        "Biz do'konga kiryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "зайти",
+        "uz": "kirmoq",
+        "pres": [
+          "захожу",
+          "заходишь",
+          "заходит",
+          "заходим",
+          "заходите",
+          "заходят"
+        ],
+        "past": [
+          "заходил",
+          "заходила",
+          "заходило",
+          "заходили"
+        ]
+      }
+    },
+    {
+      "w": "молиться",
+      "p": "verb",
+      "st": "моли́ться",
+      "tr": "ibodat qilmoq, namoz o'qimoq",
+      "a1": [
+        "Люди молятся в мечети.",
+        "Odamlar masjidda namoz o'qiydi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "помолиться",
+        "uz": "ibodat qilmoq",
+        "pres": [
+          "молюсь",
+          "молишься",
+          "молится",
+          "молимся",
+          "молитесь",
+          "молятся"
+        ],
+        "past": [
+          "молился",
+          "молилась",
+          "молилось",
+          "молились"
+        ]
+      }
+    }
+  ],
+  "extra": {}
+}

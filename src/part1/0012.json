@@ -1,0 +1,733 @@
+{
+  "slug": "colours-and-shapes",
+  "title": "Цвета и формы",
+  "title_uz": "Ranglar va shakllar",
+  "desc": "Colours, shapes, sizes and materials of everyday things.",
+  "words": [
+    {
+      "w": "цвет",
+      "p": "noun",
+      "g": "m",
+      "st": "цвет",
+      "tr": "rang",
+      "a1": [
+        "Какой твой любимый цвет?",
+        "Sening sevimli rangin qaysi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красный",
+      "p": "adjective",
+      "st": "кра́сный",
+      "tr": "qizil",
+      "a1": [
+        "У меня красная машина.",
+        "Mening qizil mashinam bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "синий",
+      "p": "adjective",
+      "st": "си́ний",
+      "tr": "ko'k (to'q ko'k)",
+      "a1": [
+        "Небо сегодня синее.",
+        "Bugun osmon ko'm-ko'k."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "голубой",
+      "p": "adjective",
+      "st": "голубо́й",
+      "tr": "havorang, och ko'k",
+      "a1": [
+        "Мне нравится голубой цвет.",
+        "Menga havorang yoqadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зелёный",
+      "p": "adjective",
+      "st": "зелёный",
+      "tr": "yashil",
+      "a1": [
+        "Летом трава зелёная.",
+        "Yozda o't yashil bo'ladi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "жёлтый",
+      "p": "adjective",
+      "st": "жёлтый",
+      "tr": "sariq",
+      "a1": [
+        "Мой карандаш жёлтый.",
+        "Mening qalamim sariq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "белый",
+      "p": "adjective",
+      "st": "бе́лый",
+      "tr": "oq",
+      "a1": [
+        "Зимой снег белый.",
+        "Qishda qor oq bo'ladi."
+      ],
+      "syn": [],
+      "ant": [
+        "чёрный"
+      ]
+    },
+    {
+      "w": "чёрный",
+      "p": "adjective",
+      "st": "чёрный",
+      "tr": "qora",
+      "a1": [
+        "У него чёрная кошка.",
+        "Uning qora mushugi bor."
+      ],
+      "syn": [],
+      "ant": [
+        "белый"
+      ]
+    },
+    {
+      "w": "серый",
+      "p": "adjective",
+      "st": "се́рый",
+      "tr": "kulrang",
+      "a1": [
+        "Сегодня серое небо.",
+        "Bugun osmon kulrang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "коричневый",
+      "p": "adjective",
+      "st": "кори́чневый",
+      "tr": "jigarrang",
+      "a1": [
+        "Мой стол коричневый.",
+        "Mening stolim jigarrang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оранжевый",
+      "p": "adjective",
+      "st": "ора́нжевый",
+      "tr": "to'q sariq, apelsinrang",
+      "a1": [
+        "Апельсин оранжевого цвета.",
+        "Apelsin to'q sariq rangda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "розовый",
+      "p": "adjective",
+      "st": "ро́зовый",
+      "tr": "pushti",
+      "a1": [
+        "Девочка любит розовый цвет.",
+        "Qizcha pushti rangni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "фиолетовый",
+      "p": "adjective",
+      "st": "фиоле́товый",
+      "tr": "binafsharang",
+      "a1": [
+        "У неё фиолетовое платье.",
+        "Uning binafsharang ko'ylagi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "светлый",
+      "p": "adjective",
+      "st": "све́тлый",
+      "tr": "och (rang), yorug'",
+      "a1": [
+        "Я люблю светлые цвета.",
+        "Men och ranglarni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": [
+        "тёмный"
+      ]
+    },
+    {
+      "w": "тёмный",
+      "p": "adjective",
+      "st": "тёмный",
+      "tr": "to'q (rang), qorong'i",
+      "a1": [
+        "Эта комната тёмная.",
+        "Bu xona qorong'i."
+      ],
+      "syn": [],
+      "ant": [
+        "светлый"
+      ]
+    },
+    {
+      "w": "яркий",
+      "p": "adjective",
+      "st": "я́ркий",
+      "tr": "yorqin",
+      "a1": [
+        "Это очень яркий цвет.",
+        "Bu juda yorqin rang."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цветной",
+      "p": "adjective",
+      "st": "цветно́й",
+      "tr": "rangli",
+      "a1": [
+        "У меня цветные карандаши.",
+        "Mening rangli qalamlarim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "краска",
+      "p": "noun",
+      "g": "f",
+      "st": "кра́ска",
+      "tr": "bo'yoq",
+      "a1": [
+        "Мне нужна белая краска.",
+        "Menga oq bo'yoq kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "форма",
+      "p": "noun",
+      "g": "f",
+      "st": "фо́рма",
+      "tr": "shakl",
+      "a1": [
+        "Какой формы этот стол?",
+        "Bu stol qanday shaklda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "круг",
+      "p": "noun",
+      "g": "m",
+      "st": "круг",
+      "tr": "doira",
+      "a1": [
+        "Нарисуй большой круг.",
+        "Katta doira chiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квадрат",
+      "p": "noun",
+      "g": "m",
+      "st": "квадра́т",
+      "tr": "kvadrat",
+      "a1": [
+        "Это красный квадрат.",
+        "Bu qizil kvadrat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "треугольник",
+      "p": "noun",
+      "g": "m",
+      "st": "треуго́льник",
+      "tr": "uchburchak",
+      "a1": [
+        "У треугольника три угла.",
+        "Uchburchakning uchta burchagi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прямоугольник",
+      "p": "noun",
+      "g": "m",
+      "st": "прямоуго́льник",
+      "tr": "to'g'ri to'rtburchak",
+      "a1": [
+        "Дверь — это прямоугольник.",
+        "Eshik to'g'ri to'rtburchak shaklida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "линия",
+      "p": "noun",
+      "g": "f",
+      "st": "ли́ния",
+      "tr": "chiziq",
+      "a1": [
+        "Это прямая линия.",
+        "Bu to'g'ri chiziq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "точка",
+      "p": "noun",
+      "g": "f",
+      "st": "то́чка",
+      "tr": "nuqta",
+      "a1": [
+        "На бумаге чёрная точка.",
+        "Qog'ozda qora nuqta bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "угол",
+      "p": "noun",
+      "g": "m",
+      "st": "у́гол",
+      "tr": "burchak",
+      "a1": [
+        "Этот угол очень острый.",
+        "Bu burchak juda o'tkir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "круглый",
+      "p": "adjective",
+      "st": "кру́глый",
+      "tr": "dumaloq",
+      "a1": [
+        "У нас круглый стол.",
+        "Bizning stolimiz dumaloq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "квадратный",
+      "p": "adjective",
+      "st": "квадра́тный",
+      "tr": "kvadrat (shaklli)",
+      "a1": [
+        "Это квадратная коробка.",
+        "Bu kvadrat quti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "прямой",
+      "p": "adjective",
+      "st": "прямо́й",
+      "tr": "to'g'ri",
+      "a1": [
+        "Это прямая дорога.",
+        "Bu to'g'ri yo'l."
+      ],
+      "syn": [],
+      "ant": [
+        "кривой"
+      ]
+    },
+    {
+      "w": "размер",
+      "p": "noun",
+      "g": "m",
+      "st": "разме́р",
+      "tr": "o'lcham",
+      "a1": [
+        "Какого размера коробка?",
+        "Quti qanday o'lchamda?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "огромный",
+      "p": "adjective",
+      "st": "огро́мный",
+      "tr": "ulkan, juda katta",
+      "a1": [
+        "Это огромный дом.",
+        "Bu ulkan uy."
+      ],
+      "syn": [
+        "большой"
+      ],
+      "ant": [
+        "маленький"
+      ]
+    },
+    {
+      "w": "длинный",
+      "p": "adjective",
+      "st": "дли́нный",
+      "tr": "uzun",
+      "a1": [
+        "Это очень длинная улица.",
+        "Bu juda uzun ko'cha."
+      ],
+      "syn": [],
+      "ant": [
+        "короткий"
+      ]
+    },
+    {
+      "w": "короткий",
+      "p": "adjective",
+      "st": "коро́ткий",
+      "tr": "qisqa, kalta",
+      "a1": [
+        "Это короткий карандаш.",
+        "Bu kalta qalam."
+      ],
+      "syn": [],
+      "ant": [
+        "длинный"
+      ]
+    },
+    {
+      "w": "тонкий",
+      "p": "adjective",
+      "st": "то́нкий",
+      "tr": "yupqa, ingichka",
+      "a1": [
+        "Это тонкая книга.",
+        "Bu yupqa kitob."
+      ],
+      "syn": [],
+      "ant": [
+        "толстый"
+      ]
+    },
+    {
+      "w": "тяжёлый",
+      "p": "adjective",
+      "st": "тяжёлый",
+      "tr": "og'ir",
+      "a1": [
+        "Эта сумка очень тяжёлая.",
+        "Bu sumka juda og'ir."
+      ],
+      "syn": [],
+      "ant": [
+        "лёгкий"
+      ]
+    },
+    {
+      "w": "средний",
+      "p": "adjective",
+      "st": "сре́дний",
+      "tr": "o'rtacha",
+      "a1": [
+        "Мне нужен средний размер.",
+        "Menga o'rtacha o'lcham kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "материал",
+      "p": "noun",
+      "g": "m",
+      "st": "материа́л",
+      "tr": "material, ashyo",
+      "a1": [
+        "Из какого материала стол?",
+        "Stol qanday materialdan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "металл",
+      "p": "noun",
+      "g": "m",
+      "st": "мета́лл",
+      "tr": "metall",
+      "a1": [
+        "Этот стул из металла.",
+        "Bu stul metalldan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "металлический",
+      "p": "adjective",
+      "st": "металли́ческий",
+      "tr": "metall (sifat), temir",
+      "a1": [
+        "Это металлическая дверь.",
+        "Bu temir eshik."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стекло",
+      "p": "noun",
+      "g": "n",
+      "st": "стекло́",
+      "tr": "shisha, oyna",
+      "a1": [
+        "Окно сделано из стекла.",
+        "Deraza oynadan qilingan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "стеклянный",
+      "p": "adjective",
+      "st": "стекля́нный",
+      "tr": "shisha (sifat), shishadan",
+      "a1": [
+        "Это стеклянный стакан.",
+        "Bu shisha stakan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пластик",
+      "p": "noun",
+      "g": "m",
+      "st": "пла́стик",
+      "tr": "plastik, plastmassa",
+      "a1": [
+        "Эта игрушка из пластика.",
+        "Bu o'yinchoq plastmassadan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "пластиковый",
+      "p": "adjective",
+      "st": "пласти́ковый",
+      "tr": "plastik (sifat), plastmassadan",
+      "a1": [
+        "Это пластиковый стакан.",
+        "Bu plastik stakan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "деревянный",
+      "p": "adjective",
+      "st": "деревя́нный",
+      "tr": "yog'och (sifat), yog'ochdan",
+      "a1": [
+        "У нас деревянный стол.",
+        "Bizda yog'och stol bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "бумажный",
+      "p": "adjective",
+      "st": "бума́жный",
+      "tr": "qog'oz (sifat), qog'ozdan",
+      "a1": [
+        "Это бумажный пакет.",
+        "Bu qog'oz paket."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "камень",
+      "p": "noun",
+      "g": "m",
+      "st": "ка́мень",
+      "tr": "tosh",
+      "a1": [
+        "Это большой камень.",
+        "Bu katta tosh."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каменный",
+      "p": "adjective",
+      "st": "ка́менный",
+      "tr": "tosh (sifat), toshdan",
+      "a1": [
+        "Это старый каменный дом.",
+        "Bu eski tosh uy."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кожаный",
+      "p": "adjective",
+      "st": "ко́жаный",
+      "tr": "charm (sifat), charmdan",
+      "a1": [
+        "У меня кожаная сумка.",
+        "Mening charm sumkam bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "золотой",
+      "p": "adjective",
+      "st": "золото́й",
+      "tr": "oltin, tilla",
+      "a1": [
+        "У мамы золотое кольцо.",
+        "Onamning tilla uzugi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "серебряный",
+      "p": "adjective",
+      "st": "сере́бряный",
+      "tr": "kumush (sifat)",
+      "a1": [
+        "Это серебряная ложка.",
+        "Bu kumush qoshiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ткань",
+      "p": "noun",
+      "g": "f",
+      "st": "ткань",
+      "tr": "mato",
+      "a1": [
+        "Это мягкая ткань.",
+        "Bu yumshoq mato."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "красить",
+      "p": "verb",
+      "st": "кра́сить",
+      "tr": "bo'yamoq",
+      "a1": [
+        "Папа красит стену.",
+        "Dadam devorni bo'yayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "покрасить",
+        "uz": "bo'yamoq",
+        "pres": [
+          "крашу",
+          "красишь",
+          "красит",
+          "красим",
+          "красите",
+          "красят"
+        ],
+        "past": [
+          "красил",
+          "красила",
+          "красило",
+          "красили"
+        ]
+      }
+    },
+    {
+      "w": "раскрашивать",
+      "p": "verb",
+      "st": "раскра́шивать",
+      "tr": "rang berib bo'yamoq (rasmni)",
+      "a1": [
+        "Дети раскрашивают картинку.",
+        "Bolalar rasmni bo'yashyapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "раскрасить",
+        "uz": "bo'yamoq",
+        "pres": [
+          "раскрашиваю",
+          "раскрашиваешь",
+          "раскрашивает",
+          "раскрашиваем",
+          "раскрашиваете",
+          "раскрашивают"
+        ],
+        "past": [
+          "раскрашивал",
+          "раскрашивала",
+          "раскрашивало",
+          "раскрашивали"
+        ]
+      }
+    }
+  ],
+  "extra": {
+    "кривой": {
+      "p": "adjective",
+      "st": "криво́й",
+      "tr": "egri"
+    },
+    "толстый": {
+      "p": "adjective",
+      "st": "то́лстый",
+      "tr": "qalin, yo'g'on"
+    }
+  }
+}

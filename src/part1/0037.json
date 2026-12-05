@@ -1,0 +1,719 @@
+{
+  "slug": "function-words-and-adverbs",
+  "title": "Служебные слова и наречия",
+  "title_uz": "Yordamchi so'zlar va ravishlar",
+  "desc": "Prepositions, conjunctions, particles and common adverbs of place, degree and manner.",
+  "words": [
+    {
+      "w": "в",
+      "p": "preposition",
+      "st": "в",
+      "tr": "-da, -ga (ichida, ichiga)",
+      "a1": [
+        "Я живу в Ташкенте.",
+        "Men Toshkentda yashayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "на",
+      "p": "preposition",
+      "st": "на",
+      "tr": "-da, -ga (ustida, ustiga)",
+      "a1": [
+        "Книга на столе.",
+        "Kitob stol ustida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "с",
+      "p": "preposition",
+      "st": "с",
+      "tr": "bilan; -dan",
+      "a1": [
+        "Я пью чай с сахаром.",
+        "Men choyni shakar bilan ichaman."
+      ],
+      "syn": [],
+      "ant": [
+        "без"
+      ]
+    },
+    {
+      "w": "у",
+      "p": "preposition",
+      "st": "у",
+      "tr": "yonida; -da (bor)",
+      "a1": [
+        "У меня есть брат.",
+        "Mening akam bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "к",
+      "p": "preposition",
+      "st": "к",
+      "tr": "-ga, tomon",
+      "a1": [
+        "Я иду к врачу.",
+        "Men shifokorga boryapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "о",
+      "p": "preposition",
+      "st": "о",
+      "tr": "haqida",
+      "a1": [
+        "Это книга о Москве.",
+        "Bu Moskva haqida kitob."
+      ],
+      "syn": [
+        "про"
+      ],
+      "ant": []
+    },
+    {
+      "w": "по",
+      "p": "preposition",
+      "st": "по",
+      "tr": "bo'ylab; orqali",
+      "a1": [
+        "Мы гуляем по парку.",
+        "Biz bog' bo'ylab sayr qilyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "из",
+      "p": "preposition",
+      "st": "из",
+      "tr": "-dan (ichidan)",
+      "a1": [
+        "Я из Узбекистана.",
+        "Men O'zbekistondanman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "от",
+      "p": "preposition",
+      "st": "от",
+      "tr": "-dan (kimdan, qayerdan)",
+      "a1": [
+        "Это письмо от мамы.",
+        "Bu oyimdan kelgan xat."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "до",
+      "p": "preposition",
+      "st": "до",
+      "tr": "-gacha",
+      "a1": [
+        "Магазин работает до восьми.",
+        "Do'kon soat sakkizgacha ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "для",
+      "p": "preposition",
+      "st": "для",
+      "tr": "uchun",
+      "a1": [
+        "Это подарок для тебя.",
+        "Bu sen uchun sovg'a."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "без",
+      "p": "preposition",
+      "st": "без",
+      "tr": "-siz",
+      "a1": [
+        "Я пью чай без сахара.",
+        "Men choyni shakarsiz ichaman."
+      ],
+      "syn": [],
+      "ant": [
+        "с"
+      ]
+    },
+    {
+      "w": "за",
+      "p": "preposition",
+      "st": "за",
+      "tr": "orqasida; uchun",
+      "a1": [
+        "Машина стоит за домом.",
+        "Mashina uyning orqasida turibdi."
+      ],
+      "syn": [],
+      "ant": [
+        "перед"
+      ]
+    },
+    {
+      "w": "под",
+      "p": "preposition",
+      "st": "под",
+      "tr": "ostida, tagida",
+      "a1": [
+        "Кошка спит под столом.",
+        "Mushuk stol ostida uxlayapti."
+      ],
+      "syn": [],
+      "ant": [
+        "над"
+      ]
+    },
+    {
+      "w": "над",
+      "p": "preposition",
+      "st": "над",
+      "tr": "ustida, tepasida",
+      "a1": [
+        "Лампа висит над столом.",
+        "Chiroq stol tepasida osilib turibdi."
+      ],
+      "syn": [],
+      "ant": [
+        "под"
+      ]
+    },
+    {
+      "w": "перед",
+      "p": "preposition",
+      "st": "пе́ред",
+      "tr": "oldida",
+      "a1": [
+        "Парк перед школой.",
+        "Bog' maktab oldida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "между",
+      "p": "preposition",
+      "st": "ме́жду",
+      "tr": "orasida",
+      "a1": [
+        "Банк между аптекой и магазином.",
+        "Bank dorixona bilan do'kon orasida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "около",
+      "p": "preposition",
+      "st": "о́коло",
+      "tr": "yonida, atrofida",
+      "a1": [
+        "Я живу около метро.",
+        "Men metro yonida yashayman."
+      ],
+      "syn": [
+        "рядом"
+      ],
+      "ant": []
+    },
+    {
+      "w": "через",
+      "p": "preposition",
+      "st": "че́рез",
+      "tr": "orqali; -dan o'tib",
+      "a1": [
+        "Мы идём через парк.",
+        "Biz bog' orqali o'tyapmiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "про",
+      "p": "preposition",
+      "st": "про",
+      "tr": "haqida",
+      "a1": [
+        "Расскажи про свою семью.",
+        "O'z oilang haqida gapirib ber."
+      ],
+      "syn": [
+        "о"
+      ],
+      "ant": []
+    },
+    {
+      "w": "и",
+      "p": "conjunction",
+      "st": "и",
+      "tr": "va",
+      "a1": [
+        "Мама и папа дома.",
+        "Oyim va dadam uyda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "а",
+      "p": "conjunction",
+      "st": "а",
+      "tr": "esa; lekin",
+      "a1": [
+        "Я врач, а он учитель.",
+        "Men shifokorman, u esa o'qituvchi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "но",
+      "p": "conjunction",
+      "st": "но",
+      "tr": "lekin, ammo",
+      "a1": [
+        "Я устал, но работаю.",
+        "Men charchadim, lekin ishlayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "или",
+      "p": "conjunction",
+      "st": "и́ли",
+      "tr": "yoki",
+      "a1": [
+        "Чай или кофе?",
+        "Choymi yoki qahvami?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "если",
+      "p": "conjunction",
+      "st": "е́сли",
+      "tr": "agar",
+      "a1": [
+        "Если хочешь, приходи.",
+        "Agar xohlasang, kel."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "потому что",
+      "p": "conjunction",
+      "st": "потому́ что",
+      "tr": "chunki",
+      "a1": [
+        "Я дома, потому что болею.",
+        "Men uydaman, chunki kasalman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чтобы",
+      "p": "conjunction",
+      "st": "что́бы",
+      "tr": "uchun, -ish uchun",
+      "a1": [
+        "Я учу русский, чтобы работать.",
+        "Men ishlash uchun rus tilini o'rganyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "поэтому",
+      "p": "adverb",
+      "st": "поэ́тому",
+      "tr": "shuning uchun",
+      "a1": [
+        "Идёт дождь, поэтому я дома.",
+        "Yomg'ir yog'yapti, shuning uchun men uydaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "не",
+      "p": "particle",
+      "st": "не",
+      "tr": "emas; -ma- (inkor)",
+      "a1": [
+        "Я не знаю.",
+        "Men bilmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "да",
+      "p": "particle",
+      "st": "да",
+      "tr": "ha",
+      "a1": [
+        "Да, я студент.",
+        "Ha, men talabaman."
+      ],
+      "syn": [],
+      "ant": [
+        "нет"
+      ]
+    },
+    {
+      "w": "нет",
+      "p": "particle",
+      "st": "нет",
+      "tr": "yo'q",
+      "a1": [
+        "Нет, я не устал.",
+        "Yo'q, men charchamadim."
+      ],
+      "syn": [],
+      "ant": [
+        "да"
+      ]
+    },
+    {
+      "w": "только",
+      "p": "particle",
+      "st": "то́лько",
+      "tr": "faqat",
+      "a1": [
+        "У меня только сто рублей.",
+        "Menda faqat yuz rubl bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "даже",
+      "p": "particle",
+      "st": "да́же",
+      "tr": "hatto",
+      "a1": [
+        "Он работает даже в субботу.",
+        "U hatto shanba kuni ham ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вот",
+      "p": "particle",
+      "st": "вот",
+      "tr": "mana",
+      "a1": [
+        "Вот мой дом.",
+        "Mana mening uyim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ли",
+      "p": "particle",
+      "st": "ли",
+      "tr": "-mi (so'roq yuklamasi)",
+      "a1": [
+        "Не знаю, придёт ли он.",
+        "U keladimi, yo'qmi, bilmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "здесь",
+      "p": "adverb",
+      "st": "здесь",
+      "tr": "shu yerda, bu yerda",
+      "a1": [
+        "Я живу здесь.",
+        "Men shu yerda yashayman."
+      ],
+      "syn": [
+        "тут"
+      ],
+      "ant": [
+        "там"
+      ]
+    },
+    {
+      "w": "там",
+      "p": "adverb",
+      "st": "там",
+      "tr": "u yerda, o'sha yerda",
+      "a1": [
+        "Там мой дом.",
+        "Mening uyim u yerda."
+      ],
+      "syn": [],
+      "ant": [
+        "здесь"
+      ]
+    },
+    {
+      "w": "тут",
+      "p": "adverb",
+      "st": "тут",
+      "tr": "bu yerda",
+      "a1": [
+        "Тут очень красиво.",
+        "Bu yer juda chiroyli."
+      ],
+      "syn": [
+        "здесь"
+      ],
+      "ant": [
+        "там"
+      ]
+    },
+    {
+      "w": "туда",
+      "p": "adverb",
+      "st": "туда́",
+      "tr": "u yerga",
+      "a1": [
+        "Я иду туда.",
+        "Men u yerga boryapman."
+      ],
+      "syn": [],
+      "ant": [
+        "сюда"
+      ]
+    },
+    {
+      "w": "сюда",
+      "p": "adverb",
+      "st": "сюда́",
+      "tr": "bu yerga",
+      "a1": [
+        "Иди сюда, пожалуйста!",
+        "Bu yerga kel, iltimos!"
+      ],
+      "syn": [],
+      "ant": [
+        "туда"
+      ]
+    },
+    {
+      "w": "везде",
+      "p": "adverb",
+      "st": "везде́",
+      "tr": "hamma joyda",
+      "a1": [
+        "Везде много людей.",
+        "Hamma joyda odam ko'p."
+      ],
+      "syn": [],
+      "ant": [
+        "нигде"
+      ]
+    },
+    {
+      "w": "рядом",
+      "p": "adverb",
+      "st": "ря́дом",
+      "tr": "yonida, yaqinida",
+      "a1": [
+        "Магазин рядом с домом.",
+        "Do'kon uyning yonida."
+      ],
+      "syn": [
+        "около"
+      ],
+      "ant": []
+    },
+    {
+      "w": "вместо",
+      "p": "preposition",
+      "st": "вме́сто",
+      "tr": "o'rniga",
+      "a1": [
+        "Я пью чай вместо кофе.",
+        "Men qahva o'rniga choy ichaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наверху",
+      "p": "adverb",
+      "st": "наверху́",
+      "tr": "yuqorida, tepada",
+      "a1": [
+        "Спальня наверху.",
+        "Yotoqxona yuqorida."
+      ],
+      "syn": [],
+      "ant": [
+        "внизу"
+      ]
+    },
+    {
+      "w": "внизу",
+      "p": "adverb",
+      "st": "внизу́",
+      "tr": "pastda",
+      "a1": [
+        "Кухня внизу.",
+        "Oshxona pastda."
+      ],
+      "syn": [],
+      "ant": [
+        "наверху"
+      ]
+    },
+    {
+      "w": "очень",
+      "p": "adverb",
+      "st": "о́чень",
+      "tr": "juda",
+      "a1": [
+        "Я очень рад.",
+        "Men juda xursandman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слишком",
+      "p": "adverb",
+      "st": "сли́шком",
+      "tr": "haddan tashqari, juda ham",
+      "a1": [
+        "Чай слишком горячий.",
+        "Choy haddan tashqari issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "совсем",
+      "p": "adverb",
+      "st": "совсе́м",
+      "tr": "butunlay, umuman",
+      "a1": [
+        "Я совсем не устал.",
+        "Men umuman charchamadim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "почти",
+      "p": "adverb",
+      "st": "почти́",
+      "tr": "deyarli",
+      "a1": [
+        "Я почти готов.",
+        "Men deyarli tayyorman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "так",
+      "p": "adverb",
+      "st": "так",
+      "tr": "shunday, shunchalik",
+      "a1": [
+        "Ты так хорошо поёшь!",
+        "Sen shunday yaxshi kuylaysan!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тоже",
+      "p": "adverb",
+      "st": "то́же",
+      "tr": "ham",
+      "a1": [
+        "Я тоже студент.",
+        "Men ham talabaman."
+      ],
+      "syn": [
+        "также"
+      ],
+      "ant": []
+    },
+    {
+      "w": "хорошо",
+      "p": "adverb",
+      "st": "хорошо́",
+      "tr": "yaxshi",
+      "a1": [
+        "Он хорошо говорит по-русски.",
+        "U ruschani yaxshi gapiradi."
+      ],
+      "syn": [],
+      "ant": [
+        "плохо"
+      ]
+    },
+    {
+      "w": "например",
+      "p": "adverb",
+      "st": "наприме́р",
+      "tr": "masalan",
+      "a1": [
+        "Я люблю фрукты, например, яблоки.",
+        "Men mevalarni yaxshi ko'raman, masalan, olmani."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "особенно",
+      "p": "adverb",
+      "st": "осо́бенно",
+      "tr": "ayniqsa",
+      "a1": [
+        "Я особенно люблю чай.",
+        "Men ayniqsa choyni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "также": {
+      "p": "adverb",
+      "st": "та́кже",
+      "tr": "shuningdek, ham"
+    },
+    "нигде": {
+      "p": "adverb",
+      "st": "нигде́",
+      "tr": "hech qayerda"
+    },
+    "плохо": {
+      "p": "adverb",
+      "st": "пло́хо",
+      "tr": "yomon"
+    }
+  }
+}

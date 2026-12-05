@@ -1,0 +1,873 @@
+{
+  "slug": "food-and-drinks",
+  "title": "Еда и напитки",
+  "title_uz": "Ovqat va ichimliklar",
+  "desc": "Food, drinks, meals of the day, eating and cooking at home.",
+  "words": [
+    {
+      "w": "хлеб",
+      "p": "noun",
+      "g": "m",
+      "st": "хлеб",
+      "tr": "non",
+      "a1": [
+        "Это свежий хлеб.",
+        "Bu yangi non."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вода",
+      "p": "noun",
+      "g": "f",
+      "st": "вода́",
+      "tr": "suv",
+      "a1": [
+        "Я пью воду.",
+        "Men suv ichaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чай",
+      "p": "noun",
+      "g": "m",
+      "st": "чай",
+      "tr": "choy",
+      "a1": [
+        "Чай очень горячий.",
+        "Choy juda issiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "молоко",
+      "p": "noun",
+      "g": "n",
+      "st": "молоко́",
+      "tr": "sut",
+      "a1": [
+        "Ребёнок пьёт молоко.",
+        "Bola sut ichadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мясо",
+      "p": "noun",
+      "g": "n",
+      "st": "мя́со",
+      "tr": "go'sht",
+      "a1": [
+        "Мама готовит мясо.",
+        "Onam go'sht pishiryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "суп",
+      "p": "noun",
+      "g": "m",
+      "st": "суп",
+      "tr": "sho'rva",
+      "a1": [
+        "Суп очень вкусный.",
+        "Sho'rva juda mazali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "яблоко",
+      "p": "noun",
+      "g": "n",
+      "st": "я́блоко",
+      "tr": "olma",
+      "a1": [
+        "Это красное яблоко.",
+        "Bu qizil olma."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "завтрак",
+      "p": "noun",
+      "g": "m",
+      "st": "за́втрак",
+      "tr": "nonushta",
+      "a1": [
+        "Завтрак уже готов.",
+        "Nonushta allaqachon tayyor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "обед",
+      "p": "noun",
+      "g": "m",
+      "st": "обе́д",
+      "tr": "tushlik",
+      "a1": [
+        "Обед в час.",
+        "Tushlik soat birda."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ужин",
+      "p": "noun",
+      "g": "m",
+      "st": "у́жин",
+      "tr": "kechki ovqat",
+      "a1": [
+        "Ужин в семь часов.",
+        "Kechki ovqat soat yettida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "есть",
+      "p": "verb",
+      "st": "есть",
+      "tr": "yemoq",
+      "a1": [
+        "Я ем суп.",
+        "Men sho'rva yeyapman."
+      ],
+      "syn": [
+        "кушать"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "съесть",
+        "pres": [
+          "ем",
+          "ешь",
+          "ест",
+          "едим",
+          "едите",
+          "едят"
+        ],
+        "past": [
+          "ел",
+          "ела",
+          "ело",
+          "ели"
+        ],
+        "uz": "yemoq"
+      }
+    },
+    {
+      "w": "пить",
+      "p": "verb",
+      "st": "пить",
+      "tr": "ichmoq",
+      "a1": [
+        "Ты пьёшь кофе?",
+        "Sen qahva ichasanmi?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выпить",
+        "pres": [
+          "пью",
+          "пьёшь",
+          "пьёт",
+          "пьём",
+          "пьёте",
+          "пьют"
+        ],
+        "past": [
+          "пил",
+          "пила",
+          "пило",
+          "пили"
+        ],
+        "uz": "ichmoq"
+      }
+    },
+    {
+      "w": "готовить",
+      "p": "verb",
+      "st": "гото́вить",
+      "tr": "ovqat pishirmoq, tayyorlamoq",
+      "a1": [
+        "Папа хорошо готовит.",
+        "Dadam yaxshi ovqat pishiradi."
+      ],
+      "syn": [
+        "варить"
+      ],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "приготовить",
+        "pres": [
+          "готовлю",
+          "готовишь",
+          "готовит",
+          "готовим",
+          "готовите",
+          "готовят"
+        ],
+        "past": [
+          "готовил",
+          "готовила",
+          "готовило",
+          "готовили"
+        ],
+        "uz": "tayyorlamoq"
+      }
+    },
+    {
+      "w": "завтракать",
+      "p": "verb",
+      "st": "за́втракать",
+      "tr": "nonushta qilmoq",
+      "a1": [
+        "Я завтракаю дома.",
+        "Men uyda nonushta qilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "позавтракать",
+        "pres": [
+          "завтракаю",
+          "завтракаешь",
+          "завтракает",
+          "завтракаем",
+          "завтракаете",
+          "завтракают"
+        ],
+        "past": [
+          "завтракал",
+          "завтракала",
+          "завтракало",
+          "завтракали"
+        ],
+        "uz": "nonushta qilmoq"
+      }
+    },
+    {
+      "w": "обедать",
+      "p": "verb",
+      "st": "обе́дать",
+      "tr": "tushlik qilmoq",
+      "a1": [
+        "Где ты обедаешь?",
+        "Sen qayerda tushlik qilasan?"
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "пообедать",
+        "pres": [
+          "обедаю",
+          "обедаешь",
+          "обедает",
+          "обедаем",
+          "обедаете",
+          "обедают"
+        ],
+        "past": [
+          "обедал",
+          "обедала",
+          "обедало",
+          "обедали"
+        ],
+        "uz": "tushlik qilmoq"
+      }
+    },
+    {
+      "w": "вкусный",
+      "p": "adjective",
+      "st": "вку́сный",
+      "tr": "mazali",
+      "a1": [
+        "Это вкусный торт.",
+        "Bu mazali tort."
+      ],
+      "syn": [],
+      "ant": [
+        "невкусный"
+      ]
+    },
+    {
+      "w": "горячий",
+      "p": "adjective",
+      "st": "горя́чий",
+      "tr": "issiq (qaynoq)",
+      "a1": [
+        "Осторожно, суп горячий!",
+        "Ehtiyot bo'ling, sho'rva issiq!"
+      ],
+      "syn": [],
+      "ant": [
+        "холодный"
+      ]
+    },
+    {
+      "w": "голодный",
+      "p": "adjective",
+      "st": "голо́дный",
+      "tr": "och (qorni och)",
+      "a1": [
+        "Я очень голодный.",
+        "Men juda ochman."
+      ],
+      "syn": [],
+      "ant": [
+        "сытый"
+      ]
+    },
+    {
+      "w": "сладкий",
+      "p": "adjective",
+      "st": "сла́дкий",
+      "tr": "shirin",
+      "a1": [
+        "Этот арбуз сладкий.",
+        "Bu tarvuz shirin."
+      ],
+      "syn": [],
+      "ant": [
+        "горький"
+      ]
+    },
+    {
+      "w": "вкусно",
+      "p": "adverb",
+      "st": "вку́сно",
+      "tr": "mazali (qilib)",
+      "a1": [
+        "Очень вкусно, спасибо!",
+        "Juda mazali, rahmat!"
+      ],
+      "syn": [],
+      "ant": [
+        "невкусно"
+      ]
+    },
+    {
+      "w": "еда",
+      "p": "noun",
+      "g": "f",
+      "st": "еда́",
+      "tr": "ovqat, taom",
+      "a1": [
+        "Еда очень вкусная.",
+        "Ovqat juda mazali."
+      ],
+      "syn": [
+        "пища"
+      ],
+      "ant": []
+    },
+    {
+      "w": "напиток",
+      "p": "noun",
+      "g": "m",
+      "st": "напи́ток",
+      "tr": "ichimlik",
+      "a1": [
+        "Чай — мой любимый напиток.",
+        "Choy — mening sevimli ichimligim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кофе",
+      "p": "noun",
+      "g": "m",
+      "st": "ко́фе",
+      "tr": "qahva",
+      "a1": [
+        "Я пью кофе утром.",
+        "Men ertalab qahva ichaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сок",
+      "p": "noun",
+      "g": "m",
+      "st": "сок",
+      "tr": "sharbat",
+      "a1": [
+        "Дети пьют сок.",
+        "Bolalar sharbat ichishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сахар",
+      "p": "noun",
+      "g": "m",
+      "st": "са́хар",
+      "tr": "shakar",
+      "a1": [
+        "Чай без сахара, пожалуйста.",
+        "Choy shakarsiz bo'lsin, iltimos."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "соль",
+      "p": "noun",
+      "g": "f",
+      "st": "соль",
+      "tr": "tuz",
+      "a1": [
+        "Дай мне соль, пожалуйста.",
+        "Iltimos, menga tuzni ber."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "масло",
+      "p": "noun",
+      "g": "n",
+      "st": "ма́сло",
+      "tr": "sariyog'; yog'",
+      "a1": [
+        "Хлеб с маслом очень вкусный.",
+        "Sariyog'li non juda mazali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сыр",
+      "p": "noun",
+      "g": "m",
+      "st": "сыр",
+      "tr": "pishloq",
+      "a1": [
+        "Я люблю сыр.",
+        "Men pishloqni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "яйцо",
+      "p": "noun",
+      "g": "n",
+      "st": "яйцо́",
+      "tr": "tuxum",
+      "a1": [
+        "На завтрак я ем яйцо.",
+        "Nonushtada men tuxum yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "рис",
+      "p": "noun",
+      "g": "m",
+      "st": "рис",
+      "tr": "guruch",
+      "a1": [
+        "Я люблю рис с мясом.",
+        "Men guruchni go'sht bilan yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каша",
+      "p": "noun",
+      "g": "f",
+      "st": "ка́ша",
+      "tr": "bo'tqa",
+      "a1": [
+        "Утром я ем кашу.",
+        "Ertalab men bo'tqa yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сосиска",
+      "p": "noun",
+      "g": "f",
+      "st": "соси́ска",
+      "tr": "sosiska",
+      "a1": [
+        "Ребёнок ест сосиску.",
+        "Bola sosiska yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кефир",
+      "p": "noun",
+      "g": "m",
+      "st": "кефи́р",
+      "tr": "kefir",
+      "a1": [
+        "Вечером я пью кефир.",
+        "Kechqurun men kefir ichaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "колбаса",
+      "p": "noun",
+      "g": "f",
+      "st": "колбаса́",
+      "tr": "kolbasa",
+      "a1": [
+        "Папа любит колбасу.",
+        "Dadam kolbasani yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "торт",
+      "p": "noun",
+      "g": "m",
+      "st": "торт",
+      "tr": "tort",
+      "a1": [
+        "Мама купила торт.",
+        "Oyim tort sotib oldi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "конфета",
+      "p": "noun",
+      "g": "f",
+      "st": "конфе́та",
+      "tr": "konfet",
+      "a1": [
+        "Ребёнок ест конфету.",
+        "Bola konfet yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мороженое",
+      "p": "noun",
+      "g": "n",
+      "st": "моро́женое",
+      "tr": "muzqaymoq",
+      "a1": [
+        "Летом я ем мороженое.",
+        "Yozda men muzqaymoq yeyman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "шоколад",
+      "p": "noun",
+      "g": "m",
+      "st": "шокола́д",
+      "tr": "shokolad",
+      "a1": [
+        "Дети любят шоколад.",
+        "Bolalar shokoladni yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "печенье",
+      "p": "noun",
+      "g": "n",
+      "st": "пече́нье",
+      "tr": "pechenye",
+      "a1": [
+        "Я пью чай с печеньем.",
+        "Men pechenye bilan choy ichaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мёд",
+      "p": "noun",
+      "g": "m",
+      "st": "мёд",
+      "tr": "asal",
+      "a1": [
+        "Чай с мёдом очень вкусный.",
+        "Asalli choy juda mazali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "продукты",
+      "p": "noun",
+      "g": "pl",
+      "st": "проду́кты",
+      "tr": "oziq-ovqat mahsulotlari",
+      "a1": [
+        "Мама покупает продукты.",
+        "Oyim oziq-ovqat sotib olyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ужинать",
+      "p": "verb",
+      "st": "у́жинать",
+      "tr": "kechki ovqat qilmoq",
+      "a1": [
+        "Мы ужинаем в семь часов.",
+        "Biz soat yettida kechki ovqat qilamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "поужинать",
+        "uz": "kechki ovqat qilmoq",
+        "pres": [
+          "ужинаю",
+          "ужинаешь",
+          "ужинает",
+          "ужинаем",
+          "ужинаете",
+          "ужинают"
+        ],
+        "past": [
+          "ужинал",
+          "ужинала",
+          "ужинало",
+          "ужинали"
+        ]
+      }
+    },
+    {
+      "w": "пробовать",
+      "p": "verb",
+      "st": "про́бовать",
+      "tr": "tatib ko'rmoq",
+      "a1": [
+        "Я пробую новый сыр.",
+        "Men yangi pishloqni tatib ko'ryapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "попробовать",
+        "uz": "tatib ko'rmoq",
+        "pres": [
+          "пробую",
+          "пробуешь",
+          "пробует",
+          "пробуем",
+          "пробуете",
+          "пробуют"
+        ],
+        "past": [
+          "пробовал",
+          "пробовала",
+          "пробовало",
+          "пробовали"
+        ]
+      }
+    },
+    {
+      "w": "перекусывать",
+      "p": "verb",
+      "st": "переку́сывать",
+      "tr": "tamaddi qilmoq",
+      "a1": [
+        "Днём я часто перекусываю.",
+        "Kunduzi men tez-tez tamaddi qilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "перекусить",
+        "uz": "tamaddi qilmoq",
+        "pres": [
+          "перекусываю",
+          "перекусываешь",
+          "перекусывает",
+          "перекусываем",
+          "перекусываете",
+          "перекусывают"
+        ],
+        "past": [
+          "перекусывал",
+          "перекусывала",
+          "перекусывало",
+          "перекусывали"
+        ]
+      }
+    },
+    {
+      "w": "угощать",
+      "p": "verb",
+      "st": "угоща́ть",
+      "tr": "siylamoq, mehmon qilmoq",
+      "a1": [
+        "Бабушка угощает нас пирогом.",
+        "Buvim bizni pirog bilan siylayapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "угостить",
+        "uz": "siylamoq",
+        "pres": [
+          "угощаю",
+          "угощаешь",
+          "угощает",
+          "угощаем",
+          "угощаете",
+          "угощают"
+        ],
+        "past": [
+          "угощал",
+          "угощала",
+          "угощало",
+          "угощали"
+        ]
+      }
+    },
+    {
+      "w": "солёный",
+      "p": "adjective",
+      "st": "солёный",
+      "tr": "sho'r",
+      "a1": [
+        "Суп очень солёный.",
+        "Sho'rva juda sho'r."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кислый",
+      "p": "adjective",
+      "st": "ки́слый",
+      "tr": "nordon",
+      "a1": [
+        "Этот сок кислый.",
+        "Bu sharbat nordon."
+      ],
+      "syn": [],
+      "ant": [
+        "сладкий"
+      ]
+    },
+    {
+      "w": "острый",
+      "p": "adjective",
+      "st": "о́стрый",
+      "tr": "achchiq (qalampirli)",
+      "a1": [
+        "Я не люблю острую еду.",
+        "Men achchiq ovqatni yoqtirmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свежий",
+      "p": "adjective",
+      "st": "све́жий",
+      "tr": "yangi, sarxil",
+      "a1": [
+        "Это свежее молоко.",
+        "Bu yangi sut."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сытый",
+      "p": "adjective",
+      "st": "сы́тый",
+      "tr": "to'q (qorni to'q)",
+      "a1": [
+        "Спасибо, я сыт.",
+        "Rahmat, qornim to'q."
+      ],
+      "syn": [],
+      "ant": [
+        "голодный"
+      ]
+    }
+  ],
+  "extra": {
+    "кушать": {
+      "p": "verb",
+      "st": "ку́шать",
+      "tr": "yemoq"
+    },
+    "варить": {
+      "p": "verb",
+      "st": "вари́ть",
+      "tr": "qaynatib pishirmoq"
+    },
+    "невкусный": {
+      "p": "adjective",
+      "st": "невку́сный",
+      "tr": "bemaza"
+    },
+    "холодный": {
+      "p": "adjective",
+      "st": "холо́дный",
+      "tr": "sovuq"
+    },
+    "сытый": {
+      "p": "adjective",
+      "st": "сы́тый",
+      "tr": "to'q (qorni to'q)"
+    },
+    "горький": {
+      "p": "adjective",
+      "st": "го́рький",
+      "tr": "achchiq"
+    },
+    "невкусно": {
+      "p": "adverb",
+      "st": "невку́сно",
+      "tr": "bemaza"
+    },
+    "пища": {
+      "p": "noun",
+      "g": "f",
+      "st": "пи́ща",
+      "tr": "oziq, ovqat"
+    }
+  }
+}

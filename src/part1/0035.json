@@ -1,0 +1,1233 @@
+{
+  "slug": "thoughts-and-opinions",
+  "title": "Мысли и мнения",
+  "title_uz": "Fikrlar va qarashlar",
+  "desc": "Thinking, knowing, remembering, deciding and expressing opinions.",
+  "words": [
+    {
+      "w": "думать",
+      "p": "verb",
+      "st": "ду́мать",
+      "tr": "o'ylamoq",
+      "a1": [
+        "Я думаю о маме.",
+        "Men oyim haqida o'ylayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "подумать",
+        "uz": "o'ylamoq",
+        "pres": [
+          "думаю",
+          "думаешь",
+          "думает",
+          "думаем",
+          "думаете",
+          "думают"
+        ],
+        "past": [
+          "думал",
+          "думала",
+          "думало",
+          "думали"
+        ]
+      }
+    },
+    {
+      "w": "подумать",
+      "p": "verb",
+      "st": "поду́мать",
+      "tr": "o'ylab ko'rmoq",
+      "a1": [
+        "Я подумаю об этом.",
+        "Men bu haqda o'ylab ko'raman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "думать",
+        "uz": "o'ylab ko'rmoq",
+        "fut": [
+          "подумаю",
+          "подумаешь",
+          "подумает",
+          "подумаем",
+          "подумаете",
+          "подумают"
+        ],
+        "past": [
+          "подумал",
+          "подумала",
+          "подумало",
+          "подумали"
+        ]
+      }
+    },
+    {
+      "w": "знать",
+      "p": "verb",
+      "st": "знать",
+      "tr": "bilmoq",
+      "a1": [
+        "Я знаю этот город.",
+        "Men bu shaharni bilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "bilmoq",
+        "pres": [
+          "знаю",
+          "знаешь",
+          "знает",
+          "знаем",
+          "знаете",
+          "знают"
+        ],
+        "past": [
+          "знал",
+          "знала",
+          "знало",
+          "знали"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men bilaman",
+            "sen bilasan",
+            "u biladi",
+            "biz bilamiz",
+            "siz bilasiz",
+            "ular biladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "решать",
+      "p": "verb",
+      "st": "реша́ть",
+      "tr": "hal qilmoq, yechmoq; qaror qilmoq",
+      "a1": [
+        "Мы решаем проблему.",
+        "Biz muammoni hal qilyapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "решить",
+        "uz": "hal qilmoq",
+        "pres": [
+          "решаю",
+          "решаешь",
+          "решает",
+          "решаем",
+          "решаете",
+          "решают"
+        ],
+        "past": [
+          "решал",
+          "решала",
+          "решало",
+          "решали"
+        ]
+      }
+    },
+    {
+      "w": "решить",
+      "p": "verb",
+      "st": "реши́ть",
+      "tr": "qaror qilmoq; hal qilmoq",
+      "a1": [
+        "Я решил учить русский.",
+        "Men rus tilini o'rganishga qaror qildim."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "pf",
+        "pair": "решать",
+        "uz": "qaror qilmoq",
+        "fut": [
+          "решу",
+          "решишь",
+          "решит",
+          "решим",
+          "решите",
+          "решат"
+        ],
+        "past": [
+          "решил",
+          "решила",
+          "решило",
+          "решили"
+        ]
+      }
+    },
+    {
+      "w": "помнить",
+      "p": "verb",
+      "st": "по́мнить",
+      "tr": "eslamoq, esda tutmoq",
+      "a1": [
+        "Я помню твоё имя.",
+        "Men sening ismingni eslayman."
+      ],
+      "syn": [],
+      "ant": [
+        "забывать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "eslamoq",
+        "pres": [
+          "помню",
+          "помнишь",
+          "помнит",
+          "помним",
+          "помните",
+          "помнят"
+        ],
+        "past": [
+          "помнил",
+          "помнила",
+          "помнило",
+          "помнили"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men eslayman",
+            "sen eslaysan",
+            "u eslaydi",
+            "biz eslaymiz",
+            "siz eslaysiz",
+            "ular eslaydilar"
+          ],
+          "past": [
+            "men eslardim",
+            "sen eslarding",
+            "u eslardi",
+            "biz eslardik",
+            "siz eslardingiz",
+            "ular eslardilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "вспоминать",
+      "p": "verb",
+      "st": "вспомина́ть",
+      "tr": "eslamoq, xotirlamoq",
+      "a1": [
+        "Бабушка часто вспоминает детство.",
+        "Buvim bolaligini tez-tez eslaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "забывать"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "вспомнить",
+        "uz": "eslamoq",
+        "pres": [
+          "вспоминаю",
+          "вспоминаешь",
+          "вспоминает",
+          "вспоминаем",
+          "вспоминаете",
+          "вспоминают"
+        ],
+        "past": [
+          "вспоминал",
+          "вспоминала",
+          "вспоминало",
+          "вспоминали"
+        ]
+      }
+    },
+    {
+      "w": "вспомнить",
+      "p": "verb",
+      "st": "вспо́мнить",
+      "tr": "esga olmoq, eslamoq",
+      "a1": [
+        "Я вспомнил его имя.",
+        "Men uning ismini esladim."
+      ],
+      "syn": [],
+      "ant": [
+        "забыть"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "вспоминать",
+        "uz": "esga olmoq",
+        "fut": [
+          "вспомню",
+          "вспомнишь",
+          "вспомнит",
+          "вспомним",
+          "вспомните",
+          "вспомнят"
+        ],
+        "past": [
+          "вспомнил",
+          "вспомнила",
+          "вспомнило",
+          "вспомнили"
+        ]
+      }
+    },
+    {
+      "w": "забывать",
+      "p": "verb",
+      "st": "забыва́ть",
+      "tr": "unutmoq",
+      "a1": [
+        "Я часто забываю слова.",
+        "Men so'zlarni tez-tez unutaman."
+      ],
+      "syn": [],
+      "ant": [
+        "помнить"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "забыть",
+        "uz": "unutmoq",
+        "pres": [
+          "забываю",
+          "забываешь",
+          "забывает",
+          "забываем",
+          "забываете",
+          "забывают"
+        ],
+        "past": [
+          "забывал",
+          "забывала",
+          "забывало",
+          "забывали"
+        ]
+      }
+    },
+    {
+      "w": "забыть",
+      "p": "verb",
+      "st": "забы́ть",
+      "tr": "unutmoq",
+      "a1": [
+        "Я забыл ключи дома.",
+        "Men kalitlarni uyda unutib qoldim."
+      ],
+      "syn": [],
+      "ant": [
+        "вспомнить"
+      ],
+      "verb": {
+        "asp": "pf",
+        "pair": "забывать",
+        "uz": "unutmoq",
+        "fut": [
+          "забуду",
+          "забудешь",
+          "забудет",
+          "забудем",
+          "забудете",
+          "забудут"
+        ],
+        "past": [
+          "забыл",
+          "забыла",
+          "забыло",
+          "забыли"
+        ]
+      }
+    },
+    {
+      "w": "верить",
+      "p": "verb",
+      "st": "ве́рить",
+      "tr": "ishonmoq",
+      "a1": [
+        "Я тебе верю.",
+        "Men senga ishonaman."
+      ],
+      "syn": [],
+      "ant": [
+        "сомневаться"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "поверить",
+        "uz": "ishonmoq",
+        "pres": [
+          "верю",
+          "веришь",
+          "верит",
+          "верим",
+          "верите",
+          "верят"
+        ],
+        "past": [
+          "верил",
+          "верила",
+          "верило",
+          "верили"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men ishonaman",
+            "sen ishonasan",
+            "u ishonadi",
+            "biz ishonamiz",
+            "siz ishonasiz",
+            "ular ishonadilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "сомневаться",
+      "p": "verb",
+      "st": "сомнева́ться",
+      "tr": "shubhalanmoq, shubha qilmoq",
+      "a1": [
+        "Я сомневаюсь в этом.",
+        "Men bunga shubha qilaman."
+      ],
+      "syn": [],
+      "ant": [
+        "верить"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "shubhalanmoq",
+        "pres": [
+          "сомневаюсь",
+          "сомневаешься",
+          "сомневается",
+          "сомневаемся",
+          "сомневаетесь",
+          "сомневаются"
+        ],
+        "past": [
+          "сомневался",
+          "сомневалась",
+          "сомневалось",
+          "сомневались"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men shubhalanaman",
+            "sen shubhalanasan",
+            "u shubhalanadi",
+            "biz shubhalanamiz",
+            "siz shubhalanasiz",
+            "ular shubhalanadilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "соглашаться",
+      "p": "verb",
+      "st": "соглаша́ться",
+      "tr": "rozi bo'lmoq, qo'shilmoq",
+      "a1": [
+        "Я соглашаюсь с вами.",
+        "Men siz bilan roziman."
+      ],
+      "syn": [],
+      "ant": [
+        "спорить"
+      ],
+      "verb": {
+        "asp": "impf",
+        "pair": "согласиться",
+        "uz": "rozi bo'lmoq",
+        "pres": [
+          "соглашаюсь",
+          "соглашаешься",
+          "соглашается",
+          "соглашаемся",
+          "соглашаетесь",
+          "соглашаются"
+        ],
+        "past": [
+          "соглашался",
+          "соглашалась",
+          "соглашалось",
+          "соглашались"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men rozi bo'laman",
+            "sen rozi bo'lasan",
+            "u rozi bo'ladi",
+            "biz rozi bo'lamiz",
+            "siz rozi bo'lasiz",
+            "ular rozi bo'ladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "мечтать",
+      "p": "verb",
+      "st": "мечта́ть",
+      "tr": "orzu qilmoq",
+      "a1": [
+        "Я мечтаю о море.",
+        "Men dengizni orzu qilaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "",
+        "uz": "orzu qilmoq",
+        "pres": [
+          "мечтаю",
+          "мечтаешь",
+          "мечтает",
+          "мечтаем",
+          "мечтаете",
+          "мечтают"
+        ],
+        "past": [
+          "мечтал",
+          "мечтала",
+          "мечтало",
+          "мечтали"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men orzu qilaman",
+            "sen orzu qilasan",
+            "u orzu qiladi",
+            "biz orzu qilamiz",
+            "siz orzu qilasiz",
+            "ular orzu qiladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "представлять",
+      "p": "verb",
+      "st": "представля́ть",
+      "tr": "tasavvur qilmoq",
+      "a1": [
+        "Я представляю красивый дом.",
+        "Men chiroyli uyni tasavvur qilyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "представить",
+        "uz": "tasavvur qilmoq",
+        "pres": [
+          "представляю",
+          "представляешь",
+          "представляет",
+          "представляем",
+          "представляете",
+          "представляют"
+        ],
+        "past": [
+          "представлял",
+          "представляла",
+          "представляло",
+          "представляли"
+        ]
+      }
+    },
+    {
+      "w": "узнавать",
+      "p": "verb",
+      "st": "узнава́ть",
+      "tr": "bilib olmoq; tanimoq",
+      "a1": [
+        "Я узнаю новости в интернете.",
+        "Men yangiliklarni internetdan bilib olaman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "узнать",
+        "uz": "bilib olmoq",
+        "pres": [
+          "узнаю",
+          "узнаёшь",
+          "узнаёт",
+          "узнаём",
+          "узнаёте",
+          "узнают"
+        ],
+        "past": [
+          "узнавал",
+          "узнавала",
+          "узнавало",
+          "узнавали"
+        ]
+      }
+    },
+    {
+      "w": "ошибаться",
+      "p": "verb",
+      "st": "ошиба́ться",
+      "tr": "xato qilmoq, adashmoq",
+      "a1": [
+        "Мне кажется, ты ошибаешься.",
+        "Menimcha, sen xato qilyapsan."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "ошибиться",
+        "uz": "xato qilmoq",
+        "pres": [
+          "ошибаюсь",
+          "ошибаешься",
+          "ошибается",
+          "ошибаемся",
+          "ошибаетесь",
+          "ошибаются"
+        ],
+        "past": [
+          "ошибался",
+          "ошибалась",
+          "ошибалось",
+          "ошибались"
+        ]
+      }
+    },
+    {
+      "w": "казаться",
+      "p": "verb",
+      "st": "каза́ться",
+      "tr": "tuyulmoq, ko'rinmoq",
+      "a1": [
+        "Мне кажется, он прав.",
+        "Menimcha, u haq."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "показаться",
+        "uz": "tuyulmoq",
+        "pres": [
+          "кажусь",
+          "кажешься",
+          "кажется",
+          "кажемся",
+          "кажетесь",
+          "кажутся"
+        ],
+        "past": [
+          "казался",
+          "казалась",
+          "казалось",
+          "казались"
+        ],
+        "uz_forms": {
+          "pres": [
+            "men tuyulaman",
+            "sen tuyulasan",
+            "u tuyuladi",
+            "biz tuyulamiz",
+            "siz tuyulasiz",
+            "ular tuyuladilar"
+          ]
+        }
+      }
+    },
+    {
+      "w": "выбирать",
+      "p": "verb",
+      "st": "выбира́ть",
+      "tr": "tanlamoq",
+      "a1": [
+        "Я выбираю подарок.",
+        "Men sovg'a tanlayapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "выбрать",
+        "uz": "tanlamoq",
+        "pres": [
+          "выбираю",
+          "выбираешь",
+          "выбирает",
+          "выбираем",
+          "выбираете",
+          "выбирают"
+        ],
+        "past": [
+          "выбирал",
+          "выбирала",
+          "выбирало",
+          "выбирали"
+        ]
+      }
+    },
+    {
+      "w": "запоминать",
+      "p": "verb",
+      "st": "запомина́ть",
+      "tr": "eslab qolmoq",
+      "a1": [
+        "Я запоминаю новые слова.",
+        "Men yangi so'zlarni eslab qolyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "запомнить",
+        "uz": "eslab qolmoq",
+        "pres": [
+          "запоминаю",
+          "запоминаешь",
+          "запоминает",
+          "запоминаем",
+          "запоминаете",
+          "запоминают"
+        ],
+        "past": [
+          "запоминал",
+          "запоминала",
+          "запоминало",
+          "запоминали"
+        ]
+      }
+    },
+    {
+      "w": "планировать",
+      "p": "verb",
+      "st": "плани́ровать",
+      "tr": "rejalashtirmoq",
+      "a1": [
+        "Мы планируем отпуск.",
+        "Biz ta'tilni rejalashtiryapmiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "запланировать",
+        "uz": "rejalashtirmoq",
+        "pres": [
+          "планирую",
+          "планируешь",
+          "планирует",
+          "планируем",
+          "планируете",
+          "планируют"
+        ],
+        "past": [
+          "планировал",
+          "планировала",
+          "планировало",
+          "планировали"
+        ]
+      }
+    },
+    {
+      "w": "сравнивать",
+      "p": "verb",
+      "st": "сра́внивать",
+      "tr": "solishtirmoq, taqqoslamoq",
+      "a1": [
+        "Я сравниваю цены.",
+        "Men narxlarni solishtiryapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сравнить",
+        "uz": "solishtirmoq",
+        "pres": [
+          "сравниваю",
+          "сравниваешь",
+          "сравнивает",
+          "сравниваем",
+          "сравниваете",
+          "сравнивают"
+        ],
+        "past": [
+          "сравнивал",
+          "сравнивала",
+          "сравнивало",
+          "сравнивали"
+        ]
+      }
+    },
+    {
+      "w": "мысль",
+      "p": "noun",
+      "g": "f",
+      "st": "мысль",
+      "tr": "fikr",
+      "a1": [
+        "Это хорошая мысль.",
+        "Bu yaxshi fikr."
+      ],
+      "syn": [
+        "идея"
+      ],
+      "ant": []
+    },
+    {
+      "w": "мнение",
+      "p": "noun",
+      "g": "n",
+      "st": "мне́ние",
+      "tr": "fikr, qarash",
+      "a1": [
+        "Это моё мнение.",
+        "Bu mening fikrim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "идея",
+      "p": "noun",
+      "g": "f",
+      "st": "иде́я",
+      "tr": "g'oya, fikr",
+      "a1": [
+        "У меня есть идея.",
+        "Mening bir g'oyam bor."
+      ],
+      "syn": [
+        "мысль"
+      ],
+      "ant": []
+    },
+    {
+      "w": "решение",
+      "p": "noun",
+      "g": "n",
+      "st": "реше́ние",
+      "tr": "qaror; yechim",
+      "a1": [
+        "Это трудное решение.",
+        "Bu qiyin qaror."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "память",
+      "p": "noun",
+      "g": "f",
+      "st": "па́мять",
+      "tr": "xotira",
+      "a1": [
+        "У него хорошая память.",
+        "Uning xotirasi yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "знание",
+      "p": "noun",
+      "g": "n",
+      "st": "зна́ние",
+      "tr": "bilim",
+      "a1": [
+        "Знание — это сила.",
+        "Bilim — bu kuch."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ум",
+      "p": "noun",
+      "g": "m",
+      "st": "ум",
+      "tr": "aql",
+      "a1": [
+        "У неё острый ум.",
+        "Uning aqli o'tkir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мечта",
+      "p": "noun",
+      "g": "f",
+      "st": "мечта́",
+      "tr": "orzu",
+      "a1": [
+        "Это моя мечта.",
+        "Bu mening orzuim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "план",
+      "p": "noun",
+      "g": "m",
+      "st": "план",
+      "tr": "reja",
+      "a1": [
+        "У нас есть план.",
+        "Bizning rejamiz bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "причина",
+      "p": "noun",
+      "g": "f",
+      "st": "причи́на",
+      "tr": "sabab",
+      "a1": [
+        "Какая причина опоздания?",
+        "Kechikish sababi nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "проблема",
+      "p": "noun",
+      "g": "f",
+      "st": "пробле́ма",
+      "tr": "muammo",
+      "a1": [
+        "У меня проблема.",
+        "Menda muammo bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ошибка",
+      "p": "noun",
+      "g": "f",
+      "st": "оши́бка",
+      "tr": "xato",
+      "a1": [
+        "В тексте есть ошибка.",
+        "Matnda xato bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выбор",
+      "p": "noun",
+      "g": "m",
+      "st": "вы́бор",
+      "tr": "tanlov",
+      "a1": [
+        "Это твой выбор.",
+        "Bu sening tanloving."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "правда",
+      "p": "noun",
+      "g": "f",
+      "st": "пра́вда",
+      "tr": "haqiqat, rost",
+      "a1": [
+        "Он всегда говорит правду.",
+        "U doim rost gapiradi."
+      ],
+      "syn": [],
+      "ant": [
+        "ложь"
+      ]
+    },
+    {
+      "w": "ложь",
+      "p": "noun",
+      "g": "f",
+      "st": "ложь",
+      "tr": "yolg'on",
+      "a1": [
+        "Это большая ложь.",
+        "Bu katta yolg'on."
+      ],
+      "syn": [],
+      "ant": [
+        "правда"
+      ]
+    },
+    {
+      "w": "смысл",
+      "p": "noun",
+      "g": "m",
+      "st": "смысл",
+      "tr": "ma'no",
+      "a1": [
+        "В чём смысл этого слова?",
+        "Bu so'zning ma'nosi nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "факт",
+      "p": "noun",
+      "g": "m",
+      "st": "факт",
+      "tr": "fakt, dalil",
+      "a1": [
+        "Это интересный факт.",
+        "Bu qiziqarli fakt."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сомнение",
+      "p": "noun",
+      "g": "n",
+      "st": "сомне́ние",
+      "tr": "shubha",
+      "a1": [
+        "У меня есть сомнения.",
+        "Menda shubhalar bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "внимание",
+      "p": "noun",
+      "g": "n",
+      "st": "внима́ние",
+      "tr": "diqqat, e'tibor",
+      "a1": [
+        "Спасибо за внимание!",
+        "E'tiboringiz uchun rahmat!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "цель",
+      "p": "noun",
+      "g": "f",
+      "st": "цель",
+      "tr": "maqsad",
+      "a1": [
+        "Какая у тебя цель?",
+        "Sening maqsading nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "разница",
+      "p": "noun",
+      "g": "f",
+      "st": "ра́зница",
+      "tr": "farq",
+      "a1": [
+        "Какая между ними разница?",
+        "Ular orasida qanday farq bor?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "уверенный",
+      "p": "adjective",
+      "st": "уве́ренный",
+      "tr": "ishonchi komil, amin",
+      "a1": [
+        "Я уверен в этом.",
+        "Men bunga aminman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "возможный",
+      "p": "adjective",
+      "st": "возмо́жный",
+      "tr": "mumkin bo'lgan",
+      "a1": [
+        "Это возможный вариант.",
+        "Bu mumkin bo'lgan variant."
+      ],
+      "syn": [],
+      "ant": [
+        "невозможный"
+      ]
+    },
+    {
+      "w": "невозможный",
+      "p": "adjective",
+      "st": "невозмо́жный",
+      "tr": "imkonsiz",
+      "a1": [
+        "Это невозможная задача.",
+        "Bu imkonsiz vazifa."
+      ],
+      "syn": [],
+      "ant": [
+        "возможный"
+      ]
+    },
+    {
+      "w": "понятный",
+      "p": "adjective",
+      "st": "поня́тный",
+      "tr": "tushunarli",
+      "a1": [
+        "Это понятный текст.",
+        "Bu tushunarli matn."
+      ],
+      "syn": [],
+      "ant": [
+        "непонятный"
+      ]
+    },
+    {
+      "w": "непонятный",
+      "p": "adjective",
+      "st": "непоня́тный",
+      "tr": "tushunarsiz",
+      "a1": [
+        "Это слово непонятное.",
+        "Bu so'z tushunarsiz."
+      ],
+      "syn": [],
+      "ant": [
+        "понятный"
+      ]
+    },
+    {
+      "w": "наверное",
+      "p": "adverb",
+      "st": "наве́рное",
+      "tr": "ehtimol, balki",
+      "a1": [
+        "Он, наверное, дома.",
+        "U, ehtimol, uyda."
+      ],
+      "syn": [
+        "возможно",
+        "может быть"
+      ],
+      "ant": []
+    },
+    {
+      "w": "возможно",
+      "p": "adverb",
+      "st": "возмо́жно",
+      "tr": "ehtimol, mumkin",
+      "a1": [
+        "Возможно, завтра будет дождь.",
+        "Ehtimol, ertaga yomg'ir yog'adi."
+      ],
+      "syn": [
+        "наверное",
+        "может быть"
+      ],
+      "ant": []
+    },
+    {
+      "w": "конечно",
+      "p": "adverb",
+      "st": "коне́чно",
+      "tr": "albatta",
+      "a1": [
+        "Конечно, я помогу.",
+        "Albatta, men yordam beraman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "может быть",
+      "p": "phrase",
+      "st": "мо́жет быть",
+      "tr": "balki, ehtimol",
+      "a1": [
+        "Может быть, он прав.",
+        "Balki u haqdir."
+      ],
+      "syn": [
+        "наверное",
+        "возможно"
+      ],
+      "ant": []
+    },
+    {
+      "w": "по-моему",
+      "p": "adverb",
+      "st": "по-мо́ему",
+      "tr": "menimcha",
+      "a1": [
+        "По-моему, это хорошо.",
+        "Menimcha, bu yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "точно",
+      "p": "adverb",
+      "st": "то́чно",
+      "tr": "aniq, albatta",
+      "a1": [
+        "Ты точно придёшь?",
+        "Sen aniq kelasanmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "действительно",
+      "p": "adverb",
+      "st": "действи́тельно",
+      "tr": "haqiqatan, rostdan ham",
+      "a1": [
+        "Это действительно интересно.",
+        "Bu haqiqatan qiziq."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "спорить": {
+      "p": "verb",
+      "st": "спо́рить",
+      "tr": "bahslashmoq"
+    }
+  }
+}

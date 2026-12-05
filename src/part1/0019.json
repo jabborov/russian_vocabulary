@@ -1,0 +1,792 @@
+{
+  "slug": "fruits-and-vegetables",
+  "title": "Фрукты и овощи",
+  "title_uz": "Mevalar va sabzavotlar",
+  "desc": "Fruits, vegetables, berries and nuts, and growing and picking them.",
+  "words": [
+    {
+      "w": "фрукт",
+      "p": "noun",
+      "g": "m",
+      "st": "фрукт",
+      "tr": "meva",
+      "a1": [
+        "Я люблю фрукты.",
+        "Men mevalarni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овощ",
+      "p": "noun",
+      "g": "m",
+      "st": "о́вощ",
+      "tr": "sabzavot",
+      "a1": [
+        "Овощи очень полезные.",
+        "Sabzavotlar juda foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "груша",
+      "p": "noun",
+      "g": "f",
+      "st": "гру́ша",
+      "tr": "nok",
+      "a1": [
+        "Эта груша очень сладкая.",
+        "Bu nok juda shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "банан",
+      "p": "noun",
+      "g": "m",
+      "st": "бана́н",
+      "tr": "banan",
+      "a1": [
+        "Ребёнок ест банан.",
+        "Bola banan yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "апельсин",
+      "p": "noun",
+      "g": "m",
+      "st": "апельси́н",
+      "tr": "apelsin",
+      "a1": [
+        "Апельсин очень сочный.",
+        "Apelsin juda suvli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лимон",
+      "p": "noun",
+      "g": "m",
+      "st": "лимо́н",
+      "tr": "limon",
+      "a1": [
+        "Я пью чай с лимоном.",
+        "Men limonli choy ichyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "персик",
+      "p": "noun",
+      "g": "m",
+      "st": "пе́рсик",
+      "tr": "shaftoli",
+      "a1": [
+        "Персик мягкий и сладкий.",
+        "Shaftoli yumshoq va shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "абрикос",
+      "p": "noun",
+      "g": "m",
+      "st": "абрико́с",
+      "tr": "o'rik",
+      "a1": [
+        "Абрикосы растут в саду.",
+        "O'riklar bog'da o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "виноград",
+      "p": "noun",
+      "g": "m",
+      "st": "виногра́д",
+      "tr": "uzum",
+      "a1": [
+        "Виноград очень вкусный.",
+        "Uzum juda mazali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "арбуз",
+      "p": "noun",
+      "g": "m",
+      "st": "арбу́з",
+      "tr": "tarvuz",
+      "a1": [
+        "Летом мы едим арбуз.",
+        "Yozda biz tarvuz yeymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "дыня",
+      "p": "noun",
+      "g": "f",
+      "st": "ды́ня",
+      "tr": "qovun",
+      "a1": [
+        "Узбекская дыня очень сладкая.",
+        "O'zbek qovuni juda shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "слива",
+      "p": "noun",
+      "g": "f",
+      "st": "сли́ва",
+      "tr": "olxo'ri",
+      "a1": [
+        "Сливы ещё зелёные.",
+        "Olxo'rilar hali xom."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вишня",
+      "p": "noun",
+      "g": "f",
+      "st": "ви́шня",
+      "tr": "olcha",
+      "a1": [
+        "Я люблю вишню.",
+        "Men olchani yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "черешня",
+      "p": "noun",
+      "g": "f",
+      "st": "чере́шня",
+      "tr": "gilos",
+      "a1": [
+        "Черешня очень сладкая.",
+        "Gilos juda shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гранат",
+      "p": "noun",
+      "g": "m",
+      "st": "грана́т",
+      "tr": "anor",
+      "a1": [
+        "Гранат красный внутри.",
+        "Anorning ichi qizil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "хурма",
+      "p": "noun",
+      "g": "f",
+      "st": "хурма́",
+      "tr": "xurmo",
+      "a1": [
+        "Осенью мы покупаем хурму.",
+        "Kuzda biz xurmo sotib olamiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "инжир",
+      "p": "noun",
+      "g": "m",
+      "st": "инжи́р",
+      "tr": "anjir",
+      "a1": [
+        "Инжир растёт на юге.",
+        "Anjir janubda o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мандарин",
+      "p": "noun",
+      "g": "m",
+      "st": "мандари́н",
+      "tr": "mandarin",
+      "a1": [
+        "Дети едят мандарины.",
+        "Bolalar mandarin yeyishyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ананас",
+      "p": "noun",
+      "g": "m",
+      "st": "анана́с",
+      "tr": "ananas",
+      "a1": [
+        "Я купил ананас.",
+        "Men ananas sotib oldim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ягода",
+      "p": "noun",
+      "g": "f",
+      "st": "я́года",
+      "tr": "rezavor meva",
+      "a1": [
+        "Это очень вкусная ягода.",
+        "Bu juda mazali rezavor meva."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "клубника",
+      "p": "noun",
+      "g": "f",
+      "st": "клубни́ка",
+      "tr": "qulupnay",
+      "a1": [
+        "Клубника красная и сладкая.",
+        "Qulupnay qizil va shirin."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "малина",
+      "p": "noun",
+      "g": "f",
+      "st": "мали́на",
+      "tr": "malina",
+      "a1": [
+        "Бабушка собирает малину.",
+        "Buvim malina teryapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "орех",
+      "p": "noun",
+      "g": "m",
+      "st": "оре́х",
+      "tr": "yong'oq",
+      "a1": [
+        "Белка ест орехи.",
+        "Olmaxon yong'oq yeyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "миндаль",
+      "p": "noun",
+      "g": "m",
+      "st": "минда́ль",
+      "tr": "bodom",
+      "a1": [
+        "Миндаль очень полезный.",
+        "Bodom juda foydali."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "картошка",
+      "p": "noun",
+      "g": "f",
+      "st": "карто́шка",
+      "tr": "kartoshka",
+      "a1": [
+        "Мама варит картошку.",
+        "Onam kartoshka qaynatyapti."
+      ],
+      "syn": [
+        "картофель"
+      ],
+      "ant": []
+    },
+    {
+      "w": "морковь",
+      "p": "noun",
+      "g": "f",
+      "st": "морко́вь",
+      "tr": "sabzi",
+      "a1": [
+        "Морковь нужна для плова.",
+        "Palov uchun sabzi kerak."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "помидор",
+      "p": "noun",
+      "g": "m",
+      "st": "помидо́р",
+      "tr": "pomidor",
+      "a1": [
+        "Помидоры очень красные.",
+        "Pomidorlar juda qizil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "огурец",
+      "p": "noun",
+      "g": "m",
+      "st": "огуре́ц",
+      "tr": "bodring",
+      "a1": [
+        "Огурец свежий и зелёный.",
+        "Bodring yangi va yashil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "лук",
+      "p": "noun",
+      "g": "m",
+      "st": "лук",
+      "tr": "piyoz",
+      "a1": [
+        "Я режу лук.",
+        "Men piyoz to'g'rayapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "капуста",
+      "p": "noun",
+      "g": "f",
+      "st": "капу́ста",
+      "tr": "karam",
+      "a1": [
+        "Капуста лежит в холодильнике.",
+        "Karam muzlatkichda turibdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "перец",
+      "p": "noun",
+      "g": "m",
+      "st": "пе́рец",
+      "tr": "qalampir",
+      "a1": [
+        "Этот перец очень острый.",
+        "Bu qalampir juda achchiq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чеснок",
+      "p": "noun",
+      "g": "m",
+      "st": "чесно́к",
+      "tr": "sarimsoq",
+      "a1": [
+        "Я не люблю чеснок.",
+        "Men sarimsoqni yoqtirmayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свёкла",
+      "p": "noun",
+      "g": "f",
+      "st": "свёкла",
+      "tr": "lavlagi",
+      "a1": [
+        "Мама покупает свёклу.",
+        "Onam lavlagi sotib olyapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "баклажан",
+      "p": "noun",
+      "g": "m",
+      "st": "баклажа́н",
+      "tr": "baqlajon",
+      "a1": [
+        "Это большой баклажан.",
+        "Bu katta baqlajon."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "тыква",
+      "p": "noun",
+      "g": "f",
+      "st": "ты́ква",
+      "tr": "qovoq",
+      "a1": [
+        "Тыква большая и оранжевая.",
+        "Qovoq katta va to'q sariq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "редиска",
+      "p": "noun",
+      "g": "f",
+      "st": "реди́ска",
+      "tr": "rediska",
+      "a1": [
+        "Редиска растёт в огороде.",
+        "Rediska tomorqada o'sadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кукуруза",
+      "p": "noun",
+      "g": "f",
+      "st": "кукуру́за",
+      "tr": "makkajo'xori",
+      "a1": [
+        "Дети любят кукурузу.",
+        "Bolalar makkajo'xorini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "горох",
+      "p": "noun",
+      "g": "m",
+      "st": "горо́х",
+      "tr": "no'xat (ko'k no'xat)",
+      "a1": [
+        "Горох зелёный и круглый.",
+        "No'xat yashil va dumaloq."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "зелень",
+      "p": "noun",
+      "g": "f",
+      "st": "зе́лень",
+      "tr": "ko'katlar",
+      "a1": [
+        "На рынке много зелени.",
+        "Bozorda ko'katlar ko'p."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "урожай",
+      "p": "noun",
+      "g": "m",
+      "st": "урожа́й",
+      "tr": "hosil",
+      "a1": [
+        "В этом году хороший урожай.",
+        "Bu yil hosil yaxshi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "огород",
+      "p": "noun",
+      "g": "m",
+      "st": "огоро́д",
+      "tr": "tomorqa",
+      "a1": [
+        "У дедушки большой огород.",
+        "Bobomning katta tomorqasi bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "выращивать",
+      "p": "verb",
+      "st": "выра́щивать",
+      "tr": "yetishtirmoq",
+      "a1": [
+        "Дедушка выращивает помидоры.",
+        "Bobom pomidor yetishtiradi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "вырастить",
+        "uz": "yetishtirmoq",
+        "pres": [
+          "выращиваю",
+          "выращиваешь",
+          "выращивает",
+          "выращиваем",
+          "выращиваете",
+          "выращивают"
+        ],
+        "past": [
+          "выращивал",
+          "выращивала",
+          "выращивало",
+          "выращивали"
+        ]
+      }
+    },
+    {
+      "w": "сажать",
+      "p": "verb",
+      "st": "сажа́ть",
+      "tr": "ekmoq",
+      "a1": [
+        "Весной мы сажаем картошку.",
+        "Bahorda biz kartoshka ekamiz."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "посадить",
+        "uz": "ekmoq",
+        "pres": [
+          "сажаю",
+          "сажаешь",
+          "сажает",
+          "сажаем",
+          "сажаете",
+          "сажают"
+        ],
+        "past": [
+          "сажал",
+          "сажала",
+          "сажало",
+          "сажали"
+        ]
+      }
+    },
+    {
+      "w": "созревать",
+      "p": "verb",
+      "st": "созрева́ть",
+      "tr": "pishmoq (yetilmoq)",
+      "a1": [
+        "Летом созревают абрикосы.",
+        "Yozda o'riklar pishadi."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "созреть",
+        "uz": "pishmoq",
+        "pres": [
+          "созреваю",
+          "созреваешь",
+          "созревает",
+          "созреваем",
+          "созреваете",
+          "созревают"
+        ],
+        "past": [
+          "созревал",
+          "созревала",
+          "созревало",
+          "созревали"
+        ]
+      }
+    },
+    {
+      "w": "срывать",
+      "p": "verb",
+      "st": "срыва́ть",
+      "tr": "uzmoq",
+      "a1": [
+        "Я срываю грушу с дерева.",
+        "Men daraxtdan nok uzyapman."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "сорвать",
+        "uz": "uzmoq",
+        "pres": [
+          "срываю",
+          "срываешь",
+          "срывает",
+          "срываем",
+          "срываете",
+          "срывают"
+        ],
+        "past": [
+          "срывал",
+          "срывала",
+          "срывало",
+          "срывали"
+        ]
+      }
+    },
+    {
+      "w": "поливать",
+      "p": "verb",
+      "st": "полива́ть",
+      "tr": "sug'ormoq",
+      "a1": [
+        "Папа поливает огород.",
+        "Dadam tomorqani sug'oryapti."
+      ],
+      "syn": [],
+      "ant": [],
+      "verb": {
+        "asp": "impf",
+        "pair": "полить",
+        "uz": "sug'ormoq",
+        "pres": [
+          "поливаю",
+          "поливаешь",
+          "поливает",
+          "поливаем",
+          "поливаете",
+          "поливают"
+        ],
+        "past": [
+          "поливал",
+          "поливала",
+          "поливало",
+          "поливали"
+        ]
+      }
+    },
+    {
+      "w": "спелый",
+      "p": "adjective",
+      "st": "спе́лый",
+      "tr": "pishgan",
+      "a1": [
+        "Это спелый арбуз.",
+        "Bu pishgan tarvuz."
+      ],
+      "syn": [],
+      "ant": [
+        "незрелый"
+      ]
+    },
+    {
+      "w": "сочный",
+      "p": "adjective",
+      "st": "со́чный",
+      "tr": "suvli, shirali",
+      "a1": [
+        "Груша очень сочная.",
+        "Nok juda suvli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "гнилой",
+      "p": "adjective",
+      "st": "гнило́й",
+      "tr": "chirigan",
+      "a1": [
+        "Это яблоко гнилое.",
+        "Bu olma chirigan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "полезный",
+      "p": "adjective",
+      "st": "поле́зный",
+      "tr": "foydali",
+      "a1": [
+        "Овощи — полезная еда.",
+        "Sabzavotlar — foydali ovqat."
+      ],
+      "syn": [],
+      "ant": [
+        "вредный"
+      ]
+    },
+    {
+      "w": "фруктовый",
+      "p": "adjective",
+      "st": "фрукто́вый",
+      "tr": "meva (…si), mevali",
+      "a1": [
+        "Я пью фруктовый сок.",
+        "Men meva sharbatini ichyapman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "овощной",
+      "p": "adjective",
+      "st": "овощно́й",
+      "tr": "sabzavotli",
+      "a1": [
+        "Это овощной суп.",
+        "Bu sabzavotli sho'rva."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "картофель": {
+      "p": "noun",
+      "g": "m",
+      "st": "карто́фель",
+      "tr": "kartoshka"
+    },
+    "незрелый": {
+      "p": "adjective",
+      "st": "незре́лый",
+      "tr": "xom, pishmagan"
+    },
+    "вредный": {
+      "p": "adjective",
+      "st": "вре́дный",
+      "tr": "zararli"
+    }
+  }
+}

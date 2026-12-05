@@ -1,0 +1,779 @@
+{
+ "slug": "restaurant-and-cafe",
+ "title": "Ресторан и кафе",
+ "title_uz": "Restoran va kafe",
+ "desc": "Eating out: ordering, the menu, the waiter, the bill and popular dishes.",
+ "words": [
+  {
+   "w": "ресторан",
+   "p": "noun",
+   "g": "m",
+   "st": "рестора́н",
+   "tr": "restoran",
+   "a1": [
+    "Мы идём в ресторан.",
+    "Biz restoranga ketyapmiz."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "кафе",
+   "p": "noun",
+   "g": "n",
+   "st": "кафе́",
+   "tr": "kafe",
+   "a1": [
+    "Это кафе очень уютное.",
+    "Bu kafe juda shinam."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "столовая",
+   "p": "noun",
+   "g": "f",
+   "st": "столо́вая",
+   "tr": "yemakxona, oshxona",
+   "a1": [
+    "Мы обедаем в столовой.",
+    "Biz yemakxonada tushlik qilamiz."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "кофейня",
+   "p": "noun",
+   "g": "f",
+   "st": "кофе́йня",
+   "tr": "qahvaxona",
+   "a1": [
+    "Кофейня рядом с домом.",
+    "Qahvaxona uyning yonida."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "чайхана",
+   "p": "noun",
+   "g": "f",
+   "st": "чайхана́",
+   "tr": "choyxona",
+   "a1": [
+    "В чайхане вкусный плов.",
+    "Choyxonada mazali palov bor."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "меню",
+   "p": "noun",
+   "g": "n",
+   "st": "меню́",
+   "tr": "menyu",
+   "a1": [
+    "Принесите, пожалуйста, меню.",
+    "Menyuni olib keling, iltimos."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "официант",
+   "p": "noun",
+   "g": "m",
+   "st": "официа́нт",
+   "tr": "ofitsiant",
+   "a1": [
+    "Официант несёт чай.",
+    "Ofitsiant choy olib kelyapti."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "официантка",
+   "p": "noun",
+   "g": "f",
+   "st": "официа́нтка",
+   "tr": "ofitsiantka",
+   "a1": [
+    "Официантка очень вежливая.",
+    "Ofitsiantka juda xushmuomala."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "счёт",
+   "p": "noun",
+   "g": "m",
+   "st": "счёт",
+   "tr": "hisob (to'lov uchun)",
+   "a1": [
+    "Принесите счёт, пожалуйста.",
+    "Hisobni olib keling, iltimos."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "чаевые",
+   "p": "noun",
+   "g": "pl",
+   "st": "чаевы́е",
+   "tr": "choychaqa",
+   "a1": [
+    "Мы оставили чаевые.",
+    "Biz choychaqa qoldirdik."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "заказ",
+   "p": "noun",
+   "g": "m",
+   "st": "зака́з",
+   "tr": "buyurtma",
+   "a1": [
+    "Ваш заказ готов.",
+    "Buyurtmangiz tayyor."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "блюдо",
+   "p": "noun",
+   "g": "n",
+   "st": "блю́до",
+   "tr": "taom",
+   "a1": [
+    "Это моё любимое блюдо.",
+    "Bu mening sevimli taomim."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "салат",
+   "p": "noun",
+   "g": "m",
+   "st": "сала́т",
+   "tr": "salat",
+   "a1": [
+    "Я хочу салат.",
+    "Men salat xohlayman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "плов",
+   "p": "noun",
+   "g": "m",
+   "st": "плов",
+   "tr": "palov",
+   "a1": [
+    "Узбекский плов очень вкусный.",
+    "O'zbek palovi juda mazali."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "шашлык",
+   "p": "noun",
+   "g": "m",
+   "st": "шашлы́к",
+   "tr": "shashlik",
+   "a1": [
+    "Шашлык очень вкусный.",
+    "Shashlik juda mazali."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "пицца",
+   "p": "noun",
+   "g": "f",
+   "st": "пи́цца",
+   "tr": "pitsa",
+   "a1": [
+    "Мы заказали пиццу.",
+    "Biz pitsa buyurtma qildik."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "десерт",
+   "p": "noun",
+   "g": "m",
+   "st": "десе́рт",
+   "tr": "shirinlik, desert",
+   "a1": [
+    "Что у вас на десерт?",
+    "Shirinlikka nima bor?"
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "котлета",
+   "p": "noun",
+   "g": "f",
+   "st": "котле́та",
+   "tr": "kotlet",
+   "a1": [
+    "Я буду котлету.",
+    "Men kotlet olaman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "гарнир",
+   "p": "noun",
+   "g": "m",
+   "st": "гарни́р",
+   "tr": "garnir",
+   "a1": [
+    "Какой гарнир вы хотите?",
+    "Qanday garnir xohlaysiz?"
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "порция",
+   "p": "noun",
+   "g": "f",
+   "st": "по́рция",
+   "tr": "porsiya",
+   "a1": [
+    "Одну порцию плова, пожалуйста.",
+    "Bir porsiya palov, iltimos."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "столик",
+   "p": "noun",
+   "g": "m",
+   "st": "сто́лик",
+   "tr": "stol (kafe va restoranda)",
+   "a1": [
+    "Этот столик свободен?",
+    "Bu stol bo'shmi?"
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "посетитель",
+   "p": "noun",
+   "g": "m",
+   "st": "посети́тель",
+   "tr": "mijoz, tashrif buyuruvchi",
+   "a1": [
+    "В кафе много посетителей.",
+    "Kafeda mijozlar ko'p."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "самса",
+   "p": "noun",
+   "g": "f",
+   "st": "самса́",
+   "tr": "somsa",
+   "a1": [
+    "Самса очень горячая.",
+    "Somsa juda issiq."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "лагман",
+   "p": "noun",
+   "g": "m",
+   "st": "лагма́н",
+   "tr": "lag'mon",
+   "a1": [
+    "Я заказал лагман.",
+    "Men lag'mon buyurtma qildim."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "пирожное",
+   "p": "noun",
+   "g": "n",
+   "st": "пиро́жное",
+   "tr": "pirojniy",
+   "a1": [
+    "Это пирожное очень сладкое.",
+    "Bu pirojniy juda shirin."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "соус",
+   "p": "noun",
+   "g": "m",
+   "st": "со́ус",
+   "tr": "sous",
+   "a1": [
+    "Соус очень острый.",
+    "Sous juda achchiq."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "закуска",
+   "p": "noun",
+   "g": "f",
+   "st": "заку́ска",
+   "tr": "gazak, yengil taom",
+   "a1": [
+    "Какие у вас закуски?",
+    "Sizda qanday gazaklar bor?"
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "гамбургер",
+   "p": "noun",
+   "g": "m",
+   "st": "га́мбургер",
+   "tr": "gamburger",
+   "a1": [
+    "Я ем гамбургер.",
+    "Men gamburger yeyapman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "манты",
+   "p": "noun",
+   "g": "pl",
+   "st": "ма́нты",
+   "tr": "manti",
+   "a1": [
+    "В кафе вкусные манты.",
+    "Kafeda mazali manti bor."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "шурпа",
+   "p": "noun",
+   "g": "f",
+   "st": "шурпа́",
+   "tr": "shurva",
+   "a1": [
+    "Шурпа очень горячая.",
+    "Shurva juda issiq."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "обслуживание",
+   "p": "noun",
+   "g": "n",
+   "st": "обслу́живание",
+   "tr": "xizmat ko'rsatish",
+   "a1": [
+    "Здесь хорошее обслуживание.",
+    "Bu yerda xizmat yaxshi."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "картофель фри",
+   "p": "noun",
+   "g": "m",
+   "st": "карто́фель фри",
+   "tr": "kartoshka fri",
+   "a1": [
+    "Я буду картофель фри.",
+    "Men kartoshka fri olaman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "пиццерия",
+   "p": "noun",
+   "g": "f",
+   "st": "пиццери́я",
+   "tr": "pitseriya",
+   "a1": [
+    "Пиццерия открыта до ночи.",
+    "Pitseriya kechgacha ochiq."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "заказывать",
+   "p": "verb",
+   "st": "зака́зывать",
+   "tr": "buyurtma bermoq",
+   "a1": [
+    "Мы заказываем плов.",
+    "Biz palov buyurtma qilyapmiz."
+   ],
+   "syn": [],
+   "ant": [],
+   "verb": {
+    "asp": "impf",
+    "pair": "заказать",
+    "uz": "buyurtma bermoq",
+    "pres": [
+     "заказываю",
+     "заказываешь",
+     "заказывает",
+     "заказываем",
+     "заказываете",
+     "заказывают"
+    ],
+    "past": [
+     "заказывал",
+     "заказывала",
+     "заказывало",
+     "заказывали"
+    ]
+   }
+  },
+  {
+   "w": "приносить",
+   "p": "verb",
+   "st": "приноси́ть",
+   "tr": "olib kelmoq",
+   "a1": [
+    "Официант приносит меню.",
+    "Ofitsiant menyuni olib kelyapti."
+   ],
+   "syn": [],
+   "ant": [],
+   "verb": {
+    "asp": "impf",
+    "pair": "принести",
+    "uz": "olib kelmoq",
+    "pres": [
+     "приношу",
+     "приносишь",
+     "приносит",
+     "приносим",
+     "приносите",
+     "приносят"
+    ],
+    "past": [
+     "приносил",
+     "приносила",
+     "приносило",
+     "приносили"
+    ]
+   }
+  },
+  {
+   "w": "рекомендовать",
+   "p": "verb",
+   "st": "рекомендова́ть",
+   "tr": "tavsiya qilmoq",
+   "a1": [
+    "Что вы рекомендуете?",
+    "Nimani tavsiya qilasiz?"
+   ],
+   "syn": [
+    "советовать"
+   ],
+   "ant": [],
+   "verb": {
+    "asp": "impf",
+    "pair": "",
+    "uz": "tavsiya qilmoq",
+    "pres": [
+     "рекомендую",
+     "рекомендуешь",
+     "рекомендует",
+     "рекомендуем",
+     "рекомендуете",
+     "рекомендуют"
+    ],
+    "past": [
+     "рекомендовал",
+     "рекомендовала",
+     "рекомендовало",
+     "рекомендовали"
+    ]
+   }
+  },
+  {
+   "w": "обслуживать",
+   "p": "verb",
+   "st": "обслу́живать",
+   "tr": "xizmat ko'rsatmoq",
+   "a1": [
+    "Нас быстро обслуживают.",
+    "Bizga tez xizmat ko'rsatishyapti."
+   ],
+   "syn": [],
+   "ant": [],
+   "verb": {
+    "asp": "impf",
+    "pair": "обслужить",
+    "uz": "xizmat ko'rsatmoq",
+    "pres": [
+     "обслуживаю",
+     "обслуживаешь",
+     "обслуживает",
+     "обслуживаем",
+     "обслуживаете",
+     "обслуживают"
+    ],
+    "past": [
+     "обслуживал",
+     "обслуживала",
+     "обслуживало",
+     "обслуживали"
+    ]
+   }
+  },
+  {
+   "w": "вегетарианский",
+   "p": "adjective",
+   "st": "вегетариа́нский",
+   "tr": "vegetarian (go'shtsiz)",
+   "a1": [
+    "У вас есть вегетарианское меню?",
+    "Sizda vegetarian menyu bormi?"
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "фирменный",
+   "p": "adjective",
+   "st": "фи́рменный",
+   "tr": "maxsus (restoranning o'z taomi)",
+   "a1": [
+    "Это наше фирменное блюдо.",
+    "Bu bizning maxsus taomimiz."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "приятного аппетита",
+   "p": "phrase",
+   "st": "прия́тного аппети́та",
+   "tr": "yoqimli ishtaha",
+   "a1": [
+    "Приятного аппетита, друзья!",
+    "Yoqimli ishtaha, do'stlar!"
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "на вынос",
+   "p": "phrase",
+   "st": "на вы́нос",
+   "tr": "olib ketish uchun",
+   "a1": [
+    "Кофе на вынос, пожалуйста.",
+    "Kofe olib ketishga, iltimos."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "подавать",
+   "p": "verb",
+   "st": "подава́ть",
+   "tr": "tortmoq (taom), xizmatga bermoq",
+   "a1": [
+    "Здесь подают вкусный плов.",
+    "Bu yerda mazali palov tortiladi."
+   ],
+   "syn": [],
+   "ant": [],
+   "verb": {
+    "asp": "impf",
+    "pair": "подать",
+    "uz": "taom tortmoq",
+    "pres": [
+     "подаю",
+     "подаёшь",
+     "подаёт",
+     "подаём",
+     "подаёте",
+     "подают"
+    ],
+    "past": [
+     "подавал",
+     "подавала",
+     "подавало",
+     "подавали"
+    ]
+   }
+  },
+  {
+   "w": "кебаб",
+   "p": "noun",
+   "g": "m",
+   "st": "кеба́б",
+   "tr": "kabob",
+   "a1": [
+    "Я ем кебаб с хлебом.",
+    "Men kabobni non bilan yeyapman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "суши",
+   "p": "noun",
+   "g": "n",
+   "st": "су́ши",
+   "tr": "sushi",
+   "a1": [
+    "Мы любим суши.",
+    "Biz sushini yaxshi ko'ramiz."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "пельмени",
+   "p": "noun",
+   "g": "pl",
+   "st": "пельме́ни",
+   "tr": "chuchvara (pelmen)",
+   "a1": [
+    "Я хочу пельмени.",
+    "Men chuchvara xohlayman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "бар",
+   "p": "noun",
+   "g": "m",
+   "st": "бар",
+   "tr": "bar",
+   "a1": [
+    "Бар уже закрыт.",
+    "Bar allaqachon yopiq."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "шаурма",
+   "p": "noun",
+   "g": "f",
+   "st": "шаурма́",
+   "tr": "shaurma",
+   "a1": [
+    "Шаурма на вынос, пожалуйста.",
+    "Shaurma olib ketishga, iltimos."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "шведский стол",
+   "p": "noun",
+   "g": "m",
+   "st": "шве́дский стол",
+   "tr": "shved stoli (bufet)",
+   "a1": [
+    "Завтрак — шведский стол.",
+    "Nonushta — shved stoli."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "блин",
+   "p": "noun",
+   "g": "m",
+   "st": "блин",
+   "tr": "quymoq (blin)",
+   "a1": [
+    "На завтрак у нас блины.",
+    "Nonushtaga quymoq bor."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "омлет",
+   "p": "noun",
+   "g": "m",
+   "st": "омле́т",
+   "tr": "omlet",
+   "a1": [
+    "Я буду омлет.",
+    "Men omlet olaman."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "бутерброд",
+   "p": "noun",
+   "g": "m",
+   "st": "бутербро́д",
+   "tr": "buterbrod",
+   "a1": [
+    "Дайте бутерброд с сыром.",
+    "Pishloqli buterbrod bering."
+   ],
+   "syn": [],
+   "ant": []
+  },
+  {
+   "w": "аппетит",
+   "p": "noun",
+   "g": "m",
+   "st": "аппети́т",
+   "tr": "ishtaha",
+   "a1": [
+    "У меня хороший аппетит.",
+    "Ishtaham yaxshi."
+   ],
+   "syn": [],
+   "ant": []
+  }
+ ],
+ "extra": {
+  "советовать": {
+   "p": "verb",
+   "st": "сове́товать",
+   "tr": "maslahat bermoq"
+  }
+ }
+}

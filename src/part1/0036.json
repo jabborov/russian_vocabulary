@@ -1,0 +1,645 @@
+{
+  "slug": "pronouns-and-questions",
+  "title": "Местоимения и вопросы",
+  "title_uz": "Olmoshlar va so'roq so'zlar",
+  "desc": "Personal, possessive, demonstrative and other pronouns, and question words.",
+  "words": [
+    {
+      "w": "я",
+      "p": "pronoun",
+      "st": "я",
+      "tr": "men",
+      "a1": [
+        "Я люблю чай.",
+        "Men choyni yaxshi ko'raman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ты",
+      "p": "pronoun",
+      "st": "ты",
+      "tr": "sen",
+      "a1": [
+        "Ты мой друг.",
+        "Sen mening do'stimsan."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "он",
+      "p": "pronoun",
+      "st": "он",
+      "tr": "u (erkak)",
+      "a1": [
+        "Он мой брат.",
+        "U mening akam."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "она",
+      "p": "pronoun",
+      "st": "она́",
+      "tr": "u (ayol)",
+      "a1": [
+        "Она работает в банке.",
+        "U bankda ishlaydi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "оно",
+      "p": "pronoun",
+      "st": "оно́",
+      "tr": "u (narsa)",
+      "a1": [
+        "Это окно. Оно большое.",
+        "Bu deraza. U katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мы",
+      "p": "pronoun",
+      "st": "мы",
+      "tr": "biz",
+      "a1": [
+        "Мы живём в Самарканде.",
+        "Biz Samarqandda yashaymiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "вы",
+      "p": "pronoun",
+      "st": "вы",
+      "tr": "siz",
+      "a1": [
+        "Вы говорите по-русски?",
+        "Siz ruscha gapirasizmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "они",
+      "p": "pronoun",
+      "st": "они́",
+      "tr": "ular",
+      "a1": [
+        "Они играют в футбол.",
+        "Ular futbol o'ynayapti."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "мой",
+      "p": "pronoun",
+      "st": "мой",
+      "tr": "mening",
+      "a1": [
+        "Это мой телефон.",
+        "Bu mening telefonim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "твой",
+      "p": "pronoun",
+      "st": "твой",
+      "tr": "sening",
+      "a1": [
+        "Твой чай на столе.",
+        "Sening choying stol ustida."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "его",
+      "p": "pronoun",
+      "st": "его́",
+      "tr": "uning (erkak)",
+      "a1": [
+        "Это его машина.",
+        "Bu uning mashinasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "её",
+      "p": "pronoun",
+      "st": "её",
+      "tr": "uning (ayol)",
+      "a1": [
+        "Это её сумка.",
+        "Bu uning sumkasi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "наш",
+      "p": "pronoun",
+      "st": "наш",
+      "tr": "bizning",
+      "a1": [
+        "Наш город красивый.",
+        "Bizning shahrimiz chiroyli."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ваш",
+      "p": "pronoun",
+      "st": "ваш",
+      "tr": "sizning",
+      "a1": [
+        "Это ваш билет?",
+        "Bu sizning chiptangizmi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "их",
+      "p": "pronoun",
+      "st": "их",
+      "tr": "ularning",
+      "a1": [
+        "Их дом очень большой.",
+        "Ularning uyi juda katta."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "свой",
+      "p": "pronoun",
+      "st": "свой",
+      "tr": "o'z",
+      "a1": [
+        "Он любит свою работу.",
+        "U o'z ishini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "этот",
+      "p": "pronoun",
+      "st": "э́тот",
+      "tr": "bu",
+      "a1": [
+        "Этот стол новый.",
+        "Bu stol yangi."
+      ],
+      "syn": [],
+      "ant": [
+        "тот"
+      ]
+    },
+    {
+      "w": "тот",
+      "p": "pronoun",
+      "st": "тот",
+      "tr": "u, ana u",
+      "a1": [
+        "Тот дом очень старый.",
+        "Ana u uy juda eski."
+      ],
+      "syn": [],
+      "ant": [
+        "этот"
+      ]
+    },
+    {
+      "w": "такой",
+      "p": "pronoun",
+      "st": "тако́й",
+      "tr": "shunday, shunaqa",
+      "a1": [
+        "Он такой добрый!",
+        "U shunday mehribon!"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "это",
+      "p": "pronoun",
+      "st": "э́то",
+      "tr": "bu",
+      "a1": [
+        "Это моя сестра.",
+        "Bu mening singlim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "себя",
+      "p": "pronoun",
+      "st": "себя́",
+      "tr": "o'zini, o'zi",
+      "a1": [
+        "Он любит только себя.",
+        "U faqat o'zini yaxshi ko'radi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "сам",
+      "p": "pronoun",
+      "st": "сам",
+      "tr": "o'zi",
+      "a1": [
+        "Я сделаю это сам.",
+        "Men buni o'zim qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "никто",
+      "p": "pronoun",
+      "st": "никто́",
+      "tr": "hech kim",
+      "a1": [
+        "Никто не знает.",
+        "Hech kim bilmaydi."
+      ],
+      "syn": [],
+      "ant": [
+        "кто-то"
+      ]
+    },
+    {
+      "w": "ничего",
+      "p": "pronoun",
+      "st": "ничего́",
+      "tr": "hech narsa",
+      "a1": [
+        "Я ничего не вижу.",
+        "Men hech narsani ko'rmayapman."
+      ],
+      "syn": [],
+      "ant": [
+        "что-то"
+      ]
+    },
+    {
+      "w": "нигде",
+      "p": "adverb",
+      "st": "нигде́",
+      "tr": "hech qayerda",
+      "a1": [
+        "Ключей нигде нет.",
+        "Kalitlar hech qayerda yo'q."
+      ],
+      "syn": [],
+      "ant": [
+        "везде"
+      ]
+    },
+    {
+      "w": "никуда",
+      "p": "adverb",
+      "st": "никуда́",
+      "tr": "hech qayerga",
+      "a1": [
+        "Я никуда не иду.",
+        "Men hech qayerga bormayman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "никакой",
+      "p": "pronoun",
+      "st": "никако́й",
+      "tr": "hech qanday",
+      "a1": [
+        "У меня нет никаких проблем.",
+        "Mening hech qanday muammoim yo'q."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "ничей",
+      "p": "pronoun",
+      "st": "ниче́й",
+      "tr": "hech kimniki",
+      "a1": [
+        "Эта собака ничья.",
+        "Bu it hech kimniki emas."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кто-то",
+      "p": "pronoun",
+      "st": "кто-то",
+      "tr": "kimdir",
+      "a1": [
+        "Там кто-то есть.",
+        "U yerda kimdir bor."
+      ],
+      "syn": [],
+      "ant": [
+        "никто"
+      ]
+    },
+    {
+      "w": "что-то",
+      "p": "pronoun",
+      "st": "что-то",
+      "tr": "nimadir",
+      "a1": [
+        "Я хочу что-то сказать.",
+        "Men nimadir aytmoqchiman."
+      ],
+      "syn": [],
+      "ant": [
+        "ничего"
+      ]
+    },
+    {
+      "w": "какой-то",
+      "p": "pronoun",
+      "st": "како́й-то",
+      "tr": "qandaydir, allaqanday",
+      "a1": [
+        "Тебе звонил какой-то человек.",
+        "Senga qandaydir odam qo'ng'iroq qildi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "где-то",
+      "p": "adverb",
+      "st": "где-то",
+      "tr": "qayerdadir",
+      "a1": [
+        "Мои ключи где-то здесь.",
+        "Kalitlarim shu yerda qayerdadir."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куда-то",
+      "p": "adverb",
+      "st": "куда́-то",
+      "tr": "qayergadir",
+      "a1": [
+        "Он куда-то ушёл.",
+        "U qayergadir ketdi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "почему-то",
+      "p": "adverb",
+      "st": "почему́-то",
+      "tr": "negadir",
+      "a1": [
+        "Он почему-то не пришёл.",
+        "U negadir kelmadi."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "весь",
+      "p": "pronoun",
+      "st": "весь",
+      "tr": "butun, hamma",
+      "a1": [
+        "Я работал весь день.",
+        "Men kun bo'yi ishladim."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "каждый",
+      "p": "pronoun",
+      "st": "ка́ждый",
+      "tr": "har bir",
+      "a1": [
+        "Я гуляю каждый день.",
+        "Men har kuni sayr qilaman."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "другой",
+      "p": "pronoun",
+      "st": "друго́й",
+      "tr": "boshqa",
+      "a1": [
+        "У меня другой вопрос.",
+        "Mening boshqa savolim bor."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "любой",
+      "p": "pronoun",
+      "st": "любо́й",
+      "tr": "istalgan, har qanday",
+      "a1": [
+        "Звони в любое время.",
+        "Istalgan vaqtda qo'ng'iroq qil."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "друг друга",
+      "p": "pronoun",
+      "st": "друг дру́га",
+      "tr": "bir-birini",
+      "a1": [
+        "Мы любим друг друга.",
+        "Biz bir-birimizni yaxshi ko'ramiz."
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "кто",
+      "p": "pronoun",
+      "st": "кто",
+      "tr": "kim",
+      "a1": [
+        "Кто твой учитель?",
+        "Sening o'qituvching kim?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "что",
+      "p": "pronoun",
+      "st": "что",
+      "tr": "nima",
+      "a1": [
+        "Что ты делаешь?",
+        "Sen nima qilyapsan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "где",
+      "p": "adverb",
+      "st": "где",
+      "tr": "qayerda",
+      "a1": [
+        "Где ты живёшь?",
+        "Sen qayerda yashaysan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "куда",
+      "p": "adverb",
+      "st": "куда́",
+      "tr": "qayerga",
+      "a1": [
+        "Куда ты идёшь?",
+        "Sen qayerga ketyapsan?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "откуда",
+      "p": "adverb",
+      "st": "отку́да",
+      "tr": "qayerdan",
+      "a1": [
+        "Откуда вы приехали?",
+        "Siz qayerdan keldingiz?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "когда",
+      "p": "adverb",
+      "st": "когда́",
+      "tr": "qachon",
+      "a1": [
+        "Когда начинается урок?",
+        "Dars qachon boshlanadi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "почему",
+      "p": "adverb",
+      "st": "почему́",
+      "tr": "nega, nima uchun",
+      "a1": [
+        "Почему ты не спишь?",
+        "Nega uxlamayapsan?"
+      ],
+      "syn": [
+        "зачем"
+      ],
+      "ant": []
+    },
+    {
+      "w": "зачем",
+      "p": "adverb",
+      "st": "заче́м",
+      "tr": "nimaga, nima uchun",
+      "a1": [
+        "Зачем ты это купил?",
+        "Buni nimaga sotib olding?"
+      ],
+      "syn": [
+        "почему"
+      ],
+      "ant": []
+    },
+    {
+      "w": "как",
+      "p": "adverb",
+      "st": "как",
+      "tr": "qanday, qanday qilib",
+      "a1": [
+        "Как тебя зовут?",
+        "Isming nima?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "какой",
+      "p": "pronoun",
+      "st": "како́й",
+      "tr": "qanday, qaysi",
+      "a1": [
+        "Какой твой любимый цвет?",
+        "Sening sevimli ranging qaysi?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "чей",
+      "p": "pronoun",
+      "st": "чей",
+      "tr": "kimning",
+      "a1": [
+        "Чей это телефон?",
+        "Bu kimning telefoni?"
+      ],
+      "syn": [],
+      "ant": []
+    },
+    {
+      "w": "который",
+      "p": "pronoun",
+      "st": "кото́рый",
+      "tr": "qaysi; -gan (bog'lovchi olmosh)",
+      "a1": [
+        "Вот книга, которую я читаю.",
+        "Mana men o'qiyotgan kitob."
+      ],
+      "syn": [],
+      "ant": []
+    }
+  ],
+  "extra": {
+    "везде": {
+      "p": "adverb",
+      "st": "везде́",
+      "tr": "hamma joyda"
+    }
+  }
+}
