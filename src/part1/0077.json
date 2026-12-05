@@ -15,7 +15,11 @@
         "Qadimda mashinalar bo'lmagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С древности люди в нашем крае выращивали хлопок и виноград.",
+        "Qadim zamonlardan beri yurtimizda odamlar paxta va uzum yetishtirgan."
+      ]
     },
     {
       "w": "древний",
@@ -31,6 +35,10 @@
       ],
       "ant": [
         "современный"
+      ],
+      "a2": [
+        "Летом мы поедем в Хиву, чтобы посмотреть на древние стены.",
+        "Yozda qadimiy devorlarni ko'rish uchun Xivaga boramiz."
       ]
     },
     {
@@ -46,7 +54,11 @@
       "syn": [
         "период"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эпоха Тимуридов оставила нам красивые мечети и медресе.",
+        "Temuriylar davri bizga chiroyli masjid va madrasalarni qoldirgan."
+      ]
     },
     {
       "w": "эра",
@@ -59,7 +71,11 @@
         "Yangi davr boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда появился интернет, для людей началась новая эра.",
+        "Internet paydo bo'lganda, odamlar uchun yangi davr boshlandi."
+      ]
     },
     {
       "w": "до нашей эры",
@@ -71,7 +87,11 @@
         "Bu miloddan avvalgi davrda bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Историки считают, что Самарканд основали ещё до нашей эры.",
+        "Tarixchilar Samarqand miloddan avvalgi davrda asos solingan, deb hisoblaydi."
+      ]
     },
     {
       "w": "тысячелетие",
@@ -84,7 +104,11 @@
         "Shahar ming yildan ham qadimiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Люди живут в этой долине уже несколько тысячелетий.",
+        "Odamlar bu vodiyda bir necha ming yildan beri yashaydi."
+      ]
     },
     {
       "w": "хронология",
@@ -97,7 +121,11 @@
         "O'qituvchi urush xronologiyasini tushuntirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы лучше понять историю, нужно сначала выучить хронологию событий.",
+        "Tarixni yaxshiroq tushunish uchun avval voqealar xronologiyasini o'rganish kerak."
+      ]
     },
     {
       "w": "историк",
@@ -110,7 +138,11 @@
         "Amakim — tarixchi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Известный историк написал книгу о жизни Амира Темура.",
+        "Mashhur tarixchi Amir Temur hayoti haqida kitob yozdi."
+      ]
     },
     {
       "w": "археология",
@@ -123,7 +155,11 @@
         "Men arxeologiyani yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора поступила на факультет истории, потому что её интересует археология.",
+        "Nigora arxeologiyaga qiziqqani uchun tarix fakultetiga o'qishga kirdi."
+      ]
     },
     {
       "w": "археолог",
@@ -136,7 +172,11 @@
         "Arxeolog eski tanga topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Археологи, которые работали под Термезом, нашли древний храм.",
+        "Termiz yaqinida ishlagan arxeologlar qadimiy ibodatxona topishdi."
+      ]
     },
     {
       "w": "раскопки",
@@ -149,7 +189,11 @@
         "Yozda biz qazishmalarda bo'ldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время раскопок студенты нашли много старой посуды.",
+        "Qazishmalar paytida talabalar ko'plab eski idishlar topishdi."
+      ]
     },
     {
       "w": "артефакт",
@@ -162,7 +206,11 @@
         "Muzeyda artefaktlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот артефакт нашли в земле, когда строили новую дорогу.",
+        "Bu artefakt yangi yo'l qurilayotganda yer ostidan topilgan."
+      ]
     },
     {
       "w": "руины",
@@ -177,7 +225,11 @@
       "syn": [
         "развалины"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "От старого города остались только руины, но туристам там интересно.",
+        "Eski shahardan faqat xarobalar qolgan, lekin sayyohlarga u yer qiziq."
+      ]
     },
     {
       "w": "развалины",
@@ -192,7 +244,11 @@
       "syn": [
         "руины"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго ходили по развалинам крепости и делали фотографии.",
+        "Biz qal'a vayronalari bo'ylab uzoq yurib, suratga oldik."
+      ]
     },
     {
       "w": "курган",
@@ -205,7 +261,11 @@
         "Olimlar qadimiy qo'rg'onni qazib ochdilar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом кургане учёные нашли золотые украшения и оружие.",
+        "Bu qo'rg'onda olimlar oltin taqinchoqlar va qurol topishdi."
+      ]
     },
     {
       "w": "гробница",
@@ -218,7 +278,11 @@
         "Bu podshohning maqbarasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гробница Амира Темура находится в Самарканде, в мавзолее Гур-Эмир.",
+        "Amir Temurning sag'anasi Samarqandda, Go'ri Amir maqbarasida joylashgan."
+      ]
     },
     {
       "w": "монумент",
@@ -233,7 +297,11 @@
       "syn": [
         "памятник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот монумент поставили в честь людей, которые восстановили город.",
+        "Bu yodgorlik shaharni tiklagan odamlar sharafiga o'rnatilgan."
+      ]
     },
     {
       "w": "летопись",
@@ -248,7 +316,11 @@
       "syn": [
         "хроника"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из старой летописи мы знаем, как жили люди тысячу лет назад.",
+        "Eski yilnomadan ming yil oldin odamlar qanday yashaganini bilamiz."
+      ]
     },
     {
       "w": "хроника",
@@ -263,7 +335,11 @@
       "syn": [
         "летопись"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По телевизору показали хронику о том, как строили Ташкентское метро.",
+        "Televizorda Toshkent metrosi qanday qurilgani haqida xronika ko'rsatildi."
+      ]
     },
     {
       "w": "цивилизация",
@@ -276,7 +352,11 @@
         "Misr — qadimiy sivilizatsiya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Древние цивилизации появлялись рядом с большими реками.",
+        "Qadimiy sivilizatsiyalar katta daryolar yonida paydo bo'lgan."
+      ]
     },
     {
       "w": "племя",
@@ -289,7 +369,11 @@
         "Qabila daryo bo'yida yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое племя имело своё название и свои традиции.",
+        "Har bir qabilaning o'z nomi va o'z an'analari bo'lgan."
+      ]
     },
     {
       "w": "вождь",
@@ -302,7 +386,11 @@
         "Qabila sardori keksa edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Люди выбрали вождём самого сильного и умного воина.",
+        "Odamlar eng kuchli va aqlli jangchini sardor qilib saylashdi."
+      ]
     },
     {
       "w": "предшественник",
@@ -315,7 +403,11 @@
         "Uning salafi zaif edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый директор работает лучше, чем его предшественник.",
+        "Yangi direktor o'tmishdoshiga qaraganda yaxshiroq ishlaydi."
+      ]
     },
     {
       "w": "наследие",
@@ -328,7 +420,11 @@
         "Bu bizning madaniy merosimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы должны сохранить наследие наших предков для детей.",
+        "Ajdodlarimiz merosini bolalarimiz uchun saqlab qolishimiz kerak."
+      ]
     },
     {
       "w": "происхождение",
@@ -341,7 +437,11 @@
         "Uning kelib chiqishi qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные до сих пор спорят о происхождении этого слова.",
+        "Olimlar haligacha bu so'zning kelib chiqishi haqida bahslashadi."
+      ]
     },
     {
       "w": "кочевник",
@@ -354,7 +454,11 @@
         "Ko'chmanchilar o'tovlarda yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кочевники переезжали с места на место вместе со своими стадами.",
+        "Ko'chmanchilar podalari bilan birga joydan joyga ko'chib yurishgan."
+      ]
     },
     {
       "w": "кочевой",
@@ -366,7 +470,11 @@
         "Bu ko'chmanchi xalq edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кочевой образ жизни был трудным, особенно зимой.",
+        "Ko'chmanchi turmush tarzi, ayniqsa qishda, qiyin bo'lgan."
+      ]
     },
     {
       "w": "первобытный",
@@ -378,7 +486,11 @@
         "Ibtidoiy odamlar g'orlarda yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В музее можно увидеть инструменты, которыми пользовались первобытные люди.",
+        "Muzeyda ibtidoiy odamlar foydalangan asboblarni ko'rish mumkin."
+      ]
     },
     {
       "w": "царь",
@@ -393,7 +505,11 @@
       "syn": [
         "король"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пётр Первый был царём, который построил новую столицу.",
+        "Pyotr Birinchi yangi poytaxt qurgan podshoh edi."
+      ]
     },
     {
       "w": "царица",
@@ -408,7 +524,11 @@
       "syn": [
         "королева"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Царица часто помогала бедным и строила школы.",
+        "Malika tez-tez kambag'allarga yordam berib, maktablar qurdirgan."
+      ]
     },
     {
       "w": "король",
@@ -423,7 +543,11 @@
       "syn": [
         "царь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этой сказке король искал мужа для своей дочери.",
+        "Bu ertakda qirol qiziga kuyov qidirgan."
+      ]
     },
     {
       "w": "королева",
@@ -438,7 +562,11 @@
       "syn": [
         "царица"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы стояли у дворца, потому что надеялись увидеть королеву.",
+        "Sayyohlar qirolichani ko'rishga umid qilib, saroy oldida turishdi."
+      ]
     },
     {
       "w": "королевство",
@@ -453,7 +581,11 @@
       "syn": [
         "царство"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Маленькое королевство было богатым, потому что торговало со всеми соседями.",
+        "Kichik qirollik barcha qo'shnilari bilan savdo qilgani uchun boy edi."
+      ]
     },
     {
       "w": "царство",
@@ -468,7 +600,11 @@
       "syn": [
         "королевство"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После смерти царя его царство разделили между сыновьями.",
+        "Podshoh vafotidan keyin uning podshohligi o'g'illari o'rtasida bo'lindi."
+      ]
     },
     {
       "w": "принц",
@@ -481,7 +617,11 @@
         "Shahzoda yosh edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодой принц не хотел жить во дворце и уехал путешествовать.",
+        "Yosh shahzoda saroyda yashashni xohlamay, sayohatga ketdi."
+      ]
     },
     {
       "w": "принцесса",
@@ -494,7 +634,11 @@
         "Malika saroyda yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя младшая сестра хочет быть принцессой на школьном празднике.",
+        "Singlim maktab bayramida malika bo'lishni xohlaydi."
+      ]
     },
     {
       "w": "император",
@@ -507,7 +651,11 @@
         "Imperator uzoq hukmronlik qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Римский император приказал построить новые дороги по всей стране.",
+        "Rim imperatori butun mamlakat bo'ylab yangi yo'llar qurishni buyurdi."
+      ]
     },
     {
       "w": "империя",
@@ -520,7 +668,11 @@
         "Bu katta imperiya edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Империя Тимура была одной из самых больших в мире.",
+        "Temur imperiyasi dunyodagi eng katta imperiyalardan biri edi."
+      ]
     },
     {
       "w": "держава",
@@ -533,7 +685,11 @@
         "Bu buyuk davlat edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В пятнадцатом веке это государство было сильной державой.",
+        "O'n beshinchi asrda bu davlat qudratli davlat edi."
+      ]
     },
     {
       "w": "князь",
@@ -546,7 +702,11 @@
         "Knyaz shahar qurdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Князь собрал войско, чтобы защитить свой город.",
+        "Knyaz o'z shahrini himoya qilish uchun qo'shin to'pladi."
+      ]
     },
     {
       "w": "хан",
@@ -559,7 +719,11 @@
         "Xon Xivada yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Последний хан Хивы правил до начала двадцатого века.",
+        "Xivaning so'nggi xoni yigirmanchi asr boshigacha hukmronlik qilgan."
+      ]
     },
     {
       "w": "эмир",
@@ -572,7 +736,11 @@
         "Amir Buxoroni boshqargan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летний дворец эмира в Бухаре сейчас стал музеем.",
+        "Buxorodagi amirning yozgi saroyi hozir muzeyga aylangan."
+      ]
     },
     {
       "w": "султан",
@@ -585,7 +753,11 @@
         "Sulton buyruq berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Султан пригласил во дворец лучших поэтов и музыкантов.",
+        "Sulton saroyga eng yaxshi shoir va musiqachilarni taklif qildi."
+      ]
     },
     {
       "w": "шах",
@@ -598,7 +770,11 @@
         "Shoh katta saroyda yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шах отправил послов в соседнюю страну с богатыми подарками.",
+        "Shoh qo'shni mamlakatga boy sovg'alar bilan elchilar yubordi."
+      ]
     },
     {
       "w": "фараон",
@@ -611,7 +787,11 @@
         "Fir'avn piramida qurdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Египетские фараоны строили пирамиды много лет.",
+        "Misr fir'avnlari piramidalarni ko'p yillar davomida qurishgan."
+      ]
     },
     {
       "w": "династия",
@@ -624,7 +804,11 @@
         "Bu sulola ikki yuz yil hukmronlik qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель попросил нас написать доклад о династии Тимуридов.",
+        "O'qituvchi bizdan Temuriylar sulolasi haqida ma'ruza yozishni so'radi."
+      ]
     },
     {
       "w": "трон",
@@ -637,7 +821,11 @@
         "Yangi qirol taxtga o'tirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После смерти отца молодой принц должен был занять трон.",
+        "Otasi vafot etgach, yosh shahzoda taxtga o'tirishi kerak edi."
+      ]
     },
     {
       "w": "корона",
@@ -650,7 +838,11 @@
         "Toj oltindan yasalgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В музее за стеклом лежит корона, которую носила королева.",
+        "Muzeyda shisha ortida qirolicha kiygan toj turibdi."
+      ]
     },
     {
       "w": "правитель",
@@ -663,7 +855,11 @@
         "U dono hukmdor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший правитель должен думать о жизни простых людей.",
+        "Yaxshi hukmdor oddiy odamlarning hayoti haqida o'ylashi kerak."
+      ]
     },
     {
       "w": "правление",
@@ -676,7 +872,11 @@
         "Uning hukmronligi uzoq davom etgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время его правления в городе построили новые медресе.",
+        "Uning hukmronligi davrida shaharda yangi madrasalar qurildi."
+      ]
     },
     {
       "w": "гонец",
@@ -689,7 +889,11 @@
         "Chopar xat olib keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гонец скакал всю ночь, чтобы быстрее передать важную новость.",
+        "Chopar muhim xabarni tezroq yetkazish uchun tun bo'yi ot choptirdi."
+      ]
     },
     {
       "w": "рыцарь",
@@ -702,7 +906,11 @@
         "Ritsar otga mindi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве мой брат любил книги о смелых рыцарях.",
+        "Bolaligida akam jasur ritsarlar haqidagi kitoblarni yaxshi ko'rardi."
+      ]
     },
     {
       "w": "воин",
@@ -717,7 +925,11 @@
       "syn": [
         "боец"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый воин должен был уметь ездить на коне и стрелять из лука.",
+        "Har bir jangchi ot minish va kamondan o'q otishni bilishi kerak edi."
+      ]
     },
     {
       "w": "войско",
@@ -732,7 +944,11 @@
       "syn": [
         "армия"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Войско шло к городу три недели через горы и пустыни.",
+        "Qo'shin tog' va sahrolar orqali shaharga uch hafta yurdi."
+      ]
     },
     {
       "w": "меч",
@@ -745,7 +961,11 @@
         "Ritsarning qilichi uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот меч такой тяжёлый, что я не могу поднять его одной рукой.",
+        "Bu qilich shunchalik og'irki, uni bir qo'lim bilan ko'tara olmayman."
+      ]
     },
     {
       "w": "сабля",
@@ -758,7 +978,11 @@
         "Bu eski shamshir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка хранит саблю, которая досталась ему от прадеда.",
+        "Bobom katta bobosidan qolgan qilichni saqlaydi."
+      ]
     },
     {
       "w": "щит",
@@ -771,7 +995,11 @@
         "Jangchi qalqonni ushlab turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Воины закрылись щитами, когда враг начал стрелять.",
+        "Dushman o'q uza boshlaganda, jangchilar qalqonlar bilan to'sinishdi."
+      ]
     },
     {
       "w": "копьё",
@@ -784,7 +1012,11 @@
         "Jangchining nayzasi bor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Древние охотники ходили на большого зверя с копьями.",
+        "Qadimgi ovchilar katta hayvonga nayzalar bilan borishgan."
+      ]
     },
     {
       "w": "стрела",
@@ -797,7 +1029,11 @@
         "O'q nishonga tegdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стрела пролетела мимо, и охотник взял из колчана новую.",
+        "O'q yonidan o'tib ketdi va ovchi o'qdondan yangisini oldi."
+      ]
     },
     {
       "w": "доспехи",
@@ -810,7 +1046,11 @@
         "Ritsar og'ir sovut kiygan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В таких тяжёлых доспехах рыцарю было трудно быстро двигаться.",
+        "Bunday og'ir sovutda ritsarga tez harakat qilish qiyin edi."
+      ]
     },
     {
       "w": "осада",
@@ -823,7 +1063,11 @@
         "Qamal bir oy davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время осады жителям города не хватало еды и воды.",
+        "Qamal paytida shahar aholisiga oziq-ovqat va suv yetishmagan."
+      ]
     },
     {
       "w": "завоевание",
@@ -836,7 +1080,11 @@
         "Bu istilolar davri edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После завоевания город сильно изменился.",
+        "Istilodan keyin shahar juda o'zgarib ketdi."
+      ]
     },
     {
       "w": "завоеватель",
@@ -849,7 +1097,11 @@
         "Bosqinchi sharqdan keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Завоеватель хотел, чтобы все соседние народы платили ему дань.",
+        "Bosqinchi barcha qo'shni xalqlar unga o'lpon to'lashini xohlagan."
+      ]
     },
     {
       "w": "восстание",
@@ -862,7 +1114,11 @@
         "Xalq qo'zg'olon ko'tardi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Восстание началось, потому что налоги стали слишком высокими.",
+        "Soliqlar juda oshib ketgani uchun qo'zg'olon boshlandi."
+      ]
     },
     {
       "w": "раб",
@@ -875,7 +1131,11 @@
         "Qul kun bo'yi ishladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В древнем Риме раб не мог выбрать, где ему жить и работать.",
+        "Qadimgi Rimda qul qayerda yashash va ishlashni tanlay olmasdi."
+      ]
     },
     {
       "w": "рабство",
@@ -888,7 +1148,11 @@
         "Qullik — bu yovuzlik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В девятнадцатом веке во многих странах отменили рабство.",
+        "O'n to'qqizinchi asrda ko'plab mamlakatlarda qullik bekor qilindi."
+      ]
     },
     {
       "w": "дворянин",
@@ -901,7 +1165,11 @@
         "Uning katta bobosi zodagon bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Герой романа — бедный дворянин, который живёт в старом доме.",
+        "Romanning qahramoni eski uyda yashaydigan kambag'al zodagon."
+      ]
     },
     {
       "w": "средневековье",
@@ -914,7 +1182,11 @@
         "O'rta asrlarda ritsarlar bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В средневековье Бухара была одним из главных центров науки.",
+        "O'rta asrlarda Buxoro ilm-fanning asosiy markazlaridan biri edi."
+      ]
     },
     {
       "w": "средневековый",
@@ -926,7 +1198,11 @@
         "Bu o'rta asrlar shahri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы гуляли по узким улицам средневекового города до самого вечера.",
+        "Kechgacha o'rta asrlarga oid shaharning tor ko'chalarida sayr qildik."
+      ]
     },
     {
       "w": "Шёлковый путь",
@@ -938,7 +1214,11 @@
         "Samarqand Ipak yo'lida joylashgan edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По Шёлковому пути купцы везли из Китая шёлк и чай.",
+        "Buyuk ipak yo'li orqali savdogarlar Xitoydan ipak va choy olib kelishgan."
+      ]
     },
     {
       "w": "прежний",
@@ -952,7 +1232,11 @@
       "syn": [
         "бывший"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прежний директор школы теперь работает в министерстве.",
+        "Maktabning avvalgi direktori hozir vazirlikda ishlaydi."
+      ]
     },
     {
       "w": "в старину",
@@ -964,7 +1248,11 @@
         "Qadimda odamlar boshqacha yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В старину невесту выбирали родители, а не сам жених.",
+        "Qadimda kelinni kuyovning o'zi emas, ota-onasi tanlagan."
+      ]
     },
     {
       "w": "основатель",
@@ -977,7 +1265,11 @@
         "U bu shaharning asoschisi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Основатель компании начинал работу в маленьком гараже.",
+        "Kompaniya asoschisi ishni kichik garajda boshlagan."
+      ]
     },
     {
       "w": "завоевать",
@@ -1008,7 +1300,11 @@
           "завоевало",
           "завоевали"
         ]
-      }
+      },
+      "a2": [
+        "Армия Александра Македонского смогла завоевать много стран.",
+        "Iskandar Zulqarnayn qo'shini ko'plab mamlakatlarni zabt eta olgan."
+      ]
     },
     {
       "w": "завоёвывать",
@@ -1039,7 +1335,11 @@
           "завоёвывало",
           "завоёвывали"
         ]
-      }
+      },
+      "a2": [
+        "Наша команда постепенно завоёвывает любовь болельщиков.",
+        "Jamoamiz asta-sekin muxlislar mehrini qozonmoqda."
+      ]
     },
     {
       "w": "свергнуть",
@@ -1070,7 +1370,11 @@
           "свергло",
           "свергли"
         ]
-      }
+      },
+      "a2": [
+        "Народ решил свергнуть жестокого хана, который забирал весь урожай.",
+        "Xalq butun hosilni tortib olayotgan zolim xonni ag'darishga qaror qildi."
+      ]
     },
     {
       "w": "наследовать",
@@ -1101,7 +1405,11 @@
           "наследовало",
           "наследовали"
         ]
-      }
+      },
+      "a2": [
+        "По закону сын должен был наследовать землю и дом отца.",
+        "Qonunga ko'ra, o'g'il otasining yeri va uyini meros qilib olishi kerak edi."
+      ]
     },
     {
       "w": "раскапывать",
@@ -1132,7 +1440,11 @@
           "раскапывало",
           "раскапывали"
         ]
-      }
+      },
+      "a2": [
+        "Археологи будут раскапывать этот холм ещё три года.",
+        "Arxeologlar bu tepalikni yana uch yil qazib ochishadi."
+      ]
     },
     {
       "w": "античность",
@@ -1145,7 +1457,11 @@
         "U antik davr tarixini yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В античности греки и римляне строили красивые театры.",
+        "Antik davrda yunonlar va rimliklar chiroyli teatrlar qurishgan."
+      ]
     },
     {
       "w": "античный",
@@ -1157,7 +1473,11 @@
         "Bu antik teatr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты изучают античную литературу на втором курсе.",
+        "Talabalar antik adabiyotni ikkinchi kursda o'rganishadi."
+      ]
     },
     {
       "w": "каменный век",
@@ -1169,7 +1489,11 @@
         "Tosh davrida metall bo'lmagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Люди каменного века делали ножи из твёрдых камней.",
+        "Tosh davri odamlari qattiq toshlardan pichoq yasashgan."
+      ]
     },
     {
       "w": "бронзовый век",
@@ -1181,7 +1505,11 @@
         "Bu pichoq bronza davridan qolgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В бронзовом веке люди научились делать оружие из металла.",
+        "Bronza davrida odamlar metalldan qurol yasashni o'rganishgan."
+      ]
     },
     {
       "w": "в прошлом",
@@ -1193,7 +1521,11 @@
         "O'tmishda bu yerda o'rmon bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В прошлом мой дедушка был учителем, а теперь он на пенсии.",
+        "O'tmishda bobom o'qituvchi bo'lgan, endi esa nafaqada."
+      ]
     },
     {
       "w": "в древности",
@@ -1205,7 +1537,11 @@
         "Qadimda bu yerda ko'chmanchilar yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В древности по этой реке плавали лодки с товарами.",
+        "Qadimda bu daryoda mol ortilgan qayiqlar suzgan."
+      ]
     },
     {
       "w": "издавна",
@@ -1217,7 +1553,11 @@
         "Bu yerda qadimdan odamlar yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ферганская долина издавна славится своими мастерами.",
+        "Farg'ona vodiysi azaldan o'z ustalari bilan mashhur."
+      ]
     },
     {
       "w": "историческое событие",
@@ -1229,7 +1569,11 @@
         "Bu tarixiy voqea edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Открытие первого метро в Ташкенте было важным историческим событием.",
+        "Toshkentda birinchi metroning ochilishi muhim tarixiy voqea bo'ldi."
+      ]
     },
     {
       "w": "летописец",
@@ -1242,7 +1586,11 @@
         "Yilnomachi bu voqeani yozib qoldirgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летописец подробно описал, как враги пришли к городу.",
+        "Yilnomachi dushmanlar shaharga qanday kelganini batafsil tasvirlab bergan."
+      ]
     },
     {
       "w": "предание",
@@ -1255,7 +1603,11 @@
         "Bu qadimiy xalq rivoyati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По старому преданию, на этом месте раньше был волшебный сад.",
+        "Qadimgi rivoyatga ko'ra, bu joyda avval sehrli bog' bo'lgan."
+      ]
     },
     {
       "w": "реликвия",
@@ -1268,7 +1620,11 @@
         "Bu qilich — oilaviy yodgorlik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эту старую книгу в нашей семье хранят как реликвию.",
+        "Bu eski kitobni oilamizda muqaddas yodgorlik sifatida saqlashadi."
+      ]
     },
     {
       "w": "свиток",
@@ -1281,7 +1637,11 @@
         "Olimlar qadimiy o'ramni o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные долго не могли прочитать свиток, потому что текст был старым.",
+        "Matn eski bo'lgani uchun olimlar o'ramni uzoq vaqt o'qiy olishmadi."
+      ]
     },
     {
       "w": "надпись",
@@ -1294,7 +1654,11 @@
         "Toshda qadimiy yozuv bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На стене медресе есть красивая надпись на арабском языке.",
+        "Madrasa devorida arab tilida chiroyli yozuv bor."
+      ]
     },
     {
       "w": "купец",
@@ -1307,7 +1671,11 @@
         "Savdogar karvon bilan ketayotgan edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Богатый купец построил в городе караван-сарай для путешественников.",
+        "Boy savdogar shaharda sayyohlar uchun karvonsaroy qurdirdi."
+      ]
     },
     {
       "w": "орда",
@@ -1320,7 +1688,11 @@
         "O'rda sharqdan keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда орда подошла к городу, жители закрыли все ворота.",
+        "O'rda shaharga yaqinlashganda, aholi barcha darvozalarni yopdi."
+      ]
     },
     {
       "w": "Чингисхан",
@@ -1332,7 +1704,11 @@
         "Chingizxon katta imperiya tuzgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Армия Чингисхана разрушила многие города Средней Азии.",
+        "Chingizxon qo'shini O'rta Osiyoning ko'plab shaharlarini vayron qildi."
+      ]
     },
     {
       "w": "визирь",
@@ -1345,7 +1721,11 @@
         "Vazir xonga maslahat berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мудрый визирь посоветовал хану не начинать войну.",
+        "Dono vazir xonga urush boshlamaslikni maslahat berdi."
+      ]
     },
     {
       "w": "придворный",
@@ -1358,7 +1738,11 @@
         "Saroy a'yonlari qirolni kutishardi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Придворные боялись сказать султану плохую новость.",
+        "Saroy a'yonlari sultonga yomon xabarni aytishdan qo'rqishardi."
+      ]
     },
     {
       "w": "подданный",
@@ -1371,7 +1755,11 @@
         "Qirol o'z fuqarolarini sevardi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший король заботился о каждом своём подданном.",
+        "Yaxshi qirol o'zining har bir fuqarosi haqida g'amxo'rlik qilgan."
+      ]
     },
     {
       "w": "дань",
@@ -1384,7 +1772,11 @@
         "Shahar xonga o'lpon to'lardi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый год город должен был отправлять хану дань золотом.",
+        "Shahar har yili xonga oltin bilan o'lpon jo'natishi kerak edi."
+      ]
     },
     {
       "w": "колесница",
@@ -1397,7 +1789,11 @@
         "Podshoh jang aravasida ketardi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В фильме воины ехали в бой на быстрых колесницах.",
+        "Filmda jangchilar tezyurar jang aravalarida jangga ketishdi."
+      ]
     },
     {
       "w": "казнь",
@@ -1410,7 +1806,11 @@
         "Podshoh qatlga buyruq berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В средние века казнь проходила на главной площади города.",
+        "O'rta asrlarda qatl shaharning bosh maydonida o'tkazilgan."
+      ]
     },
     {
       "w": "бунт",
@@ -1425,7 +1825,11 @@
       "syn": [
         "восстание"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Солдаты подняли бунт, потому что им долго не платили.",
+        "Askarlarga uzoq vaqt pul to'lanmagani uchun ular isyon ko'tarishdi."
+      ]
     },
     {
       "w": "крепостная стена",
@@ -1437,7 +1841,11 @@
         "Qal'a devori juda baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы поднялись на крепостную стену, чтобы увидеть весь город.",
+        "Sayyohlar butun shaharni ko'rish uchun qal'a devoriga chiqishdi."
+      ]
     },
     {
       "w": "царствование",
@@ -1452,7 +1860,11 @@
       "syn": [
         "правление"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В годы его царствования страна стала богаче и сильнее.",
+        "Uning hukmronligi yillarida mamlakat boyroq va kuchliroq bo'ldi."
+      ]
     },
     {
       "w": "царствовать",
@@ -1483,7 +1895,11 @@
           "царствовало",
           "царствовали"
         ]
-      }
+      },
+      "a2": [
+        "Молодой царь начал царствовать, когда ему было всего шестнадцать лет.",
+        "Yosh podshoh atigi o'n olti yoshida podshohlik qila boshlagan."
+      ]
     },
     {
       "w": "покорить",
@@ -1516,7 +1932,11 @@
           "покорило",
           "покорили"
         ]
-      }
+      },
+      "a2": [
+        "Алишер мечтает покорить самую высокую гору Узбекистана.",
+        "Alisher O'zbekistonning eng baland tog'ini zabt etishni orzu qiladi."
+      ]
     },
     {
       "w": "покорять",
@@ -1549,7 +1969,11 @@
           "покоряло",
           "покоряли"
         ]
-      }
+      },
+      "a2": [
+        "Римляне долго покоряли соседние народы, но не всех смогли победить.",
+        "Rimliklar qo'shni xalqlarni uzoq vaqt bo'ysundirishdi, lekin hammasini yenga olishmadi."
+      ]
     }
   ],
   "extra": {

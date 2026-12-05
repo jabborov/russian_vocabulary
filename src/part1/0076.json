@@ -15,7 +15,11 @@
         "Akam armiyada xizmat qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После университета Алишер хочет пойти в армию на один год.",
+        "Universitetdan keyin Alisher bir yilga armiyaga bormoqchi."
+      ]
     },
     {
       "w": "солдат",
@@ -30,7 +34,11 @@
       "syn": [
         "боец"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодой солдат написал маме письмо, что у него всё хорошо.",
+        "Yosh askar onasiga hammasi yaxshi ekanligi haqida xat yozdi."
+      ]
     },
     {
       "w": "война",
@@ -45,6 +53,10 @@
       "syn": [],
       "ant": [
         "мирное время"
+      ],
+      "a2": [
+        "Дедушка не любил говорить о войне, потому что потерял там друзей.",
+        "Bobom urush haqida gapirishni yoqtirmasdi, chunki u yerda do'stlarini yo'qotgan."
       ]
     },
     {
@@ -58,7 +70,11 @@
         "Armiyadagi xizmat bir yil davom etadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время службы брат научился рано вставать и быстро одеваться.",
+        "Xizmat paytida akam erta turishni va tez kiyinishni o'rgandi."
+      ]
     },
     {
       "w": "оборона",
@@ -75,6 +91,10 @@
       ],
       "ant": [
         "нападение"
+      ],
+      "a2": [
+        "Каждая страна тратит деньги на оборону своих границ.",
+        "Har bir davlat o'z chegaralari mudofaasiga pul sarflaydi."
       ]
     },
     {
@@ -90,6 +110,10 @@
       "syn": [],
       "ant": [
         "враг"
+      ],
+      "a2": [
+        "В той войне две страны были союзниками и помогали друг другу.",
+        "O'sha urushda ikki davlat ittifoqchi bo'lib, bir-biriga yordam bergan."
       ]
     },
     {
@@ -105,7 +129,11 @@
       "syn": [
         "битва"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В фильме показали бой, который продолжался три дня.",
+        "Filmda uch kun davom etgan jang ko'rsatildi."
+      ]
     },
     {
       "w": "битва",
@@ -120,7 +148,11 @@
       "syn": [
         "бой"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На уроке истории мы узнали о знаменитой битве под Москвой.",
+        "Tarix darsida Moskva ostonasidagi mashhur jang haqida bilib oldik."
+      ]
     },
     {
       "w": "атака",
@@ -135,7 +167,11 @@
       "syn": [
         "нападение"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Командир сказал, что атака начнётся, когда станет темно.",
+        "Komandir hujum qorong'i tushganda boshlanishini aytdi."
+      ]
     },
     {
       "w": "нападение",
@@ -152,6 +188,10 @@
       ],
       "ant": [
         "оборона"
+      ],
+      "a2": [
+        "Солдаты были готовы к нападению, поэтому быстро ответили.",
+        "Askarlar hujumga tayyor edi, shuning uchun tezda javob qaytarishdi."
       ]
     },
     {
@@ -167,6 +207,10 @@
       "syn": [],
       "ant": [
         "отступление"
+      ],
+      "a2": [
+        "Из-за плохой погоды наступление пришлось отложить на неделю.",
+        "Yomon ob-havo tufayli hujumni bir haftaga qoldirishga to'g'ri keldi."
       ]
     },
     {
@@ -182,6 +226,10 @@
       "syn": [],
       "ant": [
         "наступление"
+      ],
+      "a2": [
+        "Генерал понял, что отступление — единственный способ спасти солдат.",
+        "General chekinish askarlarni qutqarishning yagona yo'li ekanini tushundi."
       ]
     },
     {
@@ -197,6 +245,10 @@
       "syn": [],
       "ant": [
         "тыл"
+      ],
+      "a2": [
+        "Когда началась война, прадедушка сразу ушёл на фронт.",
+        "Urush boshlanganda, katta bobom darhol frontga ketdi."
       ]
     },
     {
@@ -212,6 +264,10 @@
       "syn": [],
       "ant": [
         "фронт"
+      ],
+      "a2": [
+        "Во время войны женщины и дети работали в тылу на заводах.",
+        "Urush paytida ayollar va bolalar front ortida zavodlarda ishlashgan."
       ]
     },
     {
@@ -225,7 +281,11 @@
         "Askarlar okopda o'tirishibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью было холодно, и солдаты не могли спать в мокром окопе.",
+        "Kechasi sovuq edi va askarlar ho'l okopda uxlay olmadi."
+      ]
     },
     {
       "w": "офицер",
@@ -238,7 +298,11 @@
         "Ofitser buyruq beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат мечтает стать офицером, как наш отец.",
+        "Akam otamiz kabi ofitser bo'lishni orzu qiladi."
+      ]
     },
     {
       "w": "генерал",
@@ -251,7 +315,11 @@
         "General bazaga keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старый генерал рассказал школьникам, как он начинал службу.",
+        "Keksa general o'quvchilarga xizmatni qanday boshlaganini aytib berdi."
+      ]
     },
     {
       "w": "командир",
@@ -264,7 +332,11 @@
         "Komandir — jasur odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Солдаты уважали своего командира, потому что он был честным.",
+        "Askarlar komandirini hurmat qilishardi, chunki u halol edi."
+      ]
     },
     {
       "w": "капитан",
@@ -277,7 +349,11 @@
         "Kapitan askarlar bilan gaplashyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Капитан приказал солдатам взять с собой больше воды.",
+        "Kapitan askarlarga o'zlari bilan ko'proq suv olishni buyurdi."
+      ]
     },
     {
       "w": "лейтенант",
@@ -290,7 +366,11 @@
         "Akam — leytenant."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через два года службы его повысили до лейтенанта.",
+        "Ikki yillik xizmatdan keyin uni leytenantlikka ko'tarishdi."
+      ]
     },
     {
       "w": "сержант",
@@ -303,7 +383,11 @@
         "Serjant yangi askarlarni o'rgatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сержант был строгим, но всегда помогал молодым солдатам.",
+        "Serjant qattiqqo'l edi, lekin yosh askarlarga doim yordam berardi."
+      ]
     },
     {
       "w": "рядовой",
@@ -316,7 +400,11 @@
         "U oddiy askar bo'lib xizmat qilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Даже простой рядовой должен знать, что делать в трудной ситуации.",
+        "Hatto oddiy askar ham qiyin vaziyatda nima qilishni bilishi kerak."
+      ]
     },
     {
       "w": "полковник",
@@ -329,7 +417,11 @@
         "Bobom polkovnik bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полковник, который командует полком, приехал вчера из Ташкента.",
+        "Polkka qo'mondonlik qiladigan polkovnik kecha Toshkentdan keldi."
+      ]
     },
     {
       "w": "майор",
@@ -342,7 +434,11 @@
         "Mayor xaritani o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Майор объяснил офицерам план на завтрашний день.",
+        "Mayor ofitserlarga ertangi kun rejasini tushuntirdi."
+      ]
     },
     {
       "w": "адмирал",
@@ -355,7 +451,11 @@
         "Admiral flotga qo'mondonlik qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Адмирал провёл на море больше тридцати лет.",
+        "Admiral dengizda o'ttiz yildan ko'proq vaqt o'tkazdi."
+      ]
     },
     {
       "w": "звание",
@@ -368,7 +468,11 @@
         "Uning unvoni qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За хорошую службу отец получил новое звание.",
+        "Yaxshi xizmati uchun otam yangi unvon oldi."
+      ]
     },
     {
       "w": "погоны",
@@ -381,7 +485,11 @@
         "Pogonlarda uchta yulduz bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По погонам можно узнать, какое у офицера звание.",
+        "Pogonlariga qarab ofitserning unvonini bilish mumkin."
+      ]
     },
     {
       "w": "мундир",
@@ -396,7 +504,11 @@
       "syn": [
         "военная форма"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На параде генерал был в парадном мундире с орденами.",
+        "Paradda general ordenlar taqilgan tantanali mundirda edi."
+      ]
     },
     {
       "w": "военная форма",
@@ -410,7 +522,11 @@
       "syn": [
         "мундир"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат пришёл домой в военной форме, и мама сразу заплакала.",
+        "Akam uyga harbiy formada keldi va onam darhol yig'lab yubordi."
+      ]
     },
     {
       "w": "автомат",
@@ -423,7 +539,11 @@
         "Askarda avtomat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На учениях солдаты учились быстро разбирать и собирать автомат.",
+        "Mashg'ulotlarda askarlar avtomatni tez qismlarga ajratish va yig'ishni o'rganishdi."
+      ]
     },
     {
       "w": "винтовка",
@@ -436,7 +556,11 @@
         "Bu eski miltiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В музее мы видели винтовку, с которой дедушка был на войне.",
+        "Muzeyda bobom urushda bo'lgan miltiqni ko'rdik."
+      ]
     },
     {
       "w": "пуля",
@@ -449,7 +573,11 @@
         "O'q devorga tegdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач показал солдату пулю, которую он достал из его ноги.",
+        "Shifokor askarga uning oyog'idan olgan o'qni ko'rsatdi."
+      ]
     },
     {
       "w": "патрон",
@@ -462,7 +590,11 @@
         "Bizda patron yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед стрельбой каждый солдат получил по десять патронов.",
+        "Otishdan oldin har bir askar o'ntadan patron oldi."
+      ]
     },
     {
       "w": "граната",
@@ -475,7 +607,11 @@
         "Granata portlamadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Инструктор объяснил, как правильно бросать учебную гранату.",
+        "Instruktor o'quv granatasini qanday to'g'ri otishni tushuntirdi."
+      ]
     },
     {
       "w": "мина",
@@ -488,7 +624,11 @@
         "Bu yerda minalar bor!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Даже после войны в полях ещё долго находили мины.",
+        "Urushdan keyin ham dalalardan uzoq vaqt minalar topilardi."
+      ]
     },
     {
       "w": "пушка",
@@ -501,7 +641,11 @@
         "Tepalikda to'p turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый день в полдень в старой крепости стреляет пушка.",
+        "Eski qal'ada har kuni tushda to'p otiladi."
+      ]
     },
     {
       "w": "снаряд",
@@ -514,7 +658,11 @@
         "Snaryad yaqinga tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Строители нашли старый снаряд и сразу вызвали полицию.",
+        "Quruvchilar eski snaryad topib, darhol politsiyani chaqirishdi."
+      ]
     },
     {
       "w": "танк",
@@ -527,7 +675,11 @@
         "Tank yo'lda ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Возле музея стоит танк, на котором фотографируются дети.",
+        "Muzey yonida bolalar suratga tushadigan tank turibdi."
+      ]
     },
     {
       "w": "вертолёт",
@@ -540,7 +692,11 @@
         "Shahar ustida vertolyot uchyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раненого туриста в горах нашли и отвезли в больницу на вертолёте.",
+        "Tog'da yaralangan sayyohni topib, vertolyotda kasalxonaga olib borishdi."
+      ]
     },
     {
       "w": "истребитель",
@@ -553,7 +709,11 @@
         "Qiruvchi samolyot juda tez uchadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Современный истребитель летает быстрее, чем звук.",
+        "Zamonaviy qiruvchi samolyot tovushdan tezroq uchadi."
+      ]
     },
     {
       "w": "беспилотник",
@@ -566,7 +726,11 @@
         "Osmonda dron uchyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сейчас беспилотники используют не только в армии, но и в сельском хозяйстве.",
+        "Hozir dronlar nafaqat armiyada, balki qishloq xo'jaligida ham ishlatiladi."
+      ]
     },
     {
       "w": "корабль",
@@ -579,7 +743,11 @@
         "Harbiy kema portda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы стояли на берегу и смотрели, как большой корабль уходит в море.",
+        "Biz sohilda turib, katta kemaning dengizga ketayotganini tomosha qildik."
+      ]
     },
     {
       "w": "подводная лодка",
@@ -591,7 +759,11 @@
         "Suv osti kemasi suv ostiga tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подводная лодка может находиться под водой несколько месяцев.",
+        "Suv osti kemasi bir necha oy suv ostida bo'la oladi."
+      ]
     },
     {
       "w": "флот",
@@ -604,7 +776,11 @@
         "Amakim flotda xizmat qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У России большой флот, который стоит в нескольких морях.",
+        "Rossiyaning bir necha dengizda turadigan katta floti bor."
+      ]
     },
     {
       "w": "моряк",
@@ -617,7 +793,11 @@
         "Dengizchi dengizga qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя был моряком и видел почти все страны мира.",
+        "Amakim dengizchi bo'lgan va dunyoning deyarli barcha mamlakatlarini ko'rgan."
+      ]
     },
     {
       "w": "пограничник",
@@ -630,7 +810,11 @@
         "Chegarachi pasportni tekshiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пограничник долго проверял наши документы, но потом пропустил нас.",
+        "Chegarachi hujjatlarimizni uzoq tekshirdi, lekin keyin bizni o'tkazdi."
+      ]
     },
     {
       "w": "десантник",
@@ -643,7 +827,11 @@
         "Desantchi parashyut bilan sakradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый десантник должен прыгнуть с парашютом много раз.",
+        "Har bir desantchi parashyut bilan ko'p marta sakrashi kerak."
+      ]
     },
     {
       "w": "парашют",
@@ -656,7 +844,11 @@
         "Parashyut ochildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда парашют открылся, я увидел внизу весь город.",
+        "Parashyut ochilganda, pastda butun shaharni ko'rdim."
+      ]
     },
     {
       "w": "разведчик",
@@ -669,7 +861,11 @@
         "Razvedkachi kechasi qaytdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Разведчик вернулся в штаб и рассказал, где стоят танки врага.",
+        "Razvedkachi shtabga qaytib, dushman tanklari qayerda turganini aytib berdi."
+      ]
     },
     {
       "w": "разведка",
@@ -682,7 +878,11 @@
         "U razvedkada ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Разведка узнала о планах врага за два дня до атаки.",
+        "Razvedka hujumdan ikki kun oldin dushmanning rejalarini bilib oldi."
+      ]
     },
     {
       "w": "снайпер",
@@ -695,7 +895,11 @@
         "Snayper yaxshi otadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Снайпер должен уметь ждать много часов без движения.",
+        "Snayper ko'p soat qimirlamay kutishni bilishi kerak."
+      ]
     },
     {
       "w": "боец",
@@ -710,7 +914,11 @@
       "syn": [
         "солдат"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый боец нашего отряда прошёл трудную подготовку.",
+        "Otryadimizning har bir jangchisi qiyin tayyorgarlikdan o'tgan."
+      ]
     },
     {
       "w": "часовой",
@@ -723,7 +931,11 @@
         "Soqchi eshik oldida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Часовой не должен спать, даже если он очень устал.",
+        "Soqchi juda charchagan bo'lsa ham uxlamasligi kerak."
+      ]
     },
     {
       "w": "караул",
@@ -736,7 +948,11 @@
         "Askarlar qorovulda turishibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера мой брат стоял в карауле всю ночь.",
+        "Kecha akam tun bo'yi soqchilikda turdi."
+      ]
     },
     {
       "w": "казарма",
@@ -749,7 +965,11 @@
         "Askarlar kazarmada yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В казарме солдаты встают в шесть утра и сами заправляют кровати.",
+        "Kazarmada askarlar ertalab soat oltida turib, to'shaklarini o'zlari yig'ishtiradi."
+      ]
     },
     {
       "w": "штаб",
@@ -762,7 +982,11 @@
         "Komandir hozir shtabda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все офицеры собрались в штабе, чтобы обсудить новый план.",
+        "Barcha ofitserlar yangi rejani muhokama qilish uchun shtabga yig'ilishdi."
+      ]
     },
     {
       "w": "база",
@@ -775,7 +999,11 @@
         "Harbiy baza uzoqda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самолёты вернулись на базу поздно вечером.",
+        "Samolyotlar kech kechqurun bazaga qaytishdi."
+      ]
     },
     {
       "w": "полк",
@@ -788,7 +1016,11 @@
         "Bizning polkimiz frontga ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полк, в котором служил дедушка, получил много наград.",
+        "Bobom xizmat qilgan polk ko'plab mukofotlar olgan."
+      ]
     },
     {
       "w": "рота",
@@ -801,7 +1033,11 @@
         "Rotada yuzta askar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша рота лучше всех выполнила задание на учениях.",
+        "Rotamiz mashg'ulotlarda topshiriqni hammadan yaxshi bajardi."
+      ]
     },
     {
       "w": "взвод",
@@ -814,7 +1050,11 @@
         "Vzvod mashg'ulotga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лейтенант командует взводом, в котором тридцать солдат.",
+        "Leytenant o'ttizta askar bor vzvodga qo'mondonlik qiladi."
+      ]
     },
     {
       "w": "батальон",
@@ -827,7 +1067,11 @@
         "Batalyon daryo bo'yida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Батальон шёл к реке два дня без отдыха.",
+        "Batalyon ikki kun dam olmasdan daryo tomon yurdi."
+      ]
     },
     {
       "w": "отряд",
@@ -840,7 +1084,11 @@
         "Otryad o'rmonga kirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отряд спасателей быстро приехал на место аварии.",
+        "Qutqaruvchilar otryadi avariya joyiga tezda yetib keldi."
+      ]
     },
     {
       "w": "учения",
@@ -853,7 +1101,11 @@
         "Ertaga bizda harbiy mashg'ulotlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время учений солдаты жили в палатках в горах.",
+        "Mashg'ulotlar paytida askarlar tog'da chodirlarda yashashdi."
+      ]
     },
     {
       "w": "присяга",
@@ -866,7 +1118,11 @@
         "Bugun askarlar qasamyod qiladilar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На присягу к брату приехала вся наша семья.",
+        "Akamning qasamyodiga butun oilamiz keldi."
+      ]
     },
     {
       "w": "дисциплина",
@@ -879,7 +1135,11 @@
         "Armiyada qattiq intizom bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без дисциплины армия не может хорошо работать.",
+        "Intizomsiz armiya yaxshi ishlay olmaydi."
+      ]
     },
     {
       "w": "призыв",
@@ -892,7 +1152,11 @@
         "Bahorda chaqiruv boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью Алишер получил повестку, потому что начался призыв.",
+        "Kuzda chaqiruv boshlangani uchun Alisher chaqiruv qog'ozini oldi."
+      ]
     },
     {
       "w": "призывник",
@@ -905,7 +1169,11 @@
         "Chaqiriluvchi harbiy komissariatga keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый призывник должен сначала пройти медицинский осмотр.",
+        "Har bir chaqiriluvchi avval tibbiy ko'rikdan o'tishi kerak."
+      ]
     },
     {
       "w": "военкомат",
@@ -918,7 +1186,11 @@
         "Akam harbiy komissariatga bordi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром нам нужно пойти в военкомат за документами.",
+        "Ertalab hujjatlar uchun harbiy komissariatga borishimiz kerak."
+      ]
     },
     {
       "w": "новобранец",
@@ -931,7 +1203,11 @@
         "Yangi askarlar otishni o'rganishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Первые недели новобранцу было трудно, но потом он привык.",
+        "Dastlabki haftalarda yangi askarga qiyin bo'ldi, lekin keyin u ko'nikdi."
+      ]
     },
     {
       "w": "ветеран",
@@ -944,7 +1220,11 @@
         "Faxriy urush haqida gapirib berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Девятого мая школьники пришли поздравить ветерана с праздником.",
+        "To'qqizinchi may kuni o'quvchilar faxriyni bayram bilan tabriklagani kelishdi."
+      ]
     },
     {
       "w": "орден",
@@ -957,7 +1237,11 @@
         "Bobomning ordeni bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка получил этот орден за то, что спас командира.",
+        "Bobom bu ordenni komandirni qutqargani uchun olgan."
+      ]
     },
     {
       "w": "подвиг",
@@ -970,7 +1254,11 @@
         "Bu haqiqiy qahramonlik edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель рассказал нам о подвиге летчика, который спас город.",
+        "O'qituvchi bizga shaharni qutqargan uchuvchining qahramonligi haqida gapirib berdi."
+      ]
     },
     {
       "w": "мужество",
@@ -985,7 +1273,11 @@
       "syn": [
         "храбрость"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы сказать правду в трудный момент, нужно мужество.",
+        "Qiyin paytda haqiqatni aytish uchun mardlik kerak."
+      ]
     },
     {
       "w": "храбрость",
@@ -1000,7 +1292,11 @@
       "syn": [
         "мужество"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За свою храбрость молодой пожарный получил медаль.",
+        "Yosh o't o'chiruvchi jasurligi uchun medal oldi."
+      ]
     },
     {
       "w": "трус",
@@ -1015,6 +1311,10 @@
       "syn": [],
       "ant": [
         "герой"
+      ],
+      "a2": [
+        "Все думали, что он трус, но в трудный момент он помог другу.",
+        "Hamma uni qo'rqoq deb o'ylardi, lekin qiyin paytda u do'stiga yordam berdi."
       ]
     },
     {
@@ -1028,7 +1328,11 @@
         "Askar asirlikda edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка два года был в плену и вернулся домой только после войны.",
+        "Bobom ikki yil asirlikda bo'lgan va faqat urushdan keyin uyga qaytgan."
+      ]
     },
     {
       "w": "пленный",
@@ -1041,7 +1345,11 @@
         "Asirlarni uyga qo'yib yuborishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После войны пленные строили дома и дороги в нашем городе.",
+        "Urushdan keyin asirlar shahrimizda uylar va yo'llar qurishgan."
+      ]
     },
     {
       "w": "ранение",
@@ -1054,7 +1362,11 @@
         "U og'ir yarador bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тяжёлого ранения солдат долго лечился в госпитале.",
+        "Og'ir jarohatdan keyin askar gospitalda uzoq davolandi."
+      ]
     },
     {
       "w": "знамя",
@@ -1069,7 +1381,11 @@
       "syn": [
         "флаг"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лучший солдат полка нёс знамя на параде.",
+        "Paradda polkning eng yaxshi askari bayroqni ko'tarib bordi."
+      ]
     },
     {
       "w": "перемирие",
@@ -1082,7 +1398,11 @@
         "Tomonlar sulh imzoladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После долгих переговоров стороны наконец договорились о перемирии.",
+        "Uzoq muzokaralardan so'ng tomonlar nihoyat sulh tuzishga kelishishdi."
+      ]
     },
     {
       "w": "мирное время",
@@ -1096,6 +1416,10 @@
       "syn": [],
       "ant": [
         "война"
+      ],
+      "a2": [
+        "В мирное время солдаты помогают людям во время наводнений.",
+        "Tinchlik davrida askarlar suv toshqinlari paytida odamlarga yordam beradi."
       ]
     },
     {
@@ -1111,7 +1435,11 @@
       "syn": [
         "оружие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На выставке показали современное вооружение разных стран.",
+        "Ko'rgazmada turli davlatlarning zamonaviy qurol-yarog'i namoyish etildi."
+      ]
     },
     {
       "w": "армейский",
@@ -1125,7 +1453,11 @@
       "syn": [
         "военный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат до сих пор встаёт рано — это армейская привычка.",
+        "Akam hali ham erta turadi — bu armiya odati."
+      ]
     },
     {
       "w": "мирный",
@@ -1139,6 +1471,10 @@
       "syn": [],
       "ant": [
         "военный"
+      ],
+      "a2": [
+        "Мирные жители уехали из города, когда началась война.",
+        "Urush boshlanganda, tinch aholi shahardan ketishdi."
       ]
     },
     {
@@ -1151,7 +1487,11 @@
         "Askarlar qurollangan edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У банка стоял вооружённый охранник, который проверял всех.",
+        "Bank oldida hammani tekshiradigan qurollangan qo'riqchi turardi."
+      ]
     },
     {
       "w": "воевать",
@@ -1182,7 +1522,11 @@
           "воевало",
           "воевали"
         ]
-      }
+      },
+      "a2": [
+        "Мой прадед воевал четыре года и дошёл до Берлина.",
+        "Katta bobom to'rt yil jang qildi va Berlingacha yetib bordi."
+      ]
     },
     {
       "w": "сражаться",
@@ -1215,7 +1559,11 @@
           "сражалось",
           "сражались"
         ]
-      }
+      },
+      "a2": [
+        "Солдаты сражались за каждую улицу этого города.",
+        "Askarlar bu shaharning har bir ko'chasi uchun jang qilishdi."
+      ]
     },
     {
       "w": "оборонять",
@@ -1250,7 +1598,11 @@
           "обороняло",
           "обороняли"
         ]
-      }
+      },
+      "a2": [
+        "Небольшой отряд оборонял мост, пока не пришла помощь.",
+        "Kichik otryad yordam kelguncha ko'prikni mudofaa qildi."
+      ]
     },
     {
       "w": "атаковать",
@@ -1283,7 +1635,11 @@
           "атаковало",
           "атаковали"
         ]
-      }
+      },
+      "a2": [
+        "Враг решил атаковать ночью, когда все спали.",
+        "Dushman hamma uxlayotganda, kechasi hujum qilishga qaror qildi."
+      ]
     },
     {
       "w": "выстрелить",
@@ -1314,7 +1670,11 @@
           "выстрелило",
           "выстрелили"
         ]
-      }
+      },
+      "a2": [
+        "Охотник хотел выстрелить, но птица быстро улетела.",
+        "Ovchi o'q uzmoqchi edi, lekin qush tezda uchib ketdi."
+      ]
     },
     {
       "w": "приказывать",
@@ -1345,7 +1705,11 @@
           "приказывало",
           "приказывали"
         ]
-      }
+      },
+      "a2": [
+        "Командир никогда не кричит, когда приказывает солдатам.",
+        "Komandir askarlarga buyruq berganda hech qachon baqirmaydi."
+      ]
     },
     {
       "w": "отступать",
@@ -1378,7 +1742,11 @@
           "отступало",
           "отступали"
         ]
-      }
+      },
+      "a2": [
+        "Нам нельзя отступать, потому что за нами наш город.",
+        "Bizga chekinish mumkin emas, chunki ortimizda shahrimiz bor."
+      ]
     },
     {
       "w": "отступить",
@@ -1409,7 +1777,11 @@
           "отступило",
           "отступили"
         ]
-      }
+      },
+      "a2": [
+        "Из-за сильного снега армии пришлось отступить в горы.",
+        "Kuchli qor tufayli armiya tog'larga chekinishga majbur bo'ldi."
+      ]
     },
     {
       "w": "наступать",
@@ -1442,7 +1814,11 @@
           "наступало",
           "наступали"
         ]
-      }
+      },
+      "a2": [
+        "Весной армия начала наступать, и враг побежал.",
+        "Bahorda armiya hujum qila boshladi va dushman qochdi."
+      ]
     },
     {
       "w": "сдаться",
@@ -1473,7 +1849,11 @@
           "сдалось",
           "сдались"
         ]
-      }
+      },
+      "a2": [
+        "Враг понял, что проиграл, и решил сдаться.",
+        "Dushman yutqazganini tushunib, taslim bo'lishga qaror qildi."
+      ]
     },
     {
       "w": "ранить",
@@ -1504,7 +1884,11 @@
           "ранило",
           "ранили"
         ]
-      }
+      },
+      "a2": [
+        "В последнем бою деда тяжело ранили в руку.",
+        "Oxirgi jangda bobomni qo'lidan og'ir yaralashdi."
+      ]
     },
     {
       "w": "маршировать",
@@ -1535,7 +1919,11 @@
           "маршировало",
           "маршировали"
         ]
-      }
+      },
+      "a2": [
+        "Перед парадом солдаты маршировали каждый день по три часа.",
+        "Parad oldidan askarlar har kuni uch soatdan saf bo'lib yurishdi."
+      ]
     },
     {
       "w": "отслужить",
@@ -1566,7 +1954,11 @@
           "отслужило",
           "отслужили"
         ]
-      }
+      },
+      "a2": [
+        "Когда брат отслужит в армии, он поступит в институт.",
+        "Akam armiyada xizmatini o'tab bo'lgach, institutga kiradi."
+      ]
     }
   ],
   "extra": {}

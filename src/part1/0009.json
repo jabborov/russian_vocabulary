@@ -15,7 +15,11 @@
         "Bugun havo yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если завтра будет хорошая погода, мы поедем в горы.",
+        "Agar ertaga ob-havo yaxshi bo'lsa, tog'larga boramiz."
+      ]
     },
     {
       "w": "солнце",
@@ -28,7 +32,11 @@
         "Quyosh juda yorqin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда утром выглянуло солнце, мы пошли гулять в парк.",
+        "Ertalab quyosh chiqqanda biz parkka sayrga chiqdik."
+      ]
     },
     {
       "w": "дождь",
@@ -41,7 +49,11 @@
         "Hozir kuchli yomg'ir yog'yapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл зонт дома, а после обеда пошёл дождь.",
+        "Soyabonni uyda unutib qoldim, tushlikdan keyin esa yomg'ir yog'di."
+      ]
     },
     {
       "w": "снег",
@@ -54,7 +66,11 @@
         "Qishda qor yog'adi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Ташкенте снег лежит недолго, потому что зимой часто тепло.",
+        "Toshkentda qor uzoq turmaydi, chunki qishda ko'pincha iliq bo'ladi."
+      ]
     },
     {
       "w": "ветер",
@@ -67,7 +83,11 @@
         "Tashqarida kuchli shamol esyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера был такой сильный ветер, что упало старое дерево.",
+        "Kecha shunday kuchli shamol bo'ldiki, eski daraxt yiqilib tushdi."
+      ]
     },
     {
       "w": "зима",
@@ -82,6 +102,10 @@
       "syn": [],
       "ant": [
         "лето"
+      ],
+      "a2": [
+        "Прошлая зима была холоднее, чем эта.",
+        "O'tgan qish bunisidan sovuqroq edi."
       ]
     },
     {
@@ -97,6 +121,10 @@
       "syn": [],
       "ant": [
         "зима"
+      ],
+      "a2": [
+        "Этим летом мы хотим поехать к бабушке в Самарканд.",
+        "Bu yoz biz Samarqandga buvimnikiga bormoqchimiz."
       ]
     },
     {
@@ -112,6 +140,10 @@
       "syn": [],
       "ant": [
         "осень"
+      ],
+      "a2": [
+        "Весна в Узбекистане начинается рано, уже в марте тепло.",
+        "O'zbekistonda bahor erta boshlanadi, martda allaqachon iliq bo'ladi."
       ]
     },
     {
@@ -127,6 +159,10 @@
       "syn": [],
       "ant": [
         "весна"
+      ],
+      "a2": [
+        "Осенью на базаре можно купить много дешёвых фруктов.",
+        "Kuzda bozorda ko'p arzon meva sotib olish mumkin."
       ]
     },
     {
@@ -140,7 +176,11 @@
         "Bu baland daraxt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа посадил во дворе дерево, когда я родился.",
+        "Men tug'ilganimda dadam hovliga daraxt ekkan."
+      ]
     },
     {
       "w": "цветок",
@@ -153,7 +193,11 @@
         "Bu chiroyli gul."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения Нигоре подарили красивые цветы.",
+        "Tug'ilgan kunida Nigoraga chiroyli gullar sovg'a qilishdi."
+      ]
     },
     {
       "w": "светить",
@@ -184,7 +228,11 @@
           "светили"
         ],
         "uz": "nur sochmoq"
-      }
+      },
+      "a2": [
+        "Солнце светило весь день, поэтому мы долго гуляли.",
+        "Quyosh kun bo'yi charaqlab turdi, shuning uchun biz uzoq sayr qildik."
+      ]
     },
     {
       "w": "дуть",
@@ -215,7 +263,11 @@
           "дули"
         ],
         "uz": "esmoq"
-      }
+      },
+      "a2": [
+        "Ночью дул холодный ветер, и я закрыл окно.",
+        "Kechasi sovuq shamol esdi va men derazani yopdim."
+      ]
     },
     {
       "w": "таять",
@@ -248,7 +300,11 @@
           "таяли"
         ],
         "uz": "erimoq"
-      }
+      },
+      "a2": [
+        "В марте снег быстро тает, и на улицах много воды.",
+        "Martda qor tez eriydi va ko'chalarda suv ko'p bo'ladi."
+      ]
     },
     {
       "w": "замерзать",
@@ -281,7 +337,11 @@
           "замерзали"
         ],
         "uz": "muzlamoq"
-      }
+      },
+      "a2": [
+        "Без перчаток у меня быстро замерзают руки.",
+        "Qo'lqopsiz qo'llarim tez sovqotadi."
+      ]
     },
     {
       "w": "расти",
@@ -312,7 +372,11 @@
           "росли"
         ],
         "uz": "o'smoq"
-      }
+      },
+      "a2": [
+        "У дедушки в саду растут яблоки, груши и виноград.",
+        "Bobomning bog'ida olma, nok va uzum o'sadi."
+      ]
     },
     {
       "w": "тёплый",
@@ -326,6 +390,10 @@
       "syn": [],
       "ant": [
         "холодный"
+      ],
+      "a2": [
+        "Возьми тёплую куртку, потому что вечером будет холодно.",
+        "Issiq kurtka ol, chunki kechqurun sovuq bo'ladi."
       ]
     },
     {
@@ -340,6 +408,10 @@
       "syn": [],
       "ant": [
         "тёплый"
+      ],
+      "a2": [
+        "В горах вода в реке холодная даже летом.",
+        "Tog'larda daryo suvi hatto yozda ham sovuq bo'ladi."
       ]
     },
     {
@@ -354,6 +426,10 @@
       "syn": [],
       "ant": [
         "пасмурный"
+      ],
+      "a2": [
+        "В солнечный день приятно сидеть в чайхане на улице.",
+        "Quyoshli kunda ochiq havodagi choyxonada o'tirish yoqimli."
       ]
     },
     {
@@ -368,6 +444,10 @@
       "syn": [],
       "ant": [
         "холодно"
+      ],
+      "a2": [
+        "В июле в Ташкенте так жарко, что днём люди сидят дома.",
+        "Iyulda Toshkentda shunchalik issiqki, kunduzi odamlar uyda o'tirishadi."
       ]
     },
     {
@@ -381,7 +461,11 @@
         "Bugun osmon moviy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером небо стало красным, и мы сфотографировали закат.",
+        "Kechqurun osmon qizarib ketdi va biz quyosh botishini suratga oldik."
+      ]
     },
     {
       "w": "облако",
@@ -394,7 +478,11 @@
         "Osmonda oq bulut bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы лежали на траве и смотрели, как плывут облака.",
+        "Biz o't ustida yotib, bulutlar qanday suzayotganini tomosha qildik."
+      ]
     },
     {
       "w": "туча",
@@ -407,7 +495,11 @@
         "Osmonda qora bulutlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда на небе появились тучи, мы быстро пошли домой.",
+        "Osmonda qora bulutlar paydo bo'lganda biz tezda uyga ketdik."
+      ]
     },
     {
       "w": "гроза",
@@ -420,7 +512,11 @@
         "Kechqurun momaqaldiroqli yomg'ir bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время грозы нельзя стоять под высоким деревом.",
+        "Momaqaldiroqli yomg'ir paytida baland daraxt tagida turish mumkin emas."
+      ]
     },
     {
       "w": "гром",
@@ -433,7 +529,11 @@
         "Bola momaqaldiroqdan qo'rqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью гремел гром, и маленькая сестра не могла уснуть.",
+        "Kechasi momaqaldiroq gumburladi va singlim uxlay olmadi."
+      ]
     },
     {
       "w": "молния",
@@ -446,7 +546,11 @@
         "Men chaqmoqni ko'ryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молния ударила в дерево, которое стояло у дороги.",
+        "Chaqmoq yo'l yonida turgan daraxtga urdi."
+      ]
     },
     {
       "w": "туман",
@@ -459,7 +563,11 @@
         "Ertalab tuman bor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за тумана самолёт прилетел в Ташкент на два часа позже.",
+        "Tuman tufayli samolyot Toshkentga ikki soat kechikib keldi."
+      ]
     },
     {
       "w": "радуга",
@@ -472,7 +580,11 @@
         "Qara, osmonda kamalak!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После дождя над городом появилась большая радуга.",
+        "Yomg'irdan keyin shahar ustida katta kamalak paydo bo'ldi."
+      ]
     },
     {
       "w": "лёд",
@@ -485,7 +597,11 @@
         "Muz juda sirpanchiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой дети катаются на коньках, когда на озере толстый лёд.",
+        "Qishda ko'lda muz qalin bo'lganda bolalar konkida uchishadi."
+      ]
     },
     {
       "w": "мороз",
@@ -500,6 +616,10 @@
       "syn": [],
       "ant": [
         "жара"
+      ],
+      "a2": [
+        "Несмотря на мороз, Алишер пошёл на работу пешком.",
+        "Ayozga qaramay, Alisher ishga piyoda bordi."
       ]
     },
     {
@@ -515,6 +635,10 @@
       "syn": [],
       "ant": [
         "мороз"
+      ],
+      "a2": [
+        "В такую жару нужно пить больше воды и носить шапку.",
+        "Bunday jaziramada ko'proq suv ichish va shapka kiyish kerak."
       ]
     },
     {
@@ -528,7 +652,11 @@
         "Kechasi oy charaqlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера ночью луна была такая яркая, что было светло.",
+        "Kecha tunda oy shunchalik yorug' ediki, atrof yop-yorug' edi."
+      ]
     },
     {
       "w": "звезда",
@@ -541,7 +669,11 @@
         "Osmonda yulduzlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В деревне звёзды видно лучше, чем в большом городе.",
+        "Qishloqda yulduzlar katta shahardagiga qaraganda yaxshiroq ko'rinadi."
+      ]
     },
     {
       "w": "трава",
@@ -554,7 +686,11 @@
         "Bahorda o't yashil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После дождя трава мокрая, поэтому не садись на неё.",
+        "Yomg'irdan keyin o't ho'l, shuning uchun uning ustiga o'tirma."
+      ]
     },
     {
       "w": "лист",
@@ -567,7 +703,11 @@
         "Kuzda barglar sariq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью дети собирали в парке красные и жёлтые листья.",
+        "Kuzda bolalar parkda qizil va sariq barglarni yig'ishdi."
+      ]
     },
     {
       "w": "природа",
@@ -580,7 +720,11 @@
         "Men tabiatni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По выходным мы любим ездить на природу с друзьями.",
+        "Dam olish kunlari do'stlar bilan tabiat qo'yniga borishni yaxshi ko'ramiz."
+      ]
     },
     {
       "w": "прогноз",
@@ -593,7 +737,11 @@
         "Ob-havo prognozi qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я посмотрел прогноз погоды и решил взять зонт.",
+        "Ob-havo prognozini ko'rib, soyabon olishga qaror qildim."
+      ]
     },
     {
       "w": "градус",
@@ -606,7 +754,11 @@
         "Bugun o'ttiz daraja."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в Ташкенте бывает больше сорока градусов жары.",
+        "Yozda Toshkentda qirq darajadan ortiq issiq bo'ladi."
+      ]
     },
     {
       "w": "воздух",
@@ -619,7 +771,11 @@
         "Bu yerda havo toza."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром в горах воздух свежий и прохладный.",
+        "Ertalab tog'larda havo toza va salqin bo'ladi."
+      ]
     },
     {
       "w": "цвести",
@@ -650,7 +806,11 @@
           "цвело",
           "цвели"
         ]
-      }
+      },
+      "a2": [
+        "Когда в апреле цветут абрикосы, весь город очень красивый.",
+        "Aprelda o'riklar gullaganda butun shahar juda chiroyli bo'ladi."
+      ]
     },
     {
       "w": "мёрзнуть",
@@ -681,7 +841,11 @@
           "мёрзло",
           "мёрзли"
         ]
-      }
+      },
+      "a2": [
+        "Я мёрзну, потому что надел слишком лёгкую куртку.",
+        "Men sovqotyapman, chunki juda yupqa kurtka kiyib oldim."
+      ]
     },
     {
       "w": "облачный",
@@ -695,6 +859,10 @@
       "syn": [],
       "ant": [
         "ясный"
+      ],
+      "a2": [
+        "Завтра будет облачный день, но дождя не обещают.",
+        "Ertaga bulutli kun bo'ladi, lekin yomg'ir va'da qilinmayapti."
       ]
     },
     {
@@ -707,7 +875,11 @@
         "Kuz yomg'irli bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В дождливую погоду я люблю сидеть дома и читать книги.",
+        "Yomg'irli havoda uyda o'tirib kitob o'qishni yaxshi ko'raman."
+      ]
     },
     {
       "w": "ветреный",
@@ -719,7 +891,11 @@
         "Bugun havo shamolli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Был ветреный вечер, поэтому мы не пошли на прогулку.",
+        "Shamolli kech edi, shuning uchun biz sayrga chiqmadik."
+      ]
     },
     {
       "w": "жаркий",
@@ -734,6 +910,10 @@
       "ant": [
         "холодный",
         "прохладный"
+      ],
+      "a2": [
+        "Это было самое жаркое лето, которое я помню.",
+        "Bu men eslaydigan eng issiq yoz edi."
       ]
     },
     {
@@ -748,6 +928,10 @@
       "syn": [],
       "ant": [
         "облачный"
+      ],
+      "a2": [
+        "В ясную ночь можно увидеть очень много звёзд.",
+        "Ochiq tunda juda ko'p yulduzlarni ko'rish mumkin."
       ]
     },
     {
@@ -762,6 +946,10 @@
       "syn": [],
       "ant": [
         "жаркий"
+      ],
+      "a2": [
+        "После жаркого дня приятно выпить прохладный компот.",
+        "Issiq kundan keyin salqin kompot ichish yoqimli."
       ]
     },
     {
@@ -777,6 +965,10 @@
       "ant": [
         "жарко",
         "тепло"
+      ],
+      "a2": [
+        "Мне было холодно, поэтому мама дала мне свой шарф.",
+        "Menga sovuq edi, shuning uchun onam menga o'z sharfini berdi."
       ]
     },
     {
@@ -791,6 +983,10 @@
       "syn": [],
       "ant": [
         "холодно"
+      ],
+      "a2": [
+        "Хотя сейчас январь, на улице тепло, как весной.",
+        "Hozir yanvar bo'lsa ham, tashqarida bahordagidek iliq."
       ]
     },
     {
@@ -805,6 +1001,10 @@
       "syn": [],
       "ant": [
         "ясно"
+      ],
+      "a2": [
+        "Утром было пасмурно, но к обеду выглянуло солнце.",
+        "Ertalab havo bulutli edi, lekin tushga yaqin quyosh chiqdi."
       ]
     },
     {
@@ -818,7 +1018,11 @@
         "Kecha kuchli jala bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы промокли, потому что ливень начался совсем неожиданно.",
+        "Biz ivib ketdik, chunki jala butunlay kutilmaganda boshlandi."
+      ]
     },
     {
       "w": "град",
@@ -831,7 +1035,11 @@
         "Yozda ba'zan do'l yog'adi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера град разбил несколько окон в нашем доме.",
+        "Kecha do'l uyimizdagi bir nechta derazani sindirdi."
+      ]
     },
     {
       "w": "снежинка",
@@ -844,7 +1052,11 @@
         "Qor parchasi qo'limga tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети вырезали из бумаги снежинки и повесили их на окно.",
+        "Bolalar qog'ozdan qor parchalari qirqib, ularni derazaga osishdi."
+      ]
     },
     {
       "w": "сугроб",
@@ -857,7 +1069,11 @@
         "Hovlida katta qor uyumi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После снегопада машина стояла в большом сугробе.",
+        "Qor yog'ishidan keyin mashina katta qor uyumi ichida turardi."
+      ]
     },
     {
       "w": "метель",
@@ -872,7 +1088,11 @@
       "syn": [
         "вьюга"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за метели автобусы не ходили, и мы остались дома.",
+        "Qor bo'roni tufayli avtobuslar yurmadi va biz uyda qoldik."
+      ]
     },
     {
       "w": "гололёд",
@@ -885,7 +1105,11 @@
         "Bugun ko'chada yaxmalak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Будь осторожен на улице, потому что сегодня гололёд.",
+        "Ko'chada ehtiyot bo'l, chunki bugun yaxmalak."
+      ]
     },
     {
       "w": "оттепель",
@@ -898,7 +1122,11 @@
         "Fevralda iliq kunlar bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время оттепели снег растаял, и везде были лужи.",
+        "Iliq kunlarda qor erib ketdi va hamma joyda ko'lmaklar paydo bo'ldi."
+      ]
     },
     {
       "w": "иней",
@@ -911,7 +1139,11 @@
         "O'tlarda oq qirov bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром деревья были белыми, потому что ночью выпал иней.",
+        "Ertalab daraxtlar oppoq edi, chunki kechasi qirov tushgan edi."
+      ]
     },
     {
       "w": "роса",
@@ -924,7 +1156,11 @@
         "Ertalab o'tlarda shudring bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рано утром мы шли по траве, и ноги стали мокрыми от росы.",
+        "Erta tongda o't ustidan yurdik va oyoqlarimiz shudringdan ho'l bo'ldi."
+      ]
     },
     {
       "w": "лужа",
@@ -937,7 +1173,11 @@
         "Bola ko'lmakka sakrayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Машина проехала через лужу и забрызгала мои брюки.",
+        "Mashina ko'lmakdan o'tib, shimimga suv sachratdi."
+      ]
     },
     {
       "w": "капля",
@@ -950,7 +1190,11 @@
         "Yomg'irning birinchi tomchisi tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На окно падали большие капли, и скоро начался ливень.",
+        "Derazaga katta tomchilar tushardi va tez orada jala boshlandi."
+      ]
     },
     {
       "w": "тень",
@@ -963,7 +1207,11 @@
         "Biz soyada o'tiribmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В жару мы всегда отдыхаем в тени старого дерева.",
+        "Issiqda biz doim keksa daraxt soyasida dam olamiz."
+      ]
     },
     {
       "w": "время года",
@@ -976,7 +1224,11 @@
         "Hozir yilning qaysi fasli?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моё любимое время года — осень, потому что не жарко.",
+        "Mening sevimli yil faslim — kuz, chunki issiq bo'lmaydi."
+      ]
     },
     {
       "w": "вьюга",
@@ -991,7 +1243,11 @@
       "syn": [
         "метель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Всю ночь за окном выла вьюга, а утром всё было белое.",
+        "Tun bo'yi deraza ortida bo'ron uvilladi, ertalab esa hamma yoq oppoq edi."
+      ]
     },
     {
       "w": "заморозки",
@@ -1004,7 +1260,11 @@
         "Kechasi qora sovuq tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весной поздние заморозки могут испортить цветы абрикосов.",
+        "Bahorda kech tushgan sovuqlar o'rik gullarini nobud qilishi mumkin."
+      ]
     },
     {
       "w": "солнышко",
@@ -1017,7 +1277,11 @@
         "Quyosh chiqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка сказала внуку: «Иди погуляй, пока светит солнышко».",
+        "Buvi nevarasiga: «Quyosh charaqlab turganida borib sayr qilib kel», dedi."
+      ]
     },
     {
       "w": "ветерок",
@@ -1030,7 +1294,11 @@
         "Yengil shabada esyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером с гор подул лёгкий ветерок, и стало приятно.",
+        "Kechqurun tog'lardan yengil shabada esdi va yoqimli bo'lib qoldi."
+      ]
     },
     {
       "w": "термометр",
@@ -1043,7 +1311,11 @@
         "Termometr o'n darajani ko'rsatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром термометр за окном показывал минус пять.",
+        "Ertalab deraza ortidagi termometr minus beshni ko'rsatdi."
+      ]
     },
     {
       "w": "луч",
@@ -1056,7 +1328,11 @@
         "Derazada quyosh nuri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Первые лучи солнца разбудили меня в шесть утра.",
+        "Quyoshning ilk nurlari meni ertalab soat oltida uyg'otdi."
+      ]
     },
     {
       "w": "сосулька",
@@ -1069,7 +1345,11 @@
         "Tomda muz osilib turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не ходи под крышей, потому что сверху может упасть сосулька.",
+        "Tom tagidan yurma, chunki tepadan osilgan muz tushishi mumkin."
+      ]
     },
     {
       "w": "снеговик",
@@ -1082,7 +1362,11 @@
         "Bolalar qordan odam yasayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера мы с детьми слепили во дворе большого снеговика.",
+        "Kecha bolalar bilan hovlida katta qordan odam yasadik."
+      ]
     },
     {
       "w": "снегопад",
@@ -1095,7 +1379,11 @@
         "Kechqurun qor yog'a boshladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за сильного снегопада дети не пошли в школу.",
+        "Kuchli qor yog'ishi tufayli bolalar maktabga bormadi."
+      ]
     },
     {
       "w": "листопад",
@@ -1108,7 +1396,11 @@
         "Oktabrda barglar to'kila boshlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время листопада парк становится жёлтым и очень красивым.",
+        "Barg to'kilishi paytida park sarg'ayib, juda chiroyli bo'lib qoladi."
+      ]
     },
     {
       "w": "темнота",
@@ -1121,7 +1413,11 @@
         "Qishda qorong'ilik erta tushadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ребёнок боится темноты, поэтому мы оставляем свет.",
+        "Bola qorong'ilikdan qo'rqadi, shuning uchun chiroqni yoqiq qoldiramiz."
+      ]
     },
     {
       "w": "синоптик",
@@ -1134,7 +1430,11 @@
         "Sinoptik yomg'ir va'da qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Синоптики сказали, что на следующей неделе будет холоднее.",
+        "Sinoptiklar keyingi hafta sovuqroq bo'lishini aytishdi."
+      ]
     },
     {
       "w": "влажность",
@@ -1147,7 +1447,11 @@
         "Bugun namlik yuqori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У моря влажность выше, чем в Ташкенте, поэтому трудно дышать.",
+        "Dengiz bo'yida namlik Toshkentdagidan yuqori, shuning uchun nafas olish qiyin."
+      ]
     },
     {
       "w": "холод",
@@ -1162,6 +1466,10 @@
       "syn": [],
       "ant": [
         "жара"
+      ],
+      "a2": [
+        "Из-за холода мы решили не ехать в горы в эти выходные.",
+        "Sovuq tufayli bu dam olish kunlari tog'larga bormaslikka qaror qildik."
       ]
     },
     {
@@ -1175,7 +1483,11 @@
         "Kechqurun yoqimli salqin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером, когда пришла прохлада, все вышли на улицу.",
+        "Kechqurun salqin tushganda hamma tashqariga chiqdi."
+      ]
     },
     {
       "w": "весенний",
@@ -1189,6 +1501,10 @@
       "syn": [],
       "ant": [
         "осенний"
+      ],
+      "a2": [
+        "В весенние каникулы мы ездили к родственникам в Фергану.",
+        "Bahorgi ta'tilda Farg'onaga qarindoshlarimiznikiga bordik."
       ]
     },
     {
@@ -1203,6 +1519,10 @@
       "syn": [],
       "ant": [
         "зимний"
+      ],
+      "a2": [
+        "Летние каникулы начинаются в июне и длятся три месяца.",
+        "Yozgi ta'til iyunda boshlanadi va uch oy davom etadi."
       ]
     },
     {
@@ -1217,6 +1537,10 @@
       "syn": [],
       "ant": [
         "весенний"
+      ],
+      "a2": [
+        "Мне нужно купить осеннее пальто, потому что старое уже маленькое.",
+        "Kuzgi palto sotib olishim kerak, chunki eskisi kichik bo'lib qoldi."
       ]
     },
     {
@@ -1231,6 +1555,10 @@
       "syn": [],
       "ant": [
         "летний"
+      ],
+      "a2": [
+        "Зимние вечера мы проводим дома за чаем и разговорами.",
+        "Qishki kechalarni uyda choy ichib, suhbatlashib o'tkazamiz."
       ]
     },
     {
@@ -1245,6 +1573,10 @@
       "syn": [],
       "ant": [
         "сухой"
+      ],
+      "a2": [
+        "Летом у моря влажный воздух, а в Ташкенте сухой.",
+        "Yozda dengiz bo'yida havo nam, Toshkentda esa quruq."
       ]
     },
     {
@@ -1257,7 +1589,11 @@
         "Ayozli tong edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В морозный день лучше надеть шапку и тёплые перчатки.",
+        "Ayozli kunda shapka va issiq qo'lqop kiygan ma'qul."
+      ]
     },
     {
       "w": "снежный",
@@ -1269,7 +1605,11 @@
         "Qorli qish bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В горах снежная зима, поэтому туда приезжают лыжники.",
+        "Tog'larda qish qorli bo'ladi, shuning uchun u yerga chang'ichilar kelishadi."
+      ]
     },
     {
       "w": "туманный",
@@ -1281,7 +1621,11 @@
         "Tong tumanli edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туманным утром водители ехали очень медленно.",
+        "Tumanli tongda haydovchilar juda sekin yurishdi."
+      ]
     },
     {
       "w": "пасмурный",
@@ -1295,6 +1639,10 @@
       "syn": [],
       "ant": [
         "ясный"
+      ],
+      "a2": [
+        "В пасмурный день мне не хочется выходить из дома.",
+        "Bulutli kunda uydan chiqqim kelmaydi."
       ]
     },
     {
@@ -1307,7 +1655,11 @@
         "Muzdek shamol esyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выпил ледяной воды и на следующий день заболел.",
+        "Muzdek suv ichdim va ertasi kuni kasal bo'lib qoldim."
+      ]
     },
     {
       "w": "безоблачный",
@@ -1321,6 +1673,10 @@
       "syn": [],
       "ant": [
         "облачный"
+      ],
+      "a2": [
+        "Синоптики обещают безоблачное небо на все выходные.",
+        "Sinoptiklar butun dam olish kunlariga bulutsiz osmon va'da qilishyapti."
       ]
     },
     {
@@ -1333,7 +1689,11 @@
         "Xonada juda dim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В автобусе было так душно, что я открыл окно.",
+        "Avtobusda shunchalik dim ediki, men derazani ochdim."
+      ]
     },
     {
       "w": "облачно",
@@ -1347,6 +1707,10 @@
       "syn": [],
       "ant": [
         "ясно"
+      ],
+      "a2": [
+        "Хотя сегодня облачно, дождя, наверное, не будет.",
+        "Bugun bulutli bo'lsa ham, yomg'ir yog'masa kerak."
       ]
     },
     {
@@ -1362,6 +1726,10 @@
       "ant": [
         "облачно",
         "пасмурно"
+      ],
+      "a2": [
+        "Если завтра будет ясно, мы поедем на Чарвак.",
+        "Agar ertaga havo ochiq bo'lsa, Chorvoqqa boramiz."
       ]
     },
     {
@@ -1374,7 +1742,11 @@
         "Ertaga quyoshli bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Было солнечно, поэтому мы обедали в саду под деревом.",
+        "Havo quyoshli edi, shuning uchun bog'da daraxt tagida tushlik qildik."
+      ]
     },
     {
       "w": "ветрено",
@@ -1386,7 +1758,11 @@
         "Tashqarida juda shamolli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодня ветрено, поэтому лучше не вешать бельё на улице.",
+        "Bugun shamolli, shuning uchun kirni tashqariga osmagan ma'qul."
+      ]
     },
     {
       "w": "морозно",
@@ -1398,7 +1774,11 @@
         "Bugun ayozli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Было морозно, но дети всё равно долго играли во дворе.",
+        "Havo ayozli edi, lekin bolalar baribir hovlida uzoq o'ynashdi."
+      ]
     },
     {
       "w": "капать",
@@ -1429,7 +1809,11 @@
           "капало",
           "капали"
         ]
-      }
+      },
+      "a2": [
+        "Весь вечер с крыши капала вода, потому что таял снег.",
+        "Kechqurun bo'yi tomdan suv tomchiladi, chunki qor eriyotgan edi."
+      ]
     },
     {
       "w": "греть",
@@ -1460,7 +1844,11 @@
           "грело",
           "грели"
         ]
-      }
+      },
+      "a2": [
+        "Весной солнце греет уже сильнее, и можно ходить без куртки.",
+        "Bahorda quyosh allaqachon kuchliroq isitadi va kurtkasiz yurish mumkin."
+      ]
     },
     {
       "w": "греться",
@@ -1491,7 +1879,11 @@
           "грелось",
           "грелись"
         ]
-      }
+      },
+      "a2": [
+        "Мы пришли с мороза и долго грелись у печки.",
+        "Ayozdan kelib, pech yonida uzoq isindik."
+      ]
     },
     {
       "w": "сиять",
@@ -1522,7 +1914,11 @@
           "сияло",
           "сияли"
         ]
-      }
+      },
+      "a2": [
+        "Утром после дождя солнце ярко сияло, а на траве блестели капли.",
+        "Yomg'irdan keyin ertalab quyosh charaqlab porladi, o'tda esa tomchilar yaltirardi."
+      ]
     },
     {
       "w": "растаять",
@@ -1553,7 +1949,11 @@
           "растаяло",
           "растаяли"
         ]
-      }
+      },
+      "a2": [
+        "Мороженое растаяло, пока мы шли домой из магазина.",
+        "Do'kondan uyga ketayotganimizda muzqaymoq erib ketdi."
+      ]
     },
     {
       "w": "замёрзнуть",
@@ -1584,7 +1984,11 @@
           "замёрзло",
           "замёрзли"
         ]
-      }
+      },
+      "a2": [
+        "Я долго ждал автобус и сильно замёрз.",
+        "Avtobusni uzoq kutdim va qattiq sovqotib qoldim."
+      ]
     },
     {
       "w": "промокнуть",
@@ -1615,7 +2019,11 @@
           "промокло",
           "промокли"
         ]
-      }
+      },
+      "a2": [
+        "Мы промокли до нитки, потому что забыли взять зонт.",
+        "Soyabon olishni unutganimiz uchun jiqqa ho'l bo'ldik."
+      ]
     },
     {
       "w": "темнеть",
@@ -1646,7 +2054,11 @@
           "темнело",
           "темнели"
         ]
-      }
+      },
+      "a2": [
+        "Осенью начинает темнеть раньше, поэтому дети приходят домой в пять.",
+        "Kuzda ertaroq qorong'ilasha boshlaydi, shuning uchun bolalar soat beshda uyga kelishadi."
+      ]
     }
   ],
   "extra": {

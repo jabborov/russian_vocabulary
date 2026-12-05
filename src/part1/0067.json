@@ -15,7 +15,11 @@
         "Tana holatini o'zgartir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что спать нужно в удобном положении, на спине.",
+        "Shifokor qulay holatda, chalqancha uxlash kerakligini aytdi."
+      ]
     },
     {
       "w": "расположение",
@@ -28,7 +32,11 @@
         "Menga kvartiraning joylashuvi yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы выбрали эту гостиницу из-за удобного расположения рядом с метро.",
+        "Biz bu mehmonxonani metro yonidagi qulay joylashuvi uchun tanladik."
+      ]
     },
     {
       "w": "местоположение",
@@ -41,7 +49,11 @@
         "Menga joylashuvingni yubor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Таксист не мог найти дом, поэтому я отправил ему местоположение.",
+        "Taksichi uyni topa olmadi, shuning uchun men unga joylashuvni yubordim."
+      ]
     },
     {
       "w": "направление",
@@ -54,7 +66,11 @@
         "Biz to'g'ri yo'nalishda ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заблудились в горах, потому что пошли не в том направлении.",
+        "Biz tog'da adashib qoldik, chunki noto'g'ri yo'nalishda yurdik."
+      ]
     },
     {
       "w": "обратная сторона",
@@ -67,7 +83,11 @@
         "Orqa tomoniga yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель попросил написать ответы на обратной стороне листа.",
+        "O'qituvchi javoblarni varaqning orqa tomoniga yozishni so'radi."
+      ]
     },
     {
       "w": "стороны света",
@@ -80,7 +100,11 @@
         "To'rtta dunyo tomonini ayt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С помощью компаса туристы легко определили стороны света.",
+        "Kompas yordamida sayyohlar dunyo tomonlarini osongina aniqlashdi."
+      ]
     },
     {
       "w": "середина",
@@ -95,6 +119,10 @@
       "syn": [],
       "ant": [
         "край"
+      ],
+      "a2": [
+        "В середине лета в Ташкенте бывает очень жарко.",
+        "Yozning o'rtasida Toshkentda juda issiq bo'ladi."
       ]
     },
     {
@@ -110,6 +138,10 @@
       "syn": [],
       "ant": [
         "середина"
+      ],
+      "a2": [
+        "Мама поставила стакан на самый край стола, и он упал.",
+        "Onam stakanni stolning eng chetiga qo'ydi va u yiqilib tushdi."
       ]
     },
     {
@@ -125,6 +157,10 @@
       "syn": [],
       "ant": [
         "низ"
+      ],
+      "a2": [
+        "Мы поднялись на самый верх минарета и увидели весь город.",
+        "Biz minoraning eng tepasiga chiqdik va butun shaharni ko'rdik."
       ]
     },
     {
@@ -140,6 +176,10 @@
       "syn": [],
       "ant": [
         "верх"
+      ],
+      "a2": [
+        "Низ брюк стал мокрым, потому что я шёл по лужам.",
+        "Shimning pastki qismi ho'l bo'lib qoldi, chunki men ko'lmaklardan yurdim."
       ]
     },
     {
@@ -153,7 +193,11 @@
         "U yonboshlab uxlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После долгой прогулки у меня заболел правый бок.",
+        "Uzoq sayrdan keyin o'ng biqinim og'rib qoldi."
+      ]
     },
     {
       "w": "ориентир",
@@ -166,7 +210,11 @@
         "Masjid — yaxshi mo'ljal."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы заблудитесь, используйте телебашню как ориентир.",
+        "Agar adashib qolsangiz, teleminorani mo'ljal sifatida ishlating."
+      ]
     },
     {
       "w": "окрестность",
@@ -179,7 +227,11 @@
         "Shahar atrofi juda chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В выходные мы ездили по окрестностям Самарканда на велосипедах.",
+        "Dam olish kunlari biz Samarqand atrofini velosipedda aylanib chiqdik."
+      ]
     },
     {
       "w": "зона",
@@ -192,7 +244,11 @@
         "Bu dam olish zonasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аэропорту есть специальная зона, где можно отдохнуть и поесть.",
+        "Aeroportda dam olish va ovqatlanish mumkin bo'lgan maxsus hudud bor."
+      ]
     },
     {
       "w": "позиция",
@@ -205,7 +261,11 @@
         "O'z o'rningni egalla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После победы команда поднялась на вторую позицию в таблице.",
+        "G'alabadan keyin jamoa jadvalda ikkinchi o'ringa ko'tarildi."
+      ]
     },
     {
       "w": "координаты",
@@ -218,7 +278,11 @@
         "Joyning koordinatalarini yozib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасатели быстро нашли туристов, потому что знали их координаты.",
+        "Qutqaruvchilar sayyohlarni tez topishdi, chunki ularning koordinatalarini bilishardi."
+      ]
     },
     {
       "w": "основание",
@@ -231,7 +295,11 @@
         "Minoraning asosi keng."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У основания горы находится маленький кишлак с садами.",
+        "Tog'ning etagida bog'li kichkina qishloq joylashgan."
+      ]
     },
     {
       "w": "дно",
@@ -244,7 +312,11 @@
         "Men daryoning tubini ko'ryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вода в озере была такой чистой, что мы видели дно.",
+        "Ko'ldagi suv shunchalik toza ediki, biz tubini ko'rardik."
+      ]
     },
     {
       "w": "фон",
@@ -257,7 +329,11 @@
         "Biz tog'lar fonida surat oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора хочет сфотографироваться на фоне Регистана.",
+        "Nigora Registon fonida suratga tushmoqchi."
+      ]
     },
     {
       "w": "северо-запад",
@@ -272,6 +348,10 @@
       "syn": [],
       "ant": [
         "юго-восток"
+      ],
+      "a2": [
+        "Хорезм находится на северо-западе Узбекистана.",
+        "Xorazm O'zbekistonning shimoli-g'arbida joylashgan."
       ]
     },
     {
@@ -287,6 +367,10 @@
       "syn": [],
       "ant": [
         "юго-запад"
+      ],
+      "a2": [
+        "Завтра холодный ветер подует с северо-востока, поэтому одевайтесь теплее.",
+        "Ertaga sovuq shamol shimoli-sharqdan esadi, shuning uchun issiqroq kiyining."
       ]
     },
     {
@@ -302,6 +386,10 @@
       "syn": [],
       "ant": [
         "северо-восток"
+      ],
+      "a2": [
+        "Мы поехали на юго-запад страны, чтобы увидеть пустыню.",
+        "Biz cho'lni ko'rish uchun mamlakatning janubi-g'arbiga bordik."
       ]
     },
     {
@@ -317,6 +405,10 @@
       "syn": [],
       "ant": [
         "северо-запад"
+      ],
+      "a2": [
+        "Окна нашей новой квартиры выходят на юго-восток, поэтому утром светло.",
+        "Yangi kvartiramizning derazalari janubi-sharqqa qaraydi, shuning uchun ertalab yorug'."
       ]
     },
     {
@@ -331,6 +423,10 @@
       "syn": [],
       "ant": [
         "левый"
+      ],
+      "a2": [
+        "Если вы повернёте на следующем перекрёстке, банк будет на правой стороне.",
+        "Keyingi chorrahada burilsangiz, bank o'ng tomonda bo'ladi."
       ]
     },
     {
@@ -345,6 +441,10 @@
       "syn": [],
       "ant": [
         "правый"
+      ],
+      "a2": [
+        "Я сломал левую руку, поэтому не мог писать целый месяц.",
+        "Chap qo'limni sindirib oldim, shuning uchun bir oy yoza olmadim."
       ]
     },
     {
@@ -361,6 +461,10 @@
       ],
       "ant": [
         "близкий"
+      ],
+      "a2": [
+        "В детстве я мечтал путешествовать по далёким странам.",
+        "Bolaligimda olis mamlakatlarga sayohat qilishni orzu qilardim."
       ]
     },
     {
@@ -377,6 +481,10 @@
       ],
       "ant": [
         "ближний"
+      ],
+      "a2": [
+        "Дальний родственник приехал к нам из Казахстана на неделю.",
+        "Uzoq qarindoshimiz Qozog'istondan bizga bir haftaga keldi."
       ]
     },
     {
@@ -391,6 +499,10 @@
       "syn": [],
       "ant": [
         "дальний"
+      ],
+      "a2": [
+        "Сначала мы зайдём в ближний магазин, а потом пойдём на базар.",
+        "Avval yaqindagi do'konga kiramiz, keyin bozorga boramiz."
       ]
     },
     {
@@ -405,7 +517,11 @@
       "syn": [
         "далёкий"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый врач будет работать в отдалённом районе, где нет больницы.",
+        "Yangi shifokor kasalxona yo'q chekka tumanda ishlaydi."
+      ]
     },
     {
       "w": "передний",
@@ -419,6 +535,10 @@
       "syn": [],
       "ant": [
         "задний"
+      ],
+      "a2": [
+        "Ребёнку нельзя сидеть на переднем сиденье машины.",
+        "Bolaga mashinaning old o'rindig'ida o'tirish mumkin emas."
       ]
     },
     {
@@ -433,6 +553,10 @@
       "syn": [],
       "ant": [
         "передний"
+      ],
+      "a2": [
+        "Я положил чемоданы в багажник, а сумку — на заднее сиденье.",
+        "Chamadonlarni bagajga, sumkani esa orqa o'rindiqqa qo'ydim."
       ]
     },
     {
@@ -447,6 +571,10 @@
       "syn": [],
       "ant": [
         "нижний"
+      ],
+      "a2": [
+        "Мы живём на верхнем этаже, поэтому у нас красивый вид.",
+        "Biz yuqori qavatda yashaymiz, shuning uchun bizda chiroyli manzara bor."
       ]
     },
     {
@@ -461,6 +589,10 @@
       "syn": [],
       "ant": [
         "верхний"
+      ],
+      "a2": [
+        "Пожилым людям лучше покупать билеты на нижнюю полку в поезде.",
+        "Keksa odamlarga poyezdda pastki o'ringa chipta olgan yaxshiroq."
       ]
     },
     {
@@ -473,7 +605,11 @@
         "Chiqish yon eshikdan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Главный вход закрыт, поэтому идите через боковой вход.",
+        "Asosiy kirish yopiq, shuning uchun yon kirishdan o'ting."
+      ]
     },
     {
       "w": "внутренний",
@@ -487,6 +623,10 @@
       "syn": [],
       "ant": [
         "внешний"
+      ],
+      "a2": [
+        "Во внутреннем кармане куртки я всегда ношу паспорт.",
+        "Kurtkaning ichki cho'ntagida doim pasportimni olib yuraman."
       ]
     },
     {
@@ -503,6 +643,10 @@
       ],
       "ant": [
         "внутренний"
+      ],
+      "a2": [
+        "Внешний вид здания старый, но внутри всё новое.",
+        "Binoning tashqi ko'rinishi eski, lekin ichkarida hammasi yangi."
       ]
     },
     {
@@ -519,6 +663,10 @@
       ],
       "ant": [
         "внутренний"
+      ],
+      "a2": [
+        "Зимой наружная температура опустилась до минус десяти градусов.",
+        "Qishda tashqi harorat minus o'n darajagacha tushdi."
       ]
     },
     {
@@ -531,7 +679,11 @@
         "U qarama-qarshi tomonda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Магазин находится на противоположной стороне улицы, рядом с аптекой.",
+        "Do'kon ko'chaning qarama-qarshi tomonida, dorixona yonida joylashgan."
+      ]
     },
     {
       "w": "угловой",
@@ -543,7 +695,11 @@
         "Biz burchakdagi uyda yashaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили угловой диван, потому что он занимает меньше места.",
+        "Biz burchak divan sotib oldik, chunki u kamroq joy egallaydi."
+      ]
     },
     {
       "w": "крайний",
@@ -555,7 +711,11 @@
         "Men eng chetdagi joyda o'tiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В кинотеатре мы сели на крайние места, чтобы легко выйти.",
+        "Kinoteatrda biz oson chiqish uchun eng chetdagi o'rinlarga o'tirdik."
+      ]
     },
     {
       "w": "глубокий",
@@ -567,7 +727,11 @@
         "Bu chuqur joy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Детям нельзя купаться в этом месте, потому что там глубокая вода.",
+        "Bolalarga bu joyda cho'milish mumkin emas, chunki u yerda suv chuqur."
+      ]
     },
     {
       "w": "справа",
@@ -581,6 +745,10 @@
       "syn": [],
       "ant": [
         "слева"
+      ],
+      "a2": [
+        "Когда выйдете из метро, справа вы увидите большой торговый центр.",
+        "Metrodan chiqqaningizda, o'ngda katta savdo markazini ko'rasiz."
       ]
     },
     {
@@ -595,6 +763,10 @@
       "syn": [],
       "ant": [
         "справа"
+      ],
+      "a2": [
+        "На фотографии слева стоит мой брат, а справа — сестра.",
+        "Suratda chapda akam, o'ngda esa opam turibdi."
       ]
     },
     {
@@ -611,6 +783,10 @@
       ],
       "ant": [
         "влево"
+      ],
+      "a2": [
+        "Водитель резко повернул вправо, чтобы не сбить собаку.",
+        "Haydovchi itni urib yubormaslik uchun keskin o'ngga burildi."
       ]
     },
     {
@@ -627,6 +803,10 @@
       ],
       "ant": [
         "вправо"
+      ],
+      "a2": [
+        "После светофора вам нужно повернуть влево и идти прямо.",
+        "Svetofordan keyin chapga burilib, to'g'riga yurishingiz kerak."
       ]
     },
     {
@@ -641,6 +821,10 @@
       "syn": [],
       "ant": [
         "назад"
+      ],
+      "a2": [
+        "Мы прошли ещё сто метров вперёд и увидели вход в парк.",
+        "Biz yana yuz metr oldinga yurdik va bog'ga kirish joyini ko'rdik."
       ]
     },
     {
@@ -655,6 +839,10 @@
       "syn": [],
       "ant": [
         "вперёд"
+      ],
+      "a2": [
+        "Я забыл телефон, поэтому мне пришлось вернуться назад.",
+        "Men telefonimni unutib qoldirdim, shuning uchun orqaga qaytishimga to'g'ri keldi."
       ]
     },
     {
@@ -671,6 +859,10 @@
       ],
       "ant": [
         "вниз"
+      ],
+      "a2": [
+        "Лифт не работал, и нам пришлось подниматься наверх пешком.",
+        "Lift ishlamadi va biz tepaga piyoda chiqishimizga to'g'ri keldi."
       ]
     },
     {
@@ -687,6 +879,10 @@
       ],
       "ant": [
         "внизу"
+      ],
+      "a2": [
+        "Вверху на горе мы увидели старую крепость.",
+        "Tog'ning tepasida biz eski qal'ani ko'rdik."
       ]
     },
     {
@@ -701,6 +897,10 @@
       "syn": [],
       "ant": [
         "снизу"
+      ],
+      "a2": [
+        "Мама положила сверху на плов зелень и чеснок.",
+        "Onam palovning ustidan ko'kat va sarimsoq qo'ydi."
       ]
     },
     {
@@ -715,6 +915,10 @@
       "syn": [],
       "ant": [
         "сверху"
+      ],
+      "a2": [
+        "Снизу этот мост выглядит намного выше, чем сверху.",
+        "Pastdan bu ko'prik tepadan qaraganda ancha balandroq ko'rinadi."
       ]
     },
     {
@@ -729,6 +933,10 @@
       "syn": [],
       "ant": [
         "сзади"
+      ],
+      "a2": [
+        "Спереди у машины была небольшая царапина после аварии.",
+        "Avariyadan keyin mashinaning old tomonida kichkina tirnalgan joy bor edi."
       ]
     },
     {
@@ -743,6 +951,10 @@
       "syn": [],
       "ant": [
         "спереди"
+      ],
+      "a2": [
+        "Кто-то сзади толкнул меня в автобусе, и я уронил сумку.",
+        "Avtobusda kimdir orqadan meni turtib yubordi va men sumkamni tushirib yubordim."
       ]
     },
     {
@@ -757,6 +969,10 @@
       "syn": [],
       "ant": [
         "позади"
+      ],
+      "a2": [
+        "Впереди у нас ещё два экзамена, поэтому отдыхать рано.",
+        "Oldinda bizda yana ikkita imtihon bor, shuning uchun dam olishga hali erta."
       ]
     },
     {
@@ -773,6 +989,10 @@
       ],
       "ant": [
         "впереди"
+      ],
+      "a2": [
+        "Самая трудная часть пути уже позади, скоро будем дома.",
+        "Yo'lning eng qiyin qismi allaqachon ortda qoldi, tez orada uyda bo'lamiz."
       ]
     },
     {
@@ -785,7 +1005,11 @@
         "Kirish yon tomonda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сбоку от дома есть маленький гараж, где папа чинит машину.",
+        "Uyning yon tomonida kichkina garaj bor, u yerda dadam mashina tuzatadi."
+      ]
     },
     {
       "w": "внутри",
@@ -799,6 +1023,10 @@
       "syn": [],
       "ant": [
         "снаружи"
+      ],
+      "a2": [
+        "Снаружи дом маленький, но внутри очень много места.",
+        "Tashqaridan uy kichkina, lekin ichida joy juda ko'p."
       ]
     },
     {
@@ -813,6 +1041,10 @@
       "syn": [],
       "ant": [
         "внутри"
+      ],
+      "a2": [
+        "Хотя снаружи шёл снег, в доме было тепло и уютно.",
+        "Tashqarida qor yog'ayotgan bo'lsa ham, uyda issiq va shinam edi."
       ]
     },
     {
@@ -827,6 +1059,10 @@
       "syn": [],
       "ant": [
         "наружу"
+      ],
+      "a2": [
+        "Охранник попросил показать билеты, прежде чем пройти внутрь.",
+        "Qo'riqchi ichkariga kirishdan oldin chiptalarni ko'rsatishni so'radi."
       ]
     },
     {
@@ -841,6 +1077,10 @@
       "syn": [],
       "ant": [
         "внутрь"
+      ],
+      "a2": [
+        "Когда началось землетрясение, все люди выбежали наружу.",
+        "Zilzila boshlanganda, hamma odamlar tashqariga yugurib chiqishdi."
       ]
     },
     {
@@ -855,6 +1095,10 @@
       "syn": [],
       "ant": [
         "снаружи"
+      ],
+      "a2": [
+        "Ключ остался внутри, а дверь закрылась изнутри.",
+        "Kalit ichkarida qoldi, eshik esa ichkaridan yopilib qoldi."
       ]
     },
     {
@@ -869,7 +1113,11 @@
       "syn": [
         "вокруг"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы приехали в горы, кругом лежал белый снег.",
+        "Tog'ga kelganimizda, atrofda oppoq qor yotardi."
+      ]
     },
     {
       "w": "напротив",
@@ -881,7 +1129,11 @@
         "Maktab naq ro'parada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Напротив нашего дома недавно открыли новую чайхану.",
+        "Uyimiz qarshisida yaqinda yangi choyxona ochildi."
+      ]
     },
     {
       "w": "посередине",
@@ -893,7 +1145,11 @@
         "O'rtada stol turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Посередине двора растёт старый тутовник, под которым мы пьём чай.",
+        "Hovlining o'rtasida eski tut daraxti o'sadi, uning tagida biz choy ichamiz."
+      ]
     },
     {
       "w": "поблизости",
@@ -909,6 +1165,10 @@
       ],
       "ant": [
         "вдали"
+      ],
+      "a2": [
+        "Скажите, пожалуйста, есть ли поблизости банкомат?",
+        "Ayting-chi, yaqin atrofda bankomat bormi?"
       ]
     },
     {
@@ -923,7 +1183,11 @@
       "syn": [
         "поблизости"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы сняли квартиру неподалёку от университета, чтобы ходить пешком.",
+        "Piyoda yurish uchun universitetdan uzoq bo'lmagan joyda kvartira ijaraga oldik."
+      ]
     },
     {
       "w": "недалеко",
@@ -939,6 +1203,10 @@
       ],
       "ant": [
         "далеко"
+      ],
+      "a2": [
+        "Бабушка живёт недалеко, поэтому мы часто ходим к ней пешком.",
+        "Buvim yaqinda yashaydi, shuning uchun biz uning oldiga tez-tez piyoda boramiz."
       ]
     },
     {
@@ -953,6 +1221,10 @@
       "syn": [],
       "ant": [
         "вдали"
+      ],
+      "a2": [
+        "Я никогда не видел верблюда вблизи, пока не поехал в Бухару.",
+        "Buxoroga borgunimcha tuyani hech qachon yaqindan ko'rmagan edim."
       ]
     },
     {
@@ -967,6 +1239,10 @@
       "syn": [],
       "ant": [
         "вблизи"
+      ],
+      "a2": [
+        "Когда поезд выехал из города, вдали показались снежные горы.",
+        "Poyezd shahardan chiqqanda, uzoqda qorli tog'lar ko'rindi."
       ]
     },
     {
@@ -979,7 +1255,11 @@
         "U uzoqqa qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старик сидел на берегу и долго смотрел вдаль.",
+        "Chol qirg'oqda o'tirib, uzoq vaqt olisga tikildi."
+      ]
     },
     {
       "w": "издалека",
@@ -991,7 +1271,11 @@
         "Men seni uzoqdan ko'ryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Друзья приехали издалека, поэтому мы хотим хорошо их встретить.",
+        "Do'stlar uzoqdan kelishdi, shuning uchun ularni yaxshi kutib olmoqchimiz."
+      ]
     },
     {
       "w": "оттуда",
@@ -1005,6 +1289,10 @@
       "syn": [],
       "ant": [
         "туда"
+      ],
+      "a2": [
+        "Я был в Хиве в прошлом году и привёз оттуда красивый ковёр.",
+        "O'tgan yili Xivada bo'ldim va u yerdan chiroyli gilam olib keldim."
       ]
     },
     {
@@ -1019,6 +1307,10 @@
       "syn": [],
       "ant": [
         "сюда"
+      ],
+      "a2": [
+        "Отсюда до центра города можно доехать за двадцать минут.",
+        "Bu yerdan shahar markaziga yigirma daqiqada yetib borish mumkin."
       ]
     },
     {
@@ -1035,6 +1327,10 @@
       ],
       "ant": [
         "нигде"
+      ],
+      "a2": [
+        "После праздника всюду в комнате лежали шарики и бумага.",
+        "Bayramdan keyin xonaning hamma joyida sharlar va qog'ozlar yotardi."
       ]
     },
     {
@@ -1047,7 +1343,11 @@
         "Mashina yo'lga ko'ndalang turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Большое дерево упало поперёк дороги, и машины не могли проехать.",
+        "Katta daraxt yo'lga ko'ndalangiga yiqildi va mashinalar o'ta olmadi."
+      ]
     },
     {
       "w": "навстречу",
@@ -1059,7 +1359,11 @@
         "U menga qarab kelyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я вышел из автобуса, мама пошла мне навстречу.",
+        "Avtobusdan tushganimda, onam menga qarshi yurib keldi."
+      ]
     },
     {
       "w": "по часовой стрелке",
@@ -1073,6 +1377,10 @@
       "syn": [],
       "ant": [
         "против часовой стрелки"
+      ],
+      "a2": [
+        "Чтобы закрыть банку, крышку нужно поворачивать по часовой стрелке.",
+        "Bankani yopish uchun qopqog'ini soat mili bo'ylab burash kerak."
       ]
     },
     {
@@ -1087,6 +1395,10 @@
       "syn": [],
       "ant": [
         "по часовой стрелке"
+      ],
+      "a2": [
+        "Если повернуть ручку против часовой стрелки, звук станет тише.",
+        "Agar tutqichni soat miliga teskari bursangiz, ovoz pasayadi."
       ]
     },
     {
@@ -1118,7 +1430,11 @@
           "указало",
           "указали"
         ]
-      }
+      },
+      "a2": [
+        "Можете указать на карте, где находится ваша гостиница?",
+        "Mehmonxonangiz qayerda joylashganini xaritada ko'rsata olasizmi?"
+      ]
     },
     {
       "w": "указывать",
@@ -1149,7 +1465,11 @@
           "указывало",
           "указывали"
         ]
-      }
+      },
+      "a2": [
+        "Знаки на дороге указывали, что до Самарканда ещё сто километров.",
+        "Yo'ldagi belgilar Samarqandgacha yana yuz kilometr borligini ko'rsatardi."
+      ]
     },
     {
       "w": "ориентироваться",
@@ -1180,7 +1500,11 @@
           "ориентировалось",
           "ориентировались"
         ]
-      }
+      },
+      "a2": [
+        "Без карты в старом городе трудно ориентироваться, потому что улицы узкие.",
+        "Eski shaharda xaritasiz yo'lni topish qiyin, chunki ko'chalar tor."
+      ]
     },
     {
       "w": "приближаться",
@@ -1213,7 +1537,11 @@
           "приближалось",
           "приближались"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы приближались к морю, воздух становился свежее.",
+        "Dengizga yaqinlashganimiz sari havo tozaroq bo'lib borardi."
+      ]
     },
     {
       "w": "приблизиться",
@@ -1244,7 +1572,11 @@
           "приблизилось",
           "приблизились"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы лучше увидеть картину, туристы приблизились к стене.",
+        "Suratni yaxshiroq ko'rish uchun sayyohlar devorga yaqinlashishdi."
+      ]
     },
     {
       "w": "удаляться",
@@ -1277,7 +1609,11 @@
           "удалялось",
           "удалялись"
         ]
-      }
+      },
+      "a2": [
+        "Мы стояли на перроне и смотрели, как поезд медленно удаляется.",
+        "Biz perronda turib, poyezd sekin uzoqlashayotganini kuzatdik."
+      ]
     },
     {
       "w": "висеть",
@@ -1308,7 +1644,11 @@
           "висело",
           "висели"
         ]
-      }
+      },
+      "a2": [
+        "Над диваном раньше висела фотография, но мы её сняли.",
+        "Divan tepasida ilgari surat osilib turardi, lekin biz uni olib qo'ydik."
+      ]
     },
     {
       "w": "направиться",
@@ -1339,7 +1679,11 @@
           "направилось",
           "направились"
         ]
-      }
+      },
+      "a2": [
+        "После урока мы сразу направились в столовую, потому что были голодны.",
+        "Darsdan keyin biz darhol oshxonaga yo'l oldik, chunki qornimiz och edi."
+      ]
     },
     {
       "w": "даль",
@@ -1352,7 +1696,11 @@
         "Men dengizning olis manzarasini yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С вершины холма открывалась голубая даль, где виднелись горы.",
+        "Tepalik cho'qqisidan tog'lar ko'rinib turgan moviy olislik ochilardi."
+      ]
     },
     {
       "w": "передний план",
@@ -1367,6 +1715,10 @@
       "syn": [],
       "ant": [
         "задний план"
+      ],
+      "a2": [
+        "На переднем плане фотографии стоят дети, а за ними родители.",
+        "Suratning oldingi planida bolalar, ularning ortida esa ota-onalar turibdi."
       ]
     },
     {
@@ -1382,6 +1734,10 @@
       "syn": [],
       "ant": [
         "передний план"
+      ],
+      "a2": [
+        "На заднем плане картины художник нарисовал старую мечеть.",
+        "Rassom suratning orqa planida eski masjidni chizgan."
       ]
     },
     {
@@ -1395,7 +1751,11 @@
         "Mushuk daraxt uchida o'tiribdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ветер был такой сильный, что верхушки деревьев качались.",
+        "Shamol shunchalik kuchli ediki, daraxtlarning uchlari tebranardi."
+      ]
     },
     {
       "w": "близлежащий",
@@ -1407,7 +1767,11 @@
         "Biz yaqin atrofdagi do'konga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за снега закрыли школы в городе и близлежащих сёлах.",
+        "Qor tufayli shahardagi va yaqin atrofdagi qishloqlardagi maktablar yopildi."
+      ]
     },
     {
       "w": "вдалеке",
@@ -1423,6 +1787,10 @@
       ],
       "ant": [
         "вблизи"
+      ],
+      "a2": [
+        "Вдалеке мы услышали гром и решили вернуться домой.",
+        "Uzoqda momaqaldiroqni eshitdik va uyga qaytishga qaror qildik."
       ]
     },
     {
@@ -1435,7 +1803,11 @@
         "Biz daladan qiyalab o'tdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Магазин находится наискосок от нашего дома, через дорогу.",
+        "Do'kon uyimizdan qiyalab, yo'lning narigi tomonida joylashgan."
+      ]
     },
     {
       "w": "вглубь",
@@ -1447,7 +1819,11 @@
         "Biz o'rmon ichkarisiga kirdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чем дальше мы шли вглубь пещеры, тем холоднее становилось.",
+        "G'orga qanchalik ichkariga kirib borsak, shunchalik sovuqroq bo'lardi."
+      ]
     },
     {
       "w": "вбок",
@@ -1459,7 +1835,11 @@
         "Yonga bir qadam qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Машина неожиданно поехала вбок, потому что дорога была скользкая.",
+        "Mashina kutilmaganda chetga ketdi, chunki yo'l sirpanchiq edi."
+      ]
     },
     {
       "w": "вплотную",
@@ -1471,7 +1851,11 @@
         "Mashinalar zich turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шкаф нельзя ставить вплотную к батарее, потому что он может испортиться.",
+        "Shkafni batareyaga zich qilib qo'yish mumkin emas, chunki u buzilishi mumkin."
+      ]
     },
     {
       "w": "задом наперёд",
@@ -1483,7 +1867,11 @@
         "Sen futbolkani teskari kiyibsan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром я так спешил, что надел свитер задом наперёд.",
+        "Ertalab shunchalik shoshdimki, sviterni teskari kiyib oldim."
+      ]
     },
     {
       "w": "вверх ногами",
@@ -1495,7 +1883,11 @@
         "Rasm teskari osilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын долго не мог понять карту, потому что держал её вверх ногами.",
+        "O'g'lim xaritani uzoq tushuna olmadi, chunki uni teskari ushlab turgan edi."
+      ]
     },
     {
       "w": "поодаль",
@@ -1507,7 +1899,11 @@
         "U biroz narida turdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети играли в футбол, а родители сидели поодаль на скамейке.",
+        "Bolalar futbol o'ynashardi, ota-onalar esa biroz narida skameykada o'tirishardi."
+      ]
     },
     {
       "w": "отовсюду",
@@ -1519,7 +1915,11 @@
         "Odamlar har yerdan kelishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На праздник Навруз в Ташкент приезжают туристы отовсюду.",
+        "Navro'z bayramiga Toshkentga har yerdan sayyohlar kelishadi."
+      ]
     },
     {
       "w": "со всех сторон",
@@ -1531,7 +1931,11 @@
         "Shamol har tomondan esyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда артист вышел на сцену, со всех сторон зазвучали аплодисменты.",
+        "Artist sahnaga chiqqanda, har tomondan qarsaklar yangradi."
+      ]
     },
     {
       "w": "в стороне",
@@ -1543,7 +1947,11 @@
         "Uy yo'ldan chetda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый мальчик стоял в стороне, потому что ещё никого не знал.",
+        "Yangi bola bir chekkada turardi, chunki hali hech kimni tanimas edi."
+      ]
     },
     {
       "w": "в сторону",
@@ -1555,7 +1963,11 @@
         "Chetga chiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы отошли в сторону, чтобы пропустить машину скорой помощи.",
+        "Tez yordam mashinasini o'tkazib yuborish uchun chetga chiqdik."
+      ]
     },
     {
       "w": "издали",
@@ -1569,7 +1981,11 @@
       "syn": [
         "издалека"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Издали эти горы кажутся синими, хотя на самом деле они зелёные.",
+        "Uzoqdan bu tog'lar ko'k bo'lib ko'rinadi, aslida esa ular yashil."
+      ]
     },
     {
       "w": "разместить",
@@ -1600,7 +2016,11 @@
           "разместило",
           "разместили"
         ]
-      }
+      },
+      "a2": [
+        "Нам нужно разместить двадцать гостей, но в доме мало комнат.",
+        "Biz yigirma mehmonni joylashtirishimiz kerak, lekin uyda xonalar kam."
+      ]
     },
     {
       "w": "размещать",
@@ -1631,7 +2051,11 @@
           "размещало",
           "размещали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше эта гостиница размещала только иностранных туристов.",
+        "Ilgari bu mehmonxona faqat chet ellik sayyohlarni joylashtirardi."
+      ]
     },
     {
       "w": "направлять",
@@ -1662,7 +2086,11 @@
           "направляло",
           "направляли"
         ]
-      }
+      },
+      "a2": [
+        "Врач обычно направляет больных на анализы, прежде чем дать лекарство.",
+        "Shifokor odatda dori berishdan oldin bemorlarni tahlillarga yo'naltiradi."
+      ]
     }
   ],
   "extra": {}

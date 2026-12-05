@@ -15,7 +15,11 @@
         "Singlim — talaba."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора — студентка второго курса, она учится на врача в Ташкенте.",
+        "Nigora ikkinchi kurs talaba qizi, u Toshkentda shifokorlikka o'qiydi."
+      ]
     },
     {
       "w": "зачёт",
@@ -30,6 +34,10 @@
       "syn": [],
       "ant": [
         "незачёт"
+      ],
+      "a2": [
+        "Если я не сдам зачёт по физике, меня не допустят к экзамену.",
+        "Agar fizikadan sinovni topshirmasam, meni imtihonga qo'yishmaydi."
       ]
     },
     {
@@ -45,6 +53,10 @@
       "syn": [],
       "ant": [
         "зачёт"
+      ],
+      "a2": [
+        "Алишер получил незачёт, потому что пропустил много занятий.",
+        "Alisher ko'p darslarni qoldirgani uchun sinovdan o'tmadi."
       ]
     },
     {
@@ -58,7 +70,11 @@
         "Professor ma'ruza o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Профессор, который читает нам историю, раньше работал в Москве.",
+        "Bizga tarixdan dars beradigan professor ilgari Moskvada ishlagan."
+      ]
     },
     {
       "w": "доцент",
@@ -71,7 +87,11 @@
         "Dotsentimiz juda qattiqqo'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш доцент разрешил пересдать работу до конца недели.",
+        "Dotsentimiz ishni hafta oxirigacha qayta topshirishga ruxsat berdi."
+      ]
     },
     {
       "w": "декан",
@@ -84,7 +104,11 @@
         "Dekan yig'ilishga keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у тебя проблема с расписанием, нужно поговорить с деканом.",
+        "Agar dars jadvali bilan muammong bo'lsa, dekan bilan gaplashish kerak."
+      ]
     },
     {
       "w": "ректор",
@@ -97,7 +121,11 @@
         "Rektor talabalarni tabrikladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На церемонии ректор вручил дипломы лучшим выпускникам.",
+        "Marosimda rektor eng yaxshi bitiruvchilarga diplom topshirdi."
+      ]
     },
     {
       "w": "проректор",
@@ -110,7 +138,11 @@
         "Prorektor buyruqni imzoladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Проректор по учебной работе объявил, что сессия начнётся раньше.",
+        "O'quv ishlari bo'yicha prorektor sessiya ertaroq boshlanishini e'lon qildi."
+      ]
     },
     {
       "w": "деканат",
@@ -123,7 +155,11 @@
         "Dekanatga bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужно зайти в деканат, чтобы взять справку для стипендии.",
+        "Stipendiya uchun ma'lumotnoma olish maqsadida dekanatga kirishim kerak."
+      ]
     },
     {
       "w": "кафедра",
@@ -136,7 +172,11 @@
         "Kafedra uchinchi qavatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После лекции я пошёл на кафедру, чтобы задать вопрос преподавателю.",
+        "Ma'ruzadan keyin o'qituvchiga savol berish uchun kafedraga bordim."
+      ]
     },
     {
       "w": "бакалавр",
@@ -149,7 +189,11 @@
         "U allaqachon bakalavr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через год я стану бакалавром и начну искать работу.",
+        "Bir yildan keyin bakalavr bo'laman va ish qidirishni boshlayman."
+      ]
     },
     {
       "w": "магистр",
@@ -162,7 +206,11 @@
         "U magistr bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы преподавать в вузе, нужно быть хотя бы магистром.",
+        "Oliy o'quv yurtida dars berish uchun kamida magistr bo'lish kerak."
+      ]
     },
     {
       "w": "бакалавриат",
@@ -175,7 +223,11 @@
         "Bakalavriat to'rt yil davom etadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бакалавриата многие мои друзья сразу пошли работать.",
+        "Bakalavriatdan keyin ko'plab do'stlarim darhol ishga kirishdi."
+      ]
     },
     {
       "w": "магистратура",
@@ -188,7 +240,11 @@
         "Men magistraturada o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я хочу поступить в магистратуру за границей, если получу грант.",
+        "Agar grant olsam, chet eldagi magistraturaga kirmoqchiman."
+      ]
     },
     {
       "w": "магистрант",
@@ -201,7 +257,11 @@
         "Magistrant dissertatsiya yozyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый магистрант должен написать две научные статьи.",
+        "Har bir magistrant ikkita ilmiy maqola yozishi kerak."
+      ]
     },
     {
       "w": "аспирант",
@@ -214,7 +274,11 @@
         "Akam — aspirant."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аспирант работает в лаборатории до позднего вечера.",
+        "Aspirant laboratoriyada kech kechgacha ishlaydi."
+      ]
     },
     {
       "w": "аспирантура",
@@ -227,7 +291,11 @@
         "U aspiranturaga kirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После аспирантуры брат хочет остаться работать в университете.",
+        "Aspiranturadan keyin akam universitetda ishlab qolmoqchi."
+      ]
     },
     {
       "w": "диссертация",
@@ -240,7 +308,11 @@
         "Dissertatsiya deyarli tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра защитила диссертацию, и мы устроили большой праздник.",
+        "Opam dissertatsiyasini himoya qildi va biz katta bayram qildik."
+      ]
     },
     {
       "w": "курсовая",
@@ -253,7 +325,11 @@
         "Men kurs ishi yozyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Курсовую нужно сдать до мая, а я ещё не начинал.",
+        "Kurs ishini maygacha topshirish kerak, men esa hali boshlamadim."
+      ]
     },
     {
       "w": "дипломная",
@@ -266,7 +342,11 @@
         "Bitiruv ishim tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я писал дипломную полгода, потому что тема была сложная.",
+        "Bitiruv ishini yarim yil yozdim, chunki mavzu qiyin edi."
+      ]
     },
     {
       "w": "лабораторная",
@@ -279,7 +359,11 @@
         "Bugun bizda laboratoriya ishi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На лабораторной по химии мы делали опыт с водой и солью.",
+        "Kimyo laboratoriya ishida suv va tuz bilan tajriba qildik."
+      ]
     },
     {
       "w": "сессия",
@@ -292,7 +376,11 @@
         "Sessiya yanvarda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время сессии студенты почти не спят и много занимаются.",
+        "Sessiya paytida talabalar deyarli uxlamaydi va ko'p o'qiydi."
+      ]
     },
     {
       "w": "зачётка",
@@ -305,7 +393,11 @@
         "Reyting daftarchangizni ko'rsating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл зачётку дома, и преподаватель не смог поставить оценку.",
+        "Reyting daftarchamni uyda unutibman va o'qituvchi baho qo'ya olmadi."
+      ]
     },
     {
       "w": "конспект",
@@ -318,7 +410,11 @@
         "Menga konspektingni ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я пропустил лекцию, поэтому взял конспект у однокурсницы.",
+        "Ma'ruzani qoldirdim, shuning uchun kursdosh qizdan konspekt oldim."
+      ]
     },
     {
       "w": "реферат",
@@ -331,7 +427,11 @@
         "Men referat yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Преподаватель попросил написать реферат об истории Самарканда.",
+        "O'qituvchi Samarqand tarixi haqida referat yozishni so'radi."
+      ]
     },
     {
       "w": "эссе",
@@ -344,7 +444,11 @@
         "Ingliz tilida esse yozing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для поступления в американский вуз нужно написать хорошее эссе.",
+        "Amerika oliy o'quv yurtiga kirish uchun yaxshi esse yozish kerak."
+      ]
     },
     {
       "w": "абитуриент",
@@ -357,7 +461,11 @@
         "Abituriyentlar imtihon topshiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое лето тысячи абитуриентов приезжают в Ташкент сдавать экзамены.",
+        "Har yozda minglab abituriyentlar imtihon topshirish uchun Toshkentga kelishadi."
+      ]
     },
     {
       "w": "пересдача",
@@ -370,7 +478,11 @@
         "Qayta topshirish juma kuni bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не сдал экзамен, и теперь у меня пересдача в понедельник.",
+        "Imtihondan o'ta olmadim, endi dushanba kuni qayta topshirishim bor."
+      ]
     },
     {
       "w": "балл",
@@ -383,7 +495,11 @@
         "Men yuqori ball oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы получить грант, мне не хватило всего двух баллов.",
+        "Grant olish uchun menga atigi ikki ball yetmadi."
+      ]
     },
     {
       "w": "лектор",
@@ -396,7 +512,11 @@
         "Ma'ruzachi juda tez gapiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый лектор объясняет так интересно, что никто не пропускает занятия.",
+        "Yangi ma'ruzachi shunday qiziqarli tushuntiradiki, hech kim darsni qoldirmaydi."
+      ]
     },
     {
       "w": "экзаменатор",
@@ -409,7 +529,11 @@
         "Imtihon oluvchi mehribon edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экзаменатор задал мне вопрос, который мы не проходили.",
+        "Imtihon oluvchi menga biz o'tmagan savolni berdi."
+      ]
     },
     {
       "w": "кампус",
@@ -422,7 +546,11 @@
         "Kampus juda chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На кампусе есть спортзал, столовая и большая библиотека.",
+        "Kampusda sport zali, oshxona va katta kutubxona bor."
+      ]
     },
     {
       "w": "корпус",
@@ -435,7 +563,11 @@
         "Ma'ruza ikkinchi binoda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я опоздал, потому что перепутал корпус и пошёл не туда.",
+        "Kechikdim, chunki korpusni adashtirib, noto'g'ri joyga bordim."
+      ]
     },
     {
       "w": "шпаргалка",
@@ -448,7 +580,11 @@
         "Unda shpargalka bor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Преподаватель увидел шпаргалку и отправил студента из аудитории.",
+        "O'qituvchi shpargalkani ko'rib, talabani auditoriyadan chiqarib yubordi."
+      ]
     },
     {
       "w": "институт",
@@ -463,7 +599,11 @@
       "syn": [
         "вуз"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После школы отец хотел поступить в медицинский институт.",
+        "Maktabdan keyin otam tibbiyot institutiga kirmoqchi edi."
+      ]
     },
     {
       "w": "колледж",
@@ -476,7 +616,11 @@
         "Akam kollejni tugatdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сначала я окончу колледж, а потом поступлю в университет.",
+        "Avval kollejni bitiraman, keyin universitetga kiraman."
+      ]
     },
     {
       "w": "вуз",
@@ -491,7 +635,11 @@
       "syn": [
         "институт"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году я буду поступать сразу в три вуза.",
+        "Bu yil birdaniga uchta oliy o'quv yurtiga hujjat topshiraman."
+      ]
     },
     {
       "w": "грант",
@@ -504,7 +652,11 @@
         "U grant yutib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора поступила на грант, поэтому за учёбу платить не нужно.",
+        "Nigora grant asosida o'qishga kirdi, shuning uchun o'qish uchun to'lash shart emas."
+      ]
     },
     {
       "w": "стипендиат",
@@ -517,7 +669,11 @@
         "U universitet stipendiati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый стипендиат должен хорошо учиться, иначе он потеряет стипендию.",
+        "Har bir stipendiat yaxshi o'qishi kerak, aks holda stipendiyasidan ayriladi."
+      ]
     },
     {
       "w": "первокурсник",
@@ -530,7 +686,11 @@
         "Birinchi kurs talabalari ma'ruzaga kelishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сентябре первокурсники часто теряются в больших корпусах.",
+        "Sentabrda birinchi kurs talabalari katta korpuslarda tez-tez adashib qolishadi."
+      ]
     },
     {
       "w": "однокурсник",
@@ -545,7 +705,11 @@
       "syn": [
         "сокурсник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через десять лет я встретил однокурсника в аэропорту Ташкента.",
+        "O'n yildan keyin Toshkent aeroportida kursdoshimni uchratdim."
+      ]
     },
     {
       "w": "сокурсник",
@@ -560,7 +724,11 @@
       "syn": [
         "однокурсник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы с сокурсниками каждый год встречаемся в кафе после выпуска.",
+        "Bitirganimizdan keyin kursdoshlarim bilan har yili kafeda uchrashamiz."
+      ]
     },
     {
       "w": "куратор",
@@ -573,7 +741,11 @@
         "Kurator guruhimizga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Куратор нашей группы помог мне найти место в общежитии.",
+        "Guruhimiz kuratori menga yotoqxonadan joy topishga yordam berdi."
+      ]
     },
     {
       "w": "ассистент",
@@ -586,7 +758,11 @@
         "Assistent professorga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодня занятие вёл ассистент, потому что профессор заболел.",
+        "Bugun darsni assistent o'tkazdi, chunki professor kasal bo'lib qoldi."
+      ]
     },
     {
       "w": "факультатив",
@@ -599,7 +775,11 @@
         "Men fakultativga qatnashaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я записался на факультатив по японскому языку, потому что люблю аниме.",
+        "Yapon tili fakultativiga yozildim, chunki animeni yaxshi ko'raman."
+      ]
     },
     {
       "w": "практикум",
@@ -612,7 +792,11 @@
         "Ertaga kimyodan amaliy mashg'ulot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На практикуме мы учились решать задачи, которые были на экзамене.",
+        "Amaliy mashg'ulotda imtihonda bo'lgan masalalarni yechishni o'rgandik."
+      ]
     },
     {
       "w": "тест",
@@ -625,7 +809,11 @@
         "Test oson edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты пропустишь тест, тебе придётся писать его позже.",
+        "Agar testni o'tkazib yuborsang, uni keyinroq yozishingga to'g'ri keladi."
+      ]
     },
     {
       "w": "специализация",
@@ -638,7 +826,11 @@
         "Ixtisosliging qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На третьем курсе мы должны выбрать специализацию.",
+        "Uchinchi kursda biz ixtisoslikni tanlashimiz kerak."
+      ]
     },
     {
       "w": "поступление",
@@ -651,7 +843,11 @@
         "O'qishga kirganing bilan tabriklayman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Документы для поступления нужно подать до двадцатого июля.",
+        "O'qishga kirish uchun hujjatlarni yigirmanchi iyulgacha topshirish kerak."
+      ]
     },
     {
       "w": "отчисление",
@@ -664,7 +860,11 @@
         "Uni o'qishdan chetlatishlari mumkin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После трёх незачётов студенту грозит отчисление из университета.",
+        "Uchta sinovdan o'tmaslikdan keyin talabaga universitetdan chetlatish xavfi tug'iladi."
+      ]
     },
     {
       "w": "зачисление",
@@ -677,7 +877,11 @@
         "Qabul ro'yxatlari tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Приказ о зачислении появится на сайте в начале августа.",
+        "O'qishga qabul qilish to'g'risidagi buyruq avgust boshida saytda paydo bo'ladi."
+      ]
     },
     {
       "w": "студенчество",
@@ -690,7 +894,11 @@
         "Talabalik — eng yaxshi davr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа часто вспоминает студенчество как самое весёлое время в жизни.",
+        "Dadam talabalikni hayotidagi eng quvnoq davr sifatida tez-tez eslaydi."
+      ]
     },
     {
       "w": "приёмная комиссия",
@@ -702,7 +910,11 @@
         "Qabul komissiyasi soat beshgacha ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы стояли в очереди в приёмную комиссию почти три часа.",
+        "Qabul komissiyasiga deyarli uch soat navbatda turdik."
+      ]
     },
     {
       "w": "научный руководитель",
@@ -714,7 +926,11 @@
         "Mening ilmiy rahbarim — professor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Научный руководитель прочитал мою работу и сделал много замечаний.",
+        "Ilmiy rahbarim ishimni o'qib chiqib, ko'p izohlar berdi."
+      ]
     },
     {
       "w": "студенческий билет",
@@ -726,7 +942,11 @@
         "Talabalik guvohnomasini ko'rsating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Со студенческим билетом проезд в метро стоит дешевле.",
+        "Talabalik guvohnomasi bilan metroda yurish arzonroq turadi."
+      ]
     },
     {
       "w": "высшее образование",
@@ -738,7 +958,11 @@
         "Uning oliy ma'lumoti bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Родители хотят, чтобы все их дети получили высшее образование.",
+        "Ota-onalar barcha farzandlari oliy ma'lumot olishini xohlashadi."
+      ]
     },
     {
       "w": "учебный год",
@@ -750,7 +974,11 @@
         "O'quv yili sentabrda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В прошлом учебном году у нас было больше экзаменов, чем сейчас.",
+        "O'tgan o'quv yilida hozirgidan ko'ra ko'proq imtihonlarimiz bor edi."
+      ]
     },
     {
       "w": "кандидат наук",
@@ -762,7 +990,11 @@
         "U fan nomzodi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя стал кандидатом наук, когда ему было тридцать лет.",
+        "Amakim o'ttiz yoshida fan nomzodi bo'ldi."
+      ]
     },
     {
       "w": "доктор наук",
@@ -774,7 +1006,11 @@
         "Otam — fan doktori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы стать доктором наук, нужно много лет заниматься наукой.",
+        "Fan doktori bo'lish uchun ko'p yillar ilm bilan shug'ullanish kerak."
+      ]
     },
     {
       "w": "академический отпуск",
@@ -786,7 +1022,11 @@
         "U akademik ta'til oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра родила ребёнка и взяла академический отпуск на год.",
+        "Opam farzand ko'rdi va bir yilga akademik ta'til oldi."
+      ]
     },
     {
       "w": "плата за обучение",
@@ -798,7 +1038,11 @@
         "O'qish to'lovi baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плата за обучение в этом году выросла, поэтому брат ищет работу.",
+        "Bu yil o'qish to'lovi oshdi, shuning uchun akam ish qidiryapti."
+      ]
     },
     {
       "w": "красный диплом",
@@ -810,7 +1054,11 @@
         "U imtiyozli diplom oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если я сдам все экзамены на пять, я получу красный диплом.",
+        "Agar barcha imtihonlarni a'loga topshirsam, imtiyozli diplom olaman."
+      ]
     },
     {
       "w": "вступительный экзамен",
@@ -822,7 +1070,11 @@
         "Kirish imtihoni qiyin edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я готовился к вступительному экзамену целый год с репетитором.",
+        "Kirish imtihoniga butun yil repetitor bilan tayyorlandim."
+      ]
     },
     {
       "w": "сдать экзамен",
@@ -834,7 +1086,11 @@
         "Men imtihonni a'loga topshirdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужно сдать экзамен по математике, иначе я не получу стипендию.",
+        "Matematikadan imtihon topshirishim kerak, aks holda stipendiya olmayman."
+      ]
     },
     {
       "w": "учёная степень",
@@ -846,7 +1102,11 @@
         "Uning ilmiy darajasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без учёной степени трудно стать профессором в нашем университете.",
+        "Ilmiy darajasiz universitetimizda professor bo'lish qiyin."
+      ]
     },
     {
       "w": "зачётная неделя",
@@ -858,7 +1118,11 @@
         "Yaqinda sinovlar haftasi boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время зачётной недели библиотека работает до десяти вечера.",
+        "Sinovlar haftasi davomida kutubxona kechki o'ngacha ishlaydi."
+      ]
     },
     {
       "w": "магистерский",
@@ -870,7 +1134,11 @@
         "Men magistrlik ishini yozyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тема моей магистерской диссертации связана с экологией Арала.",
+        "Magistrlik dissertatsiyamning mavzusi Orol ekologiyasiga bog'liq."
+      ]
     },
     {
       "w": "бакалаврский",
@@ -882,7 +1150,11 @@
         "Menda bakalavr diplomi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бакалаврская программа по информатике длится четыре года.",
+        "Informatika bo'yicha bakalavrlik dasturi to'rt yil davom etadi."
+      ]
     },
     {
       "w": "студенческий",
@@ -894,7 +1166,11 @@
         "Bu talabalar oshxonasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенческие годы я провёл в общежитии с весёлыми друзьями.",
+        "Talabalik yillarimni quvnoq do'stlarim bilan yotoqxonada o'tkazdim."
+      ]
     },
     {
       "w": "университетский",
@@ -906,7 +1182,11 @@
         "Bu universitet kutubxonasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В университетской столовой обеды дешевле, чем в кафе.",
+        "Universitet oshxonasida tushliklar kafedagidan arzonroq."
+      ]
     },
     {
       "w": "очный",
@@ -920,6 +1200,10 @@
       "syn": [],
       "ant": [
         "заочный"
+      ],
+      "a2": [
+        "На очном отделении занятия идут каждый день с утра.",
+        "Kunduzgi bo'limda darslar har kuni ertalabdan bo'ladi."
       ]
     },
     {
@@ -934,6 +1218,10 @@
       "syn": [],
       "ant": [
         "очный"
+      ],
+      "a2": [
+        "Я выбрал заочный факультет, потому что днём работаю.",
+        "Sirtqi fakultetni tanladim, chunki kunduzi ishlayman."
       ]
     },
     {
@@ -946,7 +1234,11 @@
         "Bu masofaviy kurs."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время карантина все студенты перешли на дистанционное обучение.",
+        "Karantin paytida barcha talabalar masofaviy ta'limga o'tishdi."
+      ]
     },
     {
       "w": "бюджетный",
@@ -958,7 +1250,11 @@
         "Mening o'rnim davlat granti asosida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году бюджетных мест меньше, поэтому конкурс выше.",
+        "Bu yil davlat granti asosidagi o'rinlar kamroq, shuning uchun tanlov kuchliroq."
+      ]
     },
     {
       "w": "экзаменационный",
@@ -970,7 +1266,11 @@
         "Imtihon biletini oling."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне попался трудный экзаменационный билет, но я ответил хорошо.",
+        "Menga qiyin imtihon bileti tushdi, lekin yaxshi javob berdim."
+      ]
     },
     {
       "w": "лекционный",
@@ -982,7 +1282,11 @@
         "Bu ma'ruza zali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лекционный зал был полный, и некоторые студенты стояли у стены.",
+        "Ma'ruza zali to'la edi va ba'zi talabalar devor yonida turishdi."
+      ]
     },
     {
       "w": "поступать",
@@ -1013,7 +1317,11 @@
           "поступало",
           "поступали"
         ]
-      }
+      },
+      "a2": [
+        "Мой младший брат будет поступать на юридический факультет.",
+        "Ukam yuridik fakultetga o'qishga kirmoqchi."
+      ]
     },
     {
       "w": "поступить",
@@ -1044,7 +1352,11 @@
           "поступило",
           "поступили"
         ]
-      }
+      },
+      "a2": [
+        "Алишер очень рад, что смог поступить в университет с первого раза.",
+        "Alisher universitetga birinchi urinishda kira olganidan juda xursand."
+      ]
     },
     {
       "w": "провалиться",
@@ -1075,7 +1387,11 @@
           "провалилось",
           "провалились"
         ]
-      }
+      },
+      "a2": [
+        "Я боялся провалиться на экзамене, но всё прошло хорошо.",
+        "Imtihondan yiqilishdan qo'rqqan edim, lekin hammasi yaxshi o'tdi."
+      ]
     },
     {
       "w": "пересдать",
@@ -1106,7 +1422,11 @@
           "пересдало",
           "пересдали"
         ]
-      }
+      },
+      "a2": [
+        "Мне разрешили пересдать экзамен через две недели.",
+        "Menga imtihonni ikki haftadan keyin qayta topshirishga ruxsat berishdi."
+      ]
     },
     {
       "w": "подготовиться",
@@ -1137,7 +1457,11 @@
           "подготовилось",
           "подготовились"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы подготовиться к сессии, я каждый день сижу в библиотеке.",
+        "Sessiyaga tayyorlanish uchun har kuni kutubxonada o'tiraman."
+      ]
     },
     {
       "w": "конспектировать",
@@ -1168,7 +1492,11 @@
           "конспектировало",
           "конспектировали"
         ]
-      }
+      },
+      "a2": [
+        "Профессор говорит так быстро, что трудно конспектировать его лекции.",
+        "Professor shunchalik tez gapiradiki, uning ma'ruzalarini konspekt qilish qiyin."
+      ]
     },
     {
       "w": "зубрить",
@@ -1199,7 +1527,11 @@
           "зубрило",
           "зубрили"
         ]
-      }
+      },
+      "a2": [
+        "Не надо зубрить правила, лучше понять, как они работают.",
+        "Qoidalarni yodlash shart emas, ular qanday ishlashini tushungan yaxshiroq."
+      ]
     },
     {
       "w": "отчислить",
@@ -1230,7 +1562,11 @@
           "отчислило",
           "отчислили"
         ]
-      }
+      },
+      "a2": [
+        "Если студент не придёт на пересдачу, его могут отчислить.",
+        "Agar talaba qayta topshirishga kelmasa, uni o'qishdan chetlatishlari mumkin."
+      ]
     },
     {
       "w": "зачислить",
@@ -1261,7 +1597,11 @@
           "зачислило",
           "зачислили"
         ]
-      }
+      },
+      "a2": [
+        "Меня зачислили на бюджет, и родители были очень рады.",
+        "Meni davlat granti asosida o'qishga qabul qilishdi va ota-onam juda xursand bo'lishdi."
+      ]
     },
     {
       "w": "списать",
@@ -1292,7 +1632,11 @@
           "списало",
           "списали"
         ]
-      }
+      },
+      "a2": [
+        "На экзамене невозможно списать, потому что везде стоят камеры.",
+        "Imtihonda ko'chirib bo'lmaydi, chunki hamma joyda kameralar o'rnatilgan."
+      ]
     },
     {
       "w": "перевестись",
@@ -1323,7 +1667,11 @@
           "перевелось",
           "перевелись"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу перевестись в другой университет, который ближе к дому.",
+        "Uyimga yaqinroq bo'lgan boshqa universitetga o'tmoqchiman."
+      ]
     },
     {
       "w": "выпуститься",
@@ -1354,7 +1702,11 @@
           "выпустилось",
           "выпустились"
         ]
-      }
+      },
+      "a2": [
+        "Когда я выпущусь, я хочу поехать работать в Самарканд.",
+        "O'qishni bitirganimdan keyin Samarqandga ishlagani bormoqchiman."
+      ]
     },
     {
       "w": "оценивать",
@@ -1385,7 +1737,11 @@
           "оценивало",
           "оценивали"
         ]
-      }
+      },
+      "a2": [
+        "Преподаватели оценивают не только знания, но и активность на занятиях.",
+        "O'qituvchilar nafaqat bilimni, balki darsdagi faollikni ham baholaydi."
+      ]
     },
     {
       "w": "общага",
@@ -1398,7 +1754,11 @@
         "Men yotoqxonada yashayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В общаге было шумно, но жить там было весело.",
+        "Yotoqxonada shovqin edi, lekin u yerda yashash qiziqarli edi."
+      ]
     },
     {
       "w": "аспирантка",
@@ -1411,7 +1771,11 @@
         "U kafedramizning aspiranti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аспирантка нашей кафедры уже опубликовала три статьи в журналах.",
+        "Kafedramiz aspiranti allaqachon jurnallarda uchta maqola chop etdi."
+      ]
     },
     {
       "w": "выпускница",
@@ -1424,7 +1788,11 @@
         "Singlim — universitet bitiruvchisi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Выпускница нашего факультета теперь работает в известной компании.",
+        "Fakultetimiz bitiruvchi qizi endi mashhur kompaniyada ishlaydi."
+      ]
     },
     {
       "w": "первокурсница",
@@ -1437,7 +1805,11 @@
         "Singlim birinchi kurs talabasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Первокурсница не знала, где библиотека, и я показал ей дорогу.",
+        "Birinchi kurs talaba qizi kutubxona qayerdaligini bilmasdi va men unga yo'l ko'rsatdim."
+      ]
     },
     {
       "w": "дипломник",
@@ -1450,7 +1822,11 @@
         "Bitiruvchilar diplom ishlarini yozishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый дипломник должен показать свою работу научному руководителю в апреле.",
+        "Har bir bitiruv ishi yozayotgan talaba aprelda ishini ilmiy rahbariga ko'rsatishi kerak."
+      ]
     },
     {
       "w": "абитуриентка",
@@ -1463,7 +1839,11 @@
         "Abituriyent qiz imtihon oldidan hayajonlanyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Абитуриентка забыла паспорт, и ей пришлось вернуться домой.",
+        "Abituriyent qiz pasportini unutib qoldi va uyiga qaytishiga to'g'ri keldi."
+      ]
     },
     {
       "w": "студсовет",
@@ -1476,7 +1856,11 @@
         "U talabalar kengashi a'zosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студсовет организовал концерт ко Дню учителя.",
+        "Talabalar kengashi O'qituvchilar kuniga konsert tashkil qildi."
+      ]
     },
     {
       "w": "студенческий городок",
@@ -1488,7 +1872,11 @@
         "Talabalar shaharchasi shahar tashqarisida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В студенческом городке есть всё: общежития, кафе и стадион.",
+        "Talabalar shaharchasida hamma narsa bor: yotoqxonalar, kafe va stadion."
+      ]
     },
     {
       "w": "учебный план",
@@ -1500,7 +1888,11 @@
         "O'quv rejaga qara."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По новому учебному плану у нас будет больше практики.",
+        "Yangi o'quv rejaga ko'ra bizda ko'proq amaliyot bo'ladi."
+      ]
     },
     {
       "w": "научная работа",
@@ -1512,7 +1904,11 @@
         "U ilmiy ish bilan shug'ullanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат так любит научную работу, что проводит в лаборатории выходные.",
+        "Akam ilmiy ishni shunchalik yaxshi ko'radiki, dam olish kunlarini laboratoriyada o'tkazadi."
+      ]
     },
     {
       "w": "проходной балл",
@@ -1524,7 +1920,11 @@
         "O'tish bali juda yuqori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году проходной балл был выше, чем в прошлом.",
+        "Bu yil o'tish bali o'tgan yilgidan yuqoriroq edi."
+      ]
     },
     {
       "w": "средний балл",
@@ -1536,7 +1936,11 @@
         "Mening o'rtacha balim yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у тебя высокий средний балл, ты можешь получить стипендию.",
+        "Agar o'rtacha balling yuqori bo'lsa, stipendiya olishing mumkin."
+      ]
     },
     {
       "w": "преподавательский",
@@ -1548,7 +1952,11 @@
         "Bu o'qituvchilar xonasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В преподавательской комнате всегда есть горячий чай.",
+        "O'qituvchilar xonasida doim issiq choy bor."
+      ]
     },
     {
       "w": "заочно",
@@ -1562,6 +1970,10 @@
       "syn": [],
       "ant": [
         "очно"
+      ],
+      "a2": [
+        "Мама училась заочно, когда я был маленьким.",
+        "Men kichikligimda onam sirtqi tarzda o'qigan."
       ]
     },
     {
@@ -1576,6 +1988,10 @@
       "syn": [],
       "ant": [
         "заочно"
+      ],
+      "a2": [
+        "Я решил учиться очно, потому что хочу больше общаться с преподавателями.",
+        "Kunduzgi tarzda o'qishga qaror qildim, chunki o'qituvchilar bilan ko'proq muloqot qilmoqchiman."
       ]
     },
     {
@@ -1607,7 +2023,11 @@
           "пересдавало",
           "пересдавали"
         ]
-      }
+      },
+      "a2": [
+        "Я не хочу пересдавать экзамен летом, поэтому сейчас много занимаюсь.",
+        "Yozda imtihonni qayta topshirishni istamayman, shuning uchun hozir ko'p o'qiyapman."
+      ]
     },
     {
       "w": "вызубрить",
@@ -1638,7 +2058,11 @@
           "вызубрило",
           "вызубрили"
         ]
-      }
+      },
+      "a2": [
+        "За одну ночь невозможно вызубрить весь учебник.",
+        "Bir kechada butun darslikni yodlab olish mumkin emas."
+      ]
     },
     {
       "w": "законспектировать",
@@ -1669,7 +2093,11 @@
           "законспектировало",
           "законспектировали"
         ]
-      }
+      },
+      "a2": [
+        "Я не успел законспектировать лекцию, потому что пришёл поздно.",
+        "Ma'ruzani konspekt qilib olishga ulgurmadim, chunki kech keldim."
+      ]
     },
     {
       "w": "отчислять",
@@ -1700,7 +2128,11 @@
           "отчисляло",
           "отчисляли"
         ]
-      }
+      },
+      "a2": [
+        "Раньше студентов отчисляли за пропуски, а теперь только за долги.",
+        "Ilgari talabalarni dars qoldirgani uchun chetlatishardi, endi esa faqat qarzlari uchun."
+      ]
     },
     {
       "w": "зачислять",
@@ -1731,7 +2163,11 @@
           "зачисляло",
           "зачисляли"
         ]
-      }
+      },
+      "a2": [
+        "В наш университет зачисляют только после собеседования.",
+        "Universitetimizga faqat suhbatdan keyin o'qishga qabul qilishadi."
+      ]
     },
     {
       "w": "прослушать",
@@ -1762,7 +2198,11 @@
           "прослушало",
           "прослушали"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы получить сертификат, нужно прослушать все лекции курса.",
+        "Sertifikat olish uchun kursning barcha ma'ruzalarini tinglab chiqish kerak."
+      ]
     }
   ],
   "extra": {}

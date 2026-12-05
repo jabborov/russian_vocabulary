@@ -15,7 +15,11 @@
         "Men bir kilo mol go'shti sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Говядина на базаре сегодня дороже, чем на прошлой неделе.",
+        "Bugun bozorda mol go'shti o'tgan haftadagidan qimmatroq."
+      ]
     },
     {
       "w": "баранина",
@@ -28,7 +32,11 @@
         "Palov qo'y go'shtidan tayyorlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для настоящего ферганского плова нужна свежая баранина.",
+        "Haqiqiy farg'ona palovi uchun yangi qo'y go'shti kerak."
+      ]
     },
     {
       "w": "свинина",
@@ -41,7 +49,11 @@
         "Biz cho'chqa go'shtini yemaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом ресторане нет свинины, поэтому можно спокойно заказывать любое мясо.",
+        "Bu restoranda cho'chqa go'shti yo'q, shuning uchun istalgan go'shtni bemalol buyurtma qilish mumkin."
+      ]
     },
     {
       "w": "телятина",
@@ -54,7 +66,11 @@
         "Buzoq go'shti juda yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для маленьких детей лучше покупать телятину, потому что она мягче говядины.",
+        "Kichik bolalar uchun buzoq go'shti olgan yaxshiroq, chunki u mol go'shtidan yumshoqroq."
+      ]
     },
     {
       "w": "конина",
@@ -67,7 +83,11 @@
         "Qazi ot go'shtidan qilinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой дедушка всегда покупает конину, чтобы сделать казы.",
+        "Qishda bobom qazi qilish uchun doim ot go'shti sotib oladi."
+      ]
     },
     {
       "w": "курятина",
@@ -80,7 +100,11 @@
         "Bolalar tovuq go'shtini yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач посоветовал мне есть курятину и рыбу вместо жирного мяса.",
+        "Shifokor menga yog'li go'sht o'rniga tovuq go'shti va baliq yeyishni maslahat berdi."
+      ]
     },
     {
       "w": "индейка",
@@ -93,7 +117,11 @@
         "Kurka go'shti — foydali go'sht."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Новый год мы решили приготовить индейку с овощами.",
+        "Yangi yilga sabzavotlar bilan kurka go'shti tayyorlashga qaror qildik."
+      ]
     },
     {
       "w": "фарш",
@@ -106,7 +134,11 @@
         "Onam yangi qiyma sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама попросила меня купить фарш, потому что вечером будут манты.",
+        "Onam kechqurun manti bo'lgani uchun mendan qiyma olib kelishni so'radi."
+      ]
     },
     {
       "w": "ветчина",
@@ -119,7 +151,11 @@
         "Men vetchina bilan non yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ветчина лежит в холодильнике больше недели, её лучше не есть.",
+        "Agar vetchina muzlatgichda bir haftadan ko'p tursa, uni yemagan ma'qul."
+      ]
     },
     {
       "w": "бекон",
@@ -132,7 +168,11 @@
         "U tuxumni bekon bilan qovuryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостинице на завтрак были яйца с беконом, но я взял сыр.",
+        "Mehmonxonada nonushtaga bekonli tuxum bor edi, lekin men pishloq oldim."
+      ]
     },
     {
       "w": "сало",
@@ -145,7 +185,11 @@
         "Salo juda yog'li."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш русский сосед угостил нас салом, но мы вежливо отказались.",
+        "Rus qo'shnimiz bizni salo bilan siyladi, lekin biz xushmuomalalik bilan rad etdik."
+      ]
     },
     {
       "w": "филе",
@@ -158,7 +202,11 @@
         "Bu tovuq filesi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Куриное филе готовится быстрее, чем целая курица.",
+        "Tovuq filesi butun tovuqdan ko'ra tezroq pishadi."
+      ]
     },
     {
       "w": "грудка",
@@ -171,7 +219,11 @@
         "Tovuq to'sh go'shti qimmat turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тренировки Алишер обычно ест куриную грудку с рисом.",
+        "Mashg'ulotdan keyin Alisher odatda guruch bilan tovuq to'sh go'shtini yeydi."
+      ]
     },
     {
       "w": "крылышко",
@@ -184,7 +236,11 @@
         "Men tovuq qanotchalarini yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заказали острые крылышки, но они оказались слишком острыми для детей.",
+        "Achchiq qanotchalar buyurtma qildik, lekin ular bolalar uchun juda achchiq bo'lib chiqdi."
+      ]
     },
     {
       "w": "окорочок",
@@ -197,7 +253,11 @@
         "Biz ikkita tovuq soni sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Окорочка в этом магазине дешевле, поэтому мама всегда покупает их здесь.",
+        "Bu do'konda tovuq sonlari arzonroq, shuning uchun onam ularni doim shu yerdan oladi."
+      ]
     },
     {
       "w": "окорок",
@@ -210,7 +270,11 @@
         "Son go'shti oshxonada osilib turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На праздник хозяин дома нарезал большой копчёный окорок.",
+        "Bayramda uy egasi katta dudlangan son go'shtini kesdi."
+      ]
     },
     {
       "w": "сарделька",
@@ -223,7 +287,11 @@
         "Bolalar sardelka yeyishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у тебя нет времени готовить, свари пару сарделек с макаронами.",
+        "Agar ovqat pishirishga vaqting bo'lmasa, makaron bilan bir-ikkita sardelka qaynatib ol."
+      ]
     },
     {
       "w": "фрикаделька",
@@ -236,7 +304,11 @@
         "Sho'rvada frikadelkalar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка сделала фрикадельки такими маленькими, что дети съели всё.",
+        "Buvim frikadelkalarni shunchalik kichkina qildiki, bolalar hammasini yeb qo'yishdi."
+      ]
     },
     {
       "w": "паштет",
@@ -249,7 +321,11 @@
         "Men pashtetli buterbrod yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В дорогу мы взяли хлеб, паштет и немного овощей.",
+        "Yo'lga non, pashtet va ozgina sabzavot oldik."
+      ]
     },
     {
       "w": "мясной",
@@ -261,7 +337,11 @@
         "Bu go'sht bo'limi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В мясном отделе продавец помог мне выбрать хорошую говядину.",
+        "Go'sht bo'limida sotuvchi menga yaxshi mol go'shti tanlashga yordam berdi."
+      ]
     },
     {
       "w": "куриный",
@@ -273,7 +353,11 @@
         "Men tovuq sho'rva pishiryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я болею, мама всегда варит мне горячий куриный бульон.",
+        "Kasal bo'lganimda, onam menga doim issiq tovuq sho'rva qaynatadi."
+      ]
     },
     {
       "w": "говяжий",
@@ -285,7 +369,11 @@
         "Menga mol go'shti qiymasi yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Говяжий язык варят несколько часов, а потом чистят.",
+        "Mol tilini bir necha soat qaynatib, keyin tozalashadi."
+      ]
     },
     {
       "w": "бараний",
@@ -297,7 +385,11 @@
         "Bu qo'y go'shtidan qilingan kabob."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Курбан-байрам мы готовили бараний шашлык во дворе.",
+        "Qurbon hayitida hovlida qo'y go'shtidan shashlik tayyorladik."
+      ]
     },
     {
       "w": "свиной",
@@ -309,7 +401,11 @@
         "Bu yerda cho'chqa qiymasi arzon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этой колбасе есть свиной жир, поэтому мы её не покупаем.",
+        "Bu kolbasada cho'chqa yog'i bor, shuning uchun biz uni sotib olmaymiz."
+      ]
     },
     {
       "w": "нежирный",
@@ -323,6 +419,10 @@
       "syn": [],
       "ant": [
         "жирный"
+      ],
+      "a2": [
+        "Для салата лучше взять нежирный йогурт вместо майонеза.",
+        "Salat uchun mayonez o'rniga kam yog'li yogurt olgan yaxshiroq."
       ]
     },
     {
@@ -335,7 +435,11 @@
         "Men dudlangan baliqni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Копчёное мясо вкусное, но врачи советуют есть его не часто.",
+        "Dudlangan go'sht mazali, lekin shifokorlar uni tez-tez yemaslikni maslahat berishadi."
+      ]
     },
     {
       "w": "вяленый",
@@ -347,7 +451,11 @@
         "Dadam quritilgan baliqni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из поездки на Аральское море дядя привёз вяленую рыбу.",
+        "Orol dengiziga safardan amakim quritilgan baliq olib keldi."
+      ]
     },
     {
       "w": "рыбный",
@@ -359,7 +467,11 @@
         "Baliq bo'limi qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В пятницу на рыбном рынке было много свежей форели.",
+        "Juma kuni baliq bozorida yangi gulmohi ko'p edi."
+      ]
     },
     {
       "w": "лосось",
@@ -372,7 +484,11 @@
         "Losos — qizil baliq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лосось стоит дороже, чем другая рыба, но он очень полезный.",
+        "Losos boshqa baliqlardan qimmatroq, lekin u juda foydali."
+      ]
     },
     {
       "w": "сёмга",
@@ -385,7 +501,11 @@
         "Syomga bugun yangi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения Нигора сделала бутерброды с сёмгой.",
+        "Tug'ilgan kuniga Nigora syomgali buterbrodlar tayyorladi."
+      ]
     },
     {
       "w": "селёдка",
@@ -398,7 +518,11 @@
         "Buvim seld sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Селёдку нужно почистить и нарезать, пока гости ещё не пришли.",
+        "Mehmonlar hali kelmasdan seldni tozalab, to'g'rab qo'yish kerak."
+      ]
     },
     {
       "w": "икра",
@@ -411,7 +535,11 @@
         "Qizil ikra juda qimmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили маленькую банку красной икры, потому что большая была очень дорогой.",
+        "Katta bankasi juda qimmat bo'lgani uchun kichik banka qizil ikra oldik."
+      ]
     },
     {
       "w": "креветка",
@@ -424,7 +552,11 @@
         "Kechki ovqatga krevetka yedik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Креветки нужно варить всего три минуты, иначе они будут жёсткими.",
+        "Krevetkalarni atigi uch daqiqa qaynatish kerak, aks holda ular qattiq bo'lib qoladi."
+      ]
     },
     {
       "w": "тунец",
@@ -437,7 +569,11 @@
         "Salatda tunets bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у тебя есть банка тунца, можно быстро сделать салат.",
+        "Agar sende bir banka tunets bo'lsa, tezda salat qilish mumkin."
+      ]
     },
     {
       "w": "краб",
@@ -450,7 +586,11 @@
         "Krab dengizda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На море дети ловили маленьких крабов и потом отпускали их.",
+        "Dengizda bolalar kichik krablarni tutib, keyin ularni qo'yib yuborishdi."
+      ]
     },
     {
       "w": "кальмар",
@@ -463,7 +603,11 @@
         "Men hech qachon kalmar yemaganman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В ресторане я впервые попробовал жареного кальмара, и мне понравилось.",
+        "Restoranda birinchi marta qovurilgan kalmarni tatib ko'rdim va menga yoqdi."
+      ]
     },
     {
       "w": "мидия",
@@ -476,7 +620,11 @@
         "Midiyalar chig'anog'i bilan sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мидии надо хорошо помыть, прежде чем их готовить.",
+        "Midiyalarni pishirishdan oldin yaxshilab yuvish kerak."
+      ]
     },
     {
       "w": "треска",
@@ -489,7 +637,11 @@
         "Treska — oq baliq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Треска подходит для детей, потому что в ней мало костей.",
+        "Treska bolalar uchun mos, chunki unda suyak kam."
+      ]
     },
     {
       "w": "скумбрия",
@@ -502,7 +654,11 @@
         "Men dudlangan skumbriya sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скумбрию можно запечь в духовке с лимоном и луком.",
+        "Skumbriyani limon va piyoz bilan duxovkada pishirish mumkin."
+      ]
     },
     {
       "w": "форель",
@@ -515,7 +671,11 @@
         "Gulmohi daryoda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в горах мы ели форель, которую поймали в реке.",
+        "Yozda tog'da daryodan tutgan gulmohimizni yedik."
+      ]
     },
     {
       "w": "морепродукты",
@@ -528,7 +688,11 @@
         "U dengiz mahsulotlarini yemaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Узбекистане морепродукты дорогие, потому что у нас нет моря.",
+        "O'zbekistonda dengiz mahsulotlari qimmat, chunki bizda dengiz yo'q."
+      ]
     },
     {
       "w": "шпроты",
@@ -541,7 +705,11 @@
         "Shprot bankasini och."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты в общежитии часто ужинали хлебом со шпротами.",
+        "Yotoqxonadagi talabalar ko'pincha shprotli non bilan kechki ovqat qilishardi."
+      ]
     },
     {
       "w": "молочный",
@@ -553,7 +721,11 @@
         "Sut bo'limi o'ng tomonda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молочные продукты нужно хранить в холодильнике, особенно летом.",
+        "Sut mahsulotlarini, ayniqsa yozda, muzlatgichda saqlash kerak."
+      ]
     },
     {
       "w": "кисломолочный",
@@ -565,7 +737,11 @@
         "Kefir — achitilgan sut mahsuloti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что после антибиотиков полезно пить кисломолочные напитки.",
+        "Shifokor antibiotiklardan keyin achitilgan sut ichimliklarini ichish foydali ekanini aytdi."
+      ]
     },
     {
       "w": "сметана",
@@ -578,7 +754,11 @@
         "Quymoqni smetana bilan yeyishadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Добавь в борщ ложку сметаны, так будет вкуснее.",
+        "Borshga bir qoshiq smetana qo'sh, shunda mazaliroq bo'ladi."
+      ]
     },
     {
       "w": "творог",
@@ -591,7 +771,11 @@
         "Tvorog bolalar uchun foydali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из этого творога бабушка испекла вкусную запеканку.",
+        "Buvim bu tvorogdan mazali zapekanka pishirdi."
+      ]
     },
     {
       "w": "йогурт",
@@ -604,7 +788,11 @@
         "Men ertalab yogurt yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я беру в школу йогурт, если не успеваю позавтракать дома.",
+        "Uyda nonushta qilishga ulgurmasam, maktabga yogurt olib boraman."
+      ]
     },
     {
       "w": "сливки",
@@ -617,7 +805,11 @@
         "Men qahvani qaymoq bilan ichaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы суп был нежнее, повар добавил немного сливок.",
+        "Sho'rva yumshoqroq bo'lishi uchun oshpaz ozgina qaymoq qo'shdi."
+      ]
     },
     {
       "w": "ряженка",
@@ -630,7 +822,11 @@
         "Bobom ryajenkani yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка говорит, что ряженка вкуснее, чем обычный кефир.",
+        "Bobom ryajenka oddiy kefirdan mazaliroq, deydi."
+      ]
     },
     {
       "w": "простокваша",
@@ -643,7 +839,11 @@
         "Ivitilgan sut muzlatkichda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если молоко скиснет, из него получится простокваша для блинов.",
+        "Agar sut achib qolsa, undan quymoq uchun ivitilgan sut bo'ladi."
+      ]
     },
     {
       "w": "катык",
@@ -656,7 +856,11 @@
         "Onam qatiqni o'zi qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В жару нет ничего лучше, чем холодный катык с лепёшкой.",
+        "Issiqda non bilan sovuq qatiqdan yaxshiroq narsa yo'q."
+      ]
     },
     {
       "w": "айран",
@@ -669,7 +873,11 @@
         "Yozda biz ayron ichamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После плова мы всегда пьём айран, потому что он помогает желудку.",
+        "Palovdan keyin doim ayron ichamiz, chunki u oshqozonga yordam beradi."
+      ]
     },
     {
       "w": "кумыс",
@@ -682,7 +890,11 @@
         "Qimiz biya sutidan qilinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Казахстане мы впервые попробовали кумыс, и он оказался кислым.",
+        "Qozog'istonda birinchi marta qimiz tatib ko'rdik va u nordon bo'lib chiqdi."
+      ]
     },
     {
       "w": "брынза",
@@ -695,7 +907,11 @@
         "Salatda brinza bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брынза солёная, поэтому в салат не нужно добавлять много соли.",
+        "Brinza sho'r, shuning uchun salatga ko'p tuz qo'shish kerak emas."
+      ]
     },
     {
       "w": "сыворотка",
@@ -708,7 +924,11 @@
         "Tvorogdan keyin zardob qoladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка не выбрасывает сыворотку, а печёт на ней лепёшки.",
+        "Buvim zardobni tashlamaydi, balki u bilan non yopadi."
+      ]
     },
     {
       "w": "сливочный",
@@ -720,7 +940,11 @@
         "Sariyog' sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама добавила в кашу кусочек сливочного масла.",
+        "Onam bo'tqaga bir bo'lak sariyog' qo'shdi."
+      ]
     },
     {
       "w": "плавленый",
@@ -732,7 +956,11 @@
         "Men eritilgan pishloqni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у вас нет обычного сыра, можно взять плавленый.",
+        "Agar oddiy pishloq bo'lmasa, eritilgan pishloq olish mumkin."
+      ]
     },
     {
       "w": "желток",
@@ -745,7 +973,11 @@
         "Tuxum sarig'i sariq rangda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для этого торта нужно отделить желтки и взбить их с сахаром.",
+        "Bu tort uchun tuxum sariqlarini ajratib, shakar bilan ko'pirtirish kerak."
+      ]
     },
     {
       "w": "белок",
@@ -758,7 +990,11 @@
         "Tuxum oqini sarig'idan ajrat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спортсмены едят много белка, потому что он нужен для мышц.",
+        "Sportchilar ko'p oqsil yeyishadi, chunki u mushaklar uchun kerak."
+      ]
     },
     {
       "w": "скорлупа",
@@ -771,7 +1007,11 @@
         "Tuxumning po'chog'i yupqa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Яйцо сварилось плохо, и скорлупа никак не снималась.",
+        "Tuxum yomon pishdi va po'chog'i sira ko'chmadi."
+      ]
     },
     {
       "w": "яичный",
@@ -783,7 +1023,11 @@
         "Men tuxumli salat yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Яичный белок можно добавить в тесто, чтобы оно было пышнее.",
+        "Xamir ko'pchiroq bo'lishi uchun unga tuxum oqini qo'shish mumkin."
+      ]
     },
     {
       "w": "крупа",
@@ -796,7 +1040,11 @@
         "Yorma tokchada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Крупу нужно хранить в сухом месте, иначе в ней появятся жучки.",
+        "Yormani quruq joyda saqlash kerak, aks holda unda qo'ng'izchalar paydo bo'ladi."
+      ]
     },
     {
       "w": "гречка",
@@ -809,7 +1057,11 @@
         "Tushlikka bizda grechka."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В России гречка очень популярна, а у нас чаще едят рис.",
+        "Rossiyada grechka juda mashhur, bizda esa ko'proq guruch yeyishadi."
+      ]
     },
     {
       "w": "овсянка",
@@ -822,7 +1074,11 @@
         "Ertalab men suli bo'tqasi yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если есть овсянку на завтрак, до обеда не хочется есть.",
+        "Agar nonushtaga suli bo'tqasi yesang, tushlikkacha ovqat yegim kelmaydi."
+      ]
     },
     {
       "w": "пшено",
@@ -835,7 +1091,11 @@
         "Tariq bo'tqasi sariq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка сварила кашу из пшена с тыквой, как в детстве.",
+        "Buvim bolaligimdagidek qovoq bilan tariq bo'tqasi pishirdi."
+      ]
     },
     {
       "w": "манка",
@@ -848,7 +1108,11 @@
         "Bola manka bo'tqasi yeyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если манку сыпать в молоко быстро, будут комки.",
+        "Agar mankani sutga tez sepsang, kesakchalar bo'ladi."
+      ]
     },
     {
       "w": "перловка",
@@ -861,7 +1125,11 @@
         "Arpa yormasi uzoq pishiriladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перловку лучше замочить на ночь, тогда она сварится быстрее.",
+        "Arpa yormasini kechasi ivitib qo'ygan yaxshiroq, shunda u tezroq pishadi."
+      ]
     },
     {
       "w": "макароны",
@@ -874,7 +1142,11 @@
         "Bolalar pishloqli makaronni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мама уехала, папа три дня кормил нас макаронами.",
+        "Onam ketganida, dadam bizni uch kun makaron bilan boqdi."
+      ]
     },
     {
       "w": "вермишель",
@@ -887,7 +1159,11 @@
         "Men vermishelli sho'rva pishiryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тонкая вермишель варится всего пять минут.",
+        "Ingichka vermishel atigi besh daqiqa qaynaydi."
+      ]
     },
     {
       "w": "мука",
@@ -900,7 +1176,11 @@
         "Non undan yopiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для лагмана нужна хорошая мука, чтобы тесто хорошо тянулось.",
+        "Lag'mon uchun yaxshi un kerak, shunda xamir yaxshi cho'ziladi."
+      ]
     },
     {
       "w": "хлопья",
@@ -913,7 +1193,11 @@
         "Men xlopyani sut bilan yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын не любит кашу, поэтому по утрам он ест кукурузные хлопья.",
+        "O'g'lim bo'tqani yoqtirmaydi, shuning uchun ertalab makkajo'xori xlopyasini yeydi."
+      ]
     },
     {
       "w": "мюсли",
@@ -926,7 +1210,11 @@
         "Nonushtaga men myusli yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я покупаю мюсли без сахара и добавляю в них свежие фрукты.",
+        "Men shakarsiz myusli sotib olaman va unga yangi mevalar qo'shaman."
+      ]
     },
     {
       "w": "ржаной",
@@ -938,7 +1226,11 @@
         "Men javdar noni sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ржаной хлеб темнее белого, и он дольше не черствеет.",
+        "Javdar noni oq nondan to'qroq va u uzoqroq qotmaydi."
+      ]
     },
     {
       "w": "гречневый",
@@ -950,7 +1242,11 @@
         "Men grechka bo'tqasini yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гречневый суп с курицей — любимое блюдо моего мужа.",
+        "Tovuqli grechka sho'rva erimning sevimli taomi."
+      ]
     },
     {
       "w": "овсяный",
@@ -962,7 +1258,11 @@
         "Bu suli pechenyesi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Овсяное печенье полезнее, чем шоколадное, но не такое сладкое.",
+        "Suli pechenyesi shokoladlisidan foydaliroq, lekin unchalik shirin emas."
+      ]
     },
     {
       "w": "рисовый",
@@ -974,7 +1274,11 @@
         "Buvim guruch bo'tqasi pishiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На полке стоит рисовая мука, из которой мама печёт блины.",
+        "Javonda onam quymoq pishiradigan guruch uni turibdi."
+      ]
     },
     {
       "w": "растительный",
@@ -986,7 +1290,11 @@
         "O'simlik yog'i quy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для жарки лучше использовать растительное масло, а не сливочное.",
+        "Qovurish uchun sariyog' emas, o'simlik yog'ini ishlatgan yaxshiroq."
+      ]
     },
     {
       "w": "подсолнечный",
@@ -998,7 +1306,11 @@
         "Bu kungaboqar yog'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для плова многие хозяйки берут хлопковое масло, а не подсолнечное.",
+        "Palov uchun ko'p bekalar kungaboqar yog'ini emas, paxta yog'ini olishadi."
+      ]
     },
     {
       "w": "оливковый",
@@ -1010,7 +1322,11 @@
         "Zaytun yog'i juda foydali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Оливковое масло лучше добавлять в салат, а не жарить на нём.",
+        "Zaytun moyini qovurishda emas, salatga qo'shgan yaxshiroq."
+      ]
     },
     {
       "w": "маргарин",
@@ -1023,7 +1339,11 @@
         "Margarin sariyog'dan arzonroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка никогда не печёт на маргарине, она использует только масло.",
+        "Buvim hech qachon margarinda pishiriq qilmaydi, u faqat sariyog' ishlatadi."
+      ]
     },
     {
       "w": "крахмал",
@@ -1036,7 +1356,11 @@
         "Bir qoshiq kraxmal qo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы кисель был густым, нужно добавить побольше крахмала.",
+        "Kisel quyuq bo'lishi uchun ko'proq kraxmal qo'shish kerak."
+      ]
     },
     {
       "w": "полуфабрикат",
@@ -1049,7 +1373,11 @@
         "U ko'pincha yarim tayyor mahsulot sotib oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После работы у меня нет сил готовить, поэтому я покупаю полуфабрикаты.",
+        "Ishdan keyin ovqat pishirishga kuchim yo'q, shuning uchun yarim tayyor mahsulotlar sotib olaman."
+      ]
     },
     {
       "w": "морозилка",
@@ -1062,7 +1390,11 @@
         "Go'sht muzlatgichda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил мороженое в морозилку, но забыл закрыть дверцу.",
+        "Muzqaymoqni muzlatgichga qo'ydim, lekin eshikchasini yopishni unutdim."
+      ]
     },
     {
       "w": "портиться",
@@ -1093,7 +1425,11 @@
           "портилось",
           "портились"
         ]
-      }
+      },
+      "a2": [
+        "Фрукты быстро портятся, если они лежат на солнце.",
+        "Mevalar quyoshda tursa, tez aynib qoladi."
+      ]
     },
     {
       "w": "испортиться",
@@ -1124,7 +1460,11 @@
           "испортилось",
           "испортились"
         ]
-      }
+      },
+      "a2": [
+        "Пока мы были в отпуске, всё молоко в холодильнике испортилось.",
+        "Biz ta'tilda bo'lganimizda, muzlatgichdagi butun sut aynib qoldi."
+      ]
     },
     {
       "w": "скиснуть",
@@ -1155,7 +1495,11 @@
           "скисло",
           "скисли"
         ]
-      }
+      },
+      "a2": [
+        "Не оставляй молоко на столе, а то оно скиснет к вечеру.",
+        "Sutni stolda qoldirma, aks holda kechgacha achib qoladi."
+      ]
     },
     {
       "w": "замораживать",
@@ -1186,7 +1530,11 @@
           "замораживало",
           "замораживали"
         ]
-      }
+      },
+      "a2": [
+        "Летом мы замораживаем ягоды, чтобы зимой варить компот.",
+        "Qishda kompot qaynatish uchun yozda rezavorlarni muzlatamiz."
+      ]
     },
     {
       "w": "заморозить",
@@ -1217,7 +1565,11 @@
           "заморозило",
           "заморозили"
         ]
-      }
+      },
+      "a2": [
+        "Если ты не успеешь приготовить мясо сегодня, лучше его заморозить.",
+        "Agar go'shtni bugun pishirishga ulgurmasang, uni muzlatib qo'ygan yaxshiroq."
+      ]
     },
     {
       "w": "разморозить",
@@ -1248,7 +1600,11 @@
           "разморозило",
           "разморозили"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл разморозить фарш, поэтому манты будут только завтра.",
+        "Qiymani muzdan tushirishni unutdim, shuning uchun manti faqat ertaga bo'ladi."
+      ]
     },
     {
       "w": "молоть",
@@ -1279,7 +1635,11 @@
           "мололо",
           "мололи"
         ]
-      }
+      },
+      "a2": [
+        "Раньше в кишлаке зерно мололи на старой водяной мельнице.",
+        "Ilgari qishloqda donni eski suv tegirmonida maydalashardi."
+      ]
     },
     {
       "w": "коптить",
@@ -1310,7 +1670,11 @@
           "коптило",
           "коптили"
         ]
-      }
+      },
+      "a2": [
+        "Мой дядя научился коптить рыбу, когда жил у моря.",
+        "Amakim dengiz bo'yida yashaganida baliq dudlashni o'rgangan."
+      ]
     }
   ],
   "extra": {}

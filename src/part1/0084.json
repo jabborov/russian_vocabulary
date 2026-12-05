@@ -15,7 +15,11 @@
         "Portye kechasi ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Портье посоветовал нам ресторан, где готовят хороший плов.",
+        "Portye bizga yaxshi palov tayyorlanadigan restoranni maslahat berdi."
+      ]
     },
     {
       "w": "горничная",
@@ -28,7 +32,11 @@
         "Xodima xonani tozalayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Горничная придёт убрать номер, когда мы уйдём на экскурсию.",
+        "Biz ekskursiyaga ketganimizda xona tozalovchi xodima xonani yig'ishtirgani keladi."
+      ]
     },
     {
       "w": "швейцар",
@@ -41,7 +49,11 @@
         "Eshik og'asi bizga eshikni ochdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Швейцар помог мне выйти из такси и взял мою сумку.",
+        "Eshik og'asi menga taksidan tushishga yordam berib, sumkamni oldi."
+      ]
     },
     {
       "w": "носильщик",
@@ -54,7 +66,11 @@
         "Hammol chamadonlarimizni ko'taryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы дали носильщику чаевые, потому что чемоданы были тяжёлые.",
+        "Hammolga choychaqa berdik, chunki chamadonlar og'ir edi."
+      ]
     },
     {
       "w": "консьерж",
@@ -67,7 +83,11 @@
         "Konsyerj hamma restoranlarni biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Консьерж заказал для нас билеты в театр на субботу.",
+        "Konsyerj biz uchun shanbaga teatr chiptalarini buyurtma qildi."
+      ]
     },
     {
       "w": "управляющий",
@@ -80,7 +100,11 @@
         "Men boshqaruvchi bilan gaplashmoqchiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Управляющий извинился за шум и дал нам другой номер.",
+        "Boshqaruvchi shovqin uchun uzr so'radi va bizga boshqa xona berdi."
+      ]
     },
     {
       "w": "постоялец",
@@ -93,7 +117,11 @@
         "Mehmon yana bitta sochiq so'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Постояльцы отеля могут бесплатно пользоваться бассейном.",
+        "Mehmonxonada yashovchilar basseyndan bepul foydalanishlari mumkin."
+      ]
     },
     {
       "w": "бронь",
@@ -108,7 +136,11 @@
       "syn": [
         "бронирование"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сделал бронь заранее, поэтому номер нас уже ждал.",
+        "Oldindan bron qilgan edim, shuning uchun xona bizni kutib turgan edi."
+      ]
     },
     {
       "w": "бронирование",
@@ -123,7 +155,11 @@
       "syn": [
         "бронь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бронирование через сайт оказалось дешевле, чем по телефону.",
+        "Sayt orqali bron qilish telefon orqali qilishdan arzonroq bo'lib chiqdi."
+      ]
     },
     {
       "w": "заселение",
@@ -138,6 +174,10 @@
       "syn": [],
       "ant": [
         "выезд"
+      ],
+      "a2": [
+        "Мы приехали в десять утра, но заселение было только после обеда.",
+        "Biz ertalab soat o'nda keldik, lekin joylashish faqat tushlikdan keyin edi."
       ]
     },
     {
@@ -150,7 +190,11 @@
         "Men xonaga xizmat ko'rsatish bo'limiga qo'ng'iroq qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обслуживание номеров работает до полуночи, потом можно заказать только воду.",
+        "Xonaga xizmat ko'rsatish yarim tungacha ishlaydi, keyin faqat suv buyurtma qilish mumkin."
+      ]
     },
     {
       "w": "претензия",
@@ -165,7 +209,11 @@
       "syn": [
         "жалоба"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у вас есть претензия, напишите её администратору.",
+        "Agar e'tirozingiz bo'lsa, uni administratorga yozing."
+      ]
     },
     {
       "w": "книга жалоб",
@@ -177,7 +225,11 @@
         "Menga shikoyatlar daftarini bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гость был так недоволен, что попросил книгу жалоб.",
+        "Mehmon shunchalik norozi ediki, shikoyatlar daftarini so'radi."
+      ]
     },
     {
       "w": "компенсация",
@@ -190,7 +242,11 @@
         "Mehmonxona bizga kompensatsiya berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За холодную воду в номере нам предложили компенсацию.",
+        "Xonadagi sovuq suv uchun bizga kompensatsiya taklif qilishdi."
+      ]
     },
     {
       "w": "люкс",
@@ -203,7 +259,11 @@
         "Biz lyuks xonada yashadik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На годовщину свадьбы муж забронировал люкс с балконом.",
+        "To'y yilligimizga erim balkonli lyuks xonani bron qildi."
+      ]
     },
     {
       "w": "мини-бар",
@@ -216,7 +276,11 @@
         "Mini-barda suv bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Напитки из мини-бара стоят в три раза дороже, чем в магазине.",
+        "Mini-bardagi ichimliklar do'kondagidan uch baravar qimmat turadi."
+      ]
     },
     {
       "w": "простыня",
@@ -229,7 +293,11 @@
         "Xodima choyshabni almashtirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я попросил горничную поменять простыню, потому что она была мокрая.",
+        "Xona tozalovchidan choyshabni almashtirishni so'radim, chunki u ho'l edi."
+      ]
     },
     {
       "w": "ключ-карта",
@@ -242,7 +310,11 @@
         "Kalit-karta ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ключ-карта перестала работать, и мне пришлось спуститься на ресепшен.",
+        "Kalit-karta ishlamay qoldi va men resepshenga tushishga majbur bo'ldim."
+      ]
     },
     {
       "w": "не беспокоить",
@@ -254,7 +326,11 @@
         "Men «Bezovta qilmang» lavhachasini osdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы повесили табличку «Не беспокоить», чтобы поспать подольше.",
+        "Uzoqroq uxlash uchun «Bezovta qilmang» yozuvini osib qo'ydik."
+      ]
     },
     {
       "w": "вестибюль",
@@ -269,7 +345,11 @@
       "syn": [
         "холл"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экскурсовод сказал, что будет ждать нас в вестибюле в девять.",
+        "Ekskursovod bizni soat to'qqizda vestibyulda kutishini aytdi."
+      ]
     },
     {
       "w": "хостел",
@@ -282,7 +362,11 @@
         "Talabalar xostelda yashashadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В хостеле дешевле, но в одной комнате спят шесть человек.",
+        "Xostelda arzonroq, lekin bitta xonada olti kishi uxlaydi."
+      ]
     },
     {
       "w": "мотель",
@@ -295,7 +379,11 @@
         "Biz motelda tunadik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По дороге в Самарканд мы остановились в небольшом мотеле.",
+        "Samarqandga ketayotib kichkina motelda to'xtadik."
+      ]
     },
     {
       "w": "гостевой дом",
@@ -307,7 +395,11 @@
         "Biz mehmon uyini ijaraga oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Бухаре мы жили в старом гостевом доме с красивым двором.",
+        "Buxoroda chiroyli hovlili eski mehmon uyida yashadik."
+      ]
     },
     {
       "w": "пансионат",
@@ -320,7 +412,11 @@
         "Yozda biz pansionatda dam oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пансионат находится в горах, поэтому там летом прохладно.",
+        "Pansionat tog'da joylashgan, shuning uchun u yerda yozda salqin."
+      ]
     },
     {
       "w": "санаторий",
@@ -333,7 +429,11 @@
         "Buvim sanatoriyga ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После болезни врач посоветовал отцу поехать в санаторий.",
+        "Kasallikdan keyin shifokor otamga sanatoriyga borishni maslahat berdi."
+      ]
     },
     {
       "w": "база отдыха",
@@ -345,7 +445,11 @@
         "Biz dam olish maskaniga bordik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На выходные коллеги решили поехать на базу отдыха в Чимган.",
+        "Dam olish kunlari hamkasblar Chimyondagi dam olish maskaniga borishga qaror qilishdi."
+      ]
     },
     {
       "w": "проживание",
@@ -358,7 +462,11 @@
         "Turish yuz dollar turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Проживание в этом отеле включает завтрак и трансфер.",
+        "Bu mehmonxonada yashash narxiga nonushta va transfer kiradi."
+      ]
     },
     {
       "w": "предоплата",
@@ -371,7 +479,11 @@
         "Bir kecha uchun oldindan to'lov kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отель попросил предоплату, иначе бронь не подтвердят.",
+        "Mehmonxona oldindan to'lovni so'radi, aks holda bron tasdiqlanmaydi."
+      ]
     },
     {
       "w": "отмена",
@@ -384,7 +496,11 @@
         "Bronni bekor qilish bepul."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отмена брони стала платной, потому что мы опоздали с ней.",
+        "Bronni bekor qilish pullik bo'lib qoldi, chunki biz u bilan kechikdik."
+      ]
     },
     {
       "w": "подтверждение",
@@ -397,7 +513,11 @@
         "Men pochta orqali tasdiq oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подтверждение брони пришло мне на почту через минуту.",
+        "Bron tasdig'i bir daqiqadan keyin pochtamga keldi."
+      ]
     },
     {
       "w": "продление",
@@ -410,7 +530,11 @@
         "Uzaytirish qimmat emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продление на одну ночь стоило дешевле, чем мы думали.",
+        "Bir kechaga uzaytirish biz o'ylagandan arzonroq turdi."
+      ]
     },
     {
       "w": "размещение",
@@ -423,7 +547,11 @@
         "Mehmonlarni joylashtirish ertalab boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Размещение группы заняло почти час, потому что туристов было много.",
+        "Guruhni joylashtirish deyarli bir soat oldi, chunki turistlar ko'p edi."
+      ]
     },
     {
       "w": "удобства",
@@ -436,7 +564,11 @@
         "Xonada barcha qulayliklar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Номер дешёвый, потому что удобства находятся в коридоре.",
+        "Xona arzon, chunki qulayliklar yo'lakda joylashgan."
+      ]
     },
     {
       "w": "комфорт",
@@ -449,7 +581,11 @@
         "Biz qulaylikni yaxshi ko'ramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За комфорт и тишину мы готовы заплатить немного больше.",
+        "Qulaylik va sokinlik uchun biroz ko'proq to'lashga tayyormiz."
+      ]
     },
     {
       "w": "грубость",
@@ -464,6 +600,10 @@
       "syn": [],
       "ant": [
         "вежливость"
+      ],
+      "a2": [
+        "Администратор извинился за грубость своего сотрудника.",
+        "Administrator o'z xodimining qo'polligi uchun uzr so'radi."
       ]
     },
     {
@@ -476,7 +616,11 @@
         "Biz dengiz manzarali xona istaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Номер с видом на море стоит дороже, но мы его выбрали.",
+        "Dengiz manzarali xona qimmatroq, lekin biz uni tanladik."
+      ]
     },
     {
       "w": "всё включено",
@@ -488,7 +632,11 @@
         "Biz «hammasi kiritilgan» turini oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В отеле «всё включено» мы почти не тратили деньги.",
+        "«Hammasi kiritilgan» mehmonxonada deyarli pul sarflamadik."
+      ]
     },
     {
       "w": "мест нет",
@@ -500,7 +648,11 @@
         "Kechirasiz, bo'sh joy yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы приехали поздно, и в отеле сказали, что мест нет.",
+        "Kech keldik va mehmonxonada joy yo'qligini aytishdi."
+      ]
     },
     {
       "w": "гостиничный",
@@ -512,7 +664,11 @@
         "Mehmonxona xonasi toza edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гостиничный бизнес в Самарканде быстро растёт.",
+        "Samarqandda mehmonxona biznesi tez rivojlanmoqda."
+      ]
     },
     {
       "w": "комфортабельный",
@@ -524,7 +680,11 @@
         "Bu qulay mehmonxona."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы искали комфортабельный номер, где можно хорошо отдохнуть.",
+        "Yaxshi dam olish mumkin bo'lgan qulay xona qidirdik."
+      ]
     },
     {
       "w": "стандартный",
@@ -536,7 +696,11 @@
         "Men standart xona oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стандартный номер был маленький, но чистый и тихий.",
+        "Standart xona kichkina, lekin toza va sokin edi."
+      ]
     },
     {
       "w": "пятизвёздочный",
@@ -548,7 +712,11 @@
         "Bu besh yulduzli mehmonxona."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы никогда не жили в пятизвёздочном отеле, но хотим попробовать.",
+        "Biz hech qachon besh yulduzli mehmonxonada yashamaganmiz, lekin sinab ko'rmoqchimiz."
+      ]
     },
     {
       "w": "недовольный",
@@ -562,6 +730,10 @@
       "syn": [],
       "ant": [
         "довольный"
+      ],
+      "a2": [
+        "Недовольный гость долго говорил с менеджером на ресепшене.",
+        "Norozi mehmon resepshenda menejer bilan uzoq gaplashdi."
       ]
     },
     {
@@ -574,7 +746,11 @@
         "Administrator juda xushmuomala."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Персонал был такой приветливый, что мы захотели вернуться.",
+        "Xodimlar shunchalik xushmuomala ediki, qaytib kelgimiz keldi."
+      ]
     },
     {
       "w": "услужливый",
@@ -586,7 +762,11 @@
         "Portye juda xizmatga tayyor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Услужливый официант сам принёс нам детский стул.",
+        "Xizmatga tayyor ofitsiant bizga o'zi bolalar stulini olib keldi."
+      ]
     },
     {
       "w": "круглосуточный",
@@ -598,7 +778,11 @@
         "Mehmonxonada kecha-kunduz servis bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рядом с отелем есть круглосуточный магазин, где можно купить воду.",
+        "Mehmonxona yonida suv sotib olish mumkin bo'lgan kecha-kunduz ishlaydigan do'kon bor."
+      ]
     },
     {
       "w": "круглосуточно",
@@ -610,7 +794,11 @@
         "Resepshn kecha-kunduz ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если что-то случится, звоните администратору: он работает круглосуточно.",
+        "Agar biror narsa bo'lsa, administratorga qo'ng'iroq qiling: u kecha-kunduz ishlaydi."
+      ]
     },
     {
       "w": "грубо",
@@ -624,6 +812,10 @@
       "syn": [],
       "ant": [
         "вежливо"
+      ],
+      "a2": [
+        "Охранник ответил грубо, и мы пожаловались управляющему.",
+        "Qo'riqchi qo'pol javob berdi va biz boshqaruvchiga shikoyat qildik."
       ]
     },
     {
@@ -636,7 +828,11 @@
         "Bu xona allaqachon bron qilingan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Забронированный номер оказался совсем не таким, как на фото.",
+        "Bron qilingan xona fotosuratdagidan butunlay boshqacha bo'lib chiqdi."
+      ]
     },
     {
       "w": "свободный номер",
@@ -648,7 +844,11 @@
         "Sizda bo'sh xona bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы обошли три отеля, прежде чем нашли свободный номер.",
+        "Bo'sh xona topgunimizcha uchta mehmonxonani aylanib chiqdik."
+      ]
     },
     {
       "w": "лобби",
@@ -661,7 +861,11 @@
         "Mehmonxona lobbisida uchrashamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока мы ждали такси, мы пили кофе в лобби.",
+        "Taksi kutayotganimizda lobbida qahva ichdik."
+      ]
     },
     {
       "w": "мини-отель",
@@ -674,7 +878,11 @@
         "Mini-mehmonxona markazda joylashgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мини-отель понравился нам больше, чем большие гостиницы.",
+        "Mini-mehmonxona bizga katta mehmonxonalardan ko'ra ko'proq yoqdi."
+      ]
     },
     {
       "w": "апартаменты",
@@ -687,7 +895,11 @@
         "Biz dengiz bo'yida apartament ijaraga oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Апартаменты с кухней удобнее, если вы едете с детьми.",
+        "Agar bolalar bilan borayotgan bo'lsangiz, oshxonali apartamentlar qulayroq."
+      ]
     },
     {
       "w": "неудобство",
@@ -700,7 +912,11 @@
         "Noqulaylik uchun uzr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ремонт в коридоре доставил гостям много неудобств.",
+        "Yo'lakdagi ta'mirlash mehmonlarga ko'p noqulaylik tug'dirdi."
+      ]
     },
     {
       "w": "ключ от номера",
@@ -712,7 +928,11 @@
         "Men xona kalitini yo'qotdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не забудьте оставить ключ от номера на ресепшене, когда уходите.",
+        "Ketayotganingizda xona kalitini resepshenda qoldirishni unutmang."
+      ]
     },
     {
       "w": "вид из окна",
@@ -724,7 +944,11 @@
         "Derazadan manzara ajoyib."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вид из окна был на горы, и утром мы долго им любовались.",
+        "Derazadan tog'lar ko'rinib turardi va ertalab uzoq zavqlandik."
+      ]
     },
     {
       "w": "заезд",
@@ -739,6 +963,10 @@
       "syn": [],
       "ant": [
         "выезд"
+      ],
+      "a2": [
+        "Ранний заезд нужно согласовать с отелем заранее.",
+        "Erta joylashishni mehmonxona bilan oldindan kelishib olish kerak."
       ]
     },
     {
@@ -751,7 +979,11 @@
         "Kech chiqib ketsam bo'ladimi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш рейс был вечером, поэтому мы попросили поздний выезд.",
+        "Reysimiz kechqurun edi, shuning uchun kech chiqishni so'radik."
+      ]
     },
     {
       "w": "пансион",
@@ -764,7 +996,11 @@
         "Narxga to'liq pansion kiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полный пансион удобен, но мы хотели попробовать местные кафе.",
+        "To'liq pansion qulay, lekin biz mahalliy kafelarni sinab ko'rmoqchi edik."
+      ]
     },
     {
       "w": "полупансион",
@@ -777,7 +1013,11 @@
         "Biz yarim pansionni oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С полупансионом мы завтракали и ужинали в отеле, а обедали в городе.",
+        "Yarim pansion bilan mehmonxonada nonushta va kechki ovqat qilib, tushlikni shaharda qilardik."
+      ]
     },
     {
       "w": "хамство",
@@ -792,7 +1032,11 @@
       "syn": [
         "грубость"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы не ожидали такого хамства в хорошем отеле.",
+        "Yaxshi mehmonxonada bunday qo'pollikni kutmagan edik."
+      ]
     },
     {
       "w": "доплата",
@@ -805,7 +1049,11 @@
         "Nonushta uchun qo'shimcha to'lov kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За дополнительную кровать нужна небольшая доплата.",
+        "Qo'shimcha karavot uchun ozgina qo'shimcha to'lov kerak."
+      ]
     },
     {
       "w": "звукоизоляция",
@@ -818,7 +1066,11 @@
         "Xonada tovush izolyatsiyasi yomon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за плохой звукоизоляции мы слышали соседей всю ночь.",
+        "Yomon tovush izolyatsiyasi tufayli tun bo'yi qo'shnilarni eshitdik."
+      ]
     },
     {
       "w": "недовольство",
@@ -831,7 +1083,11 @@
         "Mehmon norozilik bildirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы выразили недовольство, потому что завтрак был холодный.",
+        "Turistlar norozilik bildirishdi, chunki nonushta sovuq edi."
+      ]
     },
     {
       "w": "приветливо",
@@ -843,7 +1099,11 @@
         "Bizni juda ochiq chehra bilan kutib olishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяйка гостевого дома приветливо встретила нас и угостила чаем.",
+        "Mehmon uyi bekasi bizni xushmuomalalik bilan kutib olib, choy bilan mehmon qildi."
+      ]
     },
     {
       "w": "гостеприимно",
@@ -855,7 +1115,11 @@
         "Bizni mehmondo'stlik bilan qabul qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Узбекистане туристов всегда встречают очень гостеприимно.",
+        "O'zbekistonda turistlarni doim juda mehmondo'stlik bilan kutib olishadi."
+      ]
     },
     {
       "w": "обслуживающий персонал",
@@ -867,7 +1131,11 @@
         "Xizmat ko'rsatuvchi xodimlar yaxshi ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обслуживающий персонал говорит на трёх языках, поэтому туристам удобно.",
+        "Xizmat ko'rsatuvchi xodimlar uch tilda gaplashadi, shuning uchun turistlarga qulay."
+      ]
     },
     {
       "w": "отельный",
@@ -879,7 +1147,11 @@
         "Mehmonxona plyaji toza edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отельный ресторан закрывается рано, поэтому мы ужинали в городе.",
+        "Mehmonxona restorani erta yopiladi, shuning uchun shaharda kechki ovqat qildik."
+      ]
     },
     {
       "w": "отельер",
@@ -892,7 +1164,11 @@
         "Otelyer yangi mehmonxona sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Опытный отельер знает, что гостям важнее всего чистота.",
+        "Tajribali mehmonxonachi mehmonlar uchun eng muhimi tozalik ekanini biladi."
+      ]
     },
     {
       "w": "стойка администратора",
@@ -904,7 +1180,11 @@
         "Kalitlar administrator peshtaxtasida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы оставили чемоданы у стойки администратора и пошли гулять.",
+        "Chamadonlarni administrator peshtaxtasi yonida qoldirib, sayrga chiqdik."
+      ]
     },
     {
       "w": "дополнительная кровать",
@@ -916,7 +1196,11 @@
         "Bizga qo'shimcha karavot kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы поставите дополнительную кровать, мы будем жить втроём.",
+        "Agar qo'shimcha karavot qo'ysangiz, uchovlon yashaymiz."
+      ]
     },
     {
       "w": "детская кроватка",
@@ -928,7 +1212,11 @@
         "Xonada bolalar karavotchasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заранее попросили детскую кроватку для нашего малыша.",
+        "Chaqalog'imiz uchun bolalar karavotchasini oldindan so'radik."
+      ]
     },
     {
       "w": "раскладушка",
@@ -941,7 +1229,11 @@
         "O'g'limga yig'ma karavot berishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда приехали родственники, я спал на раскладушке на кухне.",
+        "Qarindoshlar kelganda men oshxonada yig'ma karavotda uxladim."
+      ]
     },
     {
       "w": "плечики",
@@ -954,7 +1246,11 @@
         "Shkafda kiyim ilgichlar osilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В шкафу было мало плечиков, и я попросил принести ещё.",
+        "Shkafda ilgichlar kam edi va yana olib kelishni so'radim."
+      ]
     },
     {
       "w": "расчётный час",
@@ -966,7 +1262,11 @@
         "Xonani bo'shatish vaqti — soat o'n ikki."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы уедете после расчётного часа, придётся доплатить.",
+        "Agar hisob-kitob vaqtidan keyin ketsangiz, qo'shimcha to'lashga to'g'ri keladi."
+      ]
     },
     {
       "w": "ранний заезд",
@@ -978,7 +1278,11 @@
         "Erta joylashish qimmatroq turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы прилетели ночью, поэтому заказали ранний заезд.",
+        "Kechasi uchib keldik, shuning uchun erta joylashishga buyurtma berdik."
+      ]
     },
     {
       "w": "аннуляция",
@@ -993,7 +1297,11 @@
       "syn": [
         "отмена"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аннуляция брони бесплатна, если сообщить за три дня.",
+        "Agar uch kun oldin xabar berilsa, bronni bekor qilish bepul."
+      ]
     },
     {
       "w": "карточка гостя",
@@ -1005,7 +1313,11 @@
         "Mehmon kartochkasini to'ldiring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я заполнил карточку гостя и показал паспорт администратору.",
+        "Mehmon kartochkasini to'ldirib, administratorga pasportimni ko'rsatdim."
+      ]
     },
     {
       "w": "учтивый",
@@ -1017,7 +1329,11 @@
         "Portye juda odobli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учтивый администратор объяснил нам, как доехать до центра.",
+        "Odobli administrator bizga markazga qanday borishni tushuntirdi."
+      ]
     },
     {
       "w": "любезный",
@@ -1029,7 +1345,11 @@
         "Xodima juda iltifotli edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Будьте любезны, вызовите нам такси до вокзала.",
+        "Iltimos, bizga vokzalgacha taksi chaqirib bering."
+      ]
     },
     {
       "w": "любезность",
@@ -1042,7 +1362,11 @@
         "Iltifotingiz uchun rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Портье с большой любезностью ответил на все наши вопросы.",
+        "Portye barcha savollarimizga katta iltifot bilan javob berdi."
+      ]
     },
     {
       "w": "оперативно",
@@ -1054,7 +1378,11 @@
         "Muammoni tezkorlik bilan hal qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер пришёл оперативно и за десять минут починил кондиционер.",
+        "Usta tezkorlik bilan kelib, o'n daqiqada konditsionerni tuzatdi."
+      ]
     },
     {
       "w": "оперативный",
@@ -1066,7 +1394,11 @@
         "Bu juda tezkor xizmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря оперативной помощи персонала мы не опоздали на поезд.",
+        "Xodimlarning tezkor yordami tufayli poyezdga kechikmadik."
+      ]
     },
     {
       "w": "переполненный",
@@ -1078,7 +1410,11 @@
         "Yozda mehmonxona to'lib ketadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом все отели на побережье переполнены, поэтому бронируйте заранее.",
+        "Yozda sohildagi barcha mehmonxonalar to'lib ketadi, shuning uchun oldindan bron qiling."
+      ]
     },
     {
       "w": "высокий сезон",
@@ -1090,7 +1426,11 @@
         "Yuqori mavsumda narxlar balandroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В высокий сезон найти свободный номер почти невозможно.",
+        "Yuqori mavsumda bo'sh xona topish deyarli imkonsiz."
+      ]
     },
     {
       "w": "низкий сезон",
@@ -1102,7 +1442,11 @@
         "Past mavsumda mehmonxonalar arzonroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поехали отдыхать в низкий сезон и сэкономили половину денег.",
+        "Biz past mavsumda dam olishga bordik va pulning yarmini tejadik."
+      ]
     },
     {
       "w": "межсезонье",
@@ -1115,7 +1459,11 @@
         "Mavsumlar oralig'ida sayyohlar kam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В межсезонье в горах тихо, и отели дают хорошие скидки.",
+        "Mavsumlar oralig'ida tog'larda sokin va mehmonxonalar yaxshi chegirmalar beradi."
+      ]
     },
     {
       "w": "туроператор",
@@ -1128,7 +1476,11 @@
         "Turoperator biz uchun mehmonxona bron qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туроператор перенёс наш тур, потому что отель был на ремонте.",
+        "Turoperator turimizni ko'chirdi, chunki mehmonxona ta'mirda edi."
+      ]
     },
     {
       "w": "горящий тур",
@@ -1140,7 +1492,11 @@
         "Biz so'nggi daqiqada arzon tur sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы решили поехать в последний момент и купили горящий тур.",
+        "Oxirgi daqiqada borishga qaror qildik va arzonlashtirilgan tur sotib oldik."
+      ]
     },
     {
       "w": "заселяться",
@@ -1171,7 +1527,11 @@
           "заселялось",
           "заселялись"
         ]
-      }
+      },
+      "a2": [
+        "Мы будем заселяться поздно вечером, предупредите ресепшен.",
+        "Biz kechqurun kech joylashamiz, resepshenni ogohlantiring."
+      ]
     },
     {
       "w": "заселиться",
@@ -1202,7 +1562,11 @@
           "заселилось",
           "заселились"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотели заселиться раньше, но номер ещё не был готов.",
+        "Erta joylashmoqchi edik, lekin xona hali tayyor emas edi."
+      ]
     },
     {
       "w": "отменить",
@@ -1233,7 +1597,11 @@
           "отменило",
           "отменили"
         ]
-      }
+      },
+      "a2": [
+        "Из-за болезни сына нам пришлось отменить поездку.",
+        "O'g'limning kasalligi tufayli sayohatni bekor qilishga majbur bo'ldik."
+      ]
     },
     {
       "w": "отменять",
@@ -1264,7 +1632,11 @@
           "отменяло",
           "отменяли"
         ]
-      }
+      },
+      "a2": [
+        "Отель никогда не отменяет брони без предупреждения.",
+        "Mehmonxona hech qachon ogohlantirmasdan bronlarni bekor qilmaydi."
+      ]
     },
     {
       "w": "подтверждать",
@@ -1295,7 +1667,11 @@
           "подтверждало",
           "подтверждали"
         ]
-      }
+      },
+      "a2": [
+        "Перед поездкой мы всегда подтверждаем бронь по телефону.",
+        "Safardan oldin biz doim bronni telefon orqali tasdiqlaymiz."
+      ]
     },
     {
       "w": "освобождать",
@@ -1326,7 +1702,11 @@
           "освобождало",
           "освобождали"
         ]
-      }
+      },
+      "a2": [
+        "Номер нужно освобождать до двенадцати часов дня.",
+        "Xonani kunduzi soat o'n ikkigacha bo'shatish kerak."
+      ]
     },
     {
       "w": "обслужить",
@@ -1357,7 +1737,11 @@
           "обслужило",
           "обслужили"
         ]
-      }
+      },
+      "a2": [
+        "В ресторане было много людей, но нас обслужили быстро.",
+        "Restoranda odam ko'p edi, lekin bizga tez xizmat ko'rsatishdi."
+      ]
     },
     {
       "w": "предоставлять",
@@ -1388,7 +1772,11 @@
           "предоставляло",
           "предоставляли"
         ]
-      }
+      },
+      "a2": [
+        "Этот отель предоставляет гостям велосипеды бесплатно.",
+        "Bu mehmonxona mehmonlarga velosipedlarni bepul beradi."
+      ]
     },
     {
       "w": "предоставить",
@@ -1419,7 +1807,11 @@
           "предоставило",
           "предоставили"
         ]
-      }
+      },
+      "a2": [
+        "Если номер вам не понравится, мы предоставим другой.",
+        "Agar xona sizga yoqmasa, boshqasini taqdim etamiz."
+      ]
     },
     {
       "w": "устранить",
@@ -1450,7 +1842,11 @@
           "устранило",
           "устранили"
         ]
-      }
+      },
+      "a2": [
+        "Администратор обещал устранить шум до вечера.",
+        "Administrator shovqinni kechgacha bartaraf etishga va'da berdi."
+      ]
     },
     {
       "w": "хамить",
@@ -1481,7 +1877,11 @@
           "хамило",
           "хамили"
         ]
-      }
+      },
+      "a2": [
+        "Даже если гость кричит, персонал не должен ему хамить.",
+        "Mehmon baqirsa ham, xodimlar unga qo'pollik qilmasligi kerak."
+      ]
     },
     {
       "w": "доплатить",
@@ -1512,7 +1912,11 @@
           "доплатило",
           "доплатили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы получить номер побольше, нам пришлось доплатить двадцать долларов.",
+        "Kattaroq xona olish uchun yigirma dollar qo'shimcha to'lashga to'g'ri keldi."
+      ]
     },
     {
       "w": "доплачивать",
@@ -1543,7 +1947,11 @@
           "доплачивало",
           "доплачивали"
         ]
-      }
+      },
+      "a2": [
+        "За завтрак в номер здесь доплачивать не нужно.",
+        "Bu yerda xonaga nonushta uchun qo'shimcha to'lash shart emas."
+      ]
     },
     {
       "w": "селиться",
@@ -1574,7 +1982,11 @@
           "селилось",
           "селились"
         ]
-      }
+      },
+      "a2": [
+        "Студенты обычно селятся в хостелах, потому что там дешевле.",
+        "Talabalar odatda xostellarga joylashishadi, chunki u yerda arzonroq."
+      ]
     },
     {
       "w": "аннулировать",
@@ -1607,7 +2019,11 @@
           "аннулировало",
           "аннулировали"
         ]
-      }
+      },
+      "a2": [
+        "Если вы не приедете до полуночи, бронь аннулируют.",
+        "Agar yarim tungacha kelmasangiz, bron bekor qilinadi."
+      ]
     },
     {
       "w": "заселять",
@@ -1638,7 +2054,11 @@
           "заселяло",
           "заселяли"
         ]
-      }
+      },
+      "a2": [
+        "Администратор заселял гостей по очереди, потому что группа была большая.",
+        "Administrator mehmonlarni navbat bilan joylashtirdi, chunki guruh katta edi."
+      ]
     },
     {
       "w": "разместиться",
@@ -1669,7 +2089,11 @@
           "разместилось",
           "разместились"
         ]
-      }
+      },
+      "a2": [
+        "Вся семья смогла разместиться в одном большом номере.",
+        "Butun oila bitta katta xonaga joylasha oldi."
+      ]
     }
   ],
   "extra": {}

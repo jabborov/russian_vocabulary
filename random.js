@@ -7,12 +7,14 @@
     { part: '1', data: window.VOCAB_DATA_PART1 || {}, examples: window.VOCAB_EXAMPLES_PART1 || {} },
     { part: '2', data: window.VOCAB_DATA || {}, examples: window.VOCAB_EXAMPLES || {} }
   ];
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1'];
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A2'];
   // Saved levels (any combination; nothing saved yet -> all) — same setting as the topic pages.
   function savedLevels(v){
     if(v === null || v === undefined) return LEVELS.slice();
     if(!Array.isArray(v)) v = [v];
-    return LEVELS.filter(lv => v.includes(lv));
+    const on = LEVELS.filter(lv => v.includes(lv));
+    // Saved levels that no longer exist (e.g. A1 after the switch to A2) -> all levels on; [] stays "all off".
+    return (v.length && !on.length) ? LEVELS.slice() : on;
   }
 
   // Flatten every topic of both parts into one pool: [{ part, examples, topicKey, topicTitle, item }]

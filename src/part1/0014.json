@@ -15,7 +15,11 @@
         "Bu juda yaxshi tuyg'u."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я впервые увидел горы, у меня было удивительное чувство.",
+        "Tog'larni birinchi marta ko'rganimda ajoyib tuyg'u paydo bo'ldi."
+      ]
     },
     {
       "w": "эмоция",
@@ -28,7 +32,11 @@
         "Menda hissiyotlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После концерта у нас было столько эмоций, что мы не могли уснуть.",
+        "Konsertdan keyin shunchalik ko'p hissiyotlarimiz bor ediki, uxlay olmadik."
+      ]
     },
     {
       "w": "радость",
@@ -44,6 +52,10 @@
       "ant": [
         "грусть",
         "печаль"
+      ],
+      "a2": [
+        "Когда сестра сдала экзамен, вся семья плакала от радости.",
+        "Opam imtihonni topshirganda butun oila quvonchdan yig'ladi."
       ]
     },
     {
@@ -57,7 +69,11 @@
         "Sog'lik — bu baxt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка говорит, что счастье — это когда вся семья вместе.",
+        "Buvim baxt — bu butun oila birga bo'lganda, deydi."
+      ]
     },
     {
       "w": "грусть",
@@ -74,6 +90,10 @@
       ],
       "ant": [
         "радость"
+      ],
+      "a2": [
+        "Осенью ко мне часто приходит грусть, потому что лето закончилось.",
+        "Kuzda meni tez-tez g'am bosadi, chunki yoz tugadi."
       ]
     },
     {
@@ -91,6 +111,10 @@
       ],
       "ant": [
         "радость"
+      ],
+      "a2": [
+        "Когда друг уехал в другой город, я долго не мог забыть свою печаль.",
+        "Do'stim boshqa shaharga ketganida, qayg'umni uzoq unuta olmadim."
       ]
     },
     {
@@ -104,7 +128,11 @@
         "Menda qo'rquv yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы победить страх, я начал учиться плавать.",
+        "Qo'rquvni yengish uchun suzishni o'rgana boshladim."
+      ]
     },
     {
       "w": "злость",
@@ -117,7 +145,11 @@
         "U jahldan baqiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он так громко хлопнул дверью, что все поняли его злость.",
+        "U eshikni shunchalik qattiq yopdiki, hamma uning jahlini tushundi."
+      ]
     },
     {
       "w": "любовь",
@@ -132,6 +164,10 @@
       "syn": [],
       "ant": [
         "ненависть"
+      ],
+      "a2": [
+        "Мама готовит плов с любовью, поэтому он самый вкусный.",
+        "Onam palovni muhabbat bilan pishiradi, shuning uchun u eng mazali."
       ]
     },
     {
@@ -145,7 +181,11 @@
         "Bizda umid bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи сказали, что есть надежда, и мы стали спокойнее.",
+        "Shifokorlar umid borligini aytishdi va biz xotirjamroq bo'ldik."
+      ]
     },
     {
       "w": "удивление",
@@ -158,7 +198,11 @@
         "U hayrat bilan qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К моему удивлению, экзамен оказался совсем лёгким.",
+        "Hayratimga ko'ra, imtihon juda oson bo'lib chiqdi."
+      ]
     },
     {
       "w": "смех",
@@ -171,7 +215,11 @@
         "Men bolalarning kulgisini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда папа рассказал эту историю, все за столом не могли сдержать смех.",
+        "Dadam bu voqeani aytib berganda, dasturxon atrofidagilar kulgini to'xtata olmadi."
+      ]
     },
     {
       "w": "слеза",
@@ -184,7 +232,11 @@
         "Uning ko'zlarida yosh bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я читал последнюю страницу книги, у меня текли слёзы.",
+        "Kitobning oxirgi sahifasini o'qiyotganimda ko'zlarimdan yosh oqdi."
+      ]
     },
     {
       "w": "улыбка",
@@ -197,7 +249,11 @@
         "Sening tabassuming chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Её улыбка сразу подняла мне настроение после трудного дня.",
+        "Uning tabassumi og'ir kundan keyin kayfiyatimni darhol ko'tardi."
+      ]
     },
     {
       "w": "настроение",
@@ -210,7 +266,11 @@
         "Mening kayfiyatim yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если утром светит солнце, у меня всегда хорошее настроение.",
+        "Agar ertalab quyosh charaqlasa, kayfiyatim doim yaxshi bo'ladi."
+      ]
     },
     {
       "w": "обида",
@@ -223,7 +283,11 @@
         "Men eski xafalikni unutdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я долго не мог забыть обиду, но потом мы помирились.",
+        "Xafaligimni uzoq unuta olmadim, lekin keyin yarashib oldik."
+      ]
     },
     {
       "w": "стыд",
@@ -236,7 +300,11 @@
         "U uyatdan qizarib ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне было трудно скрыть стыд, когда я забыл имя учителя.",
+        "O'qituvchining ismini unutib qo'yganimda uyatimni yashirish qiyin bo'ldi."
+      ]
     },
     {
       "w": "скука",
@@ -249,7 +317,11 @@
         "Bu shunday zerikarli!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы в поезде не было скуки, я взял с собой книгу.",
+        "Poyezdda zerikmaslik uchun o'zim bilan kitob oldim."
+      ]
     },
     {
       "w": "волнение",
@@ -262,7 +334,11 @@
         "Men hayajonni his qilyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед первым уроком у нового учителя было сильное волнение.",
+        "Birinchi dars oldidan yangi o'qituvchida kuchli hayajon bor edi."
+      ]
     },
     {
       "w": "ненависть",
@@ -277,6 +353,10 @@
       "syn": [],
       "ant": [
         "любовь"
+      ],
+      "a2": [
+        "В этой сказке добро побеждает зло и ненависть.",
+        "Bu ertakda yaxshilik yovuzlik va nafratni yengadi."
       ]
     },
     {
@@ -310,7 +390,11 @@
           "радовалось",
           "радовались"
         ]
-      }
+      },
+      "a2": [
+        "Дети радовались, когда узнали, что завтра не будет уроков.",
+        "Bolalar ertaga dars bo'lmasligini bilganda xursand bo'lishdi."
+      ]
     },
     {
       "w": "смеяться",
@@ -343,7 +427,11 @@
           "смеялось",
           "смеялись"
         ]
-      }
+      },
+      "a2": [
+        "Мы смеялись весь вечер, потому что фильм был очень смешной.",
+        "Biz kechqurun bo'yi kuldik, chunki film juda kulgili edi."
+      ]
     },
     {
       "w": "плакать",
@@ -376,7 +464,11 @@
           "плакало",
           "плакали"
         ]
-      }
+      },
+      "a2": [
+        "Малыш плакал, потому что потерял свою любимую игрушку.",
+        "Kichkintoy yig'ladi, chunki sevimli o'yinchog'ini yo'qotib qo'ydi."
+      ]
     },
     {
       "w": "бояться",
@@ -417,7 +509,11 @@
             "ular qo'rqadilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Раньше я боялся летать на самолёте, а теперь мне нравится.",
+        "Ilgari samolyotda uchishdan qo'rqardim, endi esa menga yoqadi."
+      ]
     },
     {
       "w": "волноваться",
@@ -450,7 +546,11 @@
           "волновалось",
           "волновались"
         ]
-      }
+      },
+      "a2": [
+        "Не надо волноваться, если ты хорошо подготовился к экзамену.",
+        "Agar imtihonga yaxshi tayyorlangan bo'lsang, hayajonlanishing shart emas."
+      ]
     },
     {
       "w": "сердиться",
@@ -483,7 +583,11 @@
           "сердилось",
           "сердились"
         ]
-      }
+      },
+      "a2": [
+        "Мама не будет сердиться, если ты честно расскажешь правду.",
+        "Agar haqiqatni rostini aytsang, onamning jahli chiqmaydi."
+      ]
     },
     {
       "w": "обижаться",
@@ -514,7 +618,11 @@
           "обижалось",
           "обижались"
         ]
-      }
+      },
+      "a2": [
+        "Друзья не должны обижаться друг на друга из-за мелочей.",
+        "Do'stlar arzimas narsalar uchun bir-biridan xafa bo'lmasligi kerak."
+      ]
     },
     {
       "w": "удивляться",
@@ -545,7 +653,11 @@
           "удивлялось",
           "удивлялись"
         ]
-      }
+      },
+      "a2": [
+        "Я всегда удивляюсь, как быстро растут дети.",
+        "Bolalar qanchalik tez o'sishidan doim hayron bo'laman."
+      ]
     },
     {
       "w": "нравиться",
@@ -586,7 +698,11 @@
             "ular yoqadilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Мне нравилось жить в деревне, но работа была только в городе.",
+        "Qishloqda yashash menga yoqardi, lekin ish faqat shaharda edi."
+      ]
     },
     {
       "w": "ненавидеть",
@@ -629,7 +745,11 @@
             "ular yomon ko'radilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Сын ненавидит рано вставать, но в школу ходит с удовольствием.",
+        "O'g'lim erta turishni yomon ko'radi, lekin maktabga zavq bilan boradi."
+      ]
     },
     {
       "w": "надеяться",
@@ -660,7 +780,11 @@
           "надеялось",
           "надеялись"
         ]
-      }
+      },
+      "a2": [
+        "Я надеюсь, что в следующем году мы поедем в Хиву.",
+        "Kelasi yili Xivaga boramiz, deb umid qilaman."
+      ]
     },
     {
       "w": "грустить",
@@ -693,7 +817,11 @@
           "грустило",
           "грустили"
         ]
-      }
+      },
+      "a2": [
+        "Когда друзья уехали домой, я начал грустить.",
+        "Do'stlarim uylariga ketishganda men qayg'ura boshladim."
+      ]
     },
     {
       "w": "злиться",
@@ -726,7 +854,11 @@
           "злилось",
           "злились"
         ]
-      }
+      },
+      "a2": [
+        "Папа злился, потому что мы опоздали на поезд.",
+        "Dadamning jahli chiqdi, chunki biz poyezdga kechikdik."
+      ]
     },
     {
       "w": "переживать",
@@ -759,7 +891,11 @@
           "переживало",
           "переживали"
         ]
-      }
+      },
+      "a2": [
+        "Мама очень переживала, когда я поздно вернулся домой.",
+        "Uyga kech qaytganimda onam juda xavotirlandi."
+      ]
     },
     {
       "w": "успокоиться",
@@ -790,7 +926,11 @@
           "успокоилось",
           "успокоились"
         ]
-      }
+      },
+      "a2": [
+        "Сначала нужно успокоиться, а потом решать проблему.",
+        "Avval tinchlanish kerak, keyin esa muammoni hal qilish kerak."
+      ]
     },
     {
       "w": "счастливый",
@@ -804,6 +944,10 @@
       "syn": [],
       "ant": [
         "несчастный"
+      ],
+      "a2": [
+        "Самый счастливый день в моей жизни был, когда родился сын.",
+        "Hayotimdagi eng baxtli kun o'g'lim tug'ilgan kun edi."
       ]
     },
     {
@@ -820,6 +964,10 @@
       ],
       "ant": [
         "весёлый"
+      ],
+      "a2": [
+        "Нигора была грустной, потому что не смогла поехать на свадьбу подруги.",
+        "Nigora xafa edi, chunki dugonasining to'yiga bora olmadi."
       ]
     },
     {
@@ -834,6 +982,10 @@
       "syn": [],
       "ant": [
         "грустный"
+      ],
+      "a2": [
+        "Мой дядя — весёлый человек, с ним никогда не бывает скучно.",
+        "Amakim xushchaqchaq odam, u bilan hech qachon zerikmaysan."
       ]
     },
     {
@@ -848,6 +1000,10 @@
       "syn": [],
       "ant": [
         "нервный"
+      ],
+      "a2": [
+        "Мы искали спокойное место, где можно отдохнуть от города.",
+        "Shahardan dam olish mumkin bo'lgan tinch joy qidirdik."
       ]
     },
     {
@@ -862,6 +1018,10 @@
       "syn": [],
       "ant": [
         "недовольный"
+      ],
+      "a2": [
+        "Гости ушли довольными, потому что плов был очень вкусным.",
+        "Mehmonlar mamnun bo'lib ketishdi, chunki palov juda mazali edi."
       ]
     },
     {
@@ -876,6 +1036,10 @@
       "syn": [],
       "ant": [
         "счастливый"
+      ],
+      "a2": [
+        "Несчастный котёнок сидел под дождём, и мы взяли его домой.",
+        "Baxtsiz mushukcha yomg'ir ostida o'tirgan edi va biz uni uyga olib keldik."
       ]
     },
     {
@@ -892,6 +1056,10 @@
       ],
       "ant": [
         "весёлый"
+      ],
+      "a2": [
+        "Фильм был такой печальный, что многие в зале плакали.",
+        "Film shunchalik qayg'uli ediki, zaldagilarning ko'pi yig'ladi."
       ]
     },
     {
@@ -906,6 +1074,10 @@
       "syn": [],
       "ant": [
         "спокойный"
+      ],
+      "a2": [
+        "После трудного дня на работе папа был нервным и уставшим.",
+        "Ishdagi og'ir kundan keyin dadam asabiy va charchagan edi."
       ]
     },
     {
@@ -918,7 +1090,11 @@
         "Uning yuzi jahldor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель был сердитым, потому что никто не сделал домашнее задание.",
+        "O'qituvchining jahli chiqqan edi, chunki hech kim uy vazifasini bajarmagan edi."
+      ]
     },
     {
       "w": "скучный",
@@ -932,6 +1108,10 @@
       "syn": [],
       "ant": [
         "интересный"
+      ],
+      "a2": [
+        "Урок был скучным, но учитель рассказал интересную историю в конце.",
+        "Dars zerikarli edi, lekin oxirida o'qituvchi qiziqarli voqea aytib berdi."
       ]
     },
     {
@@ -944,7 +1124,11 @@
         "U yolg'iz odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка живёт один, но не чувствует себя одиноким, потому что мы часто приходим.",
+        "Bobom yolg'iz yashaydi, lekin o'zini yolg'iz his qilmaydi, chunki biz tez-tez boramiz."
+      ]
     },
     {
       "w": "весело",
@@ -958,6 +1142,10 @@
       "syn": [],
       "ant": [
         "грустно"
+      ],
+      "a2": [
+        "На свадьбе было весело: все танцевали до утра.",
+        "To'yda xursandchilik bo'ldi: hamma tonggacha raqsga tushdi."
       ]
     },
     {
@@ -972,6 +1160,10 @@
       "syn": [],
       "ant": [
         "весело"
+      ],
+      "a2": [
+        "Мне стало грустно, когда я увидел старые фотографии.",
+        "Eski suratlarni ko'rganimda ko'nglim g'amgin bo'ldi."
       ]
     },
     {
@@ -986,6 +1178,10 @@
       "syn": [],
       "ant": [
         "интересно"
+      ],
+      "a2": [
+        "Без интернета детям было скучно, и они пошли играть во двор.",
+        "Internetsiz bolalar zerikishdi va hovliga o'ynagani chiqishdi."
       ]
     },
     {
@@ -998,7 +1194,11 @@
         "Men juda qo'rqyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Было страшно ехать ночью по горной дороге, но мы доехали.",
+        "Kechasi tog' yo'lidan yurish qo'rqinchli edi, lekin yetib bordik."
+      ]
     },
     {
       "w": "жаль",
@@ -1010,7 +1210,11 @@
         "Juda afsusdaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне жаль, что я не смог прийти на твой день рождения.",
+        "Tug'ilgan kuningga kela olmaganimdan afsusdaman."
+      ]
     },
     {
       "w": "ура",
@@ -1022,7 +1226,11 @@
         "Ura, ertaga ta'til!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда учитель сказал, что контрольной не будет, все закричали «ура».",
+        "O'qituvchi nazorat ishi bo'lmasligini aytganda hamma «ura» deb qichqirdi."
+      ]
     },
     {
       "w": "гнев",
@@ -1037,7 +1245,11 @@
       "syn": [
         "злость"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он старался не показывать свой гнев, но лицо стало красным.",
+        "U g'azabini ko'rsatmaslikka harakat qildi, lekin yuzi qizarib ketdi."
+      ]
     },
     {
       "w": "восторг",
@@ -1050,7 +1262,11 @@
         "Bolalar zavqqa to'lgan edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы были в восторге от Регистана и сделали много фотографий.",
+        "Sayyohlar Registondan zavqlanib, ko'p suratlar olishdi."
+      ]
     },
     {
       "w": "ужас",
@@ -1065,7 +1281,11 @@
       "syn": [
         "страх"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я с ужасом понял, что оставил паспорт дома.",
+        "Pasportni uyda qoldirganimni dahshat bilan angladim."
+      ]
     },
     {
       "w": "тревога",
@@ -1082,6 +1302,10 @@
       ],
       "ant": [
         "спокойствие"
+      ],
+      "a2": [
+        "Когда сын не отвечал на звонки, мама чувствовала тревогу.",
+        "O'g'li qo'ng'iroqlarga javob bermaganda onasi xavotir his qildi."
       ]
     },
     {
@@ -1095,7 +1319,11 @@
         "Hasad — yomon tuyg'u."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая машина соседа вызвала у брата зависть.",
+        "Qo'shnining yangi mashinasi akamda hasad uyg'otdi."
+      ]
     },
     {
       "w": "гордость",
@@ -1110,6 +1338,10 @@
       "syn": [],
       "ant": [
         "стыд"
+      ],
+      "a2": [
+        "Учитель с гордостью рассказал, что его ученик выиграл олимпиаду.",
+        "O'qituvchi shogirdi olimpiadada g'olib bo'lganini faxr bilan aytdi."
       ]
     },
     {
@@ -1123,7 +1355,11 @@
         "Men minnatdorlik his qilyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В знак благодарности мы подарили врачу цветы и конфеты.",
+        "Minnatdorlik belgisi sifatida shifokorga gul va konfet sovg'a qildik."
+      ]
     },
     {
       "w": "жалость",
@@ -1136,7 +1372,11 @@
         "Menga achinish kerak emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я почувствовал жалость к собаке, которая сидела под дождём.",
+        "Yomg'ir ostida o'tirgan itga rahmim keldi."
+      ]
     },
     {
       "w": "отчаяние",
@@ -1151,6 +1391,10 @@
       "syn": [],
       "ant": [
         "надежда"
+      ],
+      "a2": [
+        "Когда он потерял работу, он не впал в отчаяние, а начал искать новую.",
+        "Ishini yo'qotganda u tushkunlikka tushmadi, balki yangisini qidira boshladi."
       ]
     },
     {
@@ -1167,7 +1411,11 @@
         "грусть",
         "печаль"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я учился за границей, меня часто мучила тоска по дому.",
+        "Chet elda o'qiganimda meni tez-tez uy sog'inchi qiynardi."
+      ]
     },
     {
       "w": "разочарование",
@@ -1180,7 +1428,11 @@
         "Bu katta hafsala pir bo'lishi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фильм был плохой, и после него мы чувствовали только разочарование.",
+        "Film yomon edi va undan keyin faqat hafsalamiz pir bo'ldi."
+      ]
     },
     {
       "w": "раздражение",
@@ -1193,7 +1445,11 @@
         "U jahl bilan gapirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шум с улицы вызывал у меня раздражение, и я закрыл окно.",
+        "Ko'chadagi shovqin asabimga tegdi va men derazani yopdim."
+      ]
     },
     {
       "w": "удовольствие",
@@ -1206,7 +1462,11 @@
         "Men zavq bilan o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я с удовольствием помогу тебе, когда закончу работу.",
+        "Ishimni tugatgach, senga mamnuniyat bilan yordam beraman."
+      ]
     },
     {
       "w": "спокойствие",
@@ -1222,6 +1482,10 @@
       "ant": [
         "тревога",
         "волнение"
+      ],
+      "a2": [
+        "Учитель попросил спокойствия, потому что дети громко говорили.",
+        "O'qituvchi xotirjamlikni so'radi, chunki bolalar baland ovozda gaplashishardi."
       ]
     },
     {
@@ -1235,7 +1499,11 @@
         "Vahima kerak emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда в магазине погас свет, началась паника.",
+        "Do'konda chiroq o'chganda vahima boshlandi."
+      ]
     },
     {
       "w": "испуг",
@@ -1250,7 +1518,11 @@
       "syn": [
         "страх"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "От испуга котёнок залез под диван и долго не выходил.",
+        "Qo'rquvdan mushukcha divan tagiga kirib, uzoq chiqmadi."
+      ]
     },
     {
       "w": "стресс",
@@ -1263,7 +1535,11 @@
         "Ishda men stressdaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед экзаменами у студентов всегда много стресса.",
+        "Imtihonlar oldidan talabalarda doim stress ko'p bo'ladi."
+      ]
     },
     {
       "w": "смущение",
@@ -1276,7 +1552,11 @@
         "U xijolatdan qizarib ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда его похвалили при всех, он покраснел от смущения.",
+        "Uni hammaning oldida maqtashganda, u xijolatdan qizarib ketdi."
+      ]
     },
     {
       "w": "беспокойство",
@@ -1293,6 +1573,10 @@
       ],
       "ant": [
         "спокойствие"
+      ],
+      "a2": [
+        "Если у вас есть беспокойство о здоровье, лучше сходить к врачу.",
+        "Agar sog'lig'ingiz haqida tashvishingiz bo'lsa, shifokorga borgan ma'qul."
       ]
     },
     {
@@ -1309,6 +1593,10 @@
       ],
       "ant": [
         "грустный"
+      ],
+      "a2": [
+        "Сын пришёл из школы радостный, потому что получил пятёрку.",
+        "O'g'lim maktabdan shod bo'lib keldi, chunki a'lo baho olgan edi."
       ]
     },
     {
@@ -1321,7 +1609,11 @@
         "Biz sizdan juda minnatdormiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я очень благодарен соседям, которые помогли нам с переездом.",
+        "Ko'chishda yordam bergan qo'shnilarimdan juda minnatdorman."
+      ]
     },
     {
       "w": "испуганный",
@@ -1333,7 +1625,11 @@
         "Bola qo'rqib ketgan edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Испуганный ребёнок держал маму за руку и не отпускал.",
+        "Qo'rqib ketgan bola onasining qo'lidan ushlab, qo'yib yubormasdi."
+      ]
     },
     {
       "w": "удивлённый",
@@ -1345,7 +1641,11 @@
         "Uning yuzi hayron."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Удивлённые туристы долго смотрели на огромный казан плова.",
+        "Hayron qolgan sayyohlar ulkan palov qozoniga uzoq tikilishdi."
+      ]
     },
     {
       "w": "расстроенный",
@@ -1359,6 +1659,10 @@
       "syn": [],
       "ant": [
         "довольный"
+      ],
+      "a2": [
+        "Брат пришёл домой расстроенный, потому что его команда проиграла.",
+        "Akam uyga xafa bo'lib keldi, chunki uning jamoasi yutqazgan edi."
       ]
     },
     {
@@ -1373,6 +1677,10 @@
       "syn": [],
       "ant": [
         "спокойный"
+      ],
+      "a2": [
+        "Взволнованная невеста долго не могла выйти к гостям.",
+        "Hayajonlangan kelin uzoq vaqt mehmonlar oldiga chiqa olmadi."
       ]
     },
     {
@@ -1385,7 +1693,11 @@
         "U bugun asabiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель был раздражённым, потому что час стоял в пробке.",
+        "Haydovchi asabiy edi, chunki bir soat tirbandlikda turgan edi."
+      ]
     },
     {
       "w": "равнодушный",
@@ -1397,7 +1709,11 @@
         "U befarq odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нельзя быть равнодушным, когда человеку на улице нужна помощь.",
+        "Ko'chada odamga yordam kerak bo'lganda befarq bo'lish mumkin emas."
+      ]
     },
     {
       "w": "тревожный",
@@ -1411,6 +1727,10 @@
       "syn": [],
       "ant": [
         "спокойный"
+      ],
+      "a2": [
+        "Ночью мне позвонили, и я услышал тревожный голос брата.",
+        "Kechasi menga qo'ng'iroq qilishdi va akamning xavotirli ovozini eshitdim."
       ]
     },
     {
@@ -1423,7 +1743,11 @@
         "Bu juda kulgili film."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка рассказал смешную историю о том, как он учился в школе.",
+        "Bobom maktabda qanday o'qigani haqida kulgili voqea aytib berdi."
+      ]
     },
     {
       "w": "страшный",
@@ -1435,7 +1759,11 @@
         "Bu qo'rqinchli hikoya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы смотрели страшный фильм, и потом младшая сестра не могла уснуть.",
+        "Biz qo'rqinchli film ko'rdik va keyin singlim uxlay olmadi."
+      ]
     },
     {
       "w": "испугаться",
@@ -1466,7 +1794,11 @@
           "испугалось",
           "испугались"
         ]
-      }
+      },
+      "a2": [
+        "Я испугался, когда ночью кто-то постучал в окно.",
+        "Kechasi kimdir derazani taqillatganda qo'rqib ketdim."
+      ]
     },
     {
       "w": "пугать",
@@ -1497,7 +1829,11 @@
           "пугало",
           "пугали"
         ]
-      }
+      },
+      "a2": [
+        "Не надо пугать детей страшными сказками перед сном.",
+        "Uxlash oldidan bolalarni qo'rqinchli ertaklar bilan qo'rqitmaslik kerak."
+      ]
     },
     {
       "w": "обрадоваться",
@@ -1530,7 +1866,11 @@
           "обрадовалось",
           "обрадовались"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка очень обрадуется, если мы приедем к ней в субботу.",
+        "Agar shanba kuni buvimnikiga borsak, u juda xursand bo'ladi."
+      ]
     },
     {
       "w": "расстроиться",
@@ -1563,7 +1903,11 @@
           "расстроилось",
           "расстроились"
         ]
-      }
+      },
+      "a2": [
+        "Не расстраивайся, если сегодня не получилось, завтра попробуем снова.",
+        "Bugun chiqmagan bo'lsa, xafa bo'lma, ertaga yana urinib ko'ramiz."
+      ]
     },
     {
       "w": "рассердиться",
@@ -1596,7 +1940,11 @@
           "рассердилось",
           "рассердились"
         ]
-      }
+      },
+      "a2": [
+        "Начальник рассердился, когда узнал, что отчёт не готов.",
+        "Hisobot tayyor emasligini bilganda boshliqning jahli chiqdi."
+      ]
     },
     {
       "w": "разозлиться",
@@ -1629,7 +1977,11 @@
           "разозлилось",
           "разозлились"
         ]
-      }
+      },
+      "a2": [
+        "Алишер разозлился, потому что брат взял его телефон без спроса.",
+        "Alisher g'azablandi, chunki ukasi telefonini so'ramasdan olgan edi."
+      ]
     },
     {
       "w": "удивить",
@@ -1660,7 +2012,11 @@
           "удивило",
           "удивили"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотим удивить маму и приготовить ужин без её помощи.",
+        "Biz onamni hayron qoldirib, kechki ovqatni uning yordamisiz tayyorlamoqchimiz."
+      ]
     },
     {
       "w": "обидеть",
@@ -1691,7 +2047,11 @@
           "обидело",
           "обидели"
         ]
-      }
+      },
+      "a2": [
+        "Прости, я не хотел тебя обидеть, когда сказал это.",
+        "Kechir, buni aytganimda seni xafa qilmoqchi emas edim."
+      ]
     },
     {
       "w": "гордиться",
@@ -1722,7 +2082,11 @@
           "гордилось",
           "гордились"
         ]
-      }
+      },
+      "a2": [
+        "Родители гордятся дочкой, потому что она поступила в университет.",
+        "Ota-onasi qizidan faxrlanadi, chunki u universitetga kirdi."
+      ]
     },
     {
       "w": "завидовать",
@@ -1753,7 +2117,11 @@
           "завидовало",
           "завидовали"
         ]
-      }
+      },
+      "a2": [
+        "Не нужно завидовать другим, лучше работать над собой.",
+        "Boshqalarga hasad qilish shart emas, o'z ustingda ishlagan yaxshiroq."
+      ]
     },
     {
       "w": "нервничать",
@@ -1786,7 +2154,11 @@
           "нервничало",
           "нервничали"
         ]
-      }
+      },
+      "a2": [
+        "Я всегда нервничаю, когда говорю по-русски с незнакомыми людьми.",
+        "Notanish odamlar bilan ruscha gaplashganimda doim asabiylashaman."
+      ]
     },
     {
       "w": "стесняться",
@@ -1817,7 +2189,11 @@
           "стеснялось",
           "стеснялись"
         ]
-      }
+      },
+      "a2": [
+        "Сначала Нигора стеснялась петь, но потом спела для всех гостей.",
+        "Avval Nigora qo'shiq aytishga uyaldi, lekin keyin hamma mehmonlar uchun kuyladi."
+      ]
     },
     {
       "w": "беспокоиться",
@@ -1850,7 +2226,11 @@
           "беспокоилось",
           "беспокоились"
         ]
-      }
+      },
+      "a2": [
+        "Мама беспокоилась, потому что я не позвонил ей из Самарканда.",
+        "Onam xavotir oldi, chunki men Samarqanddan unga qo'ng'iroq qilmadim."
+      ]
     },
     {
       "w": "волновать",
@@ -1881,7 +2261,11 @@
           "волновало",
           "волновали"
         ]
-      }
+      },
+      "a2": [
+        "Меня волнует, что брат так мало спит перед экзаменами.",
+        "Imtihonlar oldidan akamning bunchalik kam uxlashi meni bezovta qiladi."
+      ]
     },
     {
       "w": "тосковать",
@@ -1914,7 +2298,11 @@
           "тосковало",
           "тосковали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я жил в Москве, я очень тосковал по маминому плову.",
+        "Moskvada yashaganimda onamning palovini juda sog'indim."
+      ]
     },
     {
       "w": "улыбнуться",
@@ -1945,7 +2333,11 @@
           "улыбнулось",
           "улыбнулись"
         ]
-      }
+      },
+      "a2": [
+        "Продавец улыбнулся и дал мне ещё одно яблоко бесплатно.",
+        "Sotuvchi jilmayib, menga yana bitta olmani tekin berdi."
+      ]
     },
     {
       "w": "засмеяться",
@@ -1978,7 +2370,11 @@
           "засмеялось",
           "засмеялись"
         ]
-      }
+      },
+      "a2": [
+        "Когда клоун упал, все дети в зале громко засмеялись.",
+        "Masxaraboz yiqilganda zaldagi barcha bolalar qah-qah kulib yuborishdi."
+      ]
     },
     {
       "w": "заплакать",
@@ -2011,7 +2407,11 @@
           "заплакало",
           "заплакали"
         ]
-      }
+      },
+      "a2": [
+        "Когда девочка увидела маму после долгой разлуки, она заплакала от радости.",
+        "Qizcha uzoq ayriliqdan keyin onasini ko'rganda quvonchdan yig'lab yubordi."
+      ]
     },
     {
       "w": "спокойно",
@@ -2023,7 +2423,11 @@
         "U xotirjam gapiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач спокойно объяснил, что операция будет несложной.",
+        "Shifokor operatsiya murakkab bo'lmasligini xotirjam tushuntirdi."
+      ]
     },
     {
       "w": "обидно",
@@ -2035,7 +2439,11 @@
         "Men juda xafaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне было обидно, что друзья не пригласили меня в кино.",
+        "Do'stlarim meni kinoga taklif qilmagani alam qildi."
+      ]
     },
     {
       "w": "стыдно",
@@ -2047,7 +2455,11 @@
         "Men juda uyalyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне стало стыдно, когда я понял, что накричал на брата зря.",
+        "Ukamga bekorga baqirganimni tushunganimda uyalib ketdim."
+      ]
     },
     {
       "w": "смешно",
@@ -2061,6 +2473,10 @@
       "syn": [],
       "ant": [
         "грустно"
+      ],
+      "a2": [
+        "Всем было смешно, когда папа попробовал танцевать современный танец.",
+        "Dadam zamonaviy raqsga tushib ko'rganda hammaga kulgili bo'ldi."
       ]
     },
     {
@@ -2073,7 +2489,11 @@
         "Menga juda yoqimli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Было приятно получить от тебя письмо после стольких лет.",
+        "Shuncha yildan keyin sendan xat olish yoqimli bo'ldi."
+      ]
     },
     {
       "w": "ой",
@@ -2085,7 +2505,11 @@
         "Voy, juda og'riyapti!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ой, я забыл выключить утюг, нам нужно вернуться домой!",
+        "Voy, dazmolni o'chirishni unutibman, uyga qaytishimiz kerak!"
+      ]
     }
   ],
   "extra": {

@@ -15,7 +15,11 @@
         "Islom — ota-onamning dini."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На уроке истории мы говорили о том, какая религия самая древняя.",
+        "Tarix darsida qaysi din eng qadimiy ekanligi haqida gaplashdik."
+      ]
     },
     {
       "w": "вера",
@@ -28,7 +32,11 @@
         "Uning imoni kuchli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вера помогла бабушке, когда она долго болела.",
+        "Buvim uzoq kasal bo'lganida, imon unga yordam berdi."
+      ]
     },
     {
       "w": "верующий",
@@ -43,6 +51,10 @@
       "syn": [],
       "ant": [
         "атеист"
+      ],
+      "a2": [
+        "Каждый верующий в нашей махалле ходит в мечеть по пятницам.",
+        "Mahallamizdagi har bir dindor juma kunlari masjidga boradi."
       ]
     },
     {
@@ -60,6 +72,10 @@
       ],
       "ant": [
         "верующий"
+      ],
+      "a2": [
+        "Мой сосед неверующий, но он всегда уважает чужие традиции.",
+        "Qo'shnim dinsiz, lekin u har doim boshqalarning an'analarini hurmat qiladi."
       ]
     },
     {
@@ -77,6 +93,10 @@
       ],
       "ant": [
         "верующий"
+      ],
+      "a2": [
+        "Раньше он был атеистом, а теперь читает книги о религии.",
+        "Ilgari u ateist edi, endi esa din haqidagi kitoblarni o'qiyapti."
       ]
     },
     {
@@ -90,7 +110,11 @@
         "U xudoga ishonadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка всегда говорит, что бог помогает добрым людям.",
+        "Buvim doim xudo yaxshi odamlarga yordam beradi, deydi."
+      ]
     },
     {
       "w": "Аллах",
@@ -103,7 +127,11 @@
         "Musulmonlar Allohga ishonadilar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед едой дедушка благодарит Аллаха за хлеб и здоровье.",
+        "Ovqatdan oldin bobom non va sog'lik uchun Allohga shukr qiladi."
+      ]
     },
     {
       "w": "творец",
@@ -118,7 +146,11 @@
       "syn": [
         "создатель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поэт писал, что творец создал мир очень красивым.",
+        "Shoir Yaratgan dunyoni juda go'zal qilib yaratgan, deb yozgan."
+      ]
     },
     {
       "w": "создатель",
@@ -133,7 +165,11 @@
       "syn": [
         "творец"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Верующие считают, что создатель всего мира один.",
+        "Dindorlar butun dunyoning yaratuvchisi bitta, deb hisoblaydi."
+      ]
     },
     {
       "w": "пророк",
@@ -146,7 +182,11 @@
         "Payg'ambar odamlarga yaxshilikni o'rgatdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель рассказал нам историю о пророке, который жил очень давно.",
+        "O'qituvchi bizga juda qadim yashagan payg'ambar haqida hikoya aytib berdi."
+      ]
     },
     {
       "w": "Мухаммад",
@@ -159,7 +199,11 @@
         "Muhammad — islom payg'ambari."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка часто рассказывал нам о жизни пророка Мухаммада.",
+        "Bobom bizga tez-tez Muhammad payg'ambarning hayoti haqida gapirib berardi."
+      ]
     },
     {
       "w": "ангел",
@@ -174,6 +218,10 @@
       "syn": [],
       "ant": [
         "дьявол"
+      ],
+      "a2": [
+        "В детстве я думал, что у каждого человека есть свой ангел.",
+        "Bolaligimda har bir odamning o'z farishtasi bor deb o'ylardim."
       ]
     },
     {
@@ -191,6 +239,10 @@
       ],
       "ant": [
         "ангел"
+      ],
+      "a2": [
+        "В этой старой сказке дьявол хотел обмануть бедного крестьянина.",
+        "Bu eski ertakda iblis kambag'al dehqonni aldamoqchi bo'lgan."
       ]
     },
     {
@@ -206,7 +258,11 @@
       "syn": [
         "дьявол"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я злюсь, мама говорит, что это шайтан меня толкает.",
+        "Jahlim chiqqanda, onam meni shayton gijgijlayapti, deydi."
+      ]
     },
     {
       "w": "ислам",
@@ -219,7 +275,11 @@
         "U islomni qabul qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ислам пришёл в Среднюю Азию больше тысячи лет назад.",
+        "Islom O'rta Osiyoga ming yildan ko'proq vaqt oldin kirib kelgan."
+      ]
     },
     {
       "w": "мусульманин",
@@ -232,7 +292,11 @@
         "Otam — musulmon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый мусульманин должен хотя бы раз в жизни совершить хадж, если может.",
+        "Har bir musulmon imkoni bo'lsa, umrida kamida bir marta haj qilishi kerak."
+      ]
     },
     {
       "w": "мусульманка",
@@ -245,7 +309,11 @@
         "Onam — musulmon ayol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора — молодая мусульманка, которая работает врачом в Ташкенте.",
+        "Nigora Toshkentda shifokor bo'lib ishlaydigan yosh musulmon ayol."
+      ]
     },
     {
       "w": "христианство",
@@ -258,7 +326,11 @@
         "Xristianlik — katta din."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Христианство появилось на Ближнем Востоке две тысячи лет назад.",
+        "Xristianlik ikki ming yil oldin Yaqin Sharqda paydo bo'lgan."
+      ]
     },
     {
       "w": "христианин",
@@ -271,7 +343,11 @@
         "Do'stim — xristian."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой одноклассник — христианин, поэтому он празднует Рождество.",
+        "Sinfdoshim xristian, shuning uchun u Rojdestvoni nishonlaydi."
+      ]
     },
     {
       "w": "православие",
@@ -284,7 +360,11 @@
         "Rossiyada ko'p odamlar pravoslavlikka e'tiqod qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы читали в учебнике, что Русь приняла православие в десятом веке.",
+        "Darslikda Rus pravoslavlikni o'ninchi asrda qabul qilganini o'qidik."
+      ]
     },
     {
       "w": "буддизм",
@@ -297,7 +377,11 @@
         "Buddizm Osiyoda mashhur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Японии и Таиланде многие люди исповедуют буддизм.",
+        "Yaponiya va Tailandda ko'p odamlar buddizmga e'tiqod qiladi."
+      ]
     },
     {
       "w": "иудаизм",
@@ -310,7 +394,11 @@
         "Iudaizm — juda qadimiy din."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На лекции профессор рассказал нам об истории иудаизма.",
+        "Ma'ruzada professor bizga iudaizm tarixi haqida gapirib berdi."
+      ]
     },
     {
       "w": "суфизм",
@@ -323,7 +411,11 @@
         "Tasavvuf Buxoroda mashhur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты из Европы приехали в Бухару, чтобы изучать суфизм.",
+        "Yevropalik talabalar tasavvufni o'rganish uchun Buxoroga kelishdi."
+      ]
     },
     {
       "w": "суфий",
@@ -336,7 +428,11 @@
         "Bu so'fiy Buxoroda yashagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Известный суфий Бахауддин Накшбанд похоронен недалеко от Бухары.",
+        "Mashhur so'fiy Bahouddin Naqshband Buxoro yaqinida dafn etilgan."
+      ]
     },
     {
       "w": "дервиш",
@@ -349,7 +445,11 @@
         "Darvesh juda kamtarona yashadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В старой книге дервиш ходил из города в город и учил людей.",
+        "Eski kitobda darvesh shahardan shaharga yurib, odamlarga ta'lim bergan."
+      ]
     },
     {
       "w": "имам",
@@ -362,7 +462,11 @@
         "Imom duo o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После намаза имам ответил на вопросы молодых людей.",
+        "Namozdan keyin imom yoshlarning savollariga javob berdi."
+      ]
     },
     {
       "w": "мулла",
@@ -375,7 +479,11 @@
         "Mulla bolalarga Qur'on o'rgatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше в нашем кишлаке мулла учил детей читать и писать.",
+        "Ilgari qishlog'imizda mulla bolalarga o'qish va yozishni o'rgatgan."
+      ]
     },
     {
       "w": "муфтий",
@@ -388,7 +496,11 @@
         "Muftiy masjidda nutq so'zladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Муфтий поздравил всех мусульман с праздником по телевизору.",
+        "Muftiy televizor orqali barcha musulmonlarni bayram bilan tabrikladi."
+      ]
     },
     {
       "w": "шейх",
@@ -401,7 +513,11 @@
         "Shayx — hurmatli odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Люди приезжали издалека, чтобы послушать мудрого шейха.",
+        "Odamlar dono shayxni tinglash uchun uzoqdan kelishardi."
+      ]
     },
     {
       "w": "священник",
@@ -414,7 +530,11 @@
         "Ruhoniy cherkov oldida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Священник, который служит в этой церкви, хорошо говорит по-узбекски.",
+        "Bu cherkovda xizmat qiladigan ruhoniy o'zbekchani yaxshi gapiradi."
+      ]
     },
     {
       "w": "монах",
@@ -427,7 +547,11 @@
         "Rohib monastirda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот монах встаёт в пять утра и долго молится.",
+        "Bu rohib ertalab soat beshda turib, uzoq ibodat qiladi."
+      ]
     },
     {
       "w": "монастырь",
@@ -440,7 +564,11 @@
         "Bu monastir juda qadimiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы ездили на экскурсию в старый монастырь в горах.",
+        "Yozda biz tog'dagi eski monastirga ekskursiyaga borgan edik."
+      ]
     },
     {
       "w": "синагога",
@@ -453,7 +581,11 @@
         "Sinagoga shu ko'chada joylashgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Бухаре есть старая синагога, которую посещают туристы.",
+        "Buxoroda sayyohlar boradigan eski sinagoga bor."
+      ]
     },
     {
       "w": "святыня",
@@ -466,7 +598,11 @@
         "Biz uchun bu muqaddas joy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мавзолей в Самарканде — святыня, куда приезжают тысячи людей.",
+        "Samarqanddagi maqbara minglab odamlar keladigan qadamjodir."
+      ]
     },
     {
       "w": "Коран",
@@ -479,7 +615,11 @@
         "Bobom Qur'on o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер выучил наизусть несколько сур из Корана, когда был маленьким.",
+        "Alisher kichikligida Qur'ondan bir nechta surani yod olgan."
+      ]
     },
     {
       "w": "Библия",
@@ -492,7 +632,11 @@
         "Stol ustida Bibliya turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Библию перевели на сотни языков мира, в том числе на узбекский.",
+        "Bibliya dunyoning yuzlab tillariga, jumladan o'zbek tiliga ham tarjima qilingan."
+      ]
     },
     {
       "w": "Евангелие",
@@ -505,7 +649,11 @@
         "Ruhoniy Injil o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Христиане читают Евангелие в церкви каждое воскресенье.",
+        "Xristianlar har yakshanba cherkovda Injilni o'qiydi."
+      ]
     },
     {
       "w": "заповедь",
@@ -518,7 +666,11 @@
         "Bu asosiy amr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка учила нас одной простой заповеди: не обижай слабых.",
+        "Buvim bizga bitta oddiy o'gitni o'rgatgan: zaiflarni xafa qilma."
+      ]
     },
     {
       "w": "молитва",
@@ -531,7 +683,11 @@
         "Buvim ko'p duolarni biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После молитвы дедушка всегда пьёт чай со всей семьёй.",
+        "Ibodatdan keyin bobom doim butun oila bilan choy ichadi."
+      ]
     },
     {
       "w": "намаз",
@@ -544,7 +700,11 @@
         "Otam kuniga besh mahal namoz o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец опоздал на работу, потому что задержался на утреннем намазе.",
+        "Otam ertalabki namozda qolib ketgani uchun ishga kechikdi."
+      ]
     },
     {
       "w": "джума",
@@ -557,7 +717,11 @@
         "Juma kuni erkaklar juma namoziga boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После джумы мужчины из махалли собираются у чайханы.",
+        "Juma namozidan keyin mahalla erkaklari choyxona oldida yig'ilishadi."
+      ]
     },
     {
       "w": "азан",
@@ -570,7 +734,11 @@
         "Ertalab biz azonni eshitamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы услышали азан, дедушка встал и пошёл в мечеть.",
+        "Azonni eshitganimizda, bobom o'rnidan turib masjidga ketdi."
+      ]
     },
     {
       "w": "омовение",
@@ -583,7 +751,11 @@
         "Namozdan oldin tahorat olinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед молитвой нужно обязательно сделать омовение.",
+        "Ibodatdan oldin albatta tahorat qilish kerak."
+      ]
     },
     {
       "w": "молитвенный коврик",
@@ -596,7 +768,11 @@
         "Bobomning yangi joynamozi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купил дедушке молитвенный коврик, потому что старый порвался.",
+        "Eskisi yirtilgani uchun bobomga joynamoz sotib oldim."
+      ]
     },
     {
       "w": "чётки",
@@ -609,7 +785,11 @@
         "Bobom qo'lida tasbeh ushlab turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эти красивые чётки дедушка привёз из Стамбула.",
+        "Bu chiroyli tasbehni bobom Istanbuldan olib kelgan."
+      ]
     },
     {
       "w": "поклон",
@@ -622,7 +802,11 @@
         "U past egilib ta'zim qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ученик сделал поклон учителю и поблагодарил его.",
+        "O'quvchi ustoziga ta'zim qilib, unga rahmat aytdi."
+      ]
     },
     {
       "w": "проповедь",
@@ -635,7 +819,11 @@
         "Imom va'z o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчерашняя проповедь была о том, как важно помогать соседям.",
+        "Kechagi va'z qo'shnilarga yordam berish qanchalik muhimligi haqida edi."
+      ]
     },
     {
       "w": "ураза",
@@ -648,7 +836,11 @@
         "Biz ro'za tutyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году ураза будет летом, поэтому держать её будет трудно.",
+        "Bu yil ro'za yozga to'g'ri keladi, shuning uchun tutish qiyin bo'ladi."
+      ]
     },
     {
       "w": "Рамадан",
@@ -661,7 +853,11 @@
         "Ramazon bir oy davom etadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время Рамадана люди стараются больше помогать бедным.",
+        "Ramazon paytida odamlar kambag'allarga ko'proq yordam berishga harakat qiladi."
+      ]
     },
     {
       "w": "ифтар",
@@ -674,7 +870,11 @@
         "Kechqurun bizda iftor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера соседи пригласили нас на ифтар, и мы ели вкусный плов.",
+        "Kecha qo'shnilar bizni iftorga taklif qilishdi va mazali palov yedik."
+      ]
     },
     {
       "w": "сухур",
@@ -687,7 +887,11 @@
         "Biz saharlikka erta turamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На сухур мама всегда готовит кашу и горячий чай.",
+        "Saharlik uchun onam doim bo'tqa va issiq choy tayyorlaydi."
+      ]
     },
     {
       "w": "Ураза-байрам",
@@ -700,7 +904,11 @@
         "Tez orada Ramazon hayiti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Ураза-байрам мы поедем к бабушке в Самарканд.",
+        "Ramazon hayitida biz Samarqandga buvimnikiga boramiz."
+      ]
     },
     {
       "w": "Курбан-байрам",
@@ -713,7 +921,11 @@
         "Qurbon hayitida biz mehmonga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В прошлом году на Курбан-байрам у нас было много гостей.",
+        "O'tgan yili Qurbon hayitida bizda mehmonlar ko'p bo'ldi."
+      ]
     },
     {
       "w": "жертвоприношение",
@@ -726,7 +938,11 @@
         "Qurbonlik — muhim marosim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После жертвоприношения мясо обычно делят с соседями и бедными.",
+        "Qurbonlik qilingandan keyin go'sht odatda qo'shnilar va kambag'allarga ulashiladi."
+      ]
     },
     {
       "w": "обряд",
@@ -739,7 +955,11 @@
         "Bu qadimiy diniy marosim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На свадьбе мы увидели интересный обряд, о котором я не знал.",
+        "To'yda men bilmagan qiziq bir marosimni ko'rdik."
+      ]
     },
     {
       "w": "хадж",
@@ -752,7 +972,11 @@
         "Bobom hajni ado etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда дедушка вернулся из хаджа, к нам пришла вся махалля.",
+        "Bobom hajdan qaytganida, bizga butun mahalla keldi."
+      ]
     },
     {
       "w": "Мекка",
@@ -765,7 +989,11 @@
         "Har yili odamlar Makkaga boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя мечтает поехать в Мекку вместе с женой.",
+        "Amakim xotini bilan birga Makkaga borishni orzu qiladi."
+      ]
     },
     {
       "w": "Кааба",
@@ -778,7 +1006,11 @@
         "Ka'ba Makkada joylashgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Паломники ходят вокруг Каабы семь раз.",
+        "Ziyoratchilar Ka'ba atrofida yetti marta aylanishadi."
+      ]
     },
     {
       "w": "паломник",
@@ -791,7 +1023,11 @@
         "Ziyoratchilar Buxoroga kelishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый год тысячи паломников приезжают в Самарканд и Бухару.",
+        "Har yili minglab ziyoratchilar Samarqand va Buxoroga keladi."
+      ]
     },
     {
       "w": "паломничество",
@@ -804,7 +1040,11 @@
         "Bu uzoq ziyorat edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для бабушки это паломничество было самым важным событием в жизни.",
+        "Buvim uchun bu ziyorat hayotidagi eng muhim voqea bo'ldi."
+      ]
     },
     {
       "w": "милостыня",
@@ -817,7 +1057,11 @@
         "U kambag'alga sadaqa berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У мечети мы всегда даём милостыню старикам, которые просят помощи.",
+        "Masjid oldida yordam so'ragan qariyalarga doim sadaqa beramiz."
+      ]
     },
     {
       "w": "закят",
@@ -830,7 +1074,11 @@
         "Boy odamlar zakot to'laydilar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Закят нужно отдавать тем, кому действительно нужна помощь.",
+        "Zakotni haqiqatan ham yordamga muhtoj bo'lganlarga berish kerak."
+      ]
     },
     {
       "w": "благотворительность",
@@ -843,7 +1091,11 @@
         "U xayriya ishlari bilan shug'ullanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша компания тратит часть денег на благотворительность.",
+        "Kompaniyamiz pulning bir qismini xayriyaga sarflaydi."
+      ]
     },
     {
       "w": "пожертвование",
@@ -856,7 +1108,11 @@
         "Biz bolalar uchun xayr-ehson qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря пожертвованиям жителей в махалле построили новую детскую площадку.",
+        "Aholining xayr-ehsonlari tufayli mahallada yangi bolalar maydonchasi qurildi."
+      ]
     },
     {
       "w": "душа",
@@ -869,7 +1125,11 @@
         "Uning qalbi mehribon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я слушаю эту песню, у меня на душе становится легко.",
+        "Bu qo'shiqni tinglaganimda, ko'nglim yengil tortadi."
+      ]
     },
     {
       "w": "дух",
@@ -882,7 +1142,11 @@
         "Ruh tanadan kuchliroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Несмотря на болезнь, дедушка не потерял бодрый дух.",
+        "Kasalligiga qaramay, bobom tetik ruhini yo'qotmadi."
+      ]
     },
     {
       "w": "духовность",
@@ -895,7 +1159,11 @@
         "Ma'naviyat inson uchun juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В школе много говорят о духовности и уважении к старшим.",
+        "Maktabda ma'naviyat va kattalarga hurmat haqida ko'p gapirishadi."
+      ]
     },
     {
       "w": "нравственность",
@@ -908,7 +1176,11 @@
         "Ota-onalar bolalarga axloqni o'rgatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошие книги помогают детям понять, что такое нравственность.",
+        "Yaxshi kitoblar bolalarga axloq nima ekanligini tushunishga yordam beradi."
+      ]
     },
     {
       "w": "добро",
@@ -923,6 +1195,10 @@
       "syn": [],
       "ant": [
         "зло"
+      ],
+      "a2": [
+        "Если ты делаешь людям добро, они тоже тебе помогут.",
+        "Agar odamlarga yaxshilik qilsang, ular ham senga yordam beradi."
       ]
     },
     {
@@ -938,6 +1214,10 @@
       "syn": [],
       "ant": [
         "добро"
+      ],
+      "a2": [
+        "В этом фильме зло сначала сильнее, но в конце оно проигрывает.",
+        "Bu filmda yovuzlik avval kuchliroq, lekin oxirida u yutqazadi."
       ]
     },
     {
@@ -951,7 +1231,11 @@
         "Yolg'on gapirish — gunoh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка говорил, что выбрасывать хлеб — большой грех.",
+        "Bobom nonni tashlash katta gunoh, der edi."
+      ]
     },
     {
       "w": "грешник",
@@ -966,6 +1250,10 @@
       "syn": [],
       "ant": [
         "праведник"
+      ],
+      "a2": [
+        "Даже грешник может стать лучше, если он искренне покается.",
+        "Hatto gunohkor ham chin dildan tavba qilsa, yaxshiroq bo'lishi mumkin."
       ]
     },
     {
@@ -981,6 +1269,10 @@
       "syn": [],
       "ant": [
         "грешник"
+      ],
+      "a2": [
+        "В кишлаке все считали старого учителя праведником.",
+        "Qishloqda hamma keksa o'qituvchini solih odam deb bilardi."
       ]
     },
     {
@@ -994,7 +1286,11 @@
         "Tavba qalbni poklaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После ссоры с братом он пришёл к нему с покаянием.",
+        "Akasi bilan janjallashgandan keyin u tavba bilan uning oldiga keldi."
+      ]
     },
     {
       "w": "благословение",
@@ -1007,7 +1303,11 @@
         "Otam menga oq fotiha berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед свадьбой молодые попросили у родителей благословения.",
+        "To'ydan oldin yoshlar ota-onalaridan oq fotiha so'rashdi."
+      ]
     },
     {
       "w": "милосердие",
@@ -1020,7 +1320,11 @@
         "Rahm-shafqat — katta fazilat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи этой больницы известны своим милосердием к бедным больным.",
+        "Bu shifoxona shifokorlari kambag'al bemorlarga rahm-shafqati bilan tanilgan."
+      ]
     },
     {
       "w": "сострадание",
@@ -1033,7 +1337,11 @@
         "U kambag'allarga hamdardlik his qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы увидели старика под дождём, все почувствовали сострадание.",
+        "Yomg'ir ostidagi cholni ko'rganimizda, hammamiz hamdardlik his qildik."
+      ]
     },
     {
       "w": "смирение",
@@ -1046,7 +1354,11 @@
         "Kamtarlik — muhim fazilat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он принял плохие новости со смирением и не жаловался.",
+        "U yomon xabarlarni kamtarlik bilan qabul qildi va shikoyat qilmadi."
+      ]
     },
     {
       "w": "терпение",
@@ -1059,7 +1371,11 @@
         "Sabr — quvonch kaliti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы выучить новый язык, нужно много терпения.",
+        "Yangi tilni o'rganish uchun ko'p sabr kerak."
+      ]
     },
     {
       "w": "чудо",
@@ -1072,7 +1388,11 @@
         "Bu haqiqiy mo'jiza!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи сказали, что его выздоровление было настоящим чудом.",
+        "Shifokorlar uning sog'ayib ketishi haqiqiy mo'jiza bo'lganini aytishdi."
+      ]
     },
     {
       "w": "судьба",
@@ -1085,7 +1405,11 @@
         "Uning taqdiri shunday."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я верю, что судьба привела меня в этот город не случайно.",
+        "Taqdir meni bu shaharga tasodifan olib kelmagan, deb ishonaman."
+      ]
     },
     {
       "w": "рай",
@@ -1100,6 +1424,10 @@
       "syn": [],
       "ant": [
         "ад"
+      ],
+      "a2": [
+        "Летом этот сад похож на рай: цветы, фрукты и прохлада.",
+        "Yozda bu bog' jannatga o'xshaydi: gullar, mevalar va salqinlik."
       ]
     },
     {
@@ -1115,6 +1443,10 @@
       "syn": [],
       "ant": [
         "рай"
+      ],
+      "a2": [
+        "В июле в Термезе такая жара, что люди говорят: это настоящий ад.",
+        "Iyulda Termizda shunday issiq bo'ladiki, odamlar buni haqiqiy do'zax deyishadi."
       ]
     },
     {
@@ -1128,7 +1460,11 @@
         "Musulmonlar Qiyomat kuniga ishonadilar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Имам объяснил детям, что в Судный день каждый ответит за свои дела.",
+        "Imom bolalarga Qiyomat kuni har kim o'z ishlari uchun javob berishini tushuntirdi."
+      ]
     },
     {
       "w": "вечность",
@@ -1141,7 +1477,11 @@
         "Ruh abadiy yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне казалось, что я жду автобус целую вечность.",
+        "Avtobusni bir umr kutayotgandek tuyuldi menga."
+      ]
     },
     {
       "w": "икона",
@@ -1154,7 +1494,11 @@
         "Burchakda ikona osilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В музее мы видели старую икону, которой больше пятисот лет.",
+        "Muzeyda besh yuz yildan ortiq bo'lgan eski ikonani ko'rdik."
+      ]
     },
     {
       "w": "хиджаб",
@@ -1167,7 +1511,11 @@
         "Qiz hijob kiyadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя сестра начала носить хиджаб, когда поступила в университет.",
+        "Opam universitetga kirganida hijob kiya boshladi."
+      ]
     },
     {
       "w": "религиозный",
@@ -1181,6 +1529,10 @@
       "syn": [],
       "ant": [
         "светский"
+      ],
+      "a2": [
+        "Мои родители не очень религиозные, но праздники мы отмечаем всегда.",
+        "Ota-onam unchalik dindor emas, lekin bayramlarni doim nishonlaymiz."
       ]
     },
     {
@@ -1195,6 +1547,10 @@
       "syn": [],
       "ant": [
         "религиозный"
+      ],
+      "a2": [
+        "В светской школе дети изучают историю разных религий.",
+        "Dunyoviy maktabda bolalar turli dinlar tarixini o'rganadi."
       ]
     },
     {
@@ -1209,7 +1565,11 @@
       "syn": [
         "святой"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для мусульман месяц Рамадан — священное время.",
+        "Musulmonlar uchun Ramazon oyi muqaddas vaqtdir."
+      ]
     },
     {
       "w": "святой",
@@ -1223,7 +1583,11 @@
       "syn": [
         "священный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Люди говорят, что вода из этого святого источника лечит болезни.",
+        "Odamlar bu muqaddas buloqning suvi kasalliklarni davolaydi, deyishadi."
+      ]
     },
     {
       "w": "духовный",
@@ -1235,7 +1599,11 @@
         "Bu mening ma'naviy ustozim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поэзия Навои — важная часть духовной жизни узбеков.",
+        "Navoiy she'riyati o'zbeklar ma'naviy hayotining muhim qismidir."
+      ]
     },
     {
       "w": "мусульманский",
@@ -1247,7 +1615,11 @@
         "Bugun musulmonlar bayrami."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На полке стоят книги о мусульманской культуре и архитектуре.",
+        "Javonda musulmon madaniyati va me'morchiligi haqidagi kitoblar turibdi."
+      ]
     },
     {
       "w": "христианский",
@@ -1259,7 +1631,11 @@
         "Bu xristian cherkovi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы посетили христианский собор в центре Ташкента.",
+        "Yozda Toshkent markazidagi xristian soborini ziyorat qildik."
+      ]
     },
     {
       "w": "православный",
@@ -1271,7 +1647,11 @@
         "Bu pravoslav ibodatxonasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Православный храм в нашем городе построили сто лет назад.",
+        "Shahrimizdagi pravoslav ibodatxonasi yuz yil oldin qurilgan."
+      ]
     },
     {
       "w": "набожный",
@@ -1283,7 +1663,11 @@
         "Buvim juda taqvodor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка был набожным человеком и никогда не пропускал намаз.",
+        "Bobom taqvodor odam edi va hech qachon namozni qoldirmasdi."
+      ]
     },
     {
       "w": "праведный",
@@ -1297,6 +1681,10 @@
       "syn": [],
       "ant": [
         "грешный"
+      ],
+      "a2": [
+        "Он прожил праведную жизнь, поэтому все его уважали.",
+        "U solih hayot kechirdi, shuning uchun hamma uni hurmat qilardi."
       ]
     },
     {
@@ -1311,6 +1699,10 @@
       "syn": [],
       "ant": [
         "праведный"
+      ],
+      "a2": [
+        "Бабушка говорит, что мы все грешные люди и должны просить прощения.",
+        "Buvim hammamiz gunohkor odamlarmiz va kechirim so'rashimiz kerak, deydi."
       ]
     },
     {
@@ -1323,7 +1715,11 @@
         "Omin, dedi bobom."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда дедушка закончил молитву, все за столом сказали «аминь».",
+        "Bobom duoni tugatganida, dasturxondagilarning hammasi «omin» deyishdi."
+      ]
     },
     {
       "w": "иншаллах",
@@ -1335,7 +1731,11 @@
         "Ertaga kelaman, inshoolloh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В следующем году, иншаллах, мы купим новую квартиру.",
+        "Kelasi yili, inshoolloh, yangi kvartira sotib olamiz."
+      ]
     },
     {
       "w": "слава богу",
@@ -1347,7 +1747,11 @@
         "Hamma tirik, xudoga shukur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Операция прошла хорошо, и папа, слава богу, уже дома.",
+        "Operatsiya yaxshi o'tdi va dadam, xudoga shukur, allaqachon uyda."
+      ]
     },
     {
       "w": "дай бог",
@@ -1359,7 +1763,11 @@
         "Ilohim, sog'-salomat bo'l!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дай бог, чтобы ты сдал все экзамены на отлично!",
+        "Ilohim, barcha imtihonlarni a'lo baholarga topshir!"
+      ]
     },
     {
       "w": "ради бога",
@@ -1371,7 +1779,11 @@
         "Xudo haqqi, menga yordam ber!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ради бога, не говори маме, что я разбил её чашку!",
+        "Xudo haqqi, onamga uning piyolasini sindirganimni aytma!"
+      ]
     },
     {
       "w": "помолиться",
@@ -1402,7 +1814,11 @@
           "помолилось",
           "помолились"
         ]
-      }
+      },
+      "a2": [
+        "Перед дальней дорогой бабушка хочет помолиться за нас.",
+        "Uzoq yo'l oldidan buvim biz uchun duo qilmoqchi."
+      ]
     },
     {
       "w": "поститься",
@@ -1433,7 +1849,11 @@
           "постилось",
           "постились"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал дедушке, что ему нельзя поститься из-за болезни.",
+        "Shifokor bobomga kasalligi sababli ro'za tutish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "разговляться",
@@ -1464,7 +1884,11 @@
           "разговлялось",
           "разговлялись"
         ]
-      }
+      },
+      "a2": [
+        "Когда солнце садится, вся семья разговляется за одним столом.",
+        "Quyosh botganda, butun oila bir dasturxon atrofida og'iz ochadi."
+      ]
     },
     {
       "w": "каяться",
@@ -1495,7 +1919,11 @@
           "каялось",
           "каялись"
         ]
-      }
+      },
+      "a2": [
+        "Поздно каяться, если ты уже обидел друга, — лучше извинись сразу.",
+        "Do'stingni xafa qilib bo'lgach, tavba qilish kech — darhol kechirim so'ragan yaxshiroq."
+      ]
     },
     {
       "w": "покаяться",
@@ -1526,7 +1954,11 @@
           "покаялось",
           "покаялись"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик решил покаяться и рассказал маме правду о разбитом окне.",
+        "Bola tavba qilishga qaror qildi va onasiga singan deraza haqida haqiqatni aytdi."
+      ]
     },
     {
       "w": "грешить",
@@ -1557,7 +1989,11 @@
           "грешило",
           "грешили"
         ]
-      }
+      },
+      "a2": [
+        "Учитель сказал, что грешить и потом лгать ещё хуже.",
+        "O'qituvchi gunoh qilib, keyin yolg'on gapirish yanada yomonroq, dedi."
+      ]
     },
     {
       "w": "поклоняться",
@@ -1588,7 +2024,11 @@
           "поклонялось",
           "поклонялись"
         ]
-      }
+      },
+      "a2": [
+        "В древности люди поклонялись солнцу и огню.",
+        "Qadimda odamlar quyosh va olovga sig'inishgan."
+      ]
     },
     {
       "w": "благословлять",
@@ -1619,7 +2059,11 @@
           "благословляло",
           "благословляли"
         ]
-      }
+      },
+      "a2": [
+        "В нашей семье старшие всегда благословляют молодых перед дорогой.",
+        "Oilamizda kattalar doim yo'l oldidan yoshlarga oq fotiha berishadi."
+      ]
     },
     {
       "w": "благословить",
@@ -1650,7 +2094,11 @@
           "благословило",
           "благословили"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка обещал благословить нас перед свадьбой.",
+        "Bobom to'yimiz oldidan bizga oq fotiha berishga va'da qildi."
+      ]
     },
     {
       "w": "жертвовать",
@@ -1681,7 +2129,11 @@
           "жертвовало",
           "жертвовали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый месяц Алишер жертвует часть зарплаты больным детям.",
+        "Alisher har oy maoshining bir qismini kasal bolalarga xayr-ehson qiladi."
+      ]
     },
     {
       "w": "пожертвовать",
@@ -1712,7 +2164,11 @@
           "пожертвовало",
           "пожертвовали"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотим пожертвовать старые книги школьной библиотеке.",
+        "Biz eski kitoblarni maktab kutubxonasiga xayr-ehson qilmoqchimiz."
+      ]
     }
   ],
   "extra": {}

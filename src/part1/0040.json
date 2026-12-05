@@ -17,6 +17,10 @@
       "syn": [],
       "ant": [
         "опасность"
+      ],
+      "a2": [
+        "Для безопасности детей около школы поставили новый светофор.",
+        "Bolalar xavfsizligi uchun maktab yonida yangi svetofor o'rnatildi."
       ]
     },
     {
@@ -32,6 +36,10 @@
       "syn": [],
       "ant": [
         "безопасность"
+      ],
+      "a2": [
+        "Водитель вовремя увидел опасность и сразу остановил машину.",
+        "Haydovchi xavfni o'z vaqtida ko'rib, mashinani darhol to'xtatdi."
       ]
     },
     {
@@ -46,6 +54,10 @@
       "syn": [],
       "ant": [
         "безопасный"
+      ],
+      "a2": [
+        "Зимой эта горная дорога становится очень опасной из-за льда.",
+        "Qishda bu tog' yo'li muz sababli juda xavfli bo'lib qoladi."
       ]
     },
     {
@@ -60,6 +72,10 @@
       "syn": [],
       "ant": [
         "опасный"
+      ],
+      "a2": [
+        "Мы ищем безопасный район, где дети могут гулять одни.",
+        "Biz bolalar yolg'iz sayr qila oladigan xavfsiz tumanni qidiryapmiz."
       ]
     },
     {
@@ -74,6 +90,10 @@
       "syn": [],
       "ant": [
         "безопасно"
+      ],
+      "a2": [
+        "Врач сказал, что купаться в холодной реке опасно для здоровья.",
+        "Shifokor sovuq daryoda cho'milish sog'liq uchun xavfli ekanini aytdi."
       ]
     },
     {
@@ -86,7 +106,11 @@
         "Ehtiyot bo'ling, issiq suv!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера шёл снег, поэтому я ехал на машине очень осторожно.",
+        "Kecha qor yog'di, shuning uchun mashinada juda ehtiyotkorlik bilan yurdim."
+      ]
     },
     {
       "w": "осторожный",
@@ -98,7 +122,11 @@
         "Yo'lda ehtiyot bo'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер — очень осторожный водитель, он никогда не ездит быстро.",
+        "Alisher juda ehtiyotkor haydovchi, u hech qachon tez yurmaydi."
+      ]
     },
     {
       "w": "риск",
@@ -113,7 +141,11 @@
       "syn": [
         "опасность"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если поедешь без прав, будет большой риск получить штраф.",
+        "Agar guvohnomasiz yursang, jarima olish xavfi katta bo'ladi."
+      ]
     },
     {
       "w": "пожар",
@@ -126,7 +158,11 @@
         "Uyda yong'in!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью в соседнем доме был пожар, но все жильцы успели выйти.",
+        "Kechasi qo'shni uyda yong'in bo'ldi, lekin barcha aholi chiqib ulgurdi."
+      ]
     },
     {
       "w": "огонь",
@@ -139,7 +175,11 @@
         "Olov juda issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы развели огонь в горах и приготовили на нём шашлык.",
+        "Tog'da olov yoqib, unda kabob pishirdik."
+      ]
     },
     {
       "w": "дым",
@@ -152,7 +192,11 @@
         "Men tutunni ko'ryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я открыл дверь, из кухни пошёл чёрный дым.",
+        "Eshikni ochganimda oshxonadan qora tutun chiqdi."
+      ]
     },
     {
       "w": "взрыв",
@@ -165,7 +209,11 @@
         "Biz kuchli portlashni eshitdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседи услышали взрыв, потому что на кухне взорвался газовый баллон.",
+        "Qo'shnilar portlashni eshitishdi, chunki oshxonada gaz ballon portlagan edi."
+      ]
     },
     {
       "w": "огнетушитель",
@@ -178,7 +226,11 @@
         "Bu yerda o't o'chirgich qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В каждой машине должен быть огнетушитель и аптечка.",
+        "Har bir mashinada o't o'chirgich va dori qutichasi bo'lishi kerak."
+      ]
     },
     {
       "w": "пожарная машина",
@@ -191,7 +243,11 @@
         "O't o'chirish mashinasi kelyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пожарная машина приехала через пять минут после звонка.",
+        "O't o'chirish mashinasi qo'ng'iroqdan besh daqiqa keyin yetib keldi."
+      ]
     },
     {
       "w": "авария",
@@ -204,7 +260,11 @@
         "Ko'chada avariya bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за аварии на мосту мы стояли в пробке целый час.",
+        "Ko'prikdagi avariya sababli bir soat tirbandlikda turdik."
+      ]
     },
     {
       "w": "происшествие",
@@ -217,7 +277,11 @@
         "Bu qo'rqinchli hodisa edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свидетели рассказали полиции о происшествии на перекрёстке.",
+        "Guvohlar politsiyaga chorrahadagi hodisa haqida aytib berishdi."
+      ]
     },
     {
       "w": "несчастный случай",
@@ -230,7 +294,11 @@
         "Bu baxtsiz hodisa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На заводе произошёл несчастный случай, но рабочий быстро поправился.",
+        "Zavodda baxtsiz hodisa yuz berdi, lekin ishchi tez tuzalib ketdi."
+      ]
     },
     {
       "w": "землетрясение",
@@ -243,7 +311,11 @@
         "Kecha zilzila bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В 1966 году землетрясение разрушило большую часть Ташкента.",
+        "1966-yilda zilzila Toshkentning katta qismini vayron qildi."
+      ]
     },
     {
       "w": "наводнение",
@@ -256,7 +328,11 @@
         "Bahorda suv toshqini bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После сильных дождей в деревне началось наводнение.",
+        "Kuchli yomg'irlardan keyin qishloqda suv toshqini boshlandi."
+      ]
     },
     {
       "w": "рана",
@@ -269,7 +345,11 @@
         "Uning qo'lida jarohat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Медсестра промыла рану и наложила чистую повязку.",
+        "Hamshira jarohatni yuvib, toza bog'lam qo'ydi."
+      ]
     },
     {
       "w": "помощь",
@@ -282,7 +362,11 @@
         "Menga yordam kerak!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасибо за помощь, без тебя я бы не перенёс эти вещи.",
+        "Yordaming uchun rahmat, sensiz bu narsalarni ko'chira olmagan bo'lardim."
+      ]
     },
     {
       "w": "скорая помощь",
@@ -295,7 +379,11 @@
         "Tez yordam chaqiring!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда бабушке стало плохо, мы сразу вызвали скорую помощь.",
+        "Buvim o'zini yomon his qilganida darhol tez yordam chaqirdik."
+      ]
     },
     {
       "w": "аптечка",
@@ -308,7 +396,11 @@
         "Mashinada dori qutichasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед поездкой в горы мы положили аптечку в рюкзак.",
+        "Tog'ga ketishdan oldin dori qutichasini ryukzakka soldik."
+      ]
     },
     {
       "w": "ремень безопасности",
@@ -321,7 +413,11 @@
         "Xavfsizlik kamarini taqing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель попросил всех пассажиров пристегнуть ремень безопасности.",
+        "Haydovchi barcha yo'lovchilardan xavfsizlik kamarini taqishni so'radi."
+      ]
     },
     {
       "w": "сирена",
@@ -334,7 +430,11 @@
         "Bu tez yordam sirenasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью мы проснулись, потому что на улице громко выла сирена.",
+        "Kechasi uyg'onib ketdik, chunki ko'chada sirena baland ovozda chalinardi."
+      ]
     },
     {
       "w": "полиция",
@@ -347,7 +447,11 @@
         "Politsiyaga qo'ng'iroq qiling!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты потерял документы, нужно сразу сообщить в полицию.",
+        "Agar hujjatlaringni yo'qotgan bo'lsang, darhol politsiyaga xabar berish kerak."
+      ]
     },
     {
       "w": "спасатель",
@@ -360,7 +464,11 @@
         "Qutqaruvchi odamlarga yordam beryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасатели нашли туристов, которые потерялись в горах.",
+        "Qutqaruvchilar tog'da adashib qolgan sayyohlarni topishdi."
+      ]
     },
     {
       "w": "охрана",
@@ -373,7 +481,11 @@
         "Qo'riqchilar kirish oldida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Охрана не пустила нас в здание, потому что у нас не было пропуска.",
+        "Qo'riqchilar bizni binoga kiritmadi, chunki bizda ruxsatnoma yo'q edi."
+      ]
     },
     {
       "w": "сигнализация",
@@ -386,7 +498,11 @@
         "Mashinada signalizatsiya bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью у машины соседа сработала сигнализация, и все проснулись.",
+        "Kechasi qo'shnining mashinasida signalizatsiya ishlab ketdi va hamma uyg'onib ketdi."
+      ]
     },
     {
       "w": "вор",
@@ -399,7 +515,11 @@
         "O'g'ri telefonni o'g'irladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полиция быстро нашла вора, который украл велосипед из подъезда.",
+        "Politsiya podyezddan velosipedni o'g'irlagan o'g'rini tezda topdi."
+      ]
     },
     {
       "w": "грабитель",
@@ -412,7 +532,11 @@
         "Talonchi tez qochib ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Камеры сняли грабителя, поэтому его быстро нашли.",
+        "Kameralar talonchini suratga olgan, shuning uchun uni tez topishdi."
+      ]
     },
     {
       "w": "кража",
@@ -425,7 +549,11 @@
         "Bizda o'g'irlik bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера в нашем доме была кража, поэтому мы поставили новую дверь.",
+        "Kecha uyimizda o'g'irlik bo'ldi, shuning uchun yangi eshik o'rnatdik."
+      ]
     },
     {
       "w": "преступник",
@@ -438,7 +566,11 @@
         "Jinoyatchi hozir qamoqxonada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полиция долго искала преступника, но в конце концов нашла его.",
+        "Politsiya jinoyatchini uzoq qidirdi, lekin oxir-oqibat uni topdi."
+      ]
     },
     {
       "w": "свидетель",
@@ -451,7 +583,11 @@
         "U avariyaning guvohi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я был свидетелем аварии, поэтому полицейский задал мне вопросы.",
+        "Men avariyaning guvohi edim, shuning uchun politsiyachi menga savollar berdi."
+      ]
     },
     {
       "w": "драка",
@@ -464,7 +600,11 @@
         "Ko'chada mushtlashuv bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После футбольного матча на стадионе началась драка между болельщиками.",
+        "Futbol o'yinidan keyin stadionda muxlislar o'rtasida mushtlashuv boshlandi."
+      ]
     },
     {
       "w": "оружие",
@@ -477,7 +617,11 @@
         "Unda qurol yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аэропорту проверяют сумки, чтобы никто не пронёс оружие.",
+        "Aeroportda hech kim qurol olib o'tmasligi uchun sumkalarni tekshirishadi."
+      ]
     },
     {
       "w": "закон",
@@ -490,7 +634,11 @@
         "Bu qonunga zid."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый водитель должен знать закон и соблюдать правила.",
+        "Har bir haydovchi qonunni bilishi va qoidalarga rioya qilishi kerak."
+      ]
     },
     {
       "w": "тюрьма",
@@ -503,7 +651,11 @@
         "O'g'ri qamoqxonada o'tiribdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Суд решил, что вор проведёт в тюрьме три года.",
+        "Sud o'g'ri uch yilni qamoqxonada o'tkazishiga qaror qildi."
+      ]
     },
     {
       "w": "спасать",
@@ -534,7 +686,11 @@
           "спасало",
           "спасали"
         ]
-      }
+      },
+      "a2": [
+        "Мой брат работает в горах и спасает туристов, которые потерялись.",
+        "Akam tog'da ishlaydi va adashib qolgan sayyohlarni qutqaradi."
+      ]
     },
     {
       "w": "вызывать",
@@ -565,7 +721,11 @@
           "вызывало",
           "вызывали"
         ]
-      }
+      },
+      "a2": [
+        "Когда сосед почувствовал запах газа, он сразу начал вызывать газовую службу.",
+        "Qo'shni gaz hidini sezganida darhol gaz xizmatini chaqira boshladi."
+      ]
     },
     {
       "w": "гореть",
@@ -596,7 +756,11 @@
           "горело",
           "горели"
         ]
-      }
+      },
+      "a2": [
+        "Когда пожарные приехали, дом горел уже полчаса.",
+        "O't o'chiruvchilar kelganda uy allaqachon yarim soatdan beri yonayotgan edi."
+      ]
     },
     {
       "w": "тушить",
@@ -627,7 +791,11 @@
           "тушило",
           "тушили"
         ]
-      }
+      },
+      "a2": [
+        "Пожарные тушили лес всю ночь, потому что дул сильный ветер.",
+        "O't o'chiruvchilar o'rmonni tun bo'yi o'chirishdi, chunki kuchli shamol esayotgan edi."
+      ]
     },
     {
       "w": "красть",
@@ -658,7 +826,11 @@
           "крало",
           "крали"
         ]
-      }
+      },
+      "a2": [
+        "Нельзя красть чужие вещи, даже если они тебе очень нравятся.",
+        "Birovning narsalarini o'g'irlash mumkin emas, hatto ular senga juda yoqsa ham."
+      ]
     },
     {
       "w": "защищать",
@@ -691,7 +863,11 @@
           "защищало",
           "защищали"
         ]
-      }
+      },
+      "a2": [
+        "Хорошая куртка будет защищать тебя от холода и ветра.",
+        "Yaxshi kurtka seni sovuq va shamoldan himoya qiladi."
+      ]
     },
     {
       "w": "нападать",
@@ -724,7 +900,11 @@
           "нападало",
           "нападали"
         ]
-      }
+      },
+      "a2": [
+        "Соседская собака никогда не нападает на людей, она очень добрая.",
+        "Qo'shnining iti hech qachon odamlarga hujum qilmaydi, u juda yuvosh."
+      ]
     },
     {
       "w": "случаться",
@@ -757,7 +937,11 @@
           "случалось",
           "случались"
         ]
-      }
+      },
+      "a2": [
+        "Летом на дорогах аварии случаются чаще, чем зимой.",
+        "Yozda yo'llarda avariyalar qishdagiga qaraganda tez-tez sodir bo'ladi."
+      ]
     },
     {
       "w": "предупреждать",
@@ -788,7 +972,11 @@
           "предупреждало",
           "предупреждали"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда предупреждает нас, чтобы мы не открывали дверь чужим.",
+        "Onam bizni doim begonalarga eshik ochmaslik haqida ogohlantiradi."
+      ]
     },
     {
       "w": "прятаться",
@@ -819,7 +1007,11 @@
           "пряталось",
           "прятались"
         ]
-      }
+      },
+      "a2": [
+        "Когда начался сильный дождь, мы прятались под мостом.",
+        "Kuchli yomg'ir boshlanganida biz ko'prik tagida yashirindik."
+      ]
     },
     {
       "w": "убегать",
@@ -850,7 +1042,11 @@
           "убегало",
           "убегали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я был маленьким, я часто убегал от собак во дворе.",
+        "Kichikligimda hovlidagi itlardan tez-tez qochardim."
+      ]
     },
     {
       "w": "тонуть",
@@ -881,7 +1077,11 @@
           "тонуло",
           "тонули"
         ]
-      }
+      },
+      "a2": [
+        "Спасатель увидел, что мальчик тонет, и быстро прыгнул в воду.",
+        "Qutqaruvchi bolaning cho'kayotganini ko'rib, tezda suvga sakradi."
+      ]
     },
     {
       "w": "драться",
@@ -912,7 +1112,11 @@
           "дралось",
           "дрались"
         ]
-      }
+      },
+      "a2": [
+        "Учитель сказал мальчикам, что драться в школе нельзя.",
+        "O'qituvchi bolalarga maktabda mushtlashish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "патруль",
@@ -925,7 +1129,11 @@
         "Kechasi ko'chada patrul yuradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После полуночи по нашей улице проехал полицейский патруль.",
+        "Yarim tundan keyin ko'chamizdan politsiya patruli o'tdi."
+      ]
     },
     {
       "w": "спасение",
@@ -938,7 +1146,11 @@
         "Qutqarish ikki soat davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасение туристов в горах было трудным из-за снега.",
+        "Qor sababli tog'da sayyohlarni qutqarish qiyin bo'ldi."
+      ]
     },
     {
       "w": "жертва",
@@ -951,7 +1163,11 @@
         "Avariyada qurbonlar yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К счастью, во время землетрясения не было жертв.",
+        "Baxtimizga, zilzila paytida qurbonlar bo'lmadi."
+      ]
     },
     {
       "w": "пострадавший",
@@ -964,7 +1180,11 @@
         "Jabrlanuvchini kasalxonaga olib ketishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи скорой помощи быстро помогли всем пострадавшим в аварии.",
+        "Tez yordam shifokorlari avariyada jabrlanganlarning barchasiga tezda yordam berishdi."
+      ]
     },
     {
       "w": "раненый",
@@ -977,7 +1197,11 @@
         "Shifokor yaradorga yordam berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасатели вынесли раненого из машины и отвезли в больницу.",
+        "Qutqaruvchilar yaradorni mashinadan olib chiqib, kasalxonaga olib borishdi."
+      ]
     },
     {
       "w": "эвакуация",
@@ -990,7 +1214,11 @@
         "Evakuatsiya tez boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время эвакуации все сотрудники спокойно вышли из здания.",
+        "Evakuatsiya paytida barcha xodimlar binodan xotirjam chiqishdi."
+      ]
     },
     {
       "w": "запасной выход",
@@ -1003,7 +1231,11 @@
         "Zaxira chiqish yo'li qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда в кинотеатре появился дым, люди вышли через запасной выход.",
+        "Kinoteatrda tutun paydo bo'lganda odamlar zaxira chiqish yo'li orqali chiqishdi."
+      ]
     },
     {
       "w": "на помощь",
@@ -1015,7 +1247,11 @@
         "Yordam bering! Qutqaring!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Девочка закричала «На помощь!», и прохожие сразу прибежали.",
+        "Qizcha «Yordam bering!» deb qichqirdi va o'tkinchilar darhol yugurib kelishdi."
+      ]
     },
     {
       "w": "угроза",
@@ -1028,7 +1264,11 @@
         "Bu hayot uchun xavf."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сильный ветер — это угроза для старых деревьев в парке.",
+        "Kuchli shamol parkdagi eski daraxtlar uchun xavf tug'diradi."
+      ]
     },
     {
       "w": "угрожать",
@@ -1059,7 +1299,11 @@
           "угрожало",
           "угрожали"
         ]
-      }
+      },
+      "a2": [
+        "Сильный дождь может угрожать урожаю, если он будет идти неделю.",
+        "Agar kuchli yomg'ir bir hafta yog'sa, hosilga xavf solishi mumkin."
+      ]
     },
     {
       "w": "хулиган",
@@ -1072,7 +1316,11 @@
         "Bezori derazani sindirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хулиганы сломали скамейку в парке, и их нашла полиция.",
+        "Bezorilar parkdagi o'rindiqni sindirishdi va politsiya ularni topdi."
+      ]
     },
     {
       "w": "бомба",
@@ -1085,7 +1333,11 @@
         "Politsiya bombani topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аэропорту нашли старую сумку, но бомбы в ней не было.",
+        "Aeroportda eski sumka topildi, lekin unda bomba yo'q edi."
+      ]
     },
     {
       "w": "стрелять",
@@ -1116,7 +1368,11 @@
           "стреляло",
           "стреляли"
         ]
-      }
+      },
+      "a2": [
+        "В тире Алишер научился хорошо стрелять из ружья.",
+        "Alisher tirda miltiqdan yaxshi o'q otishni o'rgandi."
+      ]
     },
     {
       "w": "пистолет",
@@ -1129,7 +1385,11 @@
         "Politsiyachida to'pponcha bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полицейский всегда носит пистолет, когда он на работе.",
+        "Politsiyachi ishda bo'lganida doim to'pponcha olib yuradi."
+      ]
     },
     {
       "w": "ограбление",
@@ -1142,7 +1402,11 @@
         "Kecha bankni talash bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Об ограблении ювелирного магазина рассказали во вчерашних новостях.",
+        "Kechagi yangiliklarda zargarlik do'konining talon-taroj qilingani haqida aytishdi."
+      ]
     },
     {
       "w": "украсть",
@@ -1173,7 +1437,11 @@
           "украло",
           "украли"
         ]
-      }
+      },
+      "a2": [
+        "В автобусе у меня украли кошелёк, поэтому я пошёл в полицию.",
+        "Avtobusda hamyonimni o'g'irlab ketishdi, shuning uchun politsiyaga bordim."
+      ]
     },
     {
       "w": "пропавший",
@@ -1185,7 +1453,11 @@
         "Politsiya yo'qolgan bolani qidiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через два дня пропавшую собаку нашли в соседнем дворе.",
+        "Ikki kundan keyin yo'qolgan itni qo'shni hovlidan topishdi."
+      ]
     },
     {
       "w": "задержать",
@@ -1216,7 +1488,11 @@
           "задержало",
           "задержали"
         ]
-      }
+      },
+      "a2": [
+        "Полиция задержала водителя, который ехал слишком быстро.",
+        "Politsiya juda tez ketayotgan haydovchini ushlab qoldi."
+      ]
     },
     {
       "w": "наручники",
@@ -1229,7 +1505,11 @@
         "Politsiyachi kishan taqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда полицейские надели на вора наручники, он ничего не сказал.",
+        "Politsiyachilar o'g'riga kishan solganda u hech narsa demadi."
+      ]
     },
     {
       "w": "шлем",
@@ -1242,7 +1522,11 @@
         "Velosipedda dubulg'a kiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если бы мальчик не надел шлем, он бы сильно ударился.",
+        "Agar bola dubulg'a kiymaganida, qattiq urilgan bo'lardi."
+      ]
     },
     {
       "w": "спасательный жилет",
@@ -1255,7 +1539,11 @@
         "Qayiqda qutqaruv jiletini kiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед прогулкой на лодке нам дали спасательные жилеты.",
+        "Qayiqda sayr qilishdan oldin bizga qutqaruv jiletlarini berishdi."
+      ]
     },
     {
       "w": "предупреждение",
@@ -1268,7 +1556,11 @@
         "Bu oxirgi ogohlantirish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Синоптики дали предупреждение о сильном ветре на завтра.",
+        "Sinoptiklar ertaga kuchli shamol bo'lishi haqida ogohlantirish berishdi."
+      ]
     },
     {
       "w": "осторожность",
@@ -1281,7 +1573,11 @@
         "Ehtiyotkorlik hech qachon zarar qilmaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда переходишь дорогу с детьми, нужна особая осторожность.",
+        "Bolalar bilan yo'ldan o'tayotganda alohida ehtiyotkorlik kerak."
+      ]
     },
     {
       "w": "утечка газа",
@@ -1294,7 +1590,11 @@
         "Oshxonada gaz sizyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы открыли окна и позвонили в службу, когда заметили утечку газа.",
+        "Gaz sizishini sezganimizda derazalarni ochib, xizmatga qo'ng'iroq qildik."
+      ]
     },
     {
       "w": "столкновение",
@@ -1307,7 +1607,11 @@
         "Chorrahada to'qnashuv bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После столкновения двух машин на дороге образовалась большая пробка.",
+        "Ikki mashina to'qnashuvidan keyin yo'lda katta tirbandlik yuzaga keldi."
+      ]
     },
     {
       "w": "столкнуться",
@@ -1338,7 +1642,11 @@
           "столкнулось",
           "столкнулись"
         ]
-      }
+      },
+      "a2": [
+        "Вчера на мокрой дороге столкнулись автобус и такси.",
+        "Kecha ho'l yo'lda avtobus va taksi to'qnashib ketdi."
+      ]
     },
     {
       "w": "первая помощь",
@@ -1351,7 +1659,11 @@
         "Men birinchi yordamni bilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На курсах в автошколе нас учили, как оказывать первую помощь.",
+        "Avtomaktab kurslarida bizga birinchi yordam ko'rsatishni o'rgatishdi."
+      ]
     },
     {
       "w": "носилки",
@@ -1364,7 +1676,11 @@
         "Yaradorni zambilda olib ketishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи положили футболиста на носилки и унесли с поля.",
+        "Shifokorlar futbolchini zambilga yotqizib, maydondan olib ketishdi."
+      ]
     },
     {
       "w": "видеонаблюдение",
@@ -1377,7 +1693,11 @@
         "Bu yerda videokuzatuv ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря видеонаблюдению полиция быстро нашла того, кто разбил окно.",
+        "Videokuzatuv tufayli politsiya derazani sindirgan kishini tezda topdi."
+      ]
     },
     {
       "w": "экстренный",
@@ -1392,7 +1712,11 @@
         "срочный",
         "чрезвычайный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если случится пожар, звоните по экстренному номеру сто один.",
+        "Agar yong'in chiqsa, favqulodda yuz bir raqamiga qo'ng'iroq qiling."
+      ]
     },
     {
       "w": "подозрительный",
@@ -1404,7 +1728,11 @@
         "Bu shubhali odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы увидите подозрительную сумку в метро, сообщите полицейскому.",
+        "Agar metroda shubhali sumkani ko'rsangiz, politsiyachiga xabar bering."
+      ]
     },
     {
       "w": "берегись",
@@ -1416,7 +1744,11 @@
         "Ehtiyot bo'l, mashina!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "«Берегись!» — крикнул папа, когда с крыши упал большой кусок льда.",
+        "Tomdan katta muz parchasi tushganida dadam «Ehtiyot bo'l!» deb qichqirdi."
+      ]
     },
     {
       "w": "пострадать",
@@ -1447,7 +1779,11 @@
           "пострадало",
           "пострадали"
         ]
-      }
+      },
+      "a2": [
+        "Во время сильного ветра пострадали несколько старых домов.",
+        "Kuchli shamol paytida bir nechta eski uylar shikastlandi."
+      ]
     },
     {
       "w": "погибнуть",
@@ -1478,7 +1814,11 @@
           "погибло",
           "погибли"
         ]
-      }
+      },
+      "a2": [
+        "Во время наводнения погибли многие животные на ферме.",
+        "Suv toshqini paytida fermadagi ko'plab hayvonlar halok bo'ldi."
+      ]
     },
     {
       "w": "выжить",
@@ -1511,7 +1851,11 @@
           "выжило",
           "выжили"
         ]
-      }
+      },
+      "a2": [
+        "Врачи сделали всё, чтобы раненый выжил после аварии.",
+        "Shifokorlar yarador avariyadan keyin tirik qolishi uchun hamma narsani qilishdi."
+      ]
     },
     {
       "w": "спасти",
@@ -1542,7 +1886,11 @@
           "спасло",
           "спасли"
         ]
-      }
+      },
+      "a2": [
+        "Соседи помогли спасти кошку, которая залезла на высокое дерево.",
+        "Qo'shnilar baland daraxtga chiqib olgan mushukni qutqarishga yordam berishdi."
+      ]
     },
     {
       "w": "вызвать",
@@ -1573,7 +1921,11 @@
           "вызвало",
           "вызвали"
         ]
-      }
+      },
+      "a2": [
+        "Машина не заводилась, поэтому нам пришлось вызвать эвакуатор.",
+        "Mashina o't olmadi, shuning uchun evakuator chaqirishga majbur bo'ldik."
+      ]
     },
     {
       "w": "загореться",
@@ -1604,7 +1956,11 @@
           "загорелось",
           "загорелись"
         ]
-      }
+      },
+      "a2": [
+        "Старая проводка загорелась, когда мы включили все приборы сразу.",
+        "Barcha asboblarni birdaniga yoqqanimizda eski simlar o't olib ketdi."
+      ]
     },
     {
       "w": "сгореть",
@@ -1635,7 +1991,11 @@
           "сгорело",
           "сгорели"
         ]
-      }
+      },
+      "a2": [
+        "Пока я говорил по телефону, мой ужин на плите сгорел.",
+        "Telefonda gaplashayotganimda plitadagi kechki ovqatim kuyib ketdi."
+      ]
     },
     {
       "w": "обжечься",
@@ -1666,7 +2026,11 @@
           "обожглось",
           "обожглись"
         ]
-      }
+      },
+      "a2": [
+        "Будь осторожен с чайником, иначе ты можешь обжечься.",
+        "Choynak bilan ehtiyot bo'l, aks holda kuyib qolishing mumkin."
+      ]
     },
     {
       "w": "пораниться",
@@ -1697,7 +2061,11 @@
           "поранилось",
           "поранились"
         ]
-      }
+      },
+      "a2": [
+        "Когда я резал хлеб, я случайно поранился ножом.",
+        "Non kesayotganimda tasodifan pichoq bilan jarohatlanib qoldim."
+      ]
     },
     {
       "w": "защитить",
@@ -1728,7 +2096,11 @@
           "защитило",
           "защитили"
         ]
-      }
+      },
+      "a2": [
+        "Мы поставили новую дверь, чтобы защитить квартиру от воров.",
+        "Kvartirani o'g'rilardan himoya qilish uchun yangi eshik o'rnatdik."
+      ]
     },
     {
       "w": "предупредить",
@@ -1759,7 +2131,11 @@
           "предупредило",
           "предупредили"
         ]
-      }
+      },
+      "a2": [
+        "Нужно предупредить соседей, что завтра не будет воды.",
+        "Qo'shnilarni ertaga suv bo'lmasligi haqida ogohlantirish kerak."
+      ]
     },
     {
       "w": "убежать",
@@ -1790,7 +2166,11 @@
           "убежало",
           "убежали"
         ]
-      }
+      },
+      "a2": [
+        "Наша собака убежала из двора, и мы искали её весь вечер.",
+        "Itimiz hovlidan qochib ketdi va biz uni butun oqshom qidirdik."
+      ]
     },
     {
       "w": "утонуть",
@@ -1821,7 +2201,11 @@
           "утонуло",
           "утонули"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик мог утонуть, но спасатель вовремя его увидел.",
+        "Bola cho'kib ketishi mumkin edi, lekin qutqaruvchi uni o'z vaqtida ko'rib qoldi."
+      ]
     },
     {
       "w": "эвакуировать",
@@ -1852,7 +2236,11 @@
           "эвакуировало",
           "эвакуировали"
         ]
-      }
+      },
+      "a2": [
+        "Из-за утечки газа жителей дома эвакуировали на два часа.",
+        "Gaz sizishi sababli uy aholisi ikki soatga evakuatsiya qilindi."
+      ]
     },
     {
       "w": "грабить",
@@ -1883,7 +2271,11 @@
           "грабило",
           "грабили"
         ]
-      }
+      },
+      "a2": [
+        "В старых фильмах пираты часто грабили корабли в море.",
+        "Eski filmlarda qaroqchilar ko'pincha dengizda kemalarni talashardi."
+      ]
     },
     {
       "w": "служба спасения",
@@ -1896,7 +2288,11 @@
         "Qutqaruv xizmatiga qo'ng'iroq qiling."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы позвонили в службу спасения, когда потерялись в горах.",
+        "Sayyohlar tog'da adashib qolganlarida qutqaruv xizmatiga qo'ng'iroq qilishdi."
+      ]
     },
     {
       "w": "чрезвычайный",
@@ -1910,7 +2306,11 @@
       "syn": [
         "экстренный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После землетрясения в городе объявили чрезвычайное положение.",
+        "Zilziladan keyin shaharda favqulodda holat e'lon qilindi."
+      ]
     },
     {
       "w": "спастись",
@@ -1941,7 +2341,11 @@
           "спаслось",
           "спаслись"
         ]
-      }
+      },
+      "a2": [
+        "Во время пожара все жильцы смогли спастись через запасной выход.",
+        "Yong'in paytida barcha aholi zaxira chiqish yo'li orqali qutulib qolishga muvaffaq bo'ldi."
+      ]
     },
     {
       "w": "разбиться",
@@ -1972,7 +2376,11 @@
           "разбилось",
           "разбились"
         ]
-      }
+      },
+      "a2": [
+        "Я уронил телефон на пол, и его экран разбился.",
+        "Telefonimni polga tushirib yubordim va uning ekrani sinib ketdi."
+      ]
     },
     {
       "w": "пожарная тревога",
@@ -1985,7 +2393,11 @@
         "Kecha yong'in xavfi signali bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда в школе прозвенела пожарная тревога, все ученики спокойно вышли во двор.",
+        "Maktabda yong'in xavfi signali jiringlaganida barcha o'quvchilar hovliga xotirjam chiqishdi."
+      ]
     }
   ],
   "extra": {

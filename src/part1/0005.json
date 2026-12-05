@@ -17,6 +17,10 @@
       "syn": [],
       "ant": [
         "деревня"
+      ],
+      "a2": [
+        "Самарканд — один из самых старых городов, которые я видел.",
+        "Samarqand men ko'rgan eng qadimiy shaharlardan biri."
       ]
     },
     {
@@ -30,7 +34,11 @@
         "Men shu ko'chada yashayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На нашей улице открыли новое кафе, где готовят вкусный плов.",
+        "Ko'chamizda mazali palov tayyorlanadigan yangi kafe ochildi."
+      ]
     },
     {
       "w": "остановка",
@@ -43,7 +51,11 @@
         "Avtobus bekati qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я ждал автобус на остановке двадцать минут, но он не пришёл.",
+        "Bekatda avtobusni yigirma daqiqa kutdim, lekin u kelmadi."
+      ]
     },
     {
       "w": "автобус",
@@ -56,7 +68,11 @@
         "Mana bizning avtobusimiz!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты опоздаешь на автобус, следующий будет только через час.",
+        "Agar avtobusga kechiksang, keyingisi faqat bir soatdan keyin bo'ladi."
+      ]
     },
     {
       "w": "метро",
@@ -69,7 +85,11 @@
         "Men metroda ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Ташкенте на метро можно доехать до центра быстрее, чем на машине.",
+        "Toshkentda metroda markazga mashinadagidan tezroq yetib borish mumkin."
+      ]
     },
     {
       "w": "машина",
@@ -84,7 +104,11 @@
       "syn": [
         "автомобиль"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поехали в горы на машине, потому что так удобнее.",
+        "Tog'ga mashinada bordik, chunki shunday qulayroq."
+      ]
     },
     {
       "w": "поезд",
@@ -97,7 +121,11 @@
         "Poyezd Toshkentga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скоростной поезд довезёт нас до Бухары за четыре часа.",
+        "Tezyurar poyezd bizni Buxoroga to'rt soatda yetkazadi."
+      ]
     },
     {
       "w": "вокзал",
@@ -110,7 +138,11 @@
         "Vokzalga qanday borsa bo'ladi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы приехали на вокзал рано, поэтому успели выпить чаю.",
+        "Vokzalga erta keldik, shuning uchun choy ichishga ulgurdik."
+      ]
     },
     {
       "w": "такси",
@@ -123,7 +155,11 @@
         "Men taksi chaqiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Было уже поздно, поэтому мы решили вызвать такси.",
+        "Allaqachon kech bo'lgan edi, shuning uchun taksi chaqirishga qaror qildik."
+      ]
     },
     {
       "w": "билет",
@@ -136,7 +172,11 @@
         "Sening chiptang bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купил билет на поезд заранее, потому что летом мало мест.",
+        "Poyezdga chiptani oldindan sotib oldim, chunki yozda joy kam bo'ladi."
+      ]
     },
     {
       "w": "идти",
@@ -167,7 +207,11 @@
           "шли"
         ],
         "uz": "piyoda bormoq"
-      }
+      },
+      "a2": [
+        "До парка идти десять минут, поэтому мы не будем брать такси.",
+        "Bog'gacha o'n daqiqa piyoda yurish kerak, shuning uchun taksi olmaymiz."
+      ]
     },
     {
       "w": "ехать",
@@ -198,7 +242,11 @@
           "ехали"
         ],
         "uz": "transportda bormoq"
-      }
+      },
+      "a2": [
+        "Завтра нам нужно ехать в аэропорт очень рано утром.",
+        "Ertaga aeroportga ertalab juda barvaqt borishimiz kerak."
+      ]
     },
     {
       "w": "ждать",
@@ -229,7 +277,11 @@
           "ждали"
         ],
         "uz": "kutmoq"
-      }
+      },
+      "a2": [
+        "Мы будем ждать вас у входа в метро в шесть часов.",
+        "Sizni soat oltida metro kirish joyida kutamiz."
+      ]
     },
     {
       "w": "садиться",
@@ -262,7 +314,11 @@
           "садились"
         ],
         "uz": "o'tirmoq"
-      }
+      },
+      "a2": [
+        "Не нужно садиться в такси, если вы не знаете цену заранее.",
+        "Agar narxini oldindan bilmasangiz, taksiga o'tirmaslik kerak."
+      ]
     },
     {
       "w": "выходить",
@@ -295,7 +351,11 @@
           "выходили"
         ],
         "uz": "chiqmoq"
-      }
+      },
+      "a2": [
+        "Мне нужно выходить на следующей остановке, пропустите, пожалуйста.",
+        "Keyingi bekatda tushishim kerak, iltimos, yo'l bering."
+      ]
     },
     {
       "w": "широкий",
@@ -309,6 +369,10 @@
       "syn": [],
       "ant": [
         "узкий"
+      ],
+      "a2": [
+        "Проспект стал шире, и теперь пробок стало меньше.",
+        "Prospekt kengroq bo'ldi va endi tirbandliklar kamaydi."
       ]
     },
     {
@@ -323,6 +387,10 @@
       "syn": [],
       "ant": [
         "тихий"
+      ],
+      "a2": [
+        "Мы переехали, потому что наша старая улица была очень шумной.",
+        "Biz ko'chib o'tdik, chunki eski ko'chamiz juda shovqinli edi."
       ]
     },
     {
@@ -337,6 +405,10 @@
       "syn": [],
       "ant": [
         "медленный"
+      ],
+      "a2": [
+        "Самый быстрый способ доехать до центра — это метро.",
+        "Markazga yetib borishning eng tez usuli bu metro."
       ]
     },
     {
@@ -351,6 +423,10 @@
       "syn": [],
       "ant": [
         "налево"
+      ],
+      "a2": [
+        "Когда увидите большой банк, поверните направо и идите прямо.",
+        "Katta bankni ko'rganingizda o'ngga buriling va to'g'ri yuring."
       ]
     },
     {
@@ -365,6 +441,10 @@
       "syn": [],
       "ant": [
         "близко"
+      ],
+      "a2": [
+        "Наша школа находится далеко от дома, поэтому я езжу на автобусе.",
+        "Maktabimiz uydan uzoqda joylashgan, shuning uchun avtobusda qatnayman."
       ]
     },
     {
@@ -378,7 +458,11 @@
         "Bu yo'l shaharga boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дорога в горы была длинной, но очень красивой.",
+        "Tog'ga boradigan yo'l uzun, lekin juda chiroyli edi."
+      ]
     },
     {
       "w": "мост",
@@ -391,7 +475,11 @@
         "Biz ko'prikdan o'tyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый мост через реку построили в прошлом году.",
+        "Daryo ustidagi yangi ko'prikni o'tgan yili qurishdi."
+      ]
     },
     {
       "w": "перекрёсток",
@@ -404,7 +492,11 @@
         "Mashina chorrahada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На этом перекрёстке часто бывают пробки, особенно утром.",
+        "Bu chorrahada, ayniqsa ertalab, tez-tez tirbandlik bo'ladi."
+      ]
     },
     {
       "w": "светофор",
@@ -417,7 +509,11 @@
         "Svetofor hozir qizil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нельзя переходить улицу, когда на светофоре красный свет.",
+        "Svetoforda qizil chiroq yonganda ko'chani kesib o'tish mumkin emas."
+      ]
     },
     {
       "w": "площадь",
@@ -430,7 +526,11 @@
         "Bu katta maydon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На главной площади города вечером всегда много людей.",
+        "Shaharning bosh maydonida kechqurun doim odam ko'p bo'ladi."
+      ]
     },
     {
       "w": "проспект",
@@ -443,7 +543,11 @@
         "Biz shoh ko'chada yashaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы гуляли по проспекту и смотрели на красивые здания.",
+        "Biz prospekt bo'ylab sayr qilib, chiroyli binolarni tomosha qildik."
+      ]
     },
     {
       "w": "трамвай",
@@ -456,7 +560,11 @@
         "Men tramvayda ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше в Ташкенте ходил трамвай, но теперь его нет.",
+        "Ilgari Toshkentda tramvay qatnardi, lekin endi u yo'q."
+      ]
     },
     {
       "w": "троллейбус",
@@ -469,7 +577,11 @@
         "Trolleybus sekin yuryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Троллейбус ехал медленно, поэтому я опоздал на урок.",
+        "Trolleybus sekin yurdi, shuning uchun darsga kechikdim."
+      ]
     },
     {
       "w": "велосипед",
@@ -482,7 +594,11 @@
         "Mening yangi velosipedim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом я езжу на работу на велосипеде, а зимой на метро.",
+        "Yozda ishga velosipedda boraman, qishda esa metroda."
+      ]
     },
     {
       "w": "пассажир",
@@ -495,7 +611,11 @@
         "Avtobusda yo'lovchilar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель попросил пассажиров пройти в конец автобуса.",
+        "Haydovchi yo'lovchilardan avtobusning orqa qismiga o'tishlarini so'radi."
+      ]
     },
     {
       "w": "тротуар",
@@ -508,7 +628,11 @@
         "Bolalar trotuardan ketishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не оставляйте машину на тротуаре, потому что там ходят люди.",
+        "Mashinani trotuarda qoldirmang, chunki u yerda odamlar yuradi."
+      ]
     },
     {
       "w": "пробка",
@@ -521,7 +645,11 @@
         "Bugun katta tirbandlik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы опоздали на свадьбу, потому что стояли в большой пробке.",
+        "Katta tirbandlikda turib qolganimiz uchun to'yga kechikdik."
+      ]
     },
     {
       "w": "центр",
@@ -534,7 +662,11 @@
         "Men markazga ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В центре города много музеев, кафе и красивых парков.",
+        "Shahar markazida ko'plab muzeylar, kafelar va chiroyli bog'lar bor."
+      ]
     },
     {
       "w": "транспорт",
@@ -547,7 +679,11 @@
         "Bu yerda transport yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем районе транспорт ходит редко, особенно вечером.",
+        "Bizning tumanda transport, ayniqsa kechqurun, kam qatnaydi."
+      ]
     },
     {
       "w": "переход",
@@ -560,7 +696,11 @@
         "Yer osti o'tish joyi qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лучше перейти дорогу через подземный переход, так безопаснее.",
+        "Yo'lni yer osti o'tish joyidan kesib o'tgan yaxshiroq, shunday xavfsizroq."
+      ]
     },
     {
       "w": "станция",
@@ -573,7 +713,11 @@
         "Bu metro bekatimi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На какой станции мне нужно выйти, чтобы попасть на базар?",
+        "Bozorga borish uchun qaysi bekatda tushishim kerak?"
+      ]
     },
     {
       "w": "маршрутка",
@@ -586,7 +730,11 @@
         "Marshrutka tez ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Маршрутка дешевле такси, но в ней часто нет свободных мест.",
+        "Marshrutka taksidan arzonroq, lekin unda ko'pincha bo'sh joy bo'lmaydi."
+      ]
     },
     {
       "w": "ездить",
@@ -617,7 +765,11 @@
           "ездило",
           "ездили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я ездил на работу на машине, а теперь езжу на метро.",
+        "Ilgari ishga mashinada qatnardim, endi esa metroda qatnayman."
+      ]
     },
     {
       "w": "поворачивать",
@@ -648,7 +800,11 @@
           "поворачивало",
           "поворачивали"
         ]
-      }
+      },
+      "a2": [
+        "Здесь нельзя поворачивать налево, нужно ехать дальше.",
+        "Bu yerda chapga burilish mumkin emas, oldinga yurish kerak."
+      ]
     },
     {
       "w": "переходить",
@@ -679,7 +835,11 @@
           "переходило",
           "переходили"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда говорит детям, что улицу нужно переходить на зелёный свет.",
+        "Onam bolalarga ko'chani yashil chiroqda kesib o'tish kerakligini doim aytadi."
+      ]
     },
     {
       "w": "останавливаться",
@@ -710,7 +870,11 @@
           "останавливалось",
           "останавливались"
         ]
-      }
+      },
+      "a2": [
+        "Этот автобус не останавливается у музея, вам нужен другой.",
+        "Bu avtobus muzey oldida to'xtamaydi, sizga boshqasi kerak."
+      ]
     },
     {
       "w": "водить",
@@ -741,7 +905,11 @@
           "водило",
           "водили"
         ]
-      }
+      },
+      "a2": [
+        "Мой брат научился водить машину, когда ему было восемнадцать лет.",
+        "Akam o'n sakkiz yoshida mashina haydashni o'rgandi."
+      ]
     },
     {
       "w": "пересаживаться",
@@ -772,7 +940,11 @@
           "пересаживалось",
           "пересаживались"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы доехать до вокзала, нам нужно пересаживаться на другую линию.",
+        "Vokzalga yetib borish uchun boshqa liniyaga o'tishimiz kerak."
+      ]
     },
     {
       "w": "узкий",
@@ -786,6 +958,10 @@
       "syn": [],
       "ant": [
         "широкий"
+      ],
+      "a2": [
+        "В старом городе улицы такие узкие, что машины там не ездят.",
+        "Eski shaharda ko'chalar shunchalik torki, u yerda mashinalar yurmaydi."
       ]
     },
     {
@@ -800,6 +976,10 @@
       "syn": [],
       "ant": [
         "быстрый"
+      ],
+      "a2": [
+        "Этот поезд медленнее, но билет на него стоит дешевле.",
+        "Bu poyezd sekinroq, lekin unga chipta arzonroq turadi."
       ]
     },
     {
@@ -812,7 +992,11 @@
         "Men shahar avtobusini kutyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Городской парк закрыли на ремонт, и мы пошли в другой.",
+        "Shahar bog'i ta'mirga yopildi va biz boshqasiga bordik."
+      ]
     },
     {
       "w": "прямо",
@@ -824,7 +1008,11 @@
         "To'g'ri yuring, keyin o'ngga."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Идите прямо до светофора, а потом поверните налево.",
+        "Svetoforgacha to'g'ri yuring, keyin chapga buriling."
+      ]
     },
     {
       "w": "налево",
@@ -838,6 +1026,10 @@
       "syn": [],
       "ant": [
         "направо"
+      ],
+      "a2": [
+        "Если повернёте налево, вы увидите аптеку рядом с банком.",
+        "Chapga burilsangiz, bank yonidagi dorixonani ko'rasiz."
       ]
     },
     {
@@ -852,6 +1044,10 @@
       "syn": [],
       "ant": [
         "далеко"
+      ],
+      "a2": [
+        "Мы купили квартиру близко к метро, чтобы быстро ездить на работу.",
+        "Ishga tez borib kelish uchun metroga yaqin kvartira sotib oldik."
       ]
     },
     {
@@ -864,7 +1060,11 @@
         "Men uyga piyoda boraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Погода была хорошая, поэтому мы пошли домой пешком.",
+        "Havo yaxshi edi, shuning uchun uyga piyoda ketdik."
+      ]
     },
     {
       "w": "переулок",
@@ -877,7 +1077,11 @@
         "Biz tinch tor ko'chada yashaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кафе находится в маленьком переулке, который трудно найти.",
+        "Kafe topish qiyin bo'lgan kichik tor ko'chada joylashgan."
+      ]
     },
     {
       "w": "бульвар",
@@ -890,7 +1094,11 @@
         "Biz bulvar bo'ylab sayr qilamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером мы гуляли по бульвару и ели мороженое.",
+        "Kechqurun xiyobon bo'ylab sayr qilib, muzqaymoq yedik."
+      ]
     },
     {
       "w": "проезд",
@@ -903,7 +1111,11 @@
         "Yo'l haqi qirq rubl turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году проезд в метро стал дороже, чем в прошлом.",
+        "Bu yil metroda yo'l haqi o'tgan yilgidan qimmatroq bo'ldi."
+      ]
     },
     {
       "w": "кондуктор",
@@ -916,7 +1128,11 @@
         "Konduktor chipta sotadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кондуктор попросил меня заплатить за проезд, когда я сел в автобус.",
+        "Avtobusga chiqqanimda konduktor mendan yo'l haqini to'lashimni so'radi."
+      ]
     },
     {
       "w": "контролёр",
@@ -929,7 +1145,11 @@
         "Nazoratchi chiptamni tekshirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Контролёр оштрафовал пассажира, потому что у него не было билета.",
+        "Nazoratchi yo'lovchini jarimaga tortdi, chunki uning chiptasi yo'q edi."
+      ]
     },
     {
       "w": "проездной",
@@ -942,7 +1162,11 @@
         "Menda yo'l chiptasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купил проездной на месяц, потому что так выгоднее.",
+        "Bir oylik yo'l chiptasi sotib oldim, chunki shunday foydaliroq."
+      ]
     },
     {
       "w": "схема",
@@ -955,7 +1179,11 @@
         "Mana metro sxemasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я посмотрел на схему метро и понял, где нужно выходить.",
+        "Metro sxemasiga qarab, qayerda tushish kerakligini tushundim."
+      ]
     },
     {
       "w": "пересадка",
@@ -968,7 +1196,11 @@
         "Bu yerda biz boshqa transportga o'tamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без пересадки до аэропорта доехать нельзя, нужно сменить автобус.",
+        "Aeroportgacha boshqa transportga o'tmasdan borib bo'lmaydi, avtobusni almashtirish kerak."
+      ]
     },
     {
       "w": "эскалатор",
@@ -981,7 +1213,11 @@
         "Biz eskalatorda ko'tarilamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эскалатор не работал, поэтому мы поднимались пешком.",
+        "Eskalator ishlamadi, shuning uchun piyoda ko'tarildik."
+      ]
     },
     {
       "w": "турникет",
@@ -994,7 +1230,11 @@
         "Turniketdan o'ting."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я приложил карту к турникету, но он не открылся.",
+        "Kartani turniketga tekkizdim, lekin u ochilmadi."
+      ]
     },
     {
       "w": "путь",
@@ -1009,7 +1249,11 @@
       "syn": [
         "дорога"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самый короткий путь до вокзала идёт через парк.",
+        "Vokzalgacha eng qisqa yo'l bog' orqali o'tadi."
+      ]
     },
     {
       "w": "пешеход",
@@ -1022,7 +1266,11 @@
         "Piyoda ko'chani kesib o'tyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель остановился, потому что пешеход переходил дорогу.",
+        "Haydovchi to'xtadi, chunki piyoda yo'lni kesib o'tayotgan edi."
+      ]
     },
     {
       "w": "зебра",
@@ -1035,7 +1283,11 @@
         "Ko'chani \"zebra\"dan kesib o't."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Машины должны останавливаться, когда человек стоит у зебры.",
+        "Odam zebra oldida turganda mashinalar to'xtashi kerak."
+      ]
     },
     {
       "w": "указатель",
@@ -1048,7 +1300,11 @@
         "Ko'rsatkichga qara."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заблудились, потому что не увидели указатель на дороге.",
+        "Yo'ldagi ko'rsatkichni ko'rmaganimiz uchun adashib qoldik."
+      ]
     },
     {
       "w": "окраина",
@@ -1063,6 +1319,10 @@
       "syn": [],
       "ant": [
         "центр"
+      ],
+      "a2": [
+        "На окраине города квартиры дешевле, но ехать до центра долго.",
+        "Shahar chekkasida kvartiralar arzonroq, lekin markazgacha borish uzoq."
       ]
     },
     {
@@ -1076,7 +1336,11 @@
         "Mening uyim shahar atrofida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многие люди живут в пригороде, а работают в Ташкенте.",
+        "Ko'p odamlar shahar atrofida yashaydi, Toshkentda esa ishlaydi."
+      ]
     },
     {
       "w": "житель",
@@ -1089,7 +1353,11 @@
         "U Toshkent aholisi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жители нашего дома решили вместе посадить деревья во дворе.",
+        "Uyimiz aholisi hovliga birgalikda daraxt ekishga qaror qilishdi."
+      ]
     },
     {
       "w": "горожанин",
@@ -1102,7 +1370,11 @@
         "Shaharliklar bu bog'ni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многие горожане по выходным уезжают за город на дачу.",
+        "Ko'plab shaharliklar dam olish kunlari shahar tashqarisidagi dala hovliga ketishadi."
+      ]
     },
     {
       "w": "мегаполис",
@@ -1115,7 +1387,11 @@
         "Moskva — katta megapolis."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жить в мегаполисе интересно, но там слишком много машин.",
+        "Megapolisda yashash qiziq, lekin u yerda mashinalar juda ko'p."
+      ]
     },
     {
       "w": "самокат",
@@ -1128,7 +1404,11 @@
         "U samokatda ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын попросил на день рождения электрический самокат.",
+        "O'g'lim tug'ilgan kuniga elektr samokat so'radi."
+      ]
     },
     {
       "w": "час пик",
@@ -1141,7 +1421,11 @@
         "Tig'iz paytda odam ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В час пик лучше ехать на метро, потому что на дорогах пробки.",
+        "Tig'iz paytda metroda borgan yaxshiroq, chunki yo'llarda tirbandlik bo'ladi."
+      ]
     },
     {
       "w": "толпа",
@@ -1154,7 +1438,11 @@
         "Metroda katta olomon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На концерте была такая толпа, что я потерял друга.",
+        "Konsertda shunday olomon bor ediki, do'stimni yo'qotib qo'ydim."
+      ]
     },
     {
       "w": "доехать",
@@ -1185,7 +1473,11 @@
           "доехало",
           "доехали"
         ]
-      }
+      },
+      "a2": [
+        "Скажите, пожалуйста, как быстрее доехать до Чорсу?",
+        "Ayting-chi, iltimos, Chorsuga qanday qilib tezroq yetib borsa bo'ladi?"
+      ]
     },
     {
       "w": "доезжать",
@@ -1216,7 +1508,11 @@
           "доезжало",
           "доезжали"
         ]
-      }
+      },
+      "a2": [
+        "Обычно я доезжаю до работы за полчаса, но сегодня была пробка.",
+        "Odatda ishga yarim soatda yetib boraman, lekin bugun tirbandlik bo'ldi."
+      ]
     },
     {
       "w": "добраться",
@@ -1247,7 +1543,11 @@
           "добралось",
           "добрались"
         ]
-      }
+      },
+      "a2": [
+        "Мы смогли добраться до гостиницы только поздно ночью.",
+        "Mehmonxonaga faqat kechasi kech yetib ola oldik."
+      ]
     },
     {
       "w": "добираться",
@@ -1278,7 +1578,11 @@
           "добиралось",
           "добирались"
         ]
-      }
+      },
+      "a2": [
+        "До университета мне приходится добираться на двух автобусах.",
+        "Universitetga ikkita avtobusda yetib olishimga to'g'ri keladi."
+      ]
     },
     {
       "w": "заблудиться",
@@ -1309,7 +1613,11 @@
           "заблудилось",
           "заблудились"
         ]
-      }
+      },
+      "a2": [
+        "В старом городе Бухары легко заблудиться, если нет карты.",
+        "Xaritasiz Buxoroning eski shahrida adashib qolish oson."
+      ]
     },
     {
       "w": "проехать",
@@ -1340,7 +1648,11 @@
           "проехало",
           "проехали"
         ]
-      }
+      },
+      "a2": [
+        "Скажите, пожалуйста, как проехать к театру на машине?",
+        "Ayting-chi, iltimos, teatrga mashinada qanday o'tib borsa bo'ladi?"
+      ]
     },
     {
       "w": "повернуть",
@@ -1371,7 +1683,11 @@
           "повернуло",
           "повернули"
         ]
-      }
+      },
+      "a2": [
+        "Таксист забыл повернуть, и нам пришлось ехать обратно.",
+        "Taksi haydovchisi burilishni unutdi va biz orqaga qaytishga majbur bo'ldik."
+      ]
     },
     {
       "w": "перейти",
@@ -1402,7 +1718,11 @@
           "перешло",
           "перешли"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы попасть в парк, нужно перейти через мост.",
+        "Bog'ga kirish uchun ko'prikdan o'tish kerak."
+      ]
     },
     {
       "w": "остановиться",
@@ -1433,7 +1753,11 @@
           "остановилось",
           "остановились"
         ]
-      }
+      },
+      "a2": [
+        "Попросите водителя остановиться у аптеки, мне нужно купить лекарство.",
+        "Haydovchidan dorixona oldida to'xtashini so'rang, dori sotib olishim kerak."
+      ]
     },
     {
       "w": "подъехать",
@@ -1464,7 +1788,11 @@
           "подъехало",
           "подъехали"
         ]
-      }
+      },
+      "a2": [
+        "Такси подъедет через пять минут, так что одевайся быстрее.",
+        "Taksi besh daqiqadan keyin yetib keladi, shuning uchun tezroq kiyin."
+      ]
     },
     {
       "w": "уступать",
@@ -1495,7 +1823,11 @@
           "уступало",
           "уступали"
         ]
-      }
+      },
+      "a2": [
+        "В автобусе молодые люди должны уступать место пожилым.",
+        "Avtobusda yoshlar keksalarga joy bo'shatib berishlari kerak."
+      ]
     },
     {
       "w": "уступить",
@@ -1526,7 +1858,11 @@
           "уступило",
           "уступили"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик встал, чтобы уступить место женщине с ребёнком.",
+        "Bola bolali ayolga joy bo'shatib berish uchun o'rnidan turdi."
+      ]
     },
     {
       "w": "поехать",
@@ -1557,7 +1893,11 @@
           "поехало",
           "поехали"
         ]
-      }
+      },
+      "a2": [
+        "В субботу мы хотим поехать в Самарканд на скоростном поезде.",
+        "Shanba kuni tezyurar poyezdda Samarqandga bormoqchimiz."
+      ]
     },
     {
       "w": "сойти",
@@ -1588,7 +1928,11 @@
           "сошло",
           "сошли"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл сойти на своей остановке и уехал далеко.",
+        "O'z bekatimda tushishni unutib, uzoqqa ketib qoldim."
+      ]
     },
     {
       "w": "пройти",
@@ -1619,7 +1963,11 @@
           "прошло",
           "прошли"
         ]
-      }
+      },
+      "a2": [
+        "Нам пришлось пройти пять километров, потому что автобусов не было.",
+        "Avtobuslar bo'lmagani uchun besh kilometr piyoda yurishga to'g'ri keldi."
+      ]
     },
     {
       "w": "подвезти",
@@ -1650,7 +1998,11 @@
           "подвезло",
           "подвезли"
         ]
-      }
+      },
+      "a2": [
+        "Сосед предложил подвезти меня до работы, потому что шёл дождь.",
+        "Yomg'ir yog'ayotgani uchun qo'shnim meni ishgacha eltib qo'yishni taklif qildi."
+      ]
     },
     {
       "w": "общественный",
@@ -1662,7 +2014,11 @@
         "Men jamoat transportida yuraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Общественный транспорт в Ташкенте стал удобнее и современнее.",
+        "Toshkentda jamoat transporti qulayroq va zamonaviyroq bo'ldi."
+      ]
     },
     {
       "w": "подземный",
@@ -1674,7 +2030,11 @@
         "Bu yerda yer osti o'tish joyi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В центре построили новый подземный переход для пешеходов.",
+        "Markazda piyodalar uchun yangi yer osti o'tish joyi qurishdi."
+      ]
     },
     {
       "w": "пешеходный",
@@ -1686,7 +2046,11 @@
         "Bu piyodalar ko'chasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По пешеходной улице можно гулять без машин весь вечер.",
+        "Piyodalar ko'chasida kechqurun bo'yi mashinalarsiz sayr qilish mumkin."
+      ]
     },
     {
       "w": "ближайший",
@@ -1698,7 +2062,11 @@
         "Eng yaqin bekat qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ближайший банкомат находится в магазине, который за углом.",
+        "Eng yaqin bankomat burchakdagi do'konda joylashgan."
+      ]
     },
     {
       "w": "многолюдный",
@@ -1712,7 +2080,11 @@
       "syn": [
         "оживлённый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По субботам базар очень многолюдный, поэтому мы ходим туда утром.",
+        "Shanba kunlari bozor juda gavjum, shuning uchun u yerga ertalab boramiz."
+      ]
     },
     {
       "w": "оживлённый",
@@ -1728,6 +2100,10 @@
       ],
       "ant": [
         "тихий"
+      ],
+      "a2": [
+        "Мы живём на оживлённой улице, поэтому ночью бывает шумно.",
+        "Biz serqatnov ko'chada yashaymiz, shuning uchun kechasi shovqinli bo'ladi."
       ]
     },
     {
@@ -1742,6 +2118,10 @@
       "syn": [],
       "ant": [
         "свободный"
+      ],
+      "a2": [
+        "Все места в автобусе были заняты, и мне пришлось стоять.",
+        "Avtobusdagi barcha joylar band edi va men tik turishga majbur bo'ldim."
       ]
     },
     {
@@ -1755,7 +2135,11 @@
         "Avtobusda joy yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я нашёл свободное место у окна и сел туда.",
+        "Deraza yonida bo'sh joy topib, o'sha yerga o'tirdim."
+      ]
     },
     {
       "w": "велосипедист",
@@ -1768,7 +2152,11 @@
         "Velosipedchi tez ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Велосипедисты должны ездить по велодорожке, а не по тротуару.",
+        "Velosipedchilar trotuardan emas, velosiped yo'lagidan yurishlari kerak."
+      ]
     },
     {
       "w": "велодорожка",
@@ -1781,7 +2169,11 @@
         "Bu yerda yangi velosiped yo'lagi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вдоль канала построили длинную велодорожку, и теперь там много людей.",
+        "Kanal bo'ylab uzun velosiped yo'lagi qurishdi va endi u yerda odam ko'p."
+      ]
     },
     {
       "w": "конечная",
@@ -1794,7 +2186,11 @@
         "Bu oxirgi bekat, tushing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я уснул в автобусе и проснулся только на конечной.",
+        "Avtobusda uxlab qolib, faqat oxirgi bekatda uyg'ondim."
+      ]
     },
     {
       "w": "таксист",
@@ -1807,7 +2203,11 @@
         "Taksi haydovchisi yo'lni biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Таксист рассказал нам много интересного о старом Ташкенте.",
+        "Taksi haydovchisi bizga eski Toshkent haqida ko'p qiziqarli narsalarni aytib berdi."
+      ]
     },
     {
       "w": "фонарь",
@@ -1820,7 +2220,11 @@
         "Ko'chada fonarlar yonyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На нашей улице поставили новые фонари, и вечером стало светлее.",
+        "Ko'chamizga yangi fonarlar o'rnatishdi va kechqurun yorug'roq bo'ldi."
+      ]
     },
     {
       "w": "урна",
@@ -1833,7 +2237,11 @@
         "Axlatni axlat qutisiga tashla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мальчик не нашёл урну и положил бумажку в карман.",
+        "Bola axlat qutisini topa olmadi va qog'ozni cho'ntagiga soldi."
+      ]
     },
     {
       "w": "тупик",
@@ -1846,7 +2254,11 @@
         "Bu ko'cha — berk ko'cha."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы повернули не туда и приехали в тупик.",
+        "Noto'g'ri tomonga burilib, berk ko'chaga kelib qoldik."
+      ]
     },
     {
       "w": "сторона",
@@ -1859,7 +2271,11 @@
         "Bank u tomonda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Остановка находится на другой стороне улицы, напротив банка.",
+        "Bekat ko'chaning narigi tomonida, bankning qarshisida joylashgan."
+      ]
     },
     {
       "w": "транспортный",
@@ -1871,7 +2287,11 @@
         "Menda transport kartasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без транспортной карты в метро теперь нельзя войти.",
+        "Endi transport kartasisiz metroga kirib bo'lmaydi."
+      ]
     },
     {
       "w": "за углом",
@@ -1883,7 +2303,11 @@
         "Dorixona muyulishda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вам нужен хлеб, маленький магазин есть прямо за углом.",
+        "Agar sizga non kerak bo'lsa, muyulishda kichik do'kon bor."
+      ]
     }
   ],
   "extra": {

@@ -15,7 +15,11 @@
         "Hujjatlar kanselyariyada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Справку можно получить в канцелярии, которая работает до пяти часов.",
+        "Ma'lumotnomani soat beshgacha ishlaydigan kanselyariyadan olish mumkin."
+      ]
     },
     {
       "w": "канцтовары",
@@ -28,7 +32,11 @@
         "Biz kanselyariya mollari sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед началом года компания закупила канцтовары для всех сотрудников.",
+        "Yil boshlanishidan oldin kompaniya barcha xodimlar uchun kanselyariya mollari sotib oldi."
+      ]
     },
     {
       "w": "степлер",
@@ -41,7 +49,11 @@
         "Menga steplerni bering, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не могу скрепить документы, потому что степлер сломался.",
+        "Hujjatlarni biriktira olmayman, chunki stepler buzilib qoldi."
+      ]
     },
     {
       "w": "скрепка",
@@ -54,7 +66,11 @@
         "Menga bitta qisqich kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если нет степлера, можно соединить листы скрепкой.",
+        "Agar stepler bo'lmasa, varaqlarni qisqich bilan biriktirish mumkin."
+      ]
     },
     {
       "w": "скоба",
@@ -67,7 +83,11 @@
         "Steplerda skoba yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Купи, пожалуйста, скобы для степлера, когда пойдёшь в магазин.",
+        "Do'konga borganingda, iltimos, stepler uchun skoba sotib ol."
+      ]
     },
     {
       "w": "блокнот",
@@ -80,7 +100,11 @@
         "Men bloknotga yozyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На собрании я записал все идеи в блокнот, чтобы ничего не забыть.",
+        "Yig'ilishda hech narsani unutmaslik uchun barcha g'oyalarni bloknotga yozib oldim."
+      ]
     },
     {
       "w": "ежедневник",
@@ -93,7 +117,11 @@
         "Uchrashuvni kundalik daftarga yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без ежедневника я бы забыл половину своих встреч.",
+        "Kundalik daftarsiz uchrashuvlarimning yarmini unutib qo'ygan bo'lardim."
+      ]
     },
     {
       "w": "маркер",
@@ -106,7 +134,11 @@
         "Qizil markerni ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Маркер высох, поэтому я не смог написать план на доске.",
+        "Marker qurib qolgan edi, shuning uchun rejani doskaga yoza olmadim."
+      ]
     },
     {
       "w": "текстовыделитель",
@@ -119,7 +151,11 @@
         "So'zlarni belgilagich bilan ajratib qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я отметил текстовыделителем самые важные цифры в отчёте.",
+        "Hisobotdagi eng muhim raqamlarni matn belgilagich bilan belgiladim."
+      ]
     },
     {
       "w": "ксерокс",
@@ -132,7 +168,11 @@
         "Kseroks yana buzildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужно сделать на ксероксе две копии паспорта.",
+        "Kseroksda pasportning ikki nusxasini olishim kerak."
+      ]
     },
     {
       "w": "дырокол",
@@ -145,7 +185,11 @@
         "Teshgichimiz qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Возьми дырокол, чтобы положить эти листы в папку.",
+        "Bu varaqlarni papkaga solish uchun teshgichni ol."
+      ]
     },
     {
       "w": "шредер",
@@ -158,7 +202,11 @@
         "Eski qog'ozlarni maydalagichga tashla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старые договоры нельзя просто выбрасывать, их нужно положить в шредер.",
+        "Eski shartnomalarni shunchaki tashlab bo'lmaydi, ularni qog'oz maydalagichga solish kerak."
+      ]
     },
     {
       "w": "скоросшиватель",
@@ -171,7 +219,11 @@
         "Hujjatlarni tikgichli papkaga sol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все счета за этот месяц я подшил в синий скоросшиватель.",
+        "Shu oydagi barcha hisob-fakturalarni ko'k tikgichli papkaga tikib qo'ydim."
+      ]
     },
     {
       "w": "лоток",
@@ -184,7 +236,11 @@
         "Xatlar lotokda yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Положи подписанные документы в верхний лоток, я их потом заберу.",
+        "Imzolangan hujjatlarni yuqori lotokka qo'y, men keyin olaman."
+      ]
     },
     {
       "w": "органайзер",
@@ -197,7 +253,11 @@
         "Stolda organayzer turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купила органайзер, и теперь на столе всегда порядок.",
+        "Organayzer sotib oldim va endi stolimda doim tartib."
+      ]
     },
     {
       "w": "карандашница",
@@ -210,7 +270,11 @@
         "Ruchkalar qalamdonda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Коллеги подарили мне карандашницу в форме чайника.",
+        "Hamkasblarim menga choynak shaklidagi qalamdon sovg'a qilishdi."
+      ]
     },
     {
       "w": "пачка",
@@ -223,7 +287,11 @@
         "Bir pachka qog'oz olib kel."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За неделю мы использовали целую пачку бумаги для принтера.",
+        "Bir hafta ichida printer uchun bir pachka qog'ozni ishlatib bo'ldik."
+      ]
     },
     {
       "w": "стопка",
@@ -236,7 +304,11 @@
         "Stolda bir dasta hujjat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужно проверить эту стопку документов до конца дня.",
+        "Kun oxirigacha bu dasta hujjatlarni tekshirib chiqishim kerak."
+      ]
     },
     {
       "w": "шаблон",
@@ -249,7 +321,11 @@
         "Bu shablondan foydalan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы сделали шаблон письма, чтобы не писать его каждый раз заново.",
+        "Xatni har safar qaytadan yozmaslik uchun uning shablonini qildik."
+      ]
     },
     {
       "w": "диаграмма",
@@ -262,7 +338,11 @@
         "Diagrammaga qarang."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На диаграмме видно, что продажи в этом году выросли.",
+        "Diagrammada bu yil savdo o'sgani ko'rinib turibdi."
+      ]
     },
     {
       "w": "сотрудница",
@@ -275,7 +355,11 @@
         "Yangi xodima juda xushmuomala."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая сотрудница быстро поняла, как работает наша программа.",
+        "Yangi xodima dasturimiz qanday ishlashini tezda tushunib oldi."
+      ]
     },
     {
       "w": "начальница",
@@ -288,7 +372,11 @@
         "Boshliq bugun yaxshi kayfiyatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальница разрешила мне уйти пораньше, потому что заболел сын.",
+        "O'g'lim kasal bo'lib qolgani uchun boshlig'im menga ertaroq ketishga ruxsat berdi."
+      ]
     },
     {
       "w": "департамент",
@@ -301,7 +389,11 @@
         "U departament direktori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер перешёл в другой департамент, где зарплата выше.",
+        "Alisher maoshi yuqoriroq bo'lgan boshqa departamentga o'tdi."
+      ]
     },
     {
       "w": "приёмная",
@@ -314,7 +406,11 @@
         "Qabulxonada kuting."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Клиенты ждали в приёмной почти полчаса, пока директор был занят.",
+        "Direktor band bo'lgan paytda mijozlar qabulxonada deyarli yarim soat kutishdi."
+      ]
     },
     {
       "w": "кулер",
@@ -327,7 +423,11 @@
         "Kuler yo'lakda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Около кулера сотрудники часто обсуждают новости.",
+        "Kuler yonida xodimlar ko'pincha yangiliklarni muhokama qilishadi."
+      ]
     },
     {
       "w": "кофемашина",
@@ -340,7 +440,11 @@
         "Qahva mashinasi yana ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили новую кофемашину, и теперь все приходят на работу раньше.",
+        "Yangi qahva mashinasi sotib oldik va endi hamma ishga ertaroq keladi."
+      ]
     },
     {
       "w": "дедлайн",
@@ -353,7 +457,11 @@
         "Muddat — juma kuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если мы не успеем к дедлайну, клиент будет недоволен.",
+        "Agar muddatga ulgurmasak, mijoz norozi bo'ladi."
+      ]
     },
     {
       "w": "презентация",
@@ -366,7 +474,11 @@
         "Men taqdimot tayyorlayapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя презентация прошла хорошо, и начальник меня похвалил.",
+        "Taqdimotim yaxshi o'tdi va boshlig'im meni maqtadi."
+      ]
     },
     {
       "w": "слайд",
@@ -379,7 +491,11 @@
         "Keyingi slaydni ko'rsating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На последнем слайде я показал наши планы на следующий год.",
+        "Oxirgi slaydda kelasi yilgi rejalarimizni ko'rsatdim."
+      ]
     },
     {
       "w": "протокол",
@@ -392,7 +508,11 @@
         "Kotib bayonnoma yozyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После совещания секретарь отправила протокол всем участникам.",
+        "Majlisdan keyin kotiba bayonnomani barcha ishtirokchilarga yubordi."
+      ]
     },
     {
       "w": "заметка",
@@ -405,7 +525,11 @@
         "Men qayd yozib qo'ydim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время разговора с клиентом я делала заметки в телефоне.",
+        "Mijoz bilan suhbat paytida telefonimga qaydlar yozib oldim."
+      ]
     },
     {
       "w": "записка",
@@ -418,7 +542,11 @@
         "U stolda xat qoldirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Коллега оставил мне записку, что встреча перенесена на завтра.",
+        "Hamkasbim menga uchrashuv ertaga ko'chirilgani haqida xat qoldirdi."
+      ]
     },
     {
       "w": "бейдж",
@@ -431,7 +559,11 @@
         "Beyjingizni taqing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На конференции все гости должны носить бейдж с именем.",
+        "Konferensiyada barcha mehmonlar ismli beyj taqib yurishi kerak."
+      ]
     },
     {
       "w": "пропуск",
@@ -444,7 +576,11 @@
         "Qo'riqchiga ruxsatnomani ko'rsating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл пропуск дома, и охранник не пустил меня в здание.",
+        "Ruxsatnomamni uyda unutibman va qo'riqchi meni binoga kiritmadi."
+      ]
     },
     {
       "w": "корпоратив",
@@ -457,7 +593,11 @@
         "Juma kuni bizda korporativ bazm."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На новогоднем корпоративе наш директор пел песни под гитару.",
+        "Yangi yil korporativ bazmida direktorimiz gitara jo'rligida qo'shiq aytdi."
+      ]
     },
     {
       "w": "проходная",
@@ -470,7 +610,11 @@
         "Nazorat-o'tkazish joyida uchrashamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На проходной нужно показать пропуск или паспорт.",
+        "Nazorat-o'tkazish joyida ruxsatnoma yoki pasport ko'rsatish kerak."
+      ]
     },
     {
       "w": "бюро",
@@ -483,7 +627,11 @@
         "U tarjima byurosida ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заказали перевод документов в бюро, которое находится рядом с офисом.",
+        "Hujjatlar tarjimasini ofis yaqinidagi byurodan buyurtma qildik."
+      ]
     },
     {
       "w": "распоряжение",
@@ -496,7 +644,11 @@
         "Bu direktorning farmoyishi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По распоряжению директора в пятницу все работают до четырёх.",
+        "Direktorning farmoyishiga ko'ra juma kuni hamma soat to'rtgacha ishlaydi."
+      ]
     },
     {
       "w": "указание",
@@ -509,7 +661,11 @@
         "Men ko'rsatmalaringizni kutyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальник дал нам чёткие указания, и мы быстро закончили работу.",
+        "Boshliq bizga aniq ko'rsatmalar berdi va biz ishni tezda tugatdik."
+      ]
     },
     {
       "w": "планёрка",
@@ -522,7 +678,11 @@
         "Reja yig'ilishi soat to'qqizda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На утренней планёрке мы обсудили, кто что будет делать на этой неделе.",
+        "Ertalabki yig'ilishda bu hafta kim nima qilishini muhokama qildik."
+      ]
     },
     {
       "w": "конференц-зал",
@@ -535,7 +695,11 @@
         "Kengash konferens-zalda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Конференц-зал занят до обеда, поэтому встречу проведём позже.",
+        "Konferens-zal tushlikkacha band, shuning uchun uchrashuvni keyinroq o'tkazamiz."
+      ]
     },
     {
       "w": "переговорная",
@@ -548,7 +712,11 @@
         "Muzokaralar xonasi hozir bo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забронировал переговорную на три часа для встречи с партнёрами.",
+        "Hamkorlar bilan uchrashish uchun muzokaralar xonasini soat uchga band qildim."
+      ]
     },
     {
       "w": "видеоконференция",
@@ -561,7 +729,11 @@
         "Soat ikkida bizda videokonferensiya bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Видеоконференция с коллегами из Самарканда началась с опозданием.",
+        "Samarqanddagi hamkasblar bilan videokonferensiya kechikib boshlandi."
+      ]
     },
     {
       "w": "созвон",
@@ -574,7 +746,11 @@
         "Mening mijoz bilan qo'ng'iroqli uchrashuvim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После обеда у меня созвон с командой, поэтому я не смогу выйти.",
+        "Tushlikdan keyin jamoa bilan qo'ng'iroq orqali uchrashuvim bor, shuning uchun chiqa olmayman."
+      ]
     },
     {
       "w": "докладчик",
@@ -587,7 +763,11 @@
         "Ma'ruzachi slaydlarni ko'rsatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Докладчик говорил слишком долго, и многие начали смотреть в телефоны.",
+        "Ma'ruzachi juda uzoq gapirdi va ko'pchilik telefonlariga qaray boshladi."
+      ]
     },
     {
       "w": "подчинённый",
@@ -600,7 +780,11 @@
         "Uning qo'l ostida besh xodim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший начальник всегда слушает своих подчинённых.",
+        "Yaxshi boshliq doim qo'l ostidagi xodimlarini tinglaydi."
+      ]
     },
     {
       "w": "заместитель",
@@ -613,7 +797,11 @@
         "Direktor o'rinbosari hozir band."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока директор в отпуске, все документы подписывает его заместитель.",
+        "Direktor ta'tilda ekan, barcha hujjatlarni uning o'rinbosari imzolaydi."
+      ]
     },
     {
       "w": "отчётность",
@@ -626,7 +814,11 @@
         "Buxgalter hisobotlarni tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В конце года бухгалтерия занята отчётностью и работает допоздна.",
+        "Yil oxirida buxgalteriya hisobot bilan band va kech kechgacha ishlaydi."
+      ]
     },
     {
       "w": "отдел кадров",
@@ -638,7 +830,11 @@
         "Kadrlar bo'limi ikkinchi qavatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы взять отпуск, нужно написать заявление в отдел кадров.",
+        "Ta'til olish uchun kadrlar bo'limiga ariza yozish kerak."
+      ]
     },
     {
       "w": "повестка дня",
@@ -650,7 +846,11 @@
         "Bugungi kun tartibi qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Секретарь отправила повестку дня всем участникам ещё вчера.",
+        "Kotiba kun tartibini barcha ishtirokchilarga kechayoq yubordi."
+      ]
     },
     {
       "w": "маркерная доска",
@@ -662,7 +862,11 @@
         "Rejani markerli doskaga yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После мозгового штурма вся маркерная доска была в идеях.",
+        "Aqliy hujumdan keyin butun markerli doska g'oyalar bilan to'lgan edi."
+      ]
     },
     {
       "w": "офисный",
@@ -674,7 +878,11 @@
         "Bu ofis binosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Офисная техника у нас старая, поэтому принтер часто ломается.",
+        "Ofis texnikamiz eski, shuning uchun printer tez-tez buziladi."
+      ]
     },
     {
       "w": "канцелярский",
@@ -686,7 +894,11 @@
         "Bu kanselyariya do'koni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В канцелярском магазине рядом с офисом всё дешевле, чем в центре.",
+        "Ofis yaqinidagi kanselyariya do'konida hamma narsa markazdagidan arzonroq."
+      ]
     },
     {
       "w": "служебный",
@@ -698,7 +910,11 @@
         "Bu xizmat kirish joyi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор приехал на служебной машине, потому что его машина в ремонте.",
+        "Direktor xizmat mashinasida keldi, chunki o'z mashinasi ta'mirda."
+      ]
     },
     {
       "w": "занятой",
@@ -710,7 +926,11 @@
         "Direktor — ishi ko'p odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат такой занятой, что мы видимся только по выходным.",
+        "Akam shunchalik bandki, biz faqat dam olish kunlari ko'rishamiz."
+      ]
     },
     {
       "w": "пунктуальный",
@@ -722,7 +942,11 @@
         "U juda aniq va o'z vaqtida keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора — самый пунктуальный сотрудник, она никогда не опаздывает.",
+        "Nigora eng aniq xodim, u hech qachon kechikmaydi."
+      ]
     },
     {
       "w": "удалённый",
@@ -734,7 +958,11 @@
         "Mening ishim masofaviy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Удалённая работа удобна, но иногда мне не хватает коллег.",
+        "Masofaviy ish qulay, lekin ba'zan hamkasblarimni sog'inaman."
+      ]
     },
     {
       "w": "сверхурочный",
@@ -746,7 +974,11 @@
         "Bu ish vaqtidan tashqari ish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За сверхурочные часы компания платит в два раза больше.",
+        "Ish vaqtidan tashqari soatlar uchun kompaniya ikki baravar ko'p to'laydi."
+      ]
     },
     {
       "w": "удалённо",
@@ -758,7 +990,11 @@
         "Men masofadan ishlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у сына карантин, я работаю удалённо из дома.",
+        "O'g'limda karantin bo'lganda uydan masofadan ishlayman."
+      ]
     },
     {
       "w": "распечатывать",
@@ -789,7 +1025,11 @@
           "распечатывало",
           "распечатывали"
         ]
-      }
+      },
+      "a2": [
+        "Не надо распечатывать письма, их можно читать на экране.",
+        "Xatlarni chop etish shart emas, ularni ekranda o'qish mumkin."
+      ]
     },
     {
       "w": "скрепить",
@@ -820,7 +1060,11 @@
           "скрепило",
           "скрепили"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как отдать отчёт, надо скрепить все страницы.",
+        "Hisobotni topshirishdan oldin barcha sahifalarni biriktirish kerak."
+      ]
     },
     {
       "w": "утвердить",
@@ -851,7 +1095,11 @@
           "утвердило",
           "утвердили"
         ]
-      }
+      },
+      "a2": [
+        "Директор должен утвердить бюджет до конца месяца.",
+        "Direktor byudjetni oy oxirigacha tasdiqlashi kerak."
+      ]
     },
     {
       "w": "согласовать",
@@ -882,7 +1130,11 @@
           "согласовало",
           "согласовали"
         ]
-      }
+      },
+      "a2": [
+        "Нам нужно согласовать цену с клиентом, прежде чем подписать договор.",
+        "Shartnomani imzolashdan oldin narxni mijoz bilan kelishib olishimiz kerak."
+      ]
     },
     {
       "w": "отчитаться",
@@ -913,7 +1165,11 @@
           "отчиталось",
           "отчитались"
         ]
-      }
+      },
+      "a2": [
+        "В понедельник я должен отчитаться о результатах проекта.",
+        "Dushanba kuni loyiha natijalari haqida hisobot berishim kerak."
+      ]
     },
     {
       "w": "организовать",
@@ -944,7 +1200,11 @@
           "организовало",
           "организовали"
         ]
-      }
+      },
+      "a2": [
+        "Алишер обещал организовать встречу с новыми партнёрами из Бухары.",
+        "Alisher Buxorodagi yangi hamkorlar bilan uchrashuv tashkil qilishga va'da berdi."
+      ]
     },
     {
       "w": "составить",
@@ -975,7 +1235,11 @@
           "составило",
           "составили"
         ]
-      }
+      },
+      "a2": [
+        "Помоги мне составить список гостей для конференции.",
+        "Konferensiya uchun mehmonlar ro'yxatini tuzishga yordam ber."
+      ]
     },
     {
       "w": "составлять",
@@ -1006,7 +1270,11 @@
           "составляло",
           "составляли"
         ]
-      }
+      },
+      "a2": [
+        "Каждый понедельник я составляю план работы на неделю.",
+        "Har dushanba haftalik ish rejasini tuzaman."
+      ]
     },
     {
       "w": "выполнить",
@@ -1037,7 +1305,11 @@
           "выполнило",
           "выполнили"
         ]
-      }
+      },
+      "a2": [
+        "Мы выполнили план раньше срока и получили премию.",
+        "Rejani muddatidan oldin bajardik va mukofot oldik."
+      ]
     },
     {
       "w": "докладывать",
@@ -1068,7 +1340,11 @@
           "докладывало",
           "докладывали"
         ]
-      }
+      },
+      "a2": [
+        "Каждую пятницу менеджеры докладывают директору о продажах.",
+        "Har juma menejerlar direktorga savdo haqida axborot berishadi."
+      ]
     },
     {
       "w": "корректор",
@@ -1081,7 +1357,11 @@
         "Xatoni korrektor bilan tuzat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В документе была ошибка, но я исправил её корректором.",
+        "Hujjatda xato bor edi, lekin uni korrektor bilan tuzatdim."
+      ]
     },
     {
       "w": "папка-регистратор",
@@ -1094,7 +1374,11 @@
         "Registrator papkani javonga qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все договоры за прошлый год лежат в этой папке-регистраторе.",
+        "O'tgan yilgi barcha shartnomalar shu registrator papkada turibdi."
+      ]
     },
     {
       "w": "офис-менеджер",
@@ -1107,7 +1391,11 @@
         "Ofis-menejer suv buyurtma qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Офис-менеджер заказывает воду и бумагу, когда они заканчиваются.",
+        "Ofis-menejer suv va qog'oz tugaganda ularni buyurtma qiladi."
+      ]
     },
     {
       "w": "кадровик",
@@ -1120,7 +1408,11 @@
         "Kadrlar xodimi hujjatlarimni tekshirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кадровик сказал, что мне нужно принести ещё одну фотографию.",
+        "Kadrlar bo'limi xodimi yana bitta surat olib kelishim kerakligini aytdi."
+      ]
     },
     {
       "w": "отгул",
@@ -1133,7 +1425,11 @@
         "Ertaga men bir kunga javob olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я работал в субботу, поэтому взял отгул в понедельник.",
+        "Shanba kuni ishladim, shuning uchun dushanba kuni javob oldim."
+      ]
     },
     {
       "w": "пятиминутка",
@@ -1146,7 +1442,11 @@
         "Ertalab bizda qisqa yig'ilish bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утренняя пятиминутка опять длилась целый час.",
+        "Ertalabki qisqa yig'ilish yana bir soat davom etdi."
+      ]
     },
     {
       "w": "брифинг",
@@ -1159,7 +1459,11 @@
         "Brifing soat o'nda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После брифинга журналисты задали министру много вопросов.",
+        "Brifingdan keyin jurnalistlar vazirga ko'p savollar berishdi."
+      ]
     },
     {
       "w": "оргтехника",
@@ -1172,7 +1476,11 @@
         "Ofis texnikasi yo'lakda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нам нужно купить новую оргтехнику, потому что старая работает медленно.",
+        "Yangi ofis texnikasi sotib olishimiz kerak, chunki eskisi sekin ishlaydi."
+      ]
     },
     {
       "w": "факс",
@@ -1185,7 +1493,11 @@
         "Hujjatni faks orqali yuboring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше договоры отправляли по факсу, а теперь — по электронной почте.",
+        "Ilgari shartnomalar faks orqali yuborilardi, endi esa elektron pochta orqali."
+      ]
     },
     {
       "w": "ламинатор",
@@ -1198,7 +1510,11 @@
         "Laminator tez qiziydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сделал пропуска для гостей и положил их в ламинатор.",
+        "Mehmonlar uchun ruxsatnomalar tayyorlab, ularni laminatorga soldim."
+      ]
     },
     {
       "w": "канцелярская кнопка",
@@ -1210,7 +1526,11 @@
         "Varaqni knopka bilan mahkamla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я прикрепил объявление к доске канцелярскими кнопками.",
+        "E'lonni doskaga knopkalar bilan mahkamladim."
+      ]
     },
     {
       "w": "бумага для принтера",
@@ -1222,7 +1542,11 @@
         "Printer uchun qog'oz sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бумага для принтера закончилась, поэтому я не смог распечатать договор.",
+        "Printer qog'ozi tugab qoldi, shuning uchun shartnomani chop eta olmadim."
+      ]
     },
     {
       "w": "офисное кресло",
@@ -1234,7 +1558,11 @@
         "Bu qulay ofis kreslosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После того как я купил новое офисное кресло, спина болит меньше.",
+        "Yangi ofis kreslosi sotib olganimdan keyin belim kamroq og'riydi."
+      ]
     },
     {
       "w": "ящик стола",
@@ -1246,7 +1574,11 @@
         "Kalitlar stol tortmasida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил важные документы в ящик стола и закрыл его на ключ.",
+        "Muhim hujjatlarni stol tortmasiga solib, uni kalit bilan qulfladim."
+      ]
     },
     {
       "w": "назначить встречу",
@@ -1258,7 +1590,11 @@
         "Keling, uchrashuv belgilaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Секретарь позвонила, чтобы назначить встречу на четверг.",
+        "Kotiba payshanbaga uchrashuv belgilash uchun qo'ng'iroq qildi."
+      ]
     },
     {
       "w": "перенести встречу",
@@ -1270,7 +1606,11 @@
         "Biz uchrashuvni boshqa vaqtga ko'chirdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Можно перенести встречу на завтра? Сегодня я не успеваю.",
+        "Uchrashuvni ertaga ko'chirsak bo'ladimi? Bugun ulgurmayapman."
+      ]
     },
     {
       "w": "служебная записка",
@@ -1282,7 +1622,11 @@
         "Xizmat xatini yozing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальник попросил написать служебную записку о том, почему проект задерживается.",
+        "Boshliq loyiha nima uchun kechikayotgani haqida xizmat xati yozishni so'radi."
+      ]
     },
     {
       "w": "рабочее время",
@@ -1294,7 +1638,11 @@
         "Ish vaqti — to'qqizdan oltigacha."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В рабочее время нельзя долго разговаривать по личному телефону.",
+        "Ish vaqtida shaxsiy telefonda uzoq gaplashish mumkin emas."
+      ]
     },
     {
       "w": "мозговой штурм",
@@ -1306,7 +1654,11 @@
         "Keling, aqliy hujum o'tkazamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время мозгового штурма каждый мог предложить любую идею.",
+        "Aqliy hujum paytida har kim istalgan g'oyani taklif qilishi mumkin edi."
+      ]
     },
     {
       "w": "годовой отчёт",
@@ -1318,7 +1670,11 @@
         "Yillik hisobot tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Годовой отчёт показал, что компания заработала больше, чем в прошлом году.",
+        "Yillik hisobot kompaniya o'tgan yilgidan ko'ra ko'proq daromad qilganini ko'rsatdi."
+      ]
     },
     {
       "w": "настольная лампа",
@@ -1330,7 +1686,11 @@
         "Stol chirog'ini yoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я работаю до вечера, поэтому мне нужна яркая настольная лампа.",
+        "Kechgacha ishlayman, shuning uchun menga yorqin stol chirog'i kerak."
+      ]
     },
     {
       "w": "канцелярский нож",
@@ -1342,7 +1702,11 @@
         "Qutini kanselyariya pichog'i bilan och."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Будь осторожен с канцелярским ножом, он очень острый.",
+        "Kanselyariya pichog'i bilan ehtiyot bo'l, u juda o'tkir."
+      ]
     },
     {
       "w": "отчётный",
@@ -1354,7 +1718,11 @@
         "Bu hisobot davri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В отчётный период бухгалтеры работают даже по субботам.",
+        "Hisobot davrida buxgalterlar hatto shanba kunlari ham ishlashadi."
+      ]
     },
     {
       "w": "совещаться",
@@ -1385,7 +1753,11 @@
           "совещалось",
           "совещались"
         ]
-      }
+      },
+      "a2": [
+        "Руководители совещались два часа, но так и не приняли решение.",
+        "Rahbarlar ikki soat maslahatlashishdi, lekin baribir qaror qabul qilishmadi."
+      ]
     },
     {
       "w": "согласовывать",
@@ -1416,7 +1788,11 @@
           "согласовывало",
           "согласовывали"
         ]
-      }
+      },
+      "a2": [
+        "Мы долго согласовывали дизайн, потому что клиент всё время менял мнение.",
+        "Dizaynni uzoq vaqt muvofiqlashtirdik, chunki mijoz doim fikrini o'zgartirardi."
+      ]
     },
     {
       "w": "организовывать",
@@ -1447,7 +1823,11 @@
           "организовывало",
           "организовывали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше праздники в офисе организовывала Нигора, а теперь — я.",
+        "Ilgari ofisdagi bayramlarni Nigora tashkil qilardi, endi esa men."
+      ]
     },
     {
       "w": "отчитываться",
@@ -1478,7 +1858,11 @@
           "отчитывалось",
           "отчитывались"
         ]
-      }
+      },
+      "a2": [
+        "Мне не нравится отчитываться каждый день, это занимает много времени.",
+        "Har kuni hisobot berish menga yoqmaydi, bu ko'p vaqt oladi."
+      ]
     },
     {
       "w": "доложить",
@@ -1509,7 +1893,11 @@
           "доложило",
           "доложили"
         ]
-      }
+      },
+      "a2": [
+        "Если что-то случится, сразу доложите мне по телефону.",
+        "Agar biror narsa yuz bersa, darhol menga telefon orqali ma'lum qiling."
+      ]
     },
     {
       "w": "подчинённая",
@@ -1522,7 +1910,11 @@
         "U mening qo'l ostimdagi xodima."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя подчинённая предложила хорошую идею, и мы её использовали.",
+        "Qo'l ostimdagi xodima yaxshi g'oya taklif qildi va biz undan foydalandik."
+      ]
     },
     {
       "w": "референт",
@@ -1535,7 +1927,11 @@
         "Referent hujjatlarni tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Референт директора проверяет все письма, прежде чем отдать их ему.",
+        "Direktorning referenti barcha xatlarni unga berishdan oldin tekshiradi."
+      ]
     },
     {
       "w": "клерк",
@@ -1548,7 +1944,11 @@
         "U bankdagi oddiy klerk."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Клерк в банке попросил меня подождать десять минут.",
+        "Bankdagi klerk mendan o'n daqiqa kutib turishimni so'radi."
+      ]
     },
     {
       "w": "регламент",
@@ -1561,7 +1961,11 @@
         "Kengash reglamentiga rioya qiling."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По регламенту каждый докладчик может говорить не больше десяти минут.",
+        "Reglamentga ko'ra har bir ma'ruzachi o'n daqiqadan ko'p gapira olmaydi."
+      ]
     },
     {
       "w": "табель",
@@ -1574,7 +1978,11 @@
         "Buxgalter tabelni to'ldiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты не отметишься в табеле, тебе не заплатят за этот день.",
+        "Agar tabelda belgilanmasang, senga shu kun uchun pul to'lashmaydi."
+      ]
     },
     {
       "w": "шариковая ручка",
@@ -1586,7 +1994,11 @@
         "Menda ko'k sharikli ruchka bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Документы нужно подписывать синей шариковой ручкой, а не карандашом.",
+        "Hujjatlarni qalam bilan emas, ko'k sharikli ruchka bilan imzolash kerak."
+      ]
     },
     {
       "w": "отдел продаж",
@@ -1598,7 +2010,11 @@
         "Savdo bo'limi birinchi qavatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В отделе продаж работают молодые и энергичные люди.",
+        "Savdo bo'limida yosh va g'ayratli odamlar ishlaydi."
+      ]
     },
     {
       "w": "рабочая неделя",
@@ -1610,7 +2026,11 @@
         "Ish haftasi tugadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта рабочая неделя была очень трудной, и я хочу отдохнуть.",
+        "Bu ish haftasi juda og'ir bo'ldi va men dam olmoqchiman."
+      ]
     },
     {
       "w": "офисный работник",
@@ -1622,7 +2042,11 @@
         "Men ofis xodimiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Офисный работник много сидит, поэтому ему нужно больше двигаться.",
+        "Ofis xodimi ko'p o'tiradi, shuning uchun unga ko'proq harakat qilish kerak."
+      ]
     }
   ],
   "extra": {}

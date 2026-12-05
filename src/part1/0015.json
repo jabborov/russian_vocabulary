@@ -15,7 +15,11 @@
         "Akam muhandis."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После университета Алишер стал инженером на большом заводе.",
+        "Universitetdan keyin Alisher katta zavodda muhandis bo'ldi."
+      ]
     },
     {
       "w": "водитель",
@@ -30,7 +34,11 @@
       "syn": [
         "шофёр"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель автобуса сказал, что следующая остановка — базар.",
+        "Avtobus haydovchisi keyingi bekat bozor ekanini aytdi."
+      ]
     },
     {
       "w": "повар",
@@ -43,7 +51,11 @@
         "Oshpaz sho'rva tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Повар в этом ресторане готовит самый вкусный плов в Ташкенте.",
+        "Bu restorandagi oshpaz Toshkentdagi eng mazali palovni pishiradi."
+      ]
     },
     {
       "w": "продавец",
@@ -56,7 +68,11 @@
         "Sotuvchi do'konda ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец посоветовал мне купить куртку подешевле.",
+        "Sotuvchi menga arzonroq kurtka olishni maslahat berdi."
+      ]
     },
     {
       "w": "полицейский",
@@ -69,7 +85,11 @@
         "Politsiyachi ko'chada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полицейский объяснил туристам, как дойти до метро.",
+        "Politsiyachi sayyohlarga metroga qanday borishni tushuntirdi."
+      ]
     },
     {
       "w": "строитель",
@@ -82,7 +102,11 @@
         "Quruvchi uy quryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Строители закончат новую школу к сентябрю.",
+        "Quruvchilar yangi maktabni sentyabrgacha qurib bitkazishadi."
+      ]
     },
     {
       "w": "программист",
@@ -95,7 +119,11 @@
         "U dasturchi bo'lib ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя сестра хочет стать программистом, потому что любит компьютеры.",
+        "Opam dasturchi bo'lmoqchi, chunki u kompyuterlarni yaxshi ko'radi."
+      ]
     },
     {
       "w": "юрист",
@@ -110,7 +138,11 @@
       "syn": [
         "адвокат"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед покупкой квартиры нужно поговорить с юристом.",
+        "Kvartira sotib olishdan oldin yurist bilan gaplashish kerak."
+      ]
     },
     {
       "w": "бухгалтер",
@@ -123,7 +155,11 @@
         "Buxgalter pul sanayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш бухгалтер всегда платит зарплату вовремя.",
+        "Bizning buxgalterimiz har doim maoshni o'z vaqtida to'laydi."
+      ]
     },
     {
       "w": "медсестра",
@@ -136,7 +172,11 @@
         "Hamshira shifokorga yordam beryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Медсестра измерила мне температуру и дала таблетку.",
+        "Hamshira haroratimni o'lchadi va menga tabletka berdi."
+      ]
     },
     {
       "w": "парикмахер",
@@ -149,7 +189,11 @@
         "Sartarosh soch olyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я ходил к новому парикмахеру, и он хорошо меня постриг.",
+        "Kecha men yangi sartaroshga bordim va u sochimni yaxshi oldi."
+      ]
     },
     {
       "w": "журналист",
@@ -162,7 +206,11 @@
         "Jurnalist maqola yozyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Журналист взял интервью у известного футболиста.",
+        "Jurnalist mashhur futbolchidan intervyu oldi."
+      ]
     },
     {
       "w": "переводчик",
@@ -175,7 +223,11 @@
         "Men tarjimon bo'lib ishlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На встрече нам был нужен переводчик с английского языка.",
+        "Uchrashuvda bizga ingliz tilidan tarjimon kerak edi."
+      ]
     },
     {
       "w": "менеджер",
@@ -188,7 +240,11 @@
         "Menejer hozir ofisda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Менеджер позвонил клиенту и рассказал о новых ценах.",
+        "Menejer mijozga qo'ng'iroq qilib, yangi narxlar haqida aytdi."
+      ]
     },
     {
       "w": "директор",
@@ -201,7 +257,11 @@
         "Maktab direktori juda qattiqqo'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор компании проведёт собрание в понедельник утром.",
+        "Kompaniya direktori dushanba kuni ertalab yig'ilish o'tkazadi."
+      ]
     },
     {
       "w": "секретарь",
@@ -214,7 +274,11 @@
         "Kotiba qo'ng'iroqlarga javob beryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Секретарь записала меня на встречу на пятницу.",
+        "Kotiba meni juma kuniga uchrashuvga yozib qo'ydi."
+      ]
     },
     {
       "w": "рабочий",
@@ -227,7 +291,11 @@
         "Ishchilar ko'prik quryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие на этом заводе начинают смену в семь часов.",
+        "Bu zavoddagi ishchilar smenani soat yettida boshlashadi."
+      ]
     },
     {
       "w": "фермер",
@@ -240,7 +308,11 @@
         "Fermer qishloqda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фермер продаёт свежие овощи на базаре каждую субботу.",
+        "Fermer har shanba bozorda yangi sabzavot sotadi."
+      ]
     },
     {
       "w": "пилот",
@@ -253,7 +325,11 @@
         "Uchuvchi samolyotni boshqaryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пилот сказал, что самолёт прилетит в Самарканд через час.",
+        "Uchuvchi samolyot Samarqandga bir soatdan keyin yetib borishini aytdi."
+      ]
     },
     {
       "w": "учёный",
@@ -266,7 +342,11 @@
         "Bobom olim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот учёный много лет изучал историю Бухары.",
+        "Bu olim ko'p yillar Buxoro tarixini o'rgangan."
+      ]
     },
     {
       "w": "почтальон",
@@ -279,7 +359,11 @@
         "Pochtachi xatlarni olib keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Почтальон не пришёл сегодня, потому что был праздник.",
+        "Bugun pochtachi kelmadi, chunki bayram edi."
+      ]
     },
     {
       "w": "пожарный",
@@ -292,7 +376,11 @@
         "O't o'chiruvchi olovni o'chiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пожарные быстро приехали и спасли кошку с дерева.",
+        "O't o'chiruvchilar tez yetib kelib, mushukni daraxtdan qutqarishdi."
+      ]
     },
     {
       "w": "механик",
@@ -305,7 +393,11 @@
         "Mexanik mashinani tuzatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Механик сказал, что машина будет готова завтра.",
+        "Mexanik mashina ertaga tayyor bo'lishini aytdi."
+      ]
     },
     {
       "w": "электрик",
@@ -318,7 +410,11 @@
         "Bizga elektrik kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда в доме нет света, мы звоним электрику.",
+        "Uyda chiroq o'chganda, biz elektrikka qo'ng'iroq qilamiz."
+      ]
     },
     {
       "w": "охранник",
@@ -331,7 +427,11 @@
         "Qo'riqchi eshik oldida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Охранник не пустил нас в здание без пропуска.",
+        "Qo'riqchi bizni ruxsatnomasiz binoga kiritmadi."
+      ]
     },
     {
       "w": "архитектор",
@@ -344,7 +444,11 @@
         "Me'mor yangi uyni chizyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Архитектор, который построил этот театр, жил в Ташкенте.",
+        "Bu teatrni qurgan me'mor Toshkentda yashagan."
+      ]
     },
     {
       "w": "бизнесмен",
@@ -357,7 +461,11 @@
         "Uning otasi tadbirkor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодой бизнесмен открыл в нашем районе новое кафе.",
+        "Yosh tadbirkor bizning mahallamizda yangi kafe ochdi."
+      ]
     },
     {
       "w": "преподаватель",
@@ -370,7 +478,11 @@
         "U universitetda o'qituvchi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш преподаватель объясняет грамматику лучше, чем учебник.",
+        "O'qituvchimiz grammatikani darslikdan yaxshiroq tushuntiradi."
+      ]
     },
     {
       "w": "военный",
@@ -383,7 +495,11 @@
         "Amakim harbiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец Нигоры был военным и часто переезжал в другие города.",
+        "Nigoraning otasi harbiy bo'lgan va tez-tez boshqa shaharlarga ko'chgan."
+      ]
     },
     {
       "w": "дизайнер",
@@ -396,7 +512,11 @@
         "U dizayner bo'lib ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дизайнер предложил покрасить стены в светлый цвет.",
+        "Dizayner devorlarni och rangga bo'yashni taklif qildi."
+      ]
     },
     {
       "w": "уборщица",
@@ -409,7 +529,11 @@
         "Farrosh pol yuvyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Уборщица приходит в офис вечером, когда все уходят домой.",
+        "Farrosh ayol hamma uyga ketgach, kechqurun ofisga keladi."
+      ]
     },
     {
       "w": "завод",
@@ -424,7 +548,11 @@
       "syn": [
         "фабрика"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше на этом заводе делали машины, а теперь автобусы.",
+        "Avval bu zavodda mashinalar ishlab chiqarilardi, endi esa avtobuslar."
+      ]
     },
     {
       "w": "фабрика",
@@ -439,7 +567,11 @@
       "syn": [
         "завод"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя тётя двадцать лет работала на текстильной фабрике.",
+        "Xolam yigirma yil to'qimachilik fabrikasida ishlagan."
+      ]
     },
     {
       "w": "ферма",
@@ -452,7 +584,11 @@
         "Bobomning fermasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы поедем на ферму к дедушке и будем помогать ему.",
+        "Yozda biz bobomning fermasiga borib, unga yordam beramiz."
+      ]
     },
     {
       "w": "мастерская",
@@ -465,7 +601,11 @@
         "Otam hozir ustaxonada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я отнёс сломанный велосипед в мастерскую рядом с домом.",
+        "Men singan velosipedni uy yonidagi ustaxonaga olib bordim."
+      ]
     },
     {
       "w": "коллега",
@@ -478,7 +618,11 @@
         "Bu mening hamkasbim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мои коллеги подарили мне цветы на день рождения.",
+        "Hamkasblarim tug'ilgan kunimda menga gul sovg'a qilishdi."
+      ]
     },
     {
       "w": "начальник",
@@ -491,7 +635,11 @@
         "Mening boshlig'im mehribon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальник разрешил мне уйти с работы пораньше.",
+        "Boshliq menga ishdan ertaroq ketishga ruxsat berdi."
+      ]
     },
     {
       "w": "специальность",
@@ -504,7 +652,11 @@
         "Mutaxassisliging nima?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выбрал эту специальность, потому что люблю математику.",
+        "Men bu mutaxassislikni tanladim, chunki matematikani yaxshi ko'raman."
+      ]
     },
     {
       "w": "опыт",
@@ -517,7 +669,11 @@
         "Uning tajribasi katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для этой работы нужен опыт не меньше двух лет.",
+        "Bu ish uchun kamida ikki yillik tajriba kerak."
+      ]
     },
     {
       "w": "должность",
@@ -530,7 +686,11 @@
         "Bu yaxshi lavozim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В прошлом году Алишер получил новую должность в банке.",
+        "O'tgan yili Alisher bankda yangi lavozimga ega bo'ldi."
+      ]
     },
     {
       "w": "строить",
@@ -561,7 +721,11 @@
           "строило",
           "строили"
         ]
-      }
+      },
+      "a2": [
+        "В нашем районе сейчас строят большой торговый центр.",
+        "Hozir mahallamizda katta savdo markazi qurilyapti."
+      ]
     },
     {
       "w": "переводить",
@@ -592,7 +756,11 @@
           "переводило",
           "переводили"
         ]
-      }
+      },
+      "a2": [
+        "Нигора переводит книги с русского языка на узбекский.",
+        "Nigora kitoblarni rus tilidan o'zbek tiliga tarjima qiladi."
+      ]
     },
     {
       "w": "чинить",
@@ -625,7 +793,11 @@
           "чинило",
           "чинили"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка умеет чинить часы, хотя он не мастер.",
+        "Bobom usta bo'lmasa ham, soatlarni tuzata oladi."
+      ]
     },
     {
       "w": "ремонтировать",
@@ -658,7 +830,11 @@
           "ремонтировало",
           "ремонтировали"
         ]
-      }
+      },
+      "a2": [
+        "Дорогу ремонтировали всё лето, поэтому мы ездили по другой улице.",
+        "Yo'l butun yoz ta'mirlandi, shuning uchun biz boshqa ko'chadan yurdik."
+      ]
     },
     {
       "w": "управлять",
@@ -689,7 +865,11 @@
           "управляло",
           "управляли"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы управлять самолётом, нужно долго учиться.",
+        "Samolyotni boshqarish uchun uzoq o'qish kerak."
+      ]
     },
     {
       "w": "стричь",
@@ -720,7 +900,11 @@
           "стригло",
           "стригли"
         ]
-      }
+      },
+      "a2": [
+        "Мама сама стрижёт младшего брата, потому что это дешевле.",
+        "Onam ukamning sochini o'zi oladi, chunki bu arzonroq."
+      ]
     },
     {
       "w": "шить",
@@ -751,7 +935,11 @@
           "шило",
           "шили"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка научила меня шить, когда я была маленькой.",
+        "Kichkinaligimda buvim menga tikishni o'rgatgan."
+      ]
     },
     {
       "w": "служить",
@@ -782,7 +970,11 @@
           "служило",
           "служили"
         ]
-      }
+      },
+      "a2": [
+        "Мой старший брат служил в армии два года.",
+        "Akam armiyada ikki yil xizmat qilgan."
+      ]
     },
     {
       "w": "стать",
@@ -813,7 +1005,11 @@
           "стало",
           "стали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я вырасту, я хочу стать пилотом.",
+        "Katta bo'lganimda, men uchuvchi bo'lishni xohlayman."
+      ]
     },
     {
       "w": "зарабатывать",
@@ -844,7 +1040,11 @@
           "зарабатывало",
           "зарабатывали"
         ]
-      }
+      },
+      "a2": [
+        "В новом месте он зарабатывает больше, чем раньше.",
+        "Yangi joyda u avvalgidan ko'proq pul topadi."
+      ]
     },
     {
       "w": "охранять",
@@ -875,7 +1075,11 @@
           "охраняло",
           "охраняли"
         ]
-      }
+      },
+      "a2": [
+        "Ночью музей охраняют два человека.",
+        "Kechasi muzeyni ikki kishi qo'riqlaydi."
+      ]
     },
     {
       "w": "опытный",
@@ -889,6 +1093,10 @@
       "syn": [],
       "ant": [
         "неопытный"
+      ],
+      "a2": [
+        "Нам нужен более опытный водитель для дальней дороги.",
+        "Uzoq yo'l uchun bizga tajribaliroq haydovchi kerak."
       ]
     },
     {
@@ -901,7 +1109,11 @@
         "U professional oshpaz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свадебные фото делал профессиональный фотограф из Самарканда.",
+        "To'y suratlarini Samarqandlik professional fotograf olgan."
+      ]
     },
     {
       "w": "безработный",
@@ -913,7 +1125,11 @@
         "Qo'shnim hozir ishsiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он был безработным три месяца, но потом нашёл хорошую работу.",
+        "U uch oy ishsiz bo'ldi, lekin keyin yaxshi ish topdi."
+      ]
     },
     {
       "w": "доктор",
@@ -928,7 +1144,11 @@
       "syn": [
         "врач"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Доктор сказал, что мне нужно больше отдыхать.",
+        "Shifokor menga ko'proq dam olish kerakligini aytdi."
+      ]
     },
     {
       "w": "стоматолог",
@@ -941,7 +1161,11 @@
         "Stomatolog tishlarni davolaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если болит зуб, надо сразу идти к стоматологу.",
+        "Agar tish og'risa, darhol stomatologga borish kerak."
+      ]
     },
     {
       "w": "кассир",
@@ -954,7 +1178,11 @@
         "Kassir qaytimni beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кассир попросила меня показать паспорт.",
+        "Kassir ayol mendan pasportimni ko'rsatishni so'radi."
+      ]
     },
     {
       "w": "банкир",
@@ -967,7 +1195,11 @@
         "Uning otasi bankir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Банкир объяснил нам, как открыть счёт в банке.",
+        "Bankir bizga bankda hisob raqamini qanday ochishni tushuntirdi."
+      ]
     },
     {
       "w": "сантехник",
@@ -980,7 +1212,11 @@
         "Santexnik jo'mrakni tuzatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сантехник придёт завтра утром, чтобы починить трубу.",
+        "Santexnik quvurni tuzatish uchun ertaga ertalab keladi."
+      ]
     },
     {
       "w": "плотник",
@@ -995,7 +1231,11 @@
       "syn": [
         "столяр"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плотник сделал для нас деревянную дверь за неделю.",
+        "Duradgor bizga bir haftada yog'och eshik yasab berdi."
+      ]
     },
     {
       "w": "столяр",
@@ -1010,7 +1250,11 @@
       "syn": [
         "плотник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заказали у столяра шкаф, который подходит к нашей кухне.",
+        "Biz duradgordan oshxonamizga mos keladigan shkaf buyurtma qildik."
+      ]
     },
     {
       "w": "слесарь",
@@ -1023,7 +1267,11 @@
         "Chilangar zavodda ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Слесарь поменял замок, потому что мы потеряли ключ.",
+        "Chilangar qulfni almashtirdi, chunki biz kalitni yo'qotib qo'ygan edik."
+      ]
     },
     {
       "w": "сварщик",
@@ -1036,7 +1284,11 @@
         "Payvandchi niqobda ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сварщик должен всегда работать в специальной маске.",
+        "Payvandchi doim maxsus niqobda ishlashi kerak."
+      ]
     },
     {
       "w": "кузнец",
@@ -1049,7 +1301,11 @@
         "Temirchi temir bilan ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В старом городе ещё работает кузнец, который делает ножи.",
+        "Eski shaharda pichoq yasaydigan temirchi hali ham ishlaydi."
+      ]
     },
     {
       "w": "сапожник",
@@ -1062,7 +1318,11 @@
         "Etikdo'z poyabzal tuzatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сапожник починил мои старые туфли, и теперь они как новые.",
+        "Etikdo'z eski tuflilarimni tuzatdi, endi ular yangidek."
+      ]
     },
     {
       "w": "пекарь",
@@ -1075,7 +1335,11 @@
         "Novvoy non yopadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пекарь встаёт в четыре часа, чтобы испечь свежие лепёшки.",
+        "Novvoy yangi non yopish uchun soat to'rtda turadi."
+      ]
     },
     {
       "w": "мясник",
@@ -1088,7 +1352,11 @@
         "Qassob go'sht sotadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На базаре мясник выбрал для нас хорошее мясо для плова.",
+        "Bozorda qassob bizga palov uchun yaxshi go'sht tanlab berdi."
+      ]
     },
     {
       "w": "водолаз",
@@ -1101,7 +1369,11 @@
         "G'avvos suv ostida ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водолаз нашёл на дне озера старую лодку.",
+        "G'avvos ko'l tubidan eski qayiq topdi."
+      ]
     },
     {
       "w": "шофёр",
@@ -1116,7 +1388,11 @@
       "syn": [
         "водитель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шофёр ждал нас у гостиницы больше часа.",
+        "Shofyor bizni mehmonxona oldida bir soatdan ko'proq kutdi."
+      ]
     },
     {
       "w": "курьер",
@@ -1129,7 +1405,11 @@
         "Kuryer posilkani olib keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Курьер обещал привезти заказ до шести часов вечера.",
+        "Kuryer buyurtmani kechki soat oltigacha olib kelishga va'da berdi."
+      ]
     },
     {
       "w": "грузчик",
@@ -1142,7 +1422,11 @@
         "Hammol og'ir yashikni ko'tarib ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы переезжали, нам помогали три грузчика.",
+        "Biz ko'chib o'tganimizda, bizga uchta hammol yordam berdi."
+      ]
     },
     {
       "w": "дворник",
@@ -1155,7 +1439,11 @@
         "Farrosh ko'chani supuryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой дворник рано утром убирает снег во дворе.",
+        "Qishda farrosh ertalab barvaqt hovlidagi qorni tozalaydi."
+      ]
     },
     {
       "w": "лесник",
@@ -1168,7 +1456,11 @@
         "O'rmonchi o'rmonda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лесник рассказал нам, какие звери живут в этом лесу.",
+        "O'rmonchi bizga bu o'rmonda qanday hayvonlar yashashini aytib berdi."
+      ]
     },
     {
       "w": "экскурсовод",
@@ -1183,7 +1475,11 @@
       "syn": [
         "гид"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экскурсовод интересно рассказывал нам об истории Хивы.",
+        "Gid bizga Xiva tarixi haqida qiziqarli gapirib berdi."
+      ]
     },
     {
       "w": "дальнобойщик",
@@ -1196,7 +1492,11 @@
         "Uzoq yo'l haydovchisi uzoq vaqt yo'lda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дальнобойщик иногда не бывает дома целую неделю.",
+        "Uzoq yo'l haydovchisi ba'zan butun bir hafta uyda bo'lmaydi."
+      ]
     },
     {
       "w": "няня",
@@ -1209,7 +1509,11 @@
         "Enaga bola bilan sayr qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока родители на работе, с детьми сидит няня.",
+        "Ota-onalar ishda ekanida, bolalarga enaga qaraydi."
+      ]
     },
     {
       "w": "воспитатель",
@@ -1222,7 +1526,11 @@
         "Tarbiyachi bolalar bog'chasida ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Воспитатель сказала, что наш сын хорошо рисует.",
+        "Tarbiyachi o'g'limiz yaxshi rasm chizishini aytdi."
+      ]
     },
     {
       "w": "сторож",
@@ -1237,7 +1545,11 @@
       "syn": [
         "охранник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сторож закрыл ворота школы в десять часов вечера.",
+        "Qorovul maktab darvozasini kechki soat o'nda yopdi."
+      ]
     },
     {
       "w": "вахтёр",
@@ -1250,7 +1562,11 @@
         "Vaxtyor kirish oldida o'tiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вахтёр в общежитии знает всех студентов по имени.",
+        "Yotoqxonadagi vaxtyor barcha talabalarni ismidan taniydi."
+      ]
     },
     {
       "w": "консультант",
@@ -1263,7 +1579,11 @@
         "Maslahatchi menga yordam berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Консультант в магазине помог мне выбрать недорогой телефон.",
+        "Do'kondagi maslahatchi menga arzon telefon tanlashga yordam berdi."
+      ]
     },
     {
       "w": "аналитик",
@@ -1276,7 +1596,11 @@
         "Tahlilchi raqamlar bilan ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аналитик подготовил отчёт о продажах за прошлый месяц.",
+        "Tahlilchi o'tgan oydagi savdolar haqida hisobot tayyorladi."
+      ]
     },
     {
       "w": "психолог",
@@ -1289,7 +1613,11 @@
         "Psixolog diqqat bilan tinglaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей школе работает психолог, к которому можно прийти с вопросом.",
+        "Maktabimizda psixolog ishlaydi, unga savol bilan murojaat qilish mumkin."
+      ]
     },
     {
       "w": "фармацевт",
@@ -1302,7 +1630,11 @@
         "Farmatsevt dorixonada ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фармацевт объяснила, как правильно принимать лекарство.",
+        "Farmatsevt dorini qanday to'g'ri ichishni tushuntirdi."
+      ]
     },
     {
       "w": "маркетолог",
@@ -1315,7 +1647,11 @@
         "Marketolog bozorni o'rganadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Маркетолог предложил делать больше рекламы в интернете.",
+        "Marketolog internetda ko'proq reklama qilishni taklif qildi."
+      ]
     },
     {
       "w": "риелтор",
@@ -1328,7 +1664,11 @@
         "Rieltor bizga kvartirani ko'rsatdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Риелтор нашёл нам квартиру ближе к центру города.",
+        "Rieltor bizga shahar markaziga yaqinroq kvartira topib berdi."
+      ]
     },
     {
       "w": "служащий",
@@ -1341,7 +1681,11 @@
         "U bank xizmatchisi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Служащие банка работают с девяти до шести.",
+        "Bank xizmatchilari to'qqizdan oltigacha ishlaydi."
+      ]
     },
     {
       "w": "массажист",
@@ -1354,7 +1698,11 @@
         "Massajchi massaj qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тренировки футболистам помогает массажист.",
+        "Mashg'ulotdan keyin futbolchilarga massajchi yordam beradi."
+      ]
     },
     {
       "w": "флорист",
@@ -1367,7 +1715,11 @@
         "Florist guldasta tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Флорист сделал красивый букет для свадьбы моей сестры.",
+        "Florist opamning to'yi uchun chiroyli guldasta tayyorladi."
+      ]
     },
     {
       "w": "кондитер",
@@ -1380,7 +1732,11 @@
         "Qandolatchi tort pishiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кондитер испёк большой торт на юбилей дедушки.",
+        "Qandolatchi bobomning yubileyi uchun katta tort pishirdi."
+      ]
     },
     {
       "w": "бармен",
@@ -1393,7 +1749,11 @@
         "Barmen qahva tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бармен в этом кафе знает, какой чай я люблю.",
+        "Bu kafedagi barmen men qanday choyni yoqtirishimni biladi."
+      ]
     },
     {
       "w": "кладовщик",
@@ -1406,7 +1766,11 @@
         "Omborchi omborda ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кладовщик проверил все коробки, прежде чем отправить их.",
+        "Omborchi qutilarni jo'natishdan oldin hammasini tekshirdi."
+      ]
     },
     {
       "w": "монтажник",
@@ -1419,7 +1783,11 @@
         "Montajchi derazalarni o'rnatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Монтажники поставили новый кондиционер за два часа.",
+        "Montajchilar yangi konditsionerni ikki soatda o'rnatishdi."
+      ]
     },
     {
       "w": "крановщик",
@@ -1432,7 +1800,11 @@
         "Kranchi balandda ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Крановщик должен быть очень внимательным на работе.",
+        "Kranchi ishda juda diqqatli bo'lishi kerak."
+      ]
     },
     {
       "w": "шахтёр",
@@ -1445,7 +1817,11 @@
         "Konchi shaxtada ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Работа шахтёра тяжёлая, но платят за неё хорошо.",
+        "Shaxtyorning ishi og'ir, lekin unga yaxshi pul to'lashadi."
+      ]
     },
     {
       "w": "геолог",
@@ -1458,7 +1834,11 @@
         "Geolog neft qidiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Геологи провели в горах всё лето.",
+        "Geologlar butun yozni tog'larda o'tkazishdi."
+      ]
     },
     {
       "w": "нефтяник",
@@ -1471,7 +1851,11 @@
         "Amakim neftchi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нефтяники работают далеко от дома по месяцу.",
+        "Neftchilar uydan uzoqda bir oylab ishlashadi."
+      ]
     },
     {
       "w": "токарь",
@@ -1484,7 +1868,11 @@
         "Tokar dastgohda ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Токарь сделал новую деталь для старого станка.",
+        "Tokar eski dastgoh uchun yangi detal yasadi."
+      ]
     },
     {
       "w": "учительница",
@@ -1497,7 +1885,11 @@
         "O'qituvchimiz juda mehribon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учительница похвалила Нигору за интересное сочинение.",
+        "O'qituvchi Nigorani qiziqarli inshosi uchun maqtadi."
+      ]
     },
     {
       "w": "уборщик",
@@ -1510,7 +1902,11 @@
         "Farrosh polni yuvyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Уборщик попросил нас не ходить по мокрому полу.",
+        "Farrosh bizdan ho'l pol ustida yurmaslikni so'radi."
+      ]
     },
     {
       "w": "шахта",
@@ -1523,7 +1919,11 @@
         "Shaxta juda chuqur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дед работал в шахте, когда был молодым.",
+        "Bobom yoshligida shaxtada ishlagan."
+      ]
     },
     {
       "w": "склад",
@@ -1536,7 +1936,11 @@
         "Mahsulot omborda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если товара нет в магазине, его можно заказать со склада.",
+        "Agar mahsulot do'konda bo'lmasa, uni ombordan buyurtma qilish mumkin."
+      ]
     },
     {
       "w": "контора",
@@ -1551,7 +1955,11 @@
       "syn": [
         "офис"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Контора, где работает отец, находится недалеко от вокзала.",
+        "Otam ishlaydigan idora vokzaldan uzoq emas."
+      ]
     },
     {
       "w": "ателье",
@@ -1564,7 +1972,11 @@
         "Men atelyeda ko'ylak tiktiryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я отдала брюки в ателье, потому что они слишком длинные.",
+        "Shimni atelyega berdim, chunki u juda uzun edi."
+      ]
     },
     {
       "w": "пекарня",
@@ -1577,7 +1989,11 @@
         "Novvoyxona erta ochiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новой пекарне хлеб вкуснее и дешевле, чем в магазине.",
+        "Yangi novvoyxonada non do'kondagidan mazaliroq va arzonroq."
+      ]
     }
   ],
   "extra": {

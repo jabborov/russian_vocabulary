@@ -15,7 +15,11 @@
         "Uning tashqi ko'rinishi yoqimli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора всегда следит за своей внешностью, но для неё важнее характер.",
+        "Nigora doim tashqi ko'rinishiga e'tibor beradi, lekin uning uchun xarakter muhimroq."
+      ]
     },
     {
       "w": "характер",
@@ -28,7 +32,11 @@
         "Akamning fe'li yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У моей сестры спокойный характер, а я быстро злюсь.",
+        "Opamning fe'li xotirjam, men esa tez jahlim chiqadi."
+      ]
     },
     {
       "w": "волосы",
@@ -41,7 +49,11 @@
         "Madinaning sochi uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом Нигора подстригла волосы, потому что было очень жарко.",
+        "Yozda Nigora sochini kaltalatdi, chunki juda issiq edi."
+      ]
     },
     {
       "w": "рост",
@@ -54,7 +66,11 @@
         "Bo'ying qancha?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат небольшого роста, но очень хорошо играет в баскетбол.",
+        "Akam uncha baland bo'yli emas, lekin basketbolni juda yaxshi o'ynaydi."
+      ]
     },
     {
       "w": "борода",
@@ -67,7 +83,11 @@
         "Buvamning soqoli oq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда дядя вернулся из поездки, у него была длинная борода.",
+        "Amakim safardan qaytganda uzun soqoli bor edi."
+      ]
     },
     {
       "w": "усы",
@@ -80,7 +100,11 @@
         "Dadamning mo'ylovi qora."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа сбрил усы, и сначала мы его не узнали.",
+        "Dadam mo'ylovini oldirdi va dastlab biz uni tanimadik."
+      ]
     },
     {
       "w": "причёска",
@@ -93,7 +117,11 @@
         "Soch turmaging yangi ekan!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед свадьбой сестра два часа делала причёску в салоне.",
+        "To'y oldidan opam salonda ikki soat soch turmagi qildirdi."
+      ]
     },
     {
       "w": "фигура",
@@ -106,7 +134,11 @@
         "Opamning qomati kelishgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тренер сказал, что у этой девушки хорошая фигура для танцев.",
+        "Murabbiy bu qizning qomati raqs uchun yaxshi ekanini aytdi."
+      ]
     },
     {
       "w": "красота",
@@ -119,7 +151,11 @@
         "Bu haqiqiy go'zallik!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы приезжают в Самарканд, чтобы увидеть красоту Регистана.",
+        "Sayyohlar Registon go'zalligini ko'rish uchun Samarqandga kelishadi."
+      ]
     },
     {
       "w": "блондин",
@@ -132,7 +168,11 @@
         "Uning eri sariq sochli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На фото мой сын был блондином, а сейчас у него тёмные волосы.",
+        "Suratda o'g'lim sariq sochli edi, hozir esa sochi qoramtir."
+      ]
     },
     {
       "w": "красивый",
@@ -148,6 +188,10 @@
       ],
       "ant": [
         "некрасивый"
+      ],
+      "a2": [
+        "Мы жили в красивом доме, который стоял у самой реки.",
+        "Biz daryoning yonginasida joylashgan chiroyli uyda yashardik."
       ]
     },
     {
@@ -162,7 +206,11 @@
       "syn": [
         "красивый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На новой работе я познакомился с симпатичной и умной девушкой.",
+        "Yangi ishda yoqimtoy va aqlli qiz bilan tanishdim."
+      ]
     },
     {
       "w": "высокий",
@@ -176,6 +224,10 @@
       "syn": [],
       "ant": [
         "низкий"
+      ],
+      "a2": [
+        "Сын стал таким высоким, что ему нужна новая кровать.",
+        "O'g'lim shunchalik bo'yi cho'zildiki, unga yangi karavot kerak."
       ]
     },
     {
@@ -190,6 +242,10 @@
       "syn": [],
       "ant": [
         "высокий"
+      ],
+      "a2": [
+        "Мой друг низкий, но он лучше всех прыгает в длину.",
+        "Do'stim past bo'yli, lekin uzunlikka hammadan yaxshi sakraydi."
       ]
     },
     {
@@ -206,6 +262,10 @@
       ],
       "ant": [
         "худой"
+      ],
+      "a2": [
+        "Наш кот стал толстым, потому что весь день спит и ест.",
+        "Mushugimiz semirib ketdi, chunki kun bo'yi uxlab, ovqat yeydi."
       ]
     },
     {
@@ -220,6 +280,10 @@
       "syn": [],
       "ant": [
         "толстый"
+      ],
+      "a2": [
+        "После болезни дедушка стал худым, но сейчас уже поправился.",
+        "Kasallikdan keyin bobom ozib ketdi, lekin hozir tuzalib oldi."
       ]
     },
     {
@@ -232,7 +296,11 @@
         "Qiz baland bo'yli va xipcha."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама осталась стройной, потому что каждый день ходит пешком.",
+        "Onam xipcha bo'lib qoldi, chunki har kuni piyoda yuradi."
+      ]
     },
     {
       "w": "молодой",
@@ -247,6 +315,10 @@
       "ant": [
         "старый",
         "пожилой"
+      ],
+      "a2": [
+        "Когда папа был молодым, он работал водителем в Ташкенте.",
+        "Dadam yoshligida Toshkentda haydovchi bo'lib ishlagan."
       ]
     },
     {
@@ -263,6 +335,10 @@
       ],
       "ant": [
         "молодой"
+      ],
+      "a2": [
+        "В автобусе я уступил место пожилой женщине.",
+        "Avtobusda keksa ayolga joy bo'shatib berdim."
       ]
     },
     {
@@ -275,7 +351,11 @@
         "O'g'limning sochi jingalak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве я был кудрявым, а теперь волосы прямые.",
+        "Bolaligimda sochim jingalak edi, endi esa to'g'ri."
+      ]
     },
     {
       "w": "лысый",
@@ -287,7 +367,11 @@
         "Buvam kal."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель физики был лысым и всегда носил очки.",
+        "Fizika o'qituvchisi kal edi va doim ko'zoynak taqib yurardi."
+      ]
     },
     {
       "w": "седой",
@@ -299,7 +383,11 @@
         "Buvamning sochi allaqachon oqargan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа стал седым очень рано, когда ему было сорок лет.",
+        "Dadamning sochi juda erta, qirq yoshida oqardi."
+      ]
     },
     {
       "w": "добрый",
@@ -313,6 +401,10 @@
       "syn": [],
       "ant": [
         "злой"
+      ],
+      "a2": [
+        "Соседка — добрая женщина, которая всегда угощает детей фруктами.",
+        "Qo'shnimiz bolalarni doim meva bilan siylaydigan mehribon ayol."
       ]
     },
     {
@@ -327,6 +419,10 @@
       "syn": [],
       "ant": [
         "добрый"
+      ],
+      "a2": [
+        "У соседа злой пёс, поэтому мы не ходим к ним во двор.",
+        "Qo'shnimizning iti jahldor, shuning uchun ularning hovlisiga kirmaymiz."
       ]
     },
     {
@@ -341,6 +437,10 @@
       "syn": [],
       "ant": [
         "глупый"
+      ],
+      "a2": [
+        "Алишер умный, но иногда ему не хватает терпения.",
+        "Alisher aqlli, lekin ba'zan unga sabr yetishmaydi."
       ]
     },
     {
@@ -355,6 +455,10 @@
       "syn": [],
       "ant": [
         "умный"
+      ],
+      "a2": [
+        "Я сделал глупую ошибку на экзамене и потерял пять баллов.",
+        "Imtihonda ahmoqona xato qildim va besh ball yo'qotdim."
       ]
     },
     {
@@ -369,6 +473,10 @@
       "syn": [],
       "ant": [
         "нечестный"
+      ],
+      "a2": [
+        "Продавец был честным и вернул мне лишние деньги.",
+        "Sotuvchi halol ekan va menga ortiqcha pulni qaytarib berdi."
       ]
     },
     {
@@ -383,6 +491,10 @@
       "syn": [],
       "ant": [
         "трудолюбивый"
+      ],
+      "a2": [
+        "Если ты будешь ленивым, ты не сдашь экзамены.",
+        "Agar dangasa bo'lsang, imtihonlarni topshira olmaysan."
       ]
     },
     {
@@ -397,6 +509,10 @@
       "syn": [],
       "ant": [
         "ленивый"
+      ],
+      "a2": [
+        "Трудолюбивые студенты обычно находят хорошую работу быстрее.",
+        "Mehnatkash talabalar odatda yaxshi ishni tezroq topishadi."
       ]
     },
     {
@@ -413,6 +529,10 @@
       ],
       "ant": [
         "трусливый"
+      ],
+      "a2": [
+        "Смелый мальчик залез на дерево и снял котёнка.",
+        "Jasur bola daraxtga chiqib, mushukchani tushirdi."
       ]
     },
     {
@@ -427,6 +547,10 @@
       "syn": [],
       "ant": [
         "щедрый"
+      ],
+      "a2": [
+        "Не будь жадным и поделись конфетами с братом.",
+        "Ziqna bo'lma, konfetlarni ukang bilan baham ko'r."
       ]
     },
     {
@@ -441,6 +565,10 @@
       "syn": [],
       "ant": [
         "жадный"
+      ],
+      "a2": [
+        "Дядя был очень щедрым и всем привёз подарки из Москвы.",
+        "Amakim juda saxiy edi va hammaga Moskvadan sovg'a olib keldi."
       ]
     },
     {
@@ -455,6 +583,10 @@
       "syn": [],
       "ant": [
         "вежливый"
+      ],
+      "a2": [
+        "Мне не понравился официант, потому что он был грубым.",
+        "Ofitsiant menga yoqmadi, chunki u qo'pol edi."
       ]
     },
     {
@@ -467,7 +599,11 @@
         "U kamtar qiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хотя он стал известным, он остался скромным человеком.",
+        "U mashhur bo'lgan bo'lsa ham, kamtar inson bo'lib qoldi."
+      ]
     },
     {
       "w": "серьёзный",
@@ -479,7 +615,11 @@
         "Direktorimiz juda jiddiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат стал более серьёзным, когда начал работать.",
+        "Akam ishlay boshlagach, jiddiyroq bo'lib qoldi."
+      ]
     },
     {
       "w": "общительный",
@@ -493,6 +633,10 @@
       "syn": [],
       "ant": [
         "застенчивый"
+      ],
+      "a2": [
+        "Нигора общительная, поэтому у неё в каждом городе есть друзья.",
+        "Nigora kirishimli, shuning uchun uning har bir shaharda do'stlari bor."
       ]
     },
     {
@@ -509,6 +653,10 @@
       ],
       "ant": [
         "общительный"
+      ],
+      "a2": [
+        "В детстве я был застенчивым и боялся отвечать на уроках.",
+        "Bolaligimda uyatchan edim va darslarda javob berishdan qo'rqardim."
       ]
     },
     {
@@ -523,6 +671,10 @@
       "syn": [],
       "ant": [
         "нетерпеливый"
+      ],
+      "a2": [
+        "Чтобы учить маленьких детей, нужно быть очень терпеливым.",
+        "Kichkina bolalarni o'qitish uchun juda sabrli bo'lish kerak."
       ]
     },
     {
@@ -535,7 +687,11 @@
         "Ukam o'jar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дедушка упрямый и никогда не ходит к врачу.",
+        "Bobom o'jar va hech qachon shifokorga bormaydi."
+      ]
     },
     {
       "w": "аккуратный",
@@ -549,6 +705,10 @@
       "syn": [],
       "ant": [
         "неаккуратный"
+      ],
+      "a2": [
+        "Мой сосед по комнате очень аккуратный, а я нет.",
+        "Xonadoshim juda ozoda, men esa unday emasman."
       ]
     },
     {
@@ -561,7 +721,11 @@
         "Ustozimiz qattiqqo'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш новый директор строже, чем старый.",
+        "Yangi direktorimiz eskisidan qattiqqo'lroq."
+      ]
     },
     {
       "w": "выглядеть",
@@ -602,7 +766,11 @@
             "ular ko'rinadilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "После отпуска ты выглядишь отдохнувшим и счастливым.",
+        "Ta'tildan keyin dam olgan va baxtli ko'rinyapsan."
+      ]
     },
     {
       "w": "худеть",
@@ -635,7 +803,11 @@
           "худело",
           "худели"
         ]
-      }
+      },
+      "a2": [
+        "Сестра худеет к свадьбе, поэтому не ест сладкое.",
+        "Opam to'yga ozyapti, shuning uchun shirinlik yemaydi."
+      ]
     },
     {
       "w": "толстеть",
@@ -668,7 +840,11 @@
           "толстело",
           "толстели"
         ]
-      }
+      },
+      "a2": [
+        "Если вечером есть много хлеба, начинаешь быстро толстеть.",
+        "Agar kechqurun ko'p non yesang, tez semira boshlaysan."
+      ]
     },
     {
       "w": "стареть",
@@ -699,7 +875,11 @@
           "старело",
           "старели"
         ]
-      }
+      },
+      "a2": [
+        "Люди стареют медленнее, если много двигаются.",
+        "Agar odamlar ko'p harakat qilsa, sekinroq qarishadi."
+      ]
     },
     {
       "w": "внимательный",
@@ -713,6 +893,10 @@
       "syn": [],
       "ant": [
         "невнимательный"
+      ],
+      "a2": [
+        "Будь внимательным на дороге, когда переходишь улицу.",
+        "Ko'chadan o'tayotganingda yo'lda e'tiborli bo'l."
       ]
     },
     {
@@ -727,6 +911,10 @@
       "syn": [],
       "ant": [
         "безответственный"
+      ],
+      "a2": [
+        "Нам нужен ответственный человек, который будет работать с деньгами.",
+        "Bizga pul bilan ishlaydigan mas'uliyatli odam kerak."
       ]
     },
     {
@@ -739,7 +927,11 @@
         "Bu bola juda ayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хитрая лиса обманула ворону и забрала у неё сыр.",
+        "Ayyor tulki qarg'ani aldab, undan pishloqni olib qo'ydi."
+      ]
     },
     {
       "w": "любопытный",
@@ -751,7 +943,11 @@
         "Bolalar juda qiziquvchan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Любопытный котёнок залез в сумку и уснул там.",
+        "Qiziquvchan mushukcha sumkaga kirib, o'sha yerda uxlab qoldi."
+      ]
     },
     {
       "w": "веснушки",
@@ -764,7 +960,11 @@
         "Qizchaning sariq sepkillari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом на солнце у дочки появляются веснушки.",
+        "Yozda quyoshda qizimning yuzida sepkillar paydo bo'ladi."
+      ]
     },
     {
       "w": "морщина",
@@ -777,7 +977,11 @@
         "Buvimning ajinlari ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда бабушка улыбается, у неё вокруг глаз морщины.",
+        "Buvim jilmayganda ko'zlari atrofida ajinlar paydo bo'ladi."
+      ]
     },
     {
       "w": "родинка",
@@ -790,7 +994,11 @@
         "Uning yuzida xol bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я узнал её на фото по родинке над губой.",
+        "Uni suratda labi ustidagi xolidan tanidim."
+      ]
     },
     {
       "w": "шрам",
@@ -803,7 +1011,11 @@
         "Uning qo'lida chandiq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У папы на руке шрам, который остался после аварии.",
+        "Dadamning qo'lida avariyadan keyin qolgan chandiq bor."
+      ]
     },
     {
       "w": "кудри",
@@ -816,7 +1028,11 @@
         "O'g'limning sochi och rangli jingalak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Девочка не любит свои кудри, а мама говорит, что они красивые.",
+        "Qizcha jingalak sochlarini yoqtirmaydi, onasi esa ular chiroyli deydi."
+      ]
     },
     {
       "w": "смуглый",
@@ -830,6 +1046,10 @@
       "syn": [],
       "ant": [
         "бледный"
+      ],
+      "a2": [
+        "После лета на даче дети стали совсем смуглыми.",
+        "Dalahovlida yozni o'tkazgandan keyin bolalar butunlay qoramag'iz bo'lib qolishdi."
       ]
     },
     {
@@ -842,7 +1062,11 @@
         "Uning qo'ng'ir ko'zli qizi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все дети в нашей семье кареглазые, как папа.",
+        "Oilamizdagi barcha bolalar dadam kabi qo'ng'ir ko'zli."
+      ]
     },
     {
       "w": "загорелый",
@@ -854,7 +1078,11 @@
         "U oftobda qorayib qaytdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер вернулся с моря загорелым и весёлым.",
+        "Alisher dengizdan oftobda qoraygan va xursand holda qaytdi."
+      ]
     },
     {
       "w": "рыжий",
@@ -866,7 +1094,11 @@
         "Uning sochi malla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем классе только один мальчик рыжий, и все его знают.",
+        "Sinfimizda faqat bitta bola malla sochli va uni hamma taniydi."
+      ]
     },
     {
       "w": "брюнет",
@@ -881,6 +1113,10 @@
       "syn": [],
       "ant": [
         "блондин"
+      ],
+      "a2": [
+        "Сестра сказала, что её жених — высокий брюнет с карими глазами.",
+        "Opam kuyovi qo'ng'ir ko'zli, baland bo'yli qora sochli yigit ekanini aytdi."
       ]
     },
     {
@@ -894,7 +1130,11 @@
         "Uning singlisi sariq sochli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя подруга была блондинкой, но недавно покрасила волосы в чёрный цвет.",
+        "Dugonam sariq sochli edi, lekin yaqinda sochini qoraga bo'yatdi."
+      ]
     },
     {
       "w": "полный",
@@ -910,6 +1150,10 @@
       ],
       "ant": [
         "худой"
+      ],
+      "a2": [
+        "Мой дядя немного полный, поэтому он начал ходить в спортзал.",
+        "Amakim biroz to'la, shuning uchun sport zaliga qatnay boshladi."
       ]
     },
     {
@@ -922,7 +1166,11 @@
         "Sportchi juda muskulli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После года тренировок брат стал мускулистым и сильным.",
+        "Bir yillik mashg'ulotlardan keyin akam muskulli va kuchli bo'lib qoldi."
+      ]
     },
     {
       "w": "широкоплечий",
@@ -934,7 +1182,11 @@
         "Dadam baland bo'yli va keng yelkali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый охранник — высокий широкоплечий мужчина лет сорока.",
+        "Yangi qorovul — qirq yoshlardagi baland bo'yli, keng yelkali erkak."
+      ]
     },
     {
       "w": "голубоглазый",
@@ -946,7 +1198,11 @@
         "Bu ko'k ko'zli bola."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Голубоглазая девочка в красном платье — моя племянница.",
+        "Qizil ko'ylakdagi ko'k ko'zli qizcha — mening jiyanim."
+      ]
     },
     {
       "w": "светловолосый",
@@ -958,7 +1214,11 @@
         "Qizchaning sochi och rangli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве Алишер был светловолосым, а потом волосы потемнели.",
+        "Bolaligida Alisherning sochi och rangda edi, keyin sochi qoraydi."
+      ]
     },
     {
       "w": "невысокий",
@@ -974,6 +1234,10 @@
       ],
       "ant": [
         "высокий"
+      ],
+      "a2": [
+        "Наш учитель невысокий, но у него очень громкий голос.",
+        "O'qituvchimiz uncha baland bo'yli emas, lekin ovozi juda baland."
       ]
     },
     {
@@ -986,7 +1250,11 @@
         "U o'rta bo'yli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полицейский спросил, и я сказал, что вор был среднего роста.",
+        "Politsiyachi so'radi va men o'g'ri o'rta bo'yli ekanini aytdim."
+      ]
     },
     {
       "w": "красавица",
@@ -999,7 +1267,11 @@
         "Qizing — go'zal!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда дочка надела национальное платье, все сказали, что она красавица.",
+        "Qizim milliy ko'ylak kiyganda, hamma uni go'zal qiz deyishdi."
+      ]
     },
     {
       "w": "красавец",
@@ -1012,7 +1284,11 @@
         "O'g'lingiz juda kelishgan!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш жених был настоящим красавцем в новом костюме.",
+        "Kuyovimiz yangi kostyumda chinakam kelishgan yigit edi."
+      ]
     },
     {
       "w": "некрасивый",
@@ -1026,6 +1302,10 @@
       "syn": [],
       "ant": [
         "красивый"
+      ],
+      "a2": [
+        "Мне показалось, что этот дом некрасивый, но внутри было очень уютно.",
+        "Bu uy menga chiroysiz ko'rindi, lekin ichkarisi juda shinam edi."
       ]
     },
     {
@@ -1040,7 +1320,11 @@
       "syn": [
         "симпатичный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта работа привлекательная, потому что там хорошая зарплата.",
+        "Bu ish jozibali, chunki u yerda maosh yaxshi."
+      ]
     },
     {
       "w": "обаятельный",
@@ -1052,7 +1336,11 @@
         "Uning tabassumi maftunkor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый учитель такой обаятельный, что дети сразу его полюбили.",
+        "Yangi o'qituvchi shunchalik maftunkorki, bolalar uni darhol yaxshi ko'rib qolishdi."
+      ]
     },
     {
       "w": "опрятный",
@@ -1068,6 +1356,10 @@
       ],
       "ant": [
         "неряшливый"
+      ],
+      "a2": [
+        "На собеседование нужно прийти в опрятной одежде.",
+        "Suhbatga ozoda kiyimda kelish kerak."
       ]
     },
     {
@@ -1082,6 +1374,10 @@
       "syn": [],
       "ant": [
         "опрятный"
+      ],
+      "a2": [
+        "Мама сердится, потому что мой брат очень неряшливый.",
+        "Onamning jahli chiqadi, chunki ukam juda shalvarang."
       ]
     },
     {
@@ -1094,7 +1390,11 @@
         "Mehribonlik — yaxshi xarakter xususiyati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я думаю, что честность — самая важная черта характера.",
+        "Menimcha, halollik — eng muhim xarakter xususiyati."
+      ]
     },
     {
       "w": "ласковый",
@@ -1108,6 +1408,10 @@
       "syn": [],
       "ant": [
         "грубый"
+      ],
+      "a2": [
+        "Наша кошка ласковая и всегда спит рядом с детьми.",
+        "Mushugimiz erkalovchi va doim bolalar yonida uxlaydi."
       ]
     },
     {
@@ -1120,7 +1424,11 @@
         "Qo'shnim ko'ngilchan odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если тебе нужна помощь, позвони Алишеру, он очень отзывчивый.",
+        "Agar senga yordam kerak bo'lsa, Alisherga qo'ng'iroq qil, u juda ko'ngilchan."
+      ]
     },
     {
       "w": "заботливый",
@@ -1132,7 +1440,11 @@
         "Mening onam g'amxo'r."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я болел, заботливая сестра каждый день приносила мне суп.",
+        "Kasal bo'lganimda g'amxo'r opam har kuni menga sho'rva olib kelardi."
+      ]
     },
     {
       "w": "эгоист",
@@ -1145,7 +1457,11 @@
         "U faqat o'zini o'ylaydi. Xudbin!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он никогда не помогает другим, потому что он эгоист.",
+        "U hech qachon boshqalarga yordam bermaydi, chunki u xudbin."
+      ]
     },
     {
       "w": "гордый",
@@ -1159,6 +1475,10 @@
       "syn": [],
       "ant": [
         "скромный"
+      ],
+      "a2": [
+        "Отец был гордым, когда сын окончил университет с отличием.",
+        "O'g'li universitetni a'lo baholarga tugatganda otasi faxrlanib ketdi."
       ]
     },
     {
@@ -1173,6 +1493,10 @@
       "syn": [],
       "ant": [
         "скромный"
+      ],
+      "a2": [
+        "Никто не хотел дружить с ним, потому что он был высокомерным.",
+        "Hech kim u bilan do'stlashishni istamadi, chunki u takabbur edi."
       ]
     },
     {
@@ -1185,7 +1509,11 @@
         "Bola bugun injiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Малыш был капризным, потому что не спал днём.",
+        "Kichkintoy injiq edi, chunki kunduzi uxlamagan edi."
+      ]
     },
     {
       "w": "вспыльчивый",
@@ -1199,6 +1527,10 @@
       "syn": [],
       "ant": [
         "терпеливый"
+      ],
+      "a2": [
+        "Мой дядя вспыльчивый, но он быстро успокаивается.",
+        "Amakim jizzaki, lekin tez tinchlanadi."
       ]
     },
     {
@@ -1211,7 +1543,11 @@
         "U qat'iyatli qiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Она решительная, поэтому сама открыла маленькое кафе.",
+        "U qat'iyatli, shuning uchun kichik kafeni o'zi ochdi."
+      ]
     },
     {
       "w": "храбрый",
@@ -1227,6 +1563,10 @@
       ],
       "ant": [
         "трусливый"
+      ],
+      "a2": [
+        "Храбрый пожарный вынес из дома маленького ребёнка.",
+        "Jasur o't o'chiruvchi uydan kichkina bolani olib chiqdi."
       ]
     },
     {
@@ -1242,6 +1582,10 @@
       "ant": [
         "смелый",
         "храбрый"
+      ],
+      "a2": [
+        "Наша собака большая, но трусливая: она боится даже кошек.",
+        "Itimiz katta, lekin qo'rqoq: u hatto mushuklardan ham qo'rqadi."
       ]
     },
     {
@@ -1254,7 +1598,11 @@
         "U iqtidorli rassom."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора — талантливая певица, и её часто приглашают на свадьбы.",
+        "Nigora — iqtidorli xonanda, uni tez-tez to'ylarga taklif qilishadi."
+      ]
     },
     {
       "w": "мудрый",
@@ -1268,6 +1616,10 @@
       "syn": [],
       "ant": [
         "глупый"
+      ],
+      "a2": [
+        "Когда у меня проблемы, я всегда иду к мудрому дедушке.",
+        "Muammolarim bo'lganda doim dono bobomning oldiga boraman."
       ]
     },
     {
@@ -1280,7 +1632,11 @@
         "U ishonchli do'st."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я оставил ключи надёжному соседу, когда уехал в отпуск.",
+        "Ta'tilga ketganimda kalitlarni ishonchli qo'shnimga qoldirdim."
+      ]
     },
     {
       "w": "болтливый",
@@ -1294,6 +1650,10 @@
       "syn": [],
       "ant": [
         "молчаливый"
+      ],
+      "a2": [
+        "Не рассказывай секрет моему болтливому брату.",
+        "Sirni sergap ukamga aytma."
       ]
     },
     {
@@ -1308,6 +1668,10 @@
       "syn": [],
       "ant": [
         "общительный"
+      ],
+      "a2": [
+        "После переезда сын стал замкнутым, потому что у него не было друзей.",
+        "Ko'chib kelgandan keyin o'g'lim odamovi bo'lib qoldi, chunki uning do'stlari yo'q edi."
       ]
     },
     {
@@ -1321,7 +1685,11 @@
         "Dadam — optimist."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Даже когда всё плохо, Алишер остаётся оптимистом.",
+        "Hamma narsa yomon bo'lganda ham Alisher nekbinligicha qoladi."
+      ]
     },
     {
       "w": "рассеянный",
@@ -1335,6 +1703,10 @@
       "syn": [],
       "ant": [
         "внимательный"
+      ],
+      "a2": [
+        "Я такой рассеянный, что опять забыл телефон дома.",
+        "Men shunchalik parishonxotirmanki, yana telefonni uyda unutib qoldirdim."
       ]
     },
     {
@@ -1347,7 +1719,11 @@
         "O'g'lim allaqachon mustaqil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В десять лет сын стал самостоятельным и сам ходит в школу.",
+        "O'n yoshida o'g'lim mustaqil bo'lib qoldi va maktabga o'zi boradi."
+      ]
     },
     {
       "w": "послушный",
@@ -1361,6 +1737,10 @@
       "syn": [],
       "ant": [
         "непослушный"
+      ],
+      "a2": [
+        "Если ты будешь послушным, в субботу мы пойдём в зоопарк.",
+        "Agar gapga kiradigan bo'lsang, shanba kuni hayvonot bog'iga boramiz."
       ]
     },
     {
@@ -1375,6 +1755,10 @@
       "syn": [],
       "ant": [
         "послушный"
+      ],
+      "a2": [
+        "Непослушный щенок съел мои новые тапочки.",
+        "Sho'x kuchukcha yangi shippaklarimni yeb qo'ydi."
       ]
     },
     {
@@ -1389,6 +1773,10 @@
       "syn": [],
       "ant": [
         "добрый"
+      ],
+      "a2": [
+        "В этом фильме был жестокий царь, которого все боялись.",
+        "Bu filmda hamma qo'rqadigan shafqatsiz podsho bor edi."
       ]
     },
     {
@@ -1401,7 +1789,11 @@
         "Uning tabassumi samimiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасибо за искренние слова, мне было очень приятно.",
+        "Samimiy so'zlaringiz uchun rahmat, menga juda yoqimli bo'ldi."
+      ]
     },
     {
       "w": "жизнерадостный",
@@ -1413,7 +1805,11 @@
         "Qizim — quvnoq qizcha."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушке восемьдесят лет, но она очень жизнерадостная и много шутит.",
+        "Buvim sakson yoshda, lekin juda hayotsevar va ko'p hazil qiladi."
+      ]
     },
     {
       "w": "хвастаться",
@@ -1444,7 +1840,11 @@
           "хвасталось",
           "хвастались"
         ]
-      }
+      },
+      "a2": [
+        "Сосед любит хвастаться своей новой машиной перед всеми.",
+        "Qo'shnimiz yangi mashinasi bilan hammaning oldida maqtanishni yaxshi ko'radi."
+      ]
     },
     {
       "w": "похудеть",
@@ -1477,7 +1877,11 @@
           "похудело",
           "похудели"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу похудеть к лету, поэтому каждый вечер бегаю в парке.",
+        "Yozgacha ozmoqchiman, shuning uchun har kuni kechqurun parkda yuguraman."
+      ]
     },
     {
       "w": "полнеть",
@@ -1512,7 +1916,11 @@
           "полнело",
           "полнели"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал, что я начал полнеть, потому что мало двигаюсь.",
+        "Shifokor kam harakat qilganim uchun to'lisha boshlaganimni aytdi."
+      ]
     }
   ],
   "extra": {

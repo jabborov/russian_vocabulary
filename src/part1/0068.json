@@ -35,7 +35,11 @@
           "отошло",
           "отошли"
         ]
-      }
+      },
+      "a2": [
+        "Пожалуйста, отойдите от двери, потому что поезд сейчас поедет.",
+        "Iltimos, eshikdan nari turing, chunki poyezd hozir jo'naydi."
+      ]
     },
     {
       "w": "отходить",
@@ -68,7 +72,11 @@
           "отходило",
           "отходили"
         ]
-      }
+      },
+      "a2": [
+        "Наш автобус отходит через десять минут, поэтому надо спешить.",
+        "Avtobusimiz o'n daqiqadan keyin jo'naydi, shuning uchun shoshilish kerak."
+      ]
     },
     {
       "w": "дойти",
@@ -99,7 +107,11 @@
           "дошло",
           "дошли"
         ]
-      }
+      },
+      "a2": [
+        "Если идти быстро, до базара можно дойти за пятнадцать минут.",
+        "Tez yursang, bozorgacha o'n besh daqiqada yetib borish mumkin."
+      ]
     },
     {
       "w": "доходить",
@@ -130,7 +142,11 @@
           "доходило",
           "доходили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я каждый день доходил до работы пешком, а теперь езжу на метро.",
+        "Ilgari har kuni ishga piyoda yetib borardim, endi esa metroda qatnayman."
+      ]
     },
     {
       "w": "зайти",
@@ -161,7 +177,11 @@
           "зашло",
           "зашли"
         ]
-      }
+      },
+      "a2": [
+        "По дороге домой я хочу зайти в аптеку и купить лекарство.",
+        "Uyga ketayotib dorixonaga kirib, dori sotib olmoqchiman."
+      ]
     },
     {
       "w": "обойти",
@@ -192,7 +212,11 @@
           "обошло",
           "обошли"
         ]
-      }
+      },
+      "a2": [
+        "Мы не смогли обойти весь музей за один день, потому что он огромный.",
+        "Biz butun muzeyni bir kunda aylanib chiqa olmadik, chunki u juda katta."
+      ]
     },
     {
       "w": "обходить",
@@ -223,7 +247,11 @@
           "обходило",
           "обходили"
         ]
-      }
+      },
+      "a2": [
+        "Я всегда обхожу эту улицу, потому что там злая собака.",
+        "Men doim bu ko'chani aylanib o'taman, chunki u yerda jahldor it bor."
+      ]
     },
     {
       "w": "проходить",
@@ -254,7 +282,11 @@
           "проходило",
           "проходили"
         ]
-      }
+      },
+      "a2": [
+        "Каждый день я прохожу мимо этой чайханы, когда иду в школу.",
+        "Har kuni maktabga ketayotib shu choyxona yonidan o'taman."
+      ]
     },
     {
       "w": "пойти",
@@ -285,7 +317,11 @@
           "пошло",
           "пошли"
         ]
-      }
+      },
+      "a2": [
+        "Если завтра будет хорошая погода, мы пойдём в горы.",
+        "Agar ertaga havo yaxshi bo'lsa, tog'ga boramiz."
+      ]
     },
     {
       "w": "разойтись",
@@ -316,7 +352,11 @@
           "разошлось",
           "разошлись"
         ]
-      }
+      },
+      "a2": [
+        "Концерт закончился поздно, но люди разошлись только после полуночи.",
+        "Konsert kech tugadi, lekin odamlar faqat yarim tundan keyin tarqalib ketishdi."
+      ]
     },
     {
       "w": "расходиться",
@@ -347,7 +387,11 @@
           "расходилось",
           "расходились"
         ]
-      }
+      },
+      "a2": [
+        "После урока ученики не спешили расходиться и долго разговаривали во дворе.",
+        "Darsdan keyin o'quvchilar tarqalishga shoshilmadi va hovlida uzoq suhbatlashishdi."
+      ]
     },
     {
       "w": "въехать",
@@ -380,7 +424,11 @@
           "въехало",
           "въехали"
         ]
-      }
+      },
+      "a2": [
+        "Мы въехали в Самарканд поздно вечером, когда город уже спал.",
+        "Biz Samarqandga kech kechqurun, shahar allaqachon uxlayotganda kirib keldik."
+      ]
     },
     {
       "w": "въезжать",
@@ -413,7 +461,11 @@
           "въезжало",
           "въезжали"
         ]
-      }
+      },
+      "a2": [
+        "Грузовикам нельзя въезжать в центр города днём.",
+        "Yuk mashinalariga kunduzi shahar markaziga kirish mumkin emas."
+      ]
     },
     {
       "w": "выехать",
@@ -446,7 +498,11 @@
           "выехало",
           "выехали"
         ]
-      }
+      },
+      "a2": [
+        "Нам нужно выехать в шесть утра, чтобы не опоздать на самолёт.",
+        "Samolyotga kechikmaslik uchun ertalab soat oltida yo'lga chiqishimiz kerak."
+      ]
     },
     {
       "w": "выезжать",
@@ -479,7 +535,11 @@
           "выезжало",
           "выезжали"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро папа выезжает из дома в семь часов.",
+        "Har kuni ertalab dadam uydan soat yettida chiqib ketadi."
+      ]
     },
     {
       "w": "подъезжать",
@@ -510,7 +570,11 @@
           "подъезжало",
           "подъезжали"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы подъезжали к Ташкенту, начался сильный дождь.",
+        "Toshkentga yaqinlashayotganimizda kuchli yomg'ir boshlandi."
+      ]
     },
     {
       "w": "отъехать",
@@ -541,7 +605,11 @@
           "отъехало",
           "отъехали"
         ]
-      }
+      },
+      "a2": [
+        "Машина успела отъехать всего на сто метров, когда у неё сломалось колесо.",
+        "Mashina atigi yuz metr yurib ulgurganda, g'ildiragi buzildi."
+      ]
     },
     {
       "w": "отъезжать",
@@ -572,7 +640,11 @@
           "отъезжало",
           "отъезжали"
         ]
-      }
+      },
+      "a2": [
+        "Поезд уже начал отъезжать, когда Алишер прыгнул в вагон.",
+        "Alisher vagonga sakrab chiqqanda, poyezd allaqachon jo'nay boshlagan edi."
+      ]
     },
     {
       "w": "заехать",
@@ -603,7 +675,11 @@
           "заехало",
           "заехали"
         ]
-      }
+      },
+      "a2": [
+        "Можешь заехать в магазин по дороге и купить хлеба?",
+        "Yo'l-yo'lakay do'konga kirib, non olib kela olasanmi?"
+      ]
     },
     {
       "w": "заезжать",
@@ -634,7 +710,11 @@
           "заезжало",
           "заезжали"
         ]
-      }
+      },
+      "a2": [
+        "Когда дядя бывает в Ташкенте, он всегда заезжает к нам на плов.",
+        "Amakim Toshkentga kelganda, doim bizga palovga kirib o'tadi."
+      ]
     },
     {
       "w": "объезжать",
@@ -665,7 +745,11 @@
           "объезжало",
           "объезжали"
         ]
-      }
+      },
+      "a2": [
+        "Из-за ремонта дороги водителям приходится объезжать центр города.",
+        "Yo'l ta'miri tufayli haydovchilar shahar markazini aylanib o'tishga majbur."
+      ]
     },
     {
       "w": "проезжать",
@@ -696,7 +780,11 @@
           "проезжало",
           "проезжали"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы проезжали мимо Регистана, туристы начали фотографировать.",
+        "Registon yonidan o'tib ketayotganimizda, sayyohlar suratga ola boshlashdi."
+      ]
     },
     {
       "w": "съехать",
@@ -727,7 +815,11 @@
           "съехало",
           "съехали"
         ]
-      }
+      },
+      "a2": [
+        "В следующем месяце мы съедем с этой квартиры, потому что купили дом.",
+        "Kelasi oy bu kvartiradan ko'chib ketamiz, chunki uy sotib oldik."
+      ]
     },
     {
       "w": "съезжать",
@@ -758,7 +850,11 @@
           "съезжало",
           "съезжали"
         ]
-      }
+      },
+      "a2": [
+        "Зимой дети любят съезжать с горки на санках.",
+        "Qishda bolalar chanada tepalikdan pastga tushishni yaxshi ko'rishadi."
+      ]
     },
     {
       "w": "унести",
@@ -791,7 +887,11 @@
           "унесло",
           "унесли"
         ]
-      }
+      },
+      "a2": [
+        "Ночью был такой сильный ветер, что он унёс бельё с балкона.",
+        "Kechasi shunday kuchli shamol bo'ldiki, u kirlarni balkondan olib ketdi."
+      ]
     },
     {
       "w": "уносить",
@@ -824,7 +924,11 @@
           "уносило",
           "уносили"
         ]
-      }
+      },
+      "a2": [
+        "Официант уносил тарелки так быстро, что мы не успевали доесть.",
+        "Ofitsiant likopchalarni shunchalik tez olib ketardiki, biz yeb ulgurmasdik."
+      ]
     },
     {
       "w": "внести",
@@ -857,7 +961,11 @@
           "внесло",
           "внесли"
         ]
-      }
+      },
+      "a2": [
+        "Помоги мне внести новый холодильник на кухню.",
+        "Yangi muzlatgichni oshxonaga olib kirishga yordam ber."
+      ]
     },
     {
       "w": "вносить",
@@ -890,7 +998,11 @@
           "вносило",
           "вносили"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы вносили диван в квартиру, мы случайно сломали дверь.",
+        "Divanni kvartiraga olib kirayotganimizda, tasodifan eshikni sindirib qo'ydik."
+      ]
     },
     {
       "w": "вынести",
@@ -923,7 +1035,11 @@
           "вынесло",
           "вынесли"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как уйти на работу, не забудь вынести мусор.",
+        "Ishga ketishdan oldin axlatni olib chiqishni unutma."
+      ]
     },
     {
       "w": "выносить",
@@ -956,7 +1072,11 @@
           "выносило",
           "выносили"
         ]
-      }
+      },
+      "a2": [
+        "Летом мы выносим стол во двор и обедаем на свежем воздухе.",
+        "Yozda stolni hovliga olib chiqamiz va toza havoda tushlik qilamiz."
+      ]
     },
     {
       "w": "отнести",
@@ -987,7 +1107,11 @@
           "отнесло",
           "отнесли"
         ]
-      }
+      },
+      "a2": [
+        "Мама попросила меня отнести соседке тарелку плова.",
+        "Onam mendan qo'shniga bir likopcha palov olib borishni so'radi."
+      ]
     },
     {
       "w": "относить",
@@ -1018,7 +1142,11 @@
           "относило",
           "относили"
         ]
-      }
+      },
+      "a2": [
+        "Каждую неделю я отношу старые газеты в пункт приёма бумаги.",
+        "Har hafta eski gazetalarni qog'oz qabul qilish punktiga olib boraman."
+      ]
     },
     {
       "w": "перенести",
@@ -1049,7 +1177,11 @@
           "перенесло",
           "перенесли"
         ]
-      }
+      },
+      "a2": [
+        "Из-за дождя нам пришлось перенести праздник со двора в дом.",
+        "Yomg'ir tufayli bayramni hovlidan uyga ko'chirishimizga to'g'ri keldi."
+      ]
     },
     {
       "w": "переносить",
@@ -1080,7 +1212,11 @@
           "переносило",
           "переносили"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал, что тяжёлые вещи переносить пока нельзя.",
+        "Shifokor hozircha og'ir narsalarni ko'tarib o'tkazish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "донести",
@@ -1111,7 +1247,11 @@
           "донесло",
           "донесли"
         ]
-      }
+      },
+      "a2": [
+        "Сумки были такие тяжёлые, что я с трудом донёс их до дома.",
+        "Sumkalar shunchalik og'ir ediki, ularni uygacha zo'rg'a ko'tarib yetkazdim."
+      ]
     },
     {
       "w": "поднести",
@@ -1142,7 +1282,11 @@
           "поднесло",
           "поднесли"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка поднесла письмо к глазам, потому что забыла очки.",
+        "Buvim xatni ko'ziga yaqin olib keldi, chunki ko'zoynagini unutgan edi."
+      ]
     },
     {
       "w": "понести",
@@ -1173,7 +1317,11 @@
           "понесло",
           "понесли"
         ]
-      }
+      },
+      "a2": [
+        "Брат взял чемодан и понёс его к такси, а я пошёл за ним.",
+        "Akam chamadonni olib taksiga ko'tarib ketdi, men esa uning ortidan bordim."
+      ]
     },
     {
       "w": "привезти",
@@ -1206,7 +1354,11 @@
           "привезло",
           "привезли"
         ]
-      }
+      },
+      "a2": [
+        "Когда ты поедешь в Фергану, привези мне, пожалуйста, шёлковый платок.",
+        "Farg'onaga borganingda, iltimos, menga ipak ro'mol olib kel."
+      ]
     },
     {
       "w": "привозить",
@@ -1239,7 +1391,11 @@
           "привозило",
           "привозили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше дедушка каждую осень привозил нам дыни из кишлака.",
+        "Ilgari bobom har kuzda qishloqdan bizga qovun olib kelardi."
+      ]
     },
     {
       "w": "увезти",
@@ -1272,7 +1428,11 @@
           "увезло",
           "увезли"
         ]
-      }
+      },
+      "a2": [
+        "Скорая помощь увезла соседа в больницу, потому что у него болело сердце.",
+        "Tez yordam qo'shnini kasalxonaga olib ketdi, chunki uning yuragi og'rigan edi."
+      ]
     },
     {
       "w": "увозить",
@@ -1305,7 +1465,11 @@
           "увозило",
           "увозили"
         ]
-      }
+      },
+      "a2": [
+        "Каждый вечер автобус увозит рабочих с завода в город.",
+        "Har kuni kechqurun avtobus ishchilarni zavoddan shaharga olib ketadi."
+      ]
     },
     {
       "w": "вывезти",
@@ -1336,7 +1500,11 @@
           "вывезло",
           "вывезли"
         ]
-      }
+      },
+      "a2": [
+        "После ремонта нам нужно вывезти весь строительный мусор.",
+        "Ta'mirdan keyin barcha qurilish chiqindilarini olib chiqib ketishimiz kerak."
+      ]
     },
     {
       "w": "вывозить",
@@ -1367,7 +1535,11 @@
           "вывозило",
           "вывозили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше Узбекистан вывозил в основном хлопок, а сейчас и фрукты.",
+        "Ilgari O'zbekiston asosan paxta olib chiqardi, hozir esa mevalarni ham."
+      ]
     },
     {
       "w": "отвозить",
@@ -1398,7 +1570,11 @@
           "отвозило",
           "отвозили"
         ]
-      }
+      },
+      "a2": [
+        "Когда папа в командировке, детей в школу отвозит мама.",
+        "Dadam xizmat safarida bo'lganda, bolalarni maktabga onam eltib qo'yadi."
+      ]
     },
     {
       "w": "перевезти",
@@ -1429,7 +1605,11 @@
           "перевезло",
           "перевезли"
         ]
-      }
+      },
+      "a2": [
+        "Мы наняли грузовик, чтобы перевезти мебель в новую квартиру.",
+        "Mebelni yangi kvartiraga ko'chirib o'tkazish uchun yuk mashinasi yolladik."
+      ]
     },
     {
       "w": "перевозить",
@@ -1460,7 +1640,11 @@
           "перевозило",
           "перевозили"
         ]
-      }
+      },
+      "a2": [
+        "Эта компания перевозит фрукты из Узбекистана в Россию.",
+        "Bu kompaniya mevalarni O'zbekistondan Rossiyaga tashiydi."
+      ]
     },
     {
       "w": "довезти",
@@ -1491,7 +1675,11 @@
           "довезло",
           "довезли"
         ]
-      }
+      },
+      "a2": [
+        "Вы можете довезти меня до вокзала за двадцать минут?",
+        "Meni vokzalgacha yigirma daqiqada yetkazib qo'ya olasizmi?"
+      ]
     },
     {
       "w": "привести",
@@ -1524,7 +1712,11 @@
           "привело",
           "привели"
         ]
-      }
+      },
+      "a2": [
+        "Можно я приведу с собой на день рождения младшего брата?",
+        "Tug'ilgan kunga o'zim bilan ukamni boshlab kelsam maylimi?"
+      ]
     },
     {
       "w": "приводить",
@@ -1557,7 +1749,11 @@
           "приводило",
           "приводили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше бабушка часто приводила меня в этот парк кормить уток.",
+        "Ilgari buvim meni o'rdaklarni boqish uchun bu bog'ga tez-tez olib kelardi."
+      ]
     },
     {
       "w": "увести",
@@ -1590,7 +1786,11 @@
           "увело",
           "увели"
         ]
-      }
+      },
+      "a2": [
+        "Учитель увёл детей с площадки, когда начался дождь.",
+        "Yomg'ir boshlanganda, o'qituvchi bolalarni maydonchadan olib ketdi."
+      ]
     },
     {
       "w": "уводить",
@@ -1623,7 +1823,11 @@
           "уводило",
           "уводили"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро пастух уводит стадо на пастбище за кишлаком.",
+        "Har kuni ertalab cho'pon podani qishloq ortidagi yaylovga haydab ketadi."
+      ]
     },
     {
       "w": "отвести",
@@ -1654,7 +1858,11 @@
           "отвело",
           "отвели"
         ]
-      }
+      },
+      "a2": [
+        "Завтра мне нужно отвести сына к врачу, поэтому я опоздаю.",
+        "Ertaga o'g'limni shifokorga olib borishim kerak, shuning uchun kechikaman."
+      ]
     },
     {
       "w": "отводить",
@@ -1685,7 +1893,11 @@
           "отводило",
           "отводили"
         ]
-      }
+      },
+      "a2": [
+        "Пока мама работает, дедушка отводит внуков в детский сад.",
+        "Onam ishlayotganda, bobom nevaralarini bolalar bog'chasiga olib boradi."
+      ]
     },
     {
       "w": "вывести",
@@ -1716,7 +1928,11 @@
           "вывело",
           "вывели"
         ]
-      }
+      },
+      "a2": [
+        "Учитель вывел учеников во двор, потому что в классе было жарко.",
+        "O'qituvchi o'quvchilarni hovliga olib chiqdi, chunki sinfda issiq edi."
+      ]
     },
     {
       "w": "выводить",
@@ -1747,7 +1963,11 @@
           "выводило",
           "выводили"
         ]
-      }
+      },
+      "a2": [
+        "Если ты не будешь выводить собаку гулять, она будет скучать.",
+        "Agar itni sayrga olib chiqmasang, u zerikib qoladi."
+      ]
     },
     {
       "w": "довести",
@@ -1778,7 +1998,11 @@
           "довело",
           "довели"
         ]
-      }
+      },
+      "a2": [
+        "Уже темно, поэтому я доведу тебя до остановки.",
+        "Allaqachon qorong'i, shuning uchun seni bekatgacha kuzatib qo'yaman."
+      ]
     },
     {
       "w": "прибежать",
@@ -1811,7 +2035,11 @@
           "прибежало",
           "прибежали"
         ]
-      }
+      },
+      "a2": [
+        "Когда мама позвала обедать, дети сразу прибежали на кухню.",
+        "Onam tushlikka chaqirganda, bolalar darhol oshxonaga yugurib kelishdi."
+      ]
     },
     {
       "w": "прибегать",
@@ -1842,7 +2070,11 @@
           "прибегало",
           "прибегали"
         ]
-      }
+      },
+      "a2": [
+        "В детстве я прибегал домой из школы и сразу шёл играть.",
+        "Bolaligimda maktabdan uyga yugurib kelib, darhol o'ynagani chiqardim."
+      ]
     },
     {
       "w": "выбежать",
@@ -1875,7 +2107,11 @@
           "выбежало",
           "выбежали"
         ]
-      }
+      },
+      "a2": [
+        "Как только прозвенел звонок, ученики выбежали на улицу.",
+        "Qo'ng'iroq chalinishi bilan o'quvchilar ko'chaga yugurib chiqishdi."
+      ]
     },
     {
       "w": "выбегать",
@@ -1906,7 +2142,11 @@
           "выбегало",
           "выбегали"
         ]
-      }
+      },
+      "a2": [
+        "Когда папа приходит с работы, дочка всегда выбегает его встречать.",
+        "Dadam ishdan kelganda, qizi doim uni kutib olishga yugurib chiqadi."
+      ]
     },
     {
       "w": "вбежать",
@@ -1939,7 +2179,11 @@
           "вбежало",
           "вбежали"
         ]
-      }
+      },
+      "a2": [
+        "Сын вбежал в дом и радостно сказал, что сдал экзамен.",
+        "O'g'lim uyga yugurib kirdi va imtihondan o'tganini xursand bo'lib aytdi."
+      ]
     },
     {
       "w": "подбежать",
@@ -1970,7 +2214,11 @@
           "подбежало",
           "подбежали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я вышел из самолёта, ко мне подбежала племянница с цветами.",
+        "Samolyotdan tushganimda, jiyanim gul bilan yonimga yugurib keldi."
+      ]
     },
     {
       "w": "подбегать",
@@ -2001,7 +2249,11 @@
           "подбегало",
           "подбегали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый раз, когда я прихожу к другу, его собака подбегает ко мне.",
+        "Har safar do'stimnikiga kelganimda, uning iti yonimga yugurib keladi."
+      ]
     },
     {
       "w": "перебежать",
@@ -2032,7 +2284,11 @@
           "перебежало",
           "перебежали"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик хотел перебежать улицу на красный свет, но мама его остановила.",
+        "Bola qizil chiroqda ko'chadan yugurib o'tmoqchi edi, lekin onasi uni to'xtatdi."
+      ]
     },
     {
       "w": "перебегать",
@@ -2063,7 +2319,11 @@
           "перебегало",
           "перебегали"
         ]
-      }
+      },
+      "a2": [
+        "Детям надо объяснить, почему опасно перебегать дорогу перед машинами.",
+        "Bolalarga mashinalar oldidan yo'ldan yugurib o'tish nima uchun xavfli ekanini tushuntirish kerak."
+      ]
     },
     {
       "w": "добежать",
@@ -2094,7 +2354,11 @@
           "добежало",
           "добежали"
         ]
-      }
+      },
+      "a2": [
+        "Я так быстро бежал, что смог добежать до автобуса за минуту.",
+        "Shunchalik tez yugurdimki, avtobusgacha bir daqiqada yugurib yetib bordim."
+      ]
     },
     {
       "w": "побежать",
@@ -2125,7 +2389,11 @@
           "побежало",
           "побежали"
         ]
-      }
+      },
+      "a2": [
+        "Когда начался дождь, все люди на улице побежали домой.",
+        "Yomg'ir boshlanganda, ko'chadagi hamma odamlar uyga yugurib ketishdi."
+      ]
     },
     {
       "w": "прилететь",
@@ -2158,7 +2426,11 @@
           "прилетело",
           "прилетели"
         ]
-      }
+      },
+      "a2": [
+        "Мой брат прилетит из Москвы в субботу, и мы встретим его в аэропорту.",
+        "Akam shanba kuni Moskvadan uchib keladi va biz uni aeroportda kutib olamiz."
+      ]
     },
     {
       "w": "улететь",
@@ -2191,7 +2463,11 @@
           "улетело",
           "улетели"
         ]
-      }
+      },
+      "a2": [
+        "Осенью ласточки улетели, а весной они снова вернулись в наш двор.",
+        "Kuzda qaldirg'ochlar uchib ketdi, bahorda esa yana hovlimizga qaytib kelishdi."
+      ]
     },
     {
       "w": "вылететь",
@@ -2222,7 +2498,11 @@
           "вылетело",
           "вылетели"
         ]
-      }
+      },
+      "a2": [
+        "Наш самолёт должен был вылететь в восемь, но опоздал на час.",
+        "Samolyotimiz soat sakkizda uchib ketishi kerak edi, lekin bir soat kechikdi."
+      ]
     },
     {
       "w": "вылетать",
@@ -2253,7 +2533,11 @@
           "вылетало",
           "вылетали"
         ]
-      }
+      },
+      "a2": [
+        "Самолёты в Стамбул вылетают из Ташкента каждый день.",
+        "Istanbulga samolyotlar Toshkentdan har kuni uchib ketadi."
+      ]
     },
     {
       "w": "перелететь",
@@ -2284,7 +2568,11 @@
           "перелетело",
           "перелетели"
         ]
-      }
+      },
+      "a2": [
+        "Мяч перелетел через забор и упал в соседний сад.",
+        "To'p devor osha uchib o'tdi va qo'shni bog'ga tushdi."
+      ]
     },
     {
       "w": "перелетать",
@@ -2315,7 +2603,11 @@
           "перелетало",
           "перелетали"
         ]
-      }
+      },
+      "a2": [
+        "Весной птицы перелетают через горы, чтобы вернуться домой.",
+        "Bahorda qushlar uyga qaytish uchun tog'lar osha uchib o'tadi."
+      ]
     },
     {
       "w": "долететь",
@@ -2346,7 +2638,11 @@
           "долетело",
           "долетели"
         ]
-      }
+      },
+      "a2": [
+        "Из Ташкента до Москвы можно долететь примерно за четыре часа.",
+        "Toshkentdan Moskvagacha taxminan to'rt soatda uchib yetib borish mumkin."
+      ]
     },
     {
       "w": "подлететь",
@@ -2377,7 +2673,11 @@
           "подлетело",
           "подлетели"
         ]
-      }
+      },
+      "a2": [
+        "Красивая бабочка подлетела к цветку, и девочка её сфотографировала.",
+        "Chiroyli kapalak gulga uchib keldi va qizcha uni suratga oldi."
+      ]
     },
     {
       "w": "полететь",
@@ -2408,7 +2708,11 @@
           "полетело",
           "полетели"
         ]
-      }
+      },
+      "a2": [
+        "Летом мы хотим полететь на море, если купим дешёвые билеты.",
+        "Agar arzon chipta olsak, yozda dengizga uchmoqchimiz."
+      ]
     },
     {
       "w": "приплыть",
@@ -2441,7 +2745,11 @@
           "приплыло",
           "приплыли"
         ]
-      }
+      },
+      "a2": [
+        "Утки приплыли к нам, когда мы начали бросать им хлеб.",
+        "Biz o'rdaklarga non tashlay boshlaganimizda, ular bizga suzib kelishdi."
+      ]
     },
     {
       "w": "уплыть",
@@ -2474,7 +2782,11 @@
           "уплыло",
           "уплыли"
         ]
-      }
+      },
+      "a2": [
+        "Мы забыли привязать лодку, и она уплыла по реке.",
+        "Qayiqni bog'lashni unutdik va u daryo bo'ylab suzib ketdi."
+      ]
     },
     {
       "w": "переплыть",
@@ -2505,7 +2817,11 @@
           "переплыло",
           "переплыли"
         ]
-      }
+      },
+      "a2": [
+        "В молодости отец мог переплыть эту реку за десять минут.",
+        "Yoshligida dadam bu daryoni o'n daqiqada suzib o'ta olardi."
+      ]
     },
     {
       "w": "переплывать",
@@ -2536,7 +2852,11 @@
           "переплывало",
           "переплывали"
         ]
-      }
+      },
+      "a2": [
+        "Летом мальчишки переплывают озеро, чтобы показать, какие они сильные.",
+        "Yozda bolalar qanchalik kuchli ekanini ko'rsatish uchun ko'lni suzib o'tishadi."
+      ]
     },
     {
       "w": "доплыть",
@@ -2567,7 +2887,11 @@
           "доплыло",
           "доплыли"
         ]
-      }
+      },
+      "a2": [
+        "Вода была холодная, но я всё-таки доплыл до другого берега.",
+        "Suv sovuq edi, lekin men baribir narigi qirg'oqqa suzib yetib bordim."
+      ]
     },
     {
       "w": "отплыть",
@@ -2598,7 +2922,11 @@
           "отплыло",
           "отплыли"
         ]
-      }
+      },
+      "a2": [
+        "Мы отплыли от берега на сто метров и увидели дельфинов.",
+        "Biz qirg'oqdan yuz metr suzib uzoqlashdik va delfinlarni ko'rdik."
+      ]
     },
     {
       "w": "приплывать",
@@ -2631,7 +2959,11 @@
           "приплывало",
           "приплывали"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро к этому берегу приплывают рыбаки с уловом.",
+        "Har kuni ertalab bu qirg'oqqa baliqchilar ovlari bilan suzib kelishadi."
+      ]
     },
     {
       "w": "уплывать",
@@ -2664,7 +2996,11 @@
           "уплывало",
           "уплывали"
         ]
-      }
+      },
+      "a2": [
+        "Мы долго стояли в порту и смотрели, как уплывает большой корабль.",
+        "Biz portda uzoq turib, katta kema suzib ketayotganini kuzatdik."
+      ]
     },
     {
       "w": "выплыть",
@@ -2695,7 +3031,11 @@
           "выплыло",
           "выплыли"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы гуляли у пруда, из-под моста выплыли лебеди.",
+        "Hovuz bo'yida sayr qilayotganimizda, ko'prik tagidan oqqushlar suzib chiqishdi."
+      ]
     },
     {
       "w": "вбегать",
@@ -2728,7 +3068,11 @@
           "вбегало",
           "вбегали"
         ]
-      }
+      },
+      "a2": [
+        "Ученикам нельзя вбегать в класс после звонка.",
+        "O'quvchilarga qo'ng'iroqdan keyin sinfga yugurib kirish mumkin emas."
+      ]
     },
     {
       "w": "забежать",
@@ -2759,7 +3103,11 @@
           "забежало",
           "забежали"
         ]
-      }
+      },
+      "a2": [
+        "По дороге на работу я забежал в кафе, чтобы купить кофе.",
+        "Ishga ketayotib qahva olish uchun kafega yugurib kirib o'tdim."
+      ]
     },
     {
       "w": "пробежать",
@@ -2790,7 +3138,11 @@
           "пробежало",
           "пробежали"
         ]
-      }
+      },
+      "a2": [
+        "Вчера на стадионе Алишер пробежал десять кругов без отдыха.",
+        "Kecha stadionda Alisher dam olmasdan o'n aylana yugurib o'tdi."
+      ]
     },
     {
       "w": "отбежать",
@@ -2821,7 +3173,11 @@
           "отбежало",
           "отбежали"
         ]
-      }
+      },
+      "a2": [
+        "Когда начался фейерверк, дети быстро отбежали подальше.",
+        "Mushakbozlik boshlanganda, bolalar tezda nariroqqa yugurib ketishdi."
+      ]
     },
     {
       "w": "пролететь",
@@ -2852,7 +3208,11 @@
           "пролетело",
           "пролетели"
         ]
-      }
+      },
+      "a2": [
+        "Время в отпуске пролетело так быстро, что мы не успели отдохнуть.",
+        "Ta'tildagi vaqt shunchalik tez uchib o'tdiki, dam olishga ulgurmadik."
+      ]
     },
     {
       "w": "пролетать",
@@ -2883,7 +3243,11 @@
           "пролетало",
           "пролетали"
         ]
-      }
+      },
+      "a2": [
+        "Самолёты часто пролетают над нашим домом, потому что рядом аэропорт.",
+        "Samolyotlar uyimiz ustidan tez-tez uchib o'tadi, chunki yaqinda aeroport bor."
+      ]
     },
     {
       "w": "подлетать",
@@ -2914,7 +3278,11 @@
           "подлетало",
           "подлетали"
         ]
-      }
+      },
+      "a2": [
+        "Когда самолёт подлетал к Бухаре, мы увидели внизу пустыню.",
+        "Samolyot Buxoroga yaqinlashayotganda, pastda cho'lni ko'rdik."
+      ]
     },
     {
       "w": "завезти",
@@ -2945,7 +3313,11 @@
           "завезло",
           "завезли"
         ]
-      }
+      },
+      "a2": [
+        "Если хочешь, я завезу тебе документы завтра по дороге на работу.",
+        "Xohlasang, ertaga ishga ketayotib hujjatlarni yo'l-yo'lakay olib kelib beraman."
+      ]
     },
     {
       "w": "завозить",
@@ -2976,7 +3348,11 @@
           "завозило",
           "завозили"
         ]
-      }
+      },
+      "a2": [
+        "Свежие овощи в этот магазин завозят каждый день рано утром.",
+        "Bu do'konga yangi sabzavotlar har kuni erta tongda olib kelinadi."
+      ]
     },
     {
       "w": "занести",
@@ -3007,7 +3383,11 @@
           "занесло",
           "занесли"
         ]
-      }
+      },
+      "a2": [
+        "Можешь занести мой рюкзак в комнату, пока я разговариваю?",
+        "Men gaplashib turganimda, ryukzagimni xonaga olib kirib qo'ya olasanmi?"
+      ]
     },
     {
       "w": "заносить",
@@ -3038,7 +3418,11 @@
           "заносило",
           "заносили"
         ]
-      }
+      },
+      "a2": [
+        "Пока шёл дождь, мы заносили стулья со двора на веранду.",
+        "Yomg'ir yog'ayotganda, stullarni hovlidan ayvonga olib kirdik."
+      ]
     },
     {
       "w": "повести",
@@ -3069,7 +3453,11 @@
           "повело",
           "повели"
         ]
-      }
+      },
+      "a2": [
+        "В воскресенье папа повёл нас в зоопарк, а потом в кафе.",
+        "Yakshanba kuni dadam bizni hayvonot bog'iga, keyin esa kafega olib bordi."
+      ]
     },
     {
       "w": "отплывать",
@@ -3100,7 +3488,11 @@
           "отплывало",
           "отплывали"
         ]
-      }
+      },
+      "a2": [
+        "Теплоход отплывает ровно в десять, поэтому не опаздывайте.",
+        "Teploxod roppa-rosa soat o'nda suzib jo'naydi, shuning uchun kechikmang."
+      ]
     },
     {
       "w": "подносить",
@@ -3131,7 +3523,11 @@
           "подносило",
           "подносили"
         ]
-      }
+      },
+      "a2": [
+        "На свадьбе молодые люди подносили гостям чай и сладости.",
+        "To'yda yigitlar mehmonlarga choy va shirinliklar tutishdi."
+      ]
     },
     {
       "w": "залететь",
@@ -3162,7 +3558,11 @@
           "залетело",
           "залетели"
         ]
-      }
+      },
+      "a2": [
+        "Окно было открыто, и в комнату залетел большой жук.",
+        "Deraza ochiq edi va xonaga katta qo'ng'iz uchib kirdi."
+      ]
     },
     {
       "w": "отлететь",
@@ -3193,7 +3593,11 @@
           "отлетело",
           "отлетели"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик сильно ударил по мячу, и мяч отлетел в окно соседа.",
+        "Bola to'pni qattiq tepdi va to'p qo'shnining derazasiga otilib ketdi."
+      ]
     },
     {
       "w": "пробегать",
@@ -3224,7 +3628,11 @@
           "пробегало",
           "пробегали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я пробегал по утрам три километра, а теперь только два.",
+        "Ilgari ertalablari uch kilometr yugurardim, endi esa faqat ikki."
+      ]
     },
     {
       "w": "поплыть",
@@ -3255,7 +3663,11 @@
           "поплыло",
           "поплыли"
         ]
-      }
+      },
+      "a2": [
+        "Когда отец спустил лодку на воду, мы сразу поплыли к острову.",
+        "Dadam qayiqni suvga tushirganda, biz darhol orolga qarab suzib ketdik."
+      ]
     },
     {
       "w": "переезд",
@@ -3268,7 +3680,11 @@
         "Ko'chish qiyin bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После переезда в Ташкент нам понадобилось время, чтобы привыкнуть.",
+        "Toshkentga ko'chganimizdan keyin ko'nikishimiz uchun vaqt kerak bo'ldi."
+      ]
     },
     {
       "w": "приход",
@@ -3281,7 +3697,11 @@
         "Hamma bahorning kelishini kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С приходом весны в нашем саду зацвели абрикосы.",
+        "Bahorning kelishi bilan bog'imizda o'riklar gulladi."
+      ]
     }
   ],
   "extra": {}

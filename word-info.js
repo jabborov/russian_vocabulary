@@ -125,7 +125,7 @@
   const $ = id => backdrop.querySelector('#' + id);
 
   // Example sentences of a topic word (Uzbek translations from translations/part<P>/<topic>.js once loaded).
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1'];
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A2'];
   function examplesHTML(src){
     const all = src.part === '1' ? window.VOCAB_EXAMPLES_PART1 : window.VOCAB_EXAMPLES;
     const set = ((all || {})[src.topicKey] || {})[src.item.w];

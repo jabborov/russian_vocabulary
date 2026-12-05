@@ -15,7 +15,11 @@
         "Quyosh bizga energiya beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После хорошего завтрака у меня много энергии на весь день.",
+        "Yaxshi nonushtadan keyin menda kun bo'yi uchun energiya ko'p bo'ladi."
+      ]
     },
     {
       "w": "электроэнергия",
@@ -30,7 +34,11 @@
       "syn": [
         "электричество"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой мы тратим больше электроэнергии, чем летом.",
+        "Qishda yozdagiga qaraganda ko'proq elektr energiyasi sarflaymiz."
+      ]
     },
     {
       "w": "энергетика",
@@ -43,7 +51,11 @@
         "Akam energetikada ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер учится в институте, потому что хочет работать в энергетике.",
+        "Alisher institutda o'qiydi, chunki energetikada ishlashni xohlaydi."
+      ]
     },
     {
       "w": "ток",
@@ -56,7 +68,11 @@
         "Simda tok bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не трогай этот провод, потому что по нему идёт ток.",
+        "Bu simga tegma, chunki undan tok o'tyapti."
+      ]
     },
     {
       "w": "напряжение",
@@ -69,7 +85,11 @@
         "Tarmoqdagi kuchlanish — ikki yuz yigirma volt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером напряжение в сети упало, и лампы стали тусклыми.",
+        "Kechqurun tarmoqdagi kuchlanish tushib ketdi va chiroqlar xiralashdi."
+      ]
     },
     {
       "w": "вольт",
@@ -82,7 +102,11 @@
         "Batareyka uch voltli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для этого фонарика нужна батарейка на девять вольт.",
+        "Bu fonar uchun to'qqiz voltli batareyka kerak."
+      ]
     },
     {
       "w": "ватт",
@@ -95,7 +119,11 @@
         "Bu qirq vattli lampochka."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая лампа потребляет всего десять ватт, а светит ярко.",
+        "Yangi lampa atigi o'n vatt iste'mol qiladi, lekin yorqin yonadi."
+      ]
     },
     {
       "w": "киловатт",
@@ -108,7 +136,11 @@
         "Biz kilovattlar uchun to'laymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом месяце мы потратили на сто киловатт меньше.",
+        "Bu oy biz yuz kilovatt kamroq sarfladik."
+      ]
     },
     {
       "w": "ампер",
@@ -121,7 +153,11 @@
         "Tok — o'n amper."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Электрик сказал, что этот провод выдержит шестнадцать ампер.",
+        "Elektrik bu sim o'n olti amperga chidashini aytdi."
+      ]
     },
     {
       "w": "батарейка",
@@ -134,7 +170,11 @@
         "Pultda batareyka yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купил новые батарейки, потому что часы остановились.",
+        "Soat to'xtab qolgani uchun yangi batareykalar sotib oldim."
+      ]
     },
     {
       "w": "батарея",
@@ -147,7 +187,11 @@
         "Telefon batareyasi kuchsiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Батарея ноутбука держит заряд дольше, чем батарея телефона.",
+        "Noutbuk batareyasi zaryadni telefon batareyasidan uzoqroq ushlaydi."
+      ]
     },
     {
       "w": "заряд",
@@ -160,7 +204,11 @@
         "Menda zaryad kam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Возьми зарядку, потому что заряда тебе на дорогу не хватит.",
+        "Zaryadlovchini ol, chunki zaryad senga yo'lga yetmaydi."
+      ]
     },
     {
       "w": "лампочка",
@@ -173,7 +221,11 @@
         "Lampochka kuyib qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа поменял лампочку на кухне, и стало светлее.",
+        "Dadam oshxonadagi lampochkani almashtirdi va yorug'roq bo'ldi."
+      ]
     },
     {
       "w": "прожектор",
@@ -186,7 +238,11 @@
         "Stadionda yorqin projektorlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда начался вечерний матч, на стадионе включили прожекторы.",
+        "Kechki o'yin boshlanganda stadionda projektorlar yoqildi."
+      ]
     },
     {
       "w": "светодиод",
@@ -199,7 +255,11 @@
         "Svetodiodlar energiyani tejaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фонарик со светодиодами светит ярче и работает дольше.",
+        "Svetodiodli fonar yorqinroq yonadi va uzoqroq ishlaydi."
+      ]
     },
     {
       "w": "выключатель",
@@ -212,7 +272,11 @@
         "O'chirgich eshik yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В темноте я долго не мог найти выключатель.",
+        "Qorong'ida o'chirgichni uzoq vaqt topa olmadim."
+      ]
     },
     {
       "w": "розетка",
@@ -225,7 +289,11 @@
         "Rozetka ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей комнате нужно поставить ещё одну розетку.",
+        "Xonamizga yana bitta rozetka o'rnatish kerak."
+      ]
     },
     {
       "w": "кабель",
@@ -238,7 +306,11 @@
         "Bu uzun kabel."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер провёл новый кабель для интернета в офис.",
+        "Usta ofisga internet uchun yangi kabel tortdi."
+      ]
     },
     {
       "w": "удлинитель",
@@ -251,7 +323,11 @@
         "Menga uzaytirgich kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шнур короткий, поэтому возьми удлинитель из шкафа.",
+        "Shnur kalta, shuning uchun shkafdan uzaytirgichni ol."
+      ]
     },
     {
       "w": "проводка",
@@ -264,7 +340,11 @@
         "Uyda yangi elektr simlari."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старую проводку в квартире надо заменить, это опасно.",
+        "Kvartiradagi eski elektr simlarini almashtirish kerak, bu xavfli."
+      ]
     },
     {
       "w": "щиток",
@@ -277,7 +357,11 @@
         "Elektr shiti yo'lakda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда пропал свет, сосед открыл щиток на лестнице.",
+        "Chiroq o'chganda qo'shni zinadagi elektr shitini ochdi."
+      ]
     },
     {
       "w": "счётчик",
@@ -290,7 +374,11 @@
         "Hisoblagichga qara."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый месяц мама записывает цифры со счётчика.",
+        "Onam har oy hisoblagichdagi raqamlarni yozib qo'yadi."
+      ]
     },
     {
       "w": "предохранитель",
@@ -303,7 +391,11 @@
         "Saqlagich kuyib qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда предохранитель сгорел, весь дом остался без света.",
+        "Saqlagich kuyib qolganda butun uy chiroqsiz qoldi."
+      ]
     },
     {
       "w": "замыкание",
@@ -316,7 +408,11 @@
         "Simlarda tutashuv bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за замыкания в розетке телевизор перестал работать.",
+        "Rozetkadagi tutashuv tufayli televizor ishlamay qoldi."
+      ]
     },
     {
       "w": "генератор",
@@ -329,7 +425,11 @@
         "Bizda generator bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда отключают свет, в магазине включают генератор.",
+        "Chiroq o'chirilganda do'konda generatorni yoqishadi."
+      ]
     },
     {
       "w": "электростанция",
@@ -342,7 +442,11 @@
         "Otam elektr stansiyasida ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая электростанция будет давать свет трём районам.",
+        "Yangi elektr stansiyasi uchta tumanga yorug'lik beradi."
+      ]
     },
     {
       "w": "гидроэлектростанция",
@@ -355,7 +459,11 @@
         "Daryoda gidroelektr stansiyasi qurildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы ездили на экскурсию на гидроэлектростанцию в Чарваке.",
+        "Biz Chorvoqdagi gidroelektr stansiyasiga ekskursiyaga borgan edik."
+      ]
     },
     {
       "w": "турбина",
@@ -368,7 +476,11 @@
         "Suv turbinani aylantiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Инженер показал нам, как работает большая турбина.",
+        "Muhandis bizga katta turbina qanday ishlashini ko'rsatdi."
+      ]
     },
     {
       "w": "ветряк",
@@ -381,7 +493,11 @@
         "Dalada shamol generatorlari turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Возле села поставили ветряки, потому что там всегда ветрено.",
+        "Qishloq yoniga shamol generatorlari o'rnatishdi, chunki u yerda doim shamol bo'ladi."
+      ]
     },
     {
       "w": "панель",
@@ -394,7 +510,11 @@
         "Tomda quyosh panellari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседи поставили на крышу панели и теперь меньше платят за свет.",
+        "Qo'shnilar tomga panellar o'rnatishdi va endi elektrga kamroq to'lashadi."
+      ]
     },
     {
       "w": "электросеть",
@@ -407,7 +527,11 @@
         "Elektr tarmog'i ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый дом ещё не подключили к электросети.",
+        "Yangi uy hali elektr tarmog'iga ulanmagan."
+      ]
     },
     {
       "w": "нефть",
@@ -420,7 +544,11 @@
         "Bu yerda neft qazib olinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из нефти делают бензин, пластик и много других вещей.",
+        "Neftdan benzin, plastik va boshqa ko'p narsalar tayyorlanadi."
+      ]
     },
     {
       "w": "топливо",
@@ -433,7 +561,11 @@
         "Gaz — arzon yoqilg'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Цены на топливо снова выросли в этом месяце.",
+        "Bu oy yoqilg'i narxi yana oshdi."
+      ]
     },
     {
       "w": "газопровод",
@@ -446,7 +578,11 @@
         "Gaz quvuri cho'l orqali o'tadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через наше село скоро проведут новый газопровод.",
+        "Qishlog'imiz orqali tez orada yangi gaz quvuri o'tkaziladi."
+      ]
     },
     {
       "w": "нефтепровод",
@@ -459,7 +595,11 @@
         "Bu juda uzun neft quvuri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие несколько лет строили нефтепровод через степь.",
+        "Ishchilar bir necha yil davomida dasht orqali neft quvurini qurishdi."
+      ]
     },
     {
       "w": "скважина",
@@ -472,7 +612,11 @@
         "Bu yerda yangi neft qudug'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы найти воду, фермеры пробурили глубокую скважину.",
+        "Suv topish uchun fermerlar chuqur quduq burg'ilashdi."
+      ]
     },
     {
       "w": "энергетик",
@@ -485,7 +629,11 @@
         "Energetik liniyani tuzatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Энергетики работали всю ночь, чтобы вернуть свет в дома.",
+        "Energetiklar uylarga chiroqni qaytarish uchun tun bo'yi ishlashdi."
+      ]
     },
     {
       "w": "месторождение",
@@ -498,7 +646,11 @@
         "Yangi gaz koni topildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Геологи говорят, что это месторождение очень богатое.",
+        "Geologlarning aytishicha, bu kon juda boy."
+      ]
     },
     {
       "w": "реактор",
@@ -511,7 +663,11 @@
         "Reaktor kecha-kunduz ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные должны каждый день проверять работу реактора.",
+        "Olimlar har kuni reaktor ishini tekshirishlari kerak."
+      ]
     },
     {
       "w": "энергосбережение",
@@ -524,7 +680,11 @@
         "Energiyani tejash tabiatga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В школе нам рассказали о простых способах энергосбережения дома.",
+        "Maktabda bizga uyda energiyani tejashning oddiy usullari haqida gapirib berishdi."
+      ]
     },
     {
       "w": "потребление",
@@ -537,7 +697,11 @@
         "Qishda gaz iste'moli o'sadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом потребление электричества растёт из-за кондиционеров.",
+        "Yozda konditsionerlar tufayli elektr iste'moli oshadi."
+      ]
     },
     {
       "w": "отключение",
@@ -550,7 +714,11 @@
         "Ertaga chiroq o'chiriladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за отключения света мы ужинали при свечах.",
+        "Chiroq o'chirilgani sababli kechki ovqatni sham yorug'ida yedik."
+      ]
     },
     {
       "w": "подключение",
@@ -563,7 +731,11 @@
         "Ulanish arzon turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подключение нового дома к газу заняло две недели.",
+        "Yangi uyni gazga ulash ikki hafta vaqt oldi."
+      ]
     },
     {
       "w": "столб",
@@ -576,7 +748,11 @@
         "Simlar ustunlarda osilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью машина врезалась в столб, и на улице погас свет.",
+        "Kechasi mashina ustunga urilib ketdi va ko'chada chiroq o'chdi."
+      ]
     },
     {
       "w": "изоляция",
@@ -589,7 +765,11 @@
         "Sim izolyatsiyasi shikastlangan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если изоляция провода плохая, может быть пожар.",
+        "Agar simning izolyatsiyasi yomon bo'lsa, yong'in chiqishi mumkin."
+      ]
     },
     {
       "w": "заземление",
@@ -602,7 +782,11 @@
         "Uyda yerga ulash yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для стиральной машины обязательно нужно заземление.",
+        "Kir yuvish mashinasi uchun yerga ulash albatta kerak."
+      ]
     },
     {
       "w": "вспышка",
@@ -615,7 +799,11 @@
         "Men yorqin chaqnashni ko'rdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время грозы мы видели вспышки молний над горами.",
+        "Momaqaldiroq paytida tog'lar ustida chaqmoq chaqnashlarini ko'rdik."
+      ]
     },
     {
       "w": "электроприбор",
@@ -628,7 +816,11 @@
         "Barcha elektr asboblarini o'chir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед отпуском мы выключили из розетки все электроприборы.",
+        "Ta'tildan oldin barcha elektr asboblarini rozetkadan uzib qo'ydik."
+      ]
     },
     {
       "w": "электромобиль",
@@ -641,7 +833,11 @@
         "Elektromobilga benzin kerak emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя купил электромобиль и теперь не покупает бензин.",
+        "Amakim elektromobil sotib oldi va endi benzin sotib olmaydi."
+      ]
     },
     {
       "w": "короткое замыкание",
@@ -653,7 +849,11 @@
         "Qisqa tutashuv bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пожар начался из-за короткого замыкания в старой проводке.",
+        "Yong'in eski simlardagi qisqa tutashuv tufayli boshlandi."
+      ]
     },
     {
       "w": "солнечная батарея",
@@ -665,7 +865,11 @@
         "Uyda quyosh batareyasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Солнечная батарея на крыше даёт энергию для всего дома.",
+        "Tomdagi quyosh batareyasi butun uy uchun energiya beradi."
+      ]
     },
     {
       "w": "атомная электростанция",
@@ -677,7 +881,11 @@
         "Atom elektr stansiyasi juda katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Атомная электростанция даёт много энергии, но её строить дорого.",
+        "Atom elektr stansiyasi ko'p energiya beradi, lekin uni qurish qimmat."
+      ]
     },
     {
       "w": "линия электропередачи",
@@ -689,7 +897,11 @@
         "Yaqinda elektr uzatish liniyasi o'tadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сильный ветер повредил линию электропередачи за городом.",
+        "Kuchli shamol shahar tashqarisidagi elektr uzatish liniyasini shikastladi."
+      ]
     },
     {
       "w": "источник энергии",
@@ -701,7 +913,11 @@
         "Quyosh — energiya manbai."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ветер и солнце — чистые источники энергии для будущего.",
+        "Shamol va quyosh kelajak uchun toza energiya manbalaridir."
+      ]
     },
     {
       "w": "электрический",
@@ -713,7 +929,11 @@
         "Bizda elektr choynak bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама купила электрическую плиту, потому что газ часто отключают.",
+        "Onam elektr plita sotib oldi, chunki gaz tez-tez o'chiriladi."
+      ]
     },
     {
       "w": "энергетический",
@@ -725,7 +945,11 @@
         "Bu energetika kompaniyasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Энергетический кризис в регионе стал серьёзной проблемой.",
+        "Mintaqadagi energetik inqiroz jiddiy muammoga aylandi."
+      ]
     },
     {
       "w": "газовый",
@@ -737,7 +961,11 @@
         "Oshxonada gaz plita bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Газовый баллон нельзя оставлять на солнце.",
+        "Gaz ballonini quyoshda qoldirish mumkin emas."
+      ]
     },
     {
       "w": "нефтяной",
@@ -749,7 +977,11 @@
         "Bu neft kompaniyasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат два года работал на нефтяном месторождении.",
+        "Akam ikki yil neft konida ishladi."
+      ]
     },
     {
       "w": "угольный",
@@ -761,7 +993,11 @@
         "Bu yerda ko'mir shaxtasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Угольные электростанции сильнее загрязняют воздух, чем газовые.",
+        "Ko'mir elektr stansiyalari havoni gaz stansiyalariga qaraganda ko'proq ifloslantiradi."
+      ]
     },
     {
       "w": "атомный",
@@ -773,7 +1009,11 @@
         "Bu atom reaktori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Атомный ледокол может плавать во льдах много месяцев.",
+        "Atom muzyorar kemasi muzlar orasida ko'p oylar suzishi mumkin."
+      ]
     },
     {
       "w": "ядерный",
@@ -785,7 +1025,11 @@
         "Yadro energiyasi juda kuchli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные изучают ядерную энергию уже много лет.",
+        "Olimlar yadro energiyasini ko'p yillardan beri o'rganishadi."
+      ]
     },
     {
       "w": "тепловой",
@@ -797,7 +1041,11 @@
         "Bu yerda issiqlik elektr stansiyasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой тепловая станция даёт городу тепло и свет.",
+        "Qishda issiqlik stansiyasi shaharga issiqlik va yorug'lik beradi."
+      ]
     },
     {
       "w": "переменный",
@@ -809,7 +1057,11 @@
         "Rozetkada o'zgaruvchan tok."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На уроке физики мы узнали, чем переменный ток отличается от постоянного.",
+        "Fizika darsida o'zgaruvchan tok doimiy tokdan nimasi bilan farq qilishini bildik."
+      ]
     },
     {
       "w": "возобновляемый",
@@ -821,7 +1073,11 @@
         "Shamol — qayta tiklanadigan energiya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В будущем страна хочет использовать больше возобновляемой энергии.",
+        "Kelajakda mamlakat ko'proq qayta tiklanadigan energiyadan foydalanishni xohlaydi."
+      ]
     },
     {
       "w": "альтернативный",
@@ -833,7 +1089,11 @@
         "Quyosh — muqobil energiya manbai."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многие страны ищут альтернативные виды топлива вместо нефти.",
+        "Ko'plab mamlakatlar neft o'rniga muqobil yoqilg'i turlarini izlamoqda."
+      ]
     },
     {
       "w": "ветровой",
@@ -845,7 +1105,11 @@
         "Bu shamol elektr stansiyasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Навои начали строить большую ветровую станцию.",
+        "Navoiyda katta shamol stansiyasini qurishni boshlashdi."
+      ]
     },
     {
       "w": "тусклый",
@@ -859,6 +1123,10 @@
       "syn": [],
       "ant": [
         "яркий"
+      ],
+      "a2": [
+        "При тусклом свете трудно читать, поэтому я включил лампу.",
+        "Xira yorug'likda o'qish qiyin, shuning uchun chiroqni yoqdim."
       ]
     },
     {
@@ -873,6 +1141,10 @@
       "syn": [],
       "ant": [
         "разряженный"
+      ],
+      "a2": [
+        "Перед поездкой проверь, что телефон полностью заряженный.",
+        "Safardan oldin telefon to'liq zaryadlanganini tekshir."
       ]
     },
     {
@@ -887,6 +1159,10 @@
       "syn": [],
       "ant": [
         "заряженный"
+      ],
+      "a2": [
+        "С разряженным телефоном я не смог вызвать такси.",
+        "Zaryadi tugagan telefon bilan taksi chaqira olmadim."
       ]
     },
     {
@@ -899,7 +1175,11 @@
         "Energiya tejaydigan lampochka sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Энергосберегающие лампы дороже, но служат намного дольше.",
+        "Energiya tejaydigan lampalar qimmatroq, lekin ancha uzoq xizmat qiladi."
+      ]
     },
     {
       "w": "зажигать",
@@ -930,7 +1210,11 @@
           "зажигало",
           "зажигали"
         ]
-      }
+      },
+      "a2": [
+        "Когда темнеет, на улицах зажигают фонари.",
+        "Qorong'i tushganda ko'chalarda chiroqlar yoqiladi."
+      ]
     },
     {
       "w": "зажечь",
@@ -961,7 +1245,11 @@
           "зажгло",
           "зажгли"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка попросила меня зажечь газ под чайником.",
+        "Buvim mendan choynak ostidagi gazni yoqishimni so'radi."
+      ]
     },
     {
       "w": "гаснуть",
@@ -992,7 +1280,11 @@
           "гасло",
           "гасли"
         ]
-      }
+      },
+      "a2": [
+        "В старом доме свет гаснет каждый раз, когда идёт дождь.",
+        "Eski uyda har safar yomg'ir yog'ganda chiroq o'chadi."
+      ]
     },
     {
       "w": "погаснуть",
@@ -1023,7 +1315,11 @@
           "погасло",
           "погасли"
         ]
-      }
+      },
+      "a2": [
+        "Свет погас, когда мы смотрели интересный фильм.",
+        "Biz qiziqarli film ko'rayotganimizda chiroq o'chib qoldi."
+      ]
     },
     {
       "w": "мигать",
@@ -1054,7 +1350,11 @@
           "мигало",
           "мигали"
         ]
-      }
+      },
+      "a2": [
+        "Если лампочка начала мигать, её скоро нужно будет менять.",
+        "Agar lampochka miltillay boshlasa, uni tez orada almashtirish kerak bo'ladi."
+      ]
     },
     {
       "w": "разряжаться",
@@ -1085,7 +1385,11 @@
           "разряжалось",
           "разряжались"
         ]
-      }
+      },
+      "a2": [
+        "Зимой на морозе телефон разряжается быстрее, чем обычно.",
+        "Qishda sovuqda telefon odatdagidan tezroq zaryadsizlanadi."
+      ]
     },
     {
       "w": "разрядиться",
@@ -1116,7 +1420,11 @@
           "разрядилось",
           "разрядились"
         ]
-      }
+      },
+      "a2": [
+        "Мой телефон разрядился, поэтому я не ответил на звонок.",
+        "Telefonim zaryadsizlanib qoldi, shuning uchun qo'ng'iroqqa javob bermadim."
+      ]
     },
     {
       "w": "потреблять",
@@ -1147,7 +1455,11 @@
           "потребляло",
           "потребляли"
         ]
-      }
+      },
+      "a2": [
+        "Новый холодильник потребляет меньше энергии, чем старый.",
+        "Yangi muzlatgich eskisiga qaraganda kamroq energiya iste'mol qiladi."
+      ]
     },
     {
       "w": "вырабатывать",
@@ -1178,7 +1490,11 @@
           "вырабатывало",
           "вырабатывали"
         ]
-      }
+      },
+      "a2": [
+        "Солнечные панели вырабатывают больше энергии летом.",
+        "Quyosh panellari yozda ko'proq energiya ishlab chiqaradi."
+      ]
     },
     {
       "w": "перегореть",
@@ -1209,7 +1525,11 @@
           "перегорело",
           "перегорели"
         ]
-      }
+      },
+      "a2": [
+        "Вчера в коридоре перегорела лампочка, и я купил новую.",
+        "Kecha yo'lakda lampochka kuyib qoldi va men yangisini sotib oldim."
+      ]
     },
     {
       "w": "перегорать",
@@ -1240,7 +1560,11 @@
           "перегорало",
           "перегорали"
         ]
-      }
+      },
+      "a2": [
+        "Дешёвые лампочки перегорают быстрее, чем дорогие.",
+        "Arzon lampochkalar qimmatlariga qaraganda tezroq kuyib qoladi."
+      ]
     },
     {
       "w": "выработать",
@@ -1271,7 +1595,11 @@
           "выработало",
           "выработали"
         ]
-      }
+      },
+      "a2": [
+        "В прошлом году станция выработала больше электричества, чем планировали.",
+        "O'tgan yili stansiya rejalashtirilganidan ko'proq elektr ishlab chiqardi."
+      ]
     },
     {
       "w": "бурить",
@@ -1302,7 +1630,11 @@
           "бурило",
           "бурили"
         ]
-      }
+      },
+      "a2": [
+        "Рабочие будут бурить новую скважину всю следующую неделю.",
+        "Ishchilar keyingi hafta davomida yangi quduq burg'ilashadi."
+      ]
     },
     {
       "w": "нефтяная вышка",
@@ -1314,7 +1646,11 @@
         "Cho'lda neft minorasi turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя работает на нефтяной вышке далеко от дома.",
+        "Amakim uydan uzoqda, neft minorasida ishlaydi."
+      ]
     }
   ],
   "extra": {}

@@ -15,7 +15,11 @@
         "Gigiena juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач объяснил детям, почему гигиена помогает не болеть.",
+        "Shifokor bolalarga gigiena kasal bo'lmaslikka nima uchun yordam berishini tushuntirdi."
+      ]
     },
     {
       "w": "ванная",
@@ -28,7 +32,11 @@
         "Vannaxona qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром в ванной всегда очередь, потому что у нас большая семья.",
+        "Ertalab vannaxonada doim navbat bo'ladi, chunki oilamiz katta."
+      ]
     },
     {
       "w": "ванна",
@@ -41,7 +49,11 @@
         "Bola vannada o'tiribdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером я наполнила ванну тёплой водой и долго отдыхала.",
+        "Kechqurun vannani iliq suvga to'ldirib, uzoq dam oldim."
+      ]
     },
     {
       "w": "душ",
@@ -54,7 +66,11 @@
         "Men ertalab dush qabul qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тренировки Алишер сразу пошёл в душ.",
+        "Mashg'ulotdan keyin Alisher darhol dushga ketdi."
+      ]
     },
     {
       "w": "туалет",
@@ -67,7 +83,11 @@
         "Kechirasiz, hojatxona qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новом торговом центре туалет находится на втором этаже.",
+        "Yangi savdo markazida hojatxona ikkinchi qavatda joylashgan."
+      ]
     },
     {
       "w": "раковина",
@@ -82,7 +102,11 @@
       "syn": [
         "умывальник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я мыла посуду, раковина засорилась, и пришлось звать мастера.",
+        "Idish yuvayotganimda rakovina tiqilib qoldi va ustani chaqirishga to'g'ri keldi."
+      ]
     },
     {
       "w": "умывальник",
@@ -97,7 +121,11 @@
       "syn": [
         "раковина"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На даче умывальник висит на стене прямо во дворе.",
+        "Dala hovlida qo'l yuvgich to'g'ridan-to'g'ri hovlida devorga osilgan."
+      ]
     },
     {
       "w": "кран",
@@ -110,7 +138,11 @@
         "Iltimos, jo'mrakni yop."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не забудь закрыть кран, когда почистишь зубы.",
+        "Tishingni yuvib bo'lgach, jo'mrakni yopishni unutma."
+      ]
     },
     {
       "w": "мыло",
@@ -123,7 +155,11 @@
         "Mana sovun va sochiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купила на базаре мыло, которое сделали из оливкового масла.",
+        "Bozordan zaytun moyidan tayyorlangan sovun sotib oldim."
+      ]
     },
     {
       "w": "мыльница",
@@ -136,7 +172,11 @@
         "Sovun sovundonda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мыльница упала на пол и разбилась, поэтому я купил новую.",
+        "Sovundon polga tushib sinib qoldi, shuning uchun yangisini oldim."
+      ]
     },
     {
       "w": "шампунь",
@@ -149,7 +189,11 @@
         "Bu yaxshi shampun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот шампунь дороже, но волосы после него намного мягче.",
+        "Bu shampun qimmatroq, lekin undan keyin soch ancha yumshoq bo'ladi."
+      ]
     },
     {
       "w": "полотенце",
@@ -162,7 +206,11 @@
         "Iltimos, menga sochiq ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыла полотенце дома, поэтому вытерлась футболкой.",
+        "Sochiqni uyda unutib qoldirdim, shuning uchun futbolka bilan artindim."
+      ]
     },
     {
       "w": "щётка",
@@ -175,7 +223,11 @@
         "Mening cho'tkam qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы почистить обувь, нужна мягкая щётка.",
+        "Poyabzalni tozalash uchun yumshoq cho'tka kerak."
+      ]
     },
     {
       "w": "зубная щётка",
@@ -187,7 +239,11 @@
         "Mening yangi tish cho'tkam bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что зубную щётку нужно менять каждые три месяца.",
+        "Shifokor tish cho'tkasini har uch oyda almashtirish kerakligini aytdi."
+      ]
     },
     {
       "w": "зубная паста",
@@ -199,7 +255,11 @@
         "Tish pastasi tugadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В поездку я взял маленькую зубную пасту, потому что она лёгкая.",
+        "Safarga kichik tish pastasini oldim, chunki u yengil."
+      ]
     },
     {
       "w": "расчёска",
@@ -212,7 +272,11 @@
         "Bu mening tarog'im."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора всегда носит в сумке маленькую расчёску и зеркало.",
+        "Nigora sumkasida doim kichik taroq va ko'zgu olib yuradi."
+      ]
     },
     {
       "w": "зеркало",
@@ -225,7 +289,11 @@
         "Men ko'zguga qarayapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед выходом я посмотрел в зеркало и поправил галстук.",
+        "Chiqishdan oldin ko'zguga qarab, galstugimni to'g'irladim."
+      ]
     },
     {
       "w": "крем",
@@ -238,7 +306,11 @@
         "Onam qo'l uchun krem sotib oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой я каждый вечер наношу крем, потому что кожа сухая.",
+        "Qishda har kecha krem surtaman, chunki terim quruq."
+      ]
     },
     {
       "w": "бритва",
@@ -251,7 +323,11 @@
         "Dadamning yangi ustarasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат забыл бритву в гостинице и купил новую в магазине.",
+        "Akam ustarani mehmonxonada unutib qoldirdi va do'kondan yangisini oldi."
+      ]
     },
     {
       "w": "ножницы",
@@ -264,7 +340,11 @@
         "Iltimos, menga qaychini ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама взяла ножницы и аккуратно подстригла мне чёлку.",
+        "Onam qaychini olib, kokilimni ehtiyotkorlik bilan qirqib qo'ydi."
+      ]
     },
     {
       "w": "гель для душа",
@@ -276,7 +356,11 @@
         "Bu mening dush gelim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне подарили гель для душа, который пахнет зелёным чаем.",
+        "Menga yashil choy hidi keladigan dush geli sovg'a qilishdi."
+      ]
     },
     {
       "w": "туалетная бумага",
@@ -288,7 +372,11 @@
         "Hojatxona qog'ozi sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если пойдёшь в магазин, купи, пожалуйста, туалетную бумагу и мыло.",
+        "Agar do'konga borsang, iltimos, hojatxona qog'ozi va sovun olib kel."
+      ]
     },
     {
       "w": "носовой платок",
@@ -300,7 +388,11 @@
         "Dastro'moling bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка всегда носит в кармане чистый носовой платок.",
+        "Bobom cho'ntagida doim toza dastro'mol olib yuradi."
+      ]
     },
     {
       "w": "дезодорант",
@@ -313,7 +405,11 @@
         "Bu mening dezodorantim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом без дезодоранта трудно, потому что очень жарко.",
+        "Yozda dezodorantsiz qiyin, chunki juda issiq."
+      ]
     },
     {
       "w": "духи",
@@ -326,7 +422,11 @@
         "Bu onamning atiri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения муж подарил Нигоре французские духи.",
+        "Tug'ilgan kunida eri Nigoraga fransuz atirini sovg'a qildi."
+      ]
     },
     {
       "w": "косметика",
@@ -339,7 +439,11 @@
         "Opamning kosmetikasi ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра купила косметику в интернете, и её привезли через два дня.",
+        "Opam kosmetikani internetdan sotib oldi va uni ikki kundan keyin olib kelishdi."
+      ]
     },
     {
       "w": "мочалка",
@@ -352,7 +456,11 @@
         "Menga yangi mochalka kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старая мочалка стала жёсткой, поэтому я её выбросил.",
+        "Eski mochalka qattiq bo'lib qoldi, shuning uchun uni tashlab yubordim."
+      ]
     },
     {
       "w": "пена",
@@ -365,7 +473,11 @@
         "Vannada ko'pik ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети любят играть с пеной, когда принимают ванну.",
+        "Bolalar vannada cho'milganda ko'pik bilan o'ynashni yaxshi ko'rishadi."
+      ]
     },
     {
       "w": "помада",
@@ -378,7 +490,11 @@
         "Bu qizil lab bo'yog'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта помада слишком яркая, поэтому я надеваю её только на праздники.",
+        "Bu lab bo'yog'i juda yorqin, shuning uchun uni faqat bayramlarda suraman."
+      ]
     },
     {
       "w": "фен",
@@ -391,7 +507,11 @@
         "Mening fenim qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фен сломался, и мне пришлось сушить волосы полотенцем.",
+        "Fen buzilib qoldi va sochimni sochiq bilan quritishga to'g'ri keldi."
+      ]
     },
     {
       "w": "баня",
@@ -404,7 +524,11 @@
         "Shanba kuni biz hammomga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бани дедушка всегда пьёт горячий чай с мёдом.",
+        "Hammomdan keyin bobom doim asalli issiq choy ichadi."
+      ]
     },
     {
       "w": "запах",
@@ -417,7 +541,11 @@
         "Qanday yoqimli hid!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из кухни шёл такой запах плова, что все сразу проголодались.",
+        "Oshxonadan shunday palov hidi kelardiki, hamma darhol och qoldi."
+      ]
     },
     {
       "w": "чистота",
@@ -432,6 +560,10 @@
       "syn": [],
       "ant": [
         "грязь"
+      ],
+      "a2": [
+        "Бабушка всегда следила за чистотой в доме.",
+        "Buvim doim uydagi tozalikka e'tibor berardi."
       ]
     },
     {
@@ -447,6 +579,10 @@
       "syn": [],
       "ant": [
         "чистота"
+      ],
+      "a2": [
+        "После дождя на ботинках было столько грязи, что я мыл их полчаса.",
+        "Yomg'irdan keyin botinkalarimda shunchalik loy bor ediki, ularni yarim soat yuvdim."
       ]
     },
     {
@@ -460,7 +596,11 @@
         "Teri parvarishi juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Правильный уход за зубами начинается с детства.",
+        "Tishlarni to'g'ri parvarish qilish bolalikdan boshlanadi."
+      ]
     },
     {
       "w": "умываться",
@@ -491,7 +631,11 @@
           "умывалось",
           "умывались"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро я умываюсь холодной водой, чтобы быстрее проснуться.",
+        "Tezroq uyg'onish uchun har kuni ertalab sovuq suv bilan yuvinaman."
+      ]
     },
     {
       "w": "мыться",
@@ -522,7 +666,11 @@
           "мылось",
           "мылись"
         ]
-      }
+      },
+      "a2": [
+        "В деревне мы мылись в бане, потому что дома не было душа.",
+        "Qishloqda biz hammomda yuvinardik, chunki uyda dush yo'q edi."
+      ]
     },
     {
       "w": "вытираться",
@@ -553,7 +701,11 @@
           "вытиралось",
           "вытирались"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик плохо вытирается, поэтому после ванны пол всегда мокрый.",
+        "Bola yaxshi artinmaydi, shuning uchun vannadan keyin pol doim ho'l bo'ladi."
+      ]
     },
     {
       "w": "чистить зубы",
@@ -565,7 +717,11 @@
         "Men ertalab tishimni yuvaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стоматолог сказал, что чистить зубы нужно не меньше двух минут.",
+        "Tish shifokori tishni kamida ikki daqiqa yuvish kerakligini aytdi."
+      ]
     },
     {
       "w": "причёсываться",
@@ -596,7 +752,11 @@
           "причёсывалось",
           "причёсывались"
         ]
-      }
+      },
+      "a2": [
+        "Сестра причёсывается так долго, что мы всегда опаздываем.",
+        "Opam shunchalik uzoq taranadiki, biz doim kechikamiz."
+      ]
     },
     {
       "w": "бриться",
@@ -627,7 +787,11 @@
           "брилось",
           "брились"
         ]
-      }
+      },
+      "a2": [
+        "В отпуске Алишер не брился целую неделю.",
+        "Ta'tilda Alisher bir hafta davomida soqol olmadi."
+      ]
     },
     {
       "w": "стричься",
@@ -658,7 +822,11 @@
           "стриглось",
           "стриглись"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я стригся у соседа, а теперь хожу в парикмахерскую.",
+        "Ilgari qo'shnimga soch oldirardim, endi esa sartaroshxonaga boraman."
+      ]
     },
     {
       "w": "краситься",
@@ -689,7 +857,11 @@
           "красилось",
           "красились"
         ]
-      }
+      },
+      "a2": [
+        "Нигора красится только тогда, когда идёт на свадьбу.",
+        "Nigora faqat to'yga borganda pardoz qiladi."
+      ]
     },
     {
       "w": "полоскать",
@@ -720,7 +892,11 @@
           "полоскало",
           "полоскали"
         ]
-      }
+      },
+      "a2": [
+        "Когда болит горло, нужно полоскать его тёплой водой с солью.",
+        "Tomoq og'riganda uni tuzli iliq suv bilan chayqash kerak."
+      ]
     },
     {
       "w": "пахнуть",
@@ -751,7 +927,11 @@
           "пахло",
           "пахли"
         ]
-      }
+      },
+      "a2": [
+        "Твои новые духи пахнут цветами и немного ванилью.",
+        "Yangi atiring gullar va biroz vanil hidini taratadi."
+      ]
     },
     {
       "w": "сушить",
@@ -782,7 +962,11 @@
           "сушило",
           "сушили"
         ]
-      }
+      },
+      "a2": [
+        "Летом мы сушим бельё на балконе, потому что там солнце.",
+        "Yozda kirlarni balkonda quritamiz, chunki u yerda quyosh bor."
+      ]
     },
     {
       "w": "ухаживать",
@@ -813,7 +997,11 @@
           "ухаживало",
           "ухаживали"
         ]
-      }
+      },
+      "a2": [
+        "Когда бабушка болела, мама ухаживала за ней каждый день.",
+        "Buvim kasal bo'lganida onam har kuni unga qarardi."
+      ]
     },
     {
       "w": "мокрый",
@@ -827,6 +1015,10 @@
       "syn": [],
       "ant": [
         "сухой"
+      ],
+      "a2": [
+        "Не надевай мокрую рубашку, а то заболеешь.",
+        "Ho'l ko'ylakni kiyma, aks holda kasal bo'lib qolasan."
       ]
     },
     {
@@ -841,6 +1033,10 @@
       "syn": [],
       "ant": [
         "мокрый"
+      ],
+      "a2": [
+        "В пустыне очень сухой воздух, поэтому всегда хочется пить.",
+        "Cho'lda havo juda quruq, shuning uchun doim chanqoq bo'lasan."
       ]
     },
     {
@@ -853,7 +1049,11 @@
         "Bu xushbo'y sovun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На базаре продают ароматное мыло, которое делают вручную.",
+        "Bozorda qo'lda tayyorlanadigan xushbo'y sovun sotiladi."
+      ]
     },
     {
       "w": "чисто",
@@ -867,6 +1067,10 @@
       "syn": [],
       "ant": [
         "грязно"
+      ],
+      "a2": [
+        "После того как мы убрали квартиру, стало очень чисто.",
+        "Kvartirani yig'ishtirib bo'lgach, juda toza bo'lib qoldi."
       ]
     },
     {
@@ -881,6 +1085,10 @@
       "syn": [],
       "ant": [
         "чисто"
+      ],
+      "a2": [
+        "На стройке было грязно, поэтому я надел старые ботинки.",
+        "Qurilishda iflos edi, shuning uchun eski botinkalarimni kiydim."
       ]
     },
     {
@@ -894,7 +1102,11 @@
         "Men tishlarimni tish ipi bilan tozalayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стоматолог посоветовал мне каждый вечер пользоваться зубной нитью.",
+        "Tish shifokori menga har kecha tish ipidan foydalanishni maslahat berdi."
+      ]
     },
     {
       "w": "ополаскиватель",
@@ -907,7 +1119,11 @@
         "Chayqash suyuqligi rakovina yonida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Купи ополаскиватель, потому что старый уже закончился.",
+        "Chayqash suyuqligini sotib ol, chunki eskisi tugab qoldi."
+      ]
     },
     {
       "w": "лосьон",
@@ -920,7 +1136,11 @@
         "Bu yuz uchun losyon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бритья папа всегда использует лосьон с приятным запахом.",
+        "Soqol olgandan keyin otam doim yoqimli hidli losyon ishlatadi."
+      ]
     },
     {
       "w": "крем для рук",
@@ -933,7 +1153,11 @@
         "Qishda qo'l kremi kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой я всегда ношу в сумке крем для рук, потому что кожа сохнет.",
+        "Qishda sumkamda doim qo'l kremi olib yuraman, chunki terim quriydi."
+      ]
     },
     {
       "w": "бальзам для волос",
@@ -946,7 +1170,11 @@
         "Men soch balzamini sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если использовать бальзам для волос, их легче расчёсывать.",
+        "Agar soch balzamidan foydalansang, sochni tarash osonroq bo'ladi."
+      ]
     },
     {
       "w": "влажные салфетки",
@@ -959,7 +1187,11 @@
         "Sumkada nam salfetkalar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В дорогу с ребёнком обязательно нужно взять влажные салфетки.",
+        "Bola bilan yo'lga albatta nam salfetkalar olish kerak."
+      ]
     },
     {
       "w": "ватный диск",
@@ -972,7 +1204,11 @@
         "Menga paxta disk ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра сняла макияж ватным диском и пошла спать.",
+        "Opam paxta disk bilan pardozini artib, uxlashga ketdi."
+      ]
     },
     {
       "w": "ватная палочка",
@@ -985,7 +1221,11 @@
         "Paxtali tayoqchalar tortmada yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что ватной палочкой нельзя глубоко чистить уши.",
+        "Shifokor paxtali tayoqcha bilan quloqni chuqur tozalab bo'lmasligini aytdi."
+      ]
     },
     {
       "w": "пинцет",
@@ -998,7 +1238,11 @@
         "Mening pinsetim qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама достала занозу из моего пальца пинцетом.",
+        "Onam barmog'imdagi zirapchani pinset bilan chiqarib oldi."
+      ]
     },
     {
       "w": "бритьё",
@@ -1011,7 +1255,11 @@
         "Soqol olish besh daqiqa vaqt oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бритья кожа иногда краснеет, если бритва старая.",
+        "Agar ustara eski bo'lsa, soqol olishdan keyin teri ba'zan qizaradi."
+      ]
     },
     {
       "w": "пена для бритья",
@@ -1024,7 +1272,11 @@
         "Soqol ko'pigi tugab qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат забыл пену для бритья и брился с мылом.",
+        "Akam soqol ko'pigini unutib, sovun bilan soqol oldi."
+      ]
     },
     {
       "w": "электробритва",
@@ -1037,7 +1289,11 @@
         "Dadamning yangi elektr ustarasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения мы подарили дедушке электробритву, и он был очень рад.",
+        "Tug'ilgan kunida bobomga elektr ustara sovg'a qildik va u juda xursand bo'ldi."
+      ]
     },
     {
       "w": "подгузник",
@@ -1050,7 +1306,11 @@
         "Chaqaloqqa yangi taglik kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В поезде нам пришлось поменять малышу подгузник три раза.",
+        "Poyezdda chaqaloqning tagligini uch marta almashtirishga to'g'ri keldi."
+      ]
     },
     {
       "w": "пот",
@@ -1063,7 +1323,11 @@
         "Sportdan keyin men jiqqa terga botaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы поднимались в гору, пот тёк по лицу.",
+        "Tog'ga chiqayotganimizda yuzimizdan ter oqardi."
+      ]
     },
     {
       "w": "свежесть",
@@ -1076,7 +1340,11 @@
         "Menga dushdan keyingi tetiklik yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нравится утренняя свежесть, когда ещё не жарко.",
+        "Hali issiq bo'lmagan paytdagi tonggi tetiklik menga yoqadi."
+      ]
     },
     {
       "w": "банное полотенце",
@@ -1089,7 +1357,11 @@
         "Hammom sochig'i ilgakda osilib turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостинице нам дали два банных полотенца и два маленьких.",
+        "Mehmonxonada bizga ikkita katta sochiq va ikkita kichik sochiq berishdi."
+      ]
     },
     {
       "w": "шапочка для душа",
@@ -1102,7 +1374,11 @@
         "Men dush qalpoqchasini kiyaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра надевает шапочку для душа, чтобы не мочить волосы.",
+        "Opam sochini ho'l qilmaslik uchun dush qalpoqchasini kiyadi."
+      ]
     },
     {
       "w": "унитаз",
@@ -1115,7 +1391,11 @@
         "Hojatxonadagi unitaz toza."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сантехник пришёл утром и быстро починил унитаз.",
+        "Santexnik ertalab kelib, unitazni tezda tuzatdi."
+      ]
     },
     {
       "w": "коврик для ванной",
@@ -1128,7 +1408,11 @@
         "Vanna gilamchasi ho'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили новый коврик для ванной, потому что на старом можно поскользнуться.",
+        "Biz yangi vanna gilamchasini oldik, chunki eskisida sirpanib ketish mumkin edi."
+      ]
     },
     {
       "w": "шторка для душа",
@@ -1141,7 +1425,11 @@
         "Dush pardasini yop."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шторка для душа порвалась, и вода попала на пол.",
+        "Dush pardasi yirtilib, suv polga tushdi."
+      ]
     },
     {
       "w": "душевая кабина",
@@ -1154,7 +1442,11 @@
         "Vannaxonada dush kabinasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы делали ремонт, вместо ванны поставили душевую кабину.",
+        "Ta'mirlash qilganimizda vanna o'rniga dush kabinasi o'rnatdik."
+      ]
     },
     {
       "w": "санузел",
@@ -1167,7 +1459,11 @@
         "Kvartirada bitta sanuzel bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новой квартире два санузла, поэтому утром нет очереди.",
+        "Yangi kvartirada ikkita sanuzel bor, shuning uchun ertalab navbat bo'lmaydi."
+      ]
     },
     {
       "w": "антисептик",
@@ -1180,7 +1476,11 @@
         "Men qo'llarimni antiseptik bilan tozalayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В автобусе я всегда пользуюсь антисептиком, потому что нельзя помыть руки.",
+        "Avtobusda doim antiseptikdan foydalanaman, chunki qo'l yuvib bo'lmaydi."
+      ]
     },
     {
       "w": "микроб",
@@ -1193,7 +1493,11 @@
         "Iflos qo'llarda mikroblar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель объяснил, что микробы живут даже на телефоне.",
+        "O'qituvchi mikroblar hatto telefonda ham yashashini tushuntirdi."
+      ]
     },
     {
       "w": "перхоть",
@@ -1206,7 +1510,11 @@
         "Bu shampun kepakka qarshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач посоветовал специальный шампунь, и перхоть скоро исчезла.",
+        "Shifokor maxsus shampun maslahat berdi va kepak tez orada yo'qoldi."
+      ]
     },
     {
       "w": "личная гигиена",
@@ -1219,7 +1527,11 @@
         "Shaxsiy gigiena juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детском саду детей учат правилам личной гигиены.",
+        "Bolalar bog'chasida bolalarga shaxsiy gigiena qoidalari o'rgatiladi."
+      ]
     },
     {
       "w": "бумажное полотенце",
@@ -1232,7 +1544,11 @@
         "Qog'oz sochiqni ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В туалете кафе не было бумажных полотенец, поэтому я вытер руки салфеткой.",
+        "Kafe hojatxonasida qog'oz sochiq yo'q edi, shuning uchun qo'limni salfetka bilan artdim."
+      ]
     },
     {
       "w": "жидкое мыло",
@@ -1245,7 +1561,11 @@
         "Suyuq sovun jo'mrak yonida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жидкое мыло удобнее, особенно когда в доме маленькие дети.",
+        "Suyuq sovun qulayroq, ayniqsa uyda kichik bolalar bo'lsa."
+      ]
     },
     {
       "w": "щипчики для ногтей",
@@ -1258,7 +1578,11 @@
         "Tirnoq olgich qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил щипчики для ногтей в сумку, но в аэропорту их не забрали.",
+        "Tirnoq olgichni sumkaga soldim, lekin aeroportda uni olib qo'yishmadi."
+      ]
     },
     {
       "w": "гребень",
@@ -1273,7 +1597,11 @@
       "syn": [
         "расчёска"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка подарила внучке деревянный гребень, который был у неё много лет.",
+        "Buvim nevarasiga ko'p yillar o'zida saqlagan yog'och taroqni sovg'a qildi."
+      ]
     },
     {
       "w": "мыльный",
@@ -1285,7 +1613,11 @@
         "Qo'llarim sovunli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ребёнок пускал мыльные пузыри, а кошка пыталась их поймать.",
+        "Bola sovun pufaklarini uchirardi, mushuk esa ularni ushlashga urinardi."
+      ]
     },
     {
       "w": "чистоплотный",
@@ -1297,7 +1629,11 @@
         "Akam juda pokiza."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш сосед очень чистоплотный, поэтому у него дома всегда порядок.",
+        "Qo'shnimiz juda ozoda, shuning uchun uyida doim tartib bo'ladi."
+      ]
     },
     {
       "w": "гигиенический",
@@ -1309,7 +1645,11 @@
         "Bu gigienik lab bo'yog'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой я всегда пользуюсь гигиенической помадой, чтобы губы не трескались.",
+        "Qishda lablarim yorilmasligi uchun doim gigienik pomadadan foydalanaman."
+      ]
     },
     {
       "w": "потеть",
@@ -1340,7 +1680,11 @@
           "потело",
           "потели"
         ]
-      }
+      },
+      "a2": [
+        "Когда я волнуюсь перед экзаменом, у меня потеют руки.",
+        "Imtihon oldidan hayajonlanganimda qo'llarim terlaydi."
+      ]
     },
     {
       "w": "вспотеть",
@@ -1371,7 +1715,11 @@
           "вспотело",
           "вспотели"
         ]
-      }
+      },
+      "a2": [
+        "Мы так быстро бежали на автобус, что все вспотели.",
+        "Avtobusga shunchalik tez yugurdikki, hammamiz terlab ketdik."
+      ]
     },
     {
       "w": "умыться",
@@ -1402,7 +1750,11 @@
           "умылось",
           "умылись"
         ]
-      }
+      },
+      "a2": [
+        "Прежде чем сесть за стол, нужно умыться и помыть руки.",
+        "Dasturxonga o'tirishdan oldin yuz-qo'lni yuvish kerak."
+      ]
     },
     {
       "w": "помыться",
@@ -1433,7 +1785,11 @@
           "помылось",
           "помылись"
         ]
-      }
+      },
+      "a2": [
+        "После работы в саду дедушка помылся и сел пить чай.",
+        "Bog'da ishlagandan keyin bobom yuvinib, choy ichishga o'tirdi."
+      ]
     },
     {
       "w": "причесаться",
@@ -1464,7 +1820,11 @@
           "причесалось",
           "причесались"
         ]
-      }
+      },
+      "a2": [
+        "Перед фотографией мама попросила всех детей причесаться.",
+        "Suratga tushishdan oldin onam barcha bolalardan taranib olishni so'radi."
+      ]
     },
     {
       "w": "вытереться",
@@ -1495,7 +1855,11 @@
           "вытерлось",
           "вытерлись"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик выбежал из моря и забыл вытереться полотенцем.",
+        "Bola dengizdan yugurib chiqdi va sochiq bilan artinishni unutdi."
+      ]
     },
     {
       "w": "вытереть",
@@ -1526,7 +1890,11 @@
           "вытерло",
           "вытерли"
         ]
-      }
+      },
+      "a2": [
+        "Нигора вытерла стол, а потом поставила чайник и пиалы.",
+        "Nigora stolni artdi, keyin choynak va piyolalarni qo'ydi."
+      ]
     },
     {
       "w": "побриться",
@@ -1557,7 +1925,11 @@
           "побрилось",
           "побрились"
         ]
-      }
+      },
+      "a2": [
+        "Перед свадьбой брат пошёл к парикмахеру, чтобы побриться и подстричься.",
+        "To'y oldidan akam soqol oldirish va soch oldirish uchun sartaroshga bordi."
+      ]
     },
     {
       "w": "брить",
@@ -1588,7 +1960,11 @@
           "брило",
           "брили"
         ]
-      }
+      },
+      "a2": [
+        "Парикмахер брил клиента очень аккуратно и быстро.",
+        "Sartarosh mijozning soqolini juda ehtiyotkorlik bilan va tez olardi."
+      ]
     },
     {
       "w": "подстричься",
@@ -1619,7 +1995,11 @@
           "подстриглось",
           "подстриглись"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу подстричься короче, потому что летом очень жарко.",
+        "Sochimni kaltaroq oldirmoqchiman, chunki yozda juda issiq."
+      ]
     },
     {
       "w": "расчёсывать",
@@ -1650,7 +2030,11 @@
           "расчёсывало",
           "расчёсывали"
         ]
-      }
+      },
+      "a2": [
+        "Когда дочка была маленькой, я каждое утро расчёсывала ей волосы.",
+        "Qizim kichikligida har kuni ertalab uning sochini tarardim."
+      ]
     },
     {
       "w": "расчесать",
@@ -1681,7 +2065,11 @@
           "расчесало",
           "расчесали"
         ]
-      }
+      },
+      "a2": [
+        "Ветер был такой сильный, что я не могла расчесать волосы.",
+        "Shamol shunchalik kuchli ediki, sochimni tarab ololmadim."
+      ]
     },
     {
       "w": "намыливать",
@@ -1712,7 +2100,11 @@
           "намыливало",
           "намыливали"
         ]
-      }
+      },
+      "a2": [
+        "Хирург намыливает руки очень долго, прежде чем начать операцию.",
+        "Jarroh operatsiyani boshlashdan oldin qo'llarini juda uzoq sovunlaydi."
+      ]
     },
     {
       "w": "намылить",
@@ -1743,7 +2135,11 @@
           "намылило",
           "намылили"
         ]
-      }
+      },
+      "a2": [
+        "Сначала нужно намылить руки, а потом смыть мыло тёплой водой.",
+        "Avval qo'llarni sovunlab olish, keyin sovunni iliq suv bilan yuvib tashlash kerak."
+      ]
     },
     {
       "w": "смывать",
@@ -1774,7 +2170,11 @@
           "смывало",
           "смывали"
         ]
-      }
+      },
+      "a2": [
+        "Вечером я всегда смываю макияж, прежде чем лечь спать.",
+        "Kechqurun uxlashdan oldin doim pardozimni yuvib tashlayman."
+      ]
     },
     {
       "w": "смыть",
@@ -1805,7 +2205,11 @@
           "смыло",
           "смыли"
         ]
-      }
+      },
+      "a2": [
+        "Дождь смыл всю пыль с машины, и мне не пришлось её мыть.",
+        "Yomg'ir mashinadagi barcha changni yuvib ketdi va uni yuvishimga to'g'ri kelmadi."
+      ]
     },
     {
       "w": "прополоскать",
@@ -1836,7 +2240,11 @@
           "прополоскало",
           "прополоскали"
         ]
-      }
+      },
+      "a2": [
+        "После того как ты поел сладкое, нужно прополоскать рот водой.",
+        "Shirinlik yeganingdan keyin og'zingni suv bilan chayqash kerak."
+      ]
     },
     {
       "w": "высушить",
@@ -1867,7 +2275,11 @@
           "высушило",
           "высушили"
         ]
-      }
+      },
+      "a2": [
+        "Я не успела высушить волосы, поэтому вышла на улицу в шапке.",
+        "Sochimni quritishga ulgurmadim, shuning uchun ko'chaga shapka bilan chiqdim."
+      ]
     },
     {
       "w": "принимать душ",
@@ -1879,7 +2291,11 @@
         "Men ertalab dushga tushaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы принимаем душ два раза в день, потому что очень жарко.",
+        "Yozda kuniga ikki marta dushga tushamiz, chunki juda issiq."
+      ]
     },
     {
       "w": "принять душ",
@@ -1891,7 +2307,11 @@
         "Men dushga tushmoqchiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я вернулся с работы, я сразу захотел принять душ.",
+        "Ishdan qaytganimda darhol dushga tushgim keldi."
+      ]
     },
     {
       "w": "принимать ванну",
@@ -1903,7 +2323,11 @@
         "Kechqurun u vannada cho'miladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что больному нельзя принимать ванну, пока у него температура.",
+        "Shifokor bemorning harorati bor ekan, vannada cho'milish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "мыть руки",
@@ -1915,7 +2339,11 @@
         "Ovqatdan oldin qo'lingni yuv!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы учим детей мыть руки, когда они приходят с улицы.",
+        "Biz bolalarga ko'chadan kelganda qo'l yuvishni o'rgatamiz."
+      ]
     },
     {
       "w": "мыть голову",
@@ -1927,7 +2355,11 @@
         "Men har kuni boshimni yuvaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой я стараюсь мыть голову вечером, чтобы утром не выходить с мокрыми волосами.",
+        "Qishda ertalab ho'l soch bilan chiqmaslik uchun boshimni kechqurun yuvishga harakat qilaman."
+      ]
     }
   ],
   "extra": {}

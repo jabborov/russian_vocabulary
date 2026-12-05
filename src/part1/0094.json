@@ -20,6 +20,10 @@
       "ant": [
         "удача",
         "успех"
+      ],
+      "a2": [
+        "После первой неудачи Алишер не сдался и начал готовиться снова.",
+        "Birinchi muvaffaqiyatsizlikdan keyin Alisher taslim bo'lmadi va yana tayyorlana boshladi."
       ]
     },
     {
@@ -37,6 +41,10 @@
       ],
       "ant": [
         "успех"
+      ],
+      "a2": [
+        "Никто не ожидал, что новый фильм ждёт полный провал.",
+        "Yangi filmni to'liq muvaffaqiyatsizlik kutayotganini hech kim kutmagan edi."
       ]
     },
     {
@@ -50,7 +58,11 @@
         "Bu mening birinchi urinishim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Со второй попытки Нигора всё-таки сдала экзамен по вождению.",
+        "Nigora ikkinchi urinishda baribir haydovchilik imtihonini topshirdi."
+      ]
     },
     {
       "w": "усилие",
@@ -63,7 +75,11 @@
         "Yana bir harakat kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы приложили много усилий, чтобы закончить ремонт к празднику.",
+        "Ta'mirni bayramgacha tugatish uchun ko'p kuch sarfladik."
+      ]
     },
     {
       "w": "достижение",
@@ -76,7 +92,11 @@
         "Bu katta yutuq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель рассказал родителям о достижениях их сына в математике.",
+        "O'qituvchi ota-onaga o'g'lining matematikadagi yutuqlari haqida gapirib berdi."
+      ]
     },
     {
       "w": "трудность",
@@ -91,7 +111,11 @@
       "syn": [
         "сложность"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В первый год в Москве я столкнулся со многими трудностями.",
+        "Moskvadagi birinchi yilimda ko'p qiyinchiliklarga duch keldim."
+      ]
     },
     {
       "w": "сложность",
@@ -106,7 +130,11 @@
       "syn": [
         "трудность"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Главная сложность этой работы в том, что нужно много ездить.",
+        "Bu ishning asosiy qiyinchiligi shundaki, ko'p safar qilish kerak."
+      ]
     },
     {
       "w": "препятствие",
@@ -121,7 +149,11 @@
       "syn": [
         "барьер"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плохая погода стала серьёзным препятствием для нашей поездки.",
+        "Yomon ob-havo safarimiz uchun jiddiy to'siq bo'ldi."
+      ]
     },
     {
       "w": "барьер",
@@ -136,7 +168,11 @@
       "syn": [
         "препятствие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я выучил русский, языковой барьер исчез.",
+        "Rus tilini o'rganganimda til to'sig'i yo'qoldi."
+      ]
     },
     {
       "w": "удача",
@@ -153,6 +189,10 @@
       ],
       "ant": [
         "неудача"
+      ],
+      "a2": [
+        "Найти такую хорошую квартиру в центре — это большая удача.",
+        "Markazda shunday yaxshi kvartira topish — katta omad."
       ]
     },
     {
@@ -170,6 +210,10 @@
       ],
       "ant": [
         "невезение"
+      ],
+      "a2": [
+        "Мы успели на последний автобус только благодаря везению.",
+        "Biz oxirgi avtobusga faqat omad tufayli ulgurdik."
       ]
     },
     {
@@ -185,6 +229,10 @@
       "syn": [],
       "ant": [
         "везение"
+      ],
+      "a2": [
+        "Из-за невезения я потерял ключи и опоздал на работу.",
+        "Omadsizlik tufayli kalitlarni yo'qotdim va ishga kechikdim."
       ]
     },
     {
@@ -198,7 +246,11 @@
         "Men omadsiz emasman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он перестал считать себя неудачником, когда нашёл хорошую работу.",
+        "U yaxshi ish topganida o'zini omadsiz odam deb hisoblashni to'xtatdi."
+      ]
     },
     {
       "w": "шанс",
@@ -213,7 +265,11 @@
       "syn": [
         "возможность"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты не попробуешь, ты можешь потерять свой шанс.",
+        "Agar urinib ko'rmasang, imkoniyatingni boy berishing mumkin."
+      ]
     },
     {
       "w": "возможность",
@@ -228,7 +284,11 @@
       "syn": [
         "шанс"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом у студентов будет возможность поработать в Ташкенте.",
+        "Yozda talabalarda Toshkentda ishlash imkoniyati bo'ladi."
+      ]
     },
     {
       "w": "стремление",
@@ -241,7 +301,11 @@
         "Uning intilishi kuchli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Его стремление к знаниям помогло ему поступить в университет.",
+        "Uning bilimga intilishi universitetga kirishiga yordam berdi."
+      ]
     },
     {
       "w": "упорство",
@@ -256,7 +320,11 @@
       "syn": [
         "настойчивость"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря упорству она выучила английский за один год.",
+        "Qat'iyati tufayli u ingliz tilini bir yilda o'rganib oldi."
+      ]
     },
     {
       "w": "настойчивость",
@@ -271,7 +339,11 @@
       "syn": [
         "упорство"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Его настойчивость удивила директора, и тот согласился на встречу.",
+        "Uning qat'iyatliligi direktorni hayron qoldirdi va u uchrashuvga rozi bo'ldi."
+      ]
     },
     {
       "w": "способ",
@@ -284,7 +356,11 @@
         "Bu yaxshi usul."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самый дешёвый способ доехать до Самарканда — это поезд.",
+        "Samarqandga borishning eng arzon yo'li — poyezd."
+      ]
     },
     {
       "w": "приоритет",
@@ -297,7 +373,11 @@
         "Oila — mening ustuvorligim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году главным приоритетом для меня будет здоровье.",
+        "Bu yil men uchun asosiy ustuvorlik sog'liq bo'ladi."
+      ]
     },
     {
       "w": "беда",
@@ -312,7 +392,11 @@
       "syn": [
         "несчастье"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда в семью пришла беда, соседи сразу пришли на помощь.",
+        "Oilaga baxtsizlik kelganda, qo'shnilar darhol yordamga kelishdi."
+      ]
     },
     {
       "w": "несчастье",
@@ -327,7 +411,11 @@
       "syn": [
         "беда"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К несчастью, вчера мы не успели на самолёт.",
+        "Afsuski, kecha samolyotga ulgurmadik."
+      ]
     },
     {
       "w": "неприятность",
@@ -340,7 +428,11 @@
         "Menda ko'ngilsizliklar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты опоздаешь снова, у тебя будут неприятности с начальником.",
+        "Agar yana kechiksang, boshliq bilan ko'ngilsizliklaring bo'ladi."
+      ]
     },
     {
       "w": "последствие",
@@ -353,7 +445,11 @@
         "Oqibatlari haqida o'ylab ko'r."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прежде чем принять решение, нужно подумать о его последствиях.",
+        "Qaror qabul qilishdan oldin uning oqibatlari haqida o'ylash kerak."
+      ]
     },
     {
       "w": "похвала",
@@ -366,7 +462,11 @@
         "Maqtov uchun rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Похвала учителя дала мне силы учиться ещё лучше.",
+        "O'qituvchining maqtovi menga yanada yaxshiroq o'qishga kuch berdi."
+      ]
     },
     {
       "w": "слава",
@@ -379,7 +479,11 @@
         "Shon-shuhrat kech keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После победы на конкурсе к молодому певцу пришла слава.",
+        "Tanlovda g'alaba qozongandan keyin yosh qo'shiqchiga shon-shuhrat keldi."
+      ]
     },
     {
       "w": "старание",
@@ -394,7 +498,11 @@
       "syn": [
         "усердие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель поставил ей пятёрку за старание и аккуратность.",
+        "O'qituvchi unga g'ayrati va ozodaligi uchun besh baho qo'ydi."
+      ]
     },
     {
       "w": "усердие",
@@ -409,7 +517,11 @@
       "syn": [
         "старание"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он работал с таким усердием, что закончил всё раньше срока.",
+        "U shunday g'ayrat bilan ishladiki, hammasini muddatidan oldin tugatdi."
+      ]
     },
     {
       "w": "способность",
@@ -422,7 +534,11 @@
         "Uning qobiliyati bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У Нигоры большие способности к языкам, она говорит на четырёх.",
+        "Nigoraning tillarga katta qobiliyati bor, u to'rt tilda gapiradi."
+      ]
     },
     {
       "w": "проигравший",
@@ -437,6 +553,10 @@
       "syn": [],
       "ant": [
         "победитель"
+      ],
+      "a2": [
+        "Проигравший первым подошёл к победителю и пожал ему руку.",
+        "Yutqazgan odam birinchi bo'lib g'olibning oldiga borib, qo'lini siqdi."
       ]
     },
     {
@@ -452,6 +572,10 @@
       "syn": [],
       "ant": [
         "лень"
+      ],
+      "a2": [
+        "Родители всегда учили нас, что трудолюбие важнее таланта.",
+        "Ota-onam doim bizga mehnatsevarlik iste'doddan muhimroq ekanini o'rgatishgan."
       ]
     },
     {
@@ -465,7 +589,11 @@
         "Unda qat'iyat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ему не хватило решимости сказать начальнику правду.",
+        "Unga boshliqqa haqiqatni aytishga qat'iyat yetmadi."
+      ]
     },
     {
       "w": "мастерство",
@@ -478,7 +606,11 @@
         "Mahorat tajriba bilan keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастерство этого повара видно по каждому блюду, которое он готовит.",
+        "Bu oshpazning mahorati u tayyorlaydigan har bir taomda ko'rinadi."
+      ]
     },
     {
       "w": "ступень",
@@ -491,7 +623,11 @@
         "Bu yangi pog'ona."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Окончание университета стало важной ступенью в моей жизни.",
+        "Universitetni tamomlash hayotimda muhim bosqich bo'ldi."
+      ]
     },
     {
       "w": "заслуга",
@@ -504,7 +640,11 @@
         "Bu sening xizmating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Победа команды — это прежде всего заслуга нашего тренера.",
+        "Jamoaning g'alabasi — bu avvalo murabbiyimizning xizmati."
+      ]
     },
     {
       "w": "самооценка",
@@ -517,7 +657,11 @@
         "Uning o'ziga bahosi past."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Похвала родителей помогает детям поднять самооценку.",
+        "Ota-onaning maqtovi bolalarga o'ziga bahosini oshirishga yordam beradi."
+      ]
     },
     {
       "w": "потенциал",
@@ -530,7 +674,11 @@
         "Sening salohiyating katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тренер сразу увидел потенциал в мальчике, который играл во дворе.",
+        "Murabbiy hovlida o'ynayotgan bolada salohiyatni darhol ko'rdi."
+      ]
     },
     {
       "w": "выигрыш",
@@ -545,6 +693,10 @@
       "syn": [],
       "ant": [
         "проигрыш"
+      ],
+      "a2": [
+        "На свой выигрыш он купил маме новый телефон.",
+        "U yutug'iga onasiga yangi telefon sotib oldi."
       ]
     },
     {
@@ -560,6 +712,10 @@
       "syn": [],
       "ant": [
         "выигрыш"
+      ],
+      "a2": [
+        "После проигрыша футболисты долго не выходили из раздевалки.",
+        "Yutqazishdan keyin futbolchilar uzoq vaqt kiyinish xonasidan chiqmadilar."
       ]
     },
     {
@@ -573,7 +729,11 @@
         "Bu haqiqiy zafar edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Концерт в Ташкенте стал настоящим триумфом для молодой группы.",
+        "Toshkentdagi konsert yosh guruh uchun haqiqiy zafar bo'ldi."
+      ]
     },
     {
       "w": "фортуна",
@@ -588,7 +748,11 @@
       "syn": [
         "удача"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В тот вечер фортуна была на нашей стороне, и мы выиграли.",
+        "O'sha oqshom omad biz tomonda edi va biz yutdik."
+      ]
     },
     {
       "w": "успешный",
@@ -600,7 +764,11 @@
         "U muvaffaqiyatli odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат открыл успешный бизнес и теперь помогает всей семье.",
+        "Akam muvaffaqiyatli biznes ochdi va endi butun oilaga yordam beradi."
+      ]
     },
     {
       "w": "упорный",
@@ -614,7 +782,11 @@
       "syn": [
         "настойчивый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Только упорный труд поможет тебе стать хорошим врачом.",
+        "Faqat qat'iyatli mehnat senga yaxshi vrach bo'lishga yordam beradi."
+      ]
     },
     {
       "w": "настойчивый",
@@ -628,7 +800,11 @@
       "syn": [
         "упорный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Настойчивый продавец звонил мне три раза за один день.",
+        "Qat'iyatli sotuvchi menga bir kunda uch marta qo'ng'iroq qildi."
+      ]
     },
     {
       "w": "удачливый",
@@ -642,7 +818,11 @@
       "syn": [
         "везучий"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя — удачливый бизнесмен, у него три магазина на базаре.",
+        "Amakim omadli tadbirkor, uning bozorda uchta do'koni bor."
+      ]
     },
     {
       "w": "везучий",
@@ -658,6 +838,10 @@
       ],
       "ant": [
         "невезучий"
+      ],
+      "a2": [
+        "Ты такой везучий, что нашёл деньги прямо на улице!",
+        "Sen shunchalik omadlisanki, pulni to'g'ri ko'chada topding!"
       ]
     },
     {
@@ -672,6 +856,10 @@
       "syn": [],
       "ant": [
         "везучий"
+      ],
+      "a2": [
+        "Я всегда был невезучим в играх, поэтому больше не играю.",
+        "Men o'yinlarda doim omadsiz bo'lganman, shuning uchun endi o'ynamayman."
       ]
     },
     {
@@ -684,7 +872,11 @@
         "U juda maqsadga intiluvchan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Целеустремлённые люди знают, чего хотят, и не тратят время зря.",
+        "Maqsadga intiluvchan odamlar nima xohlashlarini bilishadi va vaqtni behuda sarflamaydilar."
+      ]
     },
     {
       "w": "рискованный",
@@ -696,7 +888,11 @@
         "Bu tavakkalli reja."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ехать в горы зимой без хорошей машины — это рискованное решение.",
+        "Qishda yaxshi mashinasiz tog'ga borish — tavakkalli qaror."
+      ]
     },
     {
       "w": "достижимый",
@@ -710,6 +906,10 @@
       "syn": [],
       "ant": [
         "недостижимый"
+      ],
+      "a2": [
+        "Учитель сказал, что наша цель достижимая, если мы будем стараться.",
+        "O'qituvchi, agar harakat qilsak, maqsadimizga erishsa bo'lishini aytdi."
       ]
     },
     {
@@ -724,6 +924,10 @@
       "syn": [],
       "ant": [
         "достижимый"
+      ],
+      "a2": [
+        "Раньше поездка в Европу казалась мне недостижимой мечтой.",
+        "Ilgari Yevropaga sayohat menga erishib bo'lmaydigan orzu bo'lib tuyulardi."
       ]
     },
     {
@@ -738,6 +942,10 @@
       "syn": [],
       "ant": [
         "неудачно"
+      ],
+      "a2": [
+        "Мы удачно купили билеты, потому что на следующий день цены выросли.",
+        "Biz chiptalarni omadli sotib oldik, chunki ertasi kuni narxlar oshdi."
       ]
     },
     {
@@ -752,6 +960,10 @@
       "syn": [],
       "ant": [
         "удачно"
+      ],
+      "a2": [
+        "Вчера я неудачно упал на льду и повредил руку.",
+        "Kecha muz ustida omadsiz yiqilib, qo'limni shikastladim."
       ]
     },
     {
@@ -766,6 +978,10 @@
       "syn": [],
       "ant": [
         "безуспешно"
+      ],
+      "a2": [
+        "Если проект пройдёт успешно, мы получим премию.",
+        "Agar loyiha muvaffaqiyatli o'tsa, mukofot olamiz."
       ]
     },
     {
@@ -780,6 +996,10 @@
       "syn": [],
       "ant": [
         "успешно"
+      ],
+      "a2": [
+        "Мы целый час безуспешно пытались найти такси в дождь.",
+        "Yomg'irda bir soat davomida taksi topishga behuda urindik."
       ]
     },
     {
@@ -792,7 +1012,11 @@
         "U tinmay ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Целый год Алишер упорно готовился к поступлению в университет.",
+        "Butun yil davomida Alisher universitetga kirishga tinmay tayyorlandi."
+      ]
     },
     {
       "w": "мне повезло",
@@ -804,7 +1028,11 @@
         "Kecha omadim keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне повезло, что в магазине осталась последняя пара обуви моего размера.",
+        "Omadim keldi, do'konda mening o'lchamimdagi oxirgi juft poyabzal qolgan ekan."
+      ]
     },
     {
       "w": "поставить цель",
@@ -816,7 +1044,11 @@
         "Men maqsad qo'ydim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В начале года я решил поставить цель — прочитать двадцать книг.",
+        "Yil boshida maqsad qo'yishga qaror qildim — yigirmata kitob o'qish."
+      ]
     },
     {
       "w": "сила воли",
@@ -828,7 +1060,11 @@
         "Iroda kuchi kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы бросить курить, ему понадобилась большая сила воли.",
+        "Chekishni tashlash uchun unga katta iroda kuchi kerak bo'ldi."
+      ]
     },
     {
       "w": "шаг за шагом",
@@ -840,7 +1076,11 @@
         "Maqsad sari qadamma-qadam bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шаг за шагом мы научились готовить настоящий узбекский плов.",
+        "Qadamma-qadam biz haqiqiy o'zbek palovini tayyorlashni o'rgandik."
+      ]
     },
     {
       "w": "выход из положения",
@@ -852,7 +1092,11 @@
         "Biz vaziyatdan chiqish yo'lini topdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда сломалась машина, отец быстро нашёл выход из положения.",
+        "Mashina buzilganda, otam tezda vaziyatdan chiqish yo'lini topdi."
+      ]
     },
     {
       "w": "не сдаваться",
@@ -864,7 +1108,11 @@
         "Asosiysi — taslim bo'lmaslik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тренер учил нас не сдаваться, даже когда соперник сильнее.",
+        "Murabbiy bizga raqib kuchliroq bo'lganda ham taslim bo'lmaslikni o'rgatdi."
+      ]
     },
     {
       "w": "опустить руки",
@@ -876,7 +1124,11 @@
         "Ruhingni tushirma!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После второй неудачи он хотел опустить руки, но друзья его поддержали.",
+        "Ikkinchi omadsizlikdan keyin u qo'l siltamoqchi bo'ldi, lekin do'stlari uni qo'llab-quvvatlashdi."
+      ]
     },
     {
       "w": "начать сначала",
@@ -888,7 +1140,11 @@
         "Men boshidan boshlashga qaror qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Иногда, чтобы начать сначала, нужно переехать в другой город.",
+        "Ba'zan boshidan boshlash uchun boshqa shaharga ko'chib o'tish kerak."
+      ]
     },
     {
       "w": "извлечь урок",
@@ -900,7 +1156,11 @@
         "Men saboq oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из этой ошибки нам нужно извлечь урок, чтобы не повторять её.",
+        "Bu xatoni takrorlamaslik uchun undan saboq olishimiz kerak."
+      ]
     },
     {
       "w": "мечта сбылась",
@@ -912,7 +1172,11 @@
         "Nihoyat orzu ushaldi!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я впервые увидел море, моя детская мечта сбылась.",
+        "Dengizni birinchi marta ko'rganimda, bolalikdagi orzuim ushaldi."
+      ]
     },
     {
       "w": "идти к цели",
@@ -924,7 +1188,11 @@
         "Maqsad sari borish kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты будешь идти к цели каждый день, ты обязательно её достигнешь.",
+        "Agar har kuni maqsad sari borsang, albatta unga erishasan."
+      ]
     },
     {
       "w": "оптимизм",
@@ -939,6 +1207,10 @@
       "syn": [],
       "ant": [
         "пессимизм"
+      ],
+      "a2": [
+        "Даже в больнице дедушка не терял оптимизма и шутил с врачами.",
+        "Kasalxonada ham bobom nikbinligini yo'qotmadi va vrachlar bilan hazillashardi."
       ]
     },
     {
@@ -954,6 +1226,10 @@
       "syn": [],
       "ant": [
         "оптимизм"
+      ],
+      "a2": [
+        "Твой пессимизм мешает тебе увидеть хорошие стороны жизни.",
+        "Tushkunliging senga hayotning yaxshi tomonlarini ko'rishga xalaqit beradi."
       ]
     },
     {
@@ -966,7 +1242,11 @@
         "Bu bajarsa bo'ladigan vazifa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "План кажется сложным, но он вполне выполнимый, если работать вместе.",
+        "Reja murakkab ko'rinadi, lekin birga ishlasak, uni bajarsa bo'ladi."
+      ]
     },
     {
       "w": "трудоёмкий",
@@ -978,7 +1258,11 @@
         "Bu ko'p mehnat talab qiladigan ish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ремонт старого дома оказался более трудоёмким, чем мы думали.",
+        "Eski uyni ta'mirlash biz o'ylaganimizdan ko'ra ko'proq mehnat talab qildi."
+      ]
     },
     {
       "w": "настойчиво",
@@ -990,7 +1274,11 @@
         "U qat'iyat bilan o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач настойчиво советовал мне больше ходить пешком.",
+        "Vrach menga ko'proq piyoda yurishni qat'iyat bilan maslahat berdi."
+      ]
     },
     {
       "w": "добиться своего",
@@ -1002,7 +1290,11 @@
         "U o'z maqsadiga erishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора долго просила родителей и в конце концов добилась своего.",
+        "Nigora ota-onasidan uzoq so'radi va oxir-oqibat o'z maqsadiga erishdi."
+      ]
     },
     {
       "w": "цель жизни",
@@ -1014,7 +1306,11 @@
         "Sening hayot maqsading nima?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для моей бабушки цель жизни была в том, чтобы дети были счастливы.",
+        "Buvim uchun hayot maqsadi bolalarining baxtli bo'lishida edi."
+      ]
     },
     {
       "w": "намереваться",
@@ -1045,7 +1341,11 @@
           "намеревалось",
           "намеревались"
         ]
-      }
+      },
+      "a2": [
+        "Мы намереваемся открыть небольшое кафе рядом с базаром.",
+        "Biz bozor yonida kichkina kafe ochishni niyat qilyapmiz."
+      ]
     },
     {
       "w": "пытаться",
@@ -1078,7 +1378,11 @@
           "пыталось",
           "пытались"
         ]
-      }
+      },
+      "a2": [
+        "Я уже давно пытаюсь бросить есть сладкое, но пока не получается.",
+        "Ancha vaqtdan beri shirinlik yeyishni tashlashga urinyapman, lekin hozircha uddalay olmayapman."
+      ]
     },
     {
       "w": "попытаться",
@@ -1111,7 +1415,11 @@
           "попыталось",
           "попытались"
         ]
-      }
+      },
+      "a2": [
+        "Вчера я попытался приготовить плов, но рис получился слишком мягким.",
+        "Kecha palov pishirishga urinib ko'rdim, lekin guruch juda yumshoq bo'lib qoldi."
+      ]
     },
     {
       "w": "постараться",
@@ -1144,7 +1452,11 @@
           "постаралось",
           "постарались"
         ]
-      }
+      },
+      "a2": [
+        "Я постараюсь закончить отчёт до пятницы, если ничего не случится.",
+        "Agar hech narsa bo'lmasa, hisobotni jumagacha tugatishga harakat qilaman."
+      ]
     },
     {
       "w": "достигать",
@@ -1177,7 +1489,11 @@
           "достигало",
           "достигали"
         ]
-      }
+      },
+      "a2": [
+        "Летом температура в Ташкенте часто достигает сорока градусов.",
+        "Yozda Toshkentda harorat ko'pincha qirq darajaga yetadi."
+      ]
     },
     {
       "w": "достичь",
@@ -1210,7 +1526,11 @@
           "достигло",
           "достигли"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы достичь хороших результатов, нужно тренироваться каждый день.",
+        "Yaxshi natijalarga erishish uchun har kuni mashq qilish kerak."
+      ]
     },
     {
       "w": "добиваться",
@@ -1243,7 +1563,11 @@
           "добивалось",
           "добивались"
         ]
-      }
+      },
+      "a2": [
+        "Алишер всегда добивается успеха, потому что много работает.",
+        "Alisher doim muvaffaqiyatga erishadi, chunki u ko'p ishlaydi."
+      ]
     },
     {
       "w": "добиться",
@@ -1276,7 +1600,11 @@
           "добилось",
           "добились"
         ]
-      }
+      },
+      "a2": [
+        "За два года наша команда смогла добиться больших результатов.",
+        "Ikki yil ichida jamoamiz katta natijalarga erisha oldi."
+      ]
     },
     {
       "w": "преодолевать",
@@ -1307,7 +1635,11 @@
           "преодолевало",
           "преодолевали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый день спортсмены преодолевают боль и усталость на тренировках.",
+        "Har kuni sportchilar mashg'ulotlarda og'riq va charchoqni yengib o'tishadi."
+      ]
     },
     {
       "w": "преодолеть",
@@ -1338,7 +1670,11 @@
           "преодолело",
           "преодолели"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы преодолеть страх перед экзаменом, я много занимался.",
+        "Imtihon oldidagi qo'rquvni yengish uchun ko'p shug'ullandim."
+      ]
     },
     {
       "w": "рисковать",
@@ -1369,7 +1705,11 @@
           "рисковало",
           "рисковали"
         ]
-      }
+      },
+      "a2": [
+        "Я не хочу рисковать деньгами, которые копил три года.",
+        "Uch yil yig'gan pulimni tavakkal qilishni xohlamayman."
+      ]
     },
     {
       "w": "рискнуть",
@@ -1400,7 +1740,11 @@
           "рискнуло",
           "рискнули"
         ]
-      }
+      },
+      "a2": [
+        "Он решил рискнуть и уехал работать в другую страну.",
+        "U tavakkal qilishga qaror qildi va boshqa mamlakatga ishlashga ketdi."
+      ]
     },
     {
       "w": "развиваться",
@@ -1431,7 +1775,11 @@
           "развивалось",
           "развивались"
         ]
-      }
+      },
+      "a2": [
+        "Компания будет развиваться быстрее, если мы наймём новых людей.",
+        "Agar yangi odamlarni ishga olsak, kompaniya tezroq rivojlanadi."
+      ]
     },
     {
       "w": "стремиться",
@@ -1462,7 +1810,11 @@
           "стремилось",
           "стремились"
         ]
-      }
+      },
+      "a2": [
+        "Наши студенты стремятся получить хорошее образование за границей.",
+        "Talabalarimiz chet elda yaxshi ta'lim olishga intilishadi."
+      ]
     },
     {
       "w": "сдаваться",
@@ -1493,7 +1845,11 @@
           "сдавалось",
           "сдавались"
         ]
-      }
+      },
+      "a2": [
+        "Даже когда было очень трудно, моя мама не сдавалась.",
+        "Juda qiyin bo'lganda ham onam taslim bo'lmasdi."
+      ]
     },
     {
       "w": "продолжать",
@@ -1524,7 +1880,11 @@
           "продолжало",
           "продолжали"
         ]
-      }
+      },
+      "a2": [
+        "После обеда мы продолжали работать до самого вечера.",
+        "Tushlikdan keyin biz kechgacha ishlashni davom ettirdik."
+      ]
     },
     {
       "w": "осуществить",
@@ -1555,7 +1915,11 @@
           "осуществило",
           "осуществили"
         ]
-      }
+      },
+      "a2": [
+        "В следующем году мы хотим осуществить план и построить новый дом.",
+        "Kelasi yili rejani amalga oshirib, yangi uy qurmoqchimiz."
+      ]
     },
     {
       "w": "улучшить",
@@ -1586,7 +1950,11 @@
           "улучшило",
           "улучшили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы улучшить свой русский, я каждый день смотрю новости.",
+        "Rus tilimni yaxshilash uchun har kuni yangiliklarni ko'raman."
+      ]
     },
     {
       "w": "провалить",
@@ -1617,7 +1985,11 @@
           "провалило",
           "провалили"
         ]
-      }
+      },
+      "a2": [
+        "Он боялся провалить собеседование, но всё прошло хорошо.",
+        "U suhbatdan yiqilishdan qo'rqardi, lekin hammasi yaxshi o'tdi."
+      ]
     },
     {
       "w": "бороться",
@@ -1648,7 +2020,11 @@
           "боролось",
           "боролись"
         ]
-      }
+      },
+      "a2": [
+        "Врачи боролись за жизнь пациента всю ночь.",
+        "Vrachlar butun tun bemorning hayoti uchun kurashishdi."
+      ]
     },
     {
       "w": "выдержать",
@@ -1679,7 +2055,11 @@
           "выдержало",
           "выдержали"
         ]
-      }
+      },
+      "a2": [
+        "Я не думал, что смогу выдержать такую жару в июле.",
+        "Iyulda bunday issiqqa bardosh bera olaman deb o'ylamagandim."
+      ]
     },
     {
       "w": "завершить",
@@ -1710,7 +2090,11 @@
           "завершило",
           "завершили"
         ]
-      }
+      },
+      "a2": [
+        "Строители обещают завершить новый мост к концу года.",
+        "Quruvchilar yangi ko'prikni yil oxirigacha yakunlashni va'da qilishmoqda."
+      ]
     }
   ],
   "extra": {}

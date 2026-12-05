@@ -14,7 +14,11 @@
         "Zilzila — bu tabiiy ofat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После стихийного бедствия многие семьи остались без дома.",
+        "Tabiiy ofatdan keyin ko'p oilalar uysiz qoldi."
+      ]
     },
     {
       "w": "бедствие",
@@ -29,7 +33,11 @@
       "syn": [
         "катастрофа"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для фермеров долгая засуха стала настоящим бедствием.",
+        "Fermerlar uchun uzoq qurg'oqchilik haqiqiy ofat bo'ldi."
+      ]
     },
     {
       "w": "катастрофа",
@@ -44,7 +52,11 @@
       "syn": [
         "бедствие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если река выйдет из берегов, для деревни это будет катастрофа.",
+        "Agar daryo qirg'oqdan toshsa, qishloq uchun bu falokat bo'ladi."
+      ]
     },
     {
       "w": "катаклизм",
@@ -57,7 +69,11 @@
         "Bu tabiiy kataklizm edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные считают, что подобные катаклизмы будут случаться чаще.",
+        "Olimlar bunday kataklizmlar tez-tez sodir bo'ladi deb hisoblashadi."
+      ]
     },
     {
       "w": "стихия",
@@ -70,7 +86,11 @@
         "Inson tabiat kuchini yengolmaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда стихия успокоилась, люди вышли на улицу смотреть на разрушения.",
+        "Tabiat kuchi tinchiganda, odamlar vayronagarchilikni ko'rish uchun ko'chaga chiqishdi."
+      ]
     },
     {
       "w": "буря",
@@ -85,7 +105,11 @@
       "syn": [
         "шторм"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за бури наш самолёт не смог вылететь из Ташкента.",
+        "Bo'ron tufayli samolyotimiz Toshkentdan ucha olmadi."
+      ]
     },
     {
       "w": "шторм",
@@ -102,6 +126,10 @@
       ],
       "ant": [
         "штиль"
+      ],
+      "a2": [
+        "Рыбаки вернулись в порт, потому что начинался шторм.",
+        "Baliqchilar portga qaytishdi, chunki shtorm boshlanayotgan edi."
       ]
     },
     {
@@ -115,7 +143,11 @@
         "Dovul ko'p uylarni vayron qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Синоптики говорят, что ураган придёт в город завтра утром.",
+        "Sinoptiklarning aytishicha, dovul shaharga ertaga ertalab keladi."
+      ]
     },
     {
       "w": "торнадо",
@@ -130,7 +162,11 @@
       "syn": [
         "смерч"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я видел торнадо только в кино, но никогда в жизни.",
+        "Tornadoni faqat kinoda ko'rganman, hayotda hech qachon ko'rmaganman."
+      ]
     },
     {
       "w": "смерч",
@@ -145,7 +181,11 @@
       "syn": [
         "торнадо"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Смерч прошёл рядом с деревней, но, к счастью, никто не пострадал.",
+        "Quyun qishloq yonidan o'tdi, lekin baxtga, hech kim jabrlanmadi."
+      ]
     },
     {
       "w": "цунами",
@@ -158,7 +198,11 @@
         "Sunami zilziladan keyin keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда пришло цунами, жители уже успели уйти в горы.",
+        "Sunami kelganda, aholi allaqachon tog'larga ketib ulgurgan edi."
+      ]
     },
     {
       "w": "тайфун",
@@ -171,7 +215,11 @@
         "Yaponiyada kuchli tayfun bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш рейс отменили, потому что на остров надвигался тайфун.",
+        "Reysimiz bekor qilindi, chunki orolga tayfun yaqinlashib kelayotgan edi."
+      ]
     },
     {
       "w": "циклон",
@@ -184,7 +232,11 @@
         "Siklon yomg'irlar olib keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мощный циклон принёс снег и холод на всю неделю.",
+        "Kuchli siklon butun haftaga qor va sovuq olib keldi."
+      ]
     },
     {
       "w": "муссон",
@@ -197,7 +249,11 @@
         "Musson kuchli yomg'irlar olib keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в Индии начинается муссон, и почти каждый день идёт дождь.",
+        "Yozda Hindistonda musson boshlanadi va deyarli har kuni yomg'ir yog'adi."
+      ]
     },
     {
       "w": "извержение",
@@ -210,7 +266,11 @@
         "Vulqon otilishi kechasi bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы смотрели на извержение вулкана с безопасного места.",
+        "Sayyohlar vulqon otilishini xavfsiz joydan tomosha qilishdi."
+      ]
     },
     {
       "w": "лава",
@@ -223,7 +283,11 @@
         "Lava tog'dan oqyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Горячая лава медленно текла к деревне, и людей увезли.",
+        "Qaynoq lava qishloq tomon sekin oqardi va odamlarni olib ketishdi."
+      ]
     },
     {
       "w": "оползень",
@@ -236,7 +300,11 @@
         "Yomg'ir yer ko'chkisiga sabab bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за оползня дорогу в горах закрыли на два дня.",
+        "Yer surilishi tufayli tog'dagi yo'l ikki kunga yopildi."
+      ]
     },
     {
       "w": "сель",
@@ -249,7 +317,11 @@
         "Yomg'irdan keyin sel keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весной в горах может сойти сель, поэтому туристам там опасно.",
+        "Bahorda tog'larda sel kelishi mumkin, shuning uchun u yerda sayyohlarga xavfli."
+      ]
     },
     {
       "w": "паводок",
@@ -264,7 +336,11 @@
       "syn": [
         "наводнение"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время паводка вода в реке поднялась на два метра.",
+        "Toshqin paytida daryodagi suv ikki metrga ko'tarildi."
+      ]
     },
     {
       "w": "зной",
@@ -279,7 +355,11 @@
       "syn": [
         "жара"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В июле зной такой сильный, что люди выходят только вечером.",
+        "Iyulda jazirama shunchalik kuchliki, odamlar faqat kechqurun tashqariga chiqishadi."
+      ]
     },
     {
       "w": "суховей",
@@ -292,7 +372,11 @@
         "Garmsel dalalarni quritadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Горячий суховей дул три дня, и все растения в саду завяли.",
+        "Issiq garmsel uch kun esdi va bog'dagi barcha o'simliklar so'lib qoldi."
+      ]
     },
     {
       "w": "порыв ветра",
@@ -304,7 +388,11 @@
         "Kuchli shamol daraxtni sindirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сильный порыв ветра унёс мою шляпу прямо в реку.",
+        "Shamolning kuchli esishi shlyapamni to'g'ri daryoga uchirib ketdi."
+      ]
     },
     {
       "w": "пыльная буря",
@@ -316,7 +404,11 @@
         "Cho'lda chang bo'roni boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за пыльной бури мы закрыли все окна и не выходили из дома.",
+        "Chang bo'roni tufayli barcha derazalarni yopdik va uydan chiqmadik."
+      ]
     },
     {
       "w": "лесной пожар",
@@ -328,7 +420,11 @@
         "O'rmon yong'ini bir hafta davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лесной пожар начался из-за костра, который туристы не потушили.",
+        "O'rmon yong'ini sayyohlar o'chirmagan gulxan tufayli boshlandi."
+      ]
     },
     {
       "w": "климат",
@@ -341,7 +437,11 @@
         "O'zbekistonda iqlim quruq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Климат в Самарканде мягче, чем в пустыне Кызылкум.",
+        "Samarqanddagi iqlim Qizilqum cho'lidagidan yumshoqroq."
+      ]
     },
     {
       "w": "изменение климата",
@@ -353,7 +453,11 @@
         "Iqlim o'zgarishi hammaga taalluqli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за изменения климата зимы у нас стали теплее, чем раньше.",
+        "Iqlim o'zgarishi tufayli bizda qishlar avvalgidan iliqroq bo'lib qoldi."
+      ]
     },
     {
       "w": "похолодание",
@@ -368,6 +472,10 @@
       "syn": [],
       "ant": [
         "потепление"
+      ],
+      "a2": [
+        "Синоптики обещают похолодание, поэтому надо взять тёплую куртку.",
+        "Sinoptiklar sovishni va'da qilishyapti, shuning uchun issiq kurtka olish kerak."
       ]
     },
     {
@@ -381,7 +489,11 @@
         "Ertaga yog'ingarchilik bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году осадков было меньше, и урожай получился плохой.",
+        "Bu yil yog'ingarchilik kamroq bo'ldi va hosil yomon chiqdi."
+      ]
     },
     {
       "w": "атмосферное давление",
@@ -393,7 +505,11 @@
         "Atmosfera bosimi tushyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда меняется атмосферное давление, у бабушки болит голова.",
+        "Atmosfera bosimi o'zgarganda, buvimning boshi og'riydi."
+      ]
     },
     {
       "w": "айсберг",
@@ -406,7 +522,11 @@
         "Kema aysbergni ko'rdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Капитан вовремя заметил айсберг и повернул корабль.",
+        "Kapitan aysbergni o'z vaqtida payqadi va kemani burdi."
+      ]
     },
     {
       "w": "уровень моря",
@@ -418,7 +538,11 @@
         "Dengiz sathi ko'tarilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если уровень моря поднимется, многие города окажутся под водой.",
+        "Agar dengiz sathi ko'tarilsa, ko'p shaharlar suv ostida qoladi."
+      ]
     },
     {
       "w": "метеоролог",
@@ -431,7 +555,11 @@
         "Meteorologlar kuchli shamol kutishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат работает метеорологом и каждое утро проверяет погоду.",
+        "Akam meteorolog bo'lib ishlaydi va har kuni ertalab ob-havoni tekshiradi."
+      ]
     },
     {
       "w": "выживший",
@@ -444,7 +572,11 @@
         "Qutqaruvchilar omon qolganlarni qidiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через три дня спасатели нашли ещё одного выжившего.",
+        "Uch kundan keyin qutqaruvchilar yana bitta omon qolgan odamni topishdi."
+      ]
     },
     {
       "w": "беженец",
@@ -457,7 +589,11 @@
         "Qochqinlar chodirlarda yashashyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша школа собрала одежду для беженцев, которые потеряли свои дома.",
+        "Maktabimiz uylarini yo'qotgan qochqinlar uchun kiyim yig'di."
+      ]
     },
     {
       "w": "разрушение",
@@ -470,7 +606,11 @@
         "Zilziladan keyin hamma joyda vayronagarchilik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ураган принёс большие разрушения в прибрежные районы.",
+        "Dovul qirg'oqbo'yi tumanlariga katta vayronagarchilik keltirdi."
+      ]
     },
     {
       "w": "эпицентр",
@@ -483,7 +623,11 @@
         "Epitsentr tog'larda edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эпицентр землетрясения находился в ста километрах от города.",
+        "Zilzila epitsentri shahardan yuz kilometr uzoqlikda joylashgan edi."
+      ]
     },
     {
       "w": "завал",
@@ -496,7 +640,11 @@
         "Vayronalar ostida odamlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасатели работали всю ночь, чтобы достать людей из-под завалов.",
+        "Qutqaruvchilar odamlarni vayrona uyumlari ostidan chiqarish uchun butun tun ishlashdi."
+      ]
     },
     {
       "w": "убежище",
@@ -509,7 +657,11 @@
         "Odamlar maktabda boshpana topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время бури семья нашла убежище в доме соседей.",
+        "Bo'ron paytida oila qo'shnilarining uyidan boshpana topdi."
+      ]
     },
     {
       "w": "затопление",
@@ -522,7 +674,11 @@
         "Jaladan keyin ko'chalarni suv bosdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за затопления подвала мы потеряли все старые вещи.",
+        "Yerto'lani suv bosishi tufayli barcha eski buyumlarimizni yo'qotdik."
+      ]
     },
     {
       "w": "дамба",
@@ -537,7 +693,11 @@
       "syn": [
         "плотина"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если дамба не выдержит, вода затопит весь район.",
+        "Agar to'g'on chidamasa, suv butun tumanni bosib ketadi."
+      ]
     },
     {
       "w": "неурожай",
@@ -552,6 +712,10 @@
       "syn": [],
       "ant": [
         "урожай"
+      ],
+      "a2": [
+        "После неурожая цены на овощи на базаре сильно выросли.",
+        "Hosilsizlikdan keyin bozorda sabzavot narxlari keskin oshdi."
       ]
     },
     {
@@ -565,7 +729,11 @@
         "Shaharni tiklash sekin ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На восстановление школы после землетрясения ушло два года.",
+        "Zilziladan keyin maktabni tiklashga ikki yil ketdi."
+      ]
     },
     {
       "w": "гуманитарная помощь",
@@ -577,7 +745,11 @@
         "Jabrlanganlar insonparvarlik yordamini oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многие страны отправили гуманитарную помощь в пострадавший регион.",
+        "Ko'p mamlakatlar jabrlangan hududga insonparvarlik yordami yubordi."
+      ]
     },
     {
       "w": "климатический",
@@ -589,7 +761,11 @@
         "Bu iqlim muammosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные обсуждали климатические изменения на конференции в Ташкенте.",
+        "Olimlar Toshkentdagi konferensiyada iqlim o'zgarishlarini muhokama qilishdi."
+      ]
     },
     {
       "w": "экстремальный",
@@ -601,7 +777,11 @@
         "Haddan tashqari issiq xavfli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В экстремальных условиях важно не паниковать и слушать спасателей.",
+        "Ekstremal sharoitda vahimaga tushmaslik va qutqaruvchilarni tinglash muhim."
+      ]
     },
     {
       "w": "аномальный",
@@ -613,7 +793,11 @@
         "Yozda g'ayrioddiy issiq bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аномальный холод в апреле погубил все цветы в нашем саду.",
+        "Apreldagi g'ayrioddiy sovuq bog'imizdagi barcha gullarni nobud qildi."
+      ]
     },
     {
       "w": "знойный",
@@ -625,7 +809,11 @@
         "Jazirama kun edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В знойные дни мы сидели дома и пили холодный чай.",
+        "Jazirama kunlarda biz uyda o'tirib, sovuq choy ichardik."
+      ]
     },
     {
       "w": "разрушительный",
@@ -637,7 +825,11 @@
         "Dovul vayronkor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это было самое разрушительное землетрясение за последние сто лет.",
+        "Bu so'nggi yuz yildagi eng vayronkor zilzila edi."
+      ]
     },
     {
       "w": "сейсмический",
@@ -649,7 +841,11 @@
         "Toshkent — seysmik hudud."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сейсмических районах дома строят по особым правилам.",
+        "Seysmik hududlarda uylar maxsus qoidalar asosida quriladi."
+      ]
     },
     {
       "w": "пересохнуть",
@@ -680,7 +876,11 @@
           "пересохло",
           "пересохли"
         ]
-      }
+      },
+      "a2": [
+        "Из-за жары колодец в нашей деревне пересох в августе.",
+        "Issiq tufayli qishlog'imizdagi quduq avgustda qurib qoldi."
+      ]
     },
     {
       "w": "бушевать",
@@ -711,7 +911,11 @@
           "бушевало",
           "бушевали"
         ]
-      }
+      },
+      "a2": [
+        "Всю ночь за окном бушевала буря, и мы не могли уснуть.",
+        "Butun tun deraza ortida bo'ron qutirdi va biz uxlay olmadik."
+      ]
     },
     {
       "w": "трястись",
@@ -742,7 +946,11 @@
           "тряслось",
           "тряслись"
         ]
-      }
+      },
+      "a2": [
+        "Когда началось землетрясение, посуда в шкафу начала трястись.",
+        "Zilzila boshlanganda, shkafdagi idishlar titray boshladi."
+      ]
     },
     {
       "w": "рухнуть",
@@ -773,7 +981,11 @@
           "рухнуло",
           "рухнули"
         ]
-      }
+      },
+      "a2": [
+        "Старое дерево рухнуло прямо на машину соседа во время бури.",
+        "Bo'ron paytida eski daraxt to'g'ri qo'shnining mashinasiga qulab tushdi."
+      ]
     },
     {
       "w": "уничтожить",
@@ -804,7 +1016,11 @@
           "уничтожило",
           "уничтожили"
         ]
-      }
+      },
+      "a2": [
+        "Град за несколько минут уничтожил весь урожай винограда.",
+        "Do'l bir necha daqiqada butun uzum hosilini yo'q qildi."
+      ]
     },
     {
       "w": "предсказать",
@@ -835,7 +1051,11 @@
           "предсказало",
           "предсказали"
         ]
-      }
+      },
+      "a2": [
+        "Пока никто не может точно предсказать, когда будет землетрясение.",
+        "Hozircha hech kim zilzila qachon bo'lishini aniq oldindan aytib bera olmaydi."
+      ]
     },
     {
       "w": "сейсмолог",
@@ -848,7 +1068,11 @@
         "Seysmolog zilzilalarni o'rganadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сейсмолог объяснил студентам, почему в Ташкенте бывают землетрясения.",
+        "Seysmolog talabalarga Toshkentda nega zilzilalar bo'lishini tushuntirdi."
+      ]
     },
     {
       "w": "сейсмостойкий",
@@ -860,7 +1084,11 @@
         "Bu zilzilabardosh uy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После 1966 года в Ташкенте начали строить сейсмостойкие дома.",
+        "1966-yildan keyin Toshkentda zilzilabardosh uylar qura boshlashdi."
+      ]
     },
     {
       "w": "магнитуда",
@@ -873,7 +1101,11 @@
         "Zilzila magnitudasi besh edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Землетрясение с магнитудой шесть почувствовали даже в соседних городах.",
+        "Magnitudasi olti bo'lgan zilzila hatto qo'shni shaharlarda ham sezildi."
+      ]
     },
     {
       "w": "афтершок",
@@ -886,7 +1118,11 @@
         "Kechasi yana bitta takroriy silkinish bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После землетрясения люди боялись вернуться домой из-за афтершоков.",
+        "Zilziladan keyin odamlar takroriy silkinishlar tufayli uyga qaytishdan qo'rqishdi."
+      ]
     },
     {
       "w": "подземный толчок",
@@ -898,7 +1134,11 @@
         "Kechasi yer silkindi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подземный толчок разбудил всех жителей дома в три часа ночи.",
+        "Yer osti silkinishi tungi soat uchda uydagi barcha aholini uyg'otib yubordi."
+      ]
     },
     {
       "w": "действующий вулкан",
@@ -910,7 +1150,11 @@
         "Bu faol vulqon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы поднялись на действующий вулкан вместе с опытным гидом.",
+        "Sayyohlar tajribali gid bilan birga faol vulqonga chiqishdi."
+      ]
     },
     {
       "w": "вулканический",
@@ -922,7 +1166,11 @@
         "Bu vulqon oroli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Песок на этом пляже чёрный, потому что он вулканический.",
+        "Bu plyajdagi qum qora, chunki u vulqon qumi."
+      ]
     },
     {
       "w": "ураганный ветер",
@@ -934,7 +1182,11 @@
         "Dovul shamoli esdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ураганный ветер сорвал крышу со старого магазина на базаре.",
+        "Dovul shamoli bozordagi eski do'konning tomini uchirib ketdi."
+      ]
     },
     {
       "w": "штормовое предупреждение",
@@ -946,7 +1198,11 @@
         "Bugun bo'ron haqida ogohlantirish bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за штормового предупреждения все рыбаки остались на берегу.",
+        "Bo'ron haqidagi ogohlantirish tufayli barcha baliqchilar qirg'oqda qolishdi."
+      ]
     },
     {
       "w": "снежная буря",
@@ -958,7 +1214,11 @@
         "Kecha qor bo'roni bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Снежная буря закрыла перевал, и машины стояли до утра.",
+        "Qor bo'roni dovonni yopib qo'ydi va mashinalar ertalabgacha turib qoldi."
+      ]
     },
     {
       "w": "ледяной дождь",
@@ -970,7 +1230,11 @@
         "Kechasi muzli yomg'ir yog'di."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После ледяного дождя дороги стали очень скользкими.",
+        "Muzli yomg'irdan keyin yo'llar juda sirpanchiq bo'lib qoldi."
+      ]
     },
     {
       "w": "песчаная буря",
@@ -982,7 +1246,11 @@
         "Cho'lda qum bo'roni bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Песчаная буря была такой сильной, что водители остановили машины.",
+        "Qum bo'roni shunchalik kuchli ediki, haydovchilar mashinalarini to'xtatishdi."
+      ]
     },
     {
       "w": "уровень воды",
@@ -994,7 +1262,11 @@
         "Daryoda suv sathi ko'tarilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое утро спасатели проверяют уровень воды в реке.",
+        "Har kuni ertalab qutqaruvchilar daryodagi suv sathini tekshirishadi."
+      ]
     },
     {
       "w": "выйти из берегов",
@@ -1006,7 +1278,11 @@
         "Daryo qirg'oqlaridan toshdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После сильных дождей река может выйти из берегов.",
+        "Kuchli yomg'irlardan keyin daryo qirg'oqdan toshishi mumkin."
+      ]
     },
     {
       "w": "разлив",
@@ -1019,7 +1295,11 @@
         "Bahorda daryo qattiq toshdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время разлива реки дорогу в село закрыли на неделю.",
+        "Daryo toshishi paytida qishloqqa boradigan yo'l bir haftaga yopildi."
+      ]
     },
     {
       "w": "половодье",
@@ -1034,7 +1314,11 @@
       "syn": [
         "паводок"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время половодья жителям пришлось переехать к родственникам.",
+        "Bahorgi toshqin paytida aholi qarindoshlarinikiga ko'chib o'tishga majbur bo'ldi."
+      ]
     },
     {
       "w": "подтопление",
@@ -1047,7 +1331,11 @@
         "Qishloqda uylarni suv bosgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за подтопления в нашем районе отключили электричество.",
+        "Suv bosishi tufayli tumanimizda elektr o'chirildi."
+      ]
     },
     {
       "w": "нехватка воды",
@@ -1059,7 +1347,11 @@
         "Hududda suv tanqisligi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в некоторых районах бывает нехватка воды, поэтому её нужно беречь.",
+        "Yozda ba'zi tumanlarda suv tanqisligi bo'ladi, shuning uchun uni tejash kerak."
+      ]
     },
     {
       "w": "средняя температура",
@@ -1071,7 +1363,11 @@
         "O'rtacha harorat ko'tarilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Средняя температура в июле в Ташкенте выше тридцати градусов.",
+        "Toshkentda iyuldagi o'rtacha harorat o'ttiz darajadan yuqori."
+      ]
     },
     {
       "w": "рекордная жара",
@@ -1083,7 +1379,11 @@
         "Iyulda rekord darajadagi issiq bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за рекордной жары школы закончили учебный год раньше.",
+        "Rekord darajadagi issiq tufayli maktablar o'quv yilini erta tugatdi."
+      ]
     },
     {
       "w": "рекордный",
@@ -1095,7 +1395,11 @@
         "Bu rekord darajadagi sovuq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году в горах выпало рекордное количество снега.",
+        "Bu yil tog'larda rekord miqdorda qor yog'di."
+      ]
     },
     {
       "w": "аномалия",
@@ -1108,7 +1412,11 @@
         "Bunday issiq — bu anomaliya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Синоптики говорят, что снег в апреле — это климатическая аномалия.",
+        "Sinoptiklarning aytishicha, aprelda qor yog'ishi iqlim anomaliyasidir."
+      ]
     },
     {
       "w": "континентальный",
@@ -1120,7 +1428,11 @@
         "Bu yerda kontinental iqlim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за континентального климата лето у нас жаркое, а зима холодная.",
+        "Kontinental iqlim tufayli bizda yoz issiq, qish esa sovuq."
+      ]
     },
     {
       "w": "субтропический",
@@ -1132,7 +1444,11 @@
         "Bu subtropik iqlim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В субтропическом климате растут лимоны и апельсины.",
+        "Subtropik iqlimda limon va apelsinlar o'sadi."
+      ]
     },
     {
       "w": "арктический",
@@ -1144,7 +1460,11 @@
         "Arktika sovug'i keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Арктический воздух пришёл в город, и температура упала до минус двадцати.",
+        "Shaharga arktik havo keldi va harorat minus yigirmagacha tushdi."
+      ]
     },
     {
       "w": "мягкий климат",
@@ -1156,7 +1476,11 @@
         "Dengiz bo'yida iqlim yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пенсионеры часто переезжают туда, где мягкий климат и много солнца.",
+        "Nafaqaxo'rlar ko'pincha iqlimi yumshoq va quyoshi ko'p joyga ko'chib o'tishadi."
+      ]
     },
     {
       "w": "суровый",
@@ -1170,6 +1494,10 @@
       "syn": [],
       "ant": [
         "мягкий"
+      ],
+      "a2": [
+        "Зима в тот год была такой суровой, что замёрзла даже река.",
+        "O'sha yili qish shunchalik qattiq ediki, hatto daryo ham muzlab qoldi."
       ]
     },
     {
@@ -1182,7 +1510,11 @@
         "Biz mo'tadil iqlim mintaqasida yashaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Узбекистан находится в умеренном климатическом поясе, но лето здесь жаркое.",
+        "O'zbekiston mo''tadil iqlim mintaqasida joylashgan, lekin bu yerda yoz issiq."
+      ]
     },
     {
       "w": "духота",
@@ -1195,7 +1527,11 @@
         "Shaharda havo juda dim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед грозой была такая духота, что трудно было дышать.",
+        "Momaqaldiroqdan oldin shunday dim ediki, nafas olish qiyin edi."
+      ]
     },
     {
       "w": "тепловой удар",
@@ -1207,7 +1543,11 @@
         "Jaziramada issiq urishi oson."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Строитель получил тепловой удар, потому что работал без воды.",
+        "Quruvchini issiq urdi, chunki u suvsiz ishlagan edi."
+      ]
     },
     {
       "w": "обморожение",
@@ -1220,7 +1560,11 @@
         "Uning qo'llarini sovuq urgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Альпинисты вернулись с гор с обморожением пальцев.",
+        "Alpinistlar tog'dan barmoqlarini sovuq urgan holda qaytishdi."
+      ]
     },
     {
       "w": "вечная мерзлота",
@@ -1232,7 +1576,11 @@
         "Shimolda abadiy muzlagan yer bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Строить дома на вечной мерзлоте очень сложно и дорого.",
+        "Abadiy muzlikda uy qurish juda murakkab va qimmat."
+      ]
     },
     {
       "w": "ледниковый период",
@@ -1244,7 +1592,11 @@
         "Muzlik davri ancha oldin bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой сын любит мультфильм о животных, которые жили в ледниковый период.",
+        "O'g'lim muzlik davrida yashagan hayvonlar haqidagi multfilmni yaxshi ko'radi."
+      ]
     },
     {
       "w": "таяние",
@@ -1257,7 +1609,11 @@
         "Muzliklarning erishi — katta muammo."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весной таяние снега в горах приносит много воды в реки.",
+        "Bahorda tog'larda qorning erishi daryolarga ko'p suv olib keladi."
+      ]
     },
     {
       "w": "спасательная операция",
@@ -1269,7 +1625,11 @@
         "Qutqaruv operatsiyasi ikkinchi kun davom etyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасательная операция закончилась успешно, и всех туристов нашли.",
+        "Qutqaruv operatsiyasi muvaffaqiyatli yakunlandi va barcha sayyohlar topildi."
+      ]
     },
     {
       "w": "палаточный лагерь",
@@ -1281,7 +1641,11 @@
         "Odamlar chodir lagerida yashashyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После наводнения для жителей построили палаточный лагерь у школы.",
+        "Suv toshqinidan keyin aholi uchun maktab yonida chodir lageri qurildi."
+      ]
     },
     {
       "w": "последствия",
@@ -1294,7 +1658,11 @@
         "Dovul oqibatlari juda jiddiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Последствия засухи фермеры будут чувствовать ещё несколько лет.",
+        "Qurg'oqchilik oqibatlarini fermerlar yana bir necha yil his qilishadi."
+      ]
     },
     {
       "w": "тревожный чемоданчик",
@@ -1306,7 +1674,11 @@
         "Uyda bizning favqulodda holat sumkamiz bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спасатели советуют держать тревожный чемоданчик у двери, где его легко взять.",
+        "Qutqaruvchilar favqulodda holat sumkasini oson olsa bo'ladigan eshik yonida saqlashni maslahat berishadi."
+      ]
     },
     {
       "w": "метеостанция",
@@ -1319,7 +1691,11 @@
         "Meteostansiya tog'da joylashgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты поехали на метеостанцию, чтобы узнать, как измеряют погоду.",
+        "Talabalar ob-havo qanday o'lchanishini bilish uchun meteostansiyaga borishdi."
+      ]
     },
     {
       "w": "катастрофический",
@@ -1331,7 +1707,11 @@
         "Qurg'oqchilik halokatli edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наводнение имело катастрофические последствия для всего региона.",
+        "Suv toshqini butun hudud uchun halokatli oqibatlarga olib keldi."
+      ]
     },
     {
       "w": "штормовой",
@@ -1343,7 +1723,11 @@
         "Bo'ronli shamol esdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за штормовой погоды все теплоходы остались в порту.",
+        "Bo'ronli ob-havo tufayli barcha teploxodlar portda qolib ketdi."
+      ]
     },
     {
       "w": "извергаться",
@@ -1374,7 +1758,11 @@
           "извергалось",
           "извергались"
         ]
-      }
+      },
+      "a2": [
+        "Этот вулкан не извергался уже двести лет, но учёные за ним следят.",
+        "Bu vulqon ikki yuz yildan beri otilmagan, lekin olimlar uni kuzatib borishadi."
+      ]
     },
     {
       "w": "повалить",
@@ -1405,7 +1793,11 @@
           "повалило",
           "повалили"
         ]
-      }
+      },
+      "a2": [
+        "Ночная буря повалила забор, и утром отец его чинил.",
+        "Tungi bo'ron devorni qulatdi va ertalab otam uni tuzatdi."
+      ]
     },
     {
       "w": "обрушиться",
@@ -1436,7 +1828,11 @@
           "обрушилось",
           "обрушились"
         ]
-      }
+      },
+      "a2": [
+        "Мост обрушился ночью, когда на нём не было машин.",
+        "Ko'prik kechasi, ustida mashinalar yo'qligida qulab tushdi."
+      ]
     },
     {
       "w": "рушиться",
@@ -1467,7 +1863,11 @@
           "рушилось",
           "рушились"
         ]
-      }
+      },
+      "a2": [
+        "Старые глиняные дома рушились один за другим после сильного дождя.",
+        "Kuchli yomg'irdan keyin eski loy uylar birin-ketin qulardi."
+      ]
     },
     {
       "w": "пересыхать",
@@ -1498,7 +1898,11 @@
           "пересыхало",
           "пересыхали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше этот ручей никогда не пересыхал, даже в самое жаркое лето.",
+        "Ilgari bu ariq hatto eng issiq yozda ham hech qachon qurib qolmasdi."
+      ]
     },
     {
       "w": "трескаться",
@@ -1529,7 +1933,11 @@
           "трескалось",
           "трескались"
         ]
-      }
+      },
+      "a2": [
+        "Без дождя земля в поле начала трескаться, и фермеры волновались.",
+        "Yomg'irsiz daladagi yer yorila boshladi va fermerlar xavotirlanishdi."
+      ]
     },
     {
       "w": "перегреться",
@@ -1560,7 +1968,11 @@
           "перегрелось",
           "перегрелись"
         ]
-      }
+      },
+      "a2": [
+        "Машина перегрелась на дороге, потому что было сорок пять градусов.",
+        "Mashina yo'lda qizib ketdi, chunki qirq besh daraja edi."
+      ]
     },
     {
       "w": "эвакуироваться",
@@ -1591,7 +2003,11 @@
           "эвакуировалось",
           "эвакуировались"
         ]
-      }
+      },
+      "a2": [
+        "Жителям сказали эвакуироваться, потому что вода в реке быстро поднималась.",
+        "Aholiga evakuatsiya qilinishni aytishdi, chunki daryodagi suv tez ko'tarilayotgan edi."
+      ]
     },
     {
       "w": "прогнозировать",
@@ -1622,7 +2038,11 @@
           "прогнозировало",
           "прогнозировали"
         ]
-      }
+      },
+      "a2": [
+        "Учёные прогнозируют, что через десять лет лето станет ещё жарче.",
+        "Olimlar o'n yildan keyin yoz yanada issiqroq bo'lishini bashorat qilishmoqda."
+      ]
     },
     {
       "w": "разбушеваться",
@@ -1653,7 +2073,11 @@
           "разбушевалось",
           "разбушевались"
         ]
-      }
+      },
+      "a2": [
+        "Ветер разбушевался так сильно, что мы не смогли выйти из палатки.",
+        "Shamol shunchalik avjiga chiqdiki, biz chodirdan chiqa olmadik."
+      ]
     },
     {
       "w": "утихнуть",
@@ -1684,7 +2108,11 @@
           "утихло",
           "утихли"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили подождать в кафе, пока дождь не утихнет.",
+        "Yomg'ir tinmaguncha kafeda kutishga qaror qildik."
+      ]
     },
     {
       "w": "надвигаться",
@@ -1715,7 +2143,11 @@
           "надвигалось",
           "надвигались"
         ]
-      }
+      },
+      "a2": [
+        "Чёрные тучи надвигались на город, и люди спешили домой.",
+        "Qora bulutlar shahar tomon yaqinlashib kelardi va odamlar uyga shoshilishardi."
+      ]
     }
   ],
   "extra": {

@@ -15,7 +15,11 @@
         "Usta jo'mrakni tez tuzatdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы позвонили мастеру, потому что в ванной сломался кран.",
+        "Biz ustaga qo'ng'iroq qildik, chunki hammomda jo'mrak buzildi."
+      ]
     },
     {
       "w": "сварка",
@@ -28,7 +32,11 @@
         "Payvandlash — xavfli ish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для сварки нужно надевать специальную маску и перчатки.",
+        "Payvandlash uchun maxsus niqob va qo'lqop kiyish kerak."
+      ]
     },
     {
       "w": "резак",
@@ -41,7 +49,11 @@
         "Kesgich qalin kartonni kesadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Острым резаком Алишер аккуратно разрезал толстый картон.",
+        "Alisher o'tkir kesgich bilan qalin kartonni ehtiyotkorlik bilan kesdi."
+      ]
     },
     {
       "w": "стеклорез",
@@ -54,7 +66,11 @@
         "Deraza uchun shisha kesgich kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер взял стеклорез и сделал новое стекло для окна.",
+        "Usta shisha kesgichni olib, deraza uchun yangi shisha tayyorladi."
+      ]
     },
     {
       "w": "верстак",
@@ -67,7 +83,11 @@
         "Asboblar verstakda yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гараже у деда стоит большой деревянный верстак.",
+        "Bobomning garajida katta yog'och ish stoli turibdi."
+      ]
     },
     {
       "w": "тиски",
@@ -80,7 +100,11 @@
         "Taxtani qisqichga qisib qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сначала зажми трубу в тисках, а потом начинай пилить.",
+        "Avval quvurni qisqichga qisib qo'y, keyin arralashni boshla."
+      ]
     },
     {
       "w": "зажим",
@@ -93,7 +117,11 @@
         "Kichkina qisqichni ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без зажима доска будет двигаться, и линия получится кривой.",
+        "Qisqichsiz taxta qimirlaydi va chiziq qiyshiq chiqadi."
+      ]
     },
     {
       "w": "молоток",
@@ -106,7 +134,11 @@
         "Menga bolg'ani ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не могу повесить картину, потому что потерял молоток.",
+        "Men rasmni osa olmayman, chunki bolg'ani yo'qotib qo'ydim."
+      ]
     },
     {
       "w": "кувалда",
@@ -119,7 +151,11 @@
         "Katta bolg'a juda og'ir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие сломали старую стену большой кувалдой.",
+        "Ishchilar eski devorni katta kuvalda bilan buzishdi."
+      ]
     },
     {
       "w": "гвоздь",
@@ -132,7 +168,11 @@
         "Bu mix juda uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужен гвоздь подлиннее, чтобы повесить тяжёлое зеркало.",
+        "Og'ir ko'zgunini osish uchun menga uzunroq mix kerak."
+      ]
     },
     {
       "w": "шуруп",
@@ -145,7 +185,11 @@
         "Yana bitta shurup kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полка упала, потому что один шуруп был слишком коротким.",
+        "Javon qulab tushdi, chunki bitta shurup juda qisqa edi."
+      ]
     },
     {
       "w": "саморез",
@@ -158,7 +202,11 @@
         "Bir quti samorez sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я купил на базаре сто саморезов для забора.",
+        "Kecha bozordan devor uchun yuzta samorez sotib oldim."
+      ]
     },
     {
       "w": "винт",
@@ -171,7 +219,11 @@
         "Vint polga tushib ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если винт плохо держится, очки скоро развалятся.",
+        "Agar vint yaxshi turmasa, ko'zoynak tez orada sochilib ketadi."
+      ]
     },
     {
       "w": "болт",
@@ -184,7 +236,11 @@
         "Bu bolt juda eski."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер сказал, что этот ржавый болт нужно заменить.",
+        "Usta bu zanglagan boltni almashtirish kerakligini aytdi."
+      ]
     },
     {
       "w": "гайка",
@@ -197,7 +253,11 @@
         "Gayka burilmayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гайка была такой тугой, что я не смог её открутить.",
+        "Gayka shunchalik qattiq ediki, uni bura olmadim."
+      ]
     },
     {
       "w": "дюбель",
@@ -210,7 +270,11 @@
         "Devorga dyubel kirit."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В бетонную стену без дюбеля шуруп не вкрутишь.",
+        "Beton devorga dyubelsiz shurup burab kiritib bo'lmaydi."
+      ]
     },
     {
       "w": "отвёртка",
@@ -223,7 +287,11 @@
         "Mening otvyortkam qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора нашла отвёртку и сама поменяла батарейки в игрушке.",
+        "Nigora otvyortkani topib, o'yinchoqdagi batareyalarni o'zi almashtirdi."
+      ]
     },
     {
       "w": "гаечный ключ",
@@ -236,7 +304,11 @@
         "Iltimos, gayka kalitini ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы поменять колесо, нужен гаечный ключ побольше.",
+        "G'ildirakni almashtirish uchun kattaroq gayka kaliti kerak."
+      ]
     },
     {
       "w": "плоскогубцы",
@@ -251,7 +323,11 @@
       "syn": [
         "пассатижи"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Электрик взял плоскогубцы и осторожно согнул провод.",
+        "Elektrik ombirni olib, simni ehtiyotkorlik bilan bukdi."
+      ]
     },
     {
       "w": "пассатижи",
@@ -266,7 +342,11 @@
       "syn": [
         "плоскогубцы"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без пассатижей я не смогу снять эту проволоку.",
+        "Passatijsiz men bu simni olib tashlay olmayman."
+      ]
     },
     {
       "w": "кусачки",
@@ -279,7 +359,11 @@
         "Kusachka simni kesadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа купил новые кусачки, потому что старые затупились.",
+        "Dadam yangi kusachka sotib oldi, chunki eskilari o'tmas bo'lib qolgan edi."
+      ]
     },
     {
       "w": "клещи",
@@ -292,7 +376,11 @@
         "Mixni ombir bilan sug'urib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старые гвозди легче вытаскивать клещами, чем молотком.",
+        "Eski mixlarni bolg'adan ko'ra ombir bilan sug'urish osonroq."
+      ]
     },
     {
       "w": "пила",
@@ -305,7 +393,11 @@
         "Dadamning yangi arrasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта пила лучше, потому что режет быстрее и ровнее.",
+        "Bu arra yaxshiroq, chunki tezroq va tekisroq kesadi."
+      ]
     },
     {
       "w": "ножовка",
@@ -318,7 +410,11 @@
         "Qo'l arra taxtani kesyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я распилил трубу ножовкой по металлу за пять минут.",
+        "Men quvurni metall uchun qo'l arra bilan besh daqiqada kesdim."
+      ]
     },
     {
       "w": "топор",
@@ -331,7 +427,11 @@
         "Bolta juda o'tkir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом на даче мы будем рубить дрова этим топором.",
+        "Yozda dala hovlida o'tinni shu bolta bilan chopamiz."
+      ]
     },
     {
       "w": "лобзик",
@@ -344,7 +444,11 @@
         "Lobzik bilan fanera kesiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С помощью лобзика сын вырезал из фанеры красивую звезду.",
+        "O'g'lim lobzik yordamida faneradan chiroyli yulduz kesib oldi."
+      ]
     },
     {
       "w": "дрель",
@@ -357,7 +461,11 @@
         "Drel baland ovozda ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сосед попросил у нас дрель, потому что его сломалась.",
+        "Qo'shnimiz bizdan drel so'radi, chunki uniki buzilib qolgan edi."
+      ]
     },
     {
       "w": "сверло",
@@ -370,7 +478,11 @@
         "Parma uchi sinib qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для бетона нужно специальное сверло, а не обычное.",
+        "Beton uchun oddiy emas, maxsus parma uchi kerak."
+      ]
     },
     {
       "w": "шуруповёрт",
@@ -383,7 +495,11 @@
         "Shurupburagich allaqachon zaryadlangan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С шуруповёртом мы собрали шкаф намного быстрее.",
+        "Shurupburagich bilan shkafni ancha tez yig'dik."
+      ]
     },
     {
       "w": "болгарка",
@@ -396,7 +512,11 @@
         "Bolgarka metallni kesadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Работать болгаркой без защитных очков очень опасно.",
+        "Bolgarka bilan himoya ko'zoynaksiz ishlash juda xavfli."
+      ]
     },
     {
       "w": "электроинструмент",
@@ -409,7 +529,11 @@
         "Bu qimmat elektr asbob."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом магазине электроинструмент стоит дешевле, чем на базаре.",
+        "Bu do'konda elektr asboblar bozordagidan arzonroq."
+      ]
     },
     {
       "w": "рубанок",
@@ -422,7 +546,11 @@
         "U randa bilan ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дед долго работал рубанком, пока доска не стала гладкой.",
+        "Bobom taxta silliq bo'lguncha uzoq vaqt randa bilan ishladi."
+      ]
     },
     {
       "w": "стамеска",
@@ -435,7 +563,11 @@
         "Iskana yog'och uchun kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы сделать отверстие для замка, мастер взял стамеску.",
+        "Qulf uchun teshik ochish uchun usta iskanani oldi."
+      ]
     },
     {
       "w": "долото",
@@ -448,7 +580,11 @@
         "O'yg'ich iskana verstakda yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плотник ударил по долоту, и в бревне появилась глубокая дыра.",
+        "Duradgor iskanaga urdi va g'o'lada chuqur teshik paydo bo'ldi."
+      ]
     },
     {
       "w": "зубило",
@@ -461,7 +597,11 @@
         "Zubilo va bolg'ani ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочий разбил старую плитку зубилом и молотком.",
+        "Ishchi eski koshinni zubilo va bolg'a bilan sindirdi."
+      ]
     },
     {
       "w": "напильник",
@@ -474,7 +614,11 @@
         "Egov chetini silliq qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После резки края были острыми, поэтому я обработал их напильником.",
+        "Kesgandan keyin qirralar o'tkir edi, shuning uchun ularni egov bilan ishladim."
+      ]
     },
     {
       "w": "наждачка",
@@ -487,7 +631,11 @@
         "Taxtani jilvir qog'oz bilan ishqala."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед покраской нужно хорошо пройти стол наждачкой.",
+        "Bo'yashdan oldin stolni jilvir qog'oz bilan yaxshilab ishqalash kerak."
+      ]
     },
     {
       "w": "лом",
@@ -500,7 +648,11 @@
         "Lom juda og'ir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие подняли тяжёлый камень с помощью лома.",
+        "Ishchilar og'ir toshni lom yordamida ko'tarishdi."
+      ]
     },
     {
       "w": "уровень",
@@ -513,7 +665,11 @@
         "Tokchani sath o'lchagich bilan tekshir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я проверил уровнем, и оказалось, что полка висит криво.",
+        "Sath o'lchagich bilan tekshirdim va javon qiyshiq osilganini bildim."
+      ]
     },
     {
       "w": "угольник",
@@ -526,7 +682,11 @@
         "Burchak chizg'ich to'g'ri burchakni ko'rsatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без угольника трудно отрезать доску под прямым углом.",
+        "Burchak chizg'ichsiz taxtani to'g'ri burchak ostida kesish qiyin."
+      ]
     },
     {
       "w": "киянка",
@@ -539,7 +699,11 @@
         "Yog'och bolg'a bilan ehtiyotlab ur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Киянкой можно стучать по плитке, и она не разобьётся.",
+        "Yog'och bolg'a bilan koshinga urish mumkin, u sinmaydi."
+      ]
     },
     {
       "w": "гвоздодёр",
@@ -552,7 +716,11 @@
         "Mix sug'urgich eski mixni sug'urib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы снимали старый пол, гвоздодёр очень пригодился.",
+        "Eski polni ko'chirganimizda mix sug'urgich juda asqotdi."
+      ]
     },
     {
       "w": "краскопульт",
@@ -565,7 +733,11 @@
         "Bo'yoq purkagich tez bo'yaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С краскопультом мы покрасили забор за один день.",
+        "Bo'yoq purkagich bilan devorni bir kunda bo'yab chiqdik."
+      ]
     },
     {
       "w": "наковальня",
@@ -578,7 +750,11 @@
         "Bolg'a sandonga uryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кузнец положил горячее железо на наковальню и начал бить.",
+        "Temirchi qizigan temirni sandon ustiga qo'yib, ura boshladi."
+      ]
     },
     {
       "w": "мастерок",
@@ -591,7 +767,11 @@
         "G'isht teruvchi mastrok ushlab turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каменщик аккуратно положил раствор мастерком на кирпич.",
+        "G'isht teruvchi qorishmani kelma bilan g'isht ustiga ehtiyotkorlik bilan surtdi."
+      ]
     },
     {
       "w": "валик",
@@ -604,7 +784,11 @@
         "Valik bilan bo'yash tezroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Большую стену удобнее красить валиком, а углы — кисточкой.",
+        "Katta devorni valik bilan, burchaklarni esa mo'yqalam bilan bo'yash qulayroq."
+      ]
     },
     {
       "w": "шпатель",
@@ -617,7 +801,11 @@
         "Keng shpatelni ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер выровнял стену шпателем перед тем, как клеить обои.",
+        "Usta gulqog'oz yopishtirishdan oldin devorni shpatel bilan tekisladi."
+      ]
     },
     {
       "w": "паяльник",
@@ -630,7 +818,11 @@
         "Kavsharlagich juda issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не трогай паяльник, он ещё не остыл после работы.",
+        "Kavsharlagichga tegma, u ishdan keyin hali sovimagan."
+      ]
     },
     {
       "w": "стремянка",
@@ -643,7 +835,11 @@
         "Narvonni shu yerga qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я встал на стремянку, чтобы поменять лампочку на кухне.",
+        "Oshxonadagi lampochkani almashtirish uchun yig'iladigan narvonga chiqdim."
+      ]
     },
     {
       "w": "ведро",
@@ -656,7 +852,11 @@
         "Chelakda oq bo'yoq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы смешали краску в большом ведре и начали красить.",
+        "Biz bo'yoqni katta chelakda aralashtirib, bo'yashni boshladik."
+      ]
     },
     {
       "w": "ящик",
@@ -669,7 +869,11 @@
         "Asboblar qutida yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все гвозди и шурупы я положил в отдельный ящик.",
+        "Barcha mix va shuruplarni alohida qutiga soldim."
+      ]
     },
     {
       "w": "набор",
@@ -682,7 +886,11 @@
         "Menga asboblar to'plami sovg'a qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения Алишер получил хороший набор отвёрток.",
+        "Tug'ilgan kunida Alisher yaxshi otvyortkalar to'plamini oldi."
+      ]
     },
     {
       "w": "изолента",
@@ -695,7 +903,11 @@
         "Simni izolenta bilan o'ra."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если провод треснул, его нужно замотать изолентой.",
+        "Agar sim yorilgan bo'lsa, uni izolenta bilan o'rash kerak."
+      ]
     },
     {
       "w": "шнур",
@@ -708,7 +920,11 @@
         "Shnur juda kalta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шнур от удлинителя был короткий, и дрель не доставала до стены.",
+        "Uzaytirgich shnuri qisqa edi va drel devorgacha yetmadi."
+      ]
     },
     {
       "w": "цепь",
@@ -721,7 +937,11 @@
         "Zanjir juda mustahkam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Велосипед не едет, потому что с него слетела цепь.",
+        "Velosiped yurmayapti, chunki zanjiri chiqib ketgan."
+      ]
     },
     {
       "w": "крючок",
@@ -734,7 +954,11 @@
         "Kurtkani ilgakka il."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама попросила прибить в коридоре ещё один крючок.",
+        "Oyim yo'lakka yana bitta ilgak qoqishni so'radi."
+      ]
     },
     {
       "w": "петля",
@@ -747,7 +971,11 @@
         "Eshikning oshiq-moshig'i g'ichirlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дверь плохо закрывается, потому что верхняя петля ослабла.",
+        "Eshik yaxshi yopilmayapti, chunki yuqoridagi oshiq-moshiq bo'shab qolgan."
+      ]
     },
     {
       "w": "защёлка",
@@ -760,7 +988,11 @@
         "Zulfin yaxshi yopilmayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер поставил на дверь ванной новую защёлку.",
+        "Usta hammom eshigiga yangi zulfin o'rnatdi."
+      ]
     },
     {
       "w": "пружина",
@@ -773,7 +1005,11 @@
         "Qulfdagi prujina sindi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старая кровать скрипит, потому что одна пружина сломалась.",
+        "Eski karavot g'ichirlaydi, chunki bitta prujina singan."
+      ]
     },
     {
       "w": "рычаг",
@@ -786,7 +1022,11 @@
         "Richagni bos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если потянуть этот рычаг, кресло опустится ниже.",
+        "Agar bu richagni tortsang, kreslo pastga tushadi."
+      ]
     },
     {
       "w": "смазка",
@@ -799,7 +1039,11 @@
         "Qulfga moy kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без смазки старые петли будут скрипеть ещё сильнее.",
+        "Moylamasdan eski oshiq-moshiqlar yanada kuchliroq g'ichirlaydi."
+      ]
     },
     {
       "w": "лезвие",
@@ -812,7 +1056,11 @@
         "Tig' juda o'tkir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Будь осторожен, когда меняешь лезвие в резаке.",
+        "Kesgichdagi tig'ni almashtirayotganda ehtiyot bo'l."
+      ]
     },
     {
       "w": "рукоятка",
@@ -825,7 +1073,11 @@
         "Bolg'aning dastasi yog'och."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У нового топора рукоятка удобнее и легче, чем у старого.",
+        "Yangi boltaning dastasi eskisinikidan qulayroq va yengilroq."
+      ]
     },
     {
       "w": "поломка",
@@ -840,7 +1092,11 @@
       "syn": [
         "неисправность"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер сказал, что поломка серьёзная и ремонт будет дорогим.",
+        "Usta buzilish jiddiy ekanini va ta'mir qimmat bo'lishini aytdi."
+      ]
     },
     {
       "w": "неисправность",
@@ -855,7 +1111,11 @@
       "syn": [
         "поломка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы заметили неисправность, сразу сообщите механику.",
+        "Agar nosozlikni sezsangiz, darhol mexanikka xabar bering."
+      ]
     },
     {
       "w": "ручной",
@@ -867,7 +1127,11 @@
         "Bu qo'l arra."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше дедушка работал только с ручными инструментами.",
+        "Ilgari bobom faqat qo'l asboblari bilan ishlagan."
+      ]
     },
     {
       "w": "исправный",
@@ -881,6 +1145,10 @@
       "syn": [],
       "ant": [
         "неисправный"
+      ],
+      "a2": [
+        "Перед работой нужно проверить, что все инструменты исправные.",
+        "Ishdan oldin barcha asboblar soz ekanini tekshirish kerak."
       ]
     },
     {
@@ -895,6 +1163,10 @@
       "syn": [],
       "ant": [
         "исправный"
+      ],
+      "a2": [
+        "Неисправный утюг нельзя включать, это опасно.",
+        "Nosoz dazmolni yoqish mumkin emas, bu xavfli."
       ]
     },
     {
@@ -907,7 +1179,11 @@
         "Bu qo'lda yasalgan tokcha."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На даче у нас стоит самодельный стол, который сделал папа.",
+        "Dala hovlimizda dadam yasagan qo'lbola stol turibdi."
+      ]
     },
     {
       "w": "починить",
@@ -940,7 +1216,11 @@
           "починило",
           "починили"
         ]
-      }
+      },
+      "a2": [
+        "Мастер обещал, что починит холодильник до вечера.",
+        "Usta muzlatgichni kechgacha tuzatib berishga va'da berdi."
+      ]
     },
     {
       "w": "мастерить",
@@ -971,7 +1251,11 @@
           "мастерило",
           "мастерили"
         ]
-      }
+      },
+      "a2": [
+        "В детстве я любил мастерить с отцом в гараже.",
+        "Bolaligimda otam bilan garajda narsalar yasashni yaxshi ko'rardim."
+      ]
     },
     {
       "w": "смастерить",
@@ -1002,7 +1286,11 @@
           "смастерило",
           "смастерили"
         ]
-      }
+      },
+      "a2": [
+        "Внук смастерил для бабушки маленькую полку для цветов.",
+        "Nevara buvisi uchun gullarga kichik javon yasab berdi."
+      ]
     },
     {
       "w": "забить",
@@ -1033,7 +1321,11 @@
           "забило",
           "забили"
         ]
-      }
+      },
+      "a2": [
+        "Нужно забить гвоздь глубже, иначе картина упадёт.",
+        "Mixni chuqurroq qoqish kerak, aks holda rasm tushib ketadi."
+      ]
     },
     {
       "w": "вбить",
@@ -1064,7 +1356,11 @@
           "вбило",
           "вбили"
         ]
-      }
+      },
+      "a2": [
+        "Папа вбил в стену крюк, чтобы повесить тяжёлые часы.",
+        "Dadam og'ir soatni osish uchun devorga ilgak qoqib kiritdi."
+      ]
     },
     {
       "w": "прибить",
@@ -1095,7 +1391,11 @@
           "прибило",
           "прибили"
         ]
-      }
+      },
+      "a2": [
+        "Завтра я прибью доску, которая отвалилась от забора.",
+        "Ertaga devordan ko'chib tushgan taxtani mixlab qo'yaman."
+      ]
     },
     {
       "w": "пилить",
@@ -1126,7 +1426,11 @@
           "пилило",
           "пилили"
         ]
-      }
+      },
+      "a2": [
+        "Мы пилили доски весь день, потому что строили сарай.",
+        "Biz kun bo'yi taxta arraladik, chunki omborxona qurayotgan edik."
+      ]
     },
     {
       "w": "распилить",
@@ -1157,7 +1461,11 @@
           "распилило",
           "распилили"
         ]
-      }
+      },
+      "a2": [
+        "Мастер распилил длинную доску на три равные части.",
+        "Usta uzun taxtani uchta teng qismga arralab bo'ldi."
+      ]
     },
     {
       "w": "рубить",
@@ -1188,7 +1496,11 @@
           "рубило",
           "рубили"
         ]
-      }
+      },
+      "a2": [
+        "Зимой дедушка каждое утро рубил дрова для печки.",
+        "Qishda bobom har tongda pechka uchun o'tin chopardi."
+      ]
     },
     {
       "w": "сверлить",
@@ -1219,7 +1531,11 @@
           "сверлило",
           "сверлили"
         ]
-      }
+      },
+      "a2": [
+        "После девяти часов вечера сверлить стены нельзя.",
+        "Kechki soat to'qqizdan keyin devorlarni parmalash mumkin emas."
+      ]
     },
     {
       "w": "просверлить",
@@ -1250,7 +1566,11 @@
           "просверлило",
           "просверлили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы повесить полку, нужно просверлить две дырки.",
+        "Javonni osish uchun ikkita teshik parmalab ochish kerak."
+      ]
     },
     {
       "w": "приклеить",
@@ -1281,7 +1601,11 @@
           "приклеило",
           "приклеили"
         ]
-      }
+      },
+      "a2": [
+        "Нигора приклеила фотографию в альбом, который подарила подруге.",
+        "Nigora dugonasiga sovg'a qilgan albomga suratni yopishtirdi."
+      ]
     },
     {
       "w": "склеить",
@@ -1312,7 +1636,11 @@
           "склеило",
           "склеили"
         ]
-      }
+      },
+      "a2": [
+        "Если склеить чашку хорошим клеем, она будет как новая.",
+        "Agar piyolani yaxshi yelim bilan yelimlasang, u yangidek bo'ladi."
+      ]
     },
     {
       "w": "отрезать",
@@ -1343,7 +1671,11 @@
           "отрезало",
           "отрезали"
         ]
-      }
+      },
+      "a2": [
+        "Отрежь, пожалуйста, два метра верёвки для палатки.",
+        "Iltimos, chodir uchun ikki metr arqon kesib ol."
+      ]
     },
     {
       "w": "измерить",
@@ -1374,7 +1706,11 @@
           "измерило",
           "измерили"
         ]
-      }
+      },
+      "a2": [
+        "Перед покупкой шкафа надо измерить комнату.",
+        "Shkaf sotib olishdan oldin xonani o'lchash kerak."
+      ]
     },
     {
       "w": "отвинтить",
@@ -1405,7 +1741,11 @@
           "отвинтило",
           "отвинтили"
         ]
-      }
+      },
+      "a2": [
+        "Я не смог отвинтить крышку, потому что она заржавела.",
+        "Qopqoqni bura olmadim, chunki u zanglab qolgan edi."
+      ]
     },
     {
       "w": "закручивать",
@@ -1436,7 +1776,11 @@
           "закручивало",
           "закручивали"
         ]
-      }
+      },
+      "a2": [
+        "Когда закручиваешь шурупы, не нажимай слишком сильно.",
+        "Shuruplarni burab mahkamlayotganda juda qattiq bosma."
+      ]
     },
     {
       "w": "закрутить",
@@ -1469,7 +1813,11 @@
           "закрутило",
           "закрутили"
         ]
-      }
+      },
+      "a2": [
+        "Не забудь закрутить кран, когда уйдёшь из дома.",
+        "Uydan chiqib ketayotganda jo'mrakni burab yopishni unutma."
+      ]
     },
     {
       "w": "открутить",
@@ -1502,7 +1850,11 @@
           "открутило",
           "открутили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы снять колесо, сначала нужно открутить все гайки.",
+        "G'ildirakni yechish uchun avval barcha gaykalarni burab chiqarish kerak."
+      ]
     },
     {
       "w": "вкрутить",
@@ -1533,7 +1885,11 @@
           "вкрутило",
           "вкрутили"
         ]
-      }
+      },
+      "a2": [
+        "Я вкрутил новую лампочку, и в комнате стало светлее.",
+        "Yangi lampochkani burab qo'ydim va xona yorug'roq bo'ldi."
+      ]
     },
     {
       "w": "затянуть",
@@ -1564,7 +1920,11 @@
           "затянуло",
           "затянули"
         ]
-      }
+      },
+      "a2": [
+        "Механик затянул болты на колесе, и мы поехали дальше.",
+        "Mexanik g'ildirakdagi boltlarni tortib mahkamladi va biz yo'lda davom etdik."
+      ]
     },
     {
       "w": "точить",
@@ -1595,7 +1955,11 @@
           "точило",
           "точили"
         ]
-      }
+      },
+      "a2": [
+        "Ножи нужно точить регулярно, иначе резать трудно.",
+        "Pichoqlarni muntazam charxlash kerak, aks holda kesish qiyin."
+      ]
     },
     {
       "w": "наточить",
@@ -1626,7 +1990,11 @@
           "наточило",
           "наточили"
         ]
-      }
+      },
+      "a2": [
+        "Перед праздником папа наточил ножи, чтобы резать мясо для плова.",
+        "Bayramdan oldin dadam palov uchun go'sht to'g'rash maqsadida pichoqlarni charxlab qo'ydi."
+      ]
     },
     {
       "w": "паять",
@@ -1657,7 +2025,11 @@
           "паяло",
           "паяли"
         ]
-      }
+      },
+      "a2": [
+        "Брат научился паять, когда учился в колледже.",
+        "Akam kollejda o'qiyotganida kavsharlashni o'rgandi."
+      ]
     },
     {
       "w": "шлифовать",
@@ -1688,7 +2060,11 @@
           "шлифовало",
           "шлифовали"
         ]
-      }
+      },
+      "a2": [
+        "Мастер будет шлифовать дверь, пока она не станет гладкой.",
+        "Usta eshikni silliq bo'lguncha silliqlaydi."
+      ]
     },
     {
       "w": "строгать",
@@ -1719,7 +2095,11 @@
           "строгало",
           "строгали"
         ]
-      }
+      },
+      "a2": [
+        "Дед учил меня строгать доски, когда мне было десять лет.",
+        "O'n yoshligimda bobom menga taxta randalashni o'rgatgan."
+      ]
     },
     {
       "w": "смазать",
@@ -1750,7 +2130,11 @@
           "смазало",
           "смазали"
         ]
-      }
+      },
+      "a2": [
+        "Нужно смазать цепь велосипеда, потому что она скрипит.",
+        "Velosiped zanjirini moylash kerak, chunki u g'ichirlayapti."
+      ]
     },
     {
       "w": "разобрать",
@@ -1783,7 +2167,11 @@
           "разобрало",
           "разобрали"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы перевезти шкаф, нам пришлось его разобрать.",
+        "Shkafni ko'chirish uchun uni qismlarga ajratishga to'g'ri keldi."
+      ]
     },
     {
       "w": "собрать",
@@ -1816,7 +2204,11 @@
           "собрало",
           "собрали"
         ]
-      }
+      },
+      "a2": [
+        "Мы собрали новую кровать без мастера, по инструкции.",
+        "Yangi karavotni ustasiz, yo'riqnoma bo'yicha yig'dik."
+      ]
     }
   ],
   "extra": {}

@@ -15,7 +15,11 @@
         "Boshim og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера вечером у меня так болела голова, что я рано лёг спать.",
+        "Kecha kechqurun boshim shunchalik og'ridiki, erta yotib qoldim."
+      ]
     },
     {
       "w": "рука",
@@ -28,7 +32,11 @@
         "Uning qo'li og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер упал с велосипеда и теперь не может писать правой рукой.",
+        "Alisher velosipeddan yiqilib tushdi va endi o'ng qo'li bilan yoza olmaydi."
+      ]
     },
     {
       "w": "нога",
@@ -41,7 +49,11 @@
         "Men oyog'imni sindirib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После долгой прогулки по городу у меня устали ноги.",
+        "Shahar bo'ylab uzoq sayrdan keyin oyoqlarim charchadi."
+      ]
     },
     {
       "w": "глаз",
@@ -54,7 +66,11 @@
         "Uning ko'zlari chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если долго смотреть в телефон, начинают болеть глаза.",
+        "Agar uzoq vaqt telefonga qarasang, ko'zlar og'riy boshlaydi."
+      ]
     },
     {
       "w": "зуб",
@@ -67,7 +83,11 @@
         "Tishim og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Завтра мне нужно идти к врачу, потому что болит зуб.",
+        "Ertaga shifokorga borishim kerak, chunki tishim og'riyapti."
+      ]
     },
     {
       "w": "живот",
@@ -80,7 +100,11 @@
         "Bolaning qorni og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора съела слишком много мороженого, и у неё заболел живот.",
+        "Nigora juda ko'p muzqaymoq yedi va uning qorni og'rib qoldi."
+      ]
     },
     {
       "w": "врач",
@@ -95,7 +119,11 @@
       "syn": [
         "доктор"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что мне нужно три дня лежать дома.",
+        "Shifokor menga uch kun uyda yotishim kerakligini aytdi."
+      ]
     },
     {
       "w": "больница",
@@ -108,7 +136,11 @@
         "Buvim kasalxonada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат работает в больнице, которая находится в центре Ташкента.",
+        "Akam Toshkent markazida joylashgan kasalxonada ishlaydi."
+      ]
     },
     {
       "w": "лекарство",
@@ -121,7 +153,11 @@
         "Bu yo'talga qarshi dori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это лекарство нужно пить два раза в день после еды.",
+        "Bu dorini kuniga ikki marta ovqatdan keyin ichish kerak."
+      ]
     },
     {
       "w": "здоровье",
@@ -136,6 +172,10 @@
       "syn": [],
       "ant": [
         "болезнь"
+      ],
+      "a2": [
+        "Дедушка каждое утро гуляет в парке, потому что заботится о здоровье.",
+        "Bobom har kuni ertalab parkda sayr qiladi, chunki sog'lig'iga g'amxo'rlik qiladi."
       ]
     },
     {
@@ -167,7 +207,11 @@
           "болели"
         ],
         "uz": "kasal bo'lmoq"
-      }
+      },
+      "a2": [
+        "Прошлой зимой я часто болел, а в этом году ни разу.",
+        "O'tgan qishda men tez-tez kasal bo'ldim, bu yil esa bir marta ham bo'lmadim."
+      ]
     },
     {
       "w": "лечить",
@@ -198,7 +242,11 @@
           "лечили"
         ],
         "uz": "davolamoq"
-      }
+      },
+      "a2": [
+        "В этой клинике хорошо лечат детей, поэтому мы ходим только сюда.",
+        "Bu klinikada bolalarni yaxshi davolashadi, shuning uchun faqat shu yerga boramiz."
+      ]
     },
     {
       "w": "чувствовать",
@@ -229,7 +277,11 @@
           "чувствовали"
         ],
         "uz": "his qilmoq"
-      }
+      },
+      "a2": [
+        "Сегодня я чувствую себя лучше, чем вчера.",
+        "Bugun o'zimni kechagidan yaxshiroq his qilyapman."
+      ]
     },
     {
       "w": "принимать",
@@ -260,7 +312,11 @@
           "принимали"
         ],
         "uz": "qabul qilmoq"
-      }
+      },
+      "a2": [
+        "Врач сказал, что таблетки нужно принимать утром и вечером.",
+        "Shifokor tabletkalarni ertalab va kechqurun qabul qilish kerakligini aytdi."
+      ]
     },
     {
       "w": "выздоравливать",
@@ -291,7 +347,11 @@
           "выздоравливали"
         ],
         "uz": "tuzalmoq"
-      }
+      },
+      "a2": [
+        "Дети обычно выздоравливают быстрее, чем взрослые.",
+        "Bolalar odatda kattalarga qaraganda tezroq tuzalishadi."
+      ]
     },
     {
       "w": "кашлять",
@@ -322,7 +382,11 @@
           "кашляли"
         ],
         "uz": "yo'talmoq"
-      }
+      },
+      "a2": [
+        "Ты кашляешь уже неделю, поэтому тебе надо сходить к врачу.",
+        "Bir haftadan beri yo'talyapsan, shuning uchun shifokorga borishing kerak."
+      ]
     },
     {
       "w": "здоровый",
@@ -336,6 +400,10 @@
       "syn": [],
       "ant": [
         "больной"
+      ],
+      "a2": [
+        "Если хочешь быть здоровым, нужно больше спать и меньше сидеть.",
+        "Agar sog'lom bo'lishni istasang, ko'proq uxlash va kamroq o'tirish kerak."
       ]
     },
     {
@@ -350,6 +418,10 @@
       "syn": [],
       "ant": [
         "здоровый"
+      ],
+      "a2": [
+        "Мама весь день сидела с больным сыном и не ходила на работу.",
+        "Onam kun bo'yi kasal o'g'li bilan o'tirdi va ishga bormadi."
       ]
     },
     {
@@ -364,6 +436,10 @@
       "syn": [],
       "ant": [
         "сильный"
+      ],
+      "a2": [
+        "После гриппа я был слабым и не мог долго ходить.",
+        "Grippdan keyin men holsiz edim va uzoq yura olmasdim."
       ]
     },
     {
@@ -378,6 +454,10 @@
       "syn": [],
       "ant": [
         "хорошо"
+      ],
+      "a2": [
+        "Вчера я плохо спал, потому что соседи громко слушали музыку.",
+        "Kecha yomon uxladim, chunki qo'shnilar baland ovozda musiqa tinglashdi."
       ]
     },
     {
@@ -391,7 +471,11 @@
         "Butun tanam og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тренировки у меня болело всё тело, но я был доволен.",
+        "Mashg'ulotdan keyin butun tanam og'ridi, lekin men mamnun edim."
+      ]
     },
     {
       "w": "лицо",
@@ -404,7 +488,11 @@
         "Qizchaning yuzi chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром я всегда умываю лицо холодной водой.",
+        "Ertalab men doim yuzimni sovuq suv bilan yuvaman."
+      ]
     },
     {
       "w": "нос",
@@ -417,7 +505,11 @@
         "Bolaning burni kichkina."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У меня заложен нос, поэтому я плохо чувствую запахи.",
+        "Burnim bitib qolgan, shuning uchun hidlarni yaxshi sezmayman."
+      ]
     },
     {
       "w": "рот",
@@ -430,7 +522,11 @@
         "Iltimos, og'zingizni oching."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач попросил меня широко открыть рот и сказать «а».",
+        "Shifokor mendan og'zimni katta ochib, «a» deyishimni so'radi."
+      ]
     },
     {
       "w": "ухо",
@@ -443,7 +539,11 @@
         "Qulog'im og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я плавал в бассейне, вода попала мне в ухо.",
+        "Basseynda suzayotganimda qulog'imga suv kirib ketdi."
+      ]
     },
     {
       "w": "шея",
@@ -456,7 +556,11 @@
         "Bo'ynim juda og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я весь день сидел за компьютером, и теперь у меня болит шея.",
+        "Kun bo'yi kompyuter oldida o'tirdim, endi bo'ynim og'riyapti."
+      ]
     },
     {
       "w": "спина",
@@ -469,7 +573,11 @@
         "Dadamning beli og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа поднимал тяжёлые сумки на базаре и повредил спину.",
+        "Dadam bozorda og'ir sumkalarni ko'tarib, belini shikastlab oldi."
+      ]
     },
     {
       "w": "сердце",
@@ -482,7 +590,11 @@
         "Yurak tez uryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач послушал моё сердце и сказал, что всё в порядке.",
+        "Shifokor yuragimni eshitib, hammasi joyida ekanini aytdi."
+      ]
     },
     {
       "w": "палец",
@@ -495,7 +607,11 @@
         "Barmog'imni kesib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я резал хлеб, я случайно порезал палец.",
+        "Non kesayotganimda tasodifan barmog'imni kesib oldim."
+      ]
     },
     {
       "w": "плечо",
@@ -508,7 +624,11 @@
         "O'ng yelkam og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сумка была очень тяжёлой, и к вечеру у меня заболело плечо.",
+        "Sumka juda og'ir edi va kechga borib yelkam og'rib qoldi."
+      ]
     },
     {
       "w": "колено",
@@ -521,7 +641,11 @@
         "Buvimning tizzalari og'riydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Футболист упал на поле и сильно ударил колено.",
+        "Futbolchi maydonda yiqilib, tizzasini qattiq urib oldi."
+      ]
     },
     {
       "w": "горло",
@@ -534,7 +658,11 @@
         "Tomog'im og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не пей холодную воду, если у тебя болит горло.",
+        "Agar tomog'ing og'rayotgan bo'lsa, sovuq suv ichma."
+      ]
     },
     {
       "w": "кровь",
@@ -547,7 +675,11 @@
         "Undan qon ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром я сдал кровь на анализ, а результат будет завтра.",
+        "Ertalab tahlil uchun qon topshirdim, natija esa ertaga bo'ladi."
+      ]
     },
     {
       "w": "болезнь",
@@ -560,7 +692,11 @@
         "Bu xavfli kasallik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эту болезнь можно вылечить, если начать лечение вовремя.",
+        "Agar davolanishni o'z vaqtida boshlasa, bu kasallikni davolash mumkin."
+      ]
     },
     {
       "w": "температура",
@@ -573,7 +709,11 @@
         "Isitmam baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером у сына поднялась температура, и мы вызвали врача.",
+        "Kechqurun o'g'limning isitmasi ko'tarildi va biz shifokor chaqirdik."
+      ]
     },
     {
       "w": "грипп",
@@ -586,7 +726,11 @@
         "Opam gripp bilan kasal."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой многие болеют гриппом, поэтому надо чаще мыть руки.",
+        "Qishda ko'pchilik gripp bilan kasallanadi, shuning uchun qo'llarni tez-tez yuvish kerak."
+      ]
     },
     {
       "w": "простуда",
@@ -599,7 +743,11 @@
         "Bu shunchaki shamollash."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чай с лимоном и мёдом хорошо помогает от простуды.",
+        "Limon va asal qo'shilgan choy shamollashga yaxshi yordam beradi."
+      ]
     },
     {
       "w": "кашель",
@@ -612,7 +760,11 @@
         "Bolada kuchli yo'tal bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач дал мне сироп, потому что кашель не проходил две недели.",
+        "Shifokor menga sirop berdi, chunki yo'tal ikki hafta o'tmadi."
+      ]
     },
     {
       "w": "насморк",
@@ -625,7 +777,11 @@
         "Menda tumov bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У меня насморк, поэтому я купил в аптеке капли для носа.",
+        "Tumovim bor, shuning uchun dorixonadan burun tomchisi sotib oldim."
+      ]
     },
     {
       "w": "боль",
@@ -638,7 +794,11 @@
         "Menda kuchli og'riq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Боль в спине прошла только после того, как я выпил таблетку.",
+        "Beldagi og'riq faqat tabletka ichganimdan keyin o'tdi."
+      ]
     },
     {
       "w": "аптека",
@@ -651,7 +811,11 @@
         "Dorixona uyning yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аптека, которая рядом с нашим домом, работает круглосуточно.",
+        "Uyimiz yonidagi dorixona kecha-kunduz ishlaydi."
+      ]
     },
     {
       "w": "таблетка",
@@ -664,7 +828,11 @@
         "Bu tabletkani ich."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эти таблетки нельзя пить на пустой желудок.",
+        "Bu tabletkalarni och qoringa ichish mumkin emas."
+      ]
     },
     {
       "w": "укол",
@@ -677,7 +845,11 @@
         "Hamshira ukol qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой младший брат плакал, потому что боялся укола.",
+        "Ukam yig'ladi, chunki ukoldan qo'rqdi."
+      ]
     },
     {
       "w": "лоб",
@@ -690,7 +862,11 @@
         "Bolaning peshonasi issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама положила руку мне на лоб и сказала, что у меня жар.",
+        "Onam qo'lini peshonamga qo'yib, isitmam borligini aytdi."
+      ]
     },
     {
       "w": "чихать",
@@ -721,7 +897,11 @@
           "чихало",
           "чихали"
         ]
-      }
+      },
+      "a2": [
+        "Весной я часто чихаю, потому что у меня аллергия на цветы.",
+        "Bahorda tez-tez aksiraman, chunki gullarga allergiyam bor."
+      ]
     },
     {
       "w": "простудиться",
@@ -752,7 +932,11 @@
           "простудилось",
           "простудились"
         ]
-      }
+      },
+      "a2": [
+        "Я простудился, потому что вчера долго гулял без шапки.",
+        "Kecha uzoq vaqt shapkasiz sayr qilganim uchun shamollab qoldim."
+      ]
     },
     {
       "w": "мерить",
@@ -783,7 +967,11 @@
           "мерило",
           "мерили"
         ]
-      }
+      },
+      "a2": [
+        "Медсестра мерила мне давление, а врач писал рецепт.",
+        "Hamshira qon bosimimni o'lchardi, shifokor esa retsept yozardi."
+      ]
     },
     {
       "w": "дышать",
@@ -814,7 +1002,11 @@
           "дышало",
           "дышали"
         ]
-      }
+      },
+      "a2": [
+        "В горах легко дышать, потому что там чистый воздух.",
+        "Tog'larda nafas olish oson, chunki u yerda havo toza."
+      ]
     },
     {
       "w": "сильный",
@@ -828,6 +1020,10 @@
       "syn": [],
       "ant": [
         "слабый"
+      ],
+      "a2": [
+        "У меня сильный кашель, поэтому я сегодня не пойду на работу.",
+        "Menda kuchli yo'tal bor, shuning uchun bugun ishga bormayman."
       ]
     },
     {
@@ -840,7 +1036,11 @@
         "Juda og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я поднимаю руку, мне больно, поэтому я пойду к врачу.",
+        "Qo'limni ko'targanimda og'riydi, shuning uchun shifokorga boraman."
+      ]
     },
     {
       "w": "грудь",
@@ -853,7 +1053,11 @@
         "Ko'kragim og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у вас болит грудь, нужно сразу позвонить врачу.",
+        "Agar ko'kragingiz og'risa, darhol shifokorga qo'ng'iroq qilish kerak."
+      ]
     },
     {
       "w": "бровь",
@@ -866,7 +1070,11 @@
         "Uning qoshlari qora."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда папа удивляется, он всегда поднимает брови.",
+        "Dadam hayron bo'lganda doim qoshlarini ko'taradi."
+      ]
     },
     {
       "w": "ресница",
@@ -879,7 +1087,11 @@
         "Qizchaning kipriklari uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В глаз попала ресница, и я долго не мог её достать.",
+        "Ko'zimga kiprik tushdi va uni uzoq vaqt chiqara olmadim."
+      ]
     },
     {
       "w": "губа",
@@ -892,7 +1104,11 @@
         "Lablarim quruq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой на ветру у меня всегда трескаются губы.",
+        "Qishda shamolda lablarim doim yorilib ketadi."
+      ]
     },
     {
       "w": "щека",
@@ -905,7 +1121,11 @@
         "Bolaning yonoqlari qizil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка поцеловала внучку в щёку и дала ей конфету.",
+        "Buvi nevarasini yuzidan o'pib, unga konfet berdi."
+      ]
     },
     {
       "w": "подбородок",
@@ -918,7 +1138,11 @@
         "Uning iyagi keng."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мальчик упал с качелей и ударился подбородком.",
+        "Bola arg'imchoqdan yiqilib, iyagini urib oldi."
+      ]
     },
     {
       "w": "затылок",
@@ -931,7 +1155,11 @@
         "Ensam og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня высокое давление, всегда болит затылок.",
+        "Qon bosimim baland bo'lganda doim ensam og'riydi."
+      ]
     },
     {
       "w": "ладонь",
@@ -944,7 +1172,11 @@
         "Kafting iliq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора держала в ладони маленького котёнка.",
+        "Nigora kaftida kichkina mushukchani ushlab turardi."
+      ]
     },
     {
       "w": "ноготь",
@@ -957,7 +1189,11 @@
         "Tirnog'im sinib qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама сказала сыну, что ногти нужно стричь каждую неделю.",
+        "Onam o'g'liga tirnoqlarni har hafta olish kerakligini aytdi."
+      ]
     },
     {
       "w": "локоть",
@@ -970,7 +1206,11 @@
         "Uning tirsagi og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не ставь локти на стол, когда мы обедаем.",
+        "Tushlik qilayotganimizda tirsaklaringni stolga qo'yma."
+      ]
     },
     {
       "w": "кулак",
@@ -983,7 +1223,11 @@
         "U mushtini tugdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Боксёр ударил кулаком по груше и улыбнулся.",
+        "Bokschi mushti bilan qopga urdi va jilmaydi."
+      ]
     },
     {
       "w": "бедро",
@@ -996,7 +1240,11 @@
         "Sonim og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бега у меня болели мышцы бедра.",
+        "Yugurishdan keyin sonimning mushaklari og'ridi."
+      ]
     },
     {
       "w": "ступня",
@@ -1009,7 +1257,11 @@
         "Oyoq kaftlarim charchadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новых туфлях у меня быстро устают ступни.",
+        "Yangi tuflida oyoq kaftlarim tez charchaydi."
+      ]
     },
     {
       "w": "пятка",
@@ -1022,7 +1274,11 @@
         "Tovonimni ishqalab oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ботинки были маленькие, поэтому я натёр обе пятки.",
+        "Botinkalar kichik edi, shuning uchun ikkala tovonimni ishqalab oldim."
+      ]
     },
     {
       "w": "кожа",
@@ -1035,7 +1291,11 @@
         "Uning terisi yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом нужно защищать кожу от солнца, особенно в Ташкенте.",
+        "Yozda terini quyoshdan himoya qilish kerak, ayniqsa Toshkentda."
+      ]
     },
     {
       "w": "кость",
@@ -1048,7 +1308,11 @@
         "It suyak kemiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач посмотрел снимок и сказал, что кость не сломана.",
+        "Shifokor rentgen suratiga qarab, suyak singanmasligini aytdi."
+      ]
     },
     {
       "w": "мышца",
@@ -1061,7 +1325,11 @@
         "Uning muskullari kuchli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы мышцы стали сильнее, нужно заниматься спортом регулярно.",
+        "Mushaklar kuchliroq bo'lishi uchun muntazam sport bilan shug'ullanish kerak."
+      ]
     },
     {
       "w": "лёгкие",
@@ -1074,7 +1342,11 @@
         "Chekish o'pkaga zarar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Курить вредно, потому что дым портит лёгкие.",
+        "Chekish zararli, chunki tutun o'pkani buzadi."
+      ]
     },
     {
       "w": "желудок",
@@ -1087,7 +1359,11 @@
         "Oshqozonim og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у тебя болит желудок, не ешь острую еду.",
+        "Agar oshqozoning og'risa, achchiq ovqat yema."
+      ]
     },
     {
       "w": "печень",
@@ -1100,7 +1376,11 @@
         "Jigar qonni tozalaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал дяде, что жирная еда вредна для печени.",
+        "Shifokor amakimga yog'li ovqat jigar uchun zararli ekanini aytdi."
+      ]
     },
     {
       "w": "почка",
@@ -1113,7 +1393,11 @@
         "Odamda ikkita buyrak bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы почки были здоровыми, надо пить больше воды.",
+        "Buyraklar sog'lom bo'lishi uchun ko'proq suv ichish kerak."
+      ]
     },
     {
       "w": "мозг",
@@ -1126,7 +1410,11 @@
         "Miya doim ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёные говорят, что сон очень важен для мозга.",
+        "Olimlar uyqu miya uchun juda muhim ekanini aytishadi."
+      ]
     },
     {
       "w": "талия",
@@ -1139,7 +1427,11 @@
         "Uning beli ingichka."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это платье было слишком узким в талии, и я его вернула.",
+        "Bu ko'ylak belda juda tor edi va men uni qaytarib berdim."
+      ]
     },
     {
       "w": "сустав",
@@ -1152,7 +1444,11 @@
         "Buvimning bo'g'imlari og'riydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда идёт дождь, у бабушки сильнее болят суставы.",
+        "Yomg'ir yog'ganda buvimning bo'g'imlari kuchliroq og'riydi."
+      ]
     },
     {
       "w": "позвоночник",
@@ -1165,7 +1461,11 @@
         "Umurtqa pog'onasi tanani tutib turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если долго сидеть неправильно, может заболеть позвоночник.",
+        "Agar uzoq vaqt noto'g'ri o'tirsa, umurtqa pog'onasi og'rib qolishi mumkin."
+      ]
     },
     {
       "w": "ангина",
@@ -1178,7 +1478,11 @@
         "O'g'limda angina bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын не ходил в школу неделю, потому что у него была ангина.",
+        "O'g'lim bir hafta maktabga bormadi, chunki unda angina bor edi."
+      ]
     },
     {
       "w": "аллергия",
@@ -1191,7 +1495,11 @@
         "Menda mushuklarga allergiya bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У Алишера аллергия на орехи, поэтому он никогда не ест халву.",
+        "Alisherda yong'oqqa allergiya bor, shuning uchun u hech qachon holva yemaydi."
+      ]
     },
     {
       "w": "синяк",
@@ -1204,7 +1512,11 @@
         "Uning qo'lida ko'kargan joy bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я ударился о дверь, и на ноге появился большой синяк.",
+        "Eshikka urilib oldim va oyog'imda katta ko'karish paydo bo'ldi."
+      ]
     },
     {
       "w": "ожог",
@@ -1217,7 +1529,11 @@
         "Barmog'imda kuygan joy bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я готовил плов, я получил ожог от горячего масла.",
+        "Palov pishirayotganimda issiq yog'dan kuyib qoldim."
+      ]
     },
     {
       "w": "травма",
@@ -1232,7 +1548,11 @@
       "syn": [
         "рана"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После травмы футболист два месяца не мог играть.",
+        "Jarohatdan keyin futbolchi ikki oy o'ynay olmadi."
+      ]
     },
     {
       "w": "перелом",
@@ -1245,7 +1565,11 @@
         "Uning oyog'i singan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой на льду брат упал и получил перелом руки.",
+        "Qishda muz ustida akam yiqilib, qo'li sindi."
+      ]
     },
     {
       "w": "тошнота",
@@ -1258,7 +1582,11 @@
         "Ertalab ko'nglim aynidi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В автобусе у меня всегда начинается тошнота, поэтому я сажусь впереди.",
+        "Avtobusda doim ko'nglim ayniy boshlaydi, shuning uchun oldinga o'tiraman."
+      ]
     },
     {
       "w": "головокружение",
@@ -1271,7 +1599,11 @@
         "Boshim aylanyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у вас головокружение, лучше сесть и выпить воды.",
+        "Agar boshingiz aylansa, o'tirib, suv ichgan ma'qul."
+      ]
     },
     {
       "w": "сыпь",
@@ -1284,7 +1616,11 @@
         "Bolaning yuzida toshma bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После клубники у ребёнка появилась сыпь на руках.",
+        "Qulupnaydan keyin bolaning qo'llarida toshma paydo bo'ldi."
+      ]
     },
     {
       "w": "жар",
@@ -1299,7 +1635,11 @@
       "syn": [
         "температура"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью у дочки был сильный жар, и мы не спали.",
+        "Kechasi qizimning isitmasi juda baland edi va biz uxlamadik."
+      ]
     },
     {
       "w": "озноб",
@@ -1312,7 +1652,11 @@
         "Meni titroq bosyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером у меня начался озноб, хотя в комнате было тепло.",
+        "Xona iliq bo'lsa ham, kechqurun meni titroq bosdi."
+      ]
     },
     {
       "w": "инфекция",
@@ -1325,7 +1669,11 @@
         "Bu xavfli infeksiya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нужно мыть руки перед едой, чтобы не получить инфекцию.",
+        "Infeksiya yuqtirmaslik uchun ovqatdan oldin qo'llarni yuvish kerak."
+      ]
     },
     {
       "w": "вирус",
@@ -1338,7 +1686,11 @@
         "Bu yangi virus."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что это вирус и антибиотики не помогут.",
+        "Shifokor bu virus ekanini va antibiotiklar yordam bermasligini aytdi."
+      ]
     },
     {
       "w": "давление",
@@ -1351,7 +1703,11 @@
         "Bobomning qon bosimi baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка каждое утро мерит давление, потому что так сказал врач.",
+        "Buvim har kuni ertalab qon bosimini o'lchaydi, chunki shifokor shunday degan."
+      ]
     },
     {
       "w": "пульс",
@@ -1364,7 +1720,11 @@
         "Shifokor pulsni tekshiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бега пульс был быстрый, но через пять минут стал нормальным.",
+        "Yugurishdan keyin puls tez edi, lekin besh daqiqadan keyin normal bo'ldi."
+      ]
     },
     {
       "w": "отравление",
@@ -1377,7 +1737,11 @@
         "U zaharlangan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он съел несвежую рыбу и попал в больницу с отравлением.",
+        "U aynigan baliq yeb, zaharlanish bilan kasalxonaga tushdi."
+      ]
     },
     {
       "w": "бледный",
@@ -1389,7 +1753,11 @@
         "Sen bugun rangparsan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Почему ты такой бледный? Может быть, тебе надо отдохнуть?",
+        "Nega bunchalik rangparsan? Balki dam olishing kerakdir?"
+      ]
     },
     {
       "w": "рецепт",
@@ -1402,7 +1770,11 @@
         "Shifokor retsept yozib berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это лекарство продают в аптеке только по рецепту врача.",
+        "Bu dorini dorixonada faqat shifokor retsepti bilan sotishadi."
+      ]
     },
     {
       "w": "бинт",
@@ -1415,7 +1787,11 @@
         "Menga bint kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Медсестра промыла рану и закрыла её чистым бинтом.",
+        "Hamshira yarani yuvib, uni toza bint bilan o'radi."
+      ]
     },
     {
       "w": "пластырь",
@@ -1428,7 +1804,11 @@
         "Dorixonadan plastir sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я натёр ногу, поэтому мне нужно купить пластырь.",
+        "Oyog'imni ishqalab oldim, shuning uchun plastir sotib olishim kerak."
+      ]
     },
     {
       "w": "мазь",
@@ -1441,7 +1821,11 @@
         "Bu malham yaxshi yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач посоветовал мазь, которую нужно мазать на ночь.",
+        "Shifokor kechasi surtiladigan surtma dorini maslahat berdi."
+      ]
     },
     {
       "w": "сироп",
@@ -1454,7 +1838,11 @@
         "Yo'talga qarshi sirop ich."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети пьют сироп от кашля с удовольствием, потому что он сладкий.",
+        "Bolalar yo'tal siropini mamnuniyat bilan ichishadi, chunki u shirin."
+      ]
     },
     {
       "w": "градусник",
@@ -1469,7 +1857,11 @@
       "syn": [
         "термометр"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не нашёл дома градусник, поэтому пошёл в аптеку.",
+        "Uydan gradusnik topa olmadim, shuning uchun dorixonaga bordim."
+      ]
     },
     {
       "w": "капли",
@@ -1482,7 +1874,11 @@
         "Burun uchun tomchi dori sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач выписал капли для глаз, которые нужно капать три раза в день.",
+        "Shifokor kuniga uch marta tomiziladigan ko'z tomchilarini yozib berdi."
+      ]
     },
     {
       "w": "заболеть",
@@ -1515,7 +1911,11 @@
           "заболело",
           "заболели"
         ]
-      }
+      },
+      "a2": [
+        "Учительница заболела, поэтому урока сегодня не будет.",
+        "O'qituvchi kasal bo'lib qoldi, shuning uchun bugun dars bo'lmaydi."
+      ]
     },
     {
       "w": "кружиться",
@@ -1546,7 +1946,11 @@
           "кружилось",
           "кружились"
         ]
-      }
+      },
+      "a2": [
+        "Когда я быстро встаю, у меня начинает кружиться голова.",
+        "Tez o'rnimdan turganimda boshim aylana boshlaydi."
+      ]
     },
     {
       "w": "чесаться",
@@ -1577,7 +1981,11 @@
           "чесалось",
           "чесались"
         ]
-      }
+      },
+      "a2": [
+        "После укуса комара у меня весь вечер чесалась нога.",
+        "Chivin chaqqanidan keyin kechqurun bo'yi oyog'im qichidi."
+      ]
     },
     {
       "w": "вылечить",
@@ -1608,7 +2016,11 @@
           "вылечило",
           "вылечили"
         ]
-      }
+      },
+      "a2": [
+        "Хороший врач вылечил мою спину всего за две недели.",
+        "Yaxshi shifokor belimni atigi ikki haftada davolab tuzatdi."
+      ]
     },
     {
       "w": "выздороветь",
@@ -1641,7 +2053,11 @@
           "выздоровело",
           "выздоровели"
         ]
-      }
+      },
+      "a2": [
+        "Когда ты выздоровеешь, мы вместе поедем в горы.",
+        "Sog'ayganingdan keyin birga tog'larga boramiz."
+      ]
     },
     {
       "w": "заразиться",
@@ -1672,7 +2088,11 @@
           "заразилось",
           "заразились"
         ]
-      }
+      },
+      "a2": [
+        "Не подходи близко, а то ты можешь заразиться от меня.",
+        "Yaqin kelma, aks holda mendan kasallik yuqtirib olishing mumkin."
+      ]
     },
     {
       "w": "лечиться",
@@ -1703,7 +2123,11 @@
           "лечилось",
           "лечились"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка лечился в санатории, и теперь он чувствует себя лучше.",
+        "Bobom sanatoriyda davolandi va endi o'zini yaxshiroq his qilyapti."
+      ]
     }
   ],
   "extra": {

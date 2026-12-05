@@ -18,6 +18,10 @@
       ],
       "ant": [
         "до свидания"
+      ],
+      "a2": [
+        "Когда я вошёл в класс, я сказал учителю: «Здравствуйте!»",
+        "Sinfga kirganimda o'qituvchiga: «Assalomu alaykum!» dedim."
       ]
     },
     {
@@ -30,7 +34,11 @@
         "Yordam uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора сказала спасибо, потому что я помог ей с сумкой.",
+        "Nigora rahmat aytdi, chunki men unga sumkasini ko'tarishga yordam berdim."
+      ]
     },
     {
       "w": "имя",
@@ -43,7 +51,11 @@
         "Ismingiz nima?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл имя нового соседа, поэтому спросил ещё раз.",
+        "Yangi qo'shnining ismini unutib qo'ydim, shuning uchun yana so'radim."
+      ]
     },
     {
       "w": "фамилия",
@@ -56,7 +68,11 @@
         "Mening familiyam — Karimov."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Напишите вашу фамилию в этой анкете большими буквами.",
+        "Familiyangizni bu anketaga katta harflar bilan yozing."
+      ]
     },
     {
       "w": "отчество",
@@ -69,7 +85,11 @@
         "Sharifingiz nima?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В России к учителю обычно обращаются по имени и отчеству.",
+        "Rossiyada o'qituvchiga odatda ismi va otasining ismi bilan murojaat qilishadi."
+      ]
     },
     {
       "w": "друг",
@@ -86,6 +106,10 @@
       ],
       "ant": [
         "враг"
+      ],
+      "a2": [
+        "Вчера мой старый друг приехал из Самарканда в Ташкент.",
+        "Kecha eski do'stim Samarqanddan Toshkentga keldi."
       ]
     },
     {
@@ -99,7 +123,11 @@
         "Tanishganimdan xursandman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наше знакомство началось на базаре, когда мы покупали фрукты.",
+        "Tanishuvimiz bozorda, meva sotib olayotganimizda boshlangan."
+      ]
     },
     {
       "w": "встреча",
@@ -112,7 +140,11 @@
         "Uchrashuv soat beshda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Завтрашняя встреча будет в кафе, которое находится рядом с метро.",
+        "Ertangi uchrashuv metro yonidagi kafeda bo'ladi."
+      ]
     },
     {
       "w": "приветствие",
@@ -125,7 +157,11 @@
         "Bu ruscha salomlashish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы выучили новое приветствие и сказали его нашим гостям.",
+        "Biz yangi salomlashishni o'rgandik va uni mehmonlarimizga aytdik."
+      ]
     },
     {
       "w": "человек",
@@ -138,7 +174,11 @@
         "U yaxshi odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер — человек, который всегда помогает своим друзьям.",
+        "Alisher har doim do'stlariga yordam beradigan odam."
+      ]
     },
     {
       "w": "страна",
@@ -151,7 +191,11 @@
         "Siz qaysi mamlakatdansiz?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Узбекистан — красивая страна, и я хочу показать её друзьям.",
+        "O'zbekiston go'zal mamlakat va men uni do'stlarimga ko'rsatmoqchiman."
+      ]
     },
     {
       "w": "звать",
@@ -182,7 +226,11 @@
           "звали"
         ],
         "uz": "chaqirmoq"
-      }
+      },
+      "a2": [
+        "Мою младшую сестру зовут Нигора, ей десять лет.",
+        "Singlimning ismi Nigora, u o'n yoshda."
+      ]
     },
     {
       "w": "знакомиться",
@@ -213,7 +261,11 @@
           "знакомились"
         ],
         "uz": "tanishmoq"
-      }
+      },
+      "a2": [
+        "Мне нравится знакомиться с новыми людьми, когда я путешествую.",
+        "Sayohat qilganimda yangi odamlar bilan tanishish menga yoqadi."
+      ]
     },
     {
       "w": "говорить",
@@ -246,7 +298,11 @@
           "говорили"
         ],
         "uz": "gapirmoq"
-      }
+      },
+      "a2": [
+        "Мой брат говорит по-русски лучше, чем я, потому что он жил в Москве.",
+        "Akam rus tilida mendan yaxshiroq gapiradi, chunki u Moskvada yashagan."
+      ]
     },
     {
       "w": "здороваться",
@@ -279,7 +335,11 @@
           "здоровались"
         ],
         "uz": "salomlashmoq"
-      }
+      },
+      "a2": [
+        "В нашей махалле все соседи здороваются друг с другом утром.",
+        "Mahallamizda barcha qo'shnilar ertalab bir-biri bilan salomlashadi."
+      ]
     },
     {
       "w": "прощаться",
@@ -312,7 +372,11 @@
           "прощались"
         ],
         "uz": "xayrlashmoq"
-      }
+      },
+      "a2": [
+        "Нам не хотелось прощаться, но поезд уже уходил.",
+        "Xayrlashgimiz kelmasdi, lekin poyezd allaqachon jo'nab ketayotgan edi."
+      ]
     },
     {
       "w": "благодарить",
@@ -343,7 +407,11 @@
           "благодарили"
         ],
         "uz": "rahmat aytmoq"
-      }
+      },
+      "a2": [
+        "Студенты пришли благодарить учителя после экзамена.",
+        "Talabalar imtihondan keyin o'qituvchiga minnatdorchilik bildirgani kelishdi."
+      ]
     },
     {
       "w": "рад",
@@ -355,7 +423,11 @@
         "Men juda xursandman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я был очень рад, когда ты позвонил мне вчера вечером.",
+        "Kecha kechqurun menga qo'ng'iroq qilganingda juda xursand bo'ldim."
+      ]
     },
     {
       "w": "вежливый",
@@ -369,6 +441,10 @@
       "syn": [],
       "ant": [
         "грубый"
+      ],
+      "a2": [
+        "Продавец был вежливым и помог нам выбрать хороший подарок.",
+        "Sotuvchi xushmuomala edi va bizga yaxshi sovg'a tanlashga yordam berdi."
       ]
     },
     {
@@ -383,6 +459,10 @@
       "syn": [],
       "ant": [
         "неприятный"
+      ],
+      "a2": [
+        "У нового преподавателя очень приятный голос, и его легко слушать.",
+        "Yangi o'qituvchining ovozi juda yoqimli, uni tinglash oson."
       ]
     },
     {
@@ -397,7 +477,11 @@
       "syn": [
         "здравствуйте"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Передай привет маме, когда будешь дома.",
+        "Uyda bo'lganingda onangga salom ayt."
+      ]
     },
     {
       "w": "пока",
@@ -411,7 +495,11 @@
       "syn": [
         "до свидания"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сказал друзьям «пока» и пошёл домой пешком.",
+        "Do'stlarimga «xayr» dedim va uyga piyoda ketdim."
+      ]
     },
     {
       "w": "до свидания",
@@ -425,7 +513,11 @@
       "syn": [
         "пока"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После урока дети сказали учителю «до свидания» и ушли домой.",
+        "Darsdan keyin bolalar o'qituvchiga «xayr» deb uyga ketishdi."
+      ]
     },
     {
       "w": "пожалуйста",
@@ -437,7 +529,11 @@
         "Iltimos, suv bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скажите, пожалуйста, как доехать до Чорсу на автобусе?",
+        "Ayting-chi, iltimos, Chorsuga avtobusda qanday borsa bo'ladi?"
+      ]
     },
     {
       "w": "извините",
@@ -451,7 +547,11 @@
       "syn": [
         "простите"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Извините, вы не знаете, где здесь можно купить воду?",
+        "Kechirasiz, bu yerda qayerdan suv sotib olish mumkinligini bilmaysizmi?"
+      ]
     },
     {
       "w": "доброе утро",
@@ -463,7 +563,11 @@
         "Xayrli tong, oyi!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый день папа говорит нам «доброе утро» и готовит чай.",
+        "Har kuni dadam bizga «xayrli tong» deydi va choy tayyorlaydi."
+      ]
     },
     {
       "w": "добрый день",
@@ -475,7 +579,11 @@
         "Xayrli kun, Anna!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Добрый день, я хотел бы записаться к врачу на завтра.",
+        "Xayrli kun, ertaga shifokor qabuliga yozilmoqchi edim."
+      ]
     },
     {
       "w": "добрый вечер",
@@ -487,7 +595,11 @@
         "Xayrli kech, do'stlar!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Добрый вечер, мы хотим заказать плов и зелёный чай.",
+        "Xayrli kech, biz palov va ko'k choy buyurtma qilmoqchimiz."
+      ]
     },
     {
       "w": "спокойной ночи",
@@ -499,7 +611,11 @@
         "Xayrli tun, dada!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама пожелала детям спокойной ночи и выключила свет.",
+        "Onam bolalarga xayrli tun tiladi va chiroqni o'chirdi."
+      ]
     },
     {
       "w": "как дела",
@@ -511,7 +627,11 @@
         "Salom! Ishlar qalay?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я давно тебя не видел, как дела на новой работе?",
+        "Seni ancha vaqtdan beri ko'rmadim, yangi ishda ishlar qalay?"
+      ]
     },
     {
       "w": "добро пожаловать",
@@ -523,7 +643,11 @@
         "Toshkentga xush kelibsiz!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяин открыл дверь и сказал: «Добро пожаловать, проходите в дом!»",
+        "Uy egasi eshikni ochib: «Xush kelibsiz, uyga kiring!» dedi."
+      ]
     },
     {
       "w": "очень приятно",
@@ -535,7 +659,11 @@
         "Tanishganimdan xursandman, men Anvarman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда Алишер представил свою сестру, я ответил: «Очень приятно».",
+        "Alisher singlisini tanishtirganda men: «Tanishganimdan xursandman», deb javob berdim."
+      ]
     },
     {
       "w": "не за что",
@@ -547,7 +675,11 @@
         "Rahmat! — Arzimaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он поблагодарил меня за помощь, а я ответил, что не за что.",
+        "U yordamim uchun rahmat aytdi, men esa arzimaydi deb javob berdim."
+      ]
     },
     {
       "w": "до встречи",
@@ -559,7 +691,11 @@
         "Ertaga ko'rishguncha!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Увидимся в субботу на свадьбе, до встречи!",
+        "Shanba kuni to'yda ko'rishamiz, ko'rishguncha!"
+      ]
     },
     {
       "w": "возраст",
@@ -572,7 +708,11 @@
         "Yoshingiz, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом возрасте дети уже хорошо читают и пишут.",
+        "Bu yoshda bolalar allaqachon yaxshi o'qiydi va yozadi."
+      ]
     },
     {
       "w": "адрес",
@@ -585,7 +725,11 @@
         "Sening manziling qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я записал новый адрес Нигоры, чтобы отправить ей письмо.",
+        "Nigoraga xat yuborish uchun uning yangi manzilini yozib oldim."
+      ]
     },
     {
       "w": "гость",
@@ -598,7 +742,11 @@
         "Bugun bizda mehmonlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера к нам пришли гости, и мама приготовила вкусный плов.",
+        "Kecha bizga mehmonlar keldi va onam mazali palov tayyorladi."
+      ]
     },
     {
       "w": "знакомый",
@@ -613,6 +761,10 @@
       "syn": [],
       "ant": [
         "незнакомец"
+      ],
+      "a2": [
+        "Мой знакомый работает в банке и может нам помочь.",
+        "Tanishim bankda ishlaydi va bizga yordam bera oladi."
       ]
     },
     {
@@ -628,6 +780,10 @@
       "syn": [],
       "ant": [
         "женщина"
+      ],
+      "a2": [
+        "Высокий мужчина в синей куртке спросил меня, где вокзал.",
+        "Ko'k kurtkali baland bo'yli erkak mendan vokzal qayerdaligini so'radi."
       ]
     },
     {
@@ -643,6 +799,10 @@
       "syn": [],
       "ant": [
         "мужчина"
+      ],
+      "a2": [
+        "Женщина, которая живёт рядом с нами, работает в больнице.",
+        "Yonimizda yashaydigan ayol shifoxonada ishlaydi."
       ]
     },
     {
@@ -656,7 +816,11 @@
         "Bu qiz — talaba."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Девушка, с которой я познакомился вчера, учится в университете.",
+        "Kecha men tanishgan qiz universitetda o'qiydi."
+      ]
     },
     {
       "w": "господин",
@@ -669,7 +833,11 @@
         "Janob Petrov shu yerda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Господин Каримов приедет на встречу завтра в десять часов.",
+        "Janob Karimov uchrashuvga ertaga soat o'nda keladi."
+      ]
     },
     {
       "w": "госпожа",
@@ -682,7 +850,11 @@
         "Ivanova xonim, assalomu alaykum!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Госпожа Петрова уже ждёт вас в своём кабинете.",
+        "Petrova xonim sizni allaqachon o'z xonasida kutyapti."
+      ]
     },
     {
       "w": "уважаемый",
@@ -694,7 +866,11 @@
         "Hurmatli mehmonlar, xush kelibsiz!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Уважаемые пассажиры, наш поезд прибудет в Бухару через час.",
+        "Hurmatli yo'lovchilar, poyezdimiz bir soatdan keyin Buxoroga yetib boradi."
+      ]
     },
     {
       "w": "представляться",
@@ -751,7 +927,11 @@
             "ular o'zlarini tanishtiradilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "На первом уроке каждый студент должен представляться по-русски.",
+        "Birinchi darsda har bir talaba o'zini rus tilida tanishtirishi kerak."
+      ]
     },
     {
       "w": "встречать",
@@ -784,7 +964,11 @@
           "встречало",
           "встречали"
         ]
-      }
+      },
+      "a2": [
+        "Завтра мы будем встречать бабушку в аэропорту рано утром.",
+        "Ertaga buvimni ertalab barvaqt aeroportda kutib olamiz."
+      ]
     },
     {
       "w": "улыбаться",
@@ -815,7 +999,11 @@
           "улыбалось",
           "улыбались"
         ]
-      }
+      },
+      "a2": [
+        "Когда Нигора услышала хорошую новость, она начала улыбаться.",
+        "Nigora yaxshi xabarni eshitganida jilmaya boshladi."
+      ]
     },
     {
       "w": "извиняться",
@@ -846,7 +1034,11 @@
           "извинялось",
           "извинялись"
         ]
-      }
+      },
+      "a2": [
+        "Тебе не нужно извиняться, потому что ты ничего плохого не сделал.",
+        "Kechirim so'rashing shart emas, chunki sen hech qanday yomon ish qilmading."
+      ]
     },
     {
       "w": "желать",
@@ -877,7 +1069,11 @@
           "желало",
           "желали"
         ]
-      }
+      },
+      "a2": [
+        "На день рождения друзья желали мне здоровья и счастья.",
+        "Tug'ilgan kunimda do'stlarim menga sog'lik va baxt tilashdi."
+      ]
     },
     {
       "w": "приглашать",
@@ -908,7 +1104,11 @@
           "приглашало",
           "приглашали"
         ]
-      }
+      },
+      "a2": [
+        "Мы всегда приглашаем соседей, когда готовим плов в казане.",
+        "Qozonda palov pishirganimizda har doim qo'shnilarni taklif qilamiz."
+      ]
     },
     {
       "w": "прощание",
@@ -921,7 +1121,11 @@
         "Xayrlashuv qisqa bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На прощание бабушка дала мне домашние лепёшки.",
+        "Xayrlashuv chog'ida buvim menga uy nonlaridan berdi."
+      ]
     },
     {
       "w": "рукопожатие",
@@ -934,7 +1138,11 @@
         "Uning qo'l berib ko'rishishi qattiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После разговора они попрощались крепким рукопожатием.",
+        "Suhbatdan keyin ular qo'lni mahkam siqib xayrlashishdi."
+      ]
     },
     {
       "w": "визитка",
@@ -947,7 +1155,11 @@
         "Mana mening vizitkam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор дал мне свою визитку, чтобы я позвонил ему завтра.",
+        "Direktor ertaga unga qo'ng'iroq qilishim uchun menga tashrif qog'ozini berdi."
+      ]
     },
     {
       "w": "обращение",
@@ -960,7 +1172,11 @@
         "Bu xushmuomala murojaat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обращение «вы» в русском языке звучит вежливее, чем «ты».",
+        "Rus tilida «siz» murojaati «sen»ga qaraganda xushmuomalaroq eshitiladi."
+      ]
     },
     {
       "w": "дата рождения",
@@ -972,7 +1188,11 @@
         "Tug'ilgan sanangizni yozing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В паспорте указана дата рождения, имя и фамилия.",
+        "Pasportda tug'ilgan sana, ism va familiya ko'rsatilgan."
+      ]
     },
     {
       "w": "место рождения",
@@ -984,7 +1204,11 @@
         "Mening tug'ilgan joyim — Toshkent."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моё место рождения — Фергана, но сейчас я живу в Ташкенте.",
+        "Mening tug'ilgan joyim Farg'ona, lekin hozir Toshkentda yashayman."
+      ]
     },
     {
       "w": "будьте добры",
@@ -996,7 +1220,11 @@
         "Iltimos, suv bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Будьте добры, скажите, когда отходит автобус в Самарканд?",
+        "Marhamat qilib ayting-chi, Samarqandga avtobus qachon jo'naydi?"
+      ]
     },
     {
       "w": "простите",
@@ -1010,7 +1238,11 @@
       "syn": [
         "извините"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Простите, что я не позвонил вам вчера, я был очень занят.",
+        "Kecha sizga qo'ng'iroq qilmaganim uchun kechirasiz, juda band edim."
+      ]
     },
     {
       "w": "прошу прощения",
@@ -1022,7 +1254,11 @@
         "Xato uchun uzr so'rayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прошу прощения, но я не смогу прийти на встречу в пятницу.",
+        "Uzr so'rayman, lekin juma kuni uchrashuvga kela olmayman."
+      ]
     },
     {
       "w": "благодарю",
@@ -1036,7 +1272,11 @@
       "syn": [
         "спасибо"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодарю вас за то, что вы так быстро ответили на моё письмо.",
+        "Xatimga shunchalik tez javob berganingiz uchun minnatdorman."
+      ]
     },
     {
       "w": "большое спасибо",
@@ -1048,7 +1288,11 @@
         "Sovg'a uchun katta rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Большое спасибо, что вы встретили нас на вокзале вчера.",
+        "Kecha bizni vokzalda kutib olganingiz uchun katta rahmat."
+      ]
     },
     {
       "w": "с удовольствием",
@@ -1060,7 +1304,11 @@
         "Men jon deb yordam beraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты пригласишь меня на плов, я приду с удовольствием.",
+        "Agar meni palovga taklif qilsang, mamnuniyat bilan kelaman."
+      ]
     },
     {
       "w": "всего хорошего",
@@ -1072,7 +1320,11 @@
         "Hammasi yaxshi bo'lsin, xayr!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец дал мне сдачу и сказал: «Всего хорошего!»",
+        "Sotuvchi menga qaytimni berdi va: «Hammasi yaxshi bo'lsin!» dedi."
+      ]
     },
     {
       "w": "увидимся",
@@ -1084,7 +1336,11 @@
         "Ertaga ko'rishamiz!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне пора на автобус, увидимся вечером у Алишера.",
+        "Avtobusga borishim kerak, kechqurun Alishernikida ko'rishamiz."
+      ]
     },
     {
       "w": "до завтра",
@@ -1096,7 +1352,11 @@
         "Xayr, ertagacha!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Урок закончился, и учитель сказал нам: «До завтра, ребята!»",
+        "Dars tugadi va o'qituvchi bizga: «Ertagacha, bolalar!» dedi."
+      ]
     },
     {
       "w": "до скорой встречи",
@@ -1110,7 +1370,11 @@
       "syn": [
         "до встречи"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы скоро снова приедем в Ташкент, так что до скорой встречи!",
+        "Tez orada yana Toshkentga kelamiz, shuning uchun tez orada ko'rishguncha!"
+      ]
     },
     {
       "w": "как вас зовут",
@@ -1122,7 +1386,11 @@
         "Kechirasiz, ismingiz nima?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не расслышал, как вас зовут, повторите, пожалуйста.",
+        "Ismingiz nima ekanini eshitmay qoldim, iltimos, takrorlang."
+      ]
     },
     {
       "w": "меня зовут",
@@ -1134,7 +1402,11 @@
         "Mening ismim Anvar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Меня зовут Алишер, и я работаю программистом в Ташкенте.",
+        "Mening ismim Alisher, men Toshkentda dasturchi bo'lib ishlayman."
+      ]
     },
     {
       "w": "сколько вам лет",
@@ -1146,7 +1418,11 @@
         "Yoshingiz nechada?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач спросил меня: «Сколько вам лет и где вы работаете?»",
+        "Shifokor mendan: «Yoshingiz nechada va qayerda ishlaysiz?» deb so'radi."
+      ]
     },
     {
       "w": "как поживаете",
@@ -1160,7 +1436,11 @@
       "syn": [
         "как дела"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Давно мы вас не видели, как поживаете после переезда?",
+        "Sizni ancha vaqtdan beri ko'rmadik, ko'chib o'tgandan keyin qalaysiz?"
+      ]
     },
     {
       "w": "рад познакомиться",
@@ -1174,7 +1454,11 @@
       "syn": [
         "очень приятно"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я давно хотел с вами встретиться, рад познакомиться лично.",
+        "Siz bilan anchadan beri uchrashmoqchi edim, shaxsan tanishganimdan xursandman."
+      ]
     },
     {
       "w": "взаимно",
@@ -1186,7 +1470,11 @@
         "Juda xursandman! — Men ham."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он сказал, что рад меня видеть, и я ответил: «Взаимно».",
+        "U meni ko'rganidan xursand ekanini aytdi, men esa: «Men ham», deb javob berdim."
+      ]
     },
     {
       "w": "молодой человек",
@@ -1198,7 +1486,11 @@
         "Yigit, iltimos, yordam bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодой человек, вы не скажете, где находится ближайшая аптека?",
+        "Yigit, eng yaqin dorixona qayerdaligini aytib yubormaysizmi?"
+      ]
     },
     {
       "w": "дама",
@@ -1211,7 +1503,11 @@
         "Bu xonim — mening o'qituvchim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пожилая дама попросила меня помочь ей перейти улицу.",
+        "Keksa xonim ko'chadan o'tishga yordam berishimni so'radi."
+      ]
     },
     {
       "w": "ребята",
@@ -1224,7 +1520,11 @@
         "Salom, bolalar!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ребята, давайте в субботу поедем в горы на весь день.",
+        "Bolalar, shanba kuni butun kunga tog'ga boraylik."
+      ]
     },
     {
       "w": "товарищ",
@@ -1237,7 +1537,11 @@
         "Bu mening o'rtog'im Oleg."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой товарищ по работе помог мне закончить отчёт вовремя.",
+        "Ishxonadagi o'rtog'im hisobotni o'z vaqtida tugatishimga yordam berdi."
+      ]
     },
     {
       "w": "на ты",
@@ -1251,6 +1555,10 @@
       "syn": [],
       "ant": [
         "на вы"
+      ],
+      "a2": [
+        "Мы знакомы уже давно, поэтому можем говорить на ты.",
+        "Biz anchadan beri tanishmiz, shuning uchun sen deb gaplasha olamiz."
       ]
     },
     {
@@ -1265,6 +1573,10 @@
       "syn": [],
       "ant": [
         "на ты"
+      ],
+      "a2": [
+        "С незнакомыми людьми лучше всегда говорить на вы.",
+        "Notanish odamlar bilan har doim siz deb gaplashgan yaxshiroq."
       ]
     },
     {
@@ -1278,7 +1590,11 @@
         "Uning kulgili laqabi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В школе у Тимура было смешное прозвище, которое он не любил.",
+        "Maktabda Temurning o'zi yoqtirmaydigan kulgili laqabi bor edi."
+      ]
     },
     {
       "w": "этикет",
@@ -1291,7 +1607,11 @@
         "U odob qoidalarini biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед поездкой в Японию я прочитал книгу про местный этикет.",
+        "Yaponiyaga safardan oldin mahalliy odob qoidalari haqida kitob o'qidim."
+      ]
     },
     {
       "w": "вежливость",
@@ -1304,7 +1624,11 @@
         "Xushmuomalalik hammaga yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вежливость помогает, когда нужно решить трудный вопрос.",
+        "Qiyin masalani hal qilish kerak bo'lganda xushmuomalalik yordam beradi."
+      ]
     },
     {
       "w": "комплимент",
@@ -1317,7 +1641,11 @@
         "U unga maqtov so'z aytdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигоре было приятно, когда коллега сделал ей комплимент.",
+        "Hamkasbi Nigoraga kompliment aytganida unga yoqimli bo'ldi."
+      ]
     },
     {
       "w": "незнакомец",
@@ -1330,7 +1658,11 @@
         "Menga notanish odam yaqinlashdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Незнакомец помог мне найти дорогу, когда я потерялся в городе.",
+        "Shaharda adashib qolganimda notanish odam menga yo'lni topishga yordam berdi."
+      ]
     },
     {
       "w": "незнакомый",
@@ -1344,6 +1676,10 @@
       "syn": [],
       "ant": [
         "знакомый"
+      ],
+      "a2": [
+        "Вчера мне позвонил незнакомый номер, но я не ответил.",
+        "Kecha menga notanish raqamdan qo'ng'iroq bo'ldi, lekin javob bermadim."
       ]
     },
     {
@@ -1358,7 +1694,11 @@
       "syn": [
         "привет"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Здравствуй, бабушка, я приехал к тебе на все каникулы!",
+        "Salom, buvijon, men senikiga butun ta'tilga keldim!"
+      ]
     },
     {
       "w": "ничего страшного",
@@ -1370,7 +1710,11 @@
         "Hechqisi yo'q, hammasi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ты опоздал на десять минут, но ничего страшного, фильм ещё не начался.",
+        "O'n daqiqa kechikding, lekin hechqisi yo'q, film hali boshlanmadi."
+      ]
     },
     {
       "w": "что нового",
@@ -1382,7 +1726,11 @@
         "Salom! Nima yangiliklar?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы не виделись целый месяц, расскажи, что нового у тебя дома.",
+        "Bir oy ko'rishmadik, uyingda nima yangiliklar borligini aytib ber."
+      ]
     },
     {
       "w": "давно не виделись",
@@ -1394,7 +1742,11 @@
         "Salom! Ko'rishmaganimizga ancha bo'ldi!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы давно не виделись, поэтому решили встретиться в чайхане.",
+        "Ko'rishmaganimizga ancha bo'lgani uchun choyxonada uchrashishga qaror qildik."
+      ]
     },
     {
       "w": "вежливо",
@@ -1408,6 +1760,10 @@
       "syn": [],
       "ant": [
         "грубо"
+      ],
+      "a2": [
+        "Официант вежливо объяснил нам, что плова сегодня больше нет.",
+        "Ofitsiant bugun boshqa palov qolmaganini bizga xushmuomalalik bilan tushuntirdi."
       ]
     },
     {
@@ -1424,6 +1780,10 @@
       ],
       "ant": [
         "вежливый"
+      ],
+      "a2": [
+        "Мне не понравился невежливый ответ, который я получил в магазине.",
+        "Do'konda olgan qo'pol javobim menga yoqmadi."
       ]
     },
     {
@@ -1455,7 +1815,11 @@
           "называло",
           "называли"
         ]
-      }
+      },
+      "a2": [
+        "В нашей семье бабушку все ласково называют «буви».",
+        "Oilamizda hamma buvimni mehr bilan «buvi» deb ataydi."
+      ]
     },
     {
       "w": "назвать",
@@ -1486,7 +1850,11 @@
           "назвало",
           "назвали"
         ]
-      }
+      },
+      "a2": [
+        "Мы ещё не решили, как назвать нашего нового котёнка.",
+        "Yangi mushukchamizga qanday nom qo'yishni hali hal qilmadik."
+      ]
     },
     {
       "w": "представиться",
@@ -1535,7 +1903,11 @@
             "ular o'zlarini tanishtiradilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Перед интервью вам нужно коротко представиться и рассказать о себе.",
+        "Intervyudan oldin qisqacha o'zingizni tanishtirib, o'zingiz haqingizda aytib berishingiz kerak."
+      ]
     },
     {
       "w": "познакомиться",
@@ -1566,7 +1938,11 @@
           "познакомилось",
           "познакомились"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу познакомиться с твоими родителями, когда приеду в Бухару.",
+        "Buxoroga kelganimda ota-onang bilan tanishmoqchiman."
+      ]
     },
     {
       "w": "познакомить",
@@ -1597,7 +1973,11 @@
           "познакомило",
           "познакомили"
         ]
-      }
+      },
+      "a2": [
+        "Завтра я познакомлю тебя с моим другом, который работает в банке.",
+        "Ertaga seni bankda ishlaydigan do'stim bilan tanishtiraman."
+      ]
     },
     {
       "w": "поздороваться",
@@ -1630,7 +2010,11 @@
           "поздоровалось",
           "поздоровались"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл поздороваться с соседом, потому что очень торопился.",
+        "Juda shoshayotganim uchun qo'shnim bilan salomlashishni unutibman."
+      ]
     },
     {
       "w": "попрощаться",
@@ -1663,7 +2047,11 @@
           "попрощалось",
           "попрощались"
         ]
-      }
+      },
+      "a2": [
+        "Перед отъездом мы зашли к бабушке, чтобы попрощаться с ней.",
+        "Jo'nab ketishdan oldin buvim bilan xayrlashish uchun uning oldiga kirdik."
+      ]
     },
     {
       "w": "поблагодарить",
@@ -1694,7 +2082,11 @@
           "поблагодарило",
           "поблагодарили"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу поблагодарить всех, кто помог мне подготовиться к экзамену.",
+        "Imtihonga tayyorlanishimda yordam bergan hammaga rahmat aytmoqchiman."
+      ]
     },
     {
       "w": "приветствовать",
@@ -1725,7 +2117,11 @@
           "приветствовало",
           "приветствовали"
         ]
-      }
+      },
+      "a2": [
+        "Мы рады приветствовать вас на нашем празднике в Самарканде.",
+        "Sizni Samarqanddagi bayramimizda qutlashdan xursandmiz."
+      ]
     },
     {
       "w": "обращаться",
@@ -1756,7 +2152,11 @@
           "обращалось",
           "обращались"
         ]
-      }
+      },
+      "a2": [
+        "Если у вас будут вопросы, можете обращаться ко мне в любое время.",
+        "Savollaringiz bo'lsa, istalgan vaqtda menga murojaat qilishingiz mumkin."
+      ]
     }
   ],
   "extra": {

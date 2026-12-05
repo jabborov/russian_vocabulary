@@ -5,12 +5,14 @@
 // Usage: load after data.js, data_part1.js, examples.js, examples_part1.js, verbs.js, synonyms.js, tr-loader.js.
 (function(){
   const KEY = 'ru-vocab-today';
-  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A1'];
+  const LEVELS = (window.VOCAB_LEVELS && window.VOCAB_LEVELS.length) ? window.VOCAB_LEVELS.slice() : ['A2'];
   // Saved levels (any combination; nothing saved yet -> all) — same setting as the topic pages.
   function savedLevels(v){
     if(v === null || v === undefined) return LEVELS.slice();
     if(!Array.isArray(v)) v = [v];
-    return LEVELS.filter(lv => v.includes(lv));
+    const on = LEVELS.filter(lv => v.includes(lv));
+    // Saved levels that no longer exist (e.g. A1 after the switch to A2) -> all levels on; [] stays "all off".
+    return (v.length && !on.length) ? LEVELS.slice() : on;
   }
 
   function getList(){
@@ -138,7 +140,7 @@
   const $ = id => backdrop.querySelector('#' + id);
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
 
-  // ----- Levels (A1, …): saved in "ru-vocab-level", shared with the topic pages and the Random box -----
+  // ----- Levels (A2, …): saved in "ru-vocab-level", shared with the topic pages and the Random box -----
   function getGroups(){
     let saved = null;
     try{ saved = JSON.parse(localStorage.getItem('ru-vocab-level')); }catch(err){}

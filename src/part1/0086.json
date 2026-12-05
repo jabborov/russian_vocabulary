@@ -15,7 +15,11 @@
         "Ijara qimmat turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аренда квартиры в центре Ташкента выросла в этом году.",
+        "Bu yil Toshkent markazida kvartira ijarasi oshdi."
+      ]
     },
     {
       "w": "арендатор",
@@ -32,6 +36,10 @@
       ],
       "ant": [
         "арендодатель"
+      ],
+      "a2": [
+        "Прошлый арендатор оставил квартиру чистой и вернул ключи вовремя.",
+        "Oldingi ijarachi kvartirani toza qoldirib, kalitlarni o'z vaqtida qaytardi."
       ]
     },
     {
@@ -47,6 +55,10 @@
       "syn": [],
       "ant": [
         "арендатор"
+      ],
+      "a2": [
+        "Арендодатель обещал поменять старый холодильник до конца месяца.",
+        "Ijaraga beruvchi eski muzlatgichni oy oxirigacha almashtirishga va'da berdi."
       ]
     },
     {
@@ -63,7 +75,11 @@
         "арендатор",
         "жилец"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш квартирант всегда платит вовремя, поэтому мы не поднимаем цену.",
+        "Kvartirantimiz doim o'z vaqtida to'laydi, shuning uchun narxni oshirmaymiz."
+      ]
     },
     {
       "w": "жилец",
@@ -78,7 +94,11 @@
       "syn": [
         "квартирант"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жильцы дома собрались, чтобы решить проблему с лифтом.",
+        "Uy aholisi lift muammosini hal qilish uchun yig'ilishdi."
+      ]
     },
     {
       "w": "недвижимость",
@@ -91,7 +111,11 @@
         "Shahardagi ko'chmas mulk qimmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многие люди вкладывают деньги в недвижимость, потому что это надёжно.",
+        "Ko'p odamlar ko'chmas mulkka pul tikishadi, chunki bu ishonchli."
+      ]
     },
     {
       "w": "агентство недвижимости",
@@ -103,7 +127,11 @@
         "Men ko'chmas mulk agentligiga qo'ng'iroq qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через агентство недвижимости мы нашли квартиру за одну неделю.",
+        "Ko'chmas mulk agentligi orqali bir haftada kvartira topdik."
+      ]
     },
     {
       "w": "плата",
@@ -116,7 +144,11 @@
         "Kvartira haqi baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плата за интернет входит в стоимость аренды.",
+        "Internet uchun to'lov ijara narxiga kiradi."
+      ]
     },
     {
       "w": "квартплата",
@@ -129,7 +161,11 @@
         "Kvartira haqi har yili oshyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если не заплатить квартплату до десятого числа, будет штраф.",
+        "Agar kvartira haqini oyning o'ninchisigacha to'lamasang, jarima bo'ladi."
+      ]
     },
     {
       "w": "соседка",
@@ -142,7 +178,11 @@
         "Qo'shni ayol menga tuz berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока мы были в отпуске, соседка поливала наши цветы.",
+        "Biz ta'tilda bo'lganimizda qo'shni ayol gullarimizni sug'orib turdi."
+      ]
     },
     {
       "w": "мусоропровод",
@@ -155,7 +195,11 @@
         "Uyda axlat quvuri bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мусоропровод в нашем подъезде закрыли, и теперь мусор носим во двор.",
+        "Yo'lagimizdagi axlat quvurini yopishdi va endi axlatni hovliga olib chiqamiz."
+      ]
     },
     {
       "w": "коммунальные услуги",
@@ -167,7 +211,11 @@
         "Kommunal xizmatlar qimmat turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой за коммунальные услуги мы платим почти в два раза больше.",
+        "Qishda kommunal xizmatlar uchun deyarli ikki baravar ko'p to'laymiz."
+      ]
     },
     {
       "w": "горячая вода",
@@ -179,7 +227,11 @@
         "Bugun issiq suv yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Горячую воду отключили на две недели из-за ремонта труб.",
+        "Quvurlarni ta'mirlash sababli issiq suvni ikki haftaga o'chirishdi."
+      ]
     },
     {
       "w": "холодная вода",
@@ -191,7 +243,11 @@
         "Sovuq suv doim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне пришлось мыться холодной водой, потому что бойлер сломался.",
+        "Bo'yler buzilgani uchun sovuq suvda yuvinishimga to'g'ri keldi."
+      ]
     },
     {
       "w": "бойлер",
@@ -206,7 +262,11 @@
       "syn": [
         "водонагреватель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поставили новый бойлер, и теперь горячая вода есть всегда.",
+        "Yangi bo'yler o'rnatdik va endi issiq suv doim bor."
+      ]
     },
     {
       "w": "водонагреватель",
@@ -221,7 +281,11 @@
       "syn": [
         "бойлер"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водонагреватель нужно включить за час до того, как пойдёшь в душ.",
+        "Suv isitgichni dushga borishdan bir soat oldin yoqish kerak."
+      ]
     },
     {
       "w": "протечка",
@@ -234,7 +298,11 @@
         "Shiftdan suv oqyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заметили протечку под раковиной и сразу перекрыли воду.",
+        "Rakovina ostida oqishni payqab, darhol suvni yopdik."
+      ]
     },
     {
       "w": "засор",
@@ -247,7 +315,11 @@
         "Rakovina tiqilib qolgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сантехник быстро прочистил засор в ванной.",
+        "Santexnik vannaxonadagi tiqilib qolishni tezda tozaladi."
+      ]
     },
     {
       "w": "напор",
@@ -260,7 +332,11 @@
         "Suv bosimi kuchsiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На девятом этаже напор воды слабее, чем на первом.",
+        "To'qqizinchi qavatda suv bosimi birinchi qavatdagidan kuchsizroq."
+      ]
     },
     {
       "w": "управляющая компания",
@@ -272,7 +348,11 @@
         "Boshqaruv kompaniyasiga qo'ng'iroq qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Управляющая компания обещала починить крышу до осени.",
+        "Boshqaruv kompaniyasi tomni kuzgacha tuzatishga va'da berdi."
+      ]
     },
     {
       "w": "арендовать",
@@ -305,7 +385,11 @@
           "арендовало",
           "арендовали"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотим арендовать дом за городом на всё лето.",
+        "Butun yozga shahar tashqarisidan uy ijaraga olmoqchimiz."
+      ]
     },
     {
       "w": "затопить",
@@ -336,7 +420,11 @@
           "затопило",
           "затопили"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл закрыть кран и затопил соседей снизу.",
+        "Jo'mrakni yopishni unutib, pastdagi qo'shnilarni suv bostirdim."
+      ]
     },
     {
       "w": "засориться",
@@ -367,7 +455,11 @@
           "засорилось",
           "засорились"
         ]
-      }
+      },
+      "a2": [
+        "Раковина засорилась, потому что дети бросили туда остатки еды.",
+        "Rakovina tiqilib qoldi, chunki bolalar u yerga ovqat qoldiqlarini tashlashdi."
+      ]
     },
     {
       "w": "съёмный",
@@ -379,7 +471,11 @@
         "Bu ijaradagi kvartira."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы пять лет жили в съёмной квартире, а потом купили свою.",
+        "Besh yil ijara kvartirada yashadik, keyin o'zimiznikini sotib oldik."
+      ]
     },
     {
       "w": "меблированный",
@@ -391,7 +487,11 @@
         "Kvartira mebelli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Меблированная квартира стоит дороже, зато не нужно покупать мебель.",
+        "Mebelli kvartira qimmatroq, lekin mebel sotib olish shart emas."
+      ]
     },
     {
       "w": "коммунальный",
@@ -403,7 +503,11 @@
         "Kommunal hisob keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Коммунальные платежи можно оплатить через приложение банка.",
+        "Kommunal to'lovlarni bank ilovasi orqali to'lash mumkin."
+      ]
     },
     {
       "w": "недорогой",
@@ -415,7 +519,11 @@
         "Men arzon kvartira qidiryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты обычно ищут недорогое жильё рядом с университетом.",
+        "Talabalar odatda universitet yonidan arzon uy-joy qidirishadi."
+      ]
     },
     {
       "w": "аварийный",
@@ -427,7 +535,11 @@
         "Avariya xizmatiga qo'ng'iroq qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью прорвало трубу, и мы вызвали аварийную бригаду.",
+        "Kechasi quvur yorilib ketdi va biz avariya brigadasini chaqirdik."
+      ]
     },
     {
       "w": "долгосрочный",
@@ -441,6 +553,10 @@
       "syn": [],
       "ant": [
         "краткосрочный"
+      ],
+      "a2": [
+        "Хозяин предпочитает долгосрочную аренду, потому что это спокойнее.",
+        "Uy egasi uzoq muddatli ijarani afzal ko'radi, chunki bu xotirjamroq."
       ]
     },
     {
@@ -455,6 +571,10 @@
       "syn": [],
       "ant": [
         "долгосрочный"
+      ],
+      "a2": [
+        "Краткосрочная аренда выгодна туристам, которые приезжают на несколько дней.",
+        "Qisqa muddatli ijara bir necha kunga keladigan turistlar uchun foydali."
       ]
     },
     {
@@ -467,7 +587,11 @@
         "Men har oy to'layman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Деньги за квартиру нужно переводить хозяину ежемесячно до пятого числа.",
+        "Kvartira pulini uy egasiga har oy beshinchi sanagacha o'tkazish kerak."
+      ]
     },
     {
       "w": "заранее",
@@ -479,7 +603,11 @@
         "Men oldindan to'ladim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяйка попросила предупредить её заранее, если мы решим съехать.",
+        "Uy bekasi, agar ko'chib ketishga qaror qilsak, uni oldindan ogohlantirishimizni so'radi."
+      ]
     },
     {
       "w": "посуточно",
@@ -491,7 +619,11 @@
         "Biz kvartirani kunbay ijaraga oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Самарканде мы сняли квартиру посуточно, потому что это дешевле отеля.",
+        "Samarqandda kvartirani kunbay ijaraga oldik, chunki bu mehmonxonadan arzonroq."
+      ]
     },
     {
       "w": "наличными",
@@ -503,7 +635,11 @@
         "Men naqd pulda to'layman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяин хочет, чтобы мы платили наличными, а не переводом.",
+        "Uy egasi biz o'tkazma orqali emas, naqd pulda to'lashimizni xohlaydi."
+      ]
     },
     {
       "w": "выселять",
@@ -536,7 +672,11 @@
           "выселяло",
           "выселяли"
         ]
-      }
+      },
+      "a2": [
+        "Хозяин не может выселять жильцов без предупреждения.",
+        "Uy egasi ijarachilarni ogohlantirmasdan ko'chirib yubora olmaydi."
+      ]
     },
     {
       "w": "выселить",
@@ -567,7 +707,11 @@
           "выселило",
           "выселили"
         ]
-      }
+      },
+      "a2": [
+        "Если вы не заплатите за три месяца, вас могут выселить.",
+        "Agar uch oy to'lamasangiz, sizni ko'chirib yuborishlari mumkin."
+      ]
     },
     {
       "w": "протечь",
@@ -598,7 +742,11 @@
           "протекло",
           "протекли"
         ]
-      }
+      },
+      "a2": [
+        "Во время сильного дождя крыша протекла, и потолок стал мокрым.",
+        "Kuchli yomg'ir paytida tom chakka o'tkazdi va ship ho'l bo'lib qoldi."
+      ]
     },
     {
       "w": "просрочить",
@@ -629,7 +777,11 @@
           "просрочило",
           "просрочили"
         ]
-      }
+      },
+      "a2": [
+        "Я просрочил платёж за газ на неделю, и мне начислили пеню.",
+        "Gaz to'lovini bir haftaga kechiktirdim va menga penya hisoblashdi."
+      ]
     },
     {
       "w": "задолжать",
@@ -660,7 +812,11 @@
           "задолжало",
           "задолжали"
         ]
-      }
+      },
+      "a2": [
+        "Прошлый жилец задолжал за свет, и долг пришлось платить нам.",
+        "Oldingi ijarachi elektr uchun qarzdor bo'lib qolgan edi va qarzni biz to'lashimizga to'g'ri keldi."
+      ]
     },
     {
       "w": "сдаётся квартира",
@@ -672,7 +828,11 @@
         "Eshikda «Kvartira ijaraga beriladi» deb yozilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я увидел объявление «Сдаётся квартира» и сразу позвонил хозяину.",
+        "«Kvartira ijaraga beriladi» degan e'lonni ko'rib, darhol egasiga qo'ng'iroq qildim."
+      ]
     },
     {
       "w": "коммуналка",
@@ -685,7 +845,11 @@
         "Biz kommunal kvartirada yashardik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В коммуналке на одной кухне готовили сразу пять семей.",
+        "Kommunal kvartirada bitta oshxonada birdaniga besh oila ovqat pishirardi."
+      ]
     },
     {
       "w": "съёмщик",
@@ -700,7 +864,11 @@
       "syn": [
         "арендатор"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый съёмщик попросил разрешения поставить стиральную машину.",
+        "Yangi ijarachi kir yuvish mashinasini qo'yishga ruxsat so'radi."
+      ]
     },
     {
       "w": "жилищные условия",
@@ -712,7 +880,11 @@
         "Bizning uy-joy sharoitimiz yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После переезда жилищные условия нашей семьи стали намного лучше.",
+        "Ko'chib o'tgandan keyin oilamizning uy-joy sharoitlari ancha yaxshilandi."
+      ]
     },
     {
       "w": "задолженность",
@@ -725,7 +897,11 @@
         "Uning qarzdorligi katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед переездом нужно погасить всю задолженность за газ и свет.",
+        "Ko'chishdan oldin gaz va elektr uchun barcha qarzni to'lash kerak."
+      ]
     },
     {
       "w": "пеня",
@@ -738,7 +914,11 @@
         "Kechikish uchun penya to'lashadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пеня растёт каждый день, поэтому лучше заплатить долг сразу.",
+        "Penya har kuni oshib boradi, shuning uchun qarzni darhol to'lagan ma'qul."
+      ]
     },
     {
       "w": "срок аренды",
@@ -750,7 +930,11 @@
         "Ijara muddati — bir yil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Срок аренды заканчивается в мае, и мы хотим его продлить.",
+        "Ijara muddati mayda tugaydi va biz uni uzaytirmoqchimiz."
+      ]
     },
     {
       "w": "договор аренды",
@@ -762,7 +946,11 @@
         "Biz ijara shartnomasini imzoladik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прежде чем подписать договор аренды, внимательно прочитайте все пункты.",
+        "Ijara shartnomasini imzolashdan oldin barcha bandlarni diqqat bilan o'qing."
+      ]
     },
     {
       "w": "арендная плата",
@@ -774,7 +962,11 @@
         "Ijara haqi o'zgarmadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяин сказал, что со следующего года арендная плата вырастет.",
+        "Uy egasi kelasi yildan ijara haqi oshishini aytdi."
+      ]
     },
     {
       "w": "водопроводчик",
@@ -789,7 +981,11 @@
       "syn": [
         "сантехник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водопроводчик обещал прийти утром, но пришёл только вечером.",
+        "Suv quvurchisi ertalab kelishga va'da berdi, lekin faqat kechqurun keldi."
+      ]
     },
     {
       "w": "коммунальщик",
@@ -802,7 +998,11 @@
         "Kommunal xizmat xodimlari quvurlarni tuzatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Коммунальщики весь день копали яму у нашего подъезда.",
+        "Kommunal xodimlar kun bo'yi yo'lagimiz oldida chuqur qazishdi."
+      ]
     },
     {
       "w": "радиатор",
@@ -815,7 +1015,11 @@
         "Radiator sovuq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Радиаторы ещё холодные, хотя на улице уже мороз.",
+        "Ko'chada allaqachon sovuq bo'lsa ham, radiatorlar hali sovuq."
+      ]
     },
     {
       "w": "смеситель",
@@ -828,7 +1032,11 @@
         "Oshxonadagi jo'mrak oqyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили новый смеситель, потому что старый постоянно капал.",
+        "Yangi aralashtirgich sotib oldik, chunki eskisi doim tomchilardi."
+      ]
     },
     {
       "w": "потоп",
@@ -841,7 +1049,11 @@
         "Vannaxonada suv toshib ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы вернулись из отпуска, в квартире был настоящий потоп.",
+        "Ta'tildan qaytganimizda kvartirada haqiqiy suv toshqini bor edi."
+      ]
     },
     {
       "w": "плесень",
@@ -854,7 +1066,11 @@
         "Devorda mog'or bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В ванной появилась плесень, потому что там нет окна.",
+        "Vannaxonada mog'or paydo bo'ldi, chunki u yerda deraza yo'q."
+      ]
     },
     {
       "w": "сырость",
@@ -867,7 +1083,11 @@
         "Kvartirada zax bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за сырости в подвале нельзя хранить книги и одежду.",
+        "Namlik sababli yerto'lada kitob va kiyim saqlab bo'lmaydi."
+      ]
     },
     {
       "w": "сквозняк",
@@ -880,7 +1100,11 @@
         "Derazani yop, yelvizak!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не открывай оба окна сразу, а то будет сквозняк.",
+        "Ikkala derazani birdaniga ochma, aks holda yel o'tadi."
+      ]
     },
     {
       "w": "жилплощадь",
@@ -893,7 +1117,11 @@
         "Yashash maydoni kichik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жилплощадь у нас маленькая, поэтому гостей мы принимаем во дворе.",
+        "Turar joyimiz kichkina, shuning uchun mehmonlarni hovlida kutib olamiz."
+      ]
     },
     {
       "w": "квадратный метр",
@@ -905,7 +1133,11 @@
         "Bir kvadrat metr qimmat turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Цена за квадратный метр в новых домах выше, чем в старых.",
+        "Yangi uylarda bir kvadrat metr narxi eskilardagidan yuqori."
+      ]
     },
     {
       "w": "однушка",
@@ -918,7 +1150,11 @@
         "Men bir xonali kvartirani ijaraga olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я начал работать, я снял однушку недалеко от офиса.",
+        "Ishlay boshlaganimda ofisdan uzoq bo'lmagan joyda bir xonali kvartira ijaraga oldim."
+      ]
     },
     {
       "w": "двушка",
@@ -931,7 +1167,11 @@
         "Ular ikki xonali kvartira sotib olishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После рождения ребёнка мы переехали из однушки в двушку.",
+        "Farzandimiz tug'ilgandan keyin bir xonalidan ikki xonali kvartiraga ko'chdik."
+      ]
     },
     {
       "w": "сосед по квартире",
@@ -943,7 +1183,11 @@
         "Mening kvartiradoshim — talaba."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой сосед по квартире всегда моет посуду сразу после еды.",
+        "Kvartiradagi sherigim doim ovqatdan keyin darhol idish yuvadi."
+      ]
     },
     {
       "w": "домовладелец",
@@ -958,7 +1202,11 @@
       "syn": [
         "арендодатель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Домовладелец приезжает раз в месяц, чтобы проверить дом.",
+        "Uy egasi uyni tekshirish uchun oyiga bir marta keladi."
+      ]
     },
     {
       "w": "запасной ключ",
@@ -970,7 +1218,11 @@
         "Zaxira kalit qo'shnida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я оставил запасной ключ у мамы на случай, если потеряю свой.",
+        "O'zimnikini yo'qotib qo'ysam degan holat uchun zaxira kalitni onamnikida qoldirdim."
+      ]
     },
     {
       "w": "водоснабжение",
@@ -983,7 +1235,11 @@
         "Suv ta'minoti yaxshi ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в нашем районе часто бывают проблемы с водоснабжением.",
+        "Yozda tumanimizda suv ta'minoti bilan tez-tez muammolar bo'ladi."
+      ]
     },
     {
       "w": "платёжка",
@@ -996,7 +1252,11 @@
         "Elektr uchun to'lov varaqasi keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом месяце платёжка за газ пришла больше, чем обычно.",
+        "Bu oy gaz uchun to'lov varaqasi odatdagidan ko'proq keldi."
+      ]
     },
     {
       "w": "посредник",
@@ -1009,7 +1269,11 @@
         "Biz kvartirani vositachisiz ijaraga oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Посредник взял за свою помощь половину месячной платы.",
+        "Vositachi yordami uchun oylik to'lovning yarmini oldi."
+      ]
     },
     {
       "w": "жилищный",
@@ -1021,7 +1285,11 @@
         "Bu uy-joy muammosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодые семьи могут получить жилищный кредит под низкий процент.",
+        "Yosh oilalar past foizli uy-joy krediti olishlari mumkin."
+      ]
     },
     {
       "w": "помесячно",
@@ -1035,7 +1303,11 @@
       "syn": [
         "ежемесячно"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы договорились с хозяином, что будем платить помесячно, а не за год.",
+        "Uy egasi bilan yillik emas, oyma-oy to'lashga kelishib oldik."
+      ]
     },
     {
       "w": "квартирный",
@@ -1047,7 +1319,11 @@
         "Bu kvartira masalasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Квартирный вопрос для молодых семей до сих пор очень важный.",
+        "Yosh oilalar uchun kvartira masalasi hanuzgacha juda muhim."
+      ]
     },
     {
       "w": "наём",
@@ -1060,7 +1336,11 @@
         "Kvartirani ijaraga olish qimmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наём жилья в столице стоит дороже, чем в других городах.",
+        "Poytaxtda uy-joy ijarasi boshqa shaharlardagidan qimmatroq turadi."
+      ]
     },
     {
       "w": "хозяин квартиры",
@@ -1072,7 +1352,11 @@
         "Kvartira egasi pul uchun keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяин квартиры разрешил нам повесить новые шторы.",
+        "Kvartira egasi bizga yangi pardalar osishga ruxsat berdi."
+      ]
     },
     {
       "w": "хозяйка квартиры",
@@ -1084,7 +1368,11 @@
         "Kvartira egasi juda qattiqqo'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяйка квартиры принесла нам варенье и спросила, всё ли в порядке.",
+        "Kvartira bekasi bizga murabbo olib kelib, hammasi joyidami, deb so'radi."
+      ]
     },
     {
       "w": "счёт за свет",
@@ -1096,7 +1384,11 @@
         "Elektr uchun hisob juda katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Счёт за свет стал меньше, когда мы поменяли лампочки.",
+        "Lampochkalarni almashtirganimizdan keyin elektr uchun hisob kamaydi."
+      ]
     },
     {
       "w": "газовая колонка",
@@ -1108,7 +1400,11 @@
         "Gaz kolonkasi ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Газовую колонку нужно проверять каждый год, чтобы она работала безопасно.",
+        "Gaz kolonkasi xavfsiz ishlashi uchun uni har yili tekshirish kerak."
+      ]
     },
     {
       "w": "отопительный сезон",
@@ -1120,7 +1416,11 @@
         "Isitish mavsumi boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отопительный сезон в этом году начнётся пятнадцатого октября.",
+        "Bu yil isitish mavsumi o'n beshinchi oktyabrda boshlanadi."
+      ]
     },
     {
       "w": "соседский",
@@ -1132,7 +1432,11 @@
         "Qo'shnining iti kechasi huradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседские дети часто играют у нас во дворе после школы.",
+        "Qo'shni bolalar maktabdan keyin tez-tez hovlimizda o'ynashadi."
+      ]
     },
     {
       "w": "этажом выше",
@@ -1146,6 +1450,10 @@
       "syn": [],
       "ant": [
         "этажом ниже"
+      ],
+      "a2": [
+        "Этажом выше делают ремонт, и шум слышен весь день.",
+        "Bir qavat yuqorida ta'mirlash ketyapti va shovqin kun bo'yi eshitiladi."
       ]
     },
     {
@@ -1160,6 +1468,10 @@
       "syn": [],
       "ant": [
         "этажом выше"
+      ],
+      "a2": [
+        "Соседи этажом ниже пожаловались, что у них мокрый потолок.",
+        "Bir qavat pastdagi qo'shnilar shiplari ho'l ekanidan shikoyat qilishdi."
       ]
     },
     {
@@ -1172,7 +1484,11 @@
         "Yashash qoidalarini o'qib chiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По правилам проживания после одиннадцати вечера нельзя шуметь.",
+        "Yashash qoidalariga ko'ra kechki soat o'n birdan keyin shovqin qilish mumkin emas."
+      ]
     },
     {
       "w": "делить квартиру",
@@ -1184,7 +1500,11 @@
         "Men do'stim bilan kvartirani bo'lishaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы с Алишером решили делить квартиру, чтобы платить меньше.",
+        "Alisher bilan kamroq to'lash uchun kvartirani birga ijaraga olishga qaror qildik."
+      ]
     },
     {
       "w": "неуплата",
@@ -1197,7 +1517,11 @@
         "To'lanmagani uchun elektrni o'chirishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За неуплату долга компания может отключить газ.",
+        "Qarz to'lanmagani uchun kompaniya gazni o'chirib qo'yishi mumkin."
+      ]
     },
     {
       "w": "утечка",
@@ -1210,7 +1534,11 @@
         "Oshxonada gaz sizib chiqyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы заметили утечку газа, сразу откройте окна и выйдите из квартиры.",
+        "Agar gaz sizib chiqayotganini sezsangiz, darhol derazalarni oching va kvartiradan chiqing."
+      ]
     },
     {
       "w": "запах газа",
@@ -1222,7 +1550,11 @@
         "Men gaz hidini sezyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я почувствовал запах газа в подъезде, я позвонил в аварийную службу.",
+        "Yo'lakda gaz hidini sezganimda avariya xizmatiga qo'ng'iroq qildim."
+      ]
     },
     {
       "w": "без животных",
@@ -1234,7 +1566,11 @@
         "Kvartirani hayvonlarsiz ijaraga beraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяйка сдаёт квартиру только без животных, поэтому нам отказали.",
+        "Uy bekasi kvartirani faqat hayvonsiz ijaraga beradi, shuning uchun bizga rad javobini berishdi."
+      ]
     },
     {
       "w": "выплачивать",
@@ -1265,7 +1601,11 @@
           "выплачивало",
           "выплачивали"
         ]
-      }
+      },
+      "a2": [
+        "Мы будем выплачивать кредит за квартиру ещё десять лет.",
+        "Kvartira kreditini yana o'n yil to'lab boramiz."
+      ]
     },
     {
       "w": "выплатить",
@@ -1296,7 +1636,11 @@
           "выплатило",
           "выплатили"
         ]
-      }
+      },
+      "a2": [
+        "Сосед наконец выплатил нам деньги за ремонт потолка.",
+        "Qo'shni nihoyat bizga shipni ta'mirlash uchun pulni to'lab berdi."
+      ]
     },
     {
       "w": "переплачивать",
@@ -1327,7 +1671,11 @@
           "переплачивало",
           "переплачивали"
         ]
-      }
+      },
+      "a2": [
+        "Мы поставили счётчик, потому что не хотели переплачивать за воду.",
+        "Hisoblagich o'rnatdik, chunki suv uchun ortiqcha to'lashni xohlamadik."
+      ]
     },
     {
       "w": "вселяться",
@@ -1358,7 +1706,11 @@
           "вселялось",
           "вселялись"
         ]
-      }
+      },
+      "a2": [
+        "Мы будем вселяться в новую квартиру в субботу, приходи помочь.",
+        "Shanba kuni yangi kvartiraga ko'chib kiramiz, yordamga kel."
+      ]
     },
     {
       "w": "вселиться",
@@ -1389,7 +1741,11 @@
           "вселилось",
           "вселились"
         ]
-      }
+      },
+      "a2": [
+        "Мы не смогли вселиться вовремя, потому что ремонт ещё не закончили.",
+        "O'z vaqtida ko'chib kira olmadik, chunki ta'mirlash hali tugamagan edi."
+      ]
     },
     {
       "w": "засоряться",
@@ -1420,7 +1776,11 @@
           "засорялось",
           "засорялись"
         ]
-      }
+      },
+      "a2": [
+        "Если бросать в раковину жир, она будет засоряться.",
+        "Agar rakovinaga yog' tashlansa, u tiqilib qoladi."
+      ]
     },
     {
       "w": "затоплять",
@@ -1451,7 +1811,11 @@
           "затопляло",
           "затопляли"
         ]
-      }
+      },
+      "a2": [
+        "Соседи сверху затопляют нас уже третий раз за год.",
+        "Yuqoridagi qo'shnilar bizni yil davomida uchinchi marta suv bostirishyapti."
+      ]
     },
     {
       "w": "душный",
@@ -1463,7 +1827,11 @@
         "Yozda xona juda dim bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в душной квартире без кондиционера трудно уснуть.",
+        "Yozda konditsionersiz dim kvartirada uxlash qiyin."
+      ]
     },
     {
       "w": "сдавать в аренду",
@@ -1475,7 +1843,11 @@
         "Biz uyni ijaraga beramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После переезда к детям бабушка стала сдавать в аренду свой дом.",
+        "Bolalari yoniga ko'chib o'tgach, buvim o'z uyini ijaraga bera boshladi."
+      ]
     },
     {
       "w": "снимать квартиру",
@@ -1487,7 +1859,11 @@
         "Men markazda kvartira ijaraga olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Снимать квартиру с другом дешевле, чем жить одному.",
+        "Do'st bilan kvartira ijaraga olish yolg'iz yashashdan arzonroq."
+      ]
     },
     {
       "w": "показ квартиры",
@@ -1499,7 +1875,11 @@
         "Kvartirani ko'rsatish shanba kuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На показ квартиры пришли сразу три семьи.",
+        "Kvartirani ko'rsatishga birdaniga uchta oila keldi."
+      ]
     },
     {
       "w": "ключи от квартиры",
@@ -1511,7 +1891,11 @@
         "Uy egasi kvartira kalitlarini berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл ключи от квартиры на работе и ждал жену у двери.",
+        "Kvartira kalitlarini ishda unutib qoldirdim va xotinimni eshik oldida kutdim."
+      ]
     },
     {
       "w": "плата за газ",
@@ -1523,7 +1907,11 @@
         "Gaz uchun to'lov oshdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой плата за газ выше, потому что мы больше топим.",
+        "Qishda gaz uchun to'lov yuqoriroq, chunki biz ko'proq isitamiz."
+      ]
     }
   ],
   "extra": {

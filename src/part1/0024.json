@@ -15,7 +15,11 @@
         "Mening telefonim qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я оставил телефон в такси и очень расстроился.",
+        "Telefonimni taksida qoldirib, juda xafa bo'ldim."
+      ]
     },
     {
       "w": "смартфон",
@@ -28,7 +32,11 @@
         "Opamning yangi smartfoni bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка купил смартфон, чтобы видеть внуков по видеосвязи.",
+        "Bobom nevaralarini videoaloqada ko'rish uchun smartfon sotib oldi."
+      ]
     },
     {
       "w": "звонок",
@@ -41,7 +49,11 @@
         "Bu muhim qo'ng'iroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера вечером был звонок из банка, но я не ответил.",
+        "Kecha kechqurun bankdan qo'ng'iroq bo'ldi, lekin javob bermadim."
+      ]
     },
     {
       "w": "сообщение",
@@ -54,7 +66,11 @@
         "Men xabaringni kutyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда приедешь в Ташкент, пришли мне сообщение.",
+        "Toshkentga yetib kelganingda menga xabar yubor."
+      ]
     },
     {
       "w": "интернет",
@@ -67,7 +83,11 @@
         "Uyda internet yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В деревне интернет работает медленнее, чем в городе.",
+        "Qishloqda internet shahardagidan sekinroq ishlaydi."
+      ]
     },
     {
       "w": "сайт",
@@ -80,7 +100,11 @@
         "Bu yaxshi sayt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Билеты на поезд можно купить на сайте вокзала.",
+        "Poyezd chiptalarini vokzal saytidan sotib olish mumkin."
+      ]
     },
     {
       "w": "страница",
@@ -93,7 +117,11 @@
         "Bu sahifani och."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На первой странице сайта есть номер телефона магазина.",
+        "Saytning birinchi sahifasida do'konning telefon raqami bor."
+      ]
     },
     {
       "w": "ссылка",
@@ -106,7 +134,11 @@
         "Menga havolani yubor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я нажал на ссылку, которую ты прислал, но она не открылась.",
+        "Sen yuborgan havolani bosdim, lekin u ochilmadi."
+      ]
     },
     {
       "w": "приложение",
@@ -119,7 +151,11 @@
         "Bu qulay ilova."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через это приложение можно заказать такси за минуту.",
+        "Bu ilova orqali bir daqiqada taksi chaqirish mumkin."
+      ]
     },
     {
       "w": "сеть",
@@ -132,7 +168,11 @@
         "Bu yerda tarmoq yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В горах не было сети, и мы не могли позвонить домой.",
+        "Tog'larda tarmoq yo'q edi va uyga qo'ng'iroq qila olmadik."
+      ]
     },
     {
       "w": "зарядка",
@@ -145,7 +185,11 @@
         "Senda zaryadka bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл зарядку дома, и телефон скоро выключится.",
+        "Zaryadkani uyda unutib qoldim, telefon tez orada o'chib qoladi."
+      ]
     },
     {
       "w": "фотография",
@@ -160,7 +204,11 @@
       "syn": [
         "фото"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора выложила фотографии со свадьбы подруги.",
+        "Nigora dugonasining to'yidagi suratlarni joyladi."
+      ]
     },
     {
       "w": "видео",
@@ -173,7 +221,11 @@
         "Bu videoni ko'r."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это видео о Бухаре посмотрели уже тысячи людей.",
+        "Buxoro haqidagi bu videoni allaqachon minglab odamlar ko'rdi."
+      ]
     },
     {
       "w": "чат",
@@ -186,7 +238,11 @@
         "Chatga yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В школьном чате учитель написал, что завтра уроков не будет.",
+        "Maktab chatida o'qituvchi ertaga dars bo'lmasligini yozdi."
+      ]
     },
     {
       "w": "связь",
@@ -199,7 +255,11 @@
         "Aloqa yomon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Связь прервалась, поэтому я не услышал конец разговора.",
+        "Aloqa uzilib qoldi, shuning uchun suhbat oxirini eshitmadim."
+      ]
     },
     {
       "w": "контакт",
@@ -212,7 +272,11 @@
         "Menda kontaktlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я случайно удалил контакт брата и не могу ему позвонить.",
+        "Akamning kontaktini tasodifan o'chirib qo'ydim va unga qo'ng'iroq qila olmayman."
+      ]
     },
     {
       "w": "поиск",
@@ -225,7 +289,11 @@
         "Qidiruvga so'zni yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через поиск я быстро нашёл рецепт плова.",
+        "Qidiruv orqali palov retseptini tez topdim."
+      ]
     },
     {
       "w": "новость",
@@ -238,7 +306,11 @@
         "Bu yaxshi yangilik!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мама узнала эту новость, она очень обрадовалась.",
+        "Onam bu yangilikni bilganda juda xursand bo'ldi."
+      ]
     },
     {
       "w": "газета",
@@ -251,7 +323,11 @@
         "Bobom gazeta o'qiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше дедушка каждый день покупал газету, а теперь читает новости в телефоне.",
+        "Oldin bobom har kuni gazeta sotib olardi, endi esa yangiliklarni telefonda o'qiydi."
+      ]
     },
     {
       "w": "радио",
@@ -264,7 +340,11 @@
         "Onam radio tinglayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По радио сказали, что завтра будет сильный дождь.",
+        "Radioda ertaga kuchli yomg'ir bo'lishini aytishdi."
+      ]
     },
     {
       "w": "сим-карта",
@@ -277,7 +357,11 @@
         "Menga yangi SIM-karta kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аэропорту можно купить местную сим-карту.",
+        "Aeroportda mahalliy SIM-karta sotib olish mumkin."
+      ]
     },
     {
       "w": "аккаунт",
@@ -290,7 +374,11 @@
         "Mening yangi akkauntim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне пришлось создать новый аккаунт, потому что я забыл пароль.",
+        "Parolni unutganim uchun yangi akkaunt ochishga majbur bo'ldim."
+      ]
     },
     {
       "w": "смайлик",
@@ -303,7 +391,11 @@
         "U smaylik yubordi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Она ответила только смайликом, и я не понял, что она имела в виду.",
+        "U faqat smaylik bilan javob berdi va nima demoqchi bo'lganini tushunmadim."
+      ]
     },
     {
       "w": "видеозвонок",
@@ -316,7 +408,11 @@
         "Bu onamdan videoqo'ng'iroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое воскресенье мы делаем видеозвонок бабушке в Самарканд.",
+        "Har yakshanba Samarqanddagi buvimga videoqo'ng'iroq qilamiz."
+      ]
     },
     {
       "w": "тариф",
@@ -329,7 +425,11 @@
         "Tarifing qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я поменял тариф, потому что новый дешевле и интернета больше.",
+        "Tarifni almashtirdim, chunki yangisi arzonroq va interneti ko'proq."
+      ]
     },
     {
       "w": "баланс",
@@ -342,7 +442,11 @@
         "Telefon balansini tekshir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не смог позвонить, потому что на балансе не было денег.",
+        "Qo'ng'iroq qila olmadim, chunki balansda pul yo'q edi."
+      ]
     },
     {
       "w": "оператор",
@@ -355,7 +459,11 @@
         "Operatorga qo'ng'iroq qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Оператор объяснил мне, как подключить новый тариф.",
+        "Operator menga yangi tarifni qanday ulashni tushuntirdi."
+      ]
     },
     {
       "w": "реклама",
@@ -368,7 +476,11 @@
         "Bu yerda reklama ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед каждым видео показывают рекламу, и это раздражает.",
+        "Har bir video oldidan reklama ko'rsatishadi va bu jahlni chiqaradi."
+      ]
     },
     {
       "w": "блог",
@@ -381,7 +493,11 @@
         "Uning qiziqarli blogi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер ведёт блог о путешествиях по Узбекистану.",
+        "Alisher O'zbekiston bo'ylab sayohatlar haqida blog yuritadi."
+      ]
     },
     {
       "w": "трубка",
@@ -394,7 +510,11 @@
         "Go'shakni ol!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я звонил три раза, но никто не взял трубку.",
+        "Uch marta qo'ng'iroq qildim, lekin hech kim go'shakni olmadi."
+      ]
     },
     {
       "w": "лайк",
@@ -407,7 +527,11 @@
         "Layk uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Под моей фотографией уже сто лайков.",
+        "Suratim ostida allaqachon yuzta layk bor."
+      ]
     },
     {
       "w": "мобильный",
@@ -421,7 +545,11 @@
       "syn": [
         "сотовый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мобильный интернет здесь работает лучше, чем вай-фай.",
+        "Bu yerda mobil internet Wi-Fidan yaxshiroq ishlaydi."
+      ]
     },
     {
       "w": "сотовый",
@@ -435,7 +563,11 @@
       "syn": [
         "мобильный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше сотовый телефон был только у папы.",
+        "Oldin uyali telefon faqat dadamda bor edi."
+      ]
     },
     {
       "w": "социальный",
@@ -447,7 +579,11 @@
         "Men ijtimoiy tarmoqlarni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора проводит в социальных сетях слишком много времени.",
+        "Nigora ijtimoiy tarmoqlarda juda ko'p vaqt o'tkazadi."
+      ]
     },
     {
       "w": "онлайн",
@@ -461,6 +597,10 @@
       "syn": [],
       "ant": [
         "офлайн"
+      ],
+      "a2": [
+        "Теперь можно заплатить за свет онлайн и не ходить в банк.",
+        "Endi elektr uchun onlayn to'lash va bankka bormaslik mumkin."
       ]
     },
     {
@@ -473,7 +613,11 @@
         "Allo, bu kim?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алло, ты меня слышишь? Связь очень плохая.",
+        "Allo, meni eshityapsanmi? Aloqa juda yomon."
+      ]
     },
     {
       "w": "электронная почта",
@@ -485,7 +629,11 @@
         "Menga elektron pochtaga yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я проверяю электронную почту каждое утро на работе.",
+        "Ishda har tongda elektron pochtamni tekshiraman."
+      ]
     },
     {
       "w": "звонить",
@@ -516,7 +664,11 @@
           "звонило",
           "звонили"
         ]
-      }
+      },
+      "a2": [
+        "Не звони мне после десяти, потому что дети спят.",
+        "Soat o'ndan keyin menga qo'ng'iroq qilma, chunki bolalar uxlaydi."
+      ]
     },
     {
       "w": "позвонить",
@@ -547,7 +699,11 @@
           "позвонило",
           "позвонили"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл позвонить маме, и она волновалась весь вечер.",
+        "Onamga qo'ng'iroq qilishni unutibman va u kechqurun bo'yi xavotirlandi."
+      ]
     },
     {
       "w": "отправлять",
@@ -580,7 +736,11 @@
           "отправляло",
           "отправляли"
         ]
-      }
+      },
+      "a2": [
+        "Не отправляй фотографии, пока не спросишь у друзей.",
+        "Do'stlaringdan so'ramaguningcha suratlarni yuborma."
+      ]
     },
     {
       "w": "отправить",
@@ -613,7 +773,11 @@
           "отправило",
           "отправили"
         ]
-      }
+      },
+      "a2": [
+        "Документы нужно отправить в банк до пятницы.",
+        "Hujjatlarni jumagacha bankka yuborish kerak."
+      ]
     },
     {
       "w": "получать",
@@ -646,7 +810,11 @@
           "получало",
           "получали"
         ]
-      }
+      },
+      "a2": [
+        "Я получаю письма от этого магазина каждую неделю.",
+        "Bu do'kondan har hafta xatlar olaman."
+      ]
     },
     {
       "w": "получить",
@@ -679,7 +847,11 @@
           "получило",
           "получили"
         ]
-      }
+      },
+      "a2": [
+        "Ты сможешь получить ответ уже завтра.",
+        "Javobni ertagayoq olishing mumkin."
+      ]
     },
     {
       "w": "скачивать",
@@ -710,7 +882,11 @@
           "скачивало",
           "скачивали"
         ]
-      }
+      },
+      "a2": [
+        "Не стоит скачивать фильмы с непонятных сайтов.",
+        "Noma'lum saytlardan film yuklab olmaslik kerak."
+      ]
     },
     {
       "w": "скачать",
@@ -741,7 +917,11 @@
           "скачало",
           "скачали"
         ]
-      }
+      },
+      "a2": [
+        "Мне нужно скачать приложение банка, чтобы платить картой.",
+        "Karta bilan to'lash uchun bank ilovasini yuklab olishim kerak."
+      ]
     },
     {
       "w": "заряжать",
@@ -772,7 +952,11 @@
           "заряжало",
           "заряжали"
         ]
-      }
+      },
+      "a2": [
+        "Телефон лучше не заряжать всю ночь.",
+        "Telefonni tun bo'yi zaryadlamagan yaxshiroq."
+      ]
     },
     {
       "w": "зарядить",
@@ -803,7 +987,11 @@
           "зарядило",
           "зарядили"
         ]
-      }
+      },
+      "a2": [
+        "Я не успел зарядить телефон, поэтому не мог тебе позвонить.",
+        "Telefonni zaryadlashga ulgurmadim, shuning uchun senga qo'ng'iroq qila olmadim."
+      ]
     },
     {
       "w": "набирать",
@@ -860,7 +1048,11 @@
             "ular raqam teradilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Каждый раз, когда я набираю его номер, он занят.",
+        "Har safar uning raqamini terganimda, u band bo'ladi."
+      ]
     },
     {
       "w": "перезвонить",
@@ -891,7 +1083,11 @@
           "перезвонило",
           "перезвонили"
         ]
-      }
+      },
+      "a2": [
+        "Сейчас я на работе, но вечером обязательно перезвоню.",
+        "Hozir ishdaman, lekin kechqurun albatta qayta qo'ng'iroq qilaman."
+      ]
     },
     {
       "w": "пользоваться",
@@ -922,7 +1118,11 @@
           "пользовалось",
           "пользовались"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка научилась пользоваться смартфоном за одну неделю.",
+        "Buvim bir hafta ichida smartfondan foydalanishni o'rgandi."
+      ]
     },
     {
       "w": "эсэмэска",
@@ -937,7 +1137,11 @@
       "syn": [
         "сообщение"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Банк прислал эсэмэску с кодом, который нужно ввести.",
+        "Bank kiritish kerak bo'lgan kod bilan SMS yubordi."
+      ]
     },
     {
       "w": "абонент",
@@ -950,7 +1154,11 @@
         "Abonent javob bermayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Абонент сейчас недоступен, позвоните позже.",
+        "Abonent hozir mavjud emas, keyinroq qo'ng'iroq qiling."
+      ]
     },
     {
       "w": "гудок",
@@ -963,7 +1171,11 @@
         "Trubkada uzun gudoklar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После третьего гудка Алишер наконец взял трубку.",
+        "Uchinchi signaldan keyin Alisher nihoyat go'shakni oldi."
+      ]
     },
     {
       "w": "вызов",
@@ -978,7 +1190,11 @@
       "syn": [
         "звонок"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока я был в душе, на телефоне появилось три вызова.",
+        "Dushda bo'lganimda telefonda uchta qo'ng'iroq paydo bo'ldi."
+      ]
     },
     {
       "w": "переписка",
@@ -991,7 +1207,11 @@
         "Men yozishmamizni o'qiyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я случайно удалил всю переписку с другом.",
+        "Do'stim bilan bo'lgan barcha yozishmani tasodifan o'chirib qo'ydim."
+      ]
     },
     {
       "w": "подписчик",
@@ -1004,7 +1224,11 @@
         "Uning obunachilari ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За месяц у её блога стало на тысячу подписчиков больше.",
+        "Bir oyda uning blogida obunachilar ming kishiga ko'paydi."
+      ]
     },
     {
       "w": "подписка",
@@ -1017,7 +1241,11 @@
         "Obuna arzon turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я оформил подписку на фильмы для всей семьи.",
+        "Butun oila uchun filmlarga obuna rasmiylashtirdim."
+      ]
     },
     {
       "w": "пост",
@@ -1030,7 +1258,11 @@
         "Men yangi post yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Её последний пост о плове получил много комментариев.",
+        "Uning palov haqidagi so'nggi posti ko'p izoh oldi."
+      ]
     },
     {
       "w": "комментарий",
@@ -1043,7 +1275,11 @@
         "Rasm ostiga izoh yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Под видео люди оставили много добрых комментариев.",
+        "Video ostida odamlar ko'p yaxshi izohlar qoldirishdi."
+      ]
     },
     {
       "w": "репост",
@@ -1056,7 +1292,11 @@
         "Iltimos, repost qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если сделаешь репост, больше людей увидят объявление.",
+        "Agar repost qilsang, e'lonni ko'proq odam ko'radi."
+      ]
     },
     {
       "w": "профиль",
@@ -1069,7 +1309,11 @@
         "Bu mening profilim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В профиле можно написать немного о себе.",
+        "Profilda o'zing haqingda bir oz yozish mumkin."
+      ]
     },
     {
       "w": "аватарка",
@@ -1082,7 +1326,11 @@
         "Avataring chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я поменял аватарку и поставил фото с моря.",
+        "Avatarni almashtirib, dengizdagi suratni qo'ydim."
+      ]
     },
     {
       "w": "вай-фай",
@@ -1095,7 +1343,11 @@
         "Wi-Fi paroli qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом кафе бесплатный вай-фай, поэтому здесь много студентов.",
+        "Bu kafeda bepul Wi-Fi bor, shuning uchun bu yerda talabalar ko'p."
+      ]
     },
     {
       "w": "роутер",
@@ -1108,7 +1360,11 @@
         "Router yo'lakda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда интернет пропал, я выключил и снова включил роутер.",
+        "Internet yo'qolganda routerni o'chirib, qayta yoqdim."
+      ]
     },
     {
       "w": "трафик",
@@ -1121,7 +1377,11 @@
         "Trafigim tugadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если будешь смотреть видео, трафик быстро закончится.",
+        "Agar video ko'rsang, trafik tez tugaydi."
+      ]
     },
     {
       "w": "мессенджер",
@@ -1134,7 +1394,11 @@
         "Menga messenjerda yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы создали группу в мессенджере для всех соседей.",
+        "Barcha qo'shnilar uchun messenjerda guruh ochdik."
+      ]
     },
     {
       "w": "блогер",
@@ -1147,7 +1411,11 @@
         "U mashhur bloger."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Известный блогер приехал в Самарканд и снял видео о городе.",
+        "Mashhur bloger Samarqandga kelib, shahar haqida video oldi."
+      ]
     },
     {
       "w": "хештег",
@@ -1160,7 +1428,11 @@
         "Postga xeshteg qo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По этому хештегу можно найти все фото с фестиваля.",
+        "Bu xeshteg orqali festivaldagi barcha suratlarni topish mumkin."
+      ]
     },
     {
       "w": "стикер",
@@ -1173,7 +1445,11 @@
         "U kulgili stiker yubordi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра всегда отвечает стикерами вместо слов.",
+        "Singlim doim so'z o'rniga stikerlar bilan javob beradi."
+      ]
     },
     {
       "w": "уведомление",
@@ -1186,7 +1462,11 @@
         "Yangi bildirishnoma keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выключил уведомления, потому что они мешали работать.",
+        "Bildirishnomalarni o'chirib qo'ydim, chunki ular ishlashga xalaqit berardi."
+      ]
     },
     {
       "w": "вложение",
@@ -1199,7 +1479,11 @@
         "Rasm ilovada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл добавить вложение к письму и отправил его ещё раз.",
+        "Xatga ilovani qo'shishni unutib, uni yana bir marta yubordim."
+      ]
     },
     {
       "w": "спам",
@@ -1212,7 +1496,11 @@
         "Pochtada spam ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Письмо от учителя случайно попало в спам.",
+        "O'qituvchidan kelgan xat tasodifan spamga tushib qoldi."
+      ]
     },
     {
       "w": "браузер",
@@ -1225,7 +1513,11 @@
         "Brauzerni och."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот сайт лучше открывать в другом браузере.",
+        "Bu saytni boshqa brauzerda ochgan yaxshiroq."
+      ]
     },
     {
       "w": "поисковик",
@@ -1238,7 +1530,11 @@
         "Buni qidiruv tizimidan top."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если не знаешь дорогу, спроси у поисковика.",
+        "Agar yo'lni bilmasang, qidiruv tizimidan so'ra."
+      ]
     },
     {
       "w": "селфи",
@@ -1251,7 +1547,11 @@
         "Kel, selfi tushamiz!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы сделали селфи на фоне Регистана.",
+        "Registon fonida selfi oldik."
+      ]
     },
     {
       "w": "чехол",
@@ -1264,7 +1564,11 @@
         "Telefonning g'ilofi ko'k."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Телефон не разбился, потому что был в хорошем чехле.",
+        "Telefon sinmadi, chunki yaxshi g'ilofda edi."
+      ]
     },
     {
       "w": "видеосвязь",
@@ -1277,7 +1581,11 @@
         "Biz videoaloqa orqali gaplashyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат живёт в Москве, но мы часто говорим по видеосвязи.",
+        "Akam Moskvada yashaydi, lekin biz tez-tez videoaloqa orqali gaplashamiz."
+      ]
     },
     {
       "w": "рингтон",
@@ -1290,7 +1598,11 @@
         "Menga qo'ng'iroq ohanging yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я поставил новый рингтон, и теперь не узнаю свой телефон.",
+        "Yangi qo'ng'iroq ohangini qo'ydim, endi telefonimni tanimayapman."
+      ]
     },
     {
       "w": "вибрация",
@@ -1303,7 +1615,11 @@
         "Telefon tebranish rejimida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На собрании я поставил телефон на вибрацию.",
+        "Yig'ilishda telefonni tebranish rejimiga qo'ydim."
+      ]
     },
     {
       "w": "скриншот",
@@ -1316,7 +1632,11 @@
         "Menga skrinshot yubor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сделал скриншот билета, чтобы показать его в аэропорту.",
+        "Aeroportda ko'rsatish uchun chiptaning skrinshotini oldim."
+      ]
     },
     {
       "w": "номер телефона",
@@ -1328,7 +1648,11 @@
         "Menga telefon raqamingni ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я записал номер телефона врача, который нам посоветовали.",
+        "Bizga tavsiya qilingan shifokorning telefon raqamini yozib oldim."
+      ]
     },
     {
       "w": "громкая связь",
@@ -1340,7 +1664,11 @@
         "Karnay rejimini yoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я включил громкую связь, чтобы вся семья слышала бабушку.",
+        "Butun oila buvimni eshitishi uchun karnay rejimini yoqdim."
+      ]
     },
     {
       "w": "пропущенный звонок",
@@ -1352,7 +1680,11 @@
         "Menda javobsiz qo'ng'iroq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я вышел из кино, увидел пропущенный звонок от мамы.",
+        "Kinodan chiqqanimda onamdan javobsiz qo'ng'iroqni ko'rdim."
+      ]
     },
     {
       "w": "голосовое сообщение",
@@ -1364,7 +1696,11 @@
         "Men ovozli xabar yubordim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне удобнее отправить голосовое сообщение, чем писать.",
+        "Menga yozgandan ko'ra ovozli xabar yuborish qulayroq."
+      ]
     },
     {
       "w": "социальная сеть",
@@ -1376,7 +1712,11 @@
         "U ijtimoiy tarmoqlarda ko'p o'tiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В какой социальной сети ты чаще всего общаешься с друзьями?",
+        "Do'stlaring bilan ko'pincha qaysi ijtimoiy tarmoqda muloqot qilasan?"
+      ]
     },
     {
       "w": "безлимитный",
@@ -1388,7 +1728,11 @@
         "Menda limitsiz internet bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С безлимитным тарифом можно смотреть видео сколько хочешь.",
+        "Limitsiz tarif bilan xohlagancha video ko'rish mumkin."
+      ]
     },
     {
       "w": "беззвучный",
@@ -1400,7 +1744,11 @@
         "Telefon ovozsiz rejimda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не слышал звонка, потому что телефон был в беззвучном режиме.",
+        "Qo'ng'iroqni eshitmadim, chunki telefon ovozsiz rejimda edi."
+      ]
     },
     {
       "w": "офлайн",
@@ -1414,6 +1762,10 @@
       "syn": [],
       "ant": [
         "онлайн"
+      ],
+      "a2": [
+        "Карту можно скачать заранее и пользоваться ею офлайн.",
+        "Xaritani oldindan yuklab olib, undan oflayn foydalanish mumkin."
       ]
     },
     {
@@ -1445,7 +1797,11 @@
           "переписывалось",
           "переписывались"
         ]
-      }
+      },
+      "a2": [
+        "Мы с Нигорой переписывались всё лето, пока она была в Лондоне.",
+        "Nigora Londonda bo'lganida, u bilan yoz bo'yi yozishib turdik."
+      ]
     },
     {
       "w": "подписываться",
@@ -1476,7 +1832,11 @@
           "подписывалось",
           "подписывались"
         ]
-      }
+      },
+      "a2": [
+        "Я не люблю подписываться на каналы, где много рекламы.",
+        "Reklamasi ko'p kanallarga obuna bo'lishni yoqtirmayman."
+      ]
     },
     {
       "w": "подписаться",
@@ -1509,7 +1869,11 @@
           "подписалось",
           "подписались"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы узнавать новости школы, нужно подписаться на её канал.",
+        "Maktab yangiliklarini bilish uchun uning kanaliga obuna bo'lish kerak."
+      ]
     },
     {
       "w": "отписаться",
@@ -1542,7 +1906,11 @@
           "отписалось",
           "отписались"
         ]
-      }
+      },
+      "a2": [
+        "Я отписался от этой страницы, потому что там слишком много рекламы.",
+        "Bu sahifadan obunani bekor qildim, chunki u yerda reklama juda ko'p."
+      ]
     },
     {
       "w": "комментировать",
@@ -1573,7 +1941,11 @@
           "комментировало",
           "комментировали"
         ]
-      }
+      },
+      "a2": [
+        "Учитель попросил не комментировать фотографии одноклассников грубо.",
+        "O'qituvchi sinfdoshlarning suratlariga qo'pol izoh yozmaslikni so'radi."
+      ]
     },
     {
       "w": "делиться",
@@ -1604,7 +1976,11 @@
           "делилось",
           "делились"
         ]
-      }
+      },
+      "a2": [
+        "Брат любит делиться интересными видео в семейном чате.",
+        "Akam oilaviy chatda qiziqarli videolarni ulashishni yaxshi ko'radi."
+      ]
     },
     {
       "w": "поделиться",
@@ -1635,7 +2011,11 @@
           "поделилось",
           "поделились"
         ]
-      }
+      },
+      "a2": [
+        "Если тебе понравился рецепт, можешь поделиться им с друзьями.",
+        "Agar retsept senga yoqqan bo'lsa, uni do'stlaring bilan ulashishing mumkin."
+      ]
     },
     {
       "w": "зарегистрироваться",
@@ -1666,7 +2046,11 @@
           "зарегистрировалось",
           "зарегистрировались"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы купить билет онлайн, сначала нужно зарегистрироваться на сайте.",
+        "Chiptani onlayn sotib olish uchun avval saytda ro'yxatdan o'tish kerak."
+      ]
     },
     {
       "w": "выкладывать",
@@ -1697,7 +2081,11 @@
           "выкладывало",
           "выкладывали"
         ]
-      }
+      },
+      "a2": [
+        "Мама просит не выкладывать фото детей в интернет.",
+        "Onam bolalarning suratlarini internetga joylamaslikni so'raydi."
+      ]
     },
     {
       "w": "выложить",
@@ -1730,7 +2118,11 @@
           "выложило",
           "выложили"
         ]
-      }
+      },
+      "a2": [
+        "Вечером я выложу видео с нашего праздника.",
+        "Kechqurun bayramimizdagi videoni joylayman."
+      ]
     },
     {
       "w": "опубликовать",
@@ -1763,7 +2155,11 @@
           "опубликовало",
           "опубликовали"
         ]
-      }
+      },
+      "a2": [
+        "Журнал обещал опубликовать мою статью в следующем месяце.",
+        "Jurnal maqolamni keyingi oyda chop etishga va'da berdi."
+      ]
     },
     {
       "w": "лайкнуть",
@@ -1794,7 +2190,11 @@
           "лайкнуло",
           "лайкнули"
         ]
-      }
+      },
+      "a2": [
+        "Не забудь лайкнуть видео, если оно тебе понравилось.",
+        "Agar video senga yoqqan bo'lsa, layk bosishni unutma."
+      ]
     },
     {
       "w": "заблокировать",
@@ -1825,7 +2225,11 @@
           "заблокировало",
           "заблокировали"
         ]
-      }
+      },
+      "a2": [
+        "Мне пришлось заблокировать номер, с которого звонили каждую ночь.",
+        "Har kecha qo'ng'iroq qilingan raqamni bloklashga majbur bo'ldim."
+      ]
     },
     {
       "w": "дозвониться",
@@ -1856,7 +2260,11 @@
           "дозвонилось",
           "дозвонились"
         ]
-      }
+      },
+      "a2": [
+        "Я весь день не мог дозвониться до банка.",
+        "Kun bo'yi bankka qo'ng'iroq qilib bog'lana olmadim."
+      ]
     },
     {
       "w": "связаться",
@@ -1887,7 +2295,11 @@
           "связалось",
           "связались"
         ]
-      }
+      },
+      "a2": [
+        "Если будут вопросы, вы можете связаться с нами по почте.",
+        "Savollar bo'lsa, biz bilan pochta orqali bog'lanishingiz mumkin."
+      ]
     },
     {
       "w": "переслать",
@@ -1918,7 +2330,11 @@
           "переслало",
           "переслали"
         ]
-      }
+      },
+      "a2": [
+        "Можешь переслать мне письмо, которое прислал директор?",
+        "Direktor yuborgan xatni menga qayta yubora olasanmi?"
+      ]
     }
   ],
   "extra": {

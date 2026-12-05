@@ -15,7 +15,11 @@
         "Bolalar shirinliklarni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что мне нужно есть меньше сладостей.",
+        "Shifokor menga kamroq shirinlik yeyishim kerakligini aytdi."
+      ]
     },
     {
       "w": "выпечка",
@@ -28,7 +32,11 @@
         "Buvim uy pishiriqlarini yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этой пекарне выпечка всегда свежая и недорогая.",
+        "Bu novvoyxonada pishiriqlar doim yangi va arzon."
+      ]
     },
     {
       "w": "пирог",
@@ -41,7 +49,11 @@
         "Onam olmali pirog pishirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если придут гости, я испеку большой пирог с мясом.",
+        "Agar mehmonlar kelsa, katta go'shtli pirog pishiraman."
+      ]
     },
     {
       "w": "булочка",
@@ -54,7 +66,11 @@
         "Men bulochkani choy bilan yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром Нигора купила две булочки, но съела только одну.",
+        "Ertalab Nigora ikkita bulochka sotib oldi, lekin faqat bittasini yedi."
+      ]
     },
     {
       "w": "булка",
@@ -67,7 +83,11 @@
         "Oq bulka sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По дороге домой зайди в магазин и купи свежую булку.",
+        "Uyga ketayotib do'konga kirib, yangi bulka sotib ol."
+      ]
     },
     {
       "w": "батон",
@@ -80,7 +100,11 @@
         "Stolda baton turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы съели целый батон, потому что все были голодные.",
+        "Biz butun bir batonni yeb qo'ydik, chunki hamma och edi."
+      ]
     },
     {
       "w": "лаваш",
@@ -93,7 +117,11 @@
         "Shaurma lavashda qilinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама завернула мясо и овощи в тонкий лаваш.",
+        "Onam go'sht va sabzavotlarni yupqa lavashga o'radi."
+      ]
     },
     {
       "w": "бублик",
@@ -106,7 +134,11 @@
         "Bola bublik yeyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве я каждое утро покупал бублик у школы.",
+        "Bolaligimda har kuni ertalab maktab yonida bublik sotib olardim."
+      ]
     },
     {
       "w": "баранка",
@@ -119,7 +151,11 @@
         "Biz baranka bilan choy ichamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка всегда приносил нам с рынка связку баранок.",
+        "Bobom doim bozordan bizga bir bog'lam baranka olib kelardi."
+      ]
     },
     {
       "w": "сушка",
@@ -132,7 +168,11 @@
         "Sushkalar juda qattiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сушки можно долго хранить, потому что они не портятся.",
+        "Sushkalarni uzoq saqlash mumkin, chunki ular buzilmaydi."
+      ]
     },
     {
       "w": "сухарь",
@@ -145,7 +185,11 @@
         "Bobom suxarini choy bilan yeydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из чёрствого хлеба бабушка сделала вкусные сухари.",
+        "Buvim qotgan nondan mazali suxarilar tayyorladi."
+      ]
     },
     {
       "w": "крендель",
@@ -158,7 +202,11 @@
         "Krendelga shakar sepilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В кафе мы заказали два кренделя и горячий чай.",
+        "Kafeda biz ikkita krendel va issiq choy buyurtma qildik."
+      ]
     },
     {
       "w": "кекс",
@@ -171,7 +219,11 @@
         "Men mayizli keks pishirdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера сестра испекла кекс, но он получился немного сухим.",
+        "Kecha opam keks pishirdi, lekin u biroz quruq chiqdi."
+      ]
     },
     {
       "w": "пряник",
@@ -184,7 +236,11 @@
         "Bu asalli pryanik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы привезли из поездки тульские пряники для друзей.",
+        "Biz safardan do'stlarimiz uchun Tula pryaniklarini olib keldik."
+      ]
     },
     {
       "w": "вафля",
@@ -197,7 +253,11 @@
         "Men shokoladli vafli sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эти вафли вкуснее, чем те, которые мы купили вчера.",
+        "Bu vaflilar kecha sotib olganlarimizdan mazaliroq."
+      ]
     },
     {
       "w": "оладья",
@@ -210,7 +270,11 @@
         "Buvim oladya pishiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В воскресенье мама напекла оладий, и мы ели их со сметаной.",
+        "Yakshanba kuni onam oladyalar pishirdi va biz ularni smetana bilan yedik."
+      ]
     },
     {
       "w": "сырник",
@@ -223,7 +287,11 @@
         "Nonushtaga bizda syrnik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы приготовить сырники, нужен свежий творог.",
+        "Syrnik tayyorlash uchun yangi tvorog kerak."
+      ]
     },
     {
       "w": "пончик",
@@ -236,7 +304,11 @@
         "Shokoladli ponchik juda shirin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер съел три пончика и выпил стакан молока.",
+        "Alisher uchta ponchik yedi va bir stakan sut ichdi."
+      ]
     },
     {
       "w": "круассан",
@@ -249,7 +321,11 @@
         "Men qahvani kruassan bilan ichaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом кафе продают круассаны, которые пекут каждое утро.",
+        "Bu kafeda har kuni ertalab pishiriladigan kruassanlar sotiladi."
+      ]
     },
     {
       "w": "эклер",
@@ -262,7 +338,11 @@
         "Eklerda krem bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я хотел купить эклер, но они уже закончились.",
+        "Men ekler sotib olmoqchi edim, lekin ular allaqachon tugab qolgan edi."
+      ]
     },
     {
       "w": "рулет",
@@ -275,7 +355,11 @@
         "Onam shirin rulet qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения бабушка приготовила рулет с вишней.",
+        "Tug'ilgan kunga buvim olchali rulet tayyorladi."
+      ]
     },
     {
       "w": "бисквит",
@@ -288,7 +372,11 @@
         "Biskvit yumshoq chiqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для торта нужно испечь два тонких бисквита.",
+        "Tort uchun ikkita yupqa biskvit pishirish kerak."
+      ]
     },
     {
       "w": "безе",
@@ -301,7 +389,11 @@
         "Beze tuxum oqidan qilinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Безе нужно долго сушить в духовке при низкой температуре.",
+        "Bezeni duxovkada past haroratda uzoq quritish kerak."
+      ]
     },
     {
       "w": "медовик",
@@ -314,7 +406,11 @@
         "Medovik — mening sevimli tortim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама будет печь медовик весь вечер, потому что он сложный.",
+        "Onam butun kechqurun medovik pishiradi, chunki u murakkab."
+      ]
     },
     {
       "w": "чизкейк",
@@ -327,7 +423,11 @@
         "U chizkeyk buyurtma qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чизкейк в этом кафе дороже, но гораздо вкуснее.",
+        "Bu kafedagi chizkeyk qimmatroq, lekin ancha mazaliroq."
+      ]
     },
     {
       "w": "шарлотка",
@@ -340,7 +440,11 @@
         "Sharlotka olma bilan pishiriladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью, когда много яблок, мы часто печём шарлотку.",
+        "Kuzda, olma ko'p bo'lganda, biz tez-tez sharlotka pishiramiz."
+      ]
     },
     {
       "w": "ватрушка",
@@ -353,7 +457,11 @@
         "Vatrushka hali issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка дала мне с собой три ватрушки в дорогу.",
+        "Buvim menga yo'lga uchta vatrushka berib yubordi."
+      ]
     },
     {
       "w": "пахлава",
@@ -366,7 +474,11 @@
         "Pahlava juda shirin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На базаре в Ташкенте мы купили пахлаву с орехами.",
+        "Toshkent bozorida biz yong'oqli pahlava sotib oldik."
+      ]
     },
     {
       "w": "халва",
@@ -379,7 +491,11 @@
         "Men yong'oqli holvani yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Халву лучше есть с чаем, потому что она очень сладкая.",
+        "Holvani choy bilan yegan yaxshi, chunki u juda shirin."
+      ]
     },
     {
       "w": "нават",
@@ -392,7 +508,11 @@
         "Biz novvot bilan choy ichamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я болел, бабушка давала мне горячее молоко с наватом.",
+        "Men kasal bo'lganimda, buvim menga novvotli issiq sut berardi."
+      ]
     },
     {
       "w": "чак-чак",
@@ -405,7 +525,11 @@
         "Chak-chak asal bilan qilinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подруга из Казани привезла нам домашний чак-чак.",
+        "Qozonlik dugonam bizga uyda tayyorlangan chak-chak olib keldi."
+      ]
     },
     {
       "w": "зефир",
@@ -418,7 +542,11 @@
         "Zefir oq va yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети съели весь зефир, пока мы готовили ужин.",
+        "Biz kechki ovqat tayyorlayotganimizda bolalar butun zefirni yeb qo'yishdi."
+      ]
     },
     {
       "w": "мармелад",
@@ -431,7 +559,11 @@
         "Bolalar marmelad yeyishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мармелад, который делают из фруктов, полезнее конфет.",
+        "Mevadan tayyorlanadigan marmelad konfetlardan foydaliroq."
+      ]
     },
     {
       "w": "пастила",
@@ -444,7 +576,11 @@
         "Pastila olmadan qilinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Яблочную пастилу можно сделать дома без сахара.",
+        "Olma pastilasini uyda shakarsiz tayyorlash mumkin."
+      ]
     },
     {
       "w": "ириска",
@@ -457,7 +593,11 @@
         "Iriska tishlarga yopishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не ешь ириски так часто, а то будут болеть зубы.",
+        "Iriskalarni bunchalik tez-tez yema, aks holda tishlaring og'riydi."
+      ]
     },
     {
       "w": "леденец",
@@ -470,7 +610,11 @@
         "Menda yalpizli ledenets bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня болит горло, я покупаю леденцы в аптеке.",
+        "Tomog'im og'riganda, dorixonadan ledenets sotib olaman."
+      ]
     },
     {
       "w": "карамель",
@@ -483,7 +627,11 @@
         "Men karamelni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы добавили в мороженое немного солёной карамели.",
+        "Biz muzqaymoqqa biroz sho'r karamel qo'shdik."
+      ]
     },
     {
       "w": "жвачка",
@@ -496,7 +644,11 @@
         "Senda saqich bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель попросил ученика выбросить жвачку перед уроком.",
+        "O'qituvchi o'quvchidan darsdan oldin saqichni tashlab yuborishni so'radi."
+      ]
     },
     {
       "w": "шоколадка",
@@ -509,7 +661,11 @@
         "Men o'g'limga shokoladcha sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил шоколадку в сумку, но она растаяла на солнце.",
+        "Shokoladni sumkamga solgan edim, lekin u quyoshda erib ketdi."
+      ]
     },
     {
       "w": "батончик",
@@ -522,7 +678,11 @@
         "U shokolad batonchigini yedi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тренировки я всегда съедаю один ореховый батончик.",
+        "Mashg'ulotdan keyin doim bitta yong'oqli batonchik yeyman."
+      ]
     },
     {
       "w": "трюфель",
@@ -535,7 +695,11 @@
         "Qutida tryufellar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Новый год папа купил маме коробку трюфелей.",
+        "Yangi yilda dadam onamga bir quti tryufel sotib oldi."
+      ]
     },
     {
       "w": "пломбир",
@@ -548,7 +712,11 @@
         "Men plombir xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в жару мы покупали пломбир каждый день.",
+        "Yozda jaziramada biz har kuni plombir sotib olardik."
+      ]
     },
     {
       "w": "эскимо",
@@ -561,7 +729,11 @@
         "Bola eskimo sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эскимо быстро тает, поэтому его нужно есть сразу.",
+        "Eskimo tez eriydi, shuning uchun uni darhol yeyish kerak."
+      ]
     },
     {
       "w": "рожок",
@@ -574,7 +746,11 @@
         "Menga rojok bering, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын уронил рожок на землю и начал плакать.",
+        "O'g'lim rojokni yerga tushirib yubordi va yig'lay boshladi."
+      ]
     },
     {
       "w": "пудинг",
@@ -587,7 +763,11 @@
         "Puding hali sovuq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пудинг должен стоять в холодильнике два часа.",
+        "Puding muzlatgichda ikki soat turishi kerak."
+      ]
     },
     {
       "w": "желе",
@@ -600,7 +780,11 @@
         "Bolalarga mevali jele yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Желе не застыло, потому что мы положили мало желатина.",
+        "Jele qotmadi, chunki biz kam jelatin solgan edik."
+      ]
     },
     {
       "w": "сгущёнка",
@@ -613,7 +797,11 @@
         "Bolalar quyultirilgan sutni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве мы ели сгущёнку ложкой прямо из банки.",
+        "Bolaligimizda quyultirilgan sutni to'g'ridan-to'g'ri bankadan qoshiq bilan yerdik."
+      ]
     },
     {
       "w": "варенье",
@@ -626,7 +814,11 @@
         "Buvim murabbo qaynatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы сварили варенье из абрикосов на всю зиму.",
+        "Yozda biz butun qish uchun o'rikdan murabbo qaynatdik."
+      ]
     },
     {
       "w": "джем",
@@ -639,7 +831,11 @@
         "Men nonni djem bilan yeyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Клубничный джем закончился, поэтому я взял малиновый.",
+        "Qulupnay djemi tugab qolgan edi, shuning uchun malina djemini oldim."
+      ]
     },
     {
       "w": "повидло",
@@ -652,7 +848,11 @@
         "Pirojkida povidlo bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка всегда кладёт в пирожки яблочное повидло.",
+        "Buvim pirojkilarga doim olma povidlosini soladi."
+      ]
     },
     {
       "w": "глазурь",
@@ -665,7 +865,11 @@
         "Tort glazur bilan qoplangan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда глазурь застынет, торт можно будет резать.",
+        "Glazur qotgach, tortni kesish mumkin bo'ladi."
+      ]
     },
     {
       "w": "корица",
@@ -678,7 +882,11 @@
         "Men xamirga dolchin qo'shaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если добавить корицу, пирог будет пахнуть ещё лучше.",
+        "Agar dolchin qo'shsangiz, pirog yanada yaxshiroq hid taratadi."
+      ]
     },
     {
       "w": "ваниль",
@@ -691,7 +899,11 @@
         "Vanilning hidi juda yoqimli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл положить ваниль, и крем получился не таким вкусным.",
+        "Vanil solishni unutibman, krem unchalik mazali chiqmadi."
+      ]
     },
     {
       "w": "сдоба",
@@ -704,7 +916,11 @@
         "Novvoyxonada yangi shirin pishiriq sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сдоба вкусная, но для фигуры лучше есть её реже.",
+        "Yog'li-shirin pishiriq mazali, lekin qomat uchun uni kamroq yegan ma'qul."
+      ]
     },
     {
       "w": "кулич",
@@ -717,7 +933,11 @@
         "Buvim kulich pishiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседи угостили нас куличом, который испекли сами.",
+        "Qo'shnilar bizni o'zlari pishirgan kulich bilan mehmon qilishdi."
+      ]
     },
     {
       "w": "сырок",
@@ -730,7 +950,11 @@
         "O'g'lim shokoladli syrokni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По дороге в школу дочь съела глазированный сырок.",
+        "Maktabga ketayotib qizim glazurlangan syrok yedi."
+      ]
     },
     {
       "w": "дрожжи",
@@ -743,7 +967,11 @@
         "Xamir uchun xamirturush kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тесто не поднялось, потому что дрожжи были старые.",
+        "Xamir ko'tarilmadi, chunki xamirturush eski edi."
+      ]
     },
     {
       "w": "сода",
@@ -756,7 +984,11 @@
         "Xamirga bir oz soda sol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этот рецепт можно положить соду вместо разрыхлителя.",
+        "Bu retseptga qabartirgich o'rniga soda solish mumkin."
+      ]
     },
     {
       "w": "разрыхлитель",
@@ -769,7 +1001,11 @@
         "Unga qabartirgich qo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без разрыхлителя кекс получился низким и тяжёлым.",
+        "Qabartirgichsiz keks past va og'ir chiqdi."
+      ]
     },
     {
       "w": "кондитерская",
@@ -782,7 +1018,11 @@
         "Biz qandolatxonaga kirdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая кондитерская открылась на нашей улице на прошлой неделе.",
+        "Ko'chamizda o'tgan hafta yangi qandolatxona ochildi."
+      ]
     },
     {
       "w": "тортик",
@@ -795,7 +1035,11 @@
         "Biz kichkina tort sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заказали тортик с клубникой для дочки на день рождения.",
+        "Qizimiz tug'ilgan kuni uchun qulupnayli kichkina tort buyurtma qildik."
+      ]
     },
     {
       "w": "посыпка",
@@ -808,7 +1052,11 @@
         "Tort ustida rangli sepma bezak bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети сами украсили печенье шоколадной посыпкой.",
+        "Bolalar pechenyeni o'zlari shokoladli sepma bilan bezashdi."
+      ]
     },
     {
       "w": "сахарная вата",
@@ -820,7 +1068,11 @@
         "Bog'da paxta qand sotishadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы гуляли в парке, сын попросил сахарную вату.",
+        "Bog'da sayr qilayotganimizda o'g'lim paxta qand so'radi."
+      ]
     },
     {
       "w": "сахарная пудра",
@@ -832,7 +1084,11 @@
         "Pirogga qand kukuni sep."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сахарную пудру можно сделать дома из обычного сахара.",
+        "Qand kukunini uyda oddiy shakardan tayyorlash mumkin."
+      ]
     },
     {
       "w": "шоколадный",
@@ -844,7 +1100,11 @@
         "Men shokoladli tort xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шоколадный торт закончился, поэтому мы взяли медовик.",
+        "Shokoladli tort tugab qolgan edi, shuning uchun medovik oldik."
+      ]
     },
     {
       "w": "кондитерский",
@@ -856,7 +1116,11 @@
         "Bu qandolat do'koni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя сестра хочет работать на кондитерской фабрике.",
+        "Opam qandolat fabrikasida ishlashni xohlaydi."
+      ]
     },
     {
       "w": "песочный",
@@ -868,7 +1132,11 @@
         "Bu mo'rt pechenye."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Песочное тесто нужно положить в холодильник на час.",
+        "Mo'rt xamirni bir soatga muzlatgichga qo'yish kerak."
+      ]
     },
     {
       "w": "сдобный",
@@ -880,7 +1148,11 @@
         "Yog'li-shirin bulochkalar juda yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из сдобного теста мама сделала булочки с изюмом.",
+        "Onam yog'li-shirin xamirdan mayizli bulochkalar qildi."
+      ]
     },
     {
       "w": "чёрствый",
@@ -894,6 +1166,10 @@
       "syn": [],
       "ant": [
         "свежий"
+      ],
+      "a2": [
+        "Не выбрасывай чёрствый хлеб, из него можно сделать сухари.",
+        "Qotgan nonni tashlab yuborma, undan suxari qilsa bo'ladi."
       ]
     },
     {
@@ -906,7 +1182,11 @@
         "Bu yong'oqli tort."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ореховый торт мне понравился больше, чем шоколадный.",
+        "Yong'oqli tort menga shokoladlisidan ko'ra ko'proq yoqdi."
+      ]
     },
     {
       "w": "ванильный",
@@ -918,7 +1198,11 @@
         "Men vanilli muzqaymoq yeyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В крем нужно добавить ложку ванильного сахара.",
+        "Kremga bir qoshiq vanilli shakar qo'shish kerak."
+      ]
     },
     {
       "w": "медовый",
@@ -930,7 +1214,11 @@
         "Asalli tort juda shirin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Медовые пряники, которые мы купили, были очень мягкие.",
+        "Biz sotib olgan asalli pryaniklar juda yumshoq edi."
+      ]
     },
     {
       "w": "сахарный",
@@ -942,7 +1230,11 @@
         "Bu shakarli pechenye."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что сахарные напитки вредны для зубов.",
+        "Shifokor shakarli ichimliklar tishlar uchun zararli ekanini aytdi."
+      ]
     },
     {
       "w": "кокосовый",
@@ -954,7 +1246,11 @@
         "Men kokosli pechenye sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кокосовое печенье мы испечём завтра вместе с детьми.",
+        "Kokosli pechenyeni ertaga bolalar bilan birga pishiramiz."
+      ]
     },
     {
       "w": "творожный",
@@ -966,7 +1262,11 @@
         "Onam tvorogli pirog pishirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На завтрак я приготовлю творожную запеканку для всей семьи.",
+        "Nonushtaga butun oila uchun tvorogli zapekanka tayyorlayman."
+      ]
     },
     {
       "w": "выпекать",
@@ -997,7 +1297,11 @@
           "выпекало",
           "выпекали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше бабушка сама выпекала хлеб в тандыре.",
+        "Ilgari buvim nonni o'zi tandirda yopardi."
+      ]
     },
     {
       "w": "месить",
@@ -1028,7 +1332,11 @@
           "месило",
           "месили"
         ]
-      }
+      },
+      "a2": [
+        "Тесто для лепёшек нужно месить не меньше десяти минут.",
+        "Non uchun xamirni kamida o'n daqiqa qorish kerak."
+      ]
     },
     {
       "w": "растопить",
@@ -1059,7 +1367,11 @@
           "растопило",
           "растопили"
         ]
-      }
+      },
+      "a2": [
+        "Сначала растопите масло, а потом добавьте сахар.",
+        "Avval sariyog'ni eriting, keyin shakar qo'shing."
+      ]
     }
   ],
   "extra": {}

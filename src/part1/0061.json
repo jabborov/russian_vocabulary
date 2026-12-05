@@ -15,7 +15,11 @@
         "Sening soching yangi kesilgan!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Короткая стрижка тебе идёт больше, чем длинные волосы.",
+        "Kalta soch turmagi senga uzun sochdan ko'ra ko'proq yarashadi."
+      ]
     },
     {
       "w": "маникюр",
@@ -28,7 +32,11 @@
         "U manikyur qildiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед свадьбой сестры я сделала маникюр в новом салоне.",
+        "Opamning to'yidan oldin yangi salonda manikyur qildirdim."
+      ]
     },
     {
       "w": "педикюр",
@@ -41,7 +49,11 @@
         "Yozda men pedikyur qildiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер сказала, что педикюр лучше делать раз в месяц.",
+        "Usta pedikyurni oyiga bir marta qilgan yaxshiroq ekanini aytdi."
+      ]
     },
     {
       "w": "макияж",
@@ -54,7 +66,11 @@
         "Uning pardozi chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для фотосессии визажист сделал мне яркий вечерний макияж.",
+        "Fotosessiya uchun vizajist menga yorqin kechki pardoz qildi."
+      ]
     },
     {
       "w": "тушь",
@@ -67,7 +83,11 @@
         "Kiprik bo'yog'i qora."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Под дождём моя тушь потекла, и я пошла умываться.",
+        "Yomg'ir ostida kiprik bo'yog'im oqib ketdi va men yuvinishga bordim."
+      ]
     },
     {
       "w": "тени",
@@ -80,7 +100,11 @@
         "Menga ko'k qovoq bo'yog'i yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К зелёному платью лучше подойдут коричневые тени.",
+        "Yashil ko'ylakka jigarrang qovoq bo'yog'i yaxshiroq mos keladi."
+      ]
     },
     {
       "w": "пудра",
@@ -93,7 +117,11 @@
         "Upa sumkada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом я использую лёгкую пудру вместо тонального крема.",
+        "Yozda tonal krem o'rniga yengil upa ishlataman."
+      ]
     },
     {
       "w": "румяна",
@@ -106,7 +134,11 @@
         "Qizil upa pushti rangda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Немного румян сделает твоё лицо свежее.",
+        "Ozgina qizil upa yuzingni tetikroq qiladi."
+      ]
     },
     {
       "w": "лак для ногтей",
@@ -119,7 +151,11 @@
         "Bu qizil tirnoq loki."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купила новый лак для ногтей, который быстро сохнет.",
+        "Tez quriydigan yangi tirnoq loki sotib oldim."
+      ]
     },
     {
       "w": "маска для лица",
@@ -132,7 +168,11 @@
         "Men yuz uchun maska qilyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Маску для лица можно сделать дома из мёда и йогурта.",
+        "Yuz maskasini uyda asal va yogurtdan tayyorlash mumkin."
+      ]
     },
     {
       "w": "массаж",
@@ -145,7 +185,11 @@
         "Massaj juda yoqimli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После долгой работы за компьютером мне нужен массаж спины.",
+        "Kompyuterda uzoq ishlagandan keyin menga orqa massaji kerak."
+      ]
     },
     {
       "w": "бигуди",
@@ -158,7 +202,11 @@
         "Onam bigudi bilan uxlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером бабушка накрутила волосы на бигуди, а утром были локоны.",
+        "Kechqurun buvim sochini bigudiga o'radi, ertalab esa kokillar paydo bo'ldi."
+      ]
     },
     {
       "w": "локон",
@@ -171,7 +219,11 @@
         "Qizchaning och rangli kokili bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-под платка у девочки выбился светлый локон.",
+        "Qizchaning ro'moli ostidan oqish kokil chiqib qoldi."
+      ]
     },
     {
       "w": "чёлка",
@@ -184,7 +236,11 @@
         "Uning peshona sochi kalta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я отрезала чёлку, но через неделю пожалела об этом.",
+        "Peshona sochimni kestirdim, lekin bir haftadan keyin bunga afsuslandim."
+      ]
     },
     {
       "w": "косметолог",
@@ -197,7 +253,11 @@
         "Kosmetolog teriga qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Косметолог посоветовал мне крем для сухой кожи.",
+        "Kosmetolog menga quruq teri uchun krem tavsiya qildi."
+      ]
     },
     {
       "w": "визажист",
@@ -210,7 +270,11 @@
         "Vizajist pardoz qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На свадьбу невеста пригласила опытного визажиста.",
+        "To'yga kelin tajribali vizajistni taklif qildi."
+      ]
     },
     {
       "w": "загар",
@@ -223,7 +287,11 @@
         "Sen oftobda yaxshi qorayibsan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После отпуска на Иссык-Куле у меня остался красивый загар.",
+        "Issiqko'ldagi ta'tildan keyin terim chiroyli qorayib qoldi."
+      ]
     },
     {
       "w": "пирсинг",
@@ -236,7 +304,11 @@
         "Uning qulog'ida pirsing bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Родители не разрешили сыну сделать пирсинг в шестнадцать лет.",
+        "Ota-onasi o'g'liga o'n olti yoshida pirsing qilishga ruxsat bermadi."
+      ]
     },
     {
       "w": "татуировка",
@@ -249,7 +321,11 @@
         "Qo'lda tatuirovka bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он сделал татуировку с именем дочери на руке.",
+        "U qo'liga qizining ismi yozilgan tatuirovka qildirdi."
+      ]
     },
     {
       "w": "запись",
@@ -262,7 +338,11 @@
         "Juma kuniga navbat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К этому мастеру запись только на следующую неделю.",
+        "Bu ustaga navbat faqat keyingi haftaga bor."
+      ]
     },
     {
       "w": "процедура",
@@ -275,7 +355,11 @@
         "Muolaja bir soat davom etadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После этой процедуры кожа стала мягче и чище.",
+        "Bu muolajadan keyin teri yumshoqroq va tozaroq bo'lib qoldi."
+      ]
     },
     {
       "w": "брюнетка",
@@ -290,6 +374,10 @@
       "syn": [],
       "ant": [
         "блондинка"
+      ],
+      "a2": [
+        "Раньше она была блондинкой, а теперь стала брюнеткой.",
+        "Ilgari u sariq sochli edi, endi esa qora sochli bo'lib qoldi."
       ]
     },
     {
@@ -303,7 +391,11 @@
         "Aktrisa parik kiyadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для спектакля актёр надел седой парик и очки.",
+        "Spektakl uchun aktyor oq parik va ko'zoynak taqdi."
+      ]
     },
     {
       "w": "бальзам",
@@ -316,7 +408,11 @@
         "Balzam sochni yumshoq qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После шампуня я всегда наношу бальзам, чтобы волосы не путались.",
+        "Shampundan keyin sochim chigallashmasligi uchun doim balzam surtaman."
+      ]
     },
     {
       "w": "гель",
@@ -329,7 +425,11 @@
         "U sochiga gel suradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат каждое утро тратит много геля на свою причёску.",
+        "Akam har kuni ertalab soch turmagiga ko'p gel sarflaydi."
+      ]
     },
     {
       "w": "пилка",
@@ -342,7 +442,11 @@
         "Tirnoq egovim qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я всегда ношу пилку в сумке, если сломается ноготь.",
+        "Tirnog'im sinib qolsa deb, doim sumkamda tirnoq egovini olib yuraman."
+      ]
     },
     {
       "w": "укладка",
@@ -355,7 +459,11 @@
         "Soch turmagi arzon turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед выпускным я сделала укладку в салоне рядом с домом.",
+        "Bitiruvdan oldin uy yonidagi salonda sochimni turmakladim."
+      ]
     },
     {
       "w": "завивка",
@@ -368,7 +476,11 @@
         "Unga jingalak soch yarashadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После завивки волосы выглядят пышнее, но их нужно беречь.",
+        "Jingalaklashdan keyin soch hajmdorroq ko'rinadi, lekin uni asrash kerak."
+      ]
     },
     {
       "w": "окрашивание",
@@ -381,7 +493,11 @@
         "Soch bo'yatish qimmat turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер посоветовала мне окрашивание в светлый каштановый цвет.",
+        "Usta menga sochni och kashtan rangga bo'yashni maslahat berdi."
+      ]
     },
     {
       "w": "плойка",
@@ -394,7 +510,11 @@
         "Jingalaklagich juda issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не оставляй плойку включённой, когда уходишь из дома.",
+        "Uydan chiqayotganda soch jingalaklagichni yoniq qoldirma."
+      ]
     },
     {
       "w": "эпиляция",
@@ -407,7 +527,11 @@
         "U epilyatsiyaga yozildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом многие девушки записываются на эпиляцию заранее.",
+        "Yozda ko'p qizlar epilyatsiyaga oldindan yoziladi."
+      ]
     },
     {
       "w": "сауна",
@@ -420,7 +544,11 @@
         "Shanba kuni biz saunaga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После тренировки мы с друзьями пошли в сауну отдохнуть.",
+        "Mashg'ulotdan keyin do'stlarim bilan dam olish uchun saunaga bordik."
+      ]
     },
     {
       "w": "солярий",
@@ -433,7 +561,11 @@
         "Solyariy teri uchun zararli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи не советуют часто ходить в солярий зимой.",
+        "Shifokorlar qishda solyariyga tez-tez borishni maslahat bermaydi."
+      ]
     },
     {
       "w": "косметичка",
@@ -446,7 +578,11 @@
         "Pardoz sumkachasi sumkada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыла косметичку дома, поэтому была без макияжа весь день.",
+        "Kosmetichkamni uyda unutib qoldirdim, shuning uchun kun bo'yi pardozsiz yurdim."
+      ]
     },
     {
       "w": "флакон",
@@ -459,7 +595,11 @@
         "Bu kichkina atir flakoni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этого флакона духов мне хватит на полгода.",
+        "Bu flakon atir menga yarim yilga yetadi."
+      ]
     },
     {
       "w": "наращивание",
@@ -472,7 +612,11 @@
         "Kiprik uzaytirish bir soat oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наращивание ногтей стоит дороже, чем обычный маникюр.",
+        "Tirnoq uzaytirish oddiy manikyurdan qimmatroq turadi."
+      ]
     },
     {
       "w": "клиентка",
@@ -485,7 +629,11 @@
         "Mijoz ayol ustani kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Постоянная клиентка принесла мастеру коробку конфет.",
+        "Doimiy mijoz ayol ustaga bir quti konfet olib keldi."
+      ]
     },
     {
       "w": "блеск",
@@ -498,7 +646,11 @@
         "Bu lab yaltirog'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не люблю яркую помаду, поэтому использую прозрачный блеск.",
+        "Men yorqin labbo'yoqni yoqtirmayman, shuning uchun tiniq lab yaltirog'ini ishlataman."
+      ]
     },
     {
       "w": "прыщ",
@@ -511,7 +663,11 @@
         "Peshonamda husnbuzar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед важной встречей у меня, как всегда, появился прыщ.",
+        "Muhim uchrashuv oldidan, odatdagidek, yuzimda husnbuzar chiqdi."
+      ]
     },
     {
       "w": "веснушка",
@@ -524,7 +680,11 @@
         "Qizchaning sepkillari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весной у моей дочки появляется ещё больше веснушек.",
+        "Bahorda qizimning sepkillari yanada ko'payadi."
+      ]
     },
     {
       "w": "парфюм",
@@ -539,7 +699,11 @@
       "syn": [
         "духи"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора подарила мужу французский парфюм на день рождения.",
+        "Nigora eriga tug'ilgan kuniga fransuz atiri sovg'a qildi."
+      ]
     },
     {
       "w": "скраб",
@@ -552,7 +716,11 @@
         "Skrab terini tozalaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скраб из кофе и сахара можно приготовить дома.",
+        "Qahva va shakardan skrabni uyda tayyorlash mumkin."
+      ]
     },
     {
       "w": "пенка",
@@ -565,7 +733,11 @@
         "Men ko'pik bilan yuvinaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром и вечером я умываюсь мягкой пенкой для умывания.",
+        "Ertalab va kechqurun yumshoq yuvish ko'pigi bilan yuvinaman."
+      ]
     },
     {
       "w": "тоник",
@@ -578,7 +750,11 @@
         "Yuz uchun tonik shu yerda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После умывания надо протереть лицо тоником.",
+        "Yuvingandan keyin yuzni tonik bilan artish kerak."
+      ]
     },
     {
       "w": "кисточка",
@@ -591,7 +767,11 @@
         "Upa uchun cho'tkachani ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Визажист нанесла румяна большой мягкой кисточкой.",
+        "Vizajist qizil upani katta yumshoq cho'tkacha bilan surtdi."
+      ]
     },
     {
       "w": "барбершоп",
@@ -604,7 +784,11 @@
         "U barbershopga boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем районе открылся барбершоп, где стригут очень хорошо.",
+        "Tumanimizda soch juda yaxshi olinadigan barbershop ochildi."
+      ]
     },
     {
       "w": "барбер",
@@ -617,7 +801,11 @@
         "Barber soqolimni qisqartirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой барбер всегда знает, какую стрижку мне сделать.",
+        "Barberim menga qanday soch olish kerakligini doim biladi."
+      ]
     },
     {
       "w": "пучок",
@@ -630,7 +818,11 @@
         "U sochini tugun qilib yig'di."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На работе я собираю волосы в пучок, потому что так удобнее.",
+        "Ishda sochimni tugun qilib yig'aman, chunki shunday qulayroq."
+      ]
     },
     {
       "w": "заколка",
@@ -643,7 +835,11 @@
         "Qizchaning chiroyli zakolkasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Девочка потеряла заколку, когда бегала во дворе.",
+        "Qizcha hovlida yugurayotganda soch to'g'nag'ichini yo'qotib qo'ydi."
+      ]
     },
     {
       "w": "резинка",
@@ -656,7 +852,11 @@
         "Menga soch rezinkasini ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У меня порвалась резинка, и волосы упали на лицо.",
+        "Soch rezinkam uzilib ketdi va sochim yuzimga tushdi."
+      ]
     },
     {
       "w": "ободок",
@@ -669,7 +869,11 @@
         "Gardish sochni ushlab turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я умываюсь, надеваю ободок, чтобы волосы не мешали.",
+        "Yuvinayotganimda sochim xalaqit bermasligi uchun soch gardishini taqaman."
+      ]
     },
     {
       "w": "пробор",
@@ -682,7 +886,11 @@
         "Uning sochi chap tomondan ayrilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Барбер спросил, где мне сделать пробор, справа или слева.",
+        "Barber mendan soch ayirmasini o'ngdan yoki chapdan qilishni so'radi."
+      ]
     },
     {
       "w": "выпрямитель",
@@ -695,7 +903,11 @@
         "Soch to'g'rilagich issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я каждый день пользуюсь выпрямителем, потому что у меня кудрявые волосы.",
+        "Har kuni soch to'g'rilagichdan foydalanaman, chunki sochim jingalak."
+      ]
     },
     {
       "w": "салон красоты",
@@ -708,7 +920,11 @@
         "Go'zallik saloni soat to'qqizgacha ochiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама с тётей ходят в один салон красоты уже десять лет.",
+        "Onam va xolam o'n yildan beri bitta go'zallik saloniga borishadi."
+      ]
     },
     {
       "w": "кондиционер для волос",
@@ -721,7 +937,11 @@
         "Soch konditsioneri vannaxonada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если пользоваться кондиционером для волос, их легче расчёсывать.",
+        "Agar soch konditsioneridan foydalansang, sochni tarash osonroq bo'ladi."
+      ]
     },
     {
       "w": "краска для волос",
@@ -734,7 +954,11 @@
         "Men soch bo'yog'i sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта краска для волос не закрыла седину, поэтому я купила другую.",
+        "Bu soch bo'yog'i oq sochlarni yopmadi, shuning uchun boshqasini sotib oldim."
+      ]
     },
     {
       "w": "крем для лица",
@@ -747,7 +971,11 @@
         "Yuz kremi bankada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой нужен более жирный крем для лица, чем летом.",
+        "Qishda yozdagiga qaraganda yog'liroq yuz kremi kerak."
+      ]
     },
     {
       "w": "тональный крем",
@@ -760,7 +988,11 @@
         "Bu tonal krem och rangda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот тональный крем слишком тёмный для моей кожи.",
+        "Bu tonal krem mening terim uchun juda to'q."
+      ]
     },
     {
       "w": "карандаш для глаз",
@@ -773,7 +1005,11 @@
         "Ko'z qalamim qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Карандашом для глаз легче рисовать стрелки, чем подводкой.",
+        "Ko'z qalami bilan chiziq chizish layner bilan chizishdan osonroq."
+      ]
     },
     {
       "w": "подводка",
@@ -786,7 +1022,11 @@
         "U chizgich bilan ko'z chizig'ini tortadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подводка размазалась, потому что я долго плакала в кино.",
+        "Kinoda uzoq yig'laganim uchun ko'z chizgichim surkalib ketdi."
+      ]
     },
     {
       "w": "накладные ресницы",
@@ -799,7 +1039,11 @@
         "Uning sun'iy kipriklari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для сцены певица всегда надевает накладные ресницы.",
+        "Sahna uchun xonanda doim sun'iy kipriklar taqadi."
+      ]
     },
     {
       "w": "мастер маникюра",
@@ -812,7 +1056,11 @@
         "Manikyur ustasi juda tajribali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер маникюра рассказала мне, как ухаживать за ногтями зимой.",
+        "Manikyur ustasi menga qishda tirnoqlarni qanday parvarish qilishni aytib berdi."
+      ]
     },
     {
       "w": "сеанс",
@@ -825,7 +1073,11 @@
         "Massaj seansi bir soat davom etadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что мне нужно десять сеансов массажа.",
+        "Shifokor menga o'nta massaj seansi kerakligini aytdi."
+      ]
     },
     {
       "w": "щипцы",
@@ -838,7 +1090,11 @@
         "Soch qisqichi issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Щипцами можно быстро сделать крупные локоны.",
+        "Qisqich bilan tezda yirik kokillar qilish mumkin."
+      ]
     },
     {
       "w": "спонж",
@@ -851,7 +1107,11 @@
         "Kremni spunj bilan surt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спонж нужно мыть часто, иначе на коже появятся прыщи.",
+        "Spunjni tez-tez yuvish kerak, aks holda terida husnbuzarlar paydo bo'ladi."
+      ]
     },
     {
       "w": "пудреница",
@@ -864,7 +1124,11 @@
         "Upa qutichasi sumkada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Она достала пудреницу и посмотрела в маленькое зеркало.",
+        "U upa qutichasini olib, kichkina oynaga qaradi."
+      ]
     },
     {
       "w": "тату-салон",
@@ -877,7 +1141,11 @@
         "U tatu salonida ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В тату-салоне мастер долго рисовал эскиз для клиента.",
+        "Tatu salonida usta mijoz uchun uzoq vaqt eskiz chizdi."
+      ]
     },
     {
       "w": "седина",
@@ -890,7 +1158,11 @@
         "Bo'yoq oq sochni yashiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сорок лет у отца появилась первая седина.",
+        "Qirq yoshida dadamning sochiga birinchi oq tushdi."
+      ]
     },
     {
       "w": "выщипывать",
@@ -921,7 +1193,11 @@
           "выщипывало",
           "выщипывали"
         ]
-      }
+      },
+      "a2": [
+        "Не надо выщипывать брови слишком сильно, они плохо растут.",
+        "Qoshlarni haddan tashqari terish kerak emas, ular yomon o'sadi."
+      ]
     },
     {
       "w": "выщипать",
@@ -952,7 +1228,11 @@
           "выщипало",
           "выщипали"
         ]
-      }
+      },
+      "a2": [
+        "Мастер выщипала мне брови, и лицо стало выглядеть иначе.",
+        "Usta qoshlarimni terib qo'ydi va yuzim boshqacha ko'rina boshladi."
+      ]
     },
     {
       "w": "перекрасить",
@@ -983,7 +1263,11 @@
           "перекрасило",
           "перекрасили"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу перекрасить волосы в тёмный цвет к зиме.",
+        "Qishga kelib sochimni to'q rangga qayta bo'yamoqchiman."
+      ]
     },
     {
       "w": "перекраситься",
@@ -1014,7 +1298,11 @@
           "перекрасилось",
           "перекрасились"
         ]
-      }
+      },
+      "a2": [
+        "Подруга перекрасилась, и я её сразу не узнала.",
+        "Dugonam soch rangini o'zgartirdi va men uni darhol tanimadim."
+      ]
     },
     {
       "w": "подкрасить",
@@ -1045,7 +1333,11 @@
           "подкрасило",
           "подкрасили"
         ]
-      }
+      },
+      "a2": [
+        "Перед выходом мне нужно подкрасить губы и ресницы.",
+        "Chiqishdan oldin lab va kipriklarimni biroz bo'yab olishim kerak."
+      ]
     },
     {
       "w": "нарастить",
@@ -1076,7 +1368,11 @@
           "нарастило",
           "нарастили"
         ]
-      }
+      },
+      "a2": [
+        "Сестра хочет нарастить ресницы перед своей свадьбой.",
+        "Singlim to'yidan oldin kipriklarini uzaytirmoqchi."
+      ]
     },
     {
       "w": "выпрямить",
@@ -1107,7 +1403,11 @@
           "выпрямило",
           "выпрямили"
         ]
-      }
+      },
+      "a2": [
+        "В салоне мне выпрямили волосы, и они стали гладкими.",
+        "Salonda sochimni to'g'rilab berishdi va u silliq bo'lib qoldi."
+      ]
     },
     {
       "w": "завить",
@@ -1138,7 +1438,11 @@
           "завило",
           "завили"
         ]
-      }
+      },
+      "a2": [
+        "На праздник мама завила мне волосы плойкой.",
+        "Bayramga onam sochimni jingalaklagich bilan jingalaklab berdi."
+      ]
     },
     {
       "w": "увлажнить",
@@ -1169,7 +1473,11 @@
           "увлажнило",
           "увлажнили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы увлажнить сухую кожу, пей больше воды.",
+        "Quruq terini namlash uchun ko'proq suv ich."
+      ]
     },
     {
       "w": "отрастить",
@@ -1200,7 +1508,11 @@
           "отрастило",
           "отрастили"
         ]
-      }
+      },
+      "a2": [
+        "Брат решил отрастить бороду, пока был в отпуске.",
+        "Akam ta'tilda ekanida soqol o'stirishga qaror qildi."
+      ]
     },
     {
       "w": "причёсывать",
@@ -1231,7 +1543,11 @@
           "причёсывало",
           "причёсывали"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро папа причёсывает дочку перед садиком.",
+        "Har kuni ertalab dadam qizini bog'chadan oldin taraydi."
+      ]
     },
     {
       "w": "причесать",
@@ -1262,7 +1578,11 @@
           "причесало",
           "причесали"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка причесала внучку и заплела ей две косы.",
+        "Buvim nevarasining sochini tarab, ikkita o'rim qilib o'rdi."
+      ]
     },
     {
       "w": "сбрить",
@@ -1293,7 +1613,11 @@
           "сбрило",
           "сбрили"
         ]
-      }
+      },
+      "a2": [
+        "Алишер сбрил бороду, и теперь он выглядит моложе.",
+        "Alisher soqolini qirib tashladi va endi u yoshroq ko'rinadi."
+      ]
     },
     {
       "w": "крашеный",
@@ -1305,7 +1629,11 @@
         "Uning sochi bo'yalgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Крашеные волосы требуют особого ухода и хорошего шампуня.",
+        "Bo'yalgan soch alohida parvarish va yaxshi shampunni talab qiladi."
+      ]
     },
     {
       "w": "накрашенный",
@@ -1317,7 +1645,11 @@
         "U doim pardozli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Даже утром в магазин она приходит накрашенной.",
+        "Hatto ertalab ham u do'konga pardozli holda keladi."
+      ]
     },
     {
       "w": "морщинистый",
@@ -1329,7 +1661,11 @@
         "Bobomning yuzi ajinli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка погладила меня своей тёплой морщинистой рукой.",
+        "Buvim iliq ajinli qo'li bilan meni siladi."
+      ]
     },
     {
       "w": "подстричь",
@@ -1360,7 +1696,11 @@
           "подстригло",
           "подстригли"
         ]
-      }
+      },
+      "a2": [
+        "Перед школой мама отвела сына подстричь волосы.",
+        "Maktab oldidan onam o'g'lini soch oldirishga olib bordi."
+      ]
     },
     {
       "w": "покраситься",
@@ -1391,7 +1731,11 @@
           "покрасилось",
           "покрасились"
         ]
-      }
+      },
+      "a2": [
+        "Я давно хотела покраситься в рыжий, и наконец решилась.",
+        "Ancha vaqtdan beri sochimni malla rangga bo'yatmoqchi edim va nihoyat jur'at qildim."
+      ]
     },
     {
       "w": "накраситься",
@@ -1422,7 +1766,11 @@
           "накрасилось",
           "накрасились"
         ]
-      }
+      },
+      "a2": [
+        "Я не успела накраситься, потому что проспала.",
+        "Uxlab qolganim uchun pardoz qilishga ulgurmadim."
+      ]
     },
     {
       "w": "накрасить",
@@ -1453,7 +1801,11 @@
           "накрасило",
           "накрасили"
         ]
-      }
+      },
+      "a2": [
+        "Перед фотосессией визажист накрасила мне ресницы и губы.",
+        "Fotosessiyadan oldin vizajist kipriklarim va labimni bo'yadi."
+      ]
     },
     {
       "w": "записаться",
@@ -1484,7 +1836,11 @@
           "записалось",
           "записались"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу записаться на стрижку на субботу утром.",
+        "Shanba kuni ertalabga soch oldirishga yozilmoqchiman."
+      ]
     },
     {
       "w": "записываться",
@@ -1515,7 +1871,11 @@
           "записывалось",
           "записывались"
         ]
-      }
+      },
+      "a2": [
+        "К этому барберу нужно записываться за неделю.",
+        "Bu barberga bir hafta oldin yozilish kerak."
+      ]
     },
     {
       "w": "намазать",
@@ -1546,7 +1906,11 @@
           "намазало",
           "намазали"
         ]
-      }
+      },
+      "a2": [
+        "Намажь руки кремом, потому что на улице сильный мороз.",
+        "Qo'llaringga krem surt, chunki tashqarida qattiq sovuq."
+      ]
     },
     {
       "w": "мазать",
@@ -1577,7 +1941,11 @@
           "мазало",
           "мазали"
         ]
-      }
+      },
+      "a2": [
+        "Летом на пляже нужно мазать кожу солнцезащитным кремом.",
+        "Yozda plyajda teriga quyoshdan himoya kremini surtish kerak."
+      ]
     },
     {
       "w": "нанести",
@@ -1608,7 +1976,11 @@
           "нанесло",
           "нанесли"
         ]
-      }
+      },
+      "a2": [
+        "Сначала нанеси крем, а через пять минут тональный крем.",
+        "Avval krem surt, besh daqiqadan keyin esa tonal krem."
+      ]
     },
     {
       "w": "наносить",
@@ -1639,7 +2011,11 @@
           "наносило",
           "наносили"
         ]
-      }
+      },
+      "a2": [
+        "Визажист показала, как правильно наносить тени на веки.",
+        "Vizajist qovoqlarga bo'yoqni qanday to'g'ri surtishni ko'rsatdi."
+      ]
     },
     {
       "w": "увлажнять",
@@ -1670,7 +2046,11 @@
           "увлажняло",
           "увлажняли"
         ]
-      }
+      },
+      "a2": [
+        "Зимой кожу рук нужно увлажнять чаще, чем летом.",
+        "Qishda qo'l terisini yozdagiga qaraganda tez-tez namlash kerak."
+      ]
     },
     {
       "w": "выпрямлять",
@@ -1701,7 +2081,11 @@
           "выпрямляло",
           "выпрямляли"
         ]
-      }
+      },
+      "a2": [
+        "Если часто выпрямлять волосы, они становятся сухими.",
+        "Agar sochni tez-tez to'g'rilasang, u quruq bo'lib qoladi."
+      ]
     },
     {
       "w": "завивать",
@@ -1732,7 +2116,11 @@
           "завивало",
           "завивали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше бабушка завивала волосы каждую неделю.",
+        "Ilgari buvim har hafta sochini jingalaklardi."
+      ]
     },
     {
       "w": "ухоженный",
@@ -1744,7 +2132,11 @@
         "Uning qo'llari parvarishlangan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У нас в махалле самый ухоженный сад у соседки Нигоры.",
+        "Mahallamizda eng ozoda bog' qo'shnimiz Nigoraniki."
+      ]
     },
     {
       "w": "косметический",
@@ -1756,7 +2148,11 @@
         "Bu yaxshi kosmetik krem."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аэропорту я купила маленький косметический набор.",
+        "Aeroportda kichkina kosmetik to'plam sotib oldim."
+      ]
     },
     {
       "w": "пышный",
@@ -1768,7 +2164,11 @@
         "Qizning sochlari hajmdor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После новой стрижки волосы стали пышными и лёгкими.",
+        "Yangi soch turmagidan keyin sochim hajmdor va yengil bo'lib qoldi."
+      ]
     },
     {
       "w": "лохматый",
@@ -1780,7 +2180,11 @@
         "Ertalab sochim to'zg'igan bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын пришёл с прогулки лохматый и весёлый.",
+        "O'g'lim sayrdan sochi to'zg'igan va xursand holda keldi."
+      ]
     }
   ],
   "extra": {

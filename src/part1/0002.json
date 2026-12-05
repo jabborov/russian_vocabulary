@@ -15,7 +15,11 @@
         "Mening katta oilam bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое воскресенье вся наша семья собирается у бабушки на плов.",
+        "Har yakshanba butun oilamiz buvimnikida palovga yig'iladi."
+      ]
     },
     {
       "w": "родители",
@@ -28,7 +32,11 @@
         "Ota-onam uyda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мои родители познакомились в Ташкенте, когда учились в институте.",
+        "Ota-onam institutda o'qib yurganlarida Toshkentda tanishishgan."
+      ]
     },
     {
       "w": "мама",
@@ -45,6 +53,10 @@
       ],
       "ant": [
         "папа"
+      ],
+      "a2": [
+        "Когда я вернулся домой, мама уже приготовила ужин.",
+        "Uyga qaytganimda onam allaqachon kechki ovqatni tayyorlab qo'ygan edi."
       ]
     },
     {
@@ -62,6 +74,10 @@
       ],
       "ant": [
         "мама"
+      ],
+      "a2": [
+        "Вчера папа научил меня водить машину по городу.",
+        "Kecha dadam menga shahar bo'ylab mashina haydashni o'rgatdi."
       ]
     },
     {
@@ -77,6 +93,10 @@
       "syn": [],
       "ant": [
         "дочь"
+      ],
+      "a2": [
+        "Наш сын хочет стать врачом, поэтому много читает.",
+        "O'g'limiz shifokor bo'lmoqchi, shuning uchun ko'p kitob o'qiydi."
       ]
     },
     {
@@ -92,6 +112,10 @@
       "syn": [],
       "ant": [
         "сын"
+      ],
+      "a2": [
+        "Их дочь окончила школу и теперь учится в Самарканде.",
+        "Ularning qizi maktabni tugatdi va endi Samarqandda o'qiyapti."
       ]
     },
     {
@@ -107,6 +131,10 @@
       "syn": [],
       "ant": [
         "сестра"
+      ],
+      "a2": [
+        "Мой брат на три года старше меня, но мы как друзья.",
+        "Akam mendan uch yosh katta, lekin biz do'stdekmiz."
       ]
     },
     {
@@ -122,6 +150,10 @@
       "syn": [],
       "ant": [
         "брат"
+      ],
+      "a2": [
+        "Моя сестра работает в банке и живёт рядом с нами.",
+        "Opam bankda ishlaydi va bizning yonimizda yashaydi."
       ]
     },
     {
@@ -137,6 +169,10 @@
       "syn": [],
       "ant": [
         "дедушка"
+      ],
+      "a2": [
+        "Бабушка рассказала нам интересную историю о своём детстве.",
+        "Buvim bizga bolaligi haqida qiziqarli voqeani aytib berdi."
       ]
     },
     {
@@ -152,6 +188,10 @@
       "syn": [],
       "ant": [
         "бабушка"
+      ],
+      "a2": [
+        "Каждое утро дедушка гуляет в парке со своими друзьями.",
+        "Har kuni ertalab bobom do'stlari bilan bog'da sayr qiladi."
       ]
     },
     {
@@ -185,7 +225,11 @@
           "любили"
         ],
         "uz": "sevmoq"
-      }
+      },
+      "a2": [
+        "Дети очень любят дедушку, потому что он с ними играет.",
+        "Bolalar bobosini juda yaxshi ko'rishadi, chunki u ular bilan o'ynaydi."
+      ]
     },
     {
       "w": "жить",
@@ -216,7 +260,11 @@
           "жили"
         ],
         "uz": "yashamoq"
-      }
+      },
+      "a2": [
+        "Раньше мы жили в деревне, а теперь живём в городе.",
+        "Ilgari biz qishloqda yashardik, endi esa shaharda yashaymiz."
+      ]
     },
     {
       "w": "помогать",
@@ -247,7 +295,11 @@
           "помогали"
         ],
         "uz": "yordam bermoq"
-      }
+      },
+      "a2": [
+        "По субботам я помогаю папе работать в саду.",
+        "Shanba kunlari dadamga bog'da ishlashga yordam beraman."
+      ]
     },
     {
       "w": "заботиться",
@@ -278,7 +330,11 @@
           "заботились"
         ],
         "uz": "g'amxo'rlik qilmoq"
-      }
+      },
+      "a2": [
+        "Когда бабушка болела, мы все заботились о ней.",
+        "Buvim kasal bo'lganida hammamiz unga g'amxo'rlik qildik."
+      ]
     },
     {
       "w": "скучать",
@@ -309,7 +365,11 @@
           "скучали"
         ],
         "uz": "sog'inmoq"
-      }
+      },
+      "a2": [
+        "Когда я учился в Москве, я очень скучал по семье.",
+        "Moskvada o'qiganimda oilamni juda sog'indim."
+      ]
     },
     {
       "w": "старший",
@@ -323,6 +383,10 @@
       "syn": [],
       "ant": [
         "младший"
+      ],
+      "a2": [
+        "Мой старший брат уже женат и живёт в Бухаре.",
+        "Akam allaqachon uylangan va Buxoroda yashaydi."
       ]
     },
     {
@@ -337,6 +401,10 @@
       "syn": [],
       "ant": [
         "старший"
+      ],
+      "a2": [
+        "Младший сын ещё ходит в школу, а старший работает.",
+        "Kichik o'g'il hali maktabga boradi, kattasi esa ishlaydi."
       ]
     },
     {
@@ -351,6 +419,10 @@
       "syn": [],
       "ant": [
         "чужой"
+      ],
+      "a2": [
+        "Узбекский — мой родной язык, но я хорошо говорю по-русски.",
+        "O'zbek tili mening ona tilim, lekin men rus tilida yaxshi gapiraman."
       ]
     },
     {
@@ -363,7 +435,11 @@
         "Bizning oilamiz ahil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш класс очень дружный, мы часто ходим в кино вместе.",
+        "Sinfimiz juda ahil, biz tez-tez birga kinoga boramiz."
+      ]
     },
     {
       "w": "вместе",
@@ -377,6 +453,10 @@
       "syn": [],
       "ant": [
         "отдельно"
+      ],
+      "a2": [
+        "В субботу мы вместе поедем к дедушке в деревню.",
+        "Shanba kuni biz birga qishloqqa bobomnikiga boramiz."
       ]
     },
     {
@@ -390,7 +470,11 @@
         "Uning eri — shifokor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой муж вернулся с работы поздно, потому что был на встрече.",
+        "Erim ishdan kech qaytdi, chunki u uchrashuvda edi."
+      ]
     },
     {
       "w": "жена",
@@ -403,7 +487,11 @@
         "Xotinim tushlik tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Его жена хорошо готовит, поэтому у них часто бывают гости.",
+        "Uning xotini yaxshi ovqat pishiradi, shuning uchun ularnikida tez-tez mehmonlar bo'ladi."
+      ]
     },
     {
       "w": "ребёнок",
@@ -416,7 +504,11 @@
         "Kichkina bola uyda uxlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ребёнок заплакал, потому что потерял свою игрушку.",
+        "Bola o'yinchog'ini yo'qotib qo'ygani uchun yig'lab yubordi."
+      ]
     },
     {
       "w": "дети",
@@ -429,7 +521,11 @@
         "Ularning ikki farzandi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом дети поедут в лагерь на две недели.",
+        "Yozda bolalar ikki haftaga lagerga borishadi."
+      ]
     },
     {
       "w": "отец",
@@ -444,7 +540,11 @@
       "syn": [
         "папа"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой отец всегда говорит, что нужно много работать.",
+        "Otam doim ko'p ishlash kerakligini aytadi."
+      ]
     },
     {
       "w": "мать",
@@ -459,7 +559,11 @@
       "syn": [
         "мама"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мать купила дочери новое платье на праздник.",
+        "Onasi bayram uchun qiziga yangi ko'ylak sotib oldi."
+      ]
     },
     {
       "w": "дядя",
@@ -472,7 +576,11 @@
         "Amakim Samarqandda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На свадьбу приехал мой дядя, которого я не видел пять лет.",
+        "To'yga besh yildan beri ko'rmagan amakim keldi."
+      ]
     },
     {
       "w": "тётя",
@@ -485,7 +593,11 @@
         "Xolam — shifokor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы всегда ездим к тёте, которая живёт в Фергане.",
+        "Yozda har doim Farg'onada yashaydigan xolamnikiga boramiz."
+      ]
     },
     {
       "w": "внук",
@@ -498,7 +610,11 @@
         "Buvi nevarasini yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Внук помог дедушке починить старый велосипед.",
+        "Nevara bobosiga eski velosipedni tuzatishga yordam berdi."
+      ]
     },
     {
       "w": "внучка",
@@ -511,7 +627,11 @@
         "Uning nevarasi maktabga boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка научила внучку печь вкусные лепёшки.",
+        "Buvisi nevarasiga mazali non yopishni o'rgatdi."
+      ]
     },
     {
       "w": "племянник",
@@ -524,7 +644,11 @@
         "Jiyanim maktabda o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой племянник поступил в университет, и вся семья была рада.",
+        "Jiyanim universitetga kirdi va butun oila xursand bo'ldi."
+      ]
     },
     {
       "w": "родственник",
@@ -537,7 +661,11 @@
         "Mening qarindoshlarim ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На свадьбу пришли все наши родственники из Ташкента и Бухары.",
+        "To'yga Toshkent va Buxorodagi barcha qarindoshlarimiz kelishdi."
+      ]
     },
     {
       "w": "двоюродный брат",
@@ -550,7 +678,11 @@
         "Bu mening amakivachcham."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой двоюродный брат приедет к нам на каникулы в июле.",
+        "Amakivachcham iyulda ta'tilda biznikiga keladi."
+      ]
     },
     {
       "w": "малыш",
@@ -563,7 +695,11 @@
         "Bolakay onasi bilan o'ynayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Малыш устал после прогулки и быстро уснул.",
+        "Bolakay sayrdan keyin charchab, tezda uxlab qoldi."
+      ]
     },
     {
       "w": "мальчик",
@@ -578,6 +714,10 @@
       "syn": [],
       "ant": [
         "девочка"
+      ],
+      "a2": [
+        "Мальчик, который живёт в нашем доме, хорошо играет в футбол.",
+        "Bizning uyda yashaydigan bola futbolni yaxshi o'ynaydi."
       ]
     },
     {
@@ -593,6 +733,10 @@
       "syn": [],
       "ant": [
         "мальчик"
+      ],
+      "a2": [
+        "Девочка нарисовала маме красивую открытку на праздник.",
+        "Qizcha bayram uchun onasiga chiroyli otkritka chizdi."
       ]
     },
     {
@@ -606,7 +750,11 @@
         "Opa-singillarim egizak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Близнецы так похожи, что даже учитель их путает.",
+        "Egizaklar shunchalik o'xshashki, hatto o'qituvchi ham ularni adashtiradi."
+      ]
     },
     {
       "w": "детство",
@@ -619,7 +767,11 @@
         "Bolaligim baxtli o'tgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве я каждое лето жил у бабушки в деревне.",
+        "Bolaligimda har yozni buvimnikida qishloqda o'tkazardim."
+      ]
     },
     {
       "w": "женатый",
@@ -633,6 +785,10 @@
       "syn": [],
       "ant": [
         "холостой"
+      ],
+      "a2": [
+        "Мой старший брат женат уже пять лет, и у него двое детей.",
+        "Akam uylanganiga besh yil bo'ldi va uning ikki farzandi bor."
       ]
     },
     {
@@ -645,7 +801,11 @@
         "Opam turmushga chiqqan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя сестра замужем, и сейчас она живёт в Самарканде.",
+        "Opam turmushga chiqqan va hozir Samarqandda yashaydi."
+      ]
     },
     {
       "w": "семейный",
@@ -657,7 +817,11 @@
         "Bu bizning oilaviy albomimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером мы смотрели старые семейные фотографии и смеялись.",
+        "Kechqurun eski oilaviy suratlarni ko'rib kuldik."
+      ]
     },
     {
       "w": "взрослый",
@@ -671,6 +835,10 @@
       "syn": [],
       "ant": [
         "маленький"
+      ],
+      "a2": [
+        "Когда я стану взрослым, я хочу жить в большом городе.",
+        "Katta bo'lganimda katta shaharda yashashni xohlayman."
       ]
     },
     {
@@ -683,7 +851,11 @@
         "O'g'il otasiga o'xshaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дочь очень похожа на маму, особенно когда улыбается.",
+        "Qiz onasiga juda o'xshaydi, ayniqsa jilmayganda."
+      ]
     },
     {
       "w": "родиться",
@@ -714,7 +886,11 @@
           "родилось",
           "родились"
         ]
-      }
+      },
+      "a2": [
+        "Мой младший брат родился зимой, когда шёл снег.",
+        "Ukam qishda, qor yog'ayotganda tug'ilgan."
+      ]
     },
     {
       "w": "воспитывать",
@@ -745,7 +921,11 @@
           "воспитывало",
           "воспитывали"
         ]
-      }
+      },
+      "a2": [
+        "Родители должны воспитывать детей с любовью и терпением.",
+        "Ota-onalar bolalarni mehr va sabr bilan tarbiyalashlari kerak."
+      ]
     },
     {
       "w": "уважать",
@@ -786,7 +966,11 @@
             "ular hurmat qiladilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "В Узбекистане дети всегда уважают старших людей.",
+        "O'zbekistonda bolalar har doim kattalarni hurmat qilishadi."
+      ]
     },
     {
       "w": "слушаться",
@@ -817,7 +1001,11 @@
           "слушалось",
           "слушались"
         ]
-      }
+      },
+      "a2": [
+        "Если ты будешь слушаться маму, мы пойдём в парк.",
+        "Agar onangning gapiga kirsang, bog'ga boramiz."
+      ]
     },
     {
       "w": "навещать",
@@ -848,7 +1036,11 @@
           "навещало",
           "навещали"
         ]
-      }
+      },
+      "a2": [
+        "По выходным мы обычно навещаем родителей в деревне.",
+        "Dam olish kunlari odatda qishloqdagi ota-onamizni yo'qlaymiz."
+      ]
     },
     {
       "w": "обнимать",
@@ -879,7 +1071,11 @@
           "обнимало",
           "обнимали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я вернулся из армии, мама долго обнимала меня.",
+        "Armiyadan qaytganimda onam meni uzoq quchoqladi."
+      ]
     },
     {
       "w": "кормить",
@@ -910,7 +1106,11 @@
           "кормило",
           "кормили"
         ]
-      }
+      },
+      "a2": [
+        "Утром дедушка кормит кур, а потом пьёт чай.",
+        "Ertalab bobom tovuqlarga don beradi, keyin choy ichadi."
+      ]
     },
     {
       "w": "супруг",
@@ -925,7 +1125,11 @@
       "syn": [
         "муж"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Её супруг уехал в командировку и вернётся в пятницу.",
+        "Uning turmush o'rtog'i xizmat safariga ketdi va juma kuni qaytadi."
+      ]
     },
     {
       "w": "супруга",
@@ -940,7 +1144,11 @@
       "syn": [
         "жена"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор пришёл на праздник вместе со своей супругой.",
+        "Direktor bayramga rafiqasi bilan birga keldi."
+      ]
     },
     {
       "w": "брак",
@@ -953,7 +1161,11 @@
         "Ularning nikohi juda baxtli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Их брак длится уже тридцать лет, и они очень счастливы.",
+        "Ularning nikohi o'ttiz yildan beri davom etmoqda va ular juda baxtli."
+      ]
     },
     {
       "w": "развод",
@@ -966,7 +1178,11 @@
         "Ajrashish har doim qiyin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После развода дети остались жить с матерью.",
+        "Ajrashuvdan keyin bolalar onasi bilan yashab qolishdi."
+      ]
     },
     {
       "w": "разводиться",
@@ -997,7 +1213,11 @@
           "разводилось",
           "разводились"
         ]
-      }
+      },
+      "a2": [
+        "Они часто ссорятся, но разводиться не хотят из-за детей.",
+        "Ular tez-tez janjallashadi, lekin bolalar tufayli ajrashishni xohlamaydi."
+      ]
     },
     {
       "w": "развестись",
@@ -1028,7 +1248,11 @@
           "развелось",
           "развелись"
         ]
-      }
+      },
+      "a2": [
+        "Они решили развестись, но остались хорошими друзьями.",
+        "Ular ajrashishga qaror qilishdi, lekin yaxshi do'st bo'lib qolishdi."
+      ]
     },
     {
       "w": "жениться",
@@ -1059,7 +1283,11 @@
           "женилось",
           "женились"
         ]
-      }
+      },
+      "a2": [
+        "Алишер хочет жениться в следующем году, когда закончит учёбу.",
+        "Alisher o'qishini tugatgach, kelasi yili uylanmoqchi."
+      ]
     },
     {
       "w": "выйти замуж",
@@ -1090,7 +1318,11 @@
           "вышло замуж",
           "вышли замуж"
         ]
-      }
+      },
+      "a2": [
+        "Нигора собирается выйти замуж осенью, и свадьба будет в Ташкенте.",
+        "Nigora kuzda turmushga chiqmoqchi, to'y Toshkentda bo'ladi."
+      ]
     },
     {
       "w": "не замужем",
@@ -1104,6 +1336,10 @@
       "syn": [],
       "ant": [
         "замужем"
+      ],
+      "a2": [
+        "Моя подруга ещё не замужем, потому что много работает.",
+        "Dugonam hali turmushga chiqmagan, chunki u ko'p ishlaydi."
       ]
     },
     {
@@ -1118,6 +1354,10 @@
       "syn": [],
       "ant": [
         "женатый"
+      ],
+      "a2": [
+        "Мой друг до сих пор холостой, но мама уже ищет ему невесту.",
+        "Do'stim hali ham bo'ydoq, lekin onasi unga allaqachon kelin qidiryapti."
       ]
     },
     {
@@ -1130,7 +1370,11 @@
         "U ajrashgan erkak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой сосед разведённый, и он живёт один с собакой.",
+        "Qo'shnim ajrashgan va it bilan yolg'iz yashaydi."
+      ]
     },
     {
       "w": "вдова",
@@ -1143,7 +1387,11 @@
         "Qo'shni ayol — beva."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После смерти мужа она осталась вдовой с тремя детьми.",
+        "Erining vafotidan keyin u uch bola bilan beva qoldi."
+      ]
     },
     {
       "w": "вдовец",
@@ -1156,7 +1404,11 @@
         "Bobom ancha yildan beri beva."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка стал вдовцом десять лет назад и живёт с нами.",
+        "Bobom o'n yil oldin beva qoldi va biz bilan yashaydi."
+      ]
     },
     {
       "w": "сирота",
@@ -1169,7 +1421,11 @@
         "Bu bola — yetim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мальчик стал сиротой рано, и его вырастила тётя.",
+        "Bola erta yetim qoldi va uni xolasi voyaga yetkazdi."
+      ]
     },
     {
       "w": "приёмный",
@@ -1183,6 +1439,10 @@
       "syn": [],
       "ant": [
         "родной"
+      ],
+      "a2": [
+        "Их приёмная дочь хорошо учится и помогает родителям.",
+        "Ularning asrandi qizi yaxshi o'qiydi va ota-onasiga yordam beradi."
       ]
     },
     {
@@ -1214,7 +1474,11 @@
           "усыновило",
           "усыновили"
         ]
-      }
+      },
+      "a2": [
+        "Соседи решили усыновить ребёнка, потому что очень хотели детей.",
+        "Qo'shnilar farzand asrab olishga qaror qilishdi, chunki ular bolani juda xohlashardi."
+      ]
     },
     {
       "w": "тёща",
@@ -1227,7 +1491,11 @@
         "Qaynonam yaxshi ovqat pishiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера тёща приготовила для зятя его любимый плов.",
+        "Kecha qaynona kuyoviga uning sevimli palovini tayyorladi."
+      ]
     },
     {
       "w": "тесть",
@@ -1240,7 +1508,11 @@
         "Qaynotam Samarqandda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой тесть научил меня ловить рыбу на реке.",
+        "Qaynotam menga daryoda baliq tutishni o'rgatdi."
+      ]
     },
     {
       "w": "свекровь",
@@ -1253,7 +1525,11 @@
         "Qaynona nevaralarini yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свекровь помогает невестке, когда та работает допоздна.",
+        "Kelin kechgacha ishlaganida qaynonasi unga yordam beradi."
+      ]
     },
     {
       "w": "свёкор",
@@ -1266,7 +1542,11 @@
         "Qaynotam bizga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свёкор подарил молодым машину на свадьбу.",
+        "Qaynota yoshlarga to'yga mashina sovg'a qildi."
+      ]
     },
     {
       "w": "зять",
@@ -1279,7 +1559,11 @@
         "Kuyovimiz — muhandis."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш зять приехал из Бухары, и мы пригласили его на ужин.",
+        "Kuyovimiz Buxorodan keldi va biz uni kechki ovqatga taklif qildik."
+      ]
     },
     {
       "w": "невестка",
@@ -1292,7 +1576,11 @@
         "Kelin biz bilan yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая невестка быстро подружилась со всеми в нашей семье.",
+        "Yangi kelin oilamizdagi hamma bilan tezda do'stlashib ketdi."
+      ]
     },
     {
       "w": "прадедушка",
@@ -1305,7 +1593,11 @@
         "Katta bobom o'qituvchi edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой прадедушка построил этот дом сто лет назад.",
+        "Katta bobom bu uyni yuz yil oldin qurgan."
+      ]
     },
     {
       "w": "прабабушка",
@@ -1318,7 +1610,11 @@
         "Katta buvim to'qson yoshda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прабабушка помнит много старых песен и часто поёт их нам.",
+        "Buvikalonim ko'p eski qo'shiqlarni eslaydi va ularni bizga tez-tez kuylab beradi."
+      ]
     },
     {
       "w": "правнук",
@@ -1331,7 +1627,11 @@
         "Buvimning chevarasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда родился правнук, прадедушка был очень счастлив.",
+        "Chevarasi tug'ilganda katta bobo juda baxtli edi."
+      ]
     },
     {
       "w": "предок",
@@ -1346,6 +1646,10 @@
       "syn": [],
       "ant": [
         "потомок"
+      ],
+      "a2": [
+        "Наши предки жили в Хиве и занимались торговлей.",
+        "Ajdodlarimiz Xivada yashagan va savdo bilan shug'ullangan."
       ]
     },
     {
@@ -1358,7 +1662,11 @@
         "Amakivachcha singlim Moskvada o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя двоюродная сестра пригласила меня на свой день рождения.",
+        "Xolavachcham meni tug'ilgan kuniga taklif qildi."
+      ]
     },
     {
       "w": "отчим",
@@ -1371,7 +1679,11 @@
         "O'gay otam juda mehribon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отчим всегда помогал мне с уроками, и я его уважаю.",
+        "O'gay otam doim darslarimga yordam berardi va men uni hurmat qilaman."
+      ]
     },
     {
       "w": "мачеха",
@@ -1384,7 +1696,11 @@
         "Ertakda o'gay ona yovuz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мачеха относилась к детям мужа как к своим родным.",
+        "O'gay ona erining bolalariga o'z farzandlaridek munosabatda bo'lardi."
+      ]
     },
     {
       "w": "единственный ребёнок",
@@ -1396,7 +1712,11 @@
         "Men oiladagi yagona farzandman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он единственный ребёнок в семье, поэтому родители его очень берегут.",
+        "U oiladagi yagona farzand, shuning uchun ota-onasi uni juda asraydi."
+      ]
     },
     {
       "w": "сынок",
@@ -1411,7 +1731,11 @@
       "syn": [
         "сын"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сынок, надень куртку, потому что на улице холодно.",
+        "O'g'lim, kurtkangni kiy, chunki tashqarida sovuq."
+      ]
     },
     {
       "w": "дочка",
@@ -1426,7 +1750,11 @@
       "syn": [
         "дочь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя дочка вчера впервые сама прочитала целую книгу.",
+        "Qizim kecha birinchi marta o'zi butun bir kitobni o'qidi."
+      ]
     },
     {
       "w": "бабуля",
@@ -1441,7 +1769,11 @@
       "syn": [
         "бабушка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабуля обещала, что завтра мы будем печь пирожки вместе.",
+        "Buvijonim ertaga birga pirojki pishirishimizni va'da qildi."
+      ]
     },
     {
       "w": "дед",
@@ -1456,7 +1788,11 @@
       "syn": [
         "дедушка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дед был водителем и знает все дороги Узбекистана.",
+        "Bobom haydovchi bo'lgan va O'zbekistonning barcha yo'llarini biladi."
+      ]
     },
     {
       "w": "братишка",
@@ -1469,7 +1805,11 @@
         "Ukacham hali kichkina."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой братишка хочет пойти с нами в кино, но он ещё маленький.",
+        "Ukajonim biz bilan kinoga bormoqchi, lekin u hali kichkina."
+      ]
     },
     {
       "w": "сестрёнка",
@@ -1482,7 +1822,11 @@
         "Singilcham rasm chizishni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестрёнка заболела, поэтому сегодня не пошла в детский сад.",
+        "Singiljonim kasal bo'lib qoldi, shuning uchun bugun bog'chaga bormadi."
+      ]
     },
     {
       "w": "племянница",
@@ -1495,7 +1839,11 @@
         "Jiyanim maktabda o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя племянница выиграла конкурс, и мы купили ей подарок.",
+        "Jiyanim tanlovda g'olib bo'ldi va biz unga sovg'a sotib oldik."
+      ]
     },
     {
       "w": "родственница",
@@ -1508,7 +1856,11 @@
         "Bu bizning uzoq qarindoshimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дальняя родственница приехала к нам из Намангана на неделю.",
+        "Uzoq qarindosh ayolimiz Namangandan biznikiga bir haftaga keldi."
+      ]
     },
     {
       "w": "родня",
@@ -1521,7 +1873,11 @@
         "Butun qarindosh-urug' mehmonga keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Новруз к нам приехала вся родня, и в доме было шумно.",
+        "Navro'zda biznikiga butun qarindosh-urug' keldi va uyda shovqin bo'ldi."
+      ]
     },
     {
       "w": "семьянин",
@@ -1534,7 +1890,11 @@
         "Otam yaxshi oilaparvar odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер — хороший семьянин, он проводит все выходные с детьми.",
+        "Alisher yaxshi oilaparvar, u barcha dam olish kunlarini bolalari bilan o'tkazadi."
+      ]
     },
     {
       "w": "домохозяйка",
@@ -1547,7 +1907,11 @@
         "Onam — uy bekasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше мама работала учителем, а теперь она домохозяйка.",
+        "Ilgari onam o'qituvchi bo'lib ishlagan, endi esa uy bekasi."
+      ]
     },
     {
       "w": "глава семьи",
@@ -1559,7 +1923,11 @@
         "Bobom — oila boshlig'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Как глава семьи, отец решил, что летом мы поедем на Иссык-Куль.",
+        "Oila boshlig'i sifatida otam yozda Issiqko'lga borishimizni hal qildi."
+      ]
     },
     {
       "w": "многодетный",
@@ -1571,7 +1939,11 @@
         "Bu ko'p bolali oila."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многодетная семья соседей получила новую большую квартиру.",
+        "Qo'shnilarimizning ko'p bolali oilasi yangi katta kvartira oldi."
+      ]
     },
     {
       "w": "семейное положение",
@@ -1583,7 +1955,11 @@
         "Oilaviy ahvolingizni ko'rsating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В анкете нужно написать ваше семейное положение и адрес.",
+        "Anketada oilaviy ahvolingiz va manzilingizni yozish kerak."
+      ]
     },
     {
       "w": "родительский",
@@ -1595,7 +1971,11 @@
         "Bu ota-ona uyi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В пятницу в школе будет родительское собрание, и папа пойдёт туда.",
+        "Juma kuni maktabda ota-onalar majlisi bo'ladi va dadam u yerga boradi."
+      ]
     },
     {
       "w": "материнский",
@@ -1607,7 +1987,11 @@
         "Ona mehri kuchli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Материнская забота помогла ему быстро поправиться после болезни.",
+        "Onaning g'amxo'rligi unga kasallikdan keyin tez tuzalishga yordam berdi."
+      ]
     },
     {
       "w": "отцовский",
@@ -1619,7 +2003,11 @@
         "Bu otamning mashinasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын надел отцовские часы, которые получил в подарок.",
+        "O'g'il sovg'a sifatida olgan otasining soatini taqdi."
+      ]
     },
     {
       "w": "воспитание",
@@ -1632,7 +2020,11 @@
         "Uning tarbiyasi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка считает, что хорошее воспитание важнее, чем деньги.",
+        "Buvim yaxshi tarbiya puldan muhimroq deb hisoblaydi."
+      ]
     },
     {
       "w": "растить",
@@ -1665,7 +2057,11 @@
           "растило",
           "растили"
         ]
-      }
+      },
+      "a2": [
+        "Растить троих детей нелегко, но родители справляются.",
+        "Uchta bolani o'stirish oson emas, lekin ota-onalar uddalashyapti."
+      ]
     },
     {
       "w": "вырастить",
@@ -1696,7 +2092,11 @@
           "вырастило",
           "вырастили"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка смогла вырастить пятерых детей, хотя жила одна.",
+        "Buvim yolg'iz yashasa ham, beshta bolani voyaga yetkaza oldi."
+      ]
     },
     {
       "w": "баловать",
@@ -1727,7 +2127,11 @@
           "баловало",
           "баловали"
         ]
-      }
+      },
+      "a2": [
+        "Не надо баловать детей, а то они не будут слушаться.",
+        "Bolalarni erkalatish kerak emas, aks holda ular gapga kirmay qo'yadi."
+      ]
     },
     {
       "w": "наказывать",
@@ -1758,7 +2162,11 @@
           "наказывало",
           "наказывали"
         ]
-      }
+      },
+      "a2": [
+        "Учитель никогда не наказывает учеников, если они говорят правду.",
+        "O'qituvchi o'quvchilar rost gapirsa, ularni hech qachon jazolamaydi."
+      ]
     },
     {
       "w": "наказать",
@@ -1789,7 +2197,11 @@
           "наказало",
           "наказали"
         ]
-      }
+      },
+      "a2": [
+        "Мама наказала брата, потому что он разбил окно мячом.",
+        "Onam ukamni jazoladi, chunki u to'p bilan derazani sindirib qo'ydi."
+      ]
     }
   ],
   "extra": {

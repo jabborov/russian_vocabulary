@@ -14,7 +14,11 @@
         "Samolyotga chiqish joyi qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Выход на посадку изменили, и нам пришлось быстро идти в другой конец.",
+        "Chiqish joyi o'zgartirildi va biz boshqa tomonga tez yurishga majbur bo'ldik."
+      ]
     },
     {
       "w": "посадочный талон",
@@ -26,7 +30,11 @@
         "Bort talonini ko'rsating, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я распечатал посадочный талон дома, чтобы не стоять в очереди.",
+        "Navbatda turmaslik uchun bortga chiqish talonini uyda chop etdim."
+      ]
     },
     {
       "w": "стойка регистрации",
@@ -38,7 +46,11 @@
         "Ro'yxatdan o'tish peshtaxtasi allaqachon ochiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У стойки регистрации стояла длинная очередь, и мы чуть не опоздали.",
+        "Ro'yxatdan o'tish peshtaxtasida uzun navbat bor edi va biz sal bo'lmasa kechikdik."
+      ]
     },
     {
       "w": "онлайн-регистрация",
@@ -51,7 +63,11 @@
         "Men onlayn ro'yxatdan o'tdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Онлайн-регистрация открывается за сутки до вылета.",
+        "Onlayn ro'yxatdan o'tish uchishdan bir kun oldin ochiladi."
+      ]
     },
     {
       "w": "авиабилет",
@@ -64,7 +80,11 @@
         "Men Moskvaga aviachipta sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Авиабилеты в Стамбул летом стоят намного дороже, чем зимой.",
+        "Istanbulga aviachiptalar yozda qishdagidan ancha qimmat turadi."
+      ]
     },
     {
       "w": "авиакомпания",
@@ -77,7 +97,11 @@
         "Bu yaxshi aviakompaniya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Авиакомпания потеряла мой чемодан, но через два дня его нашли.",
+        "Aviakompaniya chamadonimni yo'qotib qo'ydi, lekin ikki kundan keyin topishdi."
+      ]
     },
     {
       "w": "лётчик",
@@ -92,7 +116,11 @@
       "syn": [
         "пилот"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве Алишер мечтал стать лётчиком, как его дедушка.",
+        "Bolaligida Alisher bobosiga o'xshab uchuvchi bo'lishni orzu qilgan."
+      ]
     },
     {
       "w": "стюардесса",
@@ -105,7 +133,11 @@
         "Styuardessa suv olib keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стюардесса попросила всех пассажиров пристегнуть ремни.",
+        "Styuardessa barcha yo'lovchilardan kamarlarni taqishni so'radi."
+      ]
     },
     {
       "w": "стюард",
@@ -120,7 +152,11 @@
       "syn": [
         "бортпроводник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стюард принёс мне одеяло, потому что в салоне было холодно.",
+        "Styuard menga adyol olib keldi, chunki salonda sovuq edi."
+      ]
     },
     {
       "w": "бортпроводник",
@@ -135,7 +171,11 @@
       "syn": [
         "стюард"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бортпроводники показали, как надевать спасательный жилет.",
+        "Bort kuzatuvchilari qutqaruv nimchasini qanday kiyishni ko'rsatishdi."
+      ]
     },
     {
       "w": "командир экипажа",
@@ -147,7 +187,11 @@
         "Ekipaj komandiri gapiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Командир экипажа сообщил, что мы приземлимся на двадцать минут раньше.",
+        "Ekipaj komandiri yigirma daqiqa oldin qo'nishimizni ma'lum qildi."
+      ]
     },
     {
       "w": "диспетчер",
@@ -160,7 +204,11 @@
         "Dispetcher uchuvchi bilan gaplashyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Диспетчер разрешил самолёту взлёт только через полчаса.",
+        "Dispetcher samolyotga faqat yarim soatdan keyin uchishga ruxsat berdi."
+      ]
     },
     {
       "w": "таможенник",
@@ -173,7 +221,11 @@
         "Bojxonachi chamadonimni ochdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Таможенник спросил, сколько денег я везу с собой.",
+        "Bojxona xodimi o'zim bilan qancha pul olib ketayotganimni so'radi."
+      ]
     },
     {
       "w": "место у окна",
@@ -185,7 +237,11 @@
         "Men deraza yonidagi joyni xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выбрал место у окна, чтобы посмотреть на горы сверху.",
+        "Tog'larni yuqoridan tomosha qilish uchun deraza yonidagi joyni tanladim."
+      ]
     },
     {
       "w": "проход",
@@ -198,7 +254,11 @@
         "Mening joyim yo'lak yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Место у прохода удобнее, если в полёте часто вставать.",
+        "Agar parvozda tez-tez turish kerak bo'lsa, yo'lak yonidagi joy qulayroq."
+      ]
     },
     {
       "w": "взлёт",
@@ -213,6 +273,10 @@
       "syn": [],
       "ant": [
         "посадка"
+      ],
+      "a2": [
+        "Во время взлёта у меня всегда закладывает уши.",
+        "Uchish paytida doim qulog'im bitib qoladi."
       ]
     },
     {
@@ -230,6 +294,10 @@
       ],
       "ant": [
         "взлёт"
+      ],
+      "a2": [
+        "После приземления пассажиры начали аплодировать пилотам.",
+        "Qo'nishdan keyin yo'lovchilar uchuvchilarga qarsak chala boshlashdi."
       ]
     },
     {
@@ -243,7 +311,11 @@
         "Reys kechikib keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за задержки рейса мы пропустили стыковку в Москве.",
+        "Reys kechikkani sababli Moskvadagi ulanish reysiga ulgurmadik."
+      ]
     },
     {
       "w": "ручная кладь",
@@ -255,7 +327,11 @@
         "Menda faqat qo'l yuki bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ручная кладь не должна весить больше семи килограммов.",
+        "Qo'l yuki yetti kilogrammdan ortiq bo'lmasligi kerak."
+      ]
     },
     {
       "w": "перевес",
@@ -268,7 +344,11 @@
         "Ortiqcha vazn uchun to'lash kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы переложили вещи в другую сумку, чтобы не платить за перевес.",
+        "Ortiqcha vazn uchun to'lamaslik uchun narsalarni boshqa sumkaga o'tkazdik."
+      ]
     },
     {
       "w": "багажная лента",
@@ -280,7 +360,11 @@
         "Chamadonlar bagaj lentasida kelyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго стояли у багажной ленты, но мой чемодан так и не появился.",
+        "Bagaj lentasi yonida uzoq turdik, lekin chamadonim baribir ko'rinmadi."
+      ]
     },
     {
       "w": "багажная тележка",
@@ -292,7 +376,11 @@
         "Bagaj aravachasini ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил все чемоданы на багажную тележку и пошёл к выходу.",
+        "Barcha chamadonlarni bagaj aravachasiga qo'yib, chiqishga yo'l oldim."
+      ]
     },
     {
       "w": "багажная полка",
@@ -304,7 +392,11 @@
         "Sumkani yuk javoniga qo'ying."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Багажная полка над моим местом уже была занята.",
+        "Joyim ustidagi bagaj javoni allaqachon band edi."
+      ]
     },
     {
       "w": "выдача багажа",
@@ -316,7 +408,11 @@
         "Biz bagaj berish joyida kutyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Выдача багажа заняла почти час, потому что прилетело три рейса.",
+        "Bagajni berish deyarli bir soat oldi, chunki uchta reys qo'ngan edi."
+      ]
     },
     {
       "w": "паспортный контроль",
@@ -328,7 +424,11 @@
         "Biz pasport nazoratidan o'tdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На паспортном контроле меня спросили, зачем я приехал.",
+        "Pasport nazoratida mendan nima uchun kelganimni so'rashdi."
+      ]
     },
     {
       "w": "досмотр",
@@ -341,7 +441,11 @@
         "Hamma yo'lovchilar ko'rikdan o'tadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На досмотре мне пришлось снять ремень и обувь.",
+        "Ko'rikda kamarimni va poyabzalimni yechishga to'g'ri keldi."
+      ]
     },
     {
       "w": "табло",
@@ -354,7 +458,11 @@
         "Tabloga qara."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На табло написали, что наш рейс задерживается на час.",
+        "Tabloda reysimiz bir soatga kechikayotgani yozildi."
+      ]
     },
     {
       "w": "транзит",
@@ -367,7 +475,11 @@
         "Men Moskva orqali tranzit uchyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если лететь транзитом, билет будет дешевле, но дорога дольше.",
+        "Agar tranzit orqali uchsang, chipta arzonroq, lekin yo'l uzoqroq bo'ladi."
+      ]
     },
     {
       "w": "прямой рейс",
@@ -379,7 +491,11 @@
         "Toshkentga to'g'ridan-to'g'ri reys bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прямой рейс в Сеул стоит дороже, но экономит много времени.",
+        "Seulga to'g'ridan-to'g'ri reys qimmatroq, lekin ko'p vaqtni tejaydi."
+      ]
     },
     {
       "w": "бизнес-класс",
@@ -392,7 +508,11 @@
         "Biz biznes-klassda uchdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В бизнес-классе кресла шире, а еда гораздо вкуснее.",
+        "Biznes-klassda o'rindiqlar kengroq, ovqat esa ancha mazaliroq."
+      ]
     },
     {
       "w": "эконом-класс",
@@ -405,7 +525,11 @@
         "Ekonom-klass chiptasi arzonroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В эконом-классе было тесно, но полёт прошёл спокойно.",
+        "Ekonom-klassda tor edi, lekin parvoz tinch o'tdi."
+      ]
     },
     {
       "w": "шасси",
@@ -418,7 +542,11 @@
         "Samolyot shassini chiqardi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед посадкой мы услышали, как самолёт выпускает шасси.",
+        "Qo'nishdan oldin samolyot shassisini chiqarayotganini eshitdik."
+      ]
     },
     {
       "w": "штурвал",
@@ -431,7 +559,11 @@
         "Uchuvchi shturvalni ushlab turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На экскурсии в музее сын подержал настоящий штурвал самолёта.",
+        "Muzeydagi ekskursiyada o'g'lim samolyotning haqiqiy shturvalini ushlab ko'rdi."
+      ]
     },
     {
       "w": "турбулентность",
@@ -444,7 +576,11 @@
         "Samolyot chayqalishga tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда началась турбулентность, стюардессы перестали разносить напитки.",
+        "Turbulentlik boshlanganda styuardessalar ichimlik tarqatishni to'xtatishdi."
+      ]
     },
     {
       "w": "трап",
@@ -457,7 +593,11 @@
         "Yo'lovchilar trapdan tushyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока мы спускались по трапу, начался сильный дождь.",
+        "Trapdan tushayotganimizda kuchli yomg'ir boshlandi."
+      ]
     },
     {
       "w": "взлётная полоса",
@@ -469,7 +609,11 @@
         "Samolyot uchish-qo'nish yo'lagida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самолёт долго ехал по взлётной полосе, прежде чем взлететь.",
+        "Samolyot havoga ko'tarilishdan oldin uchish-qo'nish yo'lagida uzoq yurdi."
+      ]
     },
     {
       "w": "кабина",
@@ -482,7 +626,11 @@
         "Uchuvchilar kabinada o'tirishadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После полёта пилот разрешил детям зайти в кабину.",
+        "Parvozdan keyin uchuvchi bolalarga kabinaga kirishga ruxsat berdi."
+      ]
     },
     {
       "w": "борт",
@@ -495,7 +643,11 @@
         "Bortga xush kelibsiz!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На борту самолёта нельзя курить и пользоваться зажигалкой.",
+        "Samolyot bortida chekish va zajigalkadan foydalanish mumkin emas."
+      ]
     },
     {
       "w": "кислородная маска",
@@ -507,7 +659,11 @@
         "Kislorod niqobini taqing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сначала наденьте кислородную маску на себя, а потом на ребёнка.",
+        "Avval kislorod niqobini o'zingizga, keyin bolaga taqing."
+      ]
     },
     {
       "w": "аварийный выход",
@@ -519,7 +675,11 @@
         "Favqulodda chiqish shu yerda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пассажиры у аварийного выхода должны помогать экипажу.",
+        "Favqulodda chiqish yonidagi yo'lovchilar ekipajga yordam berishlari kerak."
+      ]
     },
     {
       "w": "декларация",
@@ -532,7 +692,11 @@
         "Bojxona deklaratsiyasini to'ldiring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы везёте больше десяти тысяч долларов, нужна декларация.",
+        "Agar o'n ming dollardan ko'p olib ketayotgan bo'lsangiz, deklaratsiya kerak."
+      ]
     },
     {
       "w": "контрабанда",
@@ -545,7 +709,11 @@
         "Bojxona kontrabanda topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В чемодане туриста нашли контрабанду, и его задержали.",
+        "Turistning chamadonidan kontrabanda topildi va uni ushlab qolishdi."
+      ]
     },
     {
       "w": "отправление",
@@ -560,6 +728,10 @@
       "syn": [],
       "ant": [
         "прибытие"
+      ],
+      "a2": [
+        "До отправления поезда в аэропорт осталось десять минут.",
+        "Aeroportga poyezd jo'nashiga o'n daqiqa qoldi."
       ]
     },
     {
@@ -573,7 +745,11 @@
         "Samolyot aerodromda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше на месте этого парка был старый аэродром.",
+        "Ilgari bu bog' o'rnida eski aerodrom bo'lgan."
+      ]
     },
     {
       "w": "аэровокзал",
@@ -586,7 +762,11 @@
         "Yangi aerovokzal juda chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новом аэровокзале много кафе и удобных кресел.",
+        "Yangi aerovokzalda ko'plab kafe va qulay o'rindiqlar bor."
+      ]
     },
     {
       "w": "авиалайнер",
@@ -599,7 +779,11 @@
         "Bu yangi avialayner."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот авиалайнер может взять на борт четыреста пассажиров.",
+        "Bu avialayner bortga to'rt yuz yo'lovchini olishi mumkin."
+      ]
     },
     {
       "w": "авиация",
@@ -612,7 +796,11 @@
         "Otam aviatsiyada ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат решил связать жизнь с авиацией и стал инженером.",
+        "Akam hayotini aviatsiya bilan bog'lashga qaror qilib, muhandis bo'ldi."
+      ]
     },
     {
       "w": "дьюти-фри",
@@ -625,7 +813,11 @@
         "Men dyuti-fridan atir sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В дьюти-фри мы купили подарки для коллег, потому что там дешевле.",
+        "Dyuti-fridan hamkasblarimizga sovg'alar oldik, chunki u yerda arzonroq."
+      ]
     },
     {
       "w": "зал ожидания",
@@ -637,7 +829,11 @@
         "Biz kutish zalida o'tiribmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В зале ожидания было много людей, и мы не нашли свободных мест.",
+        "Kutish zalida odam ko'p edi va bo'sh joy topa olmadik."
+      ]
     },
     {
       "w": "встречающий",
@@ -650,7 +846,11 @@
         "Kutib oluvchilar chiqish oldida kutishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Встречающие стояли с цветами и табличками с именами.",
+        "Kutib oluvchilar gullar va ismlar yozilgan taxtachalar bilan turishardi."
+      ]
     },
     {
       "w": "аэроэкспресс",
@@ -663,7 +863,11 @@
         "Biz aeroekspressda bordik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На аэроэкспрессе можно доехать до центра за полчаса.",
+        "Aeroekspressda markazgacha yarim soatda yetib borish mumkin."
+      ]
     },
     {
       "w": "трансфер",
@@ -676,7 +880,11 @@
         "Mehmonxona bizga transfer buyurtma qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Трансфер из аэропорта в отель входит в цену тура.",
+        "Aeroportdan mehmonxonagacha transfer tur narxiga kiradi."
+      ]
     },
     {
       "w": "пункт назначения",
@@ -688,7 +896,11 @@
         "Biz manzilga yetib keldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы прибыли в пункт назначения поздно ночью, но таксист нас ждал.",
+        "Manzilga kech tunda yetib keldik, lekin taksichi bizni kutib turgan edi."
+      ]
     },
     {
       "w": "часовой пояс",
@@ -700,7 +912,11 @@
         "Bu yerda boshqa soat mintaqasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за другого часового пояса я два дня не мог нормально спать.",
+        "Boshqa vaqt mintaqasi sababli ikki kun normal uxlay olmadim."
+      ]
     },
     {
       "w": "сдать багаж",
@@ -712,7 +928,11 @@
         "Avval bagajni topshirish kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нам нужно сдать багаж за сорок минут до вылета.",
+        "Biz bagajni uchishdan qirq daqiqa oldin topshirishimiz kerak."
+      ]
     },
     {
       "w": "пассажирский",
@@ -724,7 +944,11 @@
         "Bu katta yo'lovchi samolyoti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пассажирский самолёт сел в Ташкенте, несмотря на сильный ветер.",
+        "Yo'lovchi samolyoti kuchli shamolga qaramay Toshkentga qo'ndi."
+      ]
     },
     {
       "w": "бортовой",
@@ -736,7 +960,11 @@
         "Samolyotdagi ovqat mazali edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бортовое питание на коротких рейсах обычно не дают.",
+        "Qisqa reyslarda bortda ovqat odatda berilmaydi."
+      ]
     },
     {
       "w": "багажный",
@@ -748,7 +976,11 @@
         "Bagaj zali qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Багажное отделение самолёта находится под салоном.",
+        "Samolyotning bagaj bo'limi salon ostida joylashgan."
+      ]
     },
     {
       "w": "таможенный",
@@ -760,7 +992,11 @@
         "Bojxona nazorati tez o'tdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Таможенные правила в каждой стране немного отличаются.",
+        "Bojxona qoidalari har bir mamlakatda biroz farq qiladi."
+      ]
     },
     {
       "w": "беспошлинный",
@@ -772,7 +1008,11 @@
         "Bu bojsiz do'kon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В беспошлинном магазине духи стоят дешевле, чем в городе.",
+        "Bojsiz do'konda atirlar shahardagidan arzonroq turadi."
+      ]
     },
     {
       "w": "отменённый",
@@ -784,7 +1024,11 @@
         "Bizning reysimiz bekor qilindi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пассажирам отменённого рейса дали бесплатную гостиницу.",
+        "Bekor qilingan reys yo'lovchilariga bepul mehmonxona berishdi."
+      ]
     },
     {
       "w": "чартерный",
@@ -796,7 +1040,11 @@
         "Biz charter reys bilan uchdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чартерные рейсы летают в Анталию только летом.",
+        "Charter reyslar Antaliyaga faqat yozda uchadi."
+      ]
     },
     {
       "w": "воздушный",
@@ -808,7 +1056,11 @@
         "Samolyot — bu havo transporti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Воздушный транспорт быстрее, но поезд дешевле.",
+        "Havo transporti tezroq, lekin poyezd arzonroq."
+      ]
     },
     {
       "w": "авиарейс",
@@ -821,7 +1073,11 @@
         "Toshkentga aviareys kechikyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все авиарейсы сегодня задерживаются из-за сильного тумана.",
+        "Kuchli tuman sababli bugun barcha aviareyslar kechikmoqda."
+      ]
     },
     {
       "w": "второй пилот",
@@ -833,7 +1089,11 @@
         "Ikkinchi uchuvchi komandirga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока командир отдыхал, самолётом управлял второй пилот.",
+        "Komandir dam olayotganda samolyotni ikkinchi uchuvchi boshqardi."
+      ]
     },
     {
       "w": "штурман",
@@ -846,7 +1106,11 @@
         "Shturman xaritaga qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше в экипаже был штурман, а сейчас его работу делает компьютер.",
+        "Ilgari ekipajda shturman bo'lardi, hozir esa uning ishini kompyuter bajaradi."
+      ]
     },
     {
       "w": "авиапассажир",
@@ -859,7 +1123,11 @@
         "Aviayo'lovchilar samolyotga chiqishni kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Авиапассажиры должны приезжать в аэропорт за два часа до вылета.",
+        "Aviayo'lovchilar aeroportga uchishdan ikki soat oldin kelishlari kerak."
+      ]
     },
     {
       "w": "номер рейса",
@@ -871,7 +1139,11 @@
         "Reysingiz raqami qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я написал брату номер рейса, чтобы он встретил меня.",
+        "Meni kutib olishi uchun akamga reys raqamini yozdim."
+      ]
     },
     {
       "w": "откидной столик",
@@ -883,7 +1155,11 @@
         "Yig'ma stolchani ko'taring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я поставил чай на откидной столик и открыл книгу.",
+        "Choyni yig'ma stolchaga qo'yib, kitobni ochdim."
+      ]
     },
     {
       "w": "спинка кресла",
@@ -895,7 +1171,11 @@
         "O'rindiq suyanchig'ini ko'taring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не откидывайте спинку кресла, когда пассажир сзади ест.",
+        "Orqadagi yo'lovchi ovqatlanayotganda o'rindiq suyanchig'ini orqaga yotqizmang."
+      ]
     },
     {
       "w": "шторка",
@@ -908,7 +1188,11 @@
         "Illyuminator pardachasini oching."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я закрыл шторку, потому что солнце светило мне в глаза.",
+        "Pardani yopdim, chunki quyosh ko'zimga tushayotgan edi."
+      ]
     },
     {
       "w": "высота полёта",
@@ -920,7 +1204,11 @@
         "Parvoz balandligi — o'n kilometr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда самолёт набрал высоту полёта, нам разрешили встать.",
+        "Samolyot parvoz balandligini olgach, bizga turishga ruxsat berishdi."
+      ]
     },
     {
       "w": "воздушная яма",
@@ -932,7 +1220,11 @@
         "Samolyot havo chuquriga tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда самолёт попал в воздушную яму, многие пассажиры испугались.",
+        "Samolyot havo chuquriga tushganda ko'p yo'lovchilar qo'rqib ketishdi."
+      ]
     },
     {
       "w": "гигиенический пакет",
@@ -944,7 +1236,11 @@
         "Gigiyenik paket cho'ntakda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вам станет плохо, используйте гигиенический пакет.",
+        "Agar ahvolingiz yomonlashsa, gigiyenik paketdan foydalaning."
+      ]
     },
     {
       "w": "металлоискатель",
@@ -957,7 +1253,11 @@
         "Metall izlagichdan o'ting."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Металлоискатель зазвенел, потому что я забыл ключи в кармане.",
+        "Metall detektori jiringladi, chunki kalitlarni cho'ntagimda unutib qoldirgan edim."
+      ]
     },
     {
       "w": "зелёный коридор",
@@ -969,7 +1269,11 @@
         "Biz yashil yo'lakdan o'tdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У нас не было ничего запрещённого, поэтому мы пошли в зелёный коридор.",
+        "Bizda hech qanday taqiqlangan narsa yo'q edi, shuning uchun yashil yo'lakka bordik."
+      ]
     },
     {
       "w": "красный коридор",
@@ -981,7 +1285,11 @@
         "Deklaratsiya bilan qizil yo'lakka boring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если нужно декларировать вещи, проходите через красный коридор.",
+        "Agar narsalarni deklaratsiya qilish kerak bo'lsa, qizil yo'lakdan o'ting."
+      ]
     },
     {
       "w": "багажная квитанция",
@@ -993,7 +1301,11 @@
         "Bagaj kvitansiyasini yo'qotmang."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без багажной квитанции было трудно найти потерянный чемодан.",
+        "Bagaj kvitansiyasisiz yo'qolgan chamadonni topish qiyin edi."
+      ]
     },
     {
       "w": "норма багажа",
@@ -1005,7 +1317,11 @@
         "Bagaj me'yori — yigirma kilogramm."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Норма багажа у этой авиакомпании меньше, чем у других.",
+        "Bu aviakompaniyaning bagaj me'yori boshqalarnikidan kamroq."
+      ]
     },
     {
       "w": "ручной багаж",
@@ -1019,7 +1335,11 @@
       "syn": [
         "ручная кладь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жидкости в ручном багаже должны быть не больше ста миллилитров.",
+        "Qo'l yukidagi suyuqliklar yuz millilitrdan ko'p bo'lmasligi kerak."
+      ]
     },
     {
       "w": "негабаритный багаж",
@@ -1031,7 +1351,11 @@
         "Velosiped — bu katta o'lchamli bagaj."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За негабаритный багаж нам пришлось заплатить отдельно.",
+        "Katta o'lchamli bagaj uchun alohida to'lashga majbur bo'ldik."
+      ]
     },
     {
       "w": "зал вылета",
@@ -1043,7 +1367,11 @@
         "Jo'nash zali ikkinchi qavatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поднялись в зал вылета и сразу нашли нашу стойку.",
+        "Uchish zaliga ko'tarilib, darhol peshtaxtamizni topdik."
+      ]
     },
     {
       "w": "зал прилёта",
@@ -1055,7 +1383,11 @@
         "Onam kelish zalida kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора ждала подругу в зале прилёта больше часа.",
+        "Nigora dugonasini kelish zalida bir soatdan ko'proq kutdi."
+      ]
     },
     {
       "w": "нелётная погода",
@@ -1067,7 +1399,11 @@
         "Bugun parvozga yaroqsiz ob-havo."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за нелётной погоды мы провели ночь в аэропорту.",
+        "Uchib bo'lmaydigan ob-havo tufayli tunni aeroportda o'tkazdik."
+      ]
     },
     {
       "w": "стыковка",
@@ -1080,7 +1416,11 @@
         "Reyslar orasidagi ulanishimiz qisqa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стыковка в Стамбуле была всего час, и мы бежали к выходу.",
+        "Istanbuldagi ulanish bor-yo'g'i bir soat edi va biz chiqish joyiga yugurdik."
+      ]
     },
     {
       "w": "авиаперелёт",
@@ -1095,7 +1435,11 @@
       "syn": [
         "полёт"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Авиаперелёт из Ташкента в Нью-Йорк занимает больше двенадцати часов.",
+        "Toshkentdan Nyu-Yorkka aviaparvoz o'n ikki soatdan ko'proq davom etadi."
+      ]
     },
     {
       "w": "лётное поле",
@@ -1107,7 +1451,11 @@
         "Avtobus uchish maydonida ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из окна терминала было видно всё лётное поле.",
+        "Terminal derazasidan butun uchish maydoni ko'rinib turardi."
+      ]
     },
     {
       "w": "телетрап",
@@ -1120,7 +1468,11 @@
         "Biz teletrap orqali chiqdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Телетрап удобнее автобуса, особенно когда идёт дождь.",
+        "Teletrap avtobusdan qulayroq, ayniqsa yomg'ir yog'ayotganda."
+      ]
     },
     {
       "w": "аварийная посадка",
@@ -1132,7 +1484,11 @@
         "Samolyot favqulodda qo'ndi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пилоты спокойно совершили аварийную посадку, и никто не пострадал.",
+        "Uchuvchilar xotirjam holda favqulodda qo'nishni amalga oshirishdi va hech kim jabrlanmadi."
+      ]
     },
     {
       "w": "авиакатастрофа",
@@ -1145,7 +1501,11 @@
         "Aviahalokatlar juda kam bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Статистика показывает, что авиакатастрофы случаются реже, чем аварии на дорогах.",
+        "Statistika aviahalokatlar yo'l avariyalaridan kamroq sodir bo'lishini ko'rsatadi."
+      ]
     },
     {
       "w": "аэрофобия",
@@ -1158,7 +1518,11 @@
         "Singlimda uchishdan qo'rqish bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за аэрофобии мой друг ездит в Москву только на поезде.",
+        "Aerofobiya tufayli do'stim Moskvaga faqat poyezdda boradi."
+      ]
     },
     {
       "w": "фюзеляж",
@@ -1171,7 +1535,11 @@
         "Samolyot fyuzelyaji oq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед полётом техники внимательно осмотрели фюзеляж и крылья.",
+        "Parvozdan oldin texniklar fyuzelyaj va qanotlarni diqqat bilan ko'zdan kechirishdi."
+      ]
     },
     {
       "w": "бизнес-зал",
@@ -1184,7 +1552,11 @@
         "Biz reysni biznes-zalda kutdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В бизнес-зале можно бесплатно поесть и поработать до рейса.",
+        "Biznes-zalda reysgacha bepul ovqatlanish va ishlash mumkin."
+      ]
     },
     {
       "w": "ночной рейс",
@@ -1196,7 +1568,11 @@
         "Men tungi reyslarni yoqtirmayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночной рейс дешевле, но после него я весь день хочу спать.",
+        "Tungi reys arzonroq, lekin undan keyin kun bo'yi uxlagim keladi."
+      ]
     },
     {
       "w": "обратный билет",
@@ -1208,7 +1584,11 @@
         "Men allaqachon qaytish chiptasini oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не купил обратный билет, потому что ещё не знал дату возвращения.",
+        "Qaytish chiptasini olmadim, chunki qaytish sanasini hali bilmas edim."
+      ]
     },
     {
       "w": "туда и обратно",
@@ -1220,7 +1600,11 @@
         "Borish-qaytish chiptasi arzonroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если взять билет туда и обратно, можно сэкономить двадцать процентов.",
+        "Agar borib-kelish chiptasini olsang, yigirma foiz tejash mumkin."
+      ]
     },
     {
       "w": "лётный",
@@ -1232,7 +1616,11 @@
         "Uchuvchi parvoz formasida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя сорок лет проработал в лётном составе.",
+        "Amakim qirq yil uchuvchilar tarkibida ishlagan."
+      ]
     },
     {
       "w": "межконтинентальный",
@@ -1244,7 +1632,11 @@
         "Bu qit'alararo reys."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На межконтинентальных рейсах пассажирам дают два раза горячее питание.",
+        "Qit'alararo reyslarda yo'lovchilarga ikki marta issiq ovqat beriladi."
+      ]
     },
     {
       "w": "беспосадочный",
@@ -1256,7 +1648,11 @@
         "Bu to'xtovsiz parvoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Беспосадочный перелёт удобнее, хотя билет стоит дороже.",
+        "Qo'nishsiz parvoz qulayroq, garchi chipta qimmatroq tursa ham."
+      ]
     },
     {
       "w": "реактивный",
@@ -1268,7 +1664,11 @@
         "Bu reaktiv samolyot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Реактивный самолёт пролетел так низко, что задрожали окна.",
+        "Reaktiv samolyot shunchalik past uchib o'tdiki, derazalar titrab ketdi."
+      ]
     },
     {
       "w": "авиационный",
@@ -1280,7 +1680,11 @@
         "Akam aviatsiya institutida o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После школы Алишер поступил в авиационный колледж.",
+        "Maktabdan keyin Alisher aviatsiya kollejiga o'qishga kirdi."
+      ]
     },
     {
       "w": "регистрироваться",
@@ -1311,7 +1715,11 @@
           "регистрировалось",
           "регистрировались"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили регистрироваться онлайн, чтобы не стоять в очереди.",
+        "Navbatda turmaslik uchun onlayn ro'yxatdan o'tishga qaror qildik."
+      ]
     },
     {
       "w": "прибывать",
@@ -1342,7 +1750,11 @@
           "прибывало",
           "прибывали"
         ]
-      }
+      },
+      "a2": [
+        "Самолёт из Москвы обычно прибывает вовремя, но сегодня опоздал.",
+        "Moskvadan samolyot odatda o'z vaqtida keladi, lekin bugun kechikdi."
+      ]
     },
     {
       "w": "декларировать",
@@ -1373,7 +1785,11 @@
           "декларировало",
           "декларировали"
         ]
-      }
+      },
+      "a2": [
+        "Подарки дешевле определённой суммы декларировать не нужно.",
+        "Muayyan summadan arzon sovg'alarni deklaratsiya qilish shart emas."
+      ]
     },
     {
       "w": "предъявлять",
@@ -1404,7 +1820,11 @@
           "предъявляло",
           "предъявляли"
         ]
-      }
+      },
+      "a2": [
+        "На каждом контроле нам приходилось предъявлять паспорт и билет.",
+        "Har bir nazoratda pasport va chiptani ko'rsatishga to'g'ri kelardi."
+      ]
     },
     {
       "w": "досматривать",
@@ -1435,7 +1855,11 @@
           "досматривало",
           "досматривали"
         ]
-      }
+      },
+      "a2": [
+        "В аэропорту досматривают не только багаж, но и обувь.",
+        "Aeroportda nafaqat bagajni, balki poyabzalni ham ko'zdan kechirishadi."
+      ]
     },
     {
       "w": "досмотреть",
@@ -1466,7 +1890,11 @@
           "досмотрело",
           "досмотрели"
         ]
-      }
+      },
+      "a2": [
+        "Охрана решила досмотреть мой рюкзак ещё раз вручную.",
+        "Qo'riqchilar ryukzagimni yana bir bor qo'lda tekshirishga qaror qilishdi."
+      ]
     },
     {
       "w": "конфисковать",
@@ -1497,7 +1925,11 @@
           "конфисковало",
           "конфисковали"
         ]
-      }
+      },
+      "a2": [
+        "У меня конфисковали бутылку воды, потому что я забыл её выпить.",
+        "Mendan suv shishasini musodara qilishdi, chunki uni ichishni unutib qo'ygan edim."
+      ]
     },
     {
       "w": "ввозить",
@@ -1528,7 +1960,11 @@
           "ввозило",
           "ввозили"
         ]
-      }
+      },
+      "a2": [
+        "Ввозить в страну свежие фрукты без разрешения нельзя.",
+        "Mamlakatga ruxsatsiz yangi meva olib kirish mumkin emas."
+      ]
     },
     {
       "w": "ввезти",
@@ -1559,7 +1995,11 @@
           "ввезло",
           "ввезли"
         ]
-      }
+      },
+      "a2": [
+        "Сколько бутылок вина можно ввезти без пошлины?",
+        "Bojsiz necha shisha vino olib kirish mumkin?"
+      ]
     },
     {
       "w": "провозить",
@@ -1590,7 +2030,11 @@
           "провозило",
           "провозили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше в салоне можно было провозить воду, а теперь нельзя.",
+        "Ilgari salonda suv olib yurish mumkin edi, hozir esa mumkin emas."
+      ]
     },
     {
       "w": "провезти",
@@ -1621,7 +2065,11 @@
           "провезло",
           "провезли"
         ]
-      }
+      },
+      "a2": [
+        "Мне не удалось провезти в ручной клади большой крем.",
+        "Katta kremni qo'l yukida olib o'ta olmadim."
+      ]
     }
   ],
   "extra": {

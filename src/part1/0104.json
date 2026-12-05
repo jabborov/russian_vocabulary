@@ -15,7 +15,11 @@
         "Temir yo'l cho'l orqali o'tadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая железная дорога соединит Ташкент с городами в горах.",
+        "Yangi temir yo'l Toshkentni tog'lardagi shaharlar bilan bog'laydi."
+      ]
     },
     {
       "w": "железнодорожный",
@@ -27,7 +31,11 @@
         "Mana temir yo'l vokzali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Железнодорожный вокзал недавно отремонтировали, и он стал очень красивым.",
+        "Temir yo'l vokzali yaqinda ta'mirlandi va juda chiroyli bo'ldi."
+      ]
     },
     {
       "w": "железнодорожник",
@@ -40,7 +48,11 @@
         "Bobom temir yo'lchi bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой отец работал железнодорожником тридцать лет и знает все станции.",
+        "Otam o'ttiz yil temir yo'lchi bo'lib ishlagan va barcha bekatlarni biladi."
+      ]
     },
     {
       "w": "поезд дальнего следования",
@@ -53,7 +65,11 @@
         "Bu uzoq qatnovli poyezd."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В поезде дальнего следования можно спокойно спать всю ночь.",
+        "Uzoq qatnovli poyezdda butun tun xotirjam uxlash mumkin."
+      ]
     },
     {
       "w": "автобус дальнего следования",
@@ -66,7 +82,11 @@
         "Shaharlararo avtobus kechqurun jo'naydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Автобус дальнего следования дешевле поезда, но едет дольше.",
+        "Shaharlararo avtobus poyezddan arzonroq, lekin uzoqroq yuradi."
+      ]
     },
     {
       "w": "рейсовый автобус",
@@ -79,7 +99,11 @@
         "Qatnov avtobusi Samarqandga boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если опоздаешь на рейсовый автобус, следующий будет только через два часа.",
+        "Agar qatnov avtobusiga kechiksang, keyingisi faqat ikki soatdan keyin bo'ladi."
+      ]
     },
     {
       "w": "междугородный",
@@ -91,7 +115,11 @@
         "Bu shaharlararo avtobus."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Междугородный автобус до Ферганы отправляется каждый час.",
+        "Farg'onaga shaharlararo avtobus har soatda jo'naydi."
+      ]
     },
     {
       "w": "автобусный",
@@ -103,7 +131,11 @@
         "Avtobus chiptasi arzon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Автобусный маршрут изменили, поэтому мы ждали на другой остановке.",
+        "Avtobus yo'nalishi o'zgartirildi, shuning uchun boshqa bekatda kutdik."
+      ]
     },
     {
       "w": "электричка",
@@ -116,7 +148,11 @@
         "Men elektrichkada ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром электричка была полная, и мне пришлось стоять всю дорогу.",
+        "Ertalab elektrichka to'la edi va butun yo'l tik turishimga to'g'ri keldi."
+      ]
     },
     {
       "w": "экспресс",
@@ -129,7 +165,11 @@
         "Ekspress to'xtovsiz yuradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экспресс приехал в Самарканд на час раньше, чем обычный поезд.",
+        "Ekspress Samarqandga oddiy poyezddan bir soat oldin yetib keldi."
+      ]
     },
     {
       "w": "скорый",
@@ -143,7 +183,11 @@
       "syn": [
         "скоростной"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили билеты на скорый поезд, потому что спешили на свадьбу.",
+        "To'yga shoshayotganimiz uchun tez poyezdga chipta oldik."
+      ]
     },
     {
       "w": "скоростной",
@@ -157,7 +201,11 @@
       "syn": [
         "скорый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На скоростном поезде «Афросиаб» можно доехать до Самарканда за два часа.",
+        "«Afrosiyob» tezyurar poyezdida Samarqandga ikki soatda yetib borish mumkin."
+      ]
     },
     {
       "w": "пригородный",
@@ -169,7 +217,11 @@
         "Shahar atrofi poyezdi tez-tez kechikadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пригородные поезда ходят чаще утром, когда люди едут на работу.",
+        "Shahar atrofi poyezdlari ertalab, odamlar ishga ketayotganda tez-tez qatnaydi."
+      ]
     },
     {
       "w": "товарный",
@@ -183,6 +235,10 @@
       "syn": [],
       "ant": [
         "пассажирский"
+      ],
+      "a2": [
+        "Мы стояли у переезда, пока проходил длинный товарный поезд.",
+        "Uzun yuk poyezdi o'tib ketguncha kesishma oldida turdik."
       ]
     },
     {
@@ -196,7 +252,11 @@
         "Bizning vagonimiz beshinchi raqam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго искали свой вагон, потому что поезд был очень длинный.",
+        "O'z vagonimizni uzoq qidirdik, chunki poyezd juda uzun edi."
+      ]
     },
     {
       "w": "спальный вагон",
@@ -209,7 +269,11 @@
         "Biz yotoqli vagonda ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спальный вагон дороже, но там удобнее и тише.",
+        "Yotoqli vagon qimmatroq, lekin u yerda qulayroq va tinchroq."
+      ]
     },
     {
       "w": "общий вагон",
@@ -222,7 +286,11 @@
         "Umumiy vagon eng arzon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В общем вагоне не было свободных мест, и мы ехали стоя.",
+        "Umumiy vagonda bo'sh joy yo'q edi va biz tik turib bordik."
+      ]
     },
     {
       "w": "вагон-ресторан",
@@ -235,7 +303,11 @@
         "Vagon-restoranga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером мы пошли в вагон-ресторан и заказали горячий суп.",
+        "Kechqurun vagon-restoranga borib, issiq sho'rva buyurtma qildik."
+      ]
     },
     {
       "w": "купе",
@@ -248,7 +320,11 @@
         "Biz kupeda ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем купе ехала семья, которая угостила нас самсой.",
+        "Kupemizda bizni somsa bilan mehmon qilgan bir oila ketayotgan edi."
+      ]
     },
     {
       "w": "купейный",
@@ -260,7 +336,11 @@
         "Kupeli vagon qimmatroq turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Купейный вагон был почти пустой, потому что был не сезон.",
+        "Kupeli vagon deyarli bo'sh edi, chunki mavsum emas edi."
+      ]
     },
     {
       "w": "плацкарт",
@@ -273,7 +353,11 @@
         "Platskart kupedan arzonroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты обычно ездят в плацкарте, потому что денег у них мало.",
+        "Talabalar odatda platskartda yurishadi, chunki pullari kam."
+      ]
     },
     {
       "w": "плацкартный",
@@ -285,7 +369,11 @@
         "Men platskart chipta oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В плацкартном вагоне всю ночь кто-то громко разговаривал.",
+        "Platskart vagonda tun bo'yi kimdir baland ovozda gaplashdi."
+      ]
     },
     {
       "w": "постельное бельё",
@@ -298,7 +386,11 @@
         "Provodnik choyshab to'plamini berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Постельное бельё входит в стоимость билета, платить отдельно не нужно.",
+        "Choyshab to'plami chipta narxiga kiradi, alohida to'lash shart emas."
+      ]
     },
     {
       "w": "подстаканник",
@@ -311,7 +403,11 @@
         "Choy stakan tutqichida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Проводница принесла чай в металлическом подстаканнике, как в старых фильмах.",
+        "Provodnitsa xuddi eski filmlardagidek choyni metall stakan tutqichda olib keldi."
+      ]
     },
     {
       "w": "тамбур",
@@ -324,7 +420,11 @@
         "U tamburda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я вышел в тамбур, потому что в купе было очень жарко.",
+        "Kupe juda issiq bo'lgani uchun tamburga chiqdim."
+      ]
     },
     {
       "w": "стоп-кран",
@@ -337,7 +437,11 @@
         "Stop-kranga tegma!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стоп-кран можно трогать только в опасной ситуации.",
+        "Stop-kranni faqat xavfli vaziyatda ushlash mumkin."
+      ]
     },
     {
       "w": "локомотив",
@@ -350,7 +454,11 @@
         "Lokomotiv vagonlarni tortadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На станции к поезду прицепили новый локомотив, и мы поехали дальше.",
+        "Bekatda poyezdga yangi lokomotiv ulandi va biz yo'limizni davom ettirdik."
+      ]
     },
     {
       "w": "паровоз",
@@ -363,7 +471,11 @@
         "Bu juda eski parovoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В музее мы видели старый паровоз, на котором ездил ещё прадедушка.",
+        "Muzeyda katta bobom yurgan eski parovozni ko'rdik."
+      ]
     },
     {
       "w": "тепловоз",
@@ -376,7 +488,11 @@
         "Teplovoz qattiq gudok chalyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тепловоз шумнее электровоза, и его слышно издалека.",
+        "Teplovoz elektrovozdan shovqinliroq va uni uzoqdan eshitish mumkin."
+      ]
     },
     {
       "w": "машинист",
@@ -389,7 +505,11 @@
         "Mashinist poyezdni boshqaryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Машинист затормозил, потому что на рельсах стояла корова.",
+        "Mashinist tormoz berdi, chunki relsda sigir turgan edi."
+      ]
     },
     {
       "w": "проводница",
@@ -402,7 +522,11 @@
         "Provodnitsa vagon eshigini ochdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Проводница разбудила нас за полчаса до нашей станции.",
+        "Provodnitsa bizni bekatimizga yarim soat qolganda uyg'otdi."
+      ]
     },
     {
       "w": "тележка",
@@ -415,7 +539,11 @@
         "Sumkalarni aravachaga qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На вокзале можно взять тележку, если у вас тяжёлые чемоданы.",
+        "Agar chamadonlaringiz og'ir bo'lsa, vokzalda aravacha olish mumkin."
+      ]
     },
     {
       "w": "пассажирка",
@@ -428,7 +556,11 @@
         "Yo'lovchi ayol o'z vagonini qidiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пожилая пассажирка попросила меня помочь поднять сумку на полку.",
+        "Keksa yo'lovchi ayol sumkasini tokchaga ko'tarishga yordam berishimni so'radi."
+      ]
     },
     {
       "w": "провожающий",
@@ -441,7 +573,11 @@
         "Kuzatuvchilar, vagondan chiqing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Провожающие должны выйти из вагона за пять минут до отправления.",
+        "Kuzatuvchilar jo'nashdan besh daqiqa oldin vagondan chiqishlari kerak."
+      ]
     },
     {
       "w": "перрон",
@@ -456,7 +592,11 @@
       "syn": [
         "платформа"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы вышли на перрон, поезд уже стоял у платформы.",
+        "Perronga chiqqanimizda poyezd allaqachon platforma yonida turgan edi."
+      ]
     },
     {
       "w": "рельсы",
@@ -469,7 +609,11 @@
         "Relslar ustida yurma!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие заменили старые рельсы, и поезда стали ехать быстрее.",
+        "Ishchilar eski relslarni almashtirishdi va poyezdlar tezroq yura boshladi."
+      ]
     },
     {
       "w": "шпала",
@@ -482,7 +626,11 @@
         "Ishchilar eski shpalalarni almashtiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше шпалы делали из дерева, а сейчас чаще из бетона.",
+        "Ilgari shpalalarni yog'ochdan yasashardi, hozir esa ko'pincha betondan."
+      ]
     },
     {
       "w": "семафор",
@@ -495,7 +643,11 @@
         "Semafor qizil yonyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поезд остановился, потому что семафор показывал красный сигнал.",
+        "Poyezd to'xtadi, chunki semafor qizil signal ko'rsatayotgan edi."
+      ]
     },
     {
       "w": "шлагбаум",
@@ -508,7 +660,11 @@
         "Shlagbaum yopiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шлагбаум поднялся только после того, как прошёл поезд.",
+        "Shlagbaum faqat poyezd o'tib ketgandan keyin ko'tarildi."
+      ]
     },
     {
       "w": "полустанок",
@@ -521,7 +677,11 @@
         "Poyezd kichik bekatda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поезд остановился на маленьком полустанке, где не было даже кассы.",
+        "Poyezd hatto kassa ham bo'lmagan kichik bekatda to'xtadi."
+      ]
     },
     {
       "w": "автовокзал",
@@ -534,7 +694,11 @@
         "Avtovokzal markazdan uzoqda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "До автовокзала мы доехали на метро, а потом сели в автобус.",
+        "Avtovokzalgacha metroda bordik, keyin avtobusga chiqdik."
+      ]
     },
     {
       "w": "автостанция",
@@ -547,7 +711,11 @@
         "Avtobus avtostansiyada kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На автостанции в Нукусе мы купили билеты до Хивы.",
+        "Nukusdagi avtostansiyada Xivagacha chipta sotib oldik."
+      ]
     },
     {
       "w": "вокзальный",
@@ -559,7 +727,11 @@
         "Biz vokzal kafesida o'tiribmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вокзальные часы показывали, что до поезда осталось десять минут.",
+        "Vokzal soati poyezdgacha o'n daqiqa qolganini ko'rsatardi."
+      ]
     },
     {
       "w": "багажное отделение",
@@ -572,7 +744,11 @@
         "Chamadon yuk bo'limida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Большой чемодан нужно положить в багажное отделение под автобусом.",
+        "Katta chamadonni avtobus ostidagi yuk bo'limiga qo'yish kerak."
+      ]
     },
     {
       "w": "билетная касса",
@@ -585,7 +761,11 @@
         "Chipta kassasi birinchi qavatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Билетная касса открывается в семь, поэтому мы пришли пораньше.",
+        "Chipta kassasi yettida ochiladi, shuning uchun ertaroq keldik."
+      ]
     },
     {
       "w": "билетный",
@@ -597,7 +777,11 @@
         "Chipta avtomati ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Билетный контролёр проверил наши билеты и паспорта.",
+        "Chipta nazoratchisi chiptalarimiz va pasportlarimizni tekshirdi."
+      ]
     },
     {
       "w": "льготный",
@@ -609,7 +793,11 @@
         "Talabaning chiptasi imtiyozli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пенсионеры могут купить льготный билет, если покажут удостоверение.",
+        "Nafaqaxo'rlar guvohnoma ko'rsatsa, imtiyozli chipta sotib olishlari mumkin."
+      ]
     },
     {
       "w": "туда-обратно",
@@ -621,7 +809,11 @@
         "Borib-kelish chiptasini bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Билет туда-обратно стоит дешевле, чем два билета отдельно.",
+        "Borib-kelish chiptasi alohida ikkita chiptadan arzonroq turadi."
+      ]
     },
     {
       "w": "в одну сторону",
@@ -633,7 +825,11 @@
         "Bir tomonga chipta, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я взял билет в одну сторону, потому что ещё не знаю, когда вернусь.",
+        "Bir tomonga chipta oldim, chunki qachon qaytishimni hali bilmayman."
+      ]
     },
     {
       "w": "опоздание",
@@ -648,7 +844,11 @@
       "syn": [
         "задержка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за опоздания поезда мы пропустили автобус до деревни.",
+        "Poyezdning kechikishi sababli qishloqqa ketadigan avtobusdan qolib ketdik."
+      ]
     },
     {
       "w": "высадка",
@@ -661,7 +861,11 @@
         "Yo'lovchilar shu yerda tushadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Высадка пассажиров займёт несколько минут, пожалуйста, подождите.",
+        "Yo'lovchilarni tushirish bir necha daqiqa davom etadi, iltimos, kuting."
+      ]
     },
     {
       "w": "в пути",
@@ -673,7 +877,11 @@
         "Biz ikki kundan beri yo'ldamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы были в пути почти сутки, поэтому очень устали.",
+        "Deyarli bir sutka yo'lda bo'ldik, shuning uchun juda charchadik."
+      ]
     },
     {
       "w": "трогаться",
@@ -704,7 +912,11 @@
           "трогалось",
           "трогались"
         ]
-      }
+      },
+      "a2": [
+        "Не выходи из вагона, когда поезд начинает трогаться.",
+        "Poyezd qo'zg'ala boshlaganda vagondan chiqma."
+      ]
     },
     {
       "w": "тронуться",
@@ -735,7 +947,11 @@
           "тронулось",
           "тронулись"
         ]
-      }
+      },
+      "a2": [
+        "Поезд тронулся, а Алишер ещё стоял на перроне с билетом.",
+        "Poyezd yurib ketdi, Alisher esa hali ham chiptasi bilan perronda turardi."
+      ]
     },
     {
       "w": "пересесть",
@@ -766,7 +982,11 @@
           "пересело",
           "пересели"
         ]
-      }
+      },
+      "a2": [
+        "В Бухаре нам нужно будет пересесть на автобус до Хивы.",
+        "Buxoroda Xivagacha boradigan avtobusga o'tirishimiz kerak bo'ladi."
+      ]
     },
     {
       "w": "предъявить",
@@ -797,7 +1017,11 @@
           "предъявило",
           "предъявили"
         ]
-      }
+      },
+      "a2": [
+        "При посадке нужно предъявить паспорт и электронный билет.",
+        "Poyezdga chiqishda pasport va elektron chiptani ko'rsatish kerak."
+      ]
     },
     {
       "w": "верхняя полка",
@@ -812,6 +1036,10 @@
       "syn": [],
       "ant": [
         "нижняя полка"
+      ],
+      "a2": [
+        "Мне досталась верхняя полка, и я долго не мог на неё залезть.",
+        "Menga ustki tokcha tushdi va uzoq vaqt unga chiqa olmadim."
       ]
     },
     {
@@ -827,6 +1055,10 @@
       "syn": [],
       "ant": [
         "верхняя полка"
+      ],
+      "a2": [
+        "Я отдал свою нижнюю полку бабушке, а сам лёг наверху.",
+        "Pastki tokchamni buvimga berdim, o'zim esa yuqorida yotdim."
       ]
     },
     {
@@ -840,7 +1072,11 @@
         "Mening joyim yon tomonda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Боковое место неудобное, потому что оно короче обычного.",
+        "Yon joy noqulay, chunki u odatdagisidan kaltaroq."
+      ]
     },
     {
       "w": "спальное место",
@@ -853,7 +1089,11 @@
         "Kupeda to'rtta yotoq o'rni bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый пассажир получает спальное место и комплект белья.",
+        "Har bir yo'lovchi yotoq o'rni va choyshab to'plamini oladi."
+      ]
     },
     {
       "w": "номер места",
@@ -866,7 +1106,11 @@
         "Joy raqami chiptada bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Проводник посмотрел на билет и показал нам номер места.",
+        "Provodnik chiptaga qarab, bizga joy raqamini ko'rsatdi."
+      ]
     },
     {
       "w": "номер вагона",
@@ -879,7 +1123,11 @@
         "Vagon raqami qanaqa?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед посадкой проверьте номер вагона, чтобы не ошибиться.",
+        "Adashmaslik uchun chiqishdan oldin vagon raqamini tekshiring."
+      ]
     },
     {
       "w": "откидной",
@@ -891,7 +1139,11 @@
         "Kupeda yig'ma stolcha bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На откидном столике мы разложили хлеб, сыр и фрукты.",
+        "Yig'ma stolchaga non, pishloq va mevalarni qo'ydik."
+      ]
     },
     {
       "w": "подножка",
@@ -904,7 +1156,11 @@
         "Vagon zinasi baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Будьте осторожны, подножка вагона мокрая после дождя.",
+        "Ehtiyot bo'ling, yomg'irdan keyin vagon zinasi ho'l."
+      ]
     },
     {
       "w": "поручень",
@@ -917,7 +1173,11 @@
         "Tutqichdan ushla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда автобус резко затормозил, я крепко держался за поручень.",
+        "Avtobus keskin tormoz berganda, tutqichni mahkam ushlab turdim."
+      ]
     },
     {
       "w": "голова поезда",
@@ -932,6 +1192,10 @@
       "syn": [],
       "ant": [
         "хвост поезда"
+      ],
+      "a2": [
+        "Вагон-ресторан находится в голове поезда, рядом с локомотивом.",
+        "Vagon-restoran poyezd boshida, lokomotiv yonida joylashgan."
       ]
     },
     {
@@ -947,6 +1211,10 @@
       "syn": [],
       "ant": [
         "голова поезда"
+      ],
+      "a2": [
+        "Наш вагон был в хвосте поезда, и мы долго шли по перрону.",
+        "Vagonimiz poyezd oxirida edi va biz perron bo'ylab uzoq yurdik."
       ]
     },
     {
@@ -960,7 +1228,11 @@
         "Poyezd o'n daqiqa to'xtab turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стоянка поезда в Навои будет двадцать минут, можно выйти погулять.",
+        "Navoiyda poyezd yigirma daqiqa to'xtab turadi, chiqib aylanish mumkin."
+      ]
     },
     {
       "w": "электропоезд",
@@ -975,7 +1247,11 @@
       "syn": [
         "электричка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый электропоезд идёт тише и быстрее, чем старая электричка.",
+        "Yangi elektropoyezd eski elektrichkadan sokinroq va tezroq yuradi."
+      ]
     },
     {
       "w": "продажа билетов",
@@ -988,7 +1264,11 @@
         "Chipta sotuvi allaqachon boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продажа билетов на летние поезда начнётся за сорок пять дней.",
+        "Yozgi poyezdlarga chipta sotuvi qirq besh kun oldin boshlanadi."
+      ]
     },
     {
       "w": "электронный билет",
@@ -1001,7 +1281,11 @@
         "Menda elektron chipta bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С электронным билетом не нужно стоять в очереди в кассу.",
+        "Elektron chipta bilan kassa navbatida turish shart emas."
+      ]
     },
     {
       "w": "купить билет",
@@ -1013,7 +1297,11 @@
         "Men chipta sotib olmoqchiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы не смогли купить билет на пятницу, потому что всё было продано.",
+        "Jumaga chipta sotib ololmadik, chunki hammasi sotilib ketgan edi."
+      ]
     },
     {
       "w": "сдать билет",
@@ -1025,7 +1313,11 @@
         "Chiptani qaytarib topshirsa bo'ladimi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если планы изменились, можно сдать билет за день до поездки.",
+        "Agar rejalar o'zgarsa, chiptani safardan bir kun oldin qaytarib topshirish mumkin."
+      ]
     },
     {
       "w": "сесть на поезд",
@@ -1037,7 +1329,11 @@
         "Biz kechqurun poyezdga chiqdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы успели сесть на поезд за минуту до отправления.",
+        "Jo'nashga bir daqiqa qolganda poyezdga chiqishga ulgurdik."
+      ]
     },
     {
       "w": "перевозчик",
@@ -1050,7 +1346,11 @@
         "Bu yaxshi tashuvchi kompaniya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот перевозчик предлагает удобные автобусы с кондиционером и интернетом.",
+        "Bu tashuvchi konditsioner va internetli qulay avtobuslarni taklif qiladi."
+      ]
     },
     {
       "w": "колея",
@@ -1063,7 +1363,11 @@
         "Bu yerda temir yo'l izi keng."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В разных странах колея бывает разной ширины, поэтому меняют колёса.",
+        "Turli mamlakatlarda temir yo'l izi har xil kenglikda bo'ladi, shuning uchun g'ildiraklarni almashtirishadi."
+      ]
     },
     {
       "w": "депо",
@@ -1076,7 +1380,11 @@
         "Poyezd depoga ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После последнего рейса электричка уходит в депо на ночь.",
+        "Oxirgi qatnovdan keyin elektrichka tunash uchun depoga ketadi."
+      ]
     },
     {
       "w": "справочная",
@@ -1089,7 +1397,11 @@
         "Ma'lumotxonadan so'rang."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В справочной нам сказали, что поезд опаздывает на сорок минут.",
+        "Ma'lumotxonada bizga poyezd qirq daqiqa kechikayotganini aytishdi."
+      ]
     },
     {
       "w": "привокзальный",
@@ -1101,7 +1413,11 @@
         "Vokzal oldidagi maydon juda katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На привокзальной площади всегда много такси и продавцов.",
+        "Vokzal oldidagi maydonda doim ko'p taksi va sotuvchilar bo'ladi."
+      ]
     },
     {
       "w": "ночной поезд",
@@ -1114,7 +1430,11 @@
         "Tungi poyezd ertalab keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночной поезд удобен, потому что утром ты уже в другом городе.",
+        "Tungi poyezd qulay, chunki ertalab allaqachon boshqa shahardasan."
+      ]
     },
     {
       "w": "билет на поезд",
@@ -1127,7 +1447,11 @@
         "Men poyezd chiptasini sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Билет на поезд лучше покупать заранее, особенно перед праздниками.",
+        "Poyezd chiptasini, ayniqsa bayramlar oldidan, oldindan olgan yaxshiroq."
+      ]
     },
     {
       "w": "контроль билетов",
@@ -1140,7 +1464,11 @@
         "Vagonda chiptalar nazorati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время контроля билетов я не мог найти свой паспорт.",
+        "Chiptalar nazorati paytida pasportimni topa olmadim."
+      ]
     },
     {
       "w": "начальник поезда",
@@ -1153,7 +1481,11 @@
         "Poyezd boshlig'i vagonlarni aylanyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у вас есть жалоба, обратитесь к начальнику поезда.",
+        "Agar shikoyatingiz bo'lsa, poyezd boshlig'iga murojaat qiling."
+      ]
     },
     {
       "w": "место у прохода",
@@ -1166,7 +1498,11 @@
         "Mening joyim yo'lak yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я всегда выбираю место у прохода, чтобы было удобно выходить.",
+        "Chiqish qulay bo'lishi uchun doim yo'lak yonidagi joyni tanlayman."
+      ]
     },
     {
       "w": "стук колёс",
@@ -1179,7 +1515,11 @@
         "Men g'ildiraklar taqillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Под стук колёс я быстро уснул и проснулся уже утром.",
+        "G'ildiraklar taqillashi ostida tez uxlab qoldim va ertalab uyg'ondim."
+      ]
     },
     {
       "w": "железнодорожный переезд",
@@ -1192,7 +1532,11 @@
         "Mashina temir yo'l kesishmasi oldida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед железнодорожным переездом водитель остановился и посмотрел по сторонам.",
+        "Temir yo'l kesishmasi oldida haydovchi to'xtab, atrofga qaradi."
+      ]
     },
     {
       "w": "станция назначения",
@@ -1205,7 +1549,11 @@
         "Qaysi bekatga borasiz?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда поезд прибудет на станцию назначения, проводник вас предупредит.",
+        "Poyezd borish bekatiga yetib kelganda, provodnik sizni ogohlantiradi."
+      ]
     },
     {
       "w": "время в пути",
@@ -1218,7 +1566,11 @@
         "Yo'lda besh soat ketadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Время в пути на скоростном поезде стало в два раза меньше.",
+        "Tezyurar poyezdda yo'ldagi vaqt ikki baravar qisqardi."
+      ]
     },
     {
       "w": "водитель автобуса",
@@ -1231,7 +1583,11 @@
         "Avtobus haydovchisi chiptalarni tekshiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель автобуса сделал остановку, чтобы пассажиры могли пообедать.",
+        "Avtobus haydovchisi yo'lovchilar tushlik qilishi uchun to'xtadi."
+      ]
     },
     {
       "w": "туристический автобус",
@@ -1244,7 +1600,11 @@
         "Turistik avtobus Xivaga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристический автобус отвёз нас из Самарканда в горы на один день.",
+        "Turistik avtobus bizni bir kunga Samarqanddan tog'larga olib bordi."
+      ]
     },
     {
       "w": "двухэтажный автобус",
@@ -1257,7 +1617,11 @@
         "Biz ikki qavatli avtobusda ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С верхнего этажа двухэтажного автобуса хорошо видно весь город.",
+        "Ikki qavatli avtobusning yuqori qavatidan butun shahar yaxshi ko'rinadi."
+      ]
     },
     {
       "w": "товарный вагон",
@@ -1270,7 +1634,11 @@
         "Yuk vagoni ko'mirga to'la."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В каждом товарном вагоне везли хлопок на фабрику.",
+        "Har bir yuk vagonida fabrikaga paxta olib ketilardi."
+      ]
     },
     {
       "w": "цистерна",
@@ -1283,7 +1651,11 @@
         "Sisternada neft tashiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поезд из двадцати цистерн медленно проехал мимо станции.",
+        "Yigirmata sisternadan iborat poyezd bekat yonidan sekin o'tib ketdi."
+      ]
     },
     {
       "w": "пересадочная станция",
@@ -1296,7 +1668,11 @@
         "Bu o'tish bekati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На пересадочной станции у нас было только пятнадцать минут.",
+        "O'tish bekatida bizda atigi o'n besh daqiqa bor edi."
+      ]
     },
     {
       "w": "конечная станция",
@@ -1309,7 +1685,11 @@
         "Toshkent — oxirgi bekat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не волнуйся, если уснёшь: это конечная станция, и все будут выходить.",
+        "Uxlab qolsang ham xavotir olma: bu oxirgi bekat, hamma tushadi."
+      ]
     },
     {
       "w": "автобусный рейс",
@@ -1322,7 +1702,11 @@
         "Avtobus reysi bekor qilindi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечерний автобусный рейс отменили из-за сильного снега в горах.",
+        "Tog'lardagi kuchli qor sababli kechki avtobus reysi bekor qilindi."
+      ]
     },
     {
       "w": "билет на автобус",
@@ -1335,7 +1719,11 @@
         "Avtobus chiptasi arzon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Билет на автобус можно купить у водителя или в приложении.",
+        "Avtobus chiptasini haydovchidan yoki ilovadan sotib olish mumkin."
+      ]
     },
     {
       "w": "дорожная сумка",
@@ -1348,7 +1736,11 @@
         "Yo'l sumkam og'ir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил в дорожную сумку воду, еду и тёплый свитер.",
+        "Yo'l sumkasiga suv, ovqat va issiq sviter soldim."
+      ]
     },
     {
       "w": "ехать поездом",
@@ -1360,7 +1752,11 @@
         "Biz Xivaga poyezdda ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама не любит летать, поэтому она решила ехать поездом.",
+        "Onam samolyotda uchishni yoqtirmaydi, shuning uchun poyezdda borishga qaror qildi."
+      ]
     },
     {
       "w": "сесть в автобус",
@@ -1372,7 +1768,11 @@
         "Onam avtobusga chiqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы сесть в автобус, мне пришлось бежать через всю площадь.",
+        "Avtobusga chiqish uchun butun maydon bo'ylab yugurishimga to'g'ri keldi."
+      ]
     },
     {
       "w": "опоздать на поезд",
@@ -1384,7 +1784,11 @@
         "Poyezdga kechikma!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы вышли из дома поздно и чуть не опоздали на поезд.",
+        "Uydan kech chiqib, poyezdga kechikishimizga sal qoldi."
+      ]
     },
     {
       "w": "отстать от поезда",
@@ -1396,7 +1800,11 @@
         "U poyezddan qolib ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не уходи далеко на стоянке, иначе можешь отстать от поезда.",
+        "To'xtab turish paytida uzoqqa ketma, aks holda poyezddan qolib ketishing mumkin."
+      ]
     },
     {
       "w": "занять место",
@@ -1408,7 +1816,11 @@
         "Iltimos, menga joy egallab qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора пришла раньше, чтобы занять место у окна для нас обоих.",
+        "Nigora ikkalamiz uchun deraza yonidan joy egallash uchun ertaroq keldi."
+      ]
     },
     {
       "w": "высаживать",
@@ -1439,7 +1851,11 @@
           "высаживало",
           "высаживали"
         ]
-      }
+      },
+      "a2": [
+        "На этой остановке водители не должны высаживать пассажиров.",
+        "Bu bekatda haydovchilar yo'lovchilarni tushirmasliklari kerak."
+      ]
     },
     {
       "w": "высадить",
@@ -1470,7 +1886,11 @@
           "высадило",
           "высадили"
         ]
-      }
+      },
+      "a2": [
+        "Попроси водителя высадить нас у базара, а не на автовокзале.",
+        "Haydovchidan bizni avtovokzalda emas, bozor oldida tushirib qo'yishni so'ra."
+      ]
     }
   ],
   "extra": {}

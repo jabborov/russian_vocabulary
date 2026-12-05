@@ -15,7 +15,11 @@
         "Biz restoranga ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На юбилей отца мы заказали большой стол в ресторане.",
+        "Otamning yubileyiga restorandan katta stol buyurtma qildik."
+      ]
     },
     {
       "w": "кафе",
@@ -28,7 +32,11 @@
         "Bu kafe juda shinam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После работы мы с коллегами часто заходим в кафе на углу.",
+        "Ishdan keyin hamkasblarim bilan tez-tez burchakdagi kafega kiramiz."
+      ]
     },
     {
       "w": "столовая",
@@ -41,7 +49,11 @@
         "Biz yemakxonada tushlik qilamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В студенческой столовой еда дешевле, чем в кафе.",
+        "Talabalar yemakxonasida ovqat kafedagidan arzonroq."
+      ]
     },
     {
       "w": "кофейня",
@@ -54,7 +66,11 @@
         "Qahvaxona uyning yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новой кофейне можно работать за ноутбуком весь день.",
+        "Yangi qahvaxonada kun bo'yi noutbukda ishlash mumkin."
+      ]
     },
     {
       "w": "чайхана",
@@ -67,7 +83,11 @@
         "Choyxonada mazali palov bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По пятницам мужчины из нашей махалли собираются в чайхане.",
+        "Juma kunlari mahallamiz erkaklari choyxonada yig'ilishadi."
+      ]
     },
     {
       "w": "меню",
@@ -80,7 +100,11 @@
         "Menyuni olib keling, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В меню было так много блюд, что мы долго не могли выбрать.",
+        "Menyuda shunchalik ko'p taom bor ediki, uzoq vaqt tanlay olmadik."
+      ]
     },
     {
       "w": "официант",
@@ -93,7 +117,11 @@
         "Ofitsiant choy olib kelyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Официант забыл про наш заказ, и мы ждали сорок минут.",
+        "Ofitsiant buyurtmamizni unutib qo'ydi va biz qirq daqiqa kutdik."
+      ]
     },
     {
       "w": "официантка",
@@ -106,7 +134,11 @@
         "Ofitsiantka juda xushmuomala."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Официантка посоветовала нам попробовать местный десерт.",
+        "Ofitsiantka bizga mahalliy shirinlikni tatib ko'rishni maslahat berdi."
+      ]
     },
     {
       "w": "счёт",
@@ -119,7 +151,11 @@
         "Hisobni olib keling, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда официант принёс счёт, Алишер сказал, что заплатит за всех.",
+        "Ofitsiant hisobni olib kelganda, Alisher hamma uchun o'zi to'lashini aytdi."
+      ]
     },
     {
       "w": "чаевые",
@@ -132,7 +168,11 @@
         "Biz choychaqa qoldirdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Ташкенте чаевые часто уже включены в счёт.",
+        "Toshkentda choychaqa ko'pincha hisobga allaqachon kiritilgan bo'ladi."
+      ]
     },
     {
       "w": "заказ",
@@ -145,7 +185,11 @@
         "Buyurtmangiz tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ваш заказ будет готов через пятнадцать минут.",
+        "Buyurtmangiz o'n besh daqiqadan keyin tayyor bo'ladi."
+      ]
     },
     {
       "w": "блюдо",
@@ -158,7 +202,11 @@
         "Bu mening sevimli taomim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самое популярное блюдо в этом ресторане — шашлык из баранины.",
+        "Bu restorandagi eng mashhur taom — qo'y go'shtidan shashlik."
+      ]
     },
     {
       "w": "салат",
@@ -171,7 +219,11 @@
         "Men salat xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом я обычно заказываю лёгкий салат вместо горячего.",
+        "Yozda odatda issiq taom o'rniga yengil salat buyurtma qilaman."
+      ]
     },
     {
       "w": "плов",
@@ -184,7 +236,11 @@
         "O'zbek palovi juda mazali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Говорят, что самый вкусный плов готовят утром в Центре плова.",
+        "Eng mazali palov ertalab Osh markazida tayyorlanadi deyishadi."
+      ]
     },
     {
       "w": "шашлык",
@@ -197,7 +253,11 @@
         "Shashlik juda mazali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В выходные мы поехали за город и жарили шашлык у реки.",
+        "Dam olish kunlari shahar tashqarisiga chiqib, daryo bo'yida shashlik pishirdik."
+      ]
     },
     {
       "w": "пицца",
@@ -210,7 +270,11 @@
         "Biz pitsa buyurtma qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если мы закажем две большие пиццы, этого хватит на всех.",
+        "Agar ikkita katta pitsa buyurtma qilsak, hammaga yetadi."
+      ]
     },
     {
       "w": "десерт",
@@ -223,7 +287,11 @@
         "Shirinlikka nima bor?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я так много съел, что на десерт уже не было места.",
+        "Shunchalik ko'p yedimki, shirinlikka joy qolmadi."
+      ]
     },
     {
       "w": "котлета",
@@ -236,7 +304,11 @@
         "Men kotlet olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В школьной столовой мне больше всего нравились котлеты с пюре.",
+        "Maktab oshxonasida menga eng ko'p pyureli kotletlar yoqardi."
+      ]
     },
     {
       "w": "гарнир",
@@ -249,7 +321,11 @@
         "Qanday garnir xohlaysiz?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К рыбе я возьму рис, а не картошку на гарнир.",
+        "Baliqqa garnir sifatida kartoshka emas, guruch olaman."
+      ]
     },
     {
       "w": "порция",
@@ -262,7 +338,11 @@
         "Bir porsiya palov, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Порции в этом кафе такие большие, что одной хватает на двоих.",
+        "Bu kafedagi porsiyalar shunchalik kattaki, bittasi ikki kishiga yetadi."
+      ]
     },
     {
       "w": "столик",
@@ -275,7 +355,11 @@
         "Bu stol bo'shmi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы выбрали столик у окна, откуда видно весь город.",
+        "Biz butun shahar ko'rinadigan deraza yonidagi stolni tanladik."
+      ]
     },
     {
       "w": "посетитель",
@@ -288,7 +372,11 @@
         "Kafeda mijozlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером в пятницу посетителей так много, что нет свободных мест.",
+        "Juma kuni kechqurun mijozlar shunchalik ko'pki, bo'sh joy qolmaydi."
+      ]
     },
     {
       "w": "самса",
@@ -301,7 +389,11 @@
         "Somsa juda issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самсу из тандыра лучше есть горячей, сразу после печи.",
+        "Tandir somsani issiqligida, tandirdan uzilishi bilan yegan yaxshiroq."
+      ]
     },
     {
       "w": "лагман",
@@ -314,7 +406,11 @@
         "Men lag'mon buyurtma qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот повар делает лапшу для лагмана руками, как его дедушка.",
+        "Bu oshpaz lag'mon uchun ugrani bobosi kabi qo'lda tortadi."
+      ]
     },
     {
       "w": "пирожное",
@@ -327,7 +423,11 @@
         "Bu pirojniy juda shirin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора выбрала шоколадное пирожное, а я — фруктовое.",
+        "Nigora shokoladli pirojniyni tanladi, men esa mevalisini."
+      ]
     },
     {
       "w": "соус",
@@ -340,7 +440,11 @@
         "Sous juda achchiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шашлык подают с острым соусом и луком.",
+        "Shashlikni achchiq sous va piyoz bilan tortishadi."
+      ]
     },
     {
       "w": "закуска",
@@ -353,7 +457,11 @@
         "Sizda qanday gazaklar bor?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока мы ждали плов, официант принёс холодные закуски.",
+        "Palovni kutayotganimizda ofitsiant sovuq gazaklar olib keldi."
+      ]
     },
     {
       "w": "гамбургер",
@@ -366,7 +474,11 @@
         "Men gamburger yeyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети попросили гамбургеры, но мы заказали им суп.",
+        "Bolalar gamburger so'rashdi, lekin biz ularga sho'rva buyurtma qildik."
+      ]
     },
     {
       "w": "манты",
@@ -379,7 +491,11 @@
         "Kafeda mazali manti bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Манты в этой чайхане самые большие, которые я видел.",
+        "Bu choyxonadagi mantilar men ko'rganlarning eng kattasi."
+      ]
     },
     {
       "w": "шурпа",
@@ -392,7 +508,11 @@
         "Shurva juda issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой мне больше всего хочется горячей шурпы с лепёшкой.",
+        "Qishda eng ko'p nonli issiq sho'rva yegim keladi."
+      ]
     },
     {
       "w": "обслуживание",
@@ -405,7 +525,11 @@
         "Bu yerda xizmat yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Еда была вкусная, но обслуживание было очень медленным.",
+        "Ovqat mazali edi, lekin xizmat ko'rsatish juda sekin bo'ldi."
+      ]
     },
     {
       "w": "картофель фри",
@@ -418,7 +542,11 @@
         "Men kartoshka fri olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын всегда заказывает картофель фри, даже если он не голодный.",
+        "O'g'lim qorni och bo'lmasa ham, doim kartoshka fri buyurtma qiladi."
+      ]
     },
     {
       "w": "пиццерия",
@@ -431,7 +559,11 @@
         "Pitseriya kechgacha ochiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем районе открылась пиццерия, где пиццу делают при тебе.",
+        "Mahallamizda pitsani ko'z oldingda tayyorlaydigan pitseriya ochildi."
+      ]
     },
     {
       "w": "заказывать",
@@ -462,7 +594,11 @@
           "заказывало",
           "заказывали"
         ]
-      }
+      },
+      "a2": [
+        "Мы всегда заказываем здесь одно и то же, потому что это вкусно.",
+        "Biz bu yerda doim bir xil narsani buyurtma qilamiz, chunki bu mazali."
+      ]
     },
     {
       "w": "приносить",
@@ -493,7 +629,11 @@
           "приносило",
           "приносили"
         ]
-      }
+      },
+      "a2": [
+        "Официант приносил нам горячие лепёшки, пока мы ели плов.",
+        "Biz palov yeyayotganimizda ofitsiant bizga issiq non olib kelib turdi."
+      ]
     },
     {
       "w": "рекомендовать",
@@ -526,7 +666,11 @@
           "рекомендовало",
           "рекомендовали"
         ]
-      }
+      },
+      "a2": [
+        "Друзья рекомендовали нам этот ресторан, и он нам понравился.",
+        "Do'stlarimiz bizga bu restoranni tavsiya qilishdi va u bizga yoqdi."
+      ]
     },
     {
       "w": "обслуживать",
@@ -557,7 +701,11 @@
           "обслуживало",
           "обслуживали"
         ]
-      }
+      },
+      "a2": [
+        "В этом кафе гостей обслуживают быстрее, чем в соседнем.",
+        "Bu kafeda mehmonlarga qo'shnisidagidan tezroq xizmat ko'rsatishadi."
+      ]
     },
     {
       "w": "вегетарианский",
@@ -569,7 +717,11 @@
         "Sizda vegetarian menyu bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра не ест мясо, поэтому мы ищем кафе с вегетарианскими блюдами.",
+        "Opam go'sht yemaydi, shuning uchun go'shtsiz taomlari bor kafe qidiryapmiz."
+      ]
     },
     {
       "w": "фирменный",
@@ -581,7 +733,11 @@
         "Bu bizning maxsus taomimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обязательно попробуйте наш фирменный десерт с орехами и мёдом.",
+        "Bizning yong'oq va asalli maxsus shirinligimizni albatta tatib ko'ring."
+      ]
     },
     {
       "w": "приятного аппетита",
@@ -593,7 +749,11 @@
         "Yoqimli ishtaha, do'stlar!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Официант поставил на стол плов и сказал: «Приятного аппетита!»",
+        "Ofitsiant stolga palovni qo'yib: «Yoqimli ishtaha!» dedi."
+      ]
     },
     {
       "w": "на вынос",
@@ -605,7 +765,11 @@
         "Kofe olib ketishga, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я опаздывал на работу, поэтому взял завтрак на вынос.",
+        "Ishga kechikayotgan edim, shuning uchun nonushtani olib ketish uchun oldim."
+      ]
     },
     {
       "w": "подавать",
@@ -636,7 +800,11 @@
           "подавало",
           "подавали"
         ]
-      }
+      },
+      "a2": [
+        "В чайхане сначала подают чай и лепёшки, а потом плов.",
+        "Choyxonada avval choy va non, keyin esa palov tortiladi."
+      ]
     },
     {
       "w": "кебаб",
@@ -649,7 +817,11 @@
         "Men kabobni non bilan yeyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На вокзале мы быстро съели кебаб, потому что поезд скоро уходил.",
+        "Vokzalda tezgina kabob yedik, chunki poyezd tez orada jo'nab ketardi."
+      ]
     },
     {
       "w": "суши",
@@ -662,7 +834,11 @@
         "Biz sushini yaxshi ko'ramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше я не любил суши, но теперь ем их каждую неделю.",
+        "Avval men sushini yoqtirmasdim, endi esa har hafta yeyman."
+      ]
     },
     {
       "w": "пельмени",
@@ -675,7 +851,11 @@
         "Men chuchvara xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда нет времени готовить, мы варим пельмени из магазина.",
+        "Ovqat tayyorlashga vaqt bo'lmaganda do'kondan olingan chuchvara qaynatamiz."
+      ]
     },
     {
       "w": "бар",
@@ -688,7 +868,11 @@
         "Bar allaqachon yopiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В отеле есть бар, где можно выпить сок или кофе.",
+        "Otelda sharbat yoki qahva ichish mumkin bo'lgan bar bor."
+      ]
     },
     {
       "w": "шаурма",
@@ -701,7 +885,11 @@
         "Shaurma olib ketishga, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После занятий студенты часто покупают шаурму около университета.",
+        "Darsdan keyin talabalar tez-tez universitet yonidan shaurma sotib olishadi."
+      ]
     },
     {
       "w": "шведский стол",
@@ -714,7 +902,11 @@
         "Nonushta — shved stoli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостинице завтрак — шведский стол, поэтому можно взять что хочешь.",
+        "Mehmonxonada nonushta — shved stoli, shuning uchun xohlagan narsangni olish mumkin."
+      ]
     },
     {
       "w": "блин",
@@ -727,7 +919,11 @@
         "Nonushtaga quymoq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Масленицу в этом кафе пекут блины с разной начинкой.",
+        "Maslenitsada bu kafeda turli xil to'ldirilgan quymoqlar pishiriladi."
+      ]
     },
     {
       "w": "омлет",
@@ -740,7 +936,11 @@
         "Men omlet olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы не едите мясо, могу предложить омлет с овощами.",
+        "Agar go'sht yemasangiz, sabzavotli omlet taklif qilishim mumkin."
+      ]
     },
     {
       "w": "бутерброд",
@@ -753,7 +953,11 @@
         "Pishloqli buterbrod bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не успел пообедать и съел только бутерброд с сыром.",
+        "Tushlik qilishga ulgurmadim va faqat pishloqli buterbrod yedim."
+      ]
     },
     {
       "w": "аппетит",
@@ -766,7 +970,11 @@
         "Ishtaham yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После прогулки в горах у всех был отличный аппетит.",
+        "Tog'dagi sayrdan keyin hammaning ishtahasi zo'r edi."
+      ]
     },
     {
       "w": "детское меню",
@@ -778,7 +986,11 @@
         "Sizda bolalar menyusi bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы выбрали это кафе, потому что там есть детское меню и игровая комната.",
+        "Biz bu kafeni tanladik, chunki u yerda bolalar menyusi va o'yin xonasi bor."
+      ]
     },
     {
       "w": "шеф-повар",
@@ -791,7 +1003,11 @@
         "Bosh oshpaz palov tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шеф-повар вышел из кухни и спросил, понравилось ли нам.",
+        "Bosh oshpaz oshxonadan chiqib, bizga yoqqan-yoqmaganini so'radi."
+      ]
     },
     {
       "w": "заведение",
@@ -804,7 +1020,11 @@
         "Bu yaxshi maskan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это заведение работает уже тридцать лет, и его знает весь город.",
+        "Bu maskan o'ttiz yildan beri ishlaydi va uni butun shahar biladi."
+      ]
     },
     {
       "w": "буфет",
@@ -817,7 +1037,11 @@
         "Teatrda bufet bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В антракте мы пошли в буфет и купили сок и пирожные.",
+        "Tanaffusda bufetga borib, sharbat va pirojniy sotib oldik."
+      ]
     },
     {
       "w": "бизнес-ланч",
@@ -830,7 +1054,11 @@
         "Biznes-lanch arzon turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В обед многие сотрудники берут бизнес-ланч, потому что это быстро и недорого.",
+        "Tushlikda ko'p xodimlar biznes-lanch olishadi, chunki bu tez va arzon."
+      ]
     },
     {
       "w": "первое",
@@ -843,7 +1071,11 @@
         "Birinchi taomga bizda borsh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На первое сегодня есть шурпа и суп с лапшой.",
+        "Bugun birinchi taomga sho'rva va ugra oshi bor."
+      ]
     },
     {
       "w": "второе",
@@ -856,7 +1088,11 @@
         "Ikkinchi taomga kotlet olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я съел суп, но на второе у меня уже не было сил.",
+        "Men sho'rvani yedim, lekin ikkinchi taomga kuchim qolmadi."
+      ]
     },
     {
       "w": "основное блюдо",
@@ -869,7 +1105,11 @@
         "Biz asosiy taomni buyurtma qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока мы ели салат, повар готовил основное блюдо.",
+        "Biz salat yeyayotganimizda oshpaz asosiy taomni tayyorlardi."
+      ]
     },
     {
       "w": "горячее",
@@ -882,7 +1122,11 @@
         "Issiq taom o'n daqiqadan keyin bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Официант спросил, когда нести горячее — сейчас или позже.",
+        "Ofitsiant issiq taomni qachon olib kelishni — hozirmi yoki keyinroqmi deb so'radi."
+      ]
     },
     {
       "w": "коктейль",
@@ -895,7 +1139,11 @@
         "Men sutli kokteyl xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В жару дети попросили холодный коктейль с клубникой.",
+        "Issiqda bolalar qulupnayli sovuq kokteyl so'rashdi."
+      ]
     },
     {
       "w": "капучино",
@@ -908,7 +1156,11 @@
         "Bitta kapuchino, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое утро по дороге на работу я покупаю капучино.",
+        "Har kuni ertalab ishga ketayotib kapuchino sotib olaman."
+      ]
     },
     {
       "w": "латте",
@@ -921,7 +1173,11 @@
         "U latte ichyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Латте здесь стоит дороже, чем обычный чёрный кофе.",
+        "Bu yerda latte oddiy qora qahvadan qimmatroq turadi."
+      ]
     },
     {
       "w": "эспрессо",
@@ -934,7 +1190,11 @@
         "Menga kichkina espresso, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец выпил эспрессо, потому что ему нужно было долго ехать.",
+        "Otam espresso ichdi, chunki unga uzoq yo'l yurish kerak edi."
+      ]
     },
     {
       "w": "стейк",
@@ -947,7 +1207,11 @@
         "Men steyk buyurtma qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Официант спросил, как приготовить стейк — хорошо или средне.",
+        "Ofitsiant steykni qanday pishirish kerakligini — to'liq yoki o'rtachami deb so'radi."
+      ]
     },
     {
       "w": "гриль",
@@ -960,7 +1224,11 @@
         "Grilda pishgan baliq juda mazali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Овощи на гриле — хороший гарнир для тех, кто не ест картошку.",
+        "Gril qilingan sabzavotlar — kartoshka yemaydiganlar uchun yaxshi garnir."
+      ]
     },
     {
       "w": "вегетарианец",
@@ -973,7 +1241,11 @@
         "Do'stim — vegetarian."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Так как Алишер вегетарианец, он заказал плов без мяса.",
+        "Alisher vegetarian bo'lgani uchun go'shtsiz palov buyurtma qildi."
+      ]
     },
     {
       "w": "зал",
@@ -986,7 +1258,11 @@
         "Zalda odamlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В большом зале ресторана можно провести свадьбу на двести гостей.",
+        "Restoranning katta zalida ikki yuz mehmonlik to'y o'tkazish mumkin."
+      ]
     },
     {
       "w": "оставить чаевые",
@@ -998,7 +1274,11 @@
         "Biz ofitsiantga choychaqa qoldirdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обслуживание было отличным, поэтому мы решили оставить чаевые.",
+        "Xizmat a'lo darajada edi, shuning uchun choychaqa qoldirishga qaror qildik."
+      ]
     },
     {
       "w": "атмосфера",
@@ -1011,7 +1291,11 @@
         "Bu yerda yoqimli muhit bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нравится это кафе, потому что там тихая и спокойная атмосфера.",
+        "Menga bu kafe yoqadi, chunki u yerda sokin va osoyishta muhit bor."
+      ]
     },
     {
       "w": "отзыв",
@@ -1024,7 +1308,11 @@
         "Men yaxshi sharh yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед тем как пойти в ресторан, я всегда читаю отзывы в интернете.",
+        "Restoranga borishdan oldin doim internetdagi sharhlarni o'qiyman."
+      ]
     },
     {
       "w": "салфетка",
@@ -1037,7 +1325,11 @@
         "Salfetka bering, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Официантка принесла нам ещё салфеток, потому что шашлык был жирный.",
+        "Ofitsiantka bizga yana salfetka olib keldi, chunki shashlik yog'li edi."
+      ]
     },
     {
       "w": "скатерть",
@@ -1050,7 +1342,11 @@
         "Stolda oq dasturxon bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ребёнок пролил сок на белую скатерть, но официант не рассердился.",
+        "Bola oq dasturxonga sharbat to'kib yubordi, lekin ofitsiant jahli chiqmadi."
+      ]
     },
     {
       "w": "зубочистка",
@@ -1063,7 +1359,11 @@
         "Bu yerda tish kavlagich bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После шашлыка папа попросил у официанта зубочистку.",
+        "Shashlikdan keyin dadam ofitsiantdan tish kavlagich so'radi."
+      ]
     },
     {
       "w": "бургер",
@@ -1078,7 +1378,11 @@
       "syn": [
         "гамбургер"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом кафе бургеры больше и вкуснее, чем в других местах.",
+        "Bu kafedagi burgerlar boshqa joylardagidan kattaroq va mazaliroq."
+      ]
     },
     {
       "w": "хот-дог",
@@ -1091,7 +1395,11 @@
         "O'g'lim hot-dog yeyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На стадионе мы купили хот-доги и смотрели матч.",
+        "Stadionda hot-dog sotib olib, o'yinni tomosha qildik."
+      ]
     },
     {
       "w": "ролл",
@@ -1104,7 +1412,11 @@
         "Biz rollar buyurtma qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора научилась сама делать роллы дома.",
+        "Nigora uyda o'zi roll tayyorlashni o'rgandi."
+      ]
     },
     {
       "w": "фастфуд",
@@ -1117,7 +1429,11 @@
         "Fastfud sog'liqqa zararli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если часто есть фастфуд, можно быстро набрать вес.",
+        "Agar tez-tez fastfud yesang, tezda vazn ortishi mumkin."
+      ]
     },
     {
       "w": "закусочная",
@@ -1130,7 +1446,11 @@
         "Yaqinda tamaddixona bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водители такси обедают в маленькой закусочной у вокзала.",
+        "Taksi haydovchilari vokzal yonidagi kichik tamaddixonada tushlik qilishadi."
+      ]
     },
     {
       "w": "банкет",
@@ -1143,7 +1463,11 @@
         "Banket restoranda bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После свадьбы в ресторане будет банкет для всех родственников.",
+        "To'ydan keyin restoranda barcha qarindoshlar uchun ziyofat bo'ladi."
+      ]
     },
     {
       "w": "сервировка",
@@ -1156,7 +1480,11 @@
         "Bu yerda dasturxon chiroyli bezatilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На уроке студенты учились правильной сервировке стола.",
+        "Darsda talabalar dasturxonni to'g'ri bezatishni o'rganishdi."
+      ]
     },
     {
       "w": "добавка",
@@ -1169,7 +1497,11 @@
         "Menga yana solib bera olasizmi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плов был таким вкусным, что я попросил добавку.",
+        "Palov shunchalik mazali ediki, men qo'shimcha porsiya so'radim."
+      ]
     },
     {
       "w": "спагетти",
@@ -1182,7 +1514,11 @@
         "Men spagettini yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В итальянском ресторане я заказал спагетти с томатным соусом.",
+        "Italyan restoranida pomidor sousli spagetti buyurtma qildim."
+      ]
     },
     {
       "w": "паста",
@@ -1195,7 +1531,11 @@
         "Tovuqli pasta juda mazali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Паста с грибами здесь стоит дешевле, чем пицца.",
+        "Bu yerda qo'ziqorinli pasta pitsadan arzonroq turadi."
+      ]
     },
     {
       "w": "пюре",
@@ -1208,7 +1548,11 @@
         "Pyure bilan kotlet, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для маленьких детей повар приготовил мягкое пюре без соли.",
+        "Kichkina bolalar uchun oshpaz tuzsiz yumshoq pyure tayyorladi."
+      ]
     },
     {
       "w": "отбивная",
@@ -1221,7 +1565,11 @@
         "Otbivnoy juda yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отбивную из курицы здесь подают с рисом и салатом.",
+        "Bu yerda tovuq otbivnoyini guruch va salat bilan tortishadi."
+      ]
     },
     {
       "w": "рагу",
@@ -1234,7 +1582,11 @@
         "Bugun bizda sabzavotli dimlama."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы не едите мясо, попробуйте овощное рагу, оно очень вкусное.",
+        "Agar go'sht yemasangiz, sabzavotli raguni tatib ko'ring, u juda mazali."
+      ]
     },
     {
       "w": "жаркое",
@@ -1247,7 +1599,11 @@
         "Qovurdoq sopol idishda tortiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка готовит жаркое из баранины лучше, чем любой ресторан.",
+        "Buvim qo'y go'shtidan qovurdoqni har qanday restorandan yaxshiroq tayyorlaydi."
+      ]
     },
     {
       "w": "сервис",
@@ -1262,7 +1618,11 @@
       "syn": [
         "обслуживание"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Цены здесь немного выше, но и сервис намного лучше.",
+        "Bu yerda narxlar biroz balandroq, lekin xizmat ham ancha yaxshiroq."
+      ]
     },
     {
       "w": "наггетсы",
@@ -1275,7 +1635,11 @@
         "Bolalar naggets buyurtma qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын съел все наггетсы и попросил ещё.",
+        "O'g'lim hamma naggetsni yeb, yana so'radi."
+      ]
     },
     {
       "w": "кофе с собой",
@@ -1287,7 +1651,11 @@
         "Menga olib ketish uchun qahva."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я всегда беру кофе с собой, потому что утром мне некогда сидеть в кафе.",
+        "Men doim qahvani olib ketaman, chunki ertalab kafeda o'tirishga vaqtim yo'q."
+      ]
     },
     {
       "w": "кофе с молоком",
@@ -1299,7 +1667,11 @@
         "Men sutli qahva ichaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше я пил чёрный кофе, а теперь больше люблю кофе с молоком.",
+        "Avval qora qahva ichardim, endi esa sutli qahvani ko'proq yoqtiraman."
+      ]
     },
     {
       "w": "чай с лимоном",
@@ -1311,7 +1683,11 @@
         "Menga limonli choy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня болело горло, официантка принесла мне чай с лимоном и мёдом.",
+        "Tomog'im og'riganda ofitsiantka menga asal qo'shilgan limonli choy olib keldi."
+      ]
     },
     {
       "w": "столик на двоих",
@@ -1323,7 +1699,11 @@
         "Bizga ikki kishilik stol kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я позвонил в ресторан и заказал столик на двоих на восемь часов.",
+        "Restoranga qo'ng'iroq qilib, soat sakkizga ikki kishilik stol band qildim."
+      ]
     },
     {
       "w": "блюдо дня",
@@ -1335,7 +1715,11 @@
         "Bugun kun taomi qanaqa?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Блюдо дня здесь стоит дешевле, и его готовят быстрее.",
+        "Bu yerda kun taomi arzonroq turadi va tezroq tayyorlanadi."
+      ]
     },
     {
       "w": "зарезервированный",
@@ -1347,7 +1731,11 @@
         "Bu stol band qilingan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы хотели сесть у окна, но это был зарезервированный столик.",
+        "Biz deraza yonida o'tirmoqchi edik, lekin bu band qilingan stol edi."
+      ]
     },
     {
       "w": "заказать",
@@ -1378,7 +1766,11 @@
           "заказало",
           "заказали"
         ]
-      }
+      },
+      "a2": [
+        "Давай закажем ещё один чайник чая, пока мы разговариваем.",
+        "Gaplashib o'tirganimizda yana bir choynak choy buyurtma qilaylik."
+      ]
     },
     {
       "w": "принести",
@@ -1409,7 +1801,11 @@
           "принесло",
           "принесли"
         ]
-      }
+      },
+      "a2": [
+        "Не могли бы вы принести нам ещё хлеба и воды?",
+        "Bizga yana non va suv olib kela olasizmi?"
+      ]
     },
     {
       "w": "посоветовать",
@@ -1440,7 +1836,11 @@
           "посоветовало",
           "посоветовали"
         ]
-      }
+      },
+      "a2": [
+        "Официант не смог посоветовать нам ничего без мяса.",
+        "Ofitsiant bizga go'shtsiz hech narsa maslahat bera olmadi."
+      ]
     },
     {
       "w": "подождать",
@@ -1471,7 +1871,11 @@
           "подождало",
           "подождали"
         ]
-      }
+      },
+      "a2": [
+        "Нам пришлось подождать полчаса, потому что все столики были заняты.",
+        "Biz yarim soat kutib turishga majbur bo'ldik, chunki barcha stollar band edi."
+      ]
     }
   ],
   "extra": {

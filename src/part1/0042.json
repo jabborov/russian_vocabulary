@@ -15,7 +15,11 @@
         "Qurilish tez ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Строительство нового моста закончат только в следующем году.",
+        "Yangi ko'prik qurilishi faqat kelasi yili tugaydi."
+      ]
     },
     {
       "w": "постройка",
@@ -28,7 +32,11 @@
         "Bu eski imorat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во дворе у дедушки есть старая постройка, где он хранит инструменты.",
+        "Bobomning hovlisida u asboblarini saqlaydigan eski imorat bor."
+      ]
     },
     {
       "w": "стройматериалы",
@@ -41,7 +49,11 @@
         "Biz qurilish materiallarini sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили все стройматериалы на рынке, потому что там дешевле.",
+        "Barcha qurilish materiallarini bozordan oldik, chunki u yerda arzonroq."
+      ]
     },
     {
       "w": "кирпич",
@@ -54,7 +66,11 @@
         "Uy qizil g'ishtdan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для нового гаража нам понадобится около трёх тысяч кирпичей.",
+        "Yangi garaj uchun bizga taxminan uch ming g'isht kerak bo'ladi."
+      ]
     },
     {
       "w": "цементный",
@@ -66,7 +82,11 @@
         "Bu sement pol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие сделали цементный пол в гараже за один день.",
+        "Ishchilar garajga bir kunda sementli pol qilishdi."
+      ]
     },
     {
       "w": "цемент",
@@ -79,7 +99,11 @@
         "Bizga sement kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если цемента не хватит, мастер завтра купит ещё два мешка.",
+        "Agar sement yetmasa, usta ertaga yana ikki qop sotib oladi."
+      ]
     },
     {
       "w": "бетон",
@@ -92,7 +116,11 @@
         "Beton tez quriydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бетон должен сохнуть несколько дней, поэтому работу остановили.",
+        "Beton bir necha kun qurishi kerak, shuning uchun ish to'xtatildi."
+      ]
     },
     {
       "w": "раствор",
@@ -105,7 +133,11 @@
         "Ishchi qorishmani aralashtiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каменщик приготовил раствор и начал класть кирпичи.",
+        "G'isht teruvchi usta qorishma tayyorlab, g'isht tera boshladi."
+      ]
     },
     {
       "w": "фундамент",
@@ -118,7 +150,11 @@
         "Poydevor juda mustahkam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прежде чем строить стены, нужно сделать крепкий фундамент.",
+        "Devorlarni qurishdan oldin mustahkam poydevor qilish kerak."
+      ]
     },
     {
       "w": "кровля",
@@ -131,7 +167,11 @@
         "Yangi tom yopqichi suv o'tkazmaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После сильного дождя мы поняли, что старую кровлю надо менять.",
+        "Kuchli yomg'irdan keyin eski tom yopqichini almashtirish kerakligini tushundik."
+      ]
     },
     {
       "w": "черепица",
@@ -144,7 +184,11 @@
         "Tomda qizil cherepitsa bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы выбрали красную черепицу, потому что она подходит к цвету стен.",
+        "Biz qizil cherepitsani tanladik, chunki u devorlar rangiga mos keladi."
+      ]
     },
     {
       "w": "шифер",
@@ -157,7 +201,11 @@
         "Tom shifer bilan yopilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше в деревне почти все крыши были покрыты шифером.",
+        "Ilgari qishloqda deyarli barcha tomlar shifer bilan yopilgan edi."
+      ]
     },
     {
       "w": "балка",
@@ -170,7 +218,11 @@
         "To'sin shiftni ushlab turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старая деревянная балка треснула, поэтому мастер поставил новую.",
+        "Eski yog'och to'sin yorilib ketdi, shuning uchun usta yangisini qo'ydi."
+      ]
     },
     {
       "w": "каркас",
@@ -183,7 +235,11 @@
         "Uyning karkasi yog'ochdan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За неделю рабочие сделали металлический каркас для нового магазина.",
+        "Bir hafta ichida ishchilar yangi do'kon uchun metall karkas yasashdi."
+      ]
     },
     {
       "w": "арматура",
@@ -196,7 +252,11 @@
         "Ishchilar armatura yotqizishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед тем как залить бетон, рабочие положили арматуру.",
+        "Beton quyishdan oldin ishchilar armatura yotqizishdi."
+      ]
     },
     {
       "w": "брус",
@@ -209,7 +269,11 @@
         "Biz uy uchun brus sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для бани на даче мы заказали сухой брус из хорошего дерева.",
+        "Dala hovlidagi hammom uchun yaxshi yog'ochdan quruq brus buyurtma qildik."
+      ]
     },
     {
       "w": "щебень",
@@ -222,7 +286,11 @@
         "Bir mashina shag'al olib kelishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед тем как делать дорогу, рабочие насыпали слой щебня.",
+        "Yo'l qilishdan oldin ishchilar bir qatlam shag'al to'kishdi."
+      ]
     },
     {
       "w": "гипс",
@@ -235,7 +303,11 @@
         "Gips tez qotadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер сделал красивый потолок из гипса в гостиной.",
+        "Usta mehmonxonada gipsdan chiroyli ship yasadi."
+      ]
     },
     {
       "w": "известь",
@@ -248,7 +320,11 @@
         "Devorlar ohak bilan oqlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше в деревне стены домов белили известью каждую весну.",
+        "Ilgari qishloqda uy devorlari har bahorda ohak bilan oqlanardi."
+      ]
     },
     {
       "w": "штукатурка",
@@ -261,7 +337,11 @@
         "Suvoq hali ho'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нельзя клеить обои, пока штукатурка на стенах не высохнет.",
+        "Devorlardagi suvoq qurimaguncha gulqog'oz yopishtirish mumkin emas."
+      ]
     },
     {
       "w": "шпаклёвка",
@@ -274,7 +354,11 @@
         "Shpatlyovka allaqachon qurib qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если шпаклёвка лежит ровно, краска на стене будет выглядеть лучше.",
+        "Agar shpatlyovka tekis yotsa, devordagi bo'yoq yaxshiroq ko'rinadi."
+      ]
     },
     {
       "w": "грунтовка",
@@ -287,7 +371,11 @@
         "Avval gruntovka kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер объяснил, что без грунтовки краска будет плохо держаться.",
+        "Usta gruntovkasiz bo'yoq yaxshi ushlanmasligini tushuntirdi."
+      ]
     },
     {
       "w": "обои",
@@ -300,7 +388,11 @@
         "Biz yangi gulqog'oz tanladik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детской комнате мы поклеили светлые обои с цветами.",
+        "Bolalar xonasiga gulli och rangli gulqog'oz yopishtirdik."
+      ]
     },
     {
       "w": "плитка",
@@ -315,7 +407,11 @@
       "syn": [
         "кафель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для ванной мы выбрали синюю плитку, которая похожа на узбекскую керамику.",
+        "Hammom uchun o'zbek sopol buyumlariga o'xshash ko'k kafel tanladik."
+      ]
     },
     {
       "w": "кафель",
@@ -330,7 +426,11 @@
       "syn": [
         "плитка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плиточник положил кафель на кухне быстрее, чем мы думали.",
+        "Kafelchi usta oshxonaga kafelni biz o'ylaganimizdan tezroq yotqizdi."
+      ]
     },
     {
       "w": "ламинат",
@@ -343,7 +443,11 @@
         "Xonaga laminat yotqizilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ламинат дешевле паркета, поэтому мы положили его в спальне.",
+        "Laminat parketdan arzonroq, shuning uchun uni yotoqxonaga yotqizdik."
+      ]
     },
     {
       "w": "паркет",
@@ -356,7 +460,11 @@
         "Parket juda chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый паркет в гостиной нужно беречь от воды.",
+        "Mehmonxonadagi yangi parketni suvdan asrash kerak."
+      ]
     },
     {
       "w": "линолеум",
@@ -369,7 +477,11 @@
         "Polda eski linoleum."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На кухне мы постелили линолеум, потому что его легко мыть.",
+        "Oshxonaga linoleum to'shadik, chunki uni yuvish oson."
+      ]
     },
     {
       "w": "плинтус",
@@ -382,7 +494,11 @@
         "Plintus oq rangda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После того как положили ламинат, мастер прибил плинтус.",
+        "Laminat yotqizilgandan keyin usta plintusni qoqib mahkamladi."
+      ]
     },
     {
       "w": "лак",
@@ -395,7 +511,11 @@
         "Polni lak bilan qoplashdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа покрыл новую дверь лаком, чтобы она дольше служила.",
+        "Dadam yangi eshik uzoqroq xizmat qilishi uchun uni lak bilan qopladi."
+      ]
     },
     {
       "w": "перегородка",
@@ -408,7 +528,11 @@
         "Biz to'siq devor qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поставили перегородку, чтобы у сына была своя маленькая комната.",
+        "O'g'limizning o'z kichik xonasi bo'lishi uchun to'siq devor qurdik."
+      ]
     },
     {
       "w": "проём",
@@ -421,7 +545,11 @@
         "Eshik o'rni juda tor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый шкаф не прошёл в дверной проём, поэтому его разобрали.",
+        "Yangi shkaf eshik o'rnidan o'tmadi, shuning uchun uni qismlarga ajratishdi."
+      ]
     },
     {
       "w": "участок",
@@ -434,7 +562,11 @@
         "Biz yer uchastkasi sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат купил участок за городом и хочет построить там дом.",
+        "Akam shahar tashqarisidan yer uchastkasi sotib oldi va u yerda uy qurmoqchi."
+      ]
     },
     {
       "w": "котлован",
@@ -447,7 +579,11 @@
         "Ekskavator kotlovan qazyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экскаватор копал котлован для нового дома целую неделю.",
+        "Ekskavator yangi uy uchun kotlovanni bir hafta davomida qazidi."
+      ]
     },
     {
       "w": "чертёж",
@@ -460,7 +596,11 @@
         "Muhandis chizmaga qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Архитектор показал нам чертёж, и мы сразу поняли, где будет кухня.",
+        "Me'mor bizga chizmani ko'rsatdi va biz oshxona qayerda bo'lishini darhol tushundik."
+      ]
     },
     {
       "w": "планировка",
@@ -473,7 +613,11 @@
         "Menga kvartiraning rejasi yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили эту квартиру, потому что у неё удобная планировка.",
+        "Biz bu kvartirani sotib oldik, chunki uning xonalar joylashuvi qulay."
+      ]
     },
     {
       "w": "смета",
@@ -486,7 +630,11 @@
         "Prorab smeta yozdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прораб составил смету, и ремонт оказался дороже, чем мы думали.",
+        "Prorab smeta tuzdi va ta'mir biz o'ylaganimizdan qimmatroq bo'lib chiqdi."
+      ]
     },
     {
       "w": "стройплощадка",
@@ -499,7 +647,11 @@
         "Qurilish maydonida xavfli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Детям нельзя играть на стройплощадке, потому что там опасно.",
+        "Bolalarga qurilish maydonida o'ynash mumkin emas, chunki u yer xavfli."
+      ]
     },
     {
       "w": "бригада",
@@ -512,7 +664,11 @@
         "Brigada ertalabdan beri ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бригада из пяти человек сделала ремонт в нашей квартире за месяц.",
+        "Besh kishilik brigada kvartiramizni bir oyda ta'mirladi."
+      ]
     },
     {
       "w": "бригадир",
@@ -525,7 +681,11 @@
         "Brigadir topshiriq beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бригадир сказал, что они закончат работу до конца недели.",
+        "Brigadir ishni hafta oxirigacha tugatishlarini aytdi."
+      ]
     },
     {
       "w": "прораб",
@@ -538,7 +698,11 @@
         "Prorab ishni tekshiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое утро прораб проверяет, что рабочие сделали вчера.",
+        "Har kuni ertalab prorab ishchilar kecha nima qilganini tekshiradi."
+      ]
     },
     {
       "w": "каменщик",
@@ -551,7 +715,11 @@
         "Usta g'isht teryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Опытный каменщик может построить стену гаража за два дня.",
+        "Tajribali g'isht teruvchi usta garaj devorini ikki kunda qura oladi."
+      ]
     },
     {
       "w": "маляр",
@@ -564,7 +732,11 @@
         "Bo'yoqchi devorlarni bo'yayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы пригласили маляра, потому что сами не умеем красить потолок.",
+        "Bo'yoqchi ustani taklif qildik, chunki shipni o'zimiz bo'yashni bilmaymiz."
+      ]
     },
     {
       "w": "плиточник",
@@ -577,7 +749,11 @@
         "Kafelchi usta kafel yotqizyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший плиточник положил плитку так ровно, что все удивились.",
+        "Yaxshi kafelchi usta kafelni shunchalik tekis yotqizdiki, hamma hayron qoldi."
+      ]
     },
     {
       "w": "кровельщик",
@@ -590,7 +766,11 @@
         "Tom yopuvchi usta tomda ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда крыша начала течь, мы позвонили знакомому кровельщику.",
+        "Tom chakka o'tkaza boshlaganida tanish tom yopuvchi ustaga qo'ng'iroq qildik."
+      ]
     },
     {
       "w": "отделочник",
@@ -603,7 +783,11 @@
         "Pardozchi usta shiftni bo'yayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отделочник посоветовал нам светлую краску, чтобы комната казалась больше.",
+        "Pardozchi usta xona kattaroq ko'rinishi uchun bizga och rangli bo'yoqni maslahat berdi."
+      ]
     },
     {
       "w": "сантехника",
@@ -616,7 +800,11 @@
         "Biz yangi santexnika jihozlarini sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В ванной мы поменяли всю старую сантехнику на новую.",
+        "Hammomdagi barcha eski santexnika jihozlarini yangisiga almashtirdik."
+      ]
     },
     {
       "w": "труба",
@@ -629,7 +817,11 @@
         "Bu quvurdan suv oqyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью на кухне лопнула труба, и вода залила весь пол.",
+        "Kechasi oshxonada quvur yorilib, suv butun polni bosib ketdi."
+      ]
     },
     {
       "w": "отопление",
@@ -642,7 +834,11 @@
         "Uyda isitish tizimi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью в нашем доме включили отопление, и стало тепло.",
+        "Kuzda uyimizda isitish tizimi yoqildi va iliq bo'lib qoldi."
+      ]
     },
     {
       "w": "водопровод",
@@ -655,7 +851,11 @@
         "Uyda yangi suv quvuri tizimi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока ремонтировали водопровод, в доме два дня не было воды.",
+        "Suv quvuri tizimi ta'mirlanayotganda uyda ikki kun suv bo'lmadi."
+      ]
     },
     {
       "w": "канализация",
@@ -668,7 +868,11 @@
         "Kanalizatsiya ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мастер приехал быстро, потому что в доме не работала канализация.",
+        "Usta tez keldi, chunki uyda kanalizatsiya ishlamayotgan edi."
+      ]
     },
     {
       "w": "вентиляция",
@@ -681,7 +885,11 @@
         "Hammomda shamollatish yomon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если на кухне плохая вентиляция, запах еды идёт по всей квартире.",
+        "Agar oshxonada shamollatish yomon bo'lsa, ovqat hidi butun kvartiraga tarqaladi."
+      ]
     },
     {
       "w": "утеплитель",
@@ -694,7 +902,11 @@
         "Issiqlik izolyatsiyasi materiali chordoqda yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы положили утеплитель под крышу, и зимой стало теплее.",
+        "Tom ostiga issiqlik izolyatsiyasi materialini yotqizdik va qishda issiqroq bo'ldi."
+      ]
     },
     {
       "w": "трещина",
@@ -707,7 +919,11 @@
         "Devorda yoriq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После землетрясения на стене в спальне появилась большая трещина.",
+        "Zilziladan keyin yotoqxonadagi devorda katta yoriq paydo bo'ldi."
+      ]
     },
     {
       "w": "свая",
@@ -720,7 +936,11 @@
         "Uy qoziqlar ustida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Так как земля здесь мягкая, дом построили на бетонных сваях.",
+        "Bu yerda yer yumshoq bo'lgani uchun uy beton qoziqlar ustiga qurildi."
+      ]
     },
     {
       "w": "кладка",
@@ -733,7 +953,11 @@
         "G'isht terimi juda tekis."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старая кладка стены была такой крепкой, что её трудно было сломать.",
+        "Devorning eski terimi shunchalik mustahkam ediki, uni buzish qiyin bo'ldi."
+      ]
     },
     {
       "w": "отделка",
@@ -746,7 +970,11 @@
         "Kvartiraning pardozlash ishlari deyarli tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отделка новой квартиры заняла больше времени, чем мы планировали.",
+        "Yangi kvartirani pardozlash ishlari biz rejalashtirganimizdan ko'proq vaqt oldi."
+      ]
     },
     {
       "w": "евроремонт",
@@ -759,7 +987,11 @@
         "Kvartirada yevroremont qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяин сделал в квартире евроремонт, поэтому аренда стала дороже.",
+        "Uy egasi kvartirada yevroremont qildi, shuning uchun ijara qimmatlashdi."
+      ]
     },
     {
       "w": "побелка",
@@ -772,7 +1004,11 @@
         "Shiftni oqlash qiyin emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весной мы всегда делаем побелку деревьев в саду.",
+        "Bahorda biz doim bog'dagi daraxtlarni oqlaymiz."
+      ]
     },
     {
       "w": "мешок",
@@ -785,7 +1021,11 @@
         "U bir qop sement ko'taryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочий принёс на пятый этаж тяжёлый мешок цемента.",
+        "Ishchi beshinchi qavatga og'ir sement qopini olib chiqdi."
+      ]
     },
     {
       "w": "тачка",
@@ -798,7 +1038,11 @@
         "Ishchi qumli aravachani itaryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы возили песок на тачке от машины до дома весь день.",
+        "Biz kun bo'yi qo'l aravachada mashinadan uygacha qum tashidik."
+      ]
     },
     {
       "w": "бетономешалка",
@@ -811,7 +1055,11 @@
         "Beton aralashtirgich baland ovozda ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседи взяли бетономешалку в аренду, чтобы залить фундамент.",
+        "Qo'shnilar poydevor quyish uchun beton aralashtirgichni ijaraga olishdi."
+      ]
     },
     {
       "w": "экскаватор",
@@ -824,7 +1072,11 @@
         "Ekskavator chuqur qazyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром мы проснулись от шума, потому что во дворе работал экскаватор.",
+        "Ertalab shovqindan uyg'onib ketdik, chunki hovlida ekskavator ishlayotgan edi."
+      ]
     },
     {
       "w": "капитальный ремонт",
@@ -836,7 +1088,11 @@
         "Uyga kapital ta'mir kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в нашей школе будет капитальный ремонт, поэтому занятия начнутся позже.",
+        "Yozda maktabimizda kapital ta'mir bo'ladi, shuning uchun darslar kechroq boshlanadi."
+      ]
     },
     {
       "w": "делать ремонт",
@@ -848,7 +1104,11 @@
         "Biz ta'mir qilyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы решили делать ремонт летом, когда дети будут у бабушки.",
+        "Ta'mirni yozda, bolalar buvisinikida bo'lganda qilishga qaror qildik."
+      ]
     },
     {
       "w": "строительный",
@@ -860,7 +1120,11 @@
         "Bu qurilish mollari do'koni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В строительном магазине мы купили краску, кисти и новые обои.",
+        "Qurilish do'konidan bo'yoq, cho'tkalar va yangi gulqog'oz sotib oldik."
+      ]
     },
     {
       "w": "бетонный",
@@ -872,7 +1136,11 @@
         "Bu beton devor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вокруг участка поставили высокий бетонный забор.",
+        "Uchastka atrofiga baland beton devor o'rnatildi."
+      ]
     },
     {
       "w": "прочный",
@@ -886,7 +1154,11 @@
       "syn": [
         "крепкий"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот мост очень прочный, хотя его построили сто лет назад.",
+        "Bu ko'prik yuz yil oldin qurilgan bo'lsa ham, juda mustahkam."
+      ]
     },
     {
       "w": "недостроенный",
@@ -898,7 +1170,11 @@
         "Bu chala qurilgan uy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На окраине города стоит недостроенный дом, где никто не живёт.",
+        "Shahar chekkasida hech kim yashamaydigan chala qurilgan uy turibdi."
+      ]
     },
     {
       "w": "пристройка",
@@ -911,7 +1187,11 @@
         "Biz uyga qo'shimcha imorat qurdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда семья выросла, мы сделали пристройку и получили ещё две комнаты.",
+        "Oila kattalashganda qo'shimcha imorat qurib, yana ikkita xonaga ega bo'ldik."
+      ]
     },
     {
       "w": "покраска",
@@ -924,7 +1204,11 @@
         "Devorlarni bo'yash bir kun oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Покраска забора заняла у нас все выходные.",
+        "Devorni bo'yash bizning butun dam olish kunlarimizni oldi."
+      ]
     },
     {
       "w": "ремонтник",
@@ -937,7 +1221,11 @@
         "Ta'mirchilar ertalab kelishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ремонтник пришёл вовремя и быстро починил кран на кухне.",
+        "Ta'mirchi usta o'z vaqtida kelib, oshxonadagi jo'mrakni tezda tuzatdi."
+      ]
     },
     {
       "w": "мансарда",
@@ -950,7 +1238,11 @@
         "Tepada bizning mansardamiz bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын сделал в мансарде свою комнату, потому что там тихо.",
+        "O'g'lim mansardada o'z xonasini qildi, chunki u yer tinch."
+      ]
     },
     {
       "w": "гидроизоляция",
@@ -963,7 +1255,11 @@
         "Yerto'laga gidroizolyatsiya kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без хорошей гидроизоляции вода будет попадать в подвал после дождя.",
+        "Yaxshi gidroizolyatsiyasiz yomg'irdan keyin yerto'laga suv kiradi."
+      ]
     },
     {
       "w": "перекрытие",
@@ -976,7 +1272,11 @@
         "Qavatlararo yopmani betondan qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рабочие сделали бетонное перекрытие между первым и вторым этажом.",
+        "Ishchilar birinchi va ikkinchi qavat orasiga beton yopma qilishdi."
+      ]
     },
     {
       "w": "возводить",
@@ -1007,7 +1307,11 @@
           "возводило",
           "возводили"
         ]
-      }
+      },
+      "a2": [
+        "В новом районе сейчас возводят современную школу и больницу.",
+        "Yangi tumanda hozir zamonaviy maktab va kasalxona barpo etilmoqda."
+      ]
     },
     {
       "w": "возвести",
@@ -1038,7 +1342,11 @@
           "возвело",
           "возвели"
         ]
-      }
+      },
+      "a2": [
+        "Строители смогли возвести этот высокий дом всего за два года.",
+        "Quruvchilar bu baland uyni atigi ikki yilda barpo etishga muvaffaq bo'lishdi."
+      ]
     },
     {
       "w": "построить",
@@ -1069,7 +1377,11 @@
           "построило",
           "построили"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка мечтает построить большой дом, где будет жить вся семья.",
+        "Bobom butun oila yashaydigan katta uy qurishni orzu qiladi."
+      ]
     },
     {
       "w": "отремонтировать",
@@ -1100,7 +1412,11 @@
           "отремонтировало",
           "отремонтировали"
         ]
-      }
+      },
+      "a2": [
+        "Нам нужно отремонтировать ванную до приезда гостей.",
+        "Mehmonlar kelguncha hammomni ta'mirlashimiz kerak."
+      ]
     },
     {
       "w": "покрасить",
@@ -1131,7 +1447,11 @@
           "покрасило",
           "покрасили"
         ]
-      }
+      },
+      "a2": [
+        "На выходных мы хотим покрасить стены в детской в жёлтый цвет.",
+        "Dam olish kunlari bolalar xonasidagi devorlarni sariq rangga bo'yamoqchimiz."
+      ]
     },
     {
       "w": "штукатурить",
@@ -1162,7 +1482,11 @@
           "штукатурило",
           "штукатурили"
         ]
-      }
+      },
+      "a2": [
+        "Рабочие будут штукатурить стены всю неделю, поэтому в доме грязно.",
+        "Ishchilar butun hafta devorlarni suvashadi, shuning uchun uyda iflos."
+      ]
     },
     {
       "w": "оштукатурить",
@@ -1193,7 +1517,11 @@
           "оштукатурило",
           "оштукатурили"
         ]
-      }
+      },
+      "a2": [
+        "Мастер обещал оштукатурить все стены до конца месяца.",
+        "Usta barcha devorlarni oy oxirigacha suvab chiqishga va'da berdi."
+      ]
     },
     {
       "w": "поклеить",
@@ -1224,7 +1552,11 @@
           "поклеило",
           "поклеили"
         ]
-      }
+      },
+      "a2": [
+        "Вчера мы с братом поклеили обои в спальне за три часа.",
+        "Kecha akam bilan yotoqxonaga uch soatda gulqog'oz yopishtirdik."
+      ]
     },
     {
       "w": "белить",
@@ -1255,7 +1587,11 @@
           "белило",
           "белили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше бабушка каждую весну белила стены и потолок в доме.",
+        "Ilgari buvim har bahorda uydagi devor va shiplarni oqlardi."
+      ]
     },
     {
       "w": "побелить",
@@ -1286,7 +1622,11 @@
           "побелило",
           "побелили"
         ]
-      }
+      },
+      "a2": [
+        "Перед праздником нужно побелить потолок на кухне.",
+        "Bayramdan oldin oshxonadagi shipni oqlab chiqish kerak."
+      ]
     },
     {
       "w": "сносить",
@@ -1317,7 +1657,11 @@
           "сносило",
           "сносили"
         ]
-      }
+      },
+      "a2": [
+        "В нашем районе сносят старые дома и строят новые.",
+        "Tumanimizda eski uylarni buzib, yangilarini qurishyapti."
+      ]
     },
     {
       "w": "ломать",
@@ -1348,7 +1692,11 @@
           "ломало",
           "ломали"
         ]
-      }
+      },
+      "a2": [
+        "Рабочие начали ломать старую стену, чтобы сделать кухню больше.",
+        "Ishchilar oshxonani kattaroq qilish uchun eski devorni buza boshlashdi."
+      ]
     },
     {
       "w": "сломать",
@@ -1379,7 +1727,11 @@
           "сломало",
           "сломали"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили сломать перегородку, чтобы гостиная стала больше.",
+        "Mehmonxona kattaroq bo'lishi uchun to'siq devorni buzib tashlashga qaror qildik."
+      ]
     },
     {
       "w": "разрушать",
@@ -1410,7 +1762,11 @@
           "разрушало",
           "разрушали"
         ]
-      }
+      },
+      "a2": [
+        "Вода из крыши медленно разрушает стены старого дома.",
+        "Tomdan tushayotgan suv eski uyning devorlarini asta-sekin vayron qilmoqda."
+      ]
     },
     {
       "w": "разрушить",
@@ -1443,7 +1799,11 @@
           "разрушило",
           "разрушили"
         ]
-      }
+      },
+      "a2": [
+        "Сильный ветер разрушил старый сарай, который стоял во дворе.",
+        "Kuchli shamol hovlida turgan eski omborxonani vayron qildi."
+      ]
     },
     {
       "w": "утеплять",
@@ -1474,7 +1834,11 @@
           "утепляло",
           "утепляли"
         ]
-      }
+      },
+      "a2": [
+        "Дом нужно утеплять осенью, пока ещё не начались холода.",
+        "Uyni kuzda, sovuqlar hali boshlanmasdan izolyatsiya qilish kerak."
+      ]
     },
     {
       "w": "утеплить",
@@ -1505,7 +1869,11 @@
           "утеплило",
           "утеплили"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили утеплить балкон, чтобы зимой там было тепло.",
+        "Qishda u yer iliq bo'lishi uchun balkonni izolyatsiya qilishga qaror qildik."
+      ]
     },
     {
       "w": "заливать",
@@ -1536,7 +1904,11 @@
           "заливало",
           "заливали"
         ]
-      }
+      },
+      "a2": [
+        "Рабочие заливали фундамент с утра до вечера, пока не закончили.",
+        "Ishchilar poydevorni tugatguncha ertalabdan kechgacha quyishdi."
+      ]
     },
     {
       "w": "залить",
@@ -1567,7 +1939,11 @@
           "залило",
           "залили"
         ]
-      }
+      },
+      "a2": [
+        "Завтра будет сухая погода, поэтому мы сможем залить бетон.",
+        "Ertaga havo quruq bo'ladi, shuning uchun beton quya olamiz."
+      ]
     },
     {
       "w": "выравнивать",
@@ -1598,7 +1974,11 @@
           "выравнивало",
           "выравнивали"
         ]
-      }
+      },
+      "a2": [
+        "Мастер долго выравнивал пол, чтобы ламинат лежал ровно.",
+        "Usta laminat tekis yotishi uchun polni uzoq tekisladi."
+      ]
     },
     {
       "w": "выровнять",
@@ -1629,7 +2009,11 @@
           "выровняло",
           "выровняли"
         ]
-      }
+      },
+      "a2": [
+        "Перед покраской нужно выровнять стены шпаклёвкой.",
+        "Bo'yashdan oldin devorlarni shpatlyovka bilan tekislab chiqish kerak."
+      ]
     },
     {
       "w": "переделывать",
@@ -1660,7 +2044,11 @@
           "переделывало",
           "переделывали"
         ]
-      }
+      },
+      "a2": [
+        "Нам пришлось переделывать работу, потому что плитка лежала криво.",
+        "Ishni qayta qilishga to'g'ri keldi, chunki kafel qiyshiq yotgan edi."
+      ]
     },
     {
       "w": "достроить",
@@ -1691,7 +2079,11 @@
           "достроило",
           "достроили"
         ]
-      }
+      },
+      "a2": [
+        "Соседи надеются достроить дом до зимы и переехать туда.",
+        "Qo'shnilar uyni qishgacha qurib bitirib, u yerga ko'chib o'tishga umid qilishmoqda."
+      ]
     },
     {
       "w": "переделать",
@@ -1722,7 +2114,11 @@
           "переделало",
           "переделали"
         ]
-      }
+      },
+      "a2": [
+        "Мама попросила переделать кухню, потому что ей было неудобно готовить.",
+        "Onam oshxonani qayta qilishni so'radi, chunki unga ovqat pishirish noqulay edi."
+      ]
     },
     {
       "w": "шпаклевать",
@@ -1753,7 +2149,11 @@
           "шпаклевало",
           "шпаклевали"
         ]
-      }
+      },
+      "a2": [
+        "Прежде чем клеить обои, мастер будет шпаклевать стены два дня.",
+        "Gulqog'oz yopishtirishdan oldin usta ikki kun devorlarni shpatlyovka qiladi."
+      ]
     }
   ],
   "extra": {}

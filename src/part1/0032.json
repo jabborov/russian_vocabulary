@@ -15,7 +15,11 @@
         "Mening qat'iy kun tartibim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я начал работать, мне пришлось изменить свой распорядок дня.",
+        "Ishlay boshlaganimda kun tartibimni o'zgartirishga to'g'ri keldi."
+      ]
     },
     {
       "w": "режим",
@@ -28,7 +32,11 @@
         "Kun rejimi juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время экзаменов Нигора старалась не нарушать режим сна.",
+        "Imtihonlar paytida Nigora uyqu rejimini buzmaslikka harakat qildi."
+      ]
     },
     {
       "w": "будильник",
@@ -41,7 +49,11 @@
         "Budilnik soat yettida jiringlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера будильник не зазвонил, и я опоздал на первый урок.",
+        "Kecha budilnik jiringlamadi va men birinchi darsga kechikdim."
+      ]
     },
     {
       "w": "привычка",
@@ -54,7 +66,11 @@
         "Bu yaxshi odat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У дедушки есть привычка гулять по парку после завтрака.",
+        "Bobomning nonushtadan keyin bog'da sayr qilish odati bor."
+      ]
     },
     {
       "w": "дело",
@@ -67,7 +83,11 @@
         "Bugun mening ishlarim ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сначала я закончу все дела, а потом позвоню тебе.",
+        "Avval barcha ishlarimni tugataman, keyin senga qo'ng'iroq qilaman."
+      ]
     },
     {
       "w": "сон",
@@ -80,7 +100,11 @@
         "Uyqu juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что хороший сон нужен для здоровья не меньше, чем спорт.",
+        "Shifokor yaxshi uyqu sog'liq uchun sportdan kam kerak emasligini aytdi."
+      ]
     },
     {
       "w": "свет",
@@ -93,7 +117,11 @@
         "Men chiroqni o'chiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я вернулся домой, в окнах уже не горел свет.",
+        "Uyga qaytganimda derazalarda chiroq yonmayotgan edi."
+      ]
     },
     {
       "w": "вставать",
@@ -126,7 +154,11 @@
           "вставало",
           "вставали"
         ]
-      }
+      },
+      "a2": [
+        "Летом я встаю раньше, потому что утром не так жарко.",
+        "Yozda ertaroq turaman, chunki ertalab unchalik issiq bo'lmaydi."
+      ]
     },
     {
       "w": "встать",
@@ -159,7 +191,11 @@
           "встало",
           "встали"
         ]
-      }
+      },
+      "a2": [
+        "Завтра мне нужно встать в пять, чтобы успеть на поезд.",
+        "Ertaga poyezdga ulgurish uchun beshda turishim kerak."
+      ]
     },
     {
       "w": "ложиться",
@@ -192,7 +228,11 @@
           "ложилось",
           "ложились"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я ложился в полночь, а теперь стараюсь лечь раньше.",
+        "Ilgari yarim tunda yotardim, endi esa ertaroq yotishga harakat qilaman."
+      ]
     },
     {
       "w": "лечь",
@@ -225,7 +265,11 @@
           "легло",
           "легли"
         ]
-      }
+      },
+      "a2": [
+        "Если ты сегодня ляжешь пораньше, завтра будешь бодрым.",
+        "Agar bugun ertaroq yotsang, ertaga tetik bo'lasan."
+      ]
     },
     {
       "w": "засыпать",
@@ -258,7 +302,11 @@
           "засыпало",
           "засыпали"
         ]
-      }
+      },
+      "a2": [
+        "Малыш засыпает только тогда, когда мама поёт ему песню.",
+        "Chaqaloq faqat onasi unga qo'shiq aytganda uxlab qoladi."
+      ]
     },
     {
       "w": "заснуть",
@@ -291,7 +339,11 @@
           "заснуло",
           "заснули"
         ]
-      }
+      },
+      "a2": [
+        "После кофе я долго не мог заснуть и читал до двух часов.",
+        "Qahvadan keyin uzoq uxlay olmadim va soat ikkigacha kitob o'qidim."
+      ]
     },
     {
       "w": "проснуться",
@@ -324,7 +376,11 @@
           "проснулось",
           "проснулись"
         ]
-      }
+      },
+      "a2": [
+        "Я проснулся от шума, потому что соседи начали ремонт.",
+        "Shovqindan uyg'onib ketdim, chunki qo'shnilar ta'mirlashni boshlashdi."
+      ]
     },
     {
       "w": "будить",
@@ -355,7 +411,11 @@
           "будило",
           "будили"
         ]
-      }
+      },
+      "a2": [
+        "Не буди отца, он вернулся с работы поздно ночью.",
+        "Otangni uyg'otma, u ishdan kechasi kech qaytdi."
+      ]
     },
     {
       "w": "разбудить",
@@ -386,7 +446,11 @@
           "разбудило",
           "разбудили"
         ]
-      }
+      },
+      "a2": [
+        "Мама разбудила меня рано, чтобы мы успели на базар.",
+        "Bozorga ulgurishimiz uchun onam meni erta uyg'otdi."
+      ]
     },
     {
       "w": "одеваться",
@@ -419,7 +483,11 @@
           "одевалось",
           "одевались"
         ]
-      }
+      },
+      "a2": [
+        "Зимой дети одеваются дольше, потому что нужно надеть много вещей.",
+        "Qishda bolalar uzoqroq kiyinishadi, chunki ko'p narsa kiyish kerak."
+      ]
     },
     {
       "w": "одеться",
@@ -450,7 +518,11 @@
           "оделось",
           "оделись"
         ]
-      }
+      },
+      "a2": [
+        "Я не успел нормально одеться, потому что такси уже ждало.",
+        "Yaxshilab kiyinishga ulgurmadim, chunki taksi allaqachon kutib turardi."
+      ]
     },
     {
       "w": "раздеваться",
@@ -483,7 +555,11 @@
           "раздевалось",
           "раздевались"
         ]
-      }
+      },
+      "a2": [
+        "В поликлинике врач попросил меня раздеваться до пояса.",
+        "Poliklinikada shifokor mendan belimgacha yechinishimni so'radi."
+      ]
     },
     {
       "w": "собираться",
@@ -514,7 +590,11 @@
           "собиралось",
           "собирались"
         ]
-      }
+      },
+      "a2": [
+        "Пока сестра собиралась, мы опоздали на концерт.",
+        "Opam tayyorlanguncha konsertga kechikdik."
+      ]
     },
     {
       "w": "собраться",
@@ -545,7 +625,11 @@
           "собралось",
           "собрались"
         ]
-      }
+      },
+      "a2": [
+        "Мы собрались за десять минут и сразу поехали в аэропорт.",
+        "Biz o'n daqiqada tayyorlanib, darhol aeroportga jo'nadik."
+      ]
     },
     {
       "w": "уходить",
@@ -578,7 +662,11 @@
           "уходило",
           "уходили"
         ]
-      }
+      },
+      "a2": [
+        "Обычно я ухожу из офиса в шесть, но сегодня задержусь.",
+        "Odatda ofisdan oltida ketaman, lekin bugun ushlanib qolaman."
+      ]
     },
     {
       "w": "уйти",
@@ -611,7 +699,11 @@
           "ушло",
           "ушли"
         ]
-      }
+      },
+      "a2": [
+        "Когда я пришёл в гости, Алишер уже ушёл в магазин.",
+        "Men mehmonga kelganimda Alisher do'konga ketib bo'lgan edi."
+      ]
     },
     {
       "w": "приходить",
@@ -644,7 +736,11 @@
           "приходило",
           "приходили"
         ]
-      }
+      },
+      "a2": [
+        "Почтальон приходит к нам в первой половине дня.",
+        "Pochtachi bizga kunning birinchi yarmida keladi."
+      ]
     },
     {
       "w": "прийти",
@@ -677,7 +773,11 @@
           "пришло",
           "пришли"
         ]
-      }
+      },
+      "a2": [
+        "Если ты придёшь в семь, мы вместе поужинаем.",
+        "Agar soat yettida kelsang, birga kechki ovqat qilamiz."
+      ]
     },
     {
       "w": "вернуться",
@@ -708,7 +808,11 @@
           "вернулось",
           "вернулись"
         ]
-      }
+      },
+      "a2": [
+        "Папа сказал, что вернётся из командировки в пятницу.",
+        "Otam xizmat safaridan juma kuni qaytishini aytdi."
+      ]
     },
     {
       "w": "устать",
@@ -739,7 +843,11 @@
           "устало",
           "устали"
         ]
-      }
+      },
+      "a2": [
+        "Мы так устали после поездки, что сразу легли спать.",
+        "Safardan keyin shunchalik charchadikki, darhol uxlashga yotdik."
+      ]
     },
     {
       "w": "проводить",
@@ -770,7 +878,11 @@
           "проводило",
           "проводили"
         ]
-      }
+      },
+      "a2": [
+        "Летом дети проводят много времени на улице с друзьями.",
+        "Yozda bolalar ko'p vaqtini do'stlari bilan ko'chada o'tkazishadi."
+      ]
     },
     {
       "w": "сначала",
@@ -784,6 +896,10 @@
       "syn": [],
       "ant": [
         "потом"
+      ],
+      "a2": [
+        "Сначала мы сходили на базар, а потом начали готовить плов.",
+        "Avval bozorga borib keldik, keyin palov tayyorlashni boshladik."
       ]
     },
     {
@@ -800,6 +916,10 @@
       ],
       "ant": [
         "сначала"
+      ],
+      "a2": [
+        "Я сделаю домашнее задание, а потом пойду играть в футбол.",
+        "Uy vazifasini qilaman, keyin futbol o'ynashga boraman."
       ]
     },
     {
@@ -814,7 +934,11 @@
       "syn": [
         "потом"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он позавтракал, затем проверил почту и поехал на работу.",
+        "U nonushta qildi, so'ngra pochtasini tekshirib, ishga jo'nadi."
+      ]
     },
     {
       "w": "наконец",
@@ -826,7 +950,11 @@
         "Nihoyat men uydaman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы ждали автобус полчаса, и наконец он пришёл.",
+        "Avtobusni yarim soat kutdik va nihoyat u keldi."
+      ]
     },
     {
       "w": "сонный",
@@ -840,6 +968,10 @@
       "syn": [],
       "ant": [
         "бодрый"
+      ],
+      "a2": [
+        "После обеда все студенты были сонные и плохо слушали.",
+        "Tushlikdan keyin barcha talabalar uyqusiragan edi va yaxshi tinglamadi."
       ]
     },
     {
@@ -854,6 +986,10 @@
       "syn": [],
       "ant": [
         "бодрый"
+      ],
+      "a2": [
+        "Вечером отец пришёл домой усталый, но довольный.",
+        "Kechqurun otam uyga charchagan, lekin mamnun holda keldi."
       ]
     },
     {
@@ -869,6 +1005,10 @@
       "ant": [
         "усталый",
         "сонный"
+      ],
+      "a2": [
+        "После прогулки в парке я чувствую себя бодрым весь день.",
+        "Bog'da sayr qilgandan keyin kun bo'yi o'zimni tetik his qilaman."
       ]
     },
     {
@@ -881,7 +1021,11 @@
         "Bu mening kundalik yo'nalishim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ежедневная прогулка помогает бабушке чувствовать себя лучше.",
+        "Har kungi sayr buvimga o'zini yaxshiroq his qilishga yordam beradi."
+      ]
     },
     {
       "w": "утренний",
@@ -895,6 +1039,10 @@
       "syn": [],
       "ant": [
         "вечерний"
+      ],
+      "a2": [
+        "Утренний автобус всегда полный, поэтому я хожу пешком.",
+        "Ertalabki avtobus doim to'la, shuning uchun piyoda yuraman."
       ]
     },
     {
@@ -909,6 +1057,10 @@
       "syn": [],
       "ant": [
         "утренний"
+      ],
+      "a2": [
+        "После вечерней прогулки я быстро засыпаю.",
+        "Kechki sayrdan keyin tez uxlab qolaman."
       ]
     },
     {
@@ -940,7 +1092,11 @@
           "торопилось",
           "торопились"
         ]
-      }
+      },
+      "a2": [
+        "Мы торопились на поезд и забыли дома билеты.",
+        "Poyezdga shoshilib, chiptalarni uyda unutib qoldirdik."
+      ]
     },
     {
       "w": "раздеться",
@@ -973,7 +1129,11 @@
           "разделось",
           "разделись"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы пришли с мороза, нужно было быстро раздеться и выпить чаю.",
+        "Sovuqdan kelganimizda tezda yechinib, choy ichish kerak edi."
+      ]
     },
     {
       "w": "проспать",
@@ -1004,7 +1164,11 @@
           "проспало",
           "проспали"
         ]
-      }
+      },
+      "a2": [
+        "Если я снова просплю, начальник будет недоволен.",
+        "Agar yana uxlab qolsam, boshliq norozi bo'ladi."
+      ]
     },
     {
       "w": "выспаться",
@@ -1035,7 +1199,11 @@
           "выспалось",
           "выспались"
         ]
-      }
+      },
+      "a2": [
+        "В субботу я наконец выспался, потому что не ставил будильник.",
+        "Shanba kuni nihoyat to'yib uxladim, chunki budilnik qo'ymagan edim."
+      ]
     },
     {
       "w": "переодеваться",
@@ -1066,7 +1234,11 @@
           "переодевалось",
           "переодевались"
         ]
-      }
+      },
+      "a2": [
+        "Перед тренировкой спортсмены переодеваются в раздевалке.",
+        "Mashg'ulot oldidan sportchilar yechinish xonasida kiyim almashtirishadi."
+      ]
     },
     {
       "w": "провести",
@@ -1097,7 +1269,11 @@
           "провело",
           "провели"
         ]
-      }
+      },
+      "a2": [
+        "В отпуске мы хотим провести неделю у бабушки в деревне.",
+        "Ta'tilda bir haftani qishloqda buvimnikida o'tkazmoqchimiz."
+      ]
     },
     {
       "w": "оставаться",
@@ -1128,7 +1304,11 @@
           "оставалось",
           "оставались"
         ]
-      }
+      },
+      "a2": [
+        "Когда идёт дождь, мы остаёмся дома и играем в настольные игры.",
+        "Yomg'ir yog'ganda uyda qolib, stol o'yinlarini o'ynaymiz."
+      ]
     },
     {
       "w": "постель",
@@ -1141,7 +1321,11 @@
         "Men o'rin-ko'rpani yig'ishtiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ребёнок заболел, поэтому врач сказал ему три дня оставаться в постели.",
+        "Bola kasal bo'lib qoldi, shuning uchun shifokor unga uch kun o'rinda yotishni aytdi."
+      ]
     },
     {
       "w": "график",
@@ -1154,7 +1338,11 @@
         "Mening ish jadvalim og'ir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На новой работе у меня удобный график, и я успеваю отдыхать.",
+        "Yangi ishimda qulay jadvalim bor va dam olishga ulguraman."
+      ]
     },
     {
       "w": "будни",
@@ -1167,7 +1355,11 @@
         "Ish kunlari men ishlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В будни у меня нет времени готовить, поэтому я ем в столовой.",
+        "Ish kunlari ovqat tayyorlashga vaqtim yo'q, shuning uchun oshxonada ovqatlanaman."
+      ]
     },
     {
       "w": "подъём",
@@ -1180,7 +1372,11 @@
         "Uyqudan turish ertalab soat oltida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В лагере подъём был в семь, и все быстро бежали умываться.",
+        "Lagerda uyqudan turish soat yettida edi va hamma tezda yuvinishga yugurardi."
+      ]
     },
     {
       "w": "пора",
@@ -1192,7 +1388,11 @@
         "Turish vaqti bo'ldi!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Уже десять часов, детям пора ложиться спать.",
+        "Soat o'n bo'ldi, bolalarga uxlashga yotish vaqti keldi."
+      ]
     },
     {
       "w": "вовремя",
@@ -1204,7 +1404,11 @@
         "Men o'z vaqtida kelaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если мы выйдем сейчас, то приедем вовремя.",
+        "Agar hozir chiqsak, o'z vaqtida yetib boramiz."
+      ]
     },
     {
       "w": "рано",
@@ -1218,6 +1422,10 @@
       "syn": [],
       "ant": [
         "поздно"
+      ],
+      "a2": [
+        "В субботу мы встали рано, чтобы поехать в горы.",
+        "Shanba kuni tog'ga borish uchun erta turdik."
       ]
     },
     {
@@ -1232,6 +1440,10 @@
       "syn": [],
       "ant": [
         "рано"
+      ],
+      "a2": [
+        "Вчера я поздно лёг, поэтому сегодня очень хочу спать.",
+        "Kecha kech yotdim, shuning uchun bugun juda uyqum kelyapti."
       ]
     },
     {
@@ -1265,7 +1477,11 @@
           "опоздало",
           "опоздали"
         ]
-      }
+      },
+      "a2": [
+        "Нигора боялась опоздать на собеседование и взяла такси.",
+        "Nigora suhbatga kechikishdan qo'rqib, taksi oldi."
+      ]
     },
     {
       "w": "успеть",
@@ -1298,7 +1514,11 @@
           "успело",
           "успели"
         ]
-      }
+      },
+      "a2": [
+        "Ты успеешь закончить отчёт до пятницы?",
+        "Hisobotni jumagacha tugatishga ulgurasanmi?"
+      ]
     },
     {
       "w": "отдохнуть",
@@ -1329,7 +1549,11 @@
           "отдохнуло",
           "отдохнули"
         ]
-      }
+      },
+      "a2": [
+        "Летом мы хорошо отдохнули на Иссык-Куле и вернулись загорелые.",
+        "Yozda Issiqko'lda yaxshi dam oldik va qorayib qaytdik."
+      ]
     },
     {
       "w": "вздремнуть",
@@ -1360,7 +1584,11 @@
           "вздремнуло",
           "вздремнули"
         ]
-      }
+      },
+      "a2": [
+        "Если у меня будет свободный час, я хочу вздремнуть.",
+        "Agar bo'sh soatim bo'lsa, mizg'ib olmoqchiman."
+      ]
     },
     {
       "w": "дремать",
@@ -1391,7 +1619,11 @@
           "дремало",
           "дремали"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка дремал в кресле, пока мы смотрели телевизор.",
+        "Biz televizor ko'rayotganimizda bobom kresloda mudrardi."
+      ]
     },
     {
       "w": "зевать",
@@ -1422,7 +1654,11 @@
           "зевало",
           "зевали"
         ]
-      }
+      },
+      "a2": [
+        "На скучном собрании все сидели и зевали.",
+        "Zerikarli yig'ilishda hamma o'tirib esnardi."
+      ]
     },
     {
       "w": "зевнуть",
@@ -1453,7 +1689,11 @@
           "зевнуло",
           "зевнули"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик зевнул так громко, что учитель засмеялся.",
+        "Bola shunchalik baland ovozda esnadiki, o'qituvchi kulib yubordi."
+      ]
     },
     {
       "w": "погулять",
@@ -1484,7 +1724,11 @@
           "погуляло",
           "погуляли"
         ]
-      }
+      },
+      "a2": [
+        "После ужина мы пошли погулять по набережной.",
+        "Kechki ovqatdan keyin qirg'oq bo'yida sayr qilishga chiqdik."
+      ]
     },
     {
       "w": "задерживаться",
@@ -1515,7 +1759,11 @@
           "задерживалось",
           "задерживались"
         ]
-      }
+      },
+      "a2": [
+        "Мама волнуется, когда папа задерживается и не звонит.",
+        "Otam kechikib, qo'ng'iroq qilmasa, onam xavotirlanadi."
+      ]
     },
     {
       "w": "задержаться",
@@ -1546,7 +1794,11 @@
           "задержалось",
           "задержались"
         ]
-      }
+      },
+      "a2": [
+        "Извини, я задержался, потому что на дороге была пробка.",
+        "Kechirasan, kechikib qoldim, chunki yo'lda tirbandlik bor edi."
+      ]
     },
     {
       "w": "укладывать",
@@ -1577,7 +1829,11 @@
           "укладывало",
           "укладывали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый вечер бабушка укладывает внуков и рассказывает им сказки.",
+        "Har kecha buvim nevaralarini yotqizib, ularga ertak aytib beradi."
+      ]
     },
     {
       "w": "уложить",
@@ -1608,7 +1864,11 @@
           "уложило",
           "уложили"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы уложили детей, мы наконец смогли спокойно поговорить.",
+        "Bolalarni yotqizib qo'ygach, nihoyat tinchgina gaplasha oldik."
+      ]
     },
     {
       "w": "высыпаться",
@@ -1639,7 +1899,11 @@
           "высыпалось",
           "высыпались"
         ]
-      }
+      },
+      "a2": [
+        "Студенты редко высыпаются во время сессии.",
+        "Talabalar sessiya paytida kamdan-kam to'yib uxlashadi."
+      ]
     },
     {
       "w": "разуваться",
@@ -1670,7 +1934,11 @@
           "разувалось",
           "разувались"
         ]
-      }
+      },
+      "a2": [
+        "В узбекских домах гости всегда разуваются у двери.",
+        "O'zbek uylarida mehmonlar doim eshik oldida poyabzalini yechishadi."
+      ]
     },
     {
       "w": "разуться",
@@ -1701,7 +1969,11 @@
           "разулось",
           "разулись"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл разуться и прошёл по чистому ковру в ботинках.",
+        "Poyabzalimni yechishni unutib, toza gilam ustidan botinkada o'tib ketdim."
+      ]
     },
     {
       "w": "нежиться",
@@ -1732,7 +2004,11 @@
           "нежилось",
           "нежились"
         ]
-      }
+      },
+      "a2": [
+        "В воскресенье я люблю нежиться в постели до десяти часов.",
+        "Yakshanba kuni soat o'ngacha o'rinda rohatlanib yotishni yaxshi ko'raman."
+      ]
     },
     {
       "w": "дневной сон",
@@ -1745,7 +2021,11 @@
         "Bolalarga kunduzgi uyqu kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи говорят, что короткий дневной сон полезен даже взрослым.",
+        "Shifokorlar qisqa kunduzgi uyqu hatto kattalarga ham foydali ekanini aytishadi."
+      ]
     },
     {
       "w": "обеденный перерыв",
@@ -1758,7 +2038,11 @@
         "Tushlik tanaffusi soat birda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время обеденного перерыва мы с коллегами ходим в кафе напротив.",
+        "Tushlik tanaffusida hamkasblarim bilan qarshidagi kafega boramiz."
+      ]
     },
     {
       "w": "спешка",
@@ -1771,7 +2055,11 @@
         "Ertalab bizda doim shoshilish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В спешке я забыл телефон дома и весь день был без связи.",
+        "Shoshilib telefonimni uyda unutib qoldirdim va kun bo'yi aloqasiz qoldim."
+      ]
     },
     {
       "w": "суета",
@@ -1784,7 +2072,11 @@
         "Men ertalabki g'alvani yoqtirmayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед свадьбой в доме была такая суета, что никто не отдыхал.",
+        "To'y oldidan uyda shunday g'alva bo'ldiki, hech kim dam olmadi."
+      ]
     },
     {
       "w": "сборы",
@@ -1797,7 +2089,11 @@
         "Ertalabki yig'inish bir soat oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сборы в поездку заняли у нас весь вечер.",
+        "Safarga tayyorgarlik bizning butun kechqurunimizni oldi."
+      ]
     },
     {
       "w": "свободное время",
@@ -1810,7 +2106,11 @@
         "Bo'sh vaqtimda men kitob o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у Алишера появилось свободное время, он начал ходить в бассейн.",
+        "Alisherda bo'sh vaqt paydo bo'lganda, u basseynga qatnay boshladi."
+      ]
     },
     {
       "w": "домашние дела",
@@ -1823,7 +2123,11 @@
         "Kechqurun men uy ishlarini qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В субботу мы всей семьёй делаем домашние дела, а потом отдыхаем.",
+        "Shanba kuni butun oila bo'lib uy ishlarini qilamiz, keyin dam olamiz."
+      ]
     },
     {
       "w": "ритм",
@@ -1836,7 +2140,11 @@
         "Mening hayot sur'atim tez."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В большом городе ритм жизни быстрее, чем в деревне.",
+        "Katta shaharda hayot ritmi qishloqdagidan tezroq."
+      ]
     },
     {
       "w": "список дел",
@@ -1849,7 +2157,11 @@
         "Ertalab men ishlar ro'yxatini yozaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если я не напишу список дел, я обязательно что-нибудь забуду.",
+        "Agar ishlar ro'yxatini yozmasam, albatta biror narsani unutaman."
+      ]
     },
     {
       "w": "повседневный",
@@ -1863,7 +2175,11 @@
       "syn": [
         "ежедневный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Повседневные заботы занимают у мамы почти весь день.",
+        "Kundalik tashvishlar onamning deyarli butun kunini oladi."
+      ]
     },
     {
       "w": "обычный",
@@ -1875,7 +2191,11 @@
         "Bugun odatiy kun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это был обычный рабочий день, пока не позвонил старый друг.",
+        "Eski do'stim qo'ng'iroq qilguncha bu odatiy ish kuni edi."
+      ]
     },
     {
       "w": "привычный",
@@ -1887,7 +2207,11 @@
         "Men odatdagi yo'limdan ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После отпуска было трудно вернуться к привычной жизни.",
+        "Ta'tildan keyin odatdagi hayotga qaytish qiyin bo'ldi."
+      ]
     },
     {
       "w": "будничный",
@@ -1899,7 +2223,11 @@
         "Tong oddiy ish kuni tongi edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он пришёл на праздник в будничной одежде, потому что опаздывал.",
+        "U bayramga kundalik kiyimda keldi, chunki kechikayotgan edi."
+      ]
     },
     {
       "w": "дневной",
@@ -1913,6 +2241,10 @@
       "syn": [],
       "ant": [
         "ночной"
+      ],
+      "a2": [
+        "В январе у брата будет дневная смена, а в феврале ночная.",
+        "Yanvarda akamda kunduzgi smena bo'ladi, fevralda esa tungi."
       ]
     },
     {
@@ -1927,7 +2259,11 @@
       "syn": [
         "ежедневно"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты будешь каждый день читать по-русски, скоро будешь говорить лучше.",
+        "Agar har kuni ruscha o'qisang, tez orada yaxshiroq gapirasan."
+      ]
     },
     {
       "w": "по утрам",
@@ -1941,6 +2277,10 @@
       "syn": [],
       "ant": [
         "по вечерам"
+      ],
+      "a2": [
+        "По утрам я бегаю в парке, потому что там свежий воздух.",
+        "Ertalablari bog'da yuguraman, chunki u yerda havo toza."
       ]
     },
     {
@@ -1955,6 +2295,10 @@
       "syn": [],
       "ant": [
         "по утрам"
+      ],
+      "a2": [
+        "Раньше по вечерам мы всей семьёй пили чай во дворе.",
+        "Ilgari kechqurunlari butun oila bo'lib hovlida choy ichardik."
       ]
     },
     {
@@ -1967,7 +2311,11 @@
         "Uxlashdan oldin men kitob o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач посоветовал не пить кофе перед сном.",
+        "Shifokor uxlashdan oldin qahva ichmaslikni maslahat berdi."
+      ]
     },
     {
       "w": "после работы",
@@ -1979,7 +2327,11 @@
         "Ishdan keyin men uyga boraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После работы я зайду в магазин и куплю хлеб.",
+        "Ishdan keyin do'konga kirib, non sotib olaman."
+      ]
     },
     {
       "w": "как обычно",
@@ -1991,7 +2343,11 @@
         "Men odatdagidek soat yettida turdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В пятницу, как обычно, мы поехали к родителям на плов.",
+        "Juma kuni odatdagidek ota-onamnikiga palovga bordik."
+      ]
     },
     {
       "w": "с утра",
@@ -2003,7 +2359,11 @@
         "Ertalabdan yomg'ir yog'yapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С утра у меня болела голова, поэтому я не пошёл на работу.",
+        "Ertalabdan boshim og'rirdi, shuning uchun ishga bormadim."
+      ]
     },
     {
       "w": "весь день",
@@ -2015,7 +2375,11 @@
         "Men kun bo'yi uydaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера весь день шёл снег, и мы не выходили из дома.",
+        "Kecha kun bo'yi qor yog'di va biz uydan chiqmadik."
+      ]
     },
     {
       "w": "делать зарядку",
@@ -2027,7 +2391,11 @@
         "Ertalab men badantarbiya qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что дедушке полезно делать зарядку каждое утро.",
+        "Shifokor bobomga har kuni ertalab badantarbiya qilish foydali ekanini aytdi."
+      ]
     },
     {
       "w": "ложиться спать",
@@ -2039,7 +2407,11 @@
         "Men soat o'n birda uxlashga yotaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Детям в нашей семье нужно ложиться спать не позже девяти.",
+        "Oilamizda bolalar soat to'qqizdan kechiktirmay uxlashga yotishlari kerak."
+      ]
     },
     {
       "w": "встать с постели",
@@ -2051,7 +2423,11 @@
         "Ertalab o'rindan turish qiyin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня была температура, я не мог встать с постели.",
+        "Haroratim bo'lganida o'rnimdan tura olmadim."
+      ]
     },
     {
       "w": "заправлять кровать",
@@ -2063,7 +2439,11 @@
         "Men har tong o'rnimni yig'ishtiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В армии брата научили быстро заправлять кровать.",
+        "Armiyada akamga o'rin-ko'rpani tez yig'ishtirishni o'rgatishdi."
+      ]
     },
     {
       "w": "завести будильник",
@@ -2075,7 +2455,11 @@
         "Men budilnikni soat oltiga qo'ydim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не забудь завести будильник, потому что завтра у нас ранний рейс.",
+        "Budilnikni qo'yishni unutma, chunki ertaga erta reysimiz bor."
+      ]
     },
     {
       "w": "засиживаться",
@@ -2106,7 +2490,11 @@
           "засиживалось",
           "засиживались"
         ]
-      }
+      },
+      "a2": [
+        "Раньше мы с друзьями часто засиживались в чайхане до полуночи.",
+        "Ilgari do'stlarim bilan choyxonada yarim tungacha tez-tez o'tirib qolardik."
+      ]
     },
     {
       "w": "засидеться",
@@ -2137,7 +2525,11 @@
           "засиделось",
           "засиделись"
         ]
-      }
+      },
+      "a2": [
+        "Мы засиделись в гостях и вернулись домой только в час ночи.",
+        "Mehmonda uzoq o'tirib qoldik va uyga faqat tungi soat birda qaytdik."
+      ]
     },
     {
       "w": "застилать",
@@ -2168,7 +2560,11 @@
           "застилало",
           "застилали"
         ]
-      }
+      },
+      "a2": [
+        "В гостинице горничная застилает кровати каждое утро.",
+        "Mehmonxonada xizmatchi har kuni ertalab o'rinlarni yig'ishtiradi."
+      ]
     },
     {
       "w": "застелить",
@@ -2199,7 +2595,11 @@
           "застелило",
           "застелили"
         ]
-      }
+      },
+      "a2": [
+        "Перед приездом гостей мама застелила кровать новым бельём.",
+        "Mehmonlar kelishidan oldin onam o'rinni yangi choyshab bilan yopib qo'ydi."
+      ]
     },
     {
       "w": "валяться",
@@ -2230,7 +2630,11 @@
           "валялось",
           "валялись"
         ]
-      }
+      },
+      "a2": [
+        "Хватит валяться на диване, пойдём лучше погуляем.",
+        "Divanda ag'anab yotishni bas qil, yaxshisi sayrga chiqaylik."
+      ]
     },
     {
       "w": "бессонный",
@@ -2242,7 +2646,11 @@
         "Mening uyqusiz tunim bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После бессонной ночи я весь день пил кофе и зевал.",
+        "Uyqusiz tundan keyin kun bo'yi qahva ichib, esnab yurdim."
+      ]
     },
     {
       "w": "выходить из дома",
@@ -2254,7 +2662,11 @@
         "Men soat sakkizda uydan chiqaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое утро я выхожу из дома в восемь, чтобы не попасть в пробку.",
+        "Tirbandlikka tushib qolmaslik uchun har kuni ertalab sakkizda uydan chiqaman."
+      ]
     },
     {
       "w": "возвращаться домой",
@@ -2266,7 +2678,11 @@
         "Men soat oltida uyga qaytaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой я возвращаюсь домой, когда на улице уже темно.",
+        "Qishda uyga ko'chada qorong'i tushganda qaytaman."
+      ]
     },
     {
       "w": "собираться на работу",
@@ -2278,7 +2694,11 @@
         "Ertalab men ishga otlanaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока я собираюсь на работу, жена готовит завтрак.",
+        "Men ishga otlanayotganimda xotinim nonushta tayyorlaydi."
+      ]
     },
     {
       "w": "по выходным",
@@ -2290,7 +2710,11 @@
         "Dam olish kunlari men uzoq uxlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По выходным мы ездим на дачу, где отец выращивает помидоры.",
+        "Dam olish kunlari otam pomidor yetishtiradigan dala hovliga boramiz."
+      ]
     },
     {
       "w": "в будни",
@@ -2302,7 +2726,11 @@
         "Ish kunlari men erta turaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В будни метро переполнено, а в воскресенье там почти пусто.",
+        "Ish kunlari metro odamga to'la bo'ladi, yakshanba kuni esa u yer deyarli bo'sh."
+      ]
     },
     {
       "w": "в обед",
@@ -2314,7 +2742,11 @@
         "Tushlik paytida men onamga qo'ng'iroq qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодня в обед мы с Нигорой встретимся в кафе у работы.",
+        "Bugun tushlikda Nigora bilan ish yonidagi kafeda uchrashamiz."
+      ]
     },
     {
       "w": "приводить себя в порядок",
@@ -2326,7 +2758,11 @@
         "Ertalab men o'zimni tartibga keltiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После долгой дороги нам нужно было полчаса, чтобы привести себя в порядок.",
+        "Uzoq yo'ldan keyin o'zimizni tartibga keltirishimiz uchun yarim soat kerak bo'ldi."
+      ]
     }
   ],
   "extra": {

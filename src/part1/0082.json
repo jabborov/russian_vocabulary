@@ -15,7 +15,11 @@
         "Peshtaxtada olmalar yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец поставил на прилавок самые красивые помидоры.",
+        "Sotuvchi peshtaxtaga eng chiroyli pomidorlarni qo'ydi."
+      ]
     },
     {
       "w": "торговка",
@@ -30,7 +34,11 @@
       "syn": [
         "продавщица"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пожилая торговка дала нам попробовать свежий творог.",
+        "Keksa bozorchi ayol bizga yangi tvorogni tatib ko'rishga berdi."
+      ]
     },
     {
       "w": "гиря",
@@ -43,7 +51,11 @@
         "Tarozi toshi tarozida yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше на рынке взвешивали товар с помощью гирь.",
+        "Ilgari bozorda mollarni tarozi toshlari yordamida tortishardi."
+      ]
     },
     {
       "w": "полкило",
@@ -56,7 +68,11 @@
         "Yarim kilo mayiz bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для плова мне нужно ещё полкило моркови.",
+        "Palov uchun menga yana yarim kilo sabzi kerak."
+      ]
     },
     {
       "w": "кило",
@@ -69,7 +85,11 @@
         "Menga bir kilo olma, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я купил два кило винограда, и дети всё съели.",
+        "Kecha ikki kilo uzum sotib oldim, bolalar hammasini yeb qo'yishdi."
+      ]
     },
     {
       "w": "торг",
@@ -82,7 +102,11 @@
         "Bozorda savdolashish ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец сказал, что торг здесь неуместен.",
+        "Sotuvchi bu yerda savdolashish o'rinsiz ekanini aytdi."
+      ]
     },
     {
       "w": "кулёк",
@@ -95,7 +119,11 @@
         "Bir xalta pista bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка насыпала мне в кулёк конфет и орехов.",
+        "Buvim qog'oz xaltaga menga konfet va yong'oq solib berdi."
+      ]
     },
     {
       "w": "ряд",
@@ -108,7 +136,11 @@
         "Go'sht shu rastada sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго искали ряд, где продают сухофрукты.",
+        "Biz quruq mevalar sotiladigan rastani uzoq qidirdik."
+      ]
     },
     {
       "w": "мясной ряд",
@@ -120,7 +152,11 @@
         "Go'sht rastasi o'ng tomonda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В мясном ряду мы купили баранину для плова.",
+        "Go'sht rastasida palov uchun qo'y go'shti sotib oldik."
+      ]
     },
     {
       "w": "крытый рынок",
@@ -132,7 +168,11 @@
         "Qishda biz yopiq bozorga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Крытый рынок удобнее, потому что там не бывает дождя и ветра.",
+        "Yopiq bozor qulayroq, chunki u yerda yomg'ir va shamol bo'lmaydi."
+      ]
     },
     {
       "w": "оптовый рынок",
@@ -144,7 +184,11 @@
         "Ulgurji bozor erta ochiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На оптовом рынке овощи дешевле, но их продают мешками.",
+        "Ulgurji bozorda sabzavotlar arzonroq, lekin ularni qoplab sotishadi."
+      ]
     },
     {
       "w": "ларёк",
@@ -157,7 +201,11 @@
         "U do'konchada ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В ларьке у остановки можно купить воду и газету.",
+        "Bekat yonidagi do'konchadan suv va gazeta sotib olish mumkin."
+      ]
     },
     {
       "w": "навес",
@@ -170,7 +218,11 @@
         "Sotuvchilar soyabon ostida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда пошёл дождь, мы спрятались под навесом.",
+        "Yomg'ir yog'a boshlaganda, biz soyabon ostiga yashirindik."
+      ]
     },
     {
       "w": "специи",
@@ -185,7 +237,11 @@
       "syn": [
         "приправа"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора всегда покупает специи для плова у одного продавца.",
+        "Nigora palov uchun ziravorlarni doim bitta sotuvchidan oladi."
+      ]
     },
     {
       "w": "лавровый лист",
@@ -197,7 +253,11 @@
         "Dafna bargi sotib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл положить в суп лавровый лист.",
+        "Sho'rvaga dafna bargi solishni unutibman."
+      ]
     },
     {
       "w": "кишмиш",
@@ -212,7 +272,11 @@
       "syn": [
         "изюм"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для плова мы купили чёрный кишмиш без косточек.",
+        "Palov uchun danaksiz qora kishmish sotib oldik."
+      ]
     },
     {
       "w": "урюк",
@@ -225,7 +289,11 @@
         "Buvim o'rik qoqisini yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой мама варит компот из урюка и изюма.",
+        "Qishda onam o'rik qoqisi va mayizdan kompot qaynatadi."
+      ]
     },
     {
       "w": "сорт",
@@ -238,7 +306,11 @@
         "Bu olmaning eng yaxshi navi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец посоветовал нам сорт дыни, который хорошо хранится.",
+        "Sotuvchi bizga yaxshi saqlanadigan qovun navini maslahat berdi."
+      ]
     },
     {
       "w": "связка",
@@ -251,7 +323,11 @@
         "Men bir bog'lam piyoz sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купила две связки зелени, потому что будем делать самсу.",
+        "Ikki bog'lam ko'kat sotib oldim, chunki somsa qilamiz."
+      ]
     },
     {
       "w": "кучка",
@@ -264,7 +340,11 @@
         "Bu bir uyum kartoshka arzon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавщица сказала, что кучка яблок стоит десять тысяч.",
+        "Sotuvchi ayol bir uyum olma o'n ming turishini aytdi."
+      ]
     },
     {
       "w": "горсть",
@@ -277,7 +357,11 @@
         "U menga bir hovuch yong'oq berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Торговка положила мне в пакет ещё горсть изюма бесплатно.",
+        "Bozorchi ayol paketimga yana bir hovuch mayizni tekinga solib qo'ydi."
+      ]
     },
     {
       "w": "барахолка",
@@ -290,7 +374,11 @@
         "U soatni tolkuchkadan sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По выходным мы с отцом ходили на барахолку за старыми книгами.",
+        "Dam olish kunlari otam bilan eski kitoblar uchun tolkuchkaga borardik."
+      ]
     },
     {
       "w": "зазывала",
@@ -303,7 +391,11 @@
         "Xaridor chaqiruvchi baland ovozda baqiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зазывала уговорил нас зайти в маленький магазин ковров.",
+        "Xaridor chaqiruvchi bizni kichkina gilam do'koniga kirishga ko'ndirdi."
+      ]
     },
     {
       "w": "бакалея",
@@ -316,7 +408,11 @@
         "Baqqollik bo'limi u yerda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Муку, рис и сахар можно купить в отделе бакалеи.",
+        "Un, guruch va shakarni baqqollik bo'limidan sotib olish mumkin."
+      ]
     },
     {
       "w": "соленья",
@@ -329,7 +425,11 @@
         "Buvim tuzlama sotadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью мы делаем соленья, а зимой едим их с картошкой.",
+        "Kuzda tuzlamalar tayyorlaymiz, qishda esa ularni kartoshka bilan yeymiz."
+      ]
     },
     {
       "w": "базарный",
@@ -343,7 +443,11 @@
       "syn": [
         "рыночный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В базарный день в нашем городе очень много людей.",
+        "Bozor kuni shahrimizda odam juda ko'p bo'ladi."
+      ]
     },
     {
       "w": "сушёный",
@@ -357,6 +461,10 @@
       "syn": [],
       "ant": [
         "свежий"
+      ],
+      "a2": [
+        "Сушёные фрукты полезнее, чем конфеты и печенье.",
+        "Quritilgan mevalar konfet va pechenyedan foydaliroq."
       ]
     },
     {
@@ -369,7 +477,11 @@
         "Bu marinadlangan bodringlar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На праздник мама купила маринованные грибы и огурцы.",
+        "Bayramga onam marinadlangan qo'ziqorin va bodring sotib oldi."
+      ]
     },
     {
       "w": "привозной",
@@ -383,6 +495,10 @@
       "syn": [],
       "ant": [
         "местный"
+      ],
+      "a2": [
+        "Привозные фрукты зимой стоят намного дороже местных.",
+        "Qishda chetdan keltirilgan mevalar mahalliylaridan ancha qimmat turadi."
       ]
     },
     {
@@ -395,7 +511,11 @@
         "Bu chet el pishlog'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выбрал местное масло, потому что импортное слишком дорогое.",
+        "Mahalliy sariyog'ni tanladim, chunki chet eldan keltirilgani juda qimmat."
+      ]
     },
     {
       "w": "отборный",
@@ -407,7 +527,11 @@
         "Bu yerda saralangan olmalar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отборный рис для плова стоит дороже, но он того стоит.",
+        "Palov uchun saralangan guruch qimmatroq, lekin bunga arziydi."
+      ]
     },
     {
       "w": "перезрелый",
@@ -419,7 +543,11 @@
         "Bu bananlar haddan tashqari pishib ketgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из перезрелых бананов можно испечь вкусный кекс.",
+        "Haddan tashqari pishgan bananlardan mazali keks pishirish mumkin."
+      ]
     },
     {
       "w": "недозрелый",
@@ -433,6 +561,10 @@
       "syn": [],
       "ant": [
         "зрелый"
+      ],
+      "a2": [
+        "Не покупай недозрелые персики, они кислые и твёрдые.",
+        "Chala pishgan shaftolilarni olma, ular nordon va qattiq."
       ]
     },
     {
@@ -464,7 +596,11 @@
           "торговалось",
           "торговались"
         ]
-      }
+      },
+      "a2": [
+        "На восточном базаре нужно торговаться, иначе переплатишь.",
+        "Sharq bozorida savdolashish kerak, aks holda ortiqcha to'laysan."
+      ]
     },
     {
       "w": "поторговаться",
@@ -495,7 +631,11 @@
           "поторговалось",
           "поторговались"
         ]
-      }
+      },
+      "a2": [
+        "Если немного поторговаться, продавец сделает скидку.",
+        "Agar biroz savdolashsang, sotuvchi chegirma qiladi."
+      ]
     },
     {
       "w": "обвешивать",
@@ -526,7 +666,11 @@
           "обвешивало",
           "обвешивали"
         ]
-      }
+      },
+      "a2": [
+        "Покупатели ушли от продавца, потому что он часто обвешивал.",
+        "Xaridorlar sotuvchini tashlab ketishdi, chunki u tez-tez kam tortardi."
+      ]
     },
     {
       "w": "обвесить",
@@ -557,7 +701,11 @@
           "обвесило",
           "обвесили"
         ]
-      }
+      },
+      "a2": [
+        "Дома я проверил мясо и понял, что меня обвесили на сто граммов.",
+        "Uyda go'shtni tekshirib, meni yuz grammga kam tortib berishganini tushundim."
+      ]
     },
     {
       "w": "сбросить",
@@ -588,7 +736,11 @@
           "сбросило",
           "сбросили"
         ]
-      }
+      },
+      "a2": [
+        "Если вы возьмёте три кило, я сброшу цену.",
+        "Agar uch kilo olsangiz, narxni tushiraman."
+      ]
     },
     {
       "w": "заворачивать",
@@ -619,7 +771,11 @@
           "заворачивало",
           "заворачивали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше продавцы заворачивали рыбу в старые газеты.",
+        "Ilgari sotuvchilar baliqni eski gazetalarga o'rashardi."
+      ]
     },
     {
       "w": "зазывать",
@@ -650,7 +806,11 @@
           "зазывало",
           "зазывали"
         ]
-      }
+      },
+      "a2": [
+        "Продавцы громко зазывали нас попробовать их дыни.",
+        "Sotuvchilar bizni qovunlarini tatib ko'rishga baland ovozda chaqirishardi."
+      ]
     },
     {
       "w": "перебирать",
@@ -681,7 +841,11 @@
           "перебирало",
           "перебирали"
         ]
-      }
+      },
+      "a2": [
+        "Мама долго перебирала яблоки, чтобы выбрать самые лучшие.",
+        "Onam eng yaxshilarini tanlash uchun olmalarni uzoq saraladi."
+      ]
     },
     {
       "w": "переплатить",
@@ -714,7 +878,11 @@
           "переплатило",
           "переплатили"
         ]
-      }
+      },
+      "a2": [
+        "Я не знал настоящих цен и переплатил почти вдвое.",
+        "Haqiqiy narxlarni bilmaganim uchun deyarli ikki baravar ortiqcha to'ladim."
+      ]
     },
     {
       "w": "раскладывать",
@@ -745,7 +913,11 @@
           "раскладывало",
           "раскладывали"
         ]
-      }
+      },
+      "a2": [
+        "Утром торговцы раскладывают товар ещё до восхода солнца.",
+        "Ertalab savdogarlar mollarini quyosh chiqmasdanoq terib qo'yishadi."
+      ]
     },
     {
       "w": "набрать",
@@ -776,7 +948,11 @@
           "набрало",
           "набрали"
         ]
-      }
+      },
+      "a2": [
+        "Мы набрали столько фруктов, что едва донесли сумки до дома.",
+        "Shunchalik ko'p meva olib oldikki, sumkalarni uygacha zo'rg'a olib bordik."
+      ]
     },
     {
       "w": "в розницу",
@@ -790,6 +966,10 @@
       "syn": [],
       "ant": [
         "оптом"
+      ],
+      "a2": [
+        "В розницу этот чай стоит дороже, чем оптом.",
+        "Bu choy chakana ulgurjidan ko'ra qimmatroq turadi."
       ]
     },
     {
@@ -802,7 +982,11 @@
         "Konfetlar tortib sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Орехи на развес обычно дешевле, чем в пакетах.",
+        "Tortib sotiladigan yong'oqlar odatda paketdagisidan arzonroq."
+      ]
     },
     {
       "w": "почём",
@@ -814,7 +998,11 @@
         "Olmangiz necha pul?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я спросил у продавца, почём он продаёт гранаты.",
+        "Sotuvchidan anorlarni necha puldan sotayotganini so'radim."
+      ]
     },
     {
       "w": "недорого",
@@ -830,6 +1018,10 @@
       ],
       "ant": [
         "дорого"
+      ],
+      "a2": [
+        "Мы недорого купили на базаре хороший ковёр.",
+        "Bozordan yaxshi gilamni arzonga sotib oldik."
       ]
     },
     {
@@ -842,7 +1034,11 @@
         "Qovun necha pul turadi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл спросить, сколько стоит килограмм баранины.",
+        "Bir kilo qo'y go'shti necha pul turishini so'rashni unutibman."
+      ]
     },
     {
       "w": "толкучка",
@@ -857,7 +1053,11 @@
       "syn": [
         "барахолка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На толкучке можно найти старые вещи за небольшие деньги.",
+        "Tolkuchkada eski buyumlarni oz pulga topish mumkin."
+      ]
     },
     {
       "w": "торговые ряды",
@@ -869,7 +1069,11 @@
         "Savdo rastalari juda uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы гуляли по торговым рядам, пока не устали.",
+        "Charchagunimizcha savdo rastalari bo'ylab aylandik."
+      ]
     },
     {
       "w": "продуктовый рынок",
@@ -881,7 +1085,11 @@
         "Oziq-ovqat bozori uy yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На продуктовом рынке овощи свежее, чем в супермаркете.",
+        "Oziq-ovqat bozorida sabzavotlar supermarketdagidan yangiroq."
+      ]
     },
     {
       "w": "овощной рынок",
@@ -893,7 +1101,11 @@
         "Onam sabzavot bozoriga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Завтра я пойду на овощной рынок за картошкой и луком.",
+        "Ertaga kartoshka va piyoz uchun sabzavot bozoriga boraman."
+      ]
     },
     {
       "w": "фруктовый ряд",
@@ -905,7 +1117,11 @@
         "Meva rastasida qovun ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во фруктовом ряду продавцы предлагали нам попробовать виноград.",
+        "Meva rastasida sotuvchilar bizga uzumni tatib ko'rishni taklif qilishdi."
+      ]
     },
     {
       "w": "рыбный ряд",
@@ -917,7 +1133,11 @@
         "Baliq rastasi bozor oxirida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы не пошли в рыбный ряд, потому что там сильный запах.",
+        "Biz baliq rastasiga bormadik, chunki u yerda hid kuchli."
+      ]
     },
     {
       "w": "блошиный рынок",
@@ -931,7 +1151,11 @@
       "syn": [
         "барахолка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На блошином рынке я нашёл старый фотоаппарат моего детства.",
+        "Eski buyumlar bozorida bolaligimdagi eski fotoapparatni topdim."
+      ]
     },
     {
       "w": "восточный базар",
@@ -943,7 +1167,11 @@
         "Sharq bozori juda shovqinli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристам нравится восточный базар, где продают специи и ковры.",
+        "Turistlarga ziravor va gilamlar sotiladigan sharq bozori yoqadi."
+      ]
     },
     {
       "w": "торговое место",
@@ -955,7 +1183,11 @@
         "Uning savdo joyi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец Алишера тридцать лет держит торговое место на Чорсу.",
+        "Alisherning otasi o'ttiz yildan beri Chorsuda savdo joyini ushlab turibdi."
+      ]
     },
     {
       "w": "лавка",
@@ -968,7 +1200,11 @@
         "Do'konchada choy sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В маленькой лавке на углу продают вкусные лепёшки.",
+        "Burchakdagi kichkina do'konchada mazali nonlar sotiladi."
+      ]
     },
     {
       "w": "лавочник",
@@ -981,7 +1217,11 @@
         "Do'kondor do'konini ochdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лавочник узнал меня и сделал небольшую скидку.",
+        "Do'kondor meni tanib, ozgina chegirma qildi."
+      ]
     },
     {
       "w": "развал",
@@ -994,7 +1234,11 @@
         "Men kitobni ochiq rastadan sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На книжном развале я купил словарь за полцены.",
+        "Kitob rastasida yarim narxga lug'at sotib oldim."
+      ]
     },
     {
       "w": "сколько с меня",
@@ -1006,7 +1250,11 @@
         "Hammasi uchun qancha to'layman?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я взял дыню и виноград и спросил: «Сколько с меня?»",
+        "Men qovun va uzumni olib: «Qancha to'layman?» deb so'radim."
+      ]
     },
     {
       "w": "без сдачи",
@@ -1018,7 +1266,11 @@
         "Pulni qaytimsiz, aniq bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец попросил заплатить без сдачи, потому что у него не было мелочи.",
+        "Sotuvchi qaytimsiz to'lashni so'radi, chunki unda mayda pul yo'q edi."
+      ]
     },
     {
       "w": "сбавить",
@@ -1049,7 +1301,11 @@
           "сбавило",
           "сбавили"
         ]
-      }
+      },
+      "a2": [
+        "Продавец согласился сбавить цену, когда мы взяли два арбуза.",
+        "Biz ikkita tarvuz olganimizda sotuvchi narxni kamaytirishga rozi bo'ldi."
+      ]
     },
     {
       "w": "сбавлять",
@@ -1080,7 +1336,11 @@
           "сбавляло",
           "сбавляли"
         ]
-      }
+      },
+      "a2": [
+        "Вечером продавцы обычно сбавляют цены на овощи.",
+        "Kechqurun sotuvchilar odatda sabzavotlar narxini kamaytirishadi."
+      ]
     },
     {
       "w": "скинуть",
@@ -1113,7 +1373,11 @@
           "скинуло",
           "скинули"
         ]
-      }
+      },
+      "a2": [
+        "Если возьмёте весь ящик, могу скинуть пять тысяч.",
+        "Agar butun yashikni olsangiz, besh ming tushirib berishim mumkin."
+      ]
     },
     {
       "w": "сторговаться",
@@ -1144,7 +1408,11 @@
           "сторговалось",
           "сторговались"
         ]
-      }
+      },
+      "a2": [
+        "Мы долго спорили, но в конце концов сторговались.",
+        "Uzoq tortishdik, lekin oxir-oqibat savdolashib kelishdik."
+      ]
     },
     {
       "w": "выторговать",
@@ -1175,7 +1443,11 @@
           "выторговало",
           "выторговали"
         ]
-      }
+      },
+      "a2": [
+        "Папа выторговал у продавца скидку на новый ковёр.",
+        "Dadam sotuvchidan yangi gilamga chegirma savdolashib oldi."
+      ]
     },
     {
       "w": "отвесить",
@@ -1206,7 +1478,11 @@
           "отвесило",
           "отвесили"
         ]
-      }
+      },
+      "a2": [
+        "Продавщица отвесила мне ровно два килограмма помидоров.",
+        "Sotuvchi ayol menga roppa-rosa ikki kilo pomidor tortib berdi."
+      ]
     },
     {
       "w": "навалом",
@@ -1218,7 +1494,11 @@
         "Bozorda olma juda ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом на базаре арбузов навалом, и они очень дешёвые.",
+        "Yozda bozorda tarvuz juda ko'p va ular juda arzon."
+      ]
     },
     {
       "w": "поштучно",
@@ -1230,7 +1510,11 @@
         "Limonlar donalab sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гранаты здесь продают поштучно, а не на килограммы.",
+        "Bu yerda anorlarni kilolab emas, donalab sotishadi."
+      ]
     },
     {
       "w": "дешевле",
@@ -1244,6 +1528,10 @@
       "syn": [],
       "ant": [
         "дороже"
+      ],
+      "a2": [
+        "Если прийти на рынок вечером, всё можно купить дешевле.",
+        "Agar bozorga kechqurun borsang, hammasini arzonroq olish mumkin."
       ]
     },
     {
@@ -1256,7 +1544,11 @@
         "Mavsumda qovunlar arzon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сезон мы покупаем персики ящиками и делаем компот.",
+        "Mavsumda biz shaftolini yashiklab olib, kompot qilamiz."
+      ]
     },
     {
       "w": "пряности",
@@ -1269,7 +1561,11 @@
         "Men sharq ziravorlarini yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Индийские пряности, которые я купил, оказались очень острыми.",
+        "Men sotib olgan hind ziravorlari juda achchiq bo'lib chiqdi."
+      ]
     },
     {
       "w": "чёрный перец",
@@ -1281,7 +1577,11 @@
         "Yuz gramm qora murch bering."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама добавила в шурпу немного чёрного перца и соли.",
+        "Onam sho'rvaga biroz qora murch va tuz qo'shdi."
+      ]
     },
     {
       "w": "красный перец",
@@ -1293,7 +1593,11 @@
         "Qizil qalampir juda achchiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не клади много красного перца, дети не любят острое.",
+        "Ko'p qizil qalampir solma, bolalar achchiqni yoqtirmaydi."
+      ]
     },
     {
       "w": "куркума",
@@ -1306,7 +1610,11 @@
         "Zarchava sariq rangda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Куркума дала рису красивый жёлтый цвет.",
+        "Kurkuma guruchga chiroyli sariq rang berdi."
+      ]
     },
     {
       "w": "паприка",
@@ -1319,7 +1627,11 @@
         "Sho'rva uchun paprika ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Паприку я купил у той же женщины, что и зиру.",
+        "Paprikani ziralarni olgan ayolning o'zidan sotib oldim."
+      ]
     },
     {
       "w": "домашнего производства",
@@ -1331,7 +1643,11 @@
         "Bu uyda tayyorlangan pishloq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка продаёт на рынке масло домашнего производства.",
+        "Buvim bozorda uyda tayyorlangan sariyog' sotadi."
+      ]
     },
     {
       "w": "битый",
@@ -1343,7 +1659,11 @@
         "Singan tuxumlarni olmang."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дома я увидел, что в коробке два битых яйца.",
+        "Uyda qutida ikkita singan tuxum borligini ko'rdim."
+      ]
     },
     {
       "w": "помятый",
@@ -1355,7 +1675,11 @@
         "Bu shaftolilar ezilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Помятые помидоры продавали в два раза дешевле.",
+        "Ezilgan pomidorlarni ikki baravar arzon sotishardi."
+      ]
     },
     {
       "w": "подгнивший",
@@ -1367,7 +1691,11 @@
         "Bu yerda chiriy boshlagan olmalar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец незаметно положил мне в пакет подгнившие груши.",
+        "Sotuvchi sezdirmasdan paketimga chiriy boshlagan noklarni solib qo'ydi."
+      ]
     },
     {
       "w": "червивый",
@@ -1379,7 +1707,11 @@
         "Bu olma qurtlagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выбросил червивые яблоки и больше там не покупаю.",
+        "Qurtlagan olmalarni tashlab yubordim va boshqa u yerdan sotib olmayman."
+      ]
     },
     {
       "w": "весовой",
@@ -1391,7 +1723,11 @@
         "Bu tortib sotiladigan mahsulot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весовой чай обычно дешевле, чем чай в пакетиках.",
+        "Tortib sotiladigan choy odatda paketcha choydan arzonroq."
+      ]
     },
     {
       "w": "безмен",
@@ -1404,7 +1740,11 @@
         "Sotuvchi qo'l tarozini oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка взяла на рынок свой безмен, чтобы проверить вес.",
+        "Buvim vaznni tekshirish uchun bozorga o'z qo'l tarozisini olib bordi."
+      ]
     },
     {
       "w": "электронные весы",
@@ -1416,7 +1756,11 @@
         "Bozorda elektron tarozi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На электронных весах сразу видно и вес, и цену.",
+        "Elektron tarozida ham vazn, ham narx darhol ko'rinadi."
+      ]
     },
     {
       "w": "пакетик",
@@ -1429,7 +1773,11 @@
         "Yong'oqlarni paketchaga soling."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец насыпал зиру в маленький пакетик и подписал его.",
+        "Sotuvchi zirani kichkina paketchaga solib, ustiga yozib qo'ydi."
+      ]
     },
     {
       "w": "мешочек",
@@ -1442,7 +1790,11 @@
         "Ziravorlar xaltachalarda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я храню сушёные травы в льняных мешочках.",
+        "Quritilgan o'tlarni zig'ir xaltachalarda saqlayman."
+      ]
     },
     {
       "w": "корзинка",
@@ -1455,7 +1807,11 @@
         "Buvimda to'qilgan savatcha bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Девочка собрала полную корзинку клубники.",
+        "Qizcha bir savatcha to'la qulupnay terdi."
+      ]
     },
     {
       "w": "авоська",
@@ -1470,7 +1826,11 @@
       "syn": [
         "сетка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше все ходили в магазин с авоськой, а не с пакетом.",
+        "Ilgari hamma do'konga paket bilan emas, to'r xalta bilan borardi."
+      ]
     },
     {
       "w": "сумка-тележка",
@@ -1483,7 +1843,11 @@
         "Buvim bozorga g'ildirakli sumka bilan boradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С сумкой-тележкой бабушке легче возить продукты с рынка.",
+        "G'ildirakli sumka bilan buvimga bozordan oziq-ovqat tashish osonroq."
+      ]
     },
     {
       "w": "оптовик",
@@ -1496,7 +1860,11 @@
         "Ulgurjichi ko'p kartoshka oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром оптовики забирают у фермеров почти весь урожай.",
+        "Ertalab ulgurjichilar fermerlardan deyarli butun hosilni olib ketishadi."
+      ]
     },
     {
       "w": "перекупщик",
@@ -1509,7 +1877,11 @@
         "Chayqovchi qimmatroq sotadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фермеры продают дыни перекупщикам, потому что у них нет времени.",
+        "Fermerlar qovunni chayqovchilarga sotishadi, chunki ularda vaqt yo'q."
+      ]
     },
     {
       "w": "дехканский",
@@ -1521,7 +1893,11 @@
         "Bu dehqon suti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дехканское масло вкуснее, чем масло из магазина.",
+        "Dehqon sariyog'i do'kondagi sariyog'dan mazaliroq."
+      ]
     },
     {
       "w": "дехканский рынок",
@@ -1533,7 +1909,11 @@
         "Dehqon bozori har kuni ochiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждую субботу мы ездим на дехканский рынок за свежими овощами.",
+        "Har shanba yangi sabzavotlar uchun dehqon bozoriga boramiz."
+      ]
     },
     {
       "w": "постоянный покупатель",
@@ -1545,7 +1925,11 @@
         "Men sizning doimiy xaridoringizman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец дал мне скидку, потому что я его постоянный покупатель.",
+        "Sotuvchi menga chegirma berdi, chunki men uning doimiy xaridoriman."
+      ]
     },
     {
       "w": "давка",
@@ -1558,7 +1942,11 @@
         "Bugun bozorda tiqilinch."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед праздником на рынке была такая давка, что мы ушли.",
+        "Bayram oldidan bozorda shunday tiqilinch bo'ldiki, biz ketib qoldik."
+      ]
     },
     {
       "w": "карманник",
@@ -1571,7 +1959,11 @@
         "Ehtiyot bo'ling, bozorda kissavurlar bor!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В толпе карманник украл у меня кошелёк.",
+        "Olomon ichida kissavur hamyonimni o'g'irlab ketdi."
+      ]
     },
     {
       "w": "задаром",
@@ -1585,7 +1977,11 @@
       "syn": [
         "даром"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В конце дня продавцы отдают зелень почти задаром.",
+        "Kun oxirida sotuvchilar ko'katni deyarli tekinga berib yuborishadi."
+      ]
     },
     {
       "w": "дешевизна",
@@ -1600,6 +1996,10 @@
       "syn": [],
       "ant": [
         "дороговизна"
+      ],
+      "a2": [
+        "Нас удивила дешевизна фруктов на местном рынке.",
+        "Mahalliy bozordagi mevalarning arzonligi bizni hayron qoldirdi."
       ]
     },
     {
@@ -1615,6 +2015,10 @@
       "syn": [],
       "ant": [
         "дешевизна"
+      ],
+      "a2": [
+        "Из-за дороговизны мяса мы стали чаще готовить рыбу.",
+        "Go'shtning qimmatligi sababli biz tez-tez baliq pishira boshladik."
       ]
     },
     {
@@ -1627,7 +2031,11 @@
         "Bu sizning oxirgi narxingizmi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец сказал, что это его последняя цена, и мы согласились.",
+        "Sotuvchi bu uning oxirgi narxi ekanini aytdi va biz rozi bo'ldik."
+      ]
     },
     {
       "w": "без торга",
@@ -1639,7 +2047,11 @@
         "Bu yerda savdolashmasdan sotiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он продал мне велосипед без торга, потому что спешил.",
+        "U menga velosipedni savdolashmasdan sotdi, chunki shoshayotgan edi."
+      ]
     },
     {
       "w": "крупная купюра",
@@ -1651,7 +2063,11 @@
         "Menda faqat yirik pul bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец не смог дать сдачу, потому что у меня была крупная купюра.",
+        "Sotuvchi qaytim bera olmadi, chunki menda yirik pul bor edi."
+      ]
     },
     {
       "w": "размен",
@@ -1664,7 +2080,11 @@
         "Menga pul maydalash kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я пошёл в банк, потому что на рынке никто не давал размен.",
+        "Bankka bordim, chunki bozorda hech kim pul maydalab bermadi."
+      ]
     }
   ],
   "extra": {

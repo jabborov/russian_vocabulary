@@ -15,7 +15,11 @@
         "Uning ko'zi yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что моё зрение стало хуже из-за компьютера.",
+        "Shifokor kompyuter tufayli ko'rish qobiliyatim yomonlashganini aytdi."
+      ]
     },
     {
       "w": "обоняние",
@@ -28,7 +32,11 @@
         "Mushukning hid bilishi juda o'tkir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня насморк, я теряю обоняние и не чувствую вкуса.",
+        "Tumov bo'lganimda, hid bilish qobiliyatimni yo'qotaman va ta'mni sezmayman."
+      ]
     },
     {
       "w": "осязание",
@@ -41,7 +49,11 @@
         "Sezish ko'zi ojiz odamlarga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Слепые люди читают книги с помощью осязания.",
+        "Ko'zi ojiz odamlar kitoblarni teri orqali sezish yordamida o'qishadi."
+      ]
     },
     {
       "w": "орган",
@@ -54,7 +66,11 @@
         "Ko'z — ko'rish a'zosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кожа — самый большой орган человека, и её нужно беречь от солнца.",
+        "Teri — insonning eng katta a'zosi va uni quyoshdan asrash kerak."
+      ]
     },
     {
       "w": "ощущение",
@@ -67,7 +83,11 @@
         "Bu g'alati sezgi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После отпуска у меня было ощущение, что я стал моложе.",
+        "Ta'tildan keyin menda yosharib qolgandek his paydo bo'ldi."
+      ]
     },
     {
       "w": "восприятие",
@@ -80,7 +100,11 @@
         "Rang idrokka ta'sir qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошая музыка помогает восприятию нового материала на уроке.",
+        "Yaxshi musiqa darsda yangi materialni idrok etishga yordam beradi."
+      ]
     },
     {
       "w": "вонь",
@@ -95,6 +119,10 @@
       "syn": [],
       "ant": [
         "аромат"
+      ],
+      "a2": [
+        "В подъезде стояла такая вонь, что мы закрыли нос.",
+        "Podyezdda shunday sassiq hid bor ediki, biz burnimizni yopdik."
       ]
     },
     {
@@ -108,7 +136,11 @@
         "Itning hid sezishi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря хорошему нюху собака быстро нашла потерянный ключ.",
+        "Yaxshi hid sezishi tufayli it yo'qolgan kalitni tez topdi."
+      ]
     },
     {
       "w": "прикосновение",
@@ -121,7 +153,11 @@
         "Men yengil teginishni his qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Малыш сразу успокоился от нежного прикосновения мамы.",
+        "Chaqaloq onasining mayin teginishidan darhol tinchlandi."
+      ]
     },
     {
       "w": "слепота",
@@ -134,7 +170,11 @@
         "Ko'rlik — katta kulfat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если не лечить эту болезнь, она может привести к слепоте.",
+        "Agar bu kasallikni davolamasa, u ko'rlikka olib kelishi mumkin."
+      ]
     },
     {
       "w": "глухота",
@@ -147,7 +187,11 @@
         "Bobomda qisman karlik bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за глухоты дедушка не слышал, как мы вошли.",
+        "Karligi tufayli bobom bizning kirganimizni eshitmadi."
+      ]
     },
     {
       "w": "зрелище",
@@ -160,7 +204,11 @@
         "Bu chiroyli tomosha edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Салют над Ташкентом был таким зрелищем, что все люди остановились.",
+        "Toshkent osmonidagi salyut shunday tomosha ediki, hamma odamlar to'xtab qoldi."
+      ]
     },
     {
       "w": "отражение",
@@ -173,7 +221,11 @@
         "Men o'z aksimni ko'ryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В спокойной воде озера было видно отражение гор.",
+        "Ko'lning tinch suvida tog'larning aksi ko'rinib turardi."
+      ]
     },
     {
       "w": "яркость",
@@ -186,7 +238,11 @@
         "Ekran yorqinligini kamaytir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером лучше уменьшить яркость телефона, чтобы глаза не уставали.",
+        "Kechqurun ko'z charchamasligi uchun telefon yorqinligini kamaytirgan yaxshi."
+      ]
     },
     {
       "w": "привкус",
@@ -199,7 +255,11 @@
         "Suvning g'alati mazasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чай из этого чайника имеет металлический привкус, поэтому я купил новый.",
+        "Bu choynakdagi choyda temir ta'mi bor, shuning uchun men yangisini sotib oldim."
+      ]
     },
     {
       "w": "мурашки",
@@ -212,7 +272,11 @@
         "Badanim jimirlab ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда певица запела, у всех в зале побежали мурашки.",
+        "Xonanda kuylay boshlaganda, zaldagi hammaning eti junjikib ketdi."
+      ]
     },
     {
       "w": "дрожь",
@@ -225,7 +289,11 @@
         "Qo'llarimda titroq sezyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед экзаменом я почувствовал дрожь в коленях.",
+        "Imtihondan oldin tizzalarimda titroq sezdim."
+      ]
     },
     {
       "w": "щекотка",
@@ -238,7 +306,11 @@
         "Bola qitiqdan qo'rqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой младший брат смеётся от щекотки так громко, что слышат соседи.",
+        "Ukam qitiqdan shunchalik baland kuladiki, qo'shnilar eshitadi."
+      ]
     },
     {
       "w": "зуд",
@@ -251,7 +323,11 @@
         "Qo'lim qichiyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После укуса комара у меня весь вечер был сильный зуд.",
+        "Chivin chaqqanidan keyin butun kech qattiq qichishish bo'ldi."
+      ]
     },
     {
       "w": "иллюзия",
@@ -264,7 +340,11 @@
         "Bu shunchaki illyuziya."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фокусник создал иллюзию, что девушка летает в воздухе.",
+        "Fokuschi qiz havoda uchayotgandek illyuziya yaratdi."
+      ]
     },
     {
       "w": "линза",
@@ -277,7 +357,11 @@
         "Men kontakt linza taqaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я потерял контактную линзу и теперь плохо вижу доску.",
+        "Men kontakt linzamni yo'qotdim va endi doskani yomon ko'ryapman."
+      ]
     },
     {
       "w": "чувствительность",
@@ -290,7 +374,11 @@
         "Men yorug'likka sezgirman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой чувствительность кожи к холоду становится больше.",
+        "Qishda terining sovuqqa sezgirligi ortadi."
+      ]
     },
     {
       "w": "мираж",
@@ -303,7 +391,11 @@
         "Cho'lda biz sarob ko'rdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Путешественники долго шли к озеру, но оказалось, что это мираж.",
+        "Sayohatchilar ko'lga uzoq yurishdi, lekin bu sarob ekan."
+      ]
     },
     {
       "w": "полумрак",
@@ -316,7 +408,11 @@
         "Xonada g'ira-shira qorong'ilik edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В полумраке ресторана было трудно читать меню.",
+        "Restoranning g'ira-shira qorong'iligida menyuni o'qish qiyin edi."
+      ]
     },
     {
       "w": "окулист",
@@ -329,7 +425,11 @@
         "Ertaga ko'z shifokoriga boraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Окулист проверил мои глаза и выписал новые очки.",
+        "Ko'z shifokori ko'zlarimni tekshirdi va yangi ko'zoynak yozib berdi."
+      ]
     },
     {
       "w": "чуять",
@@ -360,7 +460,11 @@
           "чуяло",
           "чуяли"
         ]
-      }
+      },
+      "a2": [
+        "Кошка чует рыбу, даже когда она лежит в холодильнике.",
+        "Mushuk baliq muzlatgichda yotgan bo'lsa ham, uning hidini sezadi."
+      ]
     },
     {
       "w": "различать",
@@ -391,7 +495,11 @@
           "различало",
           "различали"
         ]
-      }
+      },
+      "a2": [
+        "Мой маленький сын ещё не различает зелёный и синий цвета.",
+        "Kichkina o'g'lim hali yashil va ko'k ranglarni farqlamaydi."
+      ]
     },
     {
       "w": "присмотреться",
@@ -422,7 +530,11 @@
           "присмотрелось",
           "присмотрелись"
         ]
-      }
+      },
+      "a2": [
+        "Если присмотреться, на фотографии можно увидеть нашу школу.",
+        "Agar diqqat bilan qaralsa, suratda maktabimizni ko'rish mumkin."
+      ]
     },
     {
       "w": "щуриться",
@@ -479,7 +591,11 @@
             "ular ko'zlarini qisadilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Бабушка щурилась, потому что забыла очки дома.",
+        "Buvim ko'zini qisib qarardi, chunki ko'zoynagini uyda unutib qoldirgan edi."
+      ]
     },
     {
       "w": "оглохнуть",
@@ -510,7 +626,11 @@
           "оглохло",
           "оглохли"
         ]
-      }
+      },
+      "a2": [
+        "На концерте было так громко, что я думал, что оглохну.",
+        "Konsertda shunchalik shovqin ediki, kar bo'lib qolaman deb o'yladim."
+      ]
     },
     {
       "w": "зрячий",
@@ -524,6 +644,10 @@
       "syn": [],
       "ant": [
         "слепой"
+      ],
+      "a2": [
+        "Собака-поводырь помогает слепому так, как помог бы зрячий человек.",
+        "Yo'lboshlovchi it ko'zi ojizga ko'zi ko'radigan odamdek yordam beradi."
       ]
     },
     {
@@ -536,7 +660,11 @@
         "Bu ko'zni qamashtiradigan yorug'lik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В горах снег был такой ослепительный, что мы надели тёмные очки.",
+        "Tog'da qor shunchalik ko'zni qamashtiradigan ediki, biz qora ko'zoynak taqdik."
+      ]
     },
     {
       "w": "мутный",
@@ -548,7 +676,11 @@
         "Daryoda loyqa suv."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После дождя вода в арыке стала мутной и холодной.",
+        "Yomg'irdan keyin ariqdagi suv loyqa va sovuq bo'lib qoldi."
+      ]
     },
     {
       "w": "приторный",
@@ -560,7 +692,11 @@
         "Bu tort haddan tashqari shirin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не стал пить этот сок, потому что он оказался слишком приторным.",
+        "Men bu sharbatni ichmadim, chunki u o'ta shirin ekan."
+      ]
     },
     {
       "w": "видимость",
@@ -573,7 +709,11 @@
         "Tumanda yaxshi ko'rinmaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за пыльной бури видимость на дороге была очень плохой.",
+        "Chang bo'roni tufayli yo'lda ko'rinish juda yomon edi."
+      ]
     },
     {
       "w": "различить",
@@ -604,7 +744,11 @@
           "различило",
           "различили"
         ]
-      }
+      },
+      "a2": [
+        "Издалека я не смог различить, кто стоит у ворот.",
+        "Uzoqdan darvoza oldida kim turganini ajratib ololmadim."
+      ]
     },
     {
       "w": "зрительный",
@@ -616,7 +760,11 @@
         "Uning ko'rish xotirasi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель использует картинки, потому что у детей лучше зрительная память.",
+        "O'qituvchi rasmlardan foydalanadi, chunki bolalarda ko'rish xotirasi yaxshiroq."
+      ]
     },
     {
       "w": "наблюдательный",
@@ -628,7 +776,11 @@
         "Bola juda kuzatuvchan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наблюдательный мальчик первым заметил, что у машины спустило колесо.",
+        "Ziyrak bola mashinaning g'ildiragi tushib qolganini birinchi bo'lib payqadi."
+      ]
     },
     {
       "w": "приглядеться",
@@ -659,7 +811,11 @@
           "пригляделось",
           "пригляделись"
         ]
-      }
+      },
+      "a2": [
+        "Мне пришлось приглядеться, чтобы прочитать маленькие буквы.",
+        "Kichkina harflarni o'qish uchun yaxshilab qarashimga to'g'ri keldi."
+      ]
     },
     {
       "w": "щекотать",
@@ -690,7 +846,11 @@
           "щекотало",
           "щекотали"
         ]
-      }
+      },
+      "a2": [
+        "Котёнок щекотал мне лицо усами, и я проснулся.",
+        "Mushukcha mo'ylovi bilan yuzimni qitiqladi va men uyg'onib ketdim."
+      ]
     },
     {
       "w": "пряный",
@@ -702,7 +862,11 @@
         "Menga ziravorli hid yoqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На восточном базаре всегда стоит пряный запах специй.",
+        "Sharq bozorida doim ziravorlarning achchiq-xushbo'y hidi anqib turadi."
+      ]
     },
     {
       "w": "вкусовой",
@@ -714,7 +878,11 @@
         "Til — ta'm bilish a'zosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда человек болеет, вкусовые ощущения часто меняются.",
+        "Odam kasal bo'lganda, ta'm sezgilari ko'pincha o'zgaradi."
+      ]
     },
     {
       "w": "горечь",
@@ -727,7 +895,11 @@
         "Og'zimda achchiqlik sezyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я добавил мёд в чай, чтобы убрать горечь лекарства.",
+        "Dorining achchiqligini yo'qotish uchun choyga asal qo'shdim."
+      ]
     },
     {
       "w": "лизнуть",
@@ -758,7 +930,11 @@
           "лизнуло",
           "лизнули"
         ]
-      }
+      },
+      "a2": [
+        "Ребёнок хотел лизнуть мороженое, но оно упало на землю.",
+        "Bola muzqaymoqni bir yalamoqchi edi, lekin u yerga tushib ketdi."
+      ]
     },
     {
       "w": "пощупать",
@@ -789,7 +965,11 @@
           "пощупало",
           "пощупали"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как купить дыню, Алишер решил её пощупать.",
+        "Qovunni sotib olishdan oldin Alisher uni ushlab ko'rishga qaror qildi."
+      ]
     },
     {
       "w": "нащупать",
@@ -820,7 +1000,11 @@
           "нащупало",
           "нащупали"
         ]
-      }
+      },
+      "a2": [
+        "В темноте я долго не мог нащупать ключи в сумке.",
+        "Qorong'ida sumkadagi kalitlarni uzoq paypaslab topa olmadim."
+      ]
     },
     {
       "w": "мелькнуть",
@@ -851,7 +1035,11 @@
           "мелькнуло",
           "мелькнули"
         ]
-      }
+      },
+      "a2": [
+        "В толпе на базаре мелькнуло знакомое лицо, но я не успел подойти.",
+        "Bozordagi olomon orasida tanish yuz lip etib ko'rindi, lekin yoniga borishga ulgurmadim."
+      ]
     },
     {
       "w": "вглядываться",
@@ -882,7 +1070,11 @@
           "вглядывалось",
           "вглядывались"
         ]
-      }
+      },
+      "a2": [
+        "Мама долго вглядывалась в окно, потому что ждала сына.",
+        "Onam uzoq vaqt derazaga tikilib qaradi, chunki o'g'lini kutayotgan edi."
+      ]
     },
     {
       "w": "зажмуриться",
@@ -913,7 +1105,11 @@
           "зажмурилось",
           "зажмурились"
         ]
-      }
+      },
+      "a2": [
+        "Когда врач делал укол, девочка крепко зажмурилась.",
+        "Shifokor ukol qilayotganda, qizcha ko'zini chirt yumdi."
+      ]
     },
     {
       "w": "едкий",
@@ -925,7 +1121,11 @@
         "Gulxandan achchiq tutun chiqyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Едкий дым от горящего мусора попал мне в глаза.",
+        "Yonayotgan axlatning achchiq tutuni ko'zimga kirdi."
+      ]
     },
     {
       "w": "обман зрения",
@@ -937,7 +1137,11 @@
         "Bu shunchaki ko'z aldanishi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нам казалось, что дорога мокрая, но это был обман зрения.",
+        "Bizga yo'l nam bo'lib tuyuldi, lekin bu ko'z aldanishi edi."
+      ]
     },
     {
       "w": "шестое чувство",
@@ -949,7 +1153,11 @@
         "Ichki sezgim: «Yo'q», deyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Шестое чувство подсказало мне, что лучше остаться дома.",
+        "Oltinchi sezgim menga uyda qolgan yaxshiroq ekanini aytdi."
+      ]
     },
     {
       "w": "на слух",
@@ -961,7 +1169,11 @@
         "Men uni ovozidan taniyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат научился играть на дутаре на слух, без нот.",
+        "Akam dutor chalishni notasiz, eshitib o'rgandi."
+      ]
     },
     {
       "w": "на глаз",
@@ -973,7 +1185,11 @@
         "Onam tuzni chamalab soladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка никогда не взвешивает рис, а насыпает его на глаз.",
+        "Buvim hech qachon guruchni tortmaydi, balki chamalab soladi."
+      ]
     },
     {
       "w": "видеть",
@@ -1004,7 +1220,11 @@
           "видело",
           "видели"
         ]
-      }
+      },
+      "a2": [
+        "Вчера я видел Нигору на базаре, но она меня не заметила.",
+        "Kecha Nigorani bozorda ko'rdim, lekin u meni payqamadi."
+      ]
     },
     {
       "w": "увидеть",
@@ -1035,7 +1255,11 @@
           "увидело",
           "увидели"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы поднялись на гору, мы увидели весь город.",
+        "Tog'ga chiqqanimizda, butun shaharni ko'rdik."
+      ]
     },
     {
       "w": "почувствовать",
@@ -1066,7 +1290,11 @@
           "почувствовало",
           "почувствовали"
         ]
-      }
+      },
+      "a2": [
+        "Утром я почувствовал себя плохо и решил не идти на работу.",
+        "Ertalab o'zimni yomon his qildim va ishga bormaslikka qaror qildim."
+      ]
     },
     {
       "w": "нюхать",
@@ -1097,7 +1325,11 @@
           "нюхало",
           "нюхали"
         ]
-      }
+      },
+      "a2": [
+        "Покупатели на базаре нюхают дыни, чтобы выбрать самую сладкую.",
+        "Bozordagi xaridorlar eng shirinini tanlash uchun qovunlarni hidlashadi."
+      ]
     },
     {
       "w": "понюхать",
@@ -1128,7 +1360,11 @@
           "понюхало",
           "понюхали"
         ]
-      }
+      },
+      "a2": [
+        "Понюхай молоко, прежде чем добавить его в чай.",
+        "Choyga qo'shishdan oldin sutni hidlab ko'r."
+      ]
     },
     {
       "w": "потрогать",
@@ -1159,7 +1395,11 @@
           "потрогало",
           "потрогали"
         ]
-      }
+      },
+      "a2": [
+        "В музее нельзя потрогать старые вещи руками.",
+        "Muzeyda eski buyumlarni qo'l bilan ushlab ko'rish mumkin emas."
+      ]
     },
     {
       "w": "касаться",
@@ -1190,7 +1430,11 @@
           "касалось",
           "касались"
         ]
-      }
+      },
+      "a2": [
+        "Когда я сплю, мне не нравится, если кто-то касается моих волос.",
+        "Uxlayotganimda kimdir sochimga tegsa, menga yoqmaydi."
+      ]
     },
     {
       "w": "коснуться",
@@ -1221,7 +1465,11 @@
           "коснулось",
           "коснулись"
         ]
-      }
+      },
+      "a2": [
+        "Как только мяч коснулся земли, судья свистнул.",
+        "To'p yerga tegishi bilan hakam hushtak chaldi."
+      ]
     },
     {
       "w": "замечать",
@@ -1252,7 +1500,11 @@
           "замечало",
           "замечали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я не замечал, какие красивые деревья растут на нашей улице.",
+        "Ilgari ko'chamizda qanday chiroyli daraxtlar o'sishini payqamas edim."
+      ]
     },
     {
       "w": "заметить",
@@ -1283,7 +1535,11 @@
           "заметило",
           "заметили"
         ]
-      }
+      },
+      "a2": [
+        "Учитель заметил, что Алишер не слушает, и задал ему вопрос.",
+        "O'qituvchi Alisher tinglamayotganini payqab qoldi va unga savol berdi."
+      ]
     },
     {
       "w": "глядеть",
@@ -1314,7 +1570,11 @@
           "глядело",
           "глядели"
         ]
-      }
+      },
+      "a2": [
+        "Дети глядели на фокусника и не могли понять, как он это делает.",
+        "Bolalar fokuschiga qarab turishdi va u buni qanday qilayotganini tushuna olmadilar."
+      ]
     },
     {
       "w": "взглянуть",
@@ -1345,7 +1605,11 @@
           "взглянуло",
           "взглянули"
         ]
-      }
+      },
+      "a2": [
+        "Можете взглянуть на мой отчёт, пока я схожу за кофе?",
+        "Men qahva olib kelgunimcha, hisobotimga bir qarab qo'ya olasizmi?"
+      ]
     },
     {
       "w": "рассматривать",
@@ -1376,7 +1640,11 @@
           "рассматривало",
           "рассматривали"
         ]
-      }
+      },
+      "a2": [
+        "Туристы долго рассматривали узоры на стенах медресе.",
+        "Sayyohlar madrasa devoridagi naqshlarni uzoq ko'zdan kechirishdi."
+      ]
     },
     {
       "w": "рассмотреть",
@@ -1407,7 +1675,11 @@
           "рассмотрело",
           "рассмотрели"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу рассмотреть эту картину поближе, потому что она очень старая.",
+        "Men bu suratni yaqinroqdan yaxshilab ko'rmoqchiman, chunki u juda eski."
+      ]
     },
     {
       "w": "разглядеть",
@@ -1438,7 +1710,11 @@
           "разглядело",
           "разглядели"
         ]
-      }
+      },
+      "a2": [
+        "Было темно, и я не смог разглядеть номер дома.",
+        "Qorong'i edi va men uy raqamini ko'ra olmadim."
+      ]
     },
     {
       "w": "ощущать",
@@ -1469,7 +1745,11 @@
           "ощущало",
           "ощущали"
         ]
-      }
+      },
+      "a2": [
+        "Высоко в горах люди часто ощущают слабость и головную боль.",
+        "Tog'ning baland joylarida odamlar ko'pincha holsizlik va bosh og'rig'ini sezishadi."
+      ]
     },
     {
       "w": "ощутить",
@@ -1500,7 +1780,11 @@
           "ощутило",
           "ощутили"
         ]
-      }
+      },
+      "a2": [
+        "Когда я вернулся домой после долгой поездки, я ощутил настоящую радость.",
+        "Uzoq safardan uyga qaytganimda, haqiqiy quvonchni his qildim."
+      ]
     },
     {
       "w": "воспринимать",
@@ -1531,7 +1815,11 @@
           "воспринимало",
           "воспринимали"
         ]
-      }
+      },
+      "a2": [
+        "Не все люди одинаково воспринимают громкую музыку.",
+        "Hamma odamlar baland musiqani bir xilda qabul qilmaydi."
+      ]
     },
     {
       "w": "моргать",
@@ -1562,7 +1850,11 @@
           "моргало",
           "моргали"
         ]
-      }
+      },
+      "a2": [
+        "Когда долго смотришь в компьютер, нужно чаще моргать.",
+        "Kompyuterga uzoq qaraganda, ko'zni tez-tez pirpiratish kerak."
+      ]
     },
     {
       "w": "моргнуть",
@@ -1593,7 +1885,11 @@
           "моргнуло",
           "моргнули"
         ]
-      }
+      },
+      "a2": [
+        "Фокусник сделал трюк так быстро, что я не успел моргнуть.",
+        "Fokuschi nayrangni shunchalik tez qildiki, men ko'zimni bir pirpiratishga ham ulgurmadim."
+      ]
     },
     {
       "w": "подмигнуть",
@@ -1624,7 +1920,11 @@
           "подмигнуло",
           "подмигнули"
         ]
-      }
+      },
+      "a2": [
+        "Папа подмигнул мне, когда мама нашла спрятанный подарок.",
+        "Onam yashirilgan sovg'ani topganda, dadam menga ko'z qisib qo'ydi."
+      ]
     },
     {
       "w": "погладить",
@@ -1655,7 +1955,11 @@
           "погладило",
           "погладили"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как погладить чужую собаку, нужно спросить хозяина.",
+        "Begona itni silashdan oldin egasidan so'rash kerak."
+      ]
     },
     {
       "w": "щупать",
@@ -1686,7 +1990,11 @@
           "щупало",
           "щупали"
         ]
-      }
+      },
+      "a2": [
+        "Когда врач щупал мне живот, мне было немного больно.",
+        "Shifokor qornimni paypaslaganda, biroz og'ridi."
+      ]
     },
     {
       "w": "прислушиваться",
@@ -1717,7 +2025,11 @@
           "прислушивалось",
           "прислушивались"
         ]
-      }
+      },
+      "a2": [
+        "Хороший руководитель всегда прислушивается к мнению коллег.",
+        "Yaxshi rahbar har doim hamkasblarining fikriga quloq soladi."
+      ]
     },
     {
       "w": "подслушать",
@@ -1748,7 +2060,11 @@
           "подслушало",
           "подслушали"
         ]
-      }
+      },
+      "a2": [
+        "Сестра случайно подслушала, что родители готовят ей сюрприз.",
+        "Opam ota-onasi unga syurpriz tayyorlayotganini tasodifan eshitib qoldi."
+      ]
     },
     {
       "w": "оглядываться",
@@ -1779,7 +2095,11 @@
           "оглядывалось",
           "оглядывались"
         ]
-      }
+      },
+      "a2": [
+        "Когда я иду ночью домой, я часто оглядываюсь назад.",
+        "Kechasi uyga ketayotganimda, tez-tez ortimga qarayman."
+      ]
     },
     {
       "w": "показаться",
@@ -1810,7 +2130,11 @@
           "показалось",
           "показались"
         ]
-      }
+      },
+      "a2": [
+        "Сначала задача мне показалась трудной, но потом я её быстро решил.",
+        "Avvaliga masala menga qiyin tuyuldi, lekin keyin uni tez yechdim."
+      ]
     },
     {
       "w": "вонять",
@@ -1841,7 +2165,11 @@
           "воняло",
           "воняли"
         ]
-      }
+      },
+      "a2": [
+        "Если не выносить мусор каждый день, на кухне будет вонять.",
+        "Agar axlatni har kuni chiqarmasang, oshxonada sassiq hid chiqadi."
+      ]
     },
     {
       "w": "ослепнуть",
@@ -1872,7 +2200,11 @@
           "ослепло",
           "ослепли"
         ]
-      }
+      },
+      "a2": [
+        "Нельзя смотреть прямо на солнце, иначе можно ослепнуть.",
+        "Quyoshga to'g'ridan-to'g'ri qarash mumkin emas, aks holda ko'r bo'lib qolish mumkin."
+      ]
     },
     {
       "w": "жёсткий",
@@ -1886,6 +2218,10 @@
       "syn": [],
       "ant": [
         "мягкий"
+      ],
+      "a2": [
+        "Новый диван оказался жёстким, и на нём неудобно спать.",
+        "Yangi divan qattiq ekan va unda uxlash noqulay."
       ]
     },
     {
@@ -1900,6 +2236,10 @@
       "syn": [],
       "ant": [
         "невидимый"
+      ],
+      "a2": [
+        "Через неделю после начала диеты появились видимые результаты.",
+        "Parhez boshlanganidan bir hafta o'tib ko'rinadigan natijalar paydo bo'ldi."
       ]
     },
     {
@@ -1914,6 +2254,10 @@
       "syn": [],
       "ant": [
         "видимый"
+      ],
+      "a2": [
+        "Дети играли в игру, где нужно было стать невидимым для других.",
+        "Bolalar boshqalarga ko'rinmas bo'lish kerak bo'lgan o'yinni o'ynashdi."
       ]
     },
     {
@@ -1928,6 +2272,10 @@
       "syn": [],
       "ant": [
         "зрячий"
+      ],
+      "a2": [
+        "Этот слепой музыкант играет на рубабе лучше многих зрячих.",
+        "Bu ko'zi ojiz musiqachi rubobni ko'plab ko'radiganlardan yaxshiroq chaladi."
       ]
     },
     {
@@ -1940,7 +2288,11 @@
         "Bobom biroz kar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш сосед почти глухой, поэтому мы говорим с ним громко.",
+        "Qo'shnimiz deyarli kar, shuning uchun u bilan baland ovozda gaplashamiz."
+      ]
     },
     {
       "w": "близорукий",
@@ -1952,7 +2304,11 @@
         "Men uzoqni yaxshi ko'rmayman, ko'zoynak taqaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Близорукий студент сел за первую парту, чтобы видеть доску.",
+        "Uzoqni yaxshi ko'rmaydigan talaba doskani ko'rish uchun birinchi partaga o'tirdi."
+      ]
     },
     {
       "w": "зоркий",
@@ -1964,7 +2320,11 @@
         "Burgutning ko'zlari o'tkir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зоркий пастух заметил волка, когда тот был ещё далеко.",
+        "O'tkir ko'zli cho'pon bo'rini hali uzoqda bo'lganida payqadi."
+      ]
     },
     {
       "w": "чуткий",
@@ -1976,7 +2336,11 @@
         "Mushukning uyqusi sezgir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У мамы такой чуткий сон, что она просыпается от любого звука.",
+        "Onamning uyqusi shunchalik sezgirki, u har qanday tovushdan uyg'onadi."
+      ]
     },
     {
       "w": "противный",
@@ -1988,7 +2352,11 @@
         "Qanday jirkanch ta'm!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лекарство было противным, но врач сказал пить его три раза в день.",
+        "Dori yoqimsiz edi, lekin shifokor uni kuniga uch marta ichishni aytdi."
+      ]
     },
     {
       "w": "вонючий",
@@ -2000,7 +2368,11 @@
         "Bu sassiq pishloq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы быстро закрыли окно, потому что с улицы шёл вонючий дым.",
+        "Biz derazani tez yopdik, chunki ko'chadan sassiq tutun kirayotgan edi."
+      ]
     },
     {
       "w": "тухлый",
@@ -2014,6 +2386,10 @@
       "syn": [],
       "ant": [
         "свежий"
+      ],
+      "a2": [
+        "Я выбросил рыбу, потому что она стала тухлой за два дня.",
+        "Men baliqni tashlab yubordim, chunki u ikki kunda aynib qoldi."
       ]
     },
     {
@@ -2028,6 +2404,10 @@
       "syn": [],
       "ant": [
         "размытый"
+      ],
+      "a2": [
+        "Новый телефон делает такие чёткие фотографии, что видно каждую деталь.",
+        "Yangi telefon shunday tiniq suratlar oladiki, har bir detal ko'rinadi."
       ]
     },
     {
@@ -2042,6 +2422,10 @@
       "syn": [],
       "ant": [
         "чёткий"
+      ],
+      "a2": [
+        "Он плохо держал камеру, поэтому все снимки получились размытыми.",
+        "U kamerani yaxshi ushlamadi, shuning uchun barcha suratlar xira chiqdi."
       ]
     },
     {
@@ -2054,7 +2438,11 @@
         "Piyozning hidi o'tkir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Резкий звук сирены разбудил всех жителей дома.",
+        "Sirenaning o'tkir tovushi uydagi barcha aholini uyg'otib yubordi."
+      ]
     },
     {
       "w": "чувствительный",
@@ -2066,7 +2454,11 @@
         "Mening terim sezgir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для чувствительной кожи лучше покупать крем без запаха.",
+        "Sezgir teri uchun hidsiz krem sotib olgan yaxshiroq."
+      ]
     },
     {
       "w": "слуховой",
@@ -2078,7 +2470,11 @@
         "Buvim eshitish apparatini taqadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После того как дедушка купил слуховой аппарат, он стал лучше слышать.",
+        "Bobom eshitish apparatini sotib olgandan keyin yaxshiroq eshitadigan bo'ldi."
+      ]
     },
     {
       "w": "видно",
@@ -2090,7 +2486,11 @@
         "Bu yerdan dengiz ko'rinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С крыши нашего дома хорошо видно горы, когда нет облаков.",
+        "Bulut bo'lmaganda, uyimizning tomidan tog'lar yaxshi ko'rinadi."
+      ]
     },
     {
       "w": "заметно",
@@ -2102,7 +2502,11 @@
         "U sezilarli darajada o'sibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После ремонта наша квартира стала заметно светлее.",
+        "Ta'mirdan keyin kvartiramiz sezilarli darajada yorug'roq bo'ldi."
+      ]
     },
     {
       "w": "щекотно",
@@ -2114,7 +2518,11 @@
         "Meni qitig'im kelyapti!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда котёнок лизал мне ладонь, мне было очень щекотно.",
+        "Mushukcha kaftimni yalaganda, menga juda qitiq bo'ldi."
+      ]
     },
     {
       "w": "на ощупь",
@@ -2126,7 +2534,11 @@
         "Mato ushlab ko'rganda yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот шёлк из Маргилана очень приятный на ощупь.",
+        "Marg'ilonning bu ipagi ushlab ko'rganda juda yoqimli."
+      ]
     },
     {
       "w": "на вкус",
@@ -2138,7 +2550,11 @@
         "Olmaning ta'mi nordon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дыня выглядела некрасиво, но на вкус она была очень сладкой.",
+        "Qovun ko'rinishidan xunuk edi, lekin ta'mi juda shirin edi."
+      ]
     },
     {
       "w": "на вид",
@@ -2150,7 +2566,11 @@
         "Ko'rinishidan u yosh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На вид этот ресторан дорогой, но цены там нормальные.",
+        "Ko'rinishidan bu restoran qimmat, lekin u yerda narxlar me'yorida."
+      ]
     }
   ],
   "extra": {}

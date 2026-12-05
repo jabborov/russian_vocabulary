@@ -15,7 +15,11 @@
         "U mening yordamchim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужен помощник, который знает английский и умеет работать с компьютером.",
+        "Menga ingliz tilini biladigan va kompyuterda ishlay oladigan yordamchi kerak."
+      ]
     },
     {
       "w": "поддержка",
@@ -28,7 +32,11 @@
         "Qo'llab-quvvatlaganingiz uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без поддержки родителей я не смог бы окончить университет.",
+        "Ota-onamning qo'llab-quvvatlashisiz universitetni tugata olmasdim."
+      ]
     },
     {
       "w": "взаимопомощь",
@@ -41,7 +49,11 @@
         "Oilada o'zaro yordam muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей махалле взаимопомощь всегда была главной традицией.",
+        "Mahallamizda o'zaro yordam doim asosiy an'ana bo'lgan."
+      ]
     },
     {
       "w": "взаимодействие",
@@ -54,7 +66,11 @@
         "Jamoada hamkorlik juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для успеха проекта нужно хорошее взаимодействие между отделами.",
+        "Loyiha muvaffaqiyati uchun bo'limlar o'rtasida yaxshi hamkorlik kerak."
+      ]
     },
     {
       "w": "ожидание",
@@ -67,7 +83,11 @@
         "Kutish uzoq davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зал ожидания на вокзале был полон, потому что поезд опаздывал.",
+        "Vokzaldagi kutish zali to'la edi, chunki poyezd kechikayotgan edi."
+      ]
     },
     {
       "w": "извинение",
@@ -80,7 +100,11 @@
         "Uzrlarimni qabul qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он написал мне длинное извинение, и я его простил.",
+        "U menga uzun uzr xati yozdi va men uni kechirdim."
+      ]
     },
     {
       "w": "согласие",
@@ -95,6 +119,10 @@
       "syn": [],
       "ant": [
         "отказ"
+      ],
+      "a2": [
+        "Без согласия родителей дети не могут поехать на экскурсию.",
+        "Ota-onaning roziligisiz bolalar ekskursiyaga bora olmaydi."
       ]
     },
     {
@@ -108,7 +136,11 @@
         "Bizda kelishuv bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По нашей договорённости ты должен был позвонить мне ещё вчера.",
+        "Kelishuvimizga ko'ra, sen menga kechayoq qo'ng'iroq qilishing kerak edi."
+      ]
     },
     {
       "w": "одолжение",
@@ -121,7 +153,11 @@
         "Menga bir yaxshilik qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не могли бы вы сделать мне одолжение и закрыть окно?",
+        "Menga yaxshilik qilib, derazani yopib qo'ya olmaysizmi?"
+      ]
     },
     {
       "w": "участие",
@@ -134,7 +170,11 @@
         "Ishtirokingiz uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Участие в конкурсе бесплатное, но нужно зарегистрироваться заранее.",
+        "Tanlovda ishtirok etish bepul, lekin oldindan ro'yxatdan o'tish kerak."
+      ]
     },
     {
       "w": "подсказка",
@@ -147,7 +187,11 @@
         "Menga bir ishora ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без подсказки учителя я бы не решил эту трудную задачу.",
+        "O'qituvchining ishorasisiz bu qiyin masalani yecha olmasdim."
+      ]
     },
     {
       "w": "замена",
@@ -160,7 +204,11 @@
         "Menga ishda o'rinbosar kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда наш вратарь заболел, тренер быстро нашёл ему замену.",
+        "Darvozabonimiz kasal bo'lganda, murabbiy tezda unga o'rinbosar topdi."
+      ]
     },
     {
       "w": "напоминание",
@@ -173,7 +221,11 @@
         "Eslatganingiz uchun rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я поставил напоминание в телефоне, чтобы не забыть про встречу.",
+        "Uchrashuvni unutmaslik uchun telefonimga eslatma qo'ydim."
+      ]
     },
     {
       "w": "поручение",
@@ -186,7 +238,11 @@
         "Menda muhim topshiriq bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор дал мне поручение подготовить зал к собранию.",
+        "Direktor menga zalni yig'ilishga tayyorlash topshirig'ini berdi."
+      ]
     },
     {
       "w": "коллектив",
@@ -201,7 +257,11 @@
       "syn": [
         "команда"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я пришёл на новую работу, коллектив встретил меня очень тепло.",
+        "Yangi ishga kelganimda jamoa meni juda iliq kutib oldi."
+      ]
     },
     {
       "w": "сочувствие",
@@ -214,7 +274,11 @@
         "Hamdardligingiz uchun rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня заболела мама, соседи выразили мне своё сочувствие.",
+        "Onam kasal bo'lib qolganda qo'shnilar menga hamdardlik bildirishdi."
+      ]
     },
     {
       "w": "совместный",
@@ -226,7 +290,11 @@
         "Bu bizning qo'shma loyihamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш совместный отдых в горах всем очень понравился.",
+        "Tog'dagi birgalikdagi dam olishimiz hammaga juda yoqdi."
+      ]
     },
     {
       "w": "согласный",
@@ -238,7 +306,11 @@
         "Men sen bilan roziman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если все согласны, мы начнём собрание через пять минут.",
+        "Agar hamma rozi bo'lsa, yig'ilishni besh daqiqadan keyin boshlaymiz."
+      ]
     },
     {
       "w": "сообща",
@@ -253,7 +325,11 @@
         "совместно",
         "вместе"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если будем действовать сообща, мы быстро закончим ремонт.",
+        "Agar birgalikda harakat qilsak, ta'mirni tezda tugatamiz."
+      ]
     },
     {
       "w": "совместно",
@@ -267,7 +343,11 @@
       "syn": [
         "сообща"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша школа совместно с музеем организовала выставку детских рисунков.",
+        "Maktabimiz muzey bilan hamkorlikda bolalar rasmlari ko'rgazmasini tashkil qildi."
+      ]
     },
     {
       "w": "охотно",
@@ -281,6 +361,10 @@
       "syn": [],
       "ant": [
         "неохотно"
+      ],
+      "a2": [
+        "Студенты охотно согласились помочь с организацией праздника.",
+        "Talabalar bayramni tashkil qilishga yordam berishga bajonidil rozi bo'lishdi."
       ]
     },
     {
@@ -295,6 +379,10 @@
       "syn": [],
       "ant": [
         "охотно"
+      ],
+      "a2": [
+        "Сын неохотно выключил компьютер и пошёл делать уроки.",
+        "O'g'lim istar-istamas kompyuterni o'chirib, dars qilishga ketdi."
       ]
     },
     {
@@ -307,7 +395,11 @@
         "Biz ahil ishlaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После обеда все дружно убрали со стола и помыли посуду.",
+        "Tushlikdan keyin hamma ahil bo'lib dasturxonni yig'ishtirdi va idishlarni yuvdi."
+      ]
     },
     {
       "w": "по очереди",
@@ -319,7 +411,11 @@
         "Navbat bilan gapiring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы с братом по очереди гуляем с собакой утром и вечером.",
+        "Akam bilan navbat bilan ertalab va kechqurun itni sayr qildiramiz."
+      ]
     },
     {
       "w": "договорились",
@@ -331,7 +427,11 @@
         "Ertaga soat beshdami? Kelishdik!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы договорились встретиться у метро в семь, но он опоздал.",
+        "Metro oldida soat yettida uchrashishga kelishdik, lekin u kechikdi."
+      ]
     },
     {
       "w": "без проблем",
@@ -343,7 +443,11 @@
         "Yordam beraman, muammo yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если тебе нужна машина в субботу, я дам её без проблем.",
+        "Agar shanba kuni senga mashina kerak bo'lsa, uni bemalol beraman."
+      ]
     },
     {
       "w": "заранее спасибо",
@@ -355,7 +459,11 @@
         "Javob uchun oldindan rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Посмотрите, пожалуйста, мой текст, если будет время, заранее спасибо.",
+        "Vaqtingiz bo'lsa, iltimos, matnimni ko'rib chiqing, oldindan rahmat."
+      ]
     },
     {
       "w": "помогите",
@@ -367,7 +475,11 @@
         "Menga yordam bering, iltimos!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Помогите, пожалуйста, донести эти тяжёлые сумки до машины.",
+        "Iltimos, bu og'ir sumkalarni mashinagacha olib borishga yordam bering."
+      ]
     },
     {
       "w": "ладно",
@@ -379,7 +491,11 @@
         "Mayli, men kutaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ладно, если ты устал, мы пойдём в музей завтра.",
+        "Mayli, agar charchagan bo'lsang, muzeyga ertaga boramiz."
+      ]
     },
     {
       "w": "помочь",
@@ -412,7 +528,11 @@
           "помогло",
           "помогли"
         ]
-      }
+      },
+      "a2": [
+        "Ты не мог бы помочь мне перенести шкаф в другую комнату?",
+        "Shkafni boshqa xonaga ko'chirishga yordam bera olmaysanmi?"
+      ]
     },
     {
       "w": "поддерживать",
@@ -443,7 +563,11 @@
           "поддерживало",
           "поддерживали"
         ]
-      }
+      },
+      "a2": [
+        "Мы стараемся поддерживать связь с друзьями, которые живут за границей.",
+        "Chet elda yashaydigan do'stlarimiz bilan aloqani saqlashga harakat qilamiz."
+      ]
     },
     {
       "w": "поддержать",
@@ -474,7 +598,11 @@
           "поддержало",
           "поддержали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я проиграл соревнование, друзья пришли меня поддержать.",
+        "Musobaqada yutqazganimda do'stlarim meni qo'llab-quvvatlash uchun kelishdi."
+      ]
     },
     {
       "w": "встретиться",
@@ -505,7 +633,11 @@
           "встретилось",
           "встретились"
         ]
-      }
+      },
+      "a2": [
+        "Давай встретимся после работы и вместе поужинаем в кафе.",
+        "Ishdan keyin uchrashib, kafeda birga kechki ovqat qilaylik."
+      ]
     },
     {
       "w": "ожидать",
@@ -538,7 +670,11 @@
           "ожидало",
           "ожидали"
         ]
-      }
+      },
+      "a2": [
+        "Мы не ожидали, что экзамен будет таким лёгким.",
+        "Imtihon bunchalik oson bo'lishini kutmagan edik."
+      ]
     },
     {
       "w": "дождаться",
@@ -569,7 +705,11 @@
           "дождалось",
           "дождались"
         ]
-      }
+      },
+      "a2": [
+        "Я не смог дождаться конца фильма и уснул на диване.",
+        "Filmning oxirini kutib o'tira olmay, divanda uxlab qoldim."
+      ]
     },
     {
       "w": "извинить",
@@ -600,7 +740,11 @@
           "извинило",
           "извинили"
         ]
-      }
+      },
+      "a2": [
+        "Извините, вы не подскажете, как пройти к Регистану?",
+        "Kechirasiz, Registonga qanday borishni aytib bera olmaysizmi?"
+      ]
     },
     {
       "w": "извиниться",
@@ -631,7 +775,11 @@
           "извинилось",
           "извинились"
         ]
-      }
+      },
+      "a2": [
+        "Мне нужно извиниться перед Нигорой, потому что я забыл про её день рождения.",
+        "Nigoradan uzr so'rashim kerak, chunki uning tug'ilgan kunini unutib qo'ydim."
+      ]
     },
     {
       "w": "договариваться",
@@ -662,7 +810,11 @@
           "договаривалось",
           "договаривались"
         ]
-      }
+      },
+      "a2": [
+        "Лучше заранее договариваться о цене, когда берёшь такси на базаре.",
+        "Bozorda taksi olganda narxni oldindan kelishib olgan ma'qul."
+      ]
     },
     {
       "w": "отказывать",
@@ -693,7 +845,11 @@
           "отказывало",
           "отказывали"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка никогда не отказывает соседям, когда они просят о помощи.",
+        "Buvim qo'shnilar yordam so'raganda hech qachon rad etmaydi."
+      ]
     },
     {
       "w": "позаботиться",
@@ -724,7 +880,11 @@
           "позаботилось",
           "позаботились"
         ]
-      }
+      },
+      "a2": [
+        "Кто будет заботиться о кошке, пока мы будем в отпуске? Я позабочусь.",
+        "Ta'tilda bo'lganimizda mushukka kim qaraydi? Men g'amxo'rlik qilaman."
+      ]
     },
     {
       "w": "выручать",
@@ -757,7 +917,11 @@
           "выручало",
           "выручали"
         ]
-      }
+      },
+      "a2": [
+        "Этот старый велосипед часто выручает меня, когда нет автобуса.",
+        "Avtobus bo'lmaganda bu eski velosiped meni tez-tez qutqaradi."
+      ]
     },
     {
       "w": "выручить",
@@ -790,7 +954,11 @@
           "выручило",
           "выручили"
         ]
-      }
+      },
+      "a2": [
+        "Можешь выручить меня и дать сто тысяч до пятницы?",
+        "Meni bir qutqarib, jumagacha yuz ming berib turolmaysanmi?"
+      ]
     },
     {
       "w": "присоединяться",
@@ -821,7 +989,11 @@
           "присоединялось",
           "присоединялись"
         ]
-      }
+      },
+      "a2": [
+        "Каждый год к нашему клубу присоединяются новые любители шахмат.",
+        "Har yili klubimizga yangi shaxmat ishqibozlari qo'shiladi."
+      ]
     },
     {
       "w": "присоединиться",
@@ -852,7 +1024,11 @@
           "присоединилось",
           "присоединились"
         ]
-      }
+      },
+      "a2": [
+        "Если хочешь, ты можешь присоединиться к нам в субботу на пикнике.",
+        "Xohlasang, shanba kuni piknikda bizga qo'shilishing mumkin."
+      ]
     },
     {
       "w": "объединяться",
@@ -883,7 +1059,11 @@
           "объединялось",
           "объединялись"
         ]
-      }
+      },
+      "a2": [
+        "Когда в махалле нужно что-то построить, соседи объединяются и работают вместе.",
+        "Mahallada biror narsa qurish kerak bo'lsa, qo'shnilar birlashib, birga ishlaydi."
+      ]
     },
     {
       "w": "объединиться",
@@ -914,7 +1094,11 @@
           "объединилось",
           "объединились"
         ]
-      }
+      },
+      "a2": [
+        "Две маленькие фирмы решили объединиться, чтобы стать сильнее.",
+        "Ikki kichik firma kuchliroq bo'lish uchun birlashishga qaror qildi."
+      ]
     },
     {
       "w": "помешать",
@@ -947,7 +1131,11 @@
           "помешало",
           "помешали"
         ]
-      }
+      },
+      "a2": [
+        "Шум за окном помешал мне выспаться перед экзаменом.",
+        "Deraza ortidagi shovqin imtihon oldidan to'yib uxlashimga xalaqit berdi."
+      ]
     },
     {
       "w": "позволять",
@@ -980,7 +1168,11 @@
           "позволяло",
           "позволяли"
         ]
-      }
+      },
+      "a2": [
+        "Врач не позволяет дедушке есть много соли и жирного.",
+        "Shifokor bobomga ko'p tuz va yog'li narsalar yeyishga ruxsat bermaydi."
+      ]
     },
     {
       "w": "позволить",
@@ -1013,7 +1205,11 @@
           "позволило",
           "позволили"
         ]
-      }
+      },
+      "a2": [
+        "Мы не можем позволить себе новую машину в этом году.",
+        "Bu yil o'zimizga yangi mashina olishga imkonimiz yo'q."
+      ]
     },
     {
       "w": "подсказывать",
@@ -1044,7 +1240,11 @@
           "подсказывало",
           "подсказывали"
         ]
-      }
+      },
+      "a2": [
+        "На экзамене нельзя подсказывать друзьям, даже если очень хочется.",
+        "Imtihonda juda xohlasang ham do'stlaringga aytib turish mumkin emas."
+      ]
     },
     {
       "w": "подсказать",
@@ -1075,7 +1275,11 @@
           "подсказало",
           "подсказали"
         ]
-      }
+      },
+      "a2": [
+        "Вы не могли бы подсказать, где здесь хороший ресторан с пловом?",
+        "Bu yerda palovi yaxshi restoran qayerdaligini aytib bera olmaysizmi?"
+      ]
     },
     {
       "w": "напоминать",
@@ -1106,7 +1310,11 @@
           "напоминало",
           "напоминали"
         ]
-      }
+      },
+      "a2": [
+        "Этот город мне очень напоминает Ташкент, где я вырос.",
+        "Bu shahar menga o'zim o'sgan Toshkentni juda eslatadi."
+      ]
     },
     {
       "w": "напомнить",
@@ -1137,7 +1345,11 @@
           "напомнило",
           "напомнили"
         ]
-      }
+      },
+      "a2": [
+        "Я хотел напомнить вам, что завтра собрание начнётся раньше.",
+        "Ertaga yig'ilish ertaroq boshlanishini sizga eslatib qo'ymoqchi edim."
+      ]
     },
     {
       "w": "поручать",
@@ -1168,7 +1380,11 @@
           "поручало",
           "поручали"
         ]
-      }
+      },
+      "a2": [
+        "Начальник часто поручает мне встречать гостей из других городов.",
+        "Boshliq menga boshqa shaharlardan kelgan mehmonlarni kutib olishni tez-tez topshiradi."
+      ]
     },
     {
       "w": "поручить",
@@ -1199,7 +1415,11 @@
           "поручило",
           "поручили"
         ]
-      }
+      },
+      "a2": [
+        "Учитель решил поручить Алишеру подготовку классного праздника.",
+        "O'qituvchi sinf bayramini tayyorlashni Alisherga topshirishga qaror qildi."
+      ]
     },
     {
       "w": "уговаривать",
@@ -1230,7 +1450,11 @@
           "уговаривало",
           "уговаривали"
         ]
-      }
+      },
+      "a2": [
+        "Не надо меня уговаривать, я всё равно не пойду на этот фильм.",
+        "Meni ko'ndirishga urinma, baribir bu filmga bormayman."
+      ]
     },
     {
       "w": "уговорить",
@@ -1261,7 +1485,11 @@
           "уговорило",
           "уговорили"
         ]
-      }
+      },
+      "a2": [
+        "Мы долго не могли уговорить дедушку пойти к врачу.",
+        "Bobomni shifokorga borishga uzoq vaqt ko'ndira olmadik."
+      ]
     },
     {
       "w": "сопровождать",
@@ -1292,7 +1520,11 @@
           "сопровождало",
           "сопровождали"
         ]
-      }
+      },
+      "a2": [
+        "Во время экскурсии по Хиве нас сопровождал опытный гид.",
+        "Xiva bo'ylab ekskursiya paytida bizga tajribali gid hamrohlik qildi."
+      ]
     },
     {
       "w": "утешать",
@@ -1323,7 +1555,11 @@
           "утешало",
           "утешали"
         ]
-      }
+      },
+      "a2": [
+        "Когда дочь плачет, папа всегда утешает её и рассказывает сказку.",
+        "Qizi yig'laganda dadasi doim uni yupatib, ertak aytib beradi."
+      ]
     },
     {
       "w": "утешить",
@@ -1354,7 +1590,11 @@
           "утешило",
           "утешили"
         ]
-      }
+      },
+      "a2": [
+        "Я не знал, как утешить друга, который не сдал экзамен.",
+        "Imtihondan o'ta olmagan do'stimni qanday yupatishni bilmadim."
+      ]
     },
     {
       "w": "подбадривать",
@@ -1385,7 +1625,11 @@
           "подбадривало",
           "подбадривали"
         ]
-      }
+      },
+      "a2": [
+        "Во время матча болельщики громко подбадривали нашу команду.",
+        "O'yin paytida muxlislar jamoamizni baland ovozda ruhlantirib turdi."
+      ]
     },
     {
       "w": "подбодрить",
@@ -1416,7 +1660,11 @@
           "подбодрило",
           "подбодрили"
         ]
-      }
+      },
+      "a2": [
+        "Перед выступлением мама позвонила, чтобы подбодрить меня.",
+        "Chiqishimdan oldin onam menga dalda berish uchun qo'ng'iroq qildi."
+      ]
     },
     {
       "w": "сочувствовать",
@@ -1447,7 +1695,11 @@
           "сочувствовало",
           "сочувствовали"
         ]
-      }
+      },
+      "a2": [
+        "Все сочувствовали Алишеру, когда он сломал ногу перед поездкой.",
+        "Alisher safar oldidan oyog'ini sindirganda, hamma unga hamdardlik bildirdi."
+      ]
     },
     {
       "w": "беспокоить",
@@ -1478,7 +1730,11 @@
           "беспокоило",
           "беспокоили"
         ]
-      }
+      },
+      "a2": [
+        "Меня беспокоит, что сын уже два дня ничего не ест.",
+        "O'g'lim ikki kundan beri hech narsa yemayotgani meni bezovta qilyapti."
+      ]
     },
     {
       "w": "побеспокоить",
@@ -1509,7 +1765,11 @@
           "побеспокоило",
           "побеспокоили"
         ]
-      }
+      },
+      "a2": [
+        "Простите, что пришлось побеспокоить вас так поздно вечером.",
+        "Sizni kechqurun bunchalik kech bezovta qilganim uchun kechiring."
+      ]
     },
     {
       "w": "помощница",
@@ -1522,7 +1782,11 @@
         "Qizi — onasining yordamchisi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя младшая сестра — настоящая помощница, она всегда помогает маме на кухне.",
+        "Singlim haqiqiy yordamchi, u doim oshxonada onamga yordam beradi."
+      ]
     },
     {
       "w": "сопровождение",
@@ -1535,7 +1799,11 @@
         "Bolaga hamrohlik kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети могут ходить в бассейн только в сопровождении взрослых.",
+        "Bolalar basseynga faqat kattalar hamrohligida borishi mumkin."
+      ]
     },
     {
       "w": "взаимовыручка",
@@ -1548,7 +1816,11 @@
         "Sinfimizda bir-birimizga yordam beramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря взаимовыручке наша команда смогла закончить работу вовремя.",
+        "O'zaro qo'llab-quvvatlash tufayli jamoamiz ishni o'z vaqtida tugata oldi."
+      ]
     },
     {
       "w": "напарник",
@@ -1561,7 +1833,11 @@
         "Sherigim doim yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой напарник заболел, поэтому сегодня мне пришлось работать одному.",
+        "Sherigim kasal bo'lib qoldi, shuning uchun bugun yolg'iz ishlashga to'g'ri keldi."
+      ]
     },
     {
       "w": "уступка",
@@ -1574,7 +1850,11 @@
         "Biz yon berdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец сделал нам небольшую уступку, и мы купили ковёр.",
+        "Sotuvchi bizga ozgina yon berdi va biz gilamni sotib oldik."
+      ]
     },
     {
       "w": "одобрение",
@@ -1587,7 +1867,11 @@
         "Menga sening ma'qullashing kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для этого проекта нам нужно одобрение директора школы.",
+        "Bu loyiha uchun bizga maktab direktorining ma'qullashi kerak."
+      ]
     },
     {
       "w": "опора",
@@ -1600,7 +1884,11 @@
         "Oila — mening tayanchim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старший брат был для меня опорой, когда я переехал в Ташкент.",
+        "Toshkentga ko'chib kelganimda akam men uchun tayanch bo'ldi."
+      ]
     },
     {
       "w": "втроём",
@@ -1612,7 +1900,11 @@
         "Biz u yerga uchalamiz bordik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы втроём сняли квартиру недалеко от университета, потому что так дешевле.",
+        "Biz uchalamiz universitet yaqinidan kvartira ijaraga oldik, chunki shunday arzonroq."
+      ]
     },
     {
       "w": "принять участие",
@@ -1624,7 +1916,11 @@
         "Men ishtirok etmoqchiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В следующем году наша школа примет участие в городской олимпиаде.",
+        "Kelasi yili maktabimiz shahar olimpiadasida ishtirok etadi."
+      ]
     },
     {
       "w": "идти навстречу",
@@ -1636,7 +1932,11 @@
         "Boshliq bizga yon berdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальник всегда готов идти навстречу, если у сотрудника серьёзная причина.",
+        "Agar xodimning jiddiy sababi bo'lsa, boshliq doim yon berishga tayyor."
+      ]
     },
     {
       "w": "по рукам",
@@ -1648,7 +1948,11 @@
         "Narx yaxshi. Kelishdik!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы отдадите ковёр за двести долларов, то по рукам.",
+        "Agar gilamni ikki yuz dollarga bersangiz, kelishdik."
+      ]
     },
     {
       "w": "не стоит",
@@ -1660,7 +1964,11 @@
         "Rahmat! — Arzimaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не стоит беспокоиться, я сам довезу детей до школы.",
+        "Xavotir olishning hojati yo'q, bolalarni maktabga o'zim olib boraman."
+      ]
     },
     {
       "w": "увидеться",
@@ -1691,7 +1999,11 @@
           "увиделось",
           "увиделись"
         ]
-      }
+      },
+      "a2": [
+        "Жаль, что мы не смогли увидеться, когда ты был в Самарканде.",
+        "Sen Samarqandda bo'lganingda ko'risha olmaganimiz achinarli."
+      ]
     },
     {
       "w": "откликаться",
@@ -1722,7 +2034,11 @@
           "откликалось",
           "откликались"
         ]
-      }
+      },
+      "a2": [
+        "Многие люди откликаются, когда в интернете просят помочь больному ребёнку.",
+        "Internetda kasal bolaga yordam so'ralganda ko'p odamlar javob beradi."
+      ]
     },
     {
       "w": "обратиться",
@@ -1753,7 +2069,11 @@
           "обратилось",
           "обратились"
         ]
-      }
+      },
+      "a2": [
+        "Если у вас будут вопросы, можете обратиться к администратору.",
+        "Savollaringiz bo'lsa, administratorga murojaat qilishingiz mumkin."
+      ]
     },
     {
       "w": "заступаться",
@@ -1784,7 +2104,11 @@
           "заступалось",
           "заступались"
         ]
-      }
+      },
+      "a2": [
+        "Хороший учитель всегда заступается за слабых учеников.",
+        "Yaxshi o'qituvchi doim zaif o'quvchilarni himoya qiladi."
+      ]
     },
     {
       "w": "заступиться",
@@ -1815,7 +2139,11 @@
           "заступилось",
           "заступились"
         ]
-      }
+      },
+      "a2": [
+        "Когда старшие мальчики начали смеяться надо мной, Алишер заступился за меня.",
+        "Katta bolalar ustimdan kula boshlaganda, Alisher meni yoqlab chiqdi."
+      ]
     },
     {
       "w": "одобрять",
@@ -1846,7 +2174,11 @@
           "одобряло",
           "одобряли"
         ]
-      }
+      },
+      "a2": [
+        "Мои родители не одобряют, когда я поздно возвращаюсь домой.",
+        "Ota-onam uyga kech qaytishimni ma'qullamaydi."
+      ]
     },
     {
       "w": "одобрить",
@@ -1877,7 +2209,11 @@
           "одобрило",
           "одобрили"
         ]
-      }
+      },
+      "a2": [
+        "Банк должен одобрить кредит в течение трёх дней.",
+        "Bank uch kun ichida kreditni ma'qullashi kerak."
+      ]
     },
     {
       "w": "нуждаться",
@@ -1908,7 +2244,11 @@
           "нуждалось",
           "нуждались"
         ]
-      }
+      },
+      "a2": [
+        "Наша библиотека очень нуждается в новых книгах для детей.",
+        "Kutubxonamiz bolalar uchun yangi kitoblarga juda muhtoj."
+      ]
     },
     {
       "w": "вызваться",
@@ -1939,7 +2279,11 @@
           "вызвалось",
           "вызвались"
         ]
-      }
+      },
+      "a2": [
+        "Когда учитель спросил, кто поможет, Нигора первой вызвалась.",
+        "O'qituvchi kim yordam berishini so'raganda, Nigora birinchi bo'lib o'zini taklif qildi."
+      ]
     },
     {
       "w": "содействие",
@@ -1952,7 +2296,11 @@
         "Ko'maklashganingiz uchun rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря содействию посольства мы быстро получили визы.",
+        "Elchixonaning ko'magi tufayli vizalarni tezda oldik."
+      ]
     },
     {
       "w": "подмога",
@@ -1965,7 +2313,11 @@
         "Bizga ko'mak kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Машина застряла в снегу, и мы позвали на подмогу соседей.",
+        "Mashina qorga botib qoldi va biz qo'shnilarni yordamga chaqirdik."
+      ]
     },
     {
       "w": "признательность",
@@ -1978,7 +2330,11 @@
         "Minnatdorchiligimni qabul qiling."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хочу выразить признательность всем, кто помог нам после пожара.",
+        "Yong'indan keyin bizga yordam bergan hammaga minnatdorchilik bildirmoqchiman."
+      ]
     },
     {
       "w": "утешение",
@@ -1991,7 +2347,11 @@
         "Sening so'zlaring — mening tasallim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Единственным утешением после проигрыша был вкусный ужин у бабушки.",
+        "Yutqazgandan keyin yagona tasalli buvimnikidagi mazali kechki ovqat bo'ldi."
+      ]
     },
     {
       "w": "признательный",
@@ -2003,7 +2363,11 @@
         "Men sizdan juda minnatdorman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я буду очень признателен, если вы ответите на моё письмо до пятницы.",
+        "Agar xatimga jumagacha javob bersangiz, juda minnatdor bo'lardim."
+      ]
     },
     {
       "w": "сплочённый",
@@ -2015,7 +2379,11 @@
         "Bizning jamoamiz ahil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем классе был сплочённый коллектив, и мы до сих пор дружим.",
+        "Sinfimizda jipslashgan jamoa bor edi va biz hozirgacha do'stmiz."
+      ]
     },
     {
       "w": "протянуть руку помощи",
@@ -2027,7 +2395,11 @@
         "Do'stim menga yordam qo'lini cho'zdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у нас сгорел дом, соседи первыми протянули нам руку помощи.",
+        "Uyimiz yonib ketganda, qo'shnilar birinchi bo'lib bizga yordam qo'lini cho'zishdi."
+      ]
     },
     {
       "w": "плечом к плечу",
@@ -2039,7 +2411,11 @@
         "Biz yelkama-yelka ishladik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время хашара вся махалля работала плечом к плечу до вечера.",
+        "Hashar paytida butun mahalla kechgacha yelkama-yelka ishladi."
+      ]
     },
     {
       "w": "общее дело",
@@ -2051,7 +2427,11 @@
         "Biz umumiy ish qilyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чистота нашего двора — это общее дело всех жильцов дома.",
+        "Hovlimiz tozaligi uyning barcha aholisining umumiy ishidir."
+      ]
     },
     {
       "w": "минуточку",
@@ -2063,7 +2443,11 @@
         "Bir daqiqa, hozir yordam beraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Минуточку, я только найду свои очки и сразу прочитаю письмо.",
+        "Bir daqiqa, ko'zoynagimni topay-u, darhol xatni o'qib beraman."
+      ]
     },
     {
       "w": "видеться",
@@ -2094,7 +2478,11 @@
           "виделось",
           "виделись"
         ]
-      }
+      },
+      "a2": [
+        "После школы мы стали видеться реже, но часто переписываемся.",
+        "Maktabdan keyin kamroq ko'rishadigan bo'ldik, lekin tez-tez yozishib turamiz."
+      ]
     },
     {
       "w": "вызываться",
@@ -2125,7 +2513,11 @@
           "вызывалось",
           "вызывались"
         ]
-      }
+      },
+      "a2": [
+        "Мой брат всегда вызывается дежурить, когда в классе кто-то болеет.",
+        "Sinfda kimdir kasal bo'lsa, akam doim navbatchilik qilishga o'zi taklif qiladi."
+      ]
     },
     {
       "w": "оказывать",
@@ -2156,7 +2548,11 @@
           "оказывало",
           "оказывали"
         ]
-      }
+      },
+      "a2": [
+        "Этот фонд уже много лет оказывает помощь детям из больших семей.",
+        "Bu jamg'arma ko'p yillardan beri ko'p bolali oilalarning farzandlariga yordam ko'rsatadi."
+      ]
     },
     {
       "w": "оказать",
@@ -2187,7 +2583,11 @@
           "оказало",
           "оказали"
         ]
-      }
+      },
+      "a2": [
+        "Врачи скорой помощи быстро приехали и оказали первую помощь.",
+        "Tez yordam shifokorlari tezda yetib kelib, birinchi yordam ko'rsatishdi."
+      ]
     },
     {
       "w": "сплотиться",
@@ -2218,7 +2618,11 @@
           "сплотилось",
           "сплотились"
         ]
-      }
+      },
+      "a2": [
+        "После трудного сезона наша команда сплотилась и начала побеждать.",
+        "Qiyin mavsumdan keyin jamoamiz jipslashdi va g'alaba qozona boshladi."
+      ]
     },
     {
       "w": "подменить",
@@ -2249,7 +2653,11 @@
           "подменило",
           "подменили"
         ]
-      }
+      },
+      "a2": [
+        "Ты можешь подменить меня завтра на работе, если я поеду к врачу?",
+        "Ertaga shifokorga borsam, ishda o'rnimni bosib tura olasanmi?"
+      ]
     },
     {
       "w": "подстраховать",
@@ -2280,7 +2688,11 @@
           "подстраховало",
           "подстраховали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я впервые залез на высокую стену, тренер стоял рядом, чтобы подстраховать.",
+        "Birinchi marta baland devorga chiqqanimda, murabbiy ehtiyot uchun yonimda turdi."
+      ]
     },
     {
       "w": "отблагодарить",
@@ -2311,7 +2723,11 @@
           "отблагодарило",
           "отблагодарили"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу отблагодарить соседей за помощь и пригласить их на плов.",
+        "Qo'shnilarga yordami uchun yaxshilik qaytarib, ularni palovga taklif qilmoqchiman."
+      ]
     },
     {
       "w": "посочувствовать",
@@ -2342,7 +2758,11 @@
           "посочувствовало",
           "посочувствовали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я рассказал о своей проблеме, коллеги посочувствовали и предложили помощь.",
+        "Muammom haqida aytib berganimda, hamkasblarim hamdardlik bildirib, yordam taklif qilishdi."
+      ]
     },
     {
       "w": "дожидаться",
@@ -2373,7 +2793,11 @@
           "дожидалось",
           "дожидались"
         ]
-      }
+      },
+      "a2": [
+        "Не надо меня дожидаться, ужинайте без меня, я приду поздно.",
+        "Meni kutib o'tirmanglar, mensiz kechki ovqatni qilaveringlar, kech kelaman."
+      ]
     }
   ],
   "extra": {}

@@ -15,7 +15,11 @@
         "Yozda biz sayrga chiqdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш первый поход в горы был трудным, но очень интересным.",
+        "Tog'larga birinchi sayrimiz qiyin, lekin juda qiziqarli bo'ldi."
+      ]
     },
     {
       "w": "идти в поход",
@@ -27,7 +31,11 @@
         "Ertaga biz sayrga chiqamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если погода будет хорошей, в субботу мы хотим идти в поход.",
+        "Agar havo yaxshi bo'lsa, shanba kuni sayrga chiqmoqchimiz."
+      ]
     },
     {
       "w": "на природе",
@@ -39,7 +47,11 @@
         "Biz tabiat qo'ynida dam oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По выходным наша семья любит отдыхать на природе у реки.",
+        "Dam olish kunlari oilamiz daryo bo'yida tabiat qo'ynida dam olishni yaxshi ko'radi."
+      ]
     },
     {
       "w": "свежий воздух",
@@ -51,7 +63,11 @@
         "O'rmonda havo toza."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что ребёнку нужен свежий воздух и больше прогулок.",
+        "Shifokor bolaga toza havo va ko'proq sayr kerakligini aytdi."
+      ]
     },
     {
       "w": "костёр",
@@ -64,7 +80,11 @@
         "Kechqurun biz gulxan yonida o'tirdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго не могли зажечь костёр, потому что дрова были мокрыми.",
+        "Gulxanni uzoq yoqa olmadik, chunki o'tinlar ho'l edi."
+      ]
     },
     {
       "w": "разжигать",
@@ -95,7 +115,11 @@
           "разжигало",
           "разжигали"
         ]
-      }
+      },
+      "a2": [
+        "Разжигать костёр в сухом лесу летом запрещено.",
+        "Yozda quruq o'rmonda gulxan yoqish taqiqlangan."
+      ]
     },
     {
       "w": "разжечь",
@@ -126,7 +150,11 @@
           "разожгло",
           "разожгли"
         ]
-      }
+      },
+      "a2": [
+        "Алишер смог разжечь огонь одной спичкой, и все удивились.",
+        "Alisher olovni bitta gugurt bilan yoqa oldi va hamma hayron qoldi."
+      ]
     },
     {
       "w": "потушить",
@@ -157,7 +185,11 @@
           "потушило",
           "потушили"
         ]
-      }
+      },
+      "a2": [
+        "Перед уходом нужно обязательно потушить костёр водой.",
+        "Ketishdan oldin gulxanni albatta suv bilan o'chirish kerak."
+      ]
     },
     {
       "w": "хворост",
@@ -170,7 +202,11 @@
         "Bolalar quruq shox-shabba olib kelyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока взрослые ставили палатку, дети собирали хворост для костра.",
+        "Kattalar chodir tikayotganda bolalar gulxan uchun quruq shox-shabba terishdi."
+      ]
     },
     {
       "w": "спичка",
@@ -183,7 +219,11 @@
         "Senda gugurt bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спички намокли под дождём, и мы не смогли зажечь огонь.",
+        "Gugurt yomg'irda ho'l bo'lib qoldi va olov yoqa olmadik."
+      ]
     },
     {
       "w": "зажигалка",
@@ -196,7 +236,11 @@
         "Sayrga zajigalka olib ol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошо, что у папы была зажигалка, потому что спички мы забыли.",
+        "Yaxshiyamki dadamda zajigalka bor ekan, chunki gugurtni unutib qoldirgan edik."
+      ]
     },
     {
       "w": "пламя",
@@ -209,7 +253,11 @@
         "Alanga juda yorqin edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда ветер стал сильнее, пламя поднялось очень высоко.",
+        "Shamol kuchayganda alanga juda baland ko'tarildi."
+      ]
     },
     {
       "w": "искра",
@@ -222,7 +270,11 @@
         "Gulxandan uchqunlar uchyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Одна искра попала на куртку, и в ней появилась маленькая дырка.",
+        "Bitta uchqun kurtkaga tushib, unda kichkina teshik paydo bo'ldi."
+      ]
     },
     {
       "w": "пепел",
@@ -235,7 +287,11 @@
         "Kul hali iliq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром от костра остался только серый пепел.",
+        "Ertalab gulxandan faqat kulrang kul qoldi."
+      ]
     },
     {
       "w": "уголь",
@@ -248,7 +304,11 @@
         "Ko'mir hali issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для шашлыка нужен хороший уголь, а не сырые дрова.",
+        "Shashlik uchun ho'l o'tin emas, yaxshi ko'mir kerak."
+      ]
     },
     {
       "w": "мангал",
@@ -261,7 +321,11 @@
         "Biz yangi mangal sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Друзья поставили мангал во дворе и начали готовить шашлык.",
+        "Do'stlar hovliga mangal qo'yib, shashlik pishira boshlashdi."
+      ]
     },
     {
       "w": "котелок",
@@ -274,7 +338,11 @@
         "Sho'rva qozonchada qaynayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы сварили в котелке гречку с тушёнкой, и было очень вкусно.",
+        "Qozonchada go'sht konservasi bilan grechka pishirdik, juda mazali bo'ldi."
+      ]
     },
     {
       "w": "горелка",
@@ -287,7 +355,11 @@
         "Biz gorelkada ovqat pishiramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Газовая горелка удобнее костра, когда идёт дождь.",
+        "Yomg'ir yog'ayotganda gaz gorelkasi gulxandan qulayroq."
+      ]
     },
     {
       "w": "грибник",
@@ -300,7 +372,11 @@
         "Qo'ziqorin teruvchi o'rmonga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Опытный грибник всегда знает, где растут лучшие грибы.",
+        "Tajribali qo'ziqorin teruvchi eng yaxshi qo'ziqorinlar qayerda o'sishini doim biladi."
+      ]
     },
     {
       "w": "белый гриб",
@@ -313,7 +389,11 @@
         "Men oq qo'ziqorin topdim!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка нашёл такой большой белый гриб, что сфотографировал его.",
+        "Bobom shunday katta oq qo'ziqorin topdiki, uni suratga oldi."
+      ]
     },
     {
       "w": "подосиновик",
@@ -326,7 +406,11 @@
         "Qizil qalpoqli qo'ziqorin terak tagida o'sadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подосиновик легко узнать по красной шляпке.",
+        "Qizil qalpoqli qo'ziqorinni qizil qalpog'idan oson tanib olish mumkin."
+      ]
     },
     {
       "w": "подберёзовик",
@@ -339,7 +423,11 @@
         "Qayin tagida qayin qo'ziqorini o'sadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы искали подберёзовики под каждой берёзой, но нашли только два.",
+        "Har bir qayin tagidan qayin qo'ziqorinlarini qidirdik, lekin faqat ikkitasini topdik."
+      ]
     },
     {
       "w": "лисичка",
@@ -352,7 +440,11 @@
         "Lisichkalar sariq va mazali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка пожарила лисички с картошкой, которые мы собрали утром.",
+        "Buvim biz ertalab tergan sariq qo'ziqorinlarni kartoshka bilan qovurdi."
+      ]
     },
     {
       "w": "мухомор",
@@ -365,7 +457,11 @@
         "Muxomorni yeb bo'lmaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мухомор красивый, но если его съесть, можно сильно отравиться.",
+        "Muxomor chiroyli, lekin uni yesang, qattiq zaharlanish mumkin."
+      ]
     },
     {
       "w": "опёнок",
@@ -378,7 +474,11 @@
         "Bu mazali to'nka qo'ziqorini."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я думал, что это опёнок, но дед сказал, что гриб ядовитый.",
+        "Men buni to'nka qo'ziqorini deb o'ylagandim, lekin bobom qo'ziqorin zaharli ekanini aytdi."
+      ]
     },
     {
       "w": "сыроежка",
@@ -391,7 +491,11 @@
         "Siroyejka — yeyiladigan qo'ziqorin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сыроежка бывает разного цвета: красная, жёлтая или зелёная.",
+        "Siroyejka qo'ziqorini turli rangda bo'ladi: qizil, sariq yoki yashil."
+      ]
     },
     {
       "w": "съедобный",
@@ -405,6 +509,10 @@
       "syn": [],
       "ant": [
         "несъедобный"
+      ],
+      "a2": [
+        "Если ты не знаешь, съедобный гриб или нет, лучше его не брать.",
+        "Agar qo'ziqorin yeyiladimi yoki yo'qmi bilmasang, uni olmagan ma'qul."
       ]
     },
     {
@@ -419,6 +527,10 @@
       "syn": [],
       "ant": [
         "съедобный"
+      ],
+      "a2": [
+        "Гид объяснил нам, как отличить несъедобные грибы от хороших.",
+        "Gid bizga yeyilmaydigan qo'ziqorinlarni yaxshilaridan qanday farqlashni tushuntirdi."
       ]
     },
     {
@@ -432,7 +544,11 @@
         "Savat qo'ziqoringa to'la."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К обеду наша корзина была полна грибов и ягод.",
+        "Tushlikka qadar savatimiz qo'ziqorin va rezavorlarga to'ldi."
+      ]
     },
     {
       "w": "тропа",
@@ -447,7 +563,11 @@
       "syn": [
         "тропинка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта тропа ведёт к водопаду, но она узкая и крутая.",
+        "Bu so'qmoq sharsharaga olib boradi, lekin u tor va tik."
+      ]
     },
     {
       "w": "тропинка",
@@ -462,7 +582,11 @@
       "syn": [
         "тропа"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы шли по узкой тропинке, пока не вышли к озеру.",
+        "Ko'lga chiqqunimizcha tor so'qmoqcha bo'ylab yurdik."
+      ]
     },
     {
       "w": "спуск",
@@ -475,7 +599,11 @@
         "Tushish qiyin bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спуск с горы оказался труднее, чем подъём.",
+        "Tog'dan tushish ko'tarilishdan qiyinroq bo'lib chiqdi."
+      ]
     },
     {
       "w": "пик",
@@ -490,7 +618,11 @@
       "syn": [
         "вершина"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Альпинисты хотят подняться на этот пик в следующем году.",
+        "Alpinistlar kelasi yili bu cho'qqiga chiqmoqchi."
+      ]
     },
     {
       "w": "пропасть",
@@ -503,7 +635,11 @@
         "Pastda chuqur jarlik bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не подходи близко к краю, там глубокая пропасть.",
+        "Chetga yaqin borma, u yerda chuqur jarlik bor."
+      ]
     },
     {
       "w": "лавина",
@@ -516,7 +652,11 @@
         "Tog'larda qor ko'chkisi tushdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой туристам запретили подниматься в горы, потому что была опасность лавины.",
+        "Qishda sayyohlarga tog'ga chiqish taqiqlandi, chunki ko'chki xavfi bor edi."
+      ]
     },
     {
       "w": "альпинист",
@@ -529,7 +669,11 @@
         "Alpinist cho'qqiga chiqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Опытный альпинист проверил погоду, прежде чем начать подъём.",
+        "Tajribali alpinist ko'tarilishni boshlashdan oldin ob-havoni tekshirdi."
+      ]
     },
     {
       "w": "альпинизм",
@@ -542,7 +686,11 @@
         "Alpinizm — xavfli sport."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой брат занимается альпинизмом уже пять лет и был на многих вершинах.",
+        "Akam besh yildan beri alpinizm bilan shug'ullanadi va ko'p cho'qqilarda bo'lgan."
+      ]
     },
     {
       "w": "снаряжение",
@@ -555,7 +703,11 @@
         "O'z jihozlaringni tekshir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед походом мы купили новое снаряжение: палатку и рюкзаки.",
+        "Sayrdan oldin yangi jihozlar sotib oldik: chodir va ryukzaklar."
+      ]
     },
     {
       "w": "спальник",
@@ -568,7 +720,11 @@
         "Uyqu xaltasida issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью в горах было холодно, поэтому я спал в тёплом спальнике.",
+        "Kechasi tog'da sovuq edi, shuning uchun issiq uyqu xaltasida uxladim."
+      ]
     },
     {
       "w": "коврик",
@@ -581,7 +737,11 @@
         "Gilamchani chodirga qo'y."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без коврика спать на земле холодно и неудобно.",
+        "To'shamasiz yerda uxlash sovuq va noqulay."
+      ]
     },
     {
       "w": "гамак",
@@ -594,7 +754,11 @@
         "Men gamakda uxlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы повесили гамак между двумя деревьями и отдыхали после обеда.",
+        "Ikki daraxt orasiga gamak osib, tushlikdan keyin dam oldik."
+      ]
     },
     {
       "w": "фонарик",
@@ -607,7 +771,11 @@
         "Kechasi fonar kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда стемнело, мы включили фонарики и пошли к лагерю.",
+        "Qorong'i tushgach, fonarlarni yoqib, qarorgohga qarab yurdik."
+      ]
     },
     {
       "w": "компас",
@@ -620,7 +788,11 @@
         "Kompas shimolni ko'rsatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы не потерялись в лесу, потому что у нас был компас.",
+        "O'rmonda adashib qolmadik, chunki bizda kompas bor edi."
+      ]
     },
     {
       "w": "верёвка",
@@ -633,7 +805,11 @@
         "Bizda uzun arqon bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы перейти через реку, проводник натянул крепкую верёвку.",
+        "Daryodan o'tish uchun yo'lboshchi mustahkam arqon tortdi."
+      ]
     },
     {
       "w": "фляга",
@@ -646,7 +822,11 @@
         "Flyagada sovuq suv bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я налил во флягу воды из родника, потому что она очень чистая.",
+        "Flyagaga buloqdan suv quydim, chunki u juda toza."
+      ]
     },
     {
       "w": "дождевик",
@@ -659,7 +839,11 @@
         "Yomg'irpo'sh kiy, yomg'ir yog'yapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошо, что мы взяли дождевики, потому что в горах пошёл дождь.",
+        "Yaxshiyamki yomg'irpo'sh olgan ekanmiz, chunki tog'da yomg'ir yog'di."
+      ]
     },
     {
       "w": "бинокль",
@@ -672,7 +856,11 @@
         "Men durbin bilan qarayapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В бинокль мы увидели горных козлов на высокой скале.",
+        "Durbin orqali baland qoyada tog' echkilarini ko'rdik."
+      ]
     },
     {
       "w": "каска",
@@ -685,7 +873,11 @@
         "Alpinist kaska kiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В горах нужно носить каску, потому что сверху могут падать камни.",
+        "Tog'da kaska kiyish kerak, chunki yuqoridan tosh tushishi mumkin."
+      ]
     },
     {
       "w": "консервы",
@@ -698,7 +890,11 @@
         "Biz konserva va non oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы взяли с собой консервы, потому что в горах нет магазинов.",
+        "O'zimiz bilan konserva oldik, chunki tog'da do'kon yo'q."
+      ]
     },
     {
       "w": "тушёнка",
@@ -711,7 +907,11 @@
         "Kechki ovqatga bizda go'sht konservasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Макароны с тушёнкой — самый популярный ужин в походе.",
+        "Go'sht konservasi qo'shilgan makaron sayrda eng mashhur kechki ovqat."
+      ]
     },
     {
       "w": "привал",
@@ -724,7 +924,11 @@
         "Daryo bo'yida to'xtab dam olamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После трёх часов пути проводник сказал, что пора сделать привал.",
+        "Uch soatlik yo'ldan keyin yo'lboshchi to'xtab dam olish vaqti bo'lganini aytdi."
+      ]
     },
     {
       "w": "ночлег",
@@ -737,7 +941,11 @@
         "Biz tunash uchun joy qidiryapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы нашли хорошее место для ночлега у маленького озера.",
+        "Kichik ko'l bo'yida tunash uchun yaxshi joy topdik."
+      ]
     },
     {
       "w": "лагерь",
@@ -750,7 +958,11 @@
         "Bizning lagerimiz ko'l bo'yida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мой сын поедет в детский лагерь в горах.",
+        "Yozda o'g'lim tog'dagi bolalar lageriga boradi."
+      ]
     },
     {
       "w": "кемпинг",
@@ -763,7 +975,11 @@
         "Biz kempingda yashayapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В кемпинге есть душ, кухня и место для машин.",
+        "Kempingda dush, oshxona va mashinalar uchun joy bor."
+      ]
     },
     {
       "w": "турбаза",
@@ -776,7 +992,11 @@
         "Turbaza tog'larda joylashgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Турбаза, где мы отдыхали, находится недалеко от Чимгана.",
+        "Biz dam olgan turbaza Chimyondan uncha uzoq emas."
+      ]
     },
     {
       "w": "шалаш",
@@ -789,7 +1009,11 @@
         "Bolalar kapa qurishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мальчики построили шалаш из веток и спали в нём всю ночь.",
+        "Bolalar shoxlardan kapa qurib, tun bo'yi unda uxlashdi."
+      ]
     },
     {
       "w": "ставить палатку",
@@ -801,7 +1025,11 @@
         "Biz daryo bo'yida chodir tikyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лучше ставить палатку до темноты, иначе будет трудно.",
+        "Chodirni qorong'i tushmasdan tikkan yaxshi, aks holda qiyin bo'ladi."
+      ]
     },
     {
       "w": "ночевать",
@@ -832,7 +1060,11 @@
           "ночевало",
           "ночевали"
         ]
-      }
+      },
+      "a2": [
+        "Сегодня мы будем ночевать у реки, а завтра пойдём дальше.",
+        "Bugun daryo bo'yida tunaymiz, ertaga esa yo'lda davom etamiz."
+      ]
     },
     {
       "w": "переночевать",
@@ -863,7 +1095,11 @@
           "переночевало",
           "переночевали"
         ]
-      }
+      },
+      "a2": [
+        "Нам разрешили переночевать в доме пастуха, потому что начался снег.",
+        "Bizga cho'ponning uyida tunab qolishga ruxsat berishdi, chunki qor boshlandi."
+      ]
     },
     {
       "w": "блуждать",
@@ -894,7 +1130,11 @@
           "блуждало",
           "блуждали"
         ]
-      }
+      },
+      "a2": [
+        "Без карты мы бы долго блуждали в этих горах.",
+        "Xaritasiz bu tog'larda uzoq adashib yurgan bo'lardik."
+      ]
     },
     {
       "w": "подняться",
@@ -927,7 +1167,11 @@
           "поднялось",
           "поднялись"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотим подняться на вершину до обеда, чтобы увидеть озеро.",
+        "Ko'lni ko'rish uchun tushlikkacha cho'qqiga chiqmoqchimiz."
+      ]
     },
     {
       "w": "спускаться",
@@ -960,7 +1204,11 @@
           "спускалось",
           "спускались"
         ]
-      }
+      },
+      "a2": [
+        "Спускаться по мокрой тропе надо медленно и осторожно.",
+        "Ho'l so'qmoqdan sekin va ehtiyotkorlik bilan tushish kerak."
+      ]
     },
     {
       "w": "спуститься",
@@ -993,7 +1241,11 @@
           "спустилось",
           "спустились"
         ]
-      }
+      },
+      "a2": [
+        "Мы должны спуститься в долину до того, как стемнеет.",
+        "Qorong'i tushmasdan vodiyga tushishimiz kerak."
+      ]
     },
     {
       "w": "карабкаться",
@@ -1024,7 +1276,11 @@
           "карабкалось",
           "карабкались"
         ]
-      }
+      },
+      "a2": [
+        "Дети карабкались по камням, а родители ждали их внизу.",
+        "Bolalar toshlarga tirmashib chiqishdi, ota-onalari esa ularni pastda kutishdi."
+      ]
     },
     {
       "w": "бревно",
@@ -1037,7 +1293,11 @@
         "Gulxan yonida xoda yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы перешли через ручей по старому бревну.",
+        "Soydan eski g'o'la ustidan o'tdik."
+      ]
     },
     {
       "w": "поляна",
@@ -1050,7 +1310,11 @@
         "Yalanglikda gullar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На солнечной поляне мы нашли много земляники.",
+        "Quyoshli yalanglikda ko'p yer tuti topdik."
+      ]
     },
     {
       "w": "опушка",
@@ -1063,7 +1327,11 @@
         "Biz o'rmon chetida dam olyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поставили палатки на опушке, где было меньше комаров.",
+        "Chodirlarni chivinlar kamroq bo'lgan o'rmon chetiga tikdik."
+      ]
     },
     {
       "w": "чаща",
@@ -1076,7 +1344,11 @@
         "Changalzorda qorong'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Собака убежала в чащу, и мы долго её искали.",
+        "It changalzorga qochib ketdi va biz uni uzoq qidirdik."
+      ]
     },
     {
       "w": "бор",
@@ -1089,7 +1361,11 @@
         "Biz qarag'ayzorda sayr qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сосновом бору воздух такой чистый, что легко дышать.",
+        "Qarag'ayzorda havo shunchalik tozaki, nafas olish oson."
+      ]
     },
     {
       "w": "заросли",
@@ -1102,7 +1378,11 @@
         "So'qmoq chakalakzor orqali o'tadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тропинка исчезла в густых зарослях, и мы повернули назад.",
+        "So'qmoqcha qalin changalzorda yo'qolib qoldi va biz orqaga qaytdik."
+      ]
     },
     {
       "w": "муравейник",
@@ -1115,7 +1395,11 @@
         "Daraxt tagida katta chumoli uyasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не садись рядом с муравейником, а то муравьи тебя покусают.",
+        "Chumoli uyasi yoniga o'tirma, aks holda chumolilar seni chaqib oladi."
+      ]
     },
     {
       "w": "клещ",
@@ -1128,7 +1412,11 @@
         "O'rmonda kanalar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После прогулки по лесу нужно проверить, нет ли на теле клещей.",
+        "O'rmonda sayr qilgandan keyin tanada kana bor-yo'qligini tekshirish kerak."
+      ]
     },
     {
       "w": "охотник",
@@ -1141,7 +1429,11 @@
         "Ovchi o'rmonga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старый охотник рассказал нам, какие звери живут в этом лесу.",
+        "Keksa ovchi bizga bu o'rmonda qanday hayvonlar yashashini aytib berdi."
+      ]
     },
     {
       "w": "охота",
@@ -1154,7 +1446,11 @@
         "Dadam ovni yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью дядя ездит на охоту с друзьями в горы.",
+        "Kuzda amakim do'stlari bilan tog'larga ovga boradi."
+      ]
     },
     {
       "w": "след",
@@ -1167,7 +1463,11 @@
         "Qorda quyon izlari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По следам на снегу мы поняли, что здесь проходил волк.",
+        "Qordagi izlarga qarab bu yerdan bo'ri o'tganini tushundik."
+      ]
     },
     {
       "w": "проводник",
@@ -1180,7 +1480,11 @@
         "Yo'lboshchi yo'lni biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без проводника мы бы не нашли дорогу к озеру.",
+        "Yo'lboshchisiz ko'lga boradigan yo'lni topa olmagan bo'lardik."
+      ]
     },
     {
       "w": "эхо",
@@ -1193,7 +1497,11 @@
         "Tog'larda aks-sado baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы крикнули в ущелье, эхо повторило наши слова.",
+        "Daraga qarab baqirganimizda aks-sado so'zlarimizni takrorladi."
+      ]
     },
     {
       "w": "лесной",
@@ -1205,7 +1513,11 @@
         "Bu o'rmon yo'li."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заблудились, потому что лесная дорога разделилась на две.",
+        "Biz adashib qoldik, chunki o'rmon yo'li ikkiga bo'linib ketdi."
+      ]
     },
     {
       "w": "густой",
@@ -1217,7 +1529,11 @@
         "Bu yerda o'rmon qalin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром в горах был такой густой туман, что ничего не было видно.",
+        "Ertalab tog'da shunday qalin tuman bor ediki, hech narsa ko'rinmasdi."
+      ]
     },
     {
       "w": "дремучий",
@@ -1229,7 +1545,11 @@
         "Bu qalin, qorong'i o'rmon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сказках дети часто теряются в дремучем лесу.",
+        "Ertaklarda bolalar ko'pincha qalin o'rmonda adashib qolishadi."
+      ]
     },
     {
       "w": "походный",
@@ -1241,7 +1561,11 @@
         "Bizda dala oshxonasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа купил новый походный рюкзак, потому что старый порвался.",
+        "Dadam yangi sayr ryukzagi sotib oldi, chunki eskisi yirtilib ketgan edi."
+      ]
     },
     {
       "w": "непроходимый",
@@ -1253,7 +1577,11 @@
         "Bu yerda o'tib bo'lmaydigan o'rmon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дальше начинался непроходимый лес, и мы решили вернуться.",
+        "Narida o'tib bo'lmaydigan o'rmon boshlanardi va biz qaytishga qaror qildik."
+      ]
     },
     {
       "w": "скользкий",
@@ -1265,7 +1593,11 @@
         "So'qmoq ho'l va sirpanchiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После дождя камни стали скользкими, поэтому мы шли медленно.",
+        "Yomg'irdan keyin toshlar sirpanchiq bo'lib qoldi, shuning uchun sekin yurdik."
+      ]
     }
   ],
   "extra": {

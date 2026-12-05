@@ -28,12 +28,15 @@ A word may appear in one topic only; `src/TOPICS.md` says which words belong whe
 | `g`   | nouns | gender: `m`, `f`, `n`, or `pl` (plural-only nouns) |
 | `st`  | yes | the same word with the stress mark: combining acute U+0301 written right AFTER the stressed vowel (`молоко́`, `ма́ма`). `ё` is always stressed and gets no mark. One-syllable words get no mark. Every word of 2+ syllables (also in phrases) needs exactly one mark; the unstressed parts -нибудь, -либо, кое- get none (`како́й-нибудь`). |
 | `tr`  | yes | Uzbek translation (Latin script, apostrophe `'` as in o'qimoq, g'isht, ma'no) |
-| `a1`  | yes | `["Russian A1 sentence.", "Uzbek translation."]` — ONE very short simple sentence (3–7 words) that uses the word |
+| `a2`  | yes | `["Russian A2 sentence.", "Uzbek translation."]` — ONE natural A2 sentence (about 6–12 words) that uses the word; this is the sentence shown on the site |
+| `a1`  | no  | `["Russian A1 sentence.", "Uzbek translation."]` — a very short A1 sentence (3–7 words). Kept in the sources but not shown now |
 | `syn` | yes | array of Russian synonyms (dictionary form, no stress marks); `[]` if none |
 | `ant` | yes | array of Russian antonyms (dictionary form, no stress marks); `[]` if none |
 | `verb`| verbs | conjugation, see below |
 
-Only A1 example sentences are used. Do NOT add `a2`.
+Only the A2 example sentences are shown on the site (`LEVELS` in build.py). A2 = past/future tenses, both aspects,
+cases, modal words, comparatives and simple clauses (когда, потому что, если, который). A1 sentences may stay in the
+sources; to show them again, add `'A1'` to `LEVELS`.
 
 ### `verb`
 

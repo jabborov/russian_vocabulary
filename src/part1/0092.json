@@ -15,7 +15,11 @@
         "Gazetada bo'sh ish o'rni bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я увидел интересную вакансию на сайте и сразу отправил резюме.",
+        "Saytda qiziqarli bo'sh ish o'rnini ko'rdim va darhol rezyume yubordim."
+      ]
     },
     {
       "w": "резюме",
@@ -28,7 +32,11 @@
         "Men rezyume yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед тем как отправить резюме, попроси друга проверить ошибки.",
+        "Rezyumeni yuborishdan oldin do'stingdan xatolarni tekshirib berishini so'ra."
+      ]
     },
     {
       "w": "собеседование",
@@ -41,7 +49,11 @@
         "Ertaga mening suhbatim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На собеседовании меня спросили, почему я хочу работать в этой компании.",
+        "Suhbatda mendan nima uchun bu kompaniyada ishlamoqchi ekanligimni so'rashdi."
+      ]
     },
     {
       "w": "работодатель",
@@ -54,7 +66,11 @@
         "Ish beruvchi menga qo'ng'iroq qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший работодатель заботится о здоровье своих сотрудников.",
+        "Yaxshi ish beruvchi o'z xodimlarining sog'lig'iga g'amxo'rlik qiladi."
+      ]
     },
     {
       "w": "соискатель",
@@ -67,7 +83,11 @@
         "Nomzod koridorda kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На эту должность пришло двадцать соискателей, но взяли только одного.",
+        "Bu lavozimga yigirmata nomzod keldi, lekin faqat bittasini olishdi."
+      ]
     },
     {
       "w": "кадры",
@@ -80,7 +100,11 @@
         "Bizga yangi kadrlar kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Компании в Ташкенте не хватает молодых кадров со знанием английского.",
+        "Toshkentdagi kompaniyaga ingliz tilini biladigan yosh kadrlar yetishmaydi."
+      ]
     },
     {
       "w": "стаж",
@@ -93,7 +117,11 @@
         "Mening ish stajim katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для этой работы нужен стаж не меньше трёх лет.",
+        "Bu ish uchun kamida uch yillik ish staji kerak."
+      ]
     },
     {
       "w": "квалификация",
@@ -106,7 +134,11 @@
         "Uning malakasi yuqori."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы получать больше, мне нужно повысить свою квалификацию.",
+        "Ko'proq maosh olish uchun malakamni oshirishim kerak."
+      ]
     },
     {
       "w": "рекомендация",
@@ -119,7 +151,11 @@
         "Menga yaxshi tavsiyanoma berishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бывший начальник написал мне рекомендацию, и это очень помогло.",
+        "Sobiq boshlig'im menga tavsiyanoma yozib berdi va bu juda yordam berdi."
+      ]
     },
     {
       "w": "характеристика",
@@ -132,7 +168,11 @@
         "Direktor tavsifnoma yozdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для нового места работы мне нужна характеристика из университета.",
+        "Yangi ish joyi uchun menga universitetdan tavsifnoma kerak."
+      ]
     },
     {
       "w": "повышение",
@@ -147,6 +187,10 @@
       "syn": [],
       "ant": [
         "понижение"
+      ],
+      "a2": [
+        "Если проект будет успешным, Алишер получит повышение.",
+        "Agar loyiha muvaffaqiyatli bo'lsa, Alisher lavozimda ko'tariladi."
       ]
     },
     {
@@ -162,6 +206,10 @@
       "syn": [],
       "ant": [
         "повышение"
+      ],
+      "a2": [
+        "После ошибки в отчёте его ждало понижение в должности.",
+        "Hisobotdagi xatodan keyin uni lavozimni pasaytirish kutardi."
       ]
     },
     {
@@ -175,7 +223,11 @@
         "Ishdan bo'shatish kutilmagan edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После увольнения он полгода искал новую работу.",
+        "Ishdan bo'shatilgandan keyin u yarim yil yangi ish qidirdi."
+      ]
     },
     {
       "w": "оклад",
@@ -188,7 +240,11 @@
         "Uning maoshi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Оклад здесь небольшой, но есть хорошие премии.",
+        "Bu yerda maosh katta emas, lekin yaxshi mukofotlar bor."
+      ]
     },
     {
       "w": "бонус",
@@ -203,7 +259,11 @@
       "syn": [
         "премия"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В конце года все сотрудники получили бонус за хорошую работу.",
+        "Yil oxirida barcha xodimlar yaxshi ishlagani uchun bonus olishdi."
+      ]
     },
     {
       "w": "надбавка",
@@ -218,7 +278,11 @@
       "syn": [
         "прибавка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За знание двух языков мне платят надбавку к зарплате.",
+        "Ikki tilni bilganim uchun menga maoshga ustama to'lashadi."
+      ]
     },
     {
       "w": "прибавка",
@@ -233,7 +297,11 @@
       "syn": [
         "надбавка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальник обещал прибавку к зарплате, если я останусь ещё на год.",
+        "Boshliq yana bir yil qolsam, maoshimga oshirma berishga va'da qildi."
+      ]
     },
     {
       "w": "стажировка",
@@ -246,7 +314,11 @@
         "Yozda mening amaliyotim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После стажировки в банке мне предложили постоянную работу.",
+        "Bankdagi amaliyotdan keyin menga doimiy ish taklif qilishdi."
+      ]
     },
     {
       "w": "стажёр",
@@ -261,7 +333,11 @@
       "syn": [
         "практикант"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый стажёр задаёт много вопросов, потому что хочет всё понять.",
+        "Yangi stajyor ko'p savol beradi, chunki hammasini tushunmoqchi."
+      ]
     },
     {
       "w": "практикант",
@@ -276,7 +352,11 @@
       "syn": [
         "стажёр"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом к нам пришли три практиканта из университета.",
+        "Yozda bizga universitetdan uchta amaliyotchi keldi."
+      ]
     },
     {
       "w": "требование",
@@ -289,7 +369,11 @@
         "Sizning talablaringiz qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не подхожу на эту должность, потому что не знаю одно требование — японский язык.",
+        "Men bu lavozimga to'g'ri kelmayman, chunki bitta talabni — yapon tilini bilmayman."
+      ]
     },
     {
       "w": "трудоустройство",
@@ -302,7 +386,11 @@
         "Markaz ishga joylashishda yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Университет помогает выпускникам с трудоустройством после учёбы.",
+        "Universitet bitiruvchilarga o'qishdan keyin ishga joylashishda yordam beradi."
+      ]
     },
     {
       "w": "портфолио",
@@ -315,7 +403,11 @@
         "Portfoliongizni ko'rsating."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дизайнеру без хорошего портфолио трудно найти работу.",
+        "Yaxshi portfoliosiz dizaynerga ish topish qiyin."
+      ]
     },
     {
       "w": "рекрутер",
@@ -328,7 +420,11 @@
         "Rekruter kecha qo'ng'iroq qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рекрутер позвонил мне в понедельник и предложил интересную вакансию.",
+        "Rekruter dushanba kuni menga qo'ng'iroq qilib, qiziqarli vakansiya taklif qildi."
+      ]
     },
     {
       "w": "агентство",
@@ -341,7 +437,11 @@
         "Men agentlikka murojaat qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через агентство я нашёл работу быстрее, чем сам.",
+        "Agentlik orqali o'zim qidirganimdan tezroq ish topdim."
+      ]
     },
     {
       "w": "продвижение",
@@ -354,7 +454,11 @@
         "Bu yerda tez ko'tarilish mumkin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В маленькой фирме продвижение идёт медленнее, чем в большой.",
+        "Kichik firmada lavozimda ko'tarilish kattasidagidan sekinroq bo'ladi."
+      ]
     },
     {
       "w": "перспектива",
@@ -367,7 +471,11 @@
         "Bu ishning istiqboli bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зарплата здесь меньше, но перспективы гораздо лучше.",
+        "Bu yerda maosh kamroq, lekin istiqbollar ancha yaxshiroq."
+      ]
     },
     {
       "w": "подработка",
@@ -380,7 +488,11 @@
         "Men qo'shimcha ish qidiryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты часто ищут подработку на выходные, чтобы платить за учёбу.",
+        "Talabalar o'qish uchun to'lash maqsadida ko'pincha dam olish kunlariga qo'shimcha ish qidirishadi."
+      ]
     },
     {
       "w": "фрилансер",
@@ -393,7 +505,11 @@
         "Akam frilanser."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Как фрилансер, я сам решаю, когда и где работать.",
+        "Frilanser sifatida qachon va qayerda ishlashni o'zim hal qilaman."
+      ]
     },
     {
       "w": "ставка",
@@ -406,7 +522,11 @@
         "Sizning stavkangiz qancha?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне предложили ставку меньше, чем я ожидал, поэтому я отказался.",
+        "Menga kutganimdan kamroq stavka taklif qilishdi, shuning uchun rad etdim."
+      ]
     },
     {
       "w": "новичок",
@@ -421,6 +541,10 @@
       "syn": [],
       "ant": [
         "профессионал"
+      ],
+      "a2": [
+        "Когда я был новичком, коллеги мне во всём помогали.",
+        "Men yangi kelgan paytimda hamkasblarim hamma narsada yordam berishardi."
       ]
     },
     {
@@ -436,6 +560,10 @@
       "syn": [],
       "ant": [
         "новичок"
+      ],
+      "a2": [
+        "Чтобы стать профессионалом, нужно много лет учиться и работать.",
+        "Professional bo'lish uchun ko'p yillar o'qish va ishlash kerak."
       ]
     },
     {
@@ -449,7 +577,11 @@
         "Ertaga bizda trening bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На тренинге нас учили, как правильно разговаривать с клиентами.",
+        "Treningda bizga mijozlar bilan qanday to'g'ri gaplashishni o'rgatishdi."
+      ]
     },
     {
       "w": "курсы",
@@ -462,7 +594,11 @@
         "Men kurslarga qatnayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора окончила курсы бухгалтеров и быстро нашла работу.",
+        "Nigora buxgalterlik kurslarini tugatib, tezda ish topdi."
+      ]
     },
     {
       "w": "сокращение",
@@ -475,7 +611,11 @@
         "Kompaniyada xodimlar qisqartirilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за сокращения в отделе осталось только пять человек.",
+        "Qisqartirish tufayli bo'limda faqat besh kishi qoldi."
+      ]
     },
     {
       "w": "конкурс",
@@ -488,7 +628,11 @@
         "Bu o'ringa tanlov katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я прошёл конкурс и теперь работаю в министерстве.",
+        "Tanlovdan o'tdim va endi vazirlikda ishlayman."
+      ]
     },
     {
       "w": "заработок",
@@ -501,7 +645,11 @@
         "Uning daromadi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом заработок у таксистов в Ташкенте выше, чем зимой.",
+        "Yozda Toshkentdagi taksichilarning daromadi qishdagidan yuqoriroq."
+      ]
     },
     {
       "w": "льгота",
@@ -514,7 +662,11 @@
         "Bizda imtiyozlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сотрудники этой компании имеют льготы на медицину и спорт.",
+        "Bu kompaniya xodimlari tibbiyot va sport uchun imtiyozlarga ega."
+      ]
     },
     {
       "w": "соцпакет",
@@ -527,7 +679,11 @@
         "To'liq ijtimoiy paket bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выбрал эту работу, потому что здесь хороший соцпакет.",
+        "Men bu ishni tanladim, chunki bu yerda yaxshi ijtimoiy paket bor."
+      ]
     },
     {
       "w": "амбиции",
@@ -540,7 +696,11 @@
         "Uning ambitsiyalari katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за своих амбиций он не хотел работать простым менеджером.",
+        "U o'z ambitsiyalari tufayli oddiy menejer bo'lib ishlashni xohlamadi."
+      ]
     },
     {
       "w": "начальство",
@@ -553,7 +713,11 @@
         "Rahbariyat ishimizdan mamnun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальство решило, что в пятницу мы будем работать до трёх.",
+        "Rahbariyat juma kuni soat uchgacha ishlashimizga qaror qildi."
+      ]
     },
     {
       "w": "назначение",
@@ -566,7 +730,11 @@
         "Tayinlanishingiz bilan tabriklayman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После назначения на новую должность у мамы стало меньше свободного времени.",
+        "Yangi lavozimga tayinlangandan keyin onamning bo'sh vaqti kamaydi."
+      ]
     },
     {
       "w": "преимущество",
@@ -581,6 +749,10 @@
       "syn": [],
       "ant": [
         "недостаток"
+      ],
+      "a2": [
+        "Знание русского языка — большое преимущество при поиске работы.",
+        "Rus tilini bilish ish qidirishda katta afzallik."
       ]
     },
     {
@@ -596,6 +768,10 @@
       "syn": [],
       "ant": [
         "преимущество"
+      ],
+      "a2": [
+        "Главный недостаток этой работы — далёкая дорога до офиса.",
+        "Bu ishning asosiy kamchiligi — ofisgacha uzoq yo'l."
       ]
     },
     {
@@ -609,7 +785,11 @@
         "Mening ustozim juda tajribali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой первый наставник научил меня не бояться ошибок.",
+        "Birinchi ustozim meni xatolardan qo'rqmaslikka o'rgatdi."
+      ]
     },
     {
       "w": "призвание",
@@ -622,7 +802,11 @@
         "Bolalarni o'qitish — mening chin yo'lim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он долго работал в банке, пока не понял, что его призвание — медицина.",
+        "U o'zining chin yo'li tibbiyot ekanini tushunguncha uzoq vaqt bankda ishladi."
+      ]
     },
     {
       "w": "занятость",
@@ -635,7 +819,11 @@
         "Bu yerda to'liq bandlik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В объявлении написано, что нужна частичная занятость, и мне это подходит.",
+        "E'londa qisman bandlik kerakligi yozilgan va bu menga to'g'ri keladi."
+      ]
     },
     {
       "w": "заявка",
@@ -648,7 +836,11 @@
         "Men ariza yubordim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я подал заявку на стажировку, но ответа ещё нет.",
+        "Amaliyotga ariza topshirdim, lekin hali javob yo'q."
+      ]
     },
     {
       "w": "трудовая книжка",
@@ -661,7 +853,11 @@
         "Mehnat daftarchangiz qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я уволился, мне вернули трудовую книжку.",
+        "Ishdan ketganimda mehnat daftarchamni qaytarib berishdi."
+      ]
     },
     {
       "w": "испытательный срок",
@@ -673,7 +869,11 @@
         "Sinov muddati — uch oy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если я хорошо пройду испытательный срок, мне повысят зарплату.",
+        "Agar sinov muddatidan yaxshi o'tsam, maoshimni oshirishadi."
+      ]
     },
     {
       "w": "сопроводительное письмо",
@@ -685,7 +885,11 @@
         "Ilova xatini yozing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сопроводительном письме я объяснил, почему хочу работать у них.",
+        "Ilova xatida nima uchun ularda ishlamoqchi ekanligimni tushuntirdim."
+      ]
     },
     {
       "w": "полный рабочий день",
@@ -699,6 +903,10 @@
       "syn": [],
       "ant": [
         "неполный рабочий день"
+      ],
+      "a2": [
+        "Когда дети пошли в школу, мама снова стала работать полный рабочий день.",
+        "Bolalar maktabga borgach, onam yana to'liq ish kuni ishlay boshladi."
       ]
     },
     {
@@ -713,6 +921,10 @@
       "syn": [],
       "ant": [
         "полный рабочий день"
+      ],
+      "a2": [
+        "Студентам удобнее работать неполный рабочий день, чтобы успевать учиться.",
+        "Talabalarga o'qishga ulgurish uchun to'liq bo'lmagan ish kuni ishlash qulayroq."
       ]
     },
     {
@@ -725,7 +937,11 @@
         "Bu yerda martaba o'sishi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я ушёл из компании, потому что там не было карьерного роста.",
+        "Kompaniyadan ketdim, chunki u yerda martaba o'sishi yo'q edi."
+      ]
     },
     {
       "w": "уйти на пенсию",
@@ -737,7 +953,11 @@
         "Bobom nafaqaga chiqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец хочет уйти на пенсию и жить в деревне у реки.",
+        "Otam nafaqaga chiqib, daryo bo'yidagi qishloqda yashamoqchi."
+      ]
     },
     {
       "w": "работа мечты",
@@ -749,7 +969,11 @@
         "Bu orzudagi ish!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора нашла работу мечты: она путешествует и пишет о путешествиях.",
+        "Nigora orzudagi ishini topdi: u sayohat qiladi va sayohatlar haqida yozadi."
+      ]
     },
     {
       "w": "по собственному желанию",
@@ -761,7 +985,11 @@
         "U o'z xohishi bilan ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он написал заявление об уходе по собственному желанию и уехал учиться.",
+        "U o'z xohishi bilan ishdan ketish haqida ariza yozib, o'qishga ketdi."
+      ]
     },
     {
       "w": "искать работу",
@@ -773,7 +1001,11 @@
         "Men ish qidiryapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат начал искать работу ещё на последнем курсе университета.",
+        "Akam ish qidirishni universitetning oxirgi kursidayoq boshladi."
+      ]
     },
     {
       "w": "найти работу",
@@ -785,7 +1017,11 @@
         "Opam ish topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без опыта трудно найти работу, но это возможно.",
+        "Tajribasiz ish topish qiyin, lekin bu mumkin."
+      ]
     },
     {
       "w": "амбициозный",
@@ -797,7 +1033,11 @@
         "U juda intiluvchan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш новый менеджер — амбициозный человек, который хочет стать директором.",
+        "Yangi menejerimiz direktor bo'lishni istaydigan intiluvchan odam."
+      ]
     },
     {
       "w": "вакантный",
@@ -809,7 +1049,11 @@
         "Bu o'rin bo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем отделе есть вакантное место, если ты хочешь попробовать.",
+        "Agar urinib ko'rmoqchi bo'lsang, bo'limimizda bo'sh o'rin bor."
+      ]
     },
     {
       "w": "штатный",
@@ -821,7 +1065,11 @@
         "U shtatdagi xodim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После стажировки меня взяли штатным сотрудником.",
+        "Amaliyotdan keyin meni shtatdagi xodim sifatida olishdi."
+      ]
     },
     {
       "w": "неопытный",
@@ -835,6 +1083,10 @@
       "syn": [],
       "ant": [
         "опытный"
+      ],
+      "a2": [
+        "Неопытный водитель сделал ошибку, и машина попала в аварию.",
+        "Tajribasiz haydovchi xato qildi va mashina avariyaga uchradi."
       ]
     },
     {
@@ -847,7 +1099,11 @@
         "Men yangi boshlovchi dasturchiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начинающим специалистам часто платят меньше, чем опытным.",
+        "Yangi boshlovchi mutaxassislarga ko'pincha tajribalilarga qaraganda kamroq to'lashadi."
+      ]
     },
     {
       "w": "сменить работу",
@@ -859,7 +1115,11 @@
         "Men ishimni almashtirmoqchiman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если зарплату не повысят, я сменю работу в следующем году.",
+        "Agar maoshni oshirishmasa, kelasi yili ishni almashtiraman."
+      ]
     },
     {
       "w": "декретный отпуск",
@@ -871,7 +1131,11 @@
         "Xotinim hozir dekret ta'tilida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После декретного отпуска сестра вернулась на свою старую должность.",
+        "Dekret ta'tilidan keyin opam eski lavozimiga qaytdi."
+      ]
     },
     {
       "w": "пройти собеседование",
@@ -883,7 +1147,11 @@
         "Men suhbatdan o'tdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы пройти собеседование, я долго готовился и читал о компании.",
+        "Suhbatdan o'tish uchun uzoq tayyorlandim va kompaniya haqida o'qidim."
+      ]
     },
     {
       "w": "кадровое агентство",
@@ -895,7 +1163,11 @@
         "Men kadrlar agentligiga qo'ng'iroq qildim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кадровое агентство нашло мне три вакансии за одну неделю.",
+        "Kadrlar agentligi menga bir hafta ichida uchta vakansiya topib berdi."
+      ]
     },
     {
       "w": "ярмарка вакансий",
@@ -907,7 +1179,11 @@
         "Ertaga vakansiyalar yarmarkasi bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На ярмарке вакансий я поговорил с представителями десяти компаний.",
+        "Vakansiyalar yarmarkasida o'nta kompaniya vakillari bilan gaplashdim."
+      ]
     },
     {
       "w": "центр занятости",
@@ -919,7 +1195,11 @@
         "U bandlik markaziga bordi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В центре занятости мне предложили бесплатные курсы программирования.",
+        "Bandlik markazida menga bepul dasturlash kurslarini taklif qilishdi."
+      ]
     },
     {
       "w": "повышение квалификации",
@@ -931,7 +1211,11 @@
         "Bu malaka oshirish kurslari."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждые три года врачи проходят курсы повышения квалификации.",
+        "Har uch yilda shifokorlar malaka oshirish kurslaridan o'tishadi."
+      ]
     },
     {
       "w": "принять на работу",
@@ -943,7 +1227,11 @@
         "Meni ishga qabul qilishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор согласился принять на работу двух молодых инженеров.",
+        "Direktor ikki yosh muhandisni ishga qabul qilishga rozi bo'ldi."
+      ]
     },
     {
       "w": "место работы",
@@ -955,7 +1243,11 @@
         "Sizning ish joyingiz qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я поменял место работы, потому что старый офис был очень далеко.",
+        "Ish joyimni o'zgartirdim, chunki eski ofis juda uzoqda edi."
+      ]
     },
     {
       "w": "карьерист",
@@ -968,7 +1260,11 @@
         "U haqiqiy martabaparast."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все считают его карьеристом, потому что он думает только о должности.",
+        "Hamma uni martabaparast deb hisoblaydi, chunki u faqat lavozim haqida o'ylaydi."
+      ]
     },
     {
       "w": "трудоголик",
@@ -981,7 +1277,11 @@
         "Dadam ishga juda berilgan odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой отец — трудоголик, он работает даже в отпуске.",
+        "Otam ishga berilgan odam, u hatto ta'tilda ham ishlaydi."
+      ]
     },
     {
       "w": "выгорание",
@@ -994,7 +1294,11 @@
         "Men ishda charchab, ishdan soviyib qoldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если работать без отдыха, может начаться выгорание.",
+        "Agar dam olmasdan ishlasang, ishdan soviyish boshlanishi mumkin."
+      ]
     },
     {
       "w": "высокооплачиваемый",
@@ -1008,6 +1312,10 @@
       "syn": [],
       "ant": [
         "низкооплачиваемый"
+      ],
+      "a2": [
+        "Чтобы найти высокооплачиваемую работу, нужно хорошо знать свою профессию.",
+        "Yuqori maoshli ish topish uchun o'z kasbingni yaxshi bilish kerak."
       ]
     },
     {
@@ -1022,6 +1330,10 @@
       "syn": [],
       "ant": [
         "высокооплачиваемый"
+      ],
+      "a2": [
+        "Раньше я работал на низкооплачиваемой работе, но получил хороший опыт.",
+        "Ilgari kam maoshli ishda ishlaganman, lekin yaxshi tajriba orttirdim."
       ]
     },
     {
@@ -1034,7 +1346,11 @@
         "Uning ishi nufuzli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Родители хотели, чтобы я выбрал престижную профессию юриста.",
+        "Ota-onam huquqshunoslik kabi nufuzli kasbni tanlashimni xohlashgan."
+      ]
     },
     {
       "w": "квалифицированный",
@@ -1046,7 +1362,11 @@
         "Bizga malakali mutaxassis kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Квалифицированных сварщиков сейчас мало, поэтому им хорошо платят.",
+        "Hozir malakali payvandchilar kam, shuning uchun ularga yaxshi maosh to'lashadi."
+      ]
     },
     {
       "w": "востребованный",
@@ -1058,7 +1378,11 @@
         "Bu talabgir kasb."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Программисты сейчас очень востребованы, и зарплаты у них высокие.",
+        "Hozir dasturchilar juda talabgir va ularning maoshlari yuqori."
+      ]
     },
     {
       "w": "стажироваться",
@@ -1089,7 +1413,11 @@
           "стажировалось",
           "стажировались"
         ]
-      }
+      },
+      "a2": [
+        "В прошлом году Алишер стажировался в немецкой компании.",
+        "O'tgan yili Alisher nemis kompaniyasida amaliyot o'tagan."
+      ]
     },
     {
       "w": "уйти с работы",
@@ -1101,7 +1429,11 @@
         "Otam ishdan ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама решила уйти с работы, чтобы больше времени быть с детьми.",
+        "Onam bolalar bilan ko'proq vaqt o'tkazish uchun ishdan ketishga qaror qildi."
+      ]
     },
     {
       "w": "биржа труда",
@@ -1113,7 +1445,11 @@
         "U mehnat birjasida ro'yxatga turdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пока он не нашёл работу, он получал пособие на бирже труда.",
+        "Ish topguncha u mehnat birjasidan nafaqa olib turdi."
+      ]
     },
     {
       "w": "мотивационное письмо",
@@ -1125,7 +1461,11 @@
         "Men motivatsion xat yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для гранта нужно написать мотивационное письмо на английском языке.",
+        "Grant uchun ingliz tilida motivatsion xat yozish kerak."
+      ]
     },
     {
       "w": "взять на работу",
@@ -1137,7 +1477,11 @@
         "Uni ishga olishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Меня не хотели взять на работу без опыта, но я их убедил.",
+        "Meni tajribasiz ishga olishni istamadilar, lekin men ularni ishontirdim."
+      ]
     },
     {
       "w": "заработная плата",
@@ -1149,7 +1493,11 @@
         "Ish haqi — o'ninchi sanada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году заработная плата учителей выросла на двадцать процентов.",
+        "Bu yil o'qituvchilarning ish haqi yigirma foizga oshdi."
+      ]
     },
     {
       "w": "опыт работы",
@@ -1161,7 +1509,11 @@
         "Mening ish tajribam yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У меня мало опыта работы, но я быстро учусь.",
+        "Ish tajribam kam, lekin men tez o'rganaman."
+      ]
     },
     {
       "w": "должностные обязанности",
@@ -1173,7 +1525,11 @@
         "Lavozim majburiyatlarini o'qing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В первый день мне объяснили мои должностные обязанности.",
+        "Birinchi kuni menga lavozim majburiyatlarimni tushuntirishdi."
+      ]
     },
     {
       "w": "уволенный",
@@ -1185,7 +1541,11 @@
         "Ishdan bo'shatilgan xodim uyga ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Уволенные рабочие получили зарплату за два месяца вперёд.",
+        "Ishdan bo'shatilgan ishchilar ikki oylik maoshni oldindan olishdi."
+      ]
     },
     {
       "w": "оплачиваемый",
@@ -1197,7 +1557,11 @@
         "Bu haq to'lanadigan amaliyot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У нас на работе двадцать четыре дня оплачиваемого отпуска.",
+        "Ishimizda yigirma to'rt kunlik haq to'lanadigan ta'til bor."
+      ]
     },
     {
       "w": "нанимать",
@@ -1230,7 +1594,11 @@
           "нанимало",
           "нанимали"
         ]
-      }
+      },
+      "a2": [
+        "Летом гостиницы в Самарканде нанимают много студентов.",
+        "Yozda Samarqanddagi mehmonxonalar ko'plab talabalarni ishga yollaydi."
+      ]
     },
     {
       "w": "нанять",
@@ -1263,7 +1631,11 @@
           "наняло",
           "наняли"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили нанять бухгалтера, потому что сами не справляемся.",
+        "Buxgalterni ishga olishga qaror qildik, chunki o'zimiz eplay olmayapmiz."
+      ]
     },
     {
       "w": "увольнять",
@@ -1296,7 +1668,11 @@
           "увольняло",
           "увольняли"
         ]
-      }
+      },
+      "a2": [
+        "Директор не любит увольнять людей, он сначала даёт им второй шанс.",
+        "Direktor odamlarni ishdan bo'shatishni yoqtirmaydi, avval ularga ikkinchi imkoniyat beradi."
+      ]
     },
     {
       "w": "уволить",
@@ -1329,7 +1705,11 @@
           "уволило",
           "уволили"
         ]
-      }
+      },
+      "a2": [
+        "Если ты опять опоздаешь, тебя могут уволить.",
+        "Agar yana kechiksang, seni ishdan bo'shatishlari mumkin."
+      ]
     },
     {
       "w": "уволиться",
@@ -1360,7 +1740,11 @@
           "уволилось",
           "уволились"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу уволиться, потому что мне предложили работу лучше.",
+        "Ishdan ketmoqchiman, chunki menga yaxshiroq ish taklif qilishdi."
+      ]
     },
     {
       "w": "устраиваться",
@@ -1391,7 +1775,11 @@
           "устраивалось",
           "устраивались"
         ]
-      }
+      },
+      "a2": [
+        "Когда устраиваешься на новую работу, нужно взять с собой паспорт и диплом.",
+        "Yangi ishga kirayotganda o'zing bilan pasport va diplomni olish kerak."
+      ]
     },
     {
       "w": "устроиться",
@@ -1422,7 +1810,11 @@
           "устроилось",
           "устроились"
         ]
-      }
+      },
+      "a2": [
+        "После университета Нигора смогла устроиться в хорошую клинику.",
+        "Universitetdan keyin Nigora yaxshi klinikaga ishga kira oldi."
+      ]
     },
     {
       "w": "повышать",
@@ -1453,7 +1845,11 @@
           "повышало",
           "повышали"
         ]
-      }
+      },
+      "a2": [
+        "Нам повышают зарплату только раз в два года.",
+        "Bizga maoshni faqat ikki yilda bir marta oshirishadi."
+      ]
     },
     {
       "w": "повысить",
@@ -1484,7 +1880,11 @@
           "повысило",
           "повысили"
         ]
-      }
+      },
+      "a2": [
+        "Начальник обещал повысить меня, если я закончу проект вовремя.",
+        "Boshliq loyihani o'z vaqtida tugatsam, meni lavozimda ko'tarishga va'da berdi."
+      ]
     },
     {
       "w": "отклонить",
@@ -1515,7 +1915,11 @@
           "отклонило",
           "отклонили"
         ]
-      }
+      },
+      "a2": [
+        "Компания отклонила моё резюме, потому что у меня нет опыта.",
+        "Kompaniya rezyumemni rad etdi, chunki menda tajriba yo'q."
+      ]
     },
     {
       "w": "откликнуться",
@@ -1546,7 +1950,11 @@
           "откликнулось",
           "откликнулись"
         ]
-      }
+      },
+      "a2": [
+        "Я откликнулся на пять вакансий, но мне ответили только из одной компании.",
+        "Beshta vakansiyaga javob berdim, lekin faqat bitta kompaniya javob qaytardi."
+      ]
     }
   ],
   "extra": {}

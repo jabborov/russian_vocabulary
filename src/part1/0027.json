@@ -17,6 +17,10 @@
       "syn": [],
       "ant": [
         "будни"
+      ],
+      "a2": [
+        "На праздник к нам приедут все родственники из Самарканда.",
+        "Bayramga Samarqanddan barcha qarindoshlarimiz keladi."
       ]
     },
     {
@@ -30,7 +34,11 @@
         "Bu sen uchun sovg'a."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я долго думал, какой подарок купить маме на юбилей.",
+        "Onamga yubileyiga qanday sovg'a olishni uzoq o'yladim."
+      ]
     },
     {
       "w": "свадьба",
@@ -43,7 +51,11 @@
         "Ertaga akamning to'yi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На свадьбе было больше пятисот гостей, и все танцевали до ночи.",
+        "To'yda besh yuzdan ortiq mehmon bor edi va hamma kechgacha raqs tushdi."
+      ]
     },
     {
       "w": "день рождения",
@@ -56,7 +68,11 @@
         "Tug'ilgan kuning qachon?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На день рождения друзья подарили мне билеты на концерт.",
+        "Tug'ilgan kunimda do'stlarim menga konsert chiptalarini sovg'a qilishdi."
+      ]
     },
     {
       "w": "Новый год",
@@ -69,7 +85,11 @@
         "Biz Yangi yilni kutyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый год мы обычно встречаем дома с семьёй.",
+        "Yangi yilni odatda uyda oila bilan kutib olamiz."
+      ]
     },
     {
       "w": "поздравление",
@@ -82,7 +102,11 @@
         "Tabrik uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром я получил много поздравлений от друзей и коллег.",
+        "Ertalab do'stlar va hamkasblardan ko'p tabriklar oldim."
+      ]
     },
     {
       "w": "приглашение",
@@ -95,7 +119,11 @@
         "Men to'yga taklifnoma oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Приглашения на свадьбу нужно отправить за месяц до праздника.",
+        "To'yga taklifnomalarni bayramdan bir oy oldin yuborish kerak."
+      ]
     },
     {
       "w": "традиция",
@@ -110,7 +138,11 @@
       "syn": [
         "обычай"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей семье есть традиция: в пятницу все вместе едят плов.",
+        "Oilamizda an'ana bor: juma kuni hamma birga palov yeydi."
+      ]
     },
     {
       "w": "обычай",
@@ -125,7 +157,11 @@
       "syn": [
         "традиция"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По старому обычаю гостей всегда встречают чаем и лепёшкой.",
+        "Eski odatga ko'ra mehmonlarni doim choy va non bilan kutib olishadi."
+      ]
     },
     {
       "w": "ёлка",
@@ -138,7 +174,11 @@
         "Uyimizda archa bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили живую ёлку, и в квартире сразу запахло лесом.",
+        "Tirik archa sotib oldik va kvartirada darhol o'rmon hidi taraldi."
+      ]
     },
     {
       "w": "свеча",
@@ -151,7 +191,11 @@
         "Tortda beshta sham bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда выключили свет, на столе горели только свечи.",
+        "Chiroq o'chirilganda, stolda faqat shamlar yonib turardi."
+      ]
     },
     {
       "w": "шарик",
@@ -164,7 +208,11 @@
         "Qizchaning qizil shari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для праздника мы купили сто разноцветных шариков.",
+        "Bayram uchun yuzta rang-barang shar sotib oldik."
+      ]
     },
     {
       "w": "салют",
@@ -179,7 +227,11 @@
       "syn": [
         "фейерверк"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В полночь над городом начался красивый салют.",
+        "Yarim tunda shahar ustida chiroyli salyut boshlandi."
+      ]
     },
     {
       "w": "фейерверк",
@@ -194,7 +246,11 @@
       "syn": [
         "салют"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети не хотели спать, потому что ждали фейерверк.",
+        "Bolalar uxlashni xohlamadi, chunki mushakbozlikni kutishayotgan edi."
+      ]
     },
     {
       "w": "украшение",
@@ -207,7 +263,11 @@
         "Biz bayram uchun bezaklar yasayapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новогодние украшения мы храним в большой коробке на балконе.",
+        "Yangi yil bezaklarini balkondagi katta qutida saqlaymiz."
+      ]
     },
     {
       "w": "желание",
@@ -220,7 +280,11 @@
         "Mening bitta tilagim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед тем как задуть свечи, нужно загадать желание.",
+        "Shamlarni puflab o'chirishdan oldin tilak tilash kerak."
+      ]
     },
     {
       "w": "сюрприз",
@@ -233,7 +297,11 @@
         "Senga bir syurprizim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы готовили сюрприз для мамы целую неделю.",
+        "Onam uchun syurprizni butun bir hafta tayyorladik."
+      ]
     },
     {
       "w": "вечеринка",
@@ -246,7 +314,11 @@
         "Shanba kuni bizda ziyofat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После экзаменов студенты устроили вечеринку в кафе.",
+        "Imtihonlardan keyin talabalar kafeda ziyofat uyushtirishdi."
+      ]
     },
     {
       "w": "веселье",
@@ -259,7 +331,11 @@
         "Hamma joyda musiqa va xursandchilik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда начали играть музыканты, веселье продолжилось до утра.",
+        "Sozandalar chala boshlaganda, xursandchilik ertalabgacha davom etdi."
+      ]
     },
     {
       "w": "жених",
@@ -272,7 +348,11 @@
         "Kuyov juda chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Жених приехал за невестой на белой машине.",
+        "Kuyov kelinni olib ketish uchun oq mashinada keldi."
+      ]
     },
     {
       "w": "невеста",
@@ -285,7 +365,11 @@
         "Kelin oq ko'ylakda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Невеста была очень красивой в национальном платье.",
+        "Kelin milliy ko'ylakda juda chiroyli edi."
+      ]
     },
     {
       "w": "кольцо",
@@ -298,7 +382,11 @@
         "Bu nikoh uzugi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер долго выбирал кольцо для своей невесты.",
+        "Alisher kelini uchun uzukni uzoq tanladi."
+      ]
     },
     {
       "w": "юбилей",
@@ -311,7 +399,11 @@
         "Bobomning yubileyi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На юбилей дедушки собралась вся большая семья.",
+        "Bobomning yubileyiga butun katta oila yig'ildi."
+      ]
     },
     {
       "w": "годовщина",
@@ -324,7 +416,11 @@
         "Bugun to'yimizning yilligi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На годовщину свадьбы папа подарил маме золотые серьги.",
+        "Nikoh yilligida dadam onamga oltin sirg'a sovg'a qildi."
+      ]
     },
     {
       "w": "тост",
@@ -337,7 +433,11 @@
         "Dadam qadah so'zi aytyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старший брат сказал такой тост, что все гости заплакали.",
+        "Akam shunday qadah so'zi aytdiki, barcha mehmonlar yig'lab yuborishdi."
+      ]
     },
     {
       "w": "букет",
@@ -350,7 +450,11 @@
         "Men guldasta sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я заказал букет, который привезут прямо к её дому.",
+        "To'g'ridan-to'g'ri uning uyiga olib boriladigan guldasta buyurtma qildim."
+      ]
     },
     {
       "w": "угощение",
@@ -363,7 +467,11 @@
         "Mehmondorchilik uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяйка приготовила столько угощений, что всё не поместилось на столе.",
+        "Uy bekasi shunchalik ko'p taom tayyorladiki, hammasi stolga sig'madi."
+      ]
     },
     {
       "w": "хозяин",
@@ -378,6 +486,10 @@
       "syn": [],
       "ant": [
         "гость"
+      ],
+      "a2": [
+        "Хозяин дома встретил нас у ворот и пригласил к столу.",
+        "Uy egasi bizni darvoza oldida kutib olib, dasturxonga taklif qildi."
       ]
     },
     {
@@ -391,7 +503,11 @@
         "Bugun Mustaqillik kuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В День независимости на площади был большой концерт.",
+        "Mustaqillik kunida maydonda katta konsert bo'ldi."
+      ]
     },
     {
       "w": "праздновать",
@@ -424,7 +540,11 @@
           "праздновало",
           "праздновали"
         ]
-      }
+      },
+      "a2": [
+        "В нашей махалле Навруз всегда празднуют все вместе.",
+        "Mahallamizda Navro'zni doim hamma birgalikda nishonlaydi."
+      ]
     },
     {
       "w": "отпраздновать",
@@ -457,7 +577,11 @@
           "отпраздновало",
           "отпраздновали"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотим отпраздновать окончание школы в ресторане.",
+        "Maktabni tamomlashni restoranda nishonlamoqchimiz."
+      ]
     },
     {
       "w": "отмечать",
@@ -490,7 +614,11 @@
           "отмечало",
           "отмечали"
         ]
-      }
+      },
+      "a2": [
+        "В прошлом году мы отмечали Новый год у бабушки.",
+        "O'tgan yili Yangi yilni buvimnikida nishonladik."
+      ]
     },
     {
       "w": "поздравлять",
@@ -521,7 +649,11 @@
           "поздравляло",
           "поздравляли"
         ]
-      }
+      },
+      "a2": [
+        "Каждый год я поздравляю учителей с их праздником.",
+        "Har yili o'qituvchilarni bayramlari bilan tabriklayman."
+      ]
     },
     {
       "w": "поздравить",
@@ -552,7 +684,11 @@
           "поздравило",
           "поздравили"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл поздравить друга, и мне до сих пор стыдно.",
+        "Do'stimni tabriklashni unutibman va hali ham uyalaman."
+      ]
     },
     {
       "w": "дарить",
@@ -583,7 +719,11 @@
           "дарило",
           "дарили"
         ]
-      }
+      },
+      "a2": [
+        "В Узбекистане на свадьбу часто дарят деньги или посуду.",
+        "O'zbekistonda to'yga ko'pincha pul yoki idish-tovoq sovg'a qilishadi."
+      ]
     },
     {
       "w": "подарить",
@@ -614,7 +754,11 @@
           "подарило",
           "подарили"
         ]
-      }
+      },
+      "a2": [
+        "Брат хочет подарить жене путешествие в Турцию.",
+        "Akam xotiniga Turkiyaga sayohatni sovg'a qilmoqchi."
+      ]
     },
     {
       "w": "пригласить",
@@ -645,7 +789,11 @@
           "пригласило",
           "пригласили"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили пригласить на день рождения только близких друзей.",
+        "Tug'ilgan kunga faqat yaqin do'stlarni taklif qilishga qaror qildik."
+      ]
     },
     {
       "w": "пожелать",
@@ -676,7 +824,11 @@
           "пожелало",
           "пожелали"
         ]
-      }
+      },
+      "a2": [
+        "Учитель пожелал нам удачи на экзаменах.",
+        "O'qituvchi bizga imtihonlarda omad tiladi."
+      ]
     },
     {
       "w": "украшать",
@@ -707,7 +859,11 @@
           "украшало",
           "украшали"
         ]
-      }
+      },
+      "a2": [
+        "Перед свадьбой соседи помогали украшать двор цветами.",
+        "To'y oldidan qo'shnilar hovlini gullar bilan bezashga yordam berishdi."
+      ]
     },
     {
       "w": "украсить",
@@ -738,7 +894,11 @@
           "украсило",
           "украсили"
         ]
-      }
+      },
+      "a2": [
+        "К приходу гостей мы успели украсить зал шариками.",
+        "Mehmonlar kelguncha zalni sharlar bilan bezashga ulgurdik."
+      ]
     },
     {
       "w": "веселиться",
@@ -769,7 +929,11 @@
           "веселилось",
           "веселились"
         ]
-      }
+      },
+      "a2": [
+        "На празднике взрослые и дети веселились вместе до вечера.",
+        "Bayramda kattalar va bolalar kechgacha birga maza qilishdi."
+      ]
     },
     {
       "w": "праздничный",
@@ -783,6 +947,10 @@
       "syn": [],
       "ant": [
         "будничный"
+      ],
+      "a2": [
+        "Праздничный стол был полон фруктов, сладостей и плова.",
+        "Bayram dasturxoni mevalar, shirinliklar va palovga to'la edi."
       ]
     },
     {
@@ -795,7 +963,11 @@
         "Bu to'y ko'ylagi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свадебные фотографии мы будем делать в старом городе.",
+        "To'y suratlarini eski shaharda olamiz."
+      ]
     },
     {
       "w": "торжественный",
@@ -807,7 +979,11 @@
         "Bu tantanali kun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На торжественном собрании директор вручил выпускникам аттестаты.",
+        "Tantanali yig'ilishda direktor bitiruvchilarga attestatlarni topshirdi."
+      ]
     },
     {
       "w": "народный",
@@ -819,7 +995,11 @@
         "Biz xalq qo'shiqlarini kuylaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На фестивале музыканты играли народную музыку разных стран.",
+        "Festivalda sozandalar turli mamlakatlarning xalq musiqasini ijro etishdi."
+      ]
     },
     {
       "w": "традиционный",
@@ -833,6 +1013,10 @@
       "syn": [],
       "ant": [
         "современный"
+      ],
+      "a2": [
+        "На Навруз в каждой семье готовят традиционный сумаляк.",
+        "Navro'zda har bir oilada an'anaviy sumalak tayyorlashadi."
       ]
     },
     {
@@ -845,7 +1029,11 @@
         "O'zbeklar juda mehmondo'st."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристы говорят, что в Бухаре живут очень гостеприимные люди.",
+        "Sayyohlarning aytishicha, Buxoroda juda mehmondo'st odamlar yashaydi."
+      ]
     },
     {
       "w": "нарядный",
@@ -857,7 +1045,11 @@
         "Bolalar bugun chiroyli kiyingan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все пришли на свадьбу нарядные, а я в старой куртке.",
+        "Hamma to'yga yasanib keldi, men esa eski kurtkada edim."
+      ]
     },
     {
       "w": "с праздником",
@@ -869,7 +1061,11 @@
         "Bayramingiz bilan, do'stlar!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседка позвонила утром, чтобы поздравить нас с праздником.",
+        "Qo'shni ayol bizni bayramimiz bilan tabriklash uchun ertalab qo'ng'iroq qildi."
+      ]
     },
     {
       "w": "с днём рождения",
@@ -881,7 +1077,11 @@
         "Tug'ilgan kuning bilan, onajon!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Друзья разбудили меня в полночь и поздравили с днём рождения.",
+        "Do'stlarim meni yarim tunda uyg'otib, tug'ilgan kunim bilan tabriklashdi."
+      ]
     },
     {
       "w": "в гости",
@@ -893,7 +1093,11 @@
         "Bizga mehmonga keling!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В субботу мы пойдём в гости к тёте, которая живёт в Чиланзаре.",
+        "Shanba kuni Chilonzorda yashaydigan xolamnikiga mehmonga boramiz."
+      ]
     },
     {
       "w": "Рождество",
@@ -906,7 +1110,11 @@
         "Rojdestvo yanvarda bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мои друзья из Москвы отмечают Рождество в январе.",
+        "Moskvadagi do'stlarim Rojdestvoni yanvarda nishonlashadi."
+      ]
     },
     {
       "w": "Пасха",
@@ -919,7 +1127,11 @@
         "Pasxa — bahor bayrami."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весной наши русские соседи празднуют Пасху и угощают нас куличом.",
+        "Bahorda rus qo'shnilarimiz Pasxani nishonlab, bizni kulich bilan siylashadi."
+      ]
     },
     {
       "w": "Навруз",
@@ -932,7 +1144,11 @@
         "Navro'z yigirma birinchi martda nishonlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Навруз мы всей семьёй поедем к бабушке в кишлак.",
+        "Navro'zda butun oila bilan qishloqqa buvimnikiga boramiz."
+      ]
     },
     {
       "w": "День Победы",
@@ -945,7 +1161,11 @@
         "To'qqizinchi may — G'alaba kuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В День Победы люди приносят цветы к памятнику.",
+        "G'alaba kunida odamlar yodgorlikka gullar olib kelishadi."
+      ]
     },
     {
       "w": "Международный женский день",
@@ -958,7 +1178,11 @@
         "Sakkizinchi mart — Xalqaro xotin-qizlar kuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На Международный женский день мы подарили маме большой букет тюльпанов.",
+        "Xalqaro xotin-qizlar kunida onamga katta lola guldastasini sovg'a qildik."
+      ]
     },
     {
       "w": "День учителя",
@@ -971,7 +1195,11 @@
         "O'qituvchilar kunida bolalar gul sovg'a qilishadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "К Дню учителя ученики подготовили концерт.",
+        "O'qituvchilar kuniga o'quvchilar konsert tayyorlashdi."
+      ]
     },
     {
       "w": "День Конституции",
@@ -984,7 +1212,11 @@
         "Bugun Konstitutsiya kuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В День Конституции люди не работают и отдыхают с семьёй.",
+        "Konstitutsiya kunida odamlar ishlamaydi va oila bilan dam olishadi."
+      ]
     },
     {
       "w": "государственный праздник",
@@ -997,7 +1229,11 @@
         "Navro'z — davlat bayrami."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если государственный праздник выпадает на субботу, выходной переносят.",
+        "Agar davlat bayrami shanbaga to'g'ri kelsa, dam olish kuni ko'chiriladi."
+      ]
     },
     {
       "w": "гирлянда",
@@ -1010,7 +1246,11 @@
         "Archada girlyanda yonib turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы повесили гирлянду на окно, и оно стало похоже на сказку.",
+        "Derazaga girlyanda osdik va u ertakka o'xshab qoldi."
+      ]
     },
     {
       "w": "ёлочная игрушка",
@@ -1023,7 +1263,11 @@
         "Qizim archa o'yinchog'ini osdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сестра случайно разбила старую ёлочную игрушку, которую любила бабушка.",
+        "Singlim buvim yaxshi ko'rgan eski archa o'yinchog'ini tasodifan sindirib qo'ydi."
+      ]
     },
     {
       "w": "маска",
@@ -1036,7 +1280,11 @@
         "Bola niqob taqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На карнавал Нигора сделала маску своими руками.",
+        "Nigora karnaval uchun niqobni o'z qo'li bilan yasadi."
+      ]
     },
     {
       "w": "карнавал",
@@ -1051,7 +1299,11 @@
       "syn": [
         "маскарад"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весь город вышел на улицы, чтобы посмотреть на карнавал.",
+        "Karnavalni tomosha qilish uchun butun shahar ko'chaga chiqdi."
+      ]
     },
     {
       "w": "маскарад",
@@ -1066,7 +1318,11 @@
       "syn": [
         "карнавал"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На маскараде никто не узнал моего брата в костюме пирата.",
+        "Maskaradda qaroqchi kostyumidagi akamni hech kim tanimadi."
+      ]
     },
     {
       "w": "парад",
@@ -1079,7 +1335,11 @@
         "Biz bayram paradini tomosha qildik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы пришли рано, чтобы занять хорошее место и увидеть парад.",
+        "Yaxshi joy egallab, paradni ko'rish uchun erta keldik."
+      ]
     },
     {
       "w": "фестиваль",
@@ -1092,7 +1352,11 @@
         "Yozda shaharda festival bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Самарканде каждые два года проходит музыкальный фестиваль.",
+        "Samarqandda har ikki yilda musiqa festivali o'tkaziladi."
+      ]
     },
     {
       "w": "упаковка",
@@ -1105,7 +1369,11 @@
         "Qanday chiroyli qadoq!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Красивая упаковка делает даже маленький подарок особенным.",
+        "Chiroyli qadoq hatto kichik sovg'ani ham alohida qiladi."
+      ]
     },
     {
       "w": "бант",
@@ -1118,7 +1386,11 @@
         "Sovg'ada qizil bant bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама завязала на коробке большой красный бант.",
+        "Onam qutiga katta qizil bant bog'ladi."
+      ]
     },
     {
       "w": "лента",
@@ -1131,7 +1403,11 @@
         "Sovg'a lenta bilan bog'landi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В волосах у девочки была белая лента, как у первоклассницы.",
+        "Qizchaning sochida birinchi sinf o'quvchisinikidek oq lenta bor edi."
+      ]
     },
     {
       "w": "конфетти",
@@ -1144,7 +1420,11 @@
         "Polda konfetti ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После праздника мы долго убирали конфетти с пола.",
+        "Bayramdan keyin poldan konfettini uzoq yig'ishtirdik."
+      ]
     },
     {
       "w": "хлопушка",
@@ -1157,7 +1437,11 @@
         "Bolalar xlopushkani portlatishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда именинник вошёл, все одновременно открыли хлопушки.",
+        "Tug'ilgan kun egasi kirganda, hamma birdaniga xlopushkalarni otdi."
+      ]
     },
     {
       "w": "бенгальский огонь",
@@ -1170,7 +1454,11 @@
         "Bolalar bengal olovlarini yoqishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бенгальские огни нельзя зажигать в квартире рядом со шторами.",
+        "Bengal olovlarini kvartirada pardalar yonida yoqish mumkin emas."
+      ]
     },
     {
       "w": "торжество",
@@ -1183,7 +1471,11 @@
         "Tantana soat oltida boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На торжество в честь юбилея школы пригласили всех выпускников.",
+        "Maktab yubileyi sharafiga o'tkazilgan tantanaga barcha bitiruvchilar taklif qilindi."
+      ]
     },
     {
       "w": "церемония",
@@ -1196,7 +1488,11 @@
         "To'y marosimi chiroyli bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Церемония закрытия фестиваля прошла на главной площади.",
+        "Festivalning yopilish marosimi bosh maydonda o'tdi."
+      ]
     },
     {
       "w": "свадебный торт",
@@ -1209,7 +1505,11 @@
         "To'y torti juda katta edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свадебный торт был такой высокий, что его несли два человека.",
+        "To'y torti shunchalik baland ediki, uni ikki kishi ko'tarib keldi."
+      ]
     },
     {
       "w": "фата",
@@ -1222,7 +1522,11 @@
         "Kelinning fatasi uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ветер поднял фату невесты, когда она выходила из машины.",
+        "Kelin mashinadan tushayotganda shamol uning fatasini ko'tardi."
+      ]
     },
     {
       "w": "сваты",
@@ -1235,7 +1539,11 @@
         "Kecha bizga sovchilar keldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сваты пришли к родителям девушки с подарками и сладостями.",
+        "Sovchilar qizning ota-onasinikiga sovg'alar va shirinliklar bilan kelishdi."
+      ]
     },
     {
       "w": "сватовство",
@@ -1248,7 +1556,11 @@
         "Sovchilik — qadimiy odat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время сватовства родители жениха и невесты знакомятся ближе.",
+        "Sovchilik paytida kuyov va kelinning ota-onalari yaqinroq tanishishadi."
+      ]
     },
     {
       "w": "помолвка",
@@ -1261,7 +1573,11 @@
         "Ularning fotihasi bahorda bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После помолвки семьи начали готовиться к свадьбе.",
+        "Unashtiruvdan keyin oilalar to'yga tayyorlana boshlashdi."
+      ]
     },
     {
       "w": "обручальное кольцо",
@@ -1274,7 +1590,11 @@
         "U nikoh uzugini sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он так волновался, что чуть не потерял обручальное кольцо.",
+        "U shunchalik hayajonlandiki, nikoh uzugini yo'qotib qo'yishiga oz qoldi."
+      ]
     },
     {
       "w": "медовый месяц",
@@ -1287,7 +1607,11 @@
         "Ular asal oyini Parijda o'tkazishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На медовый месяц молодые хотят поехать на море.",
+        "Yoshlar asal oyida dengizga bormoqchi."
+      ]
     },
     {
       "w": "свадебное платье",
@@ -1300,7 +1624,11 @@
         "Kelin oq kelinlik ko'ylagida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора выбрала свадебное платье, которое ей сшила знакомая портниха.",
+        "Nigora tanish tikuvchi ayol tikib bergan kelinlik ko'ylagini tanladi."
+      ]
     },
     {
       "w": "молодожёны",
@@ -1313,7 +1641,11 @@
         "Kelin-kuyov birinchi raqsga tushyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После свадьбы молодожёны поехали в гости к родственникам.",
+        "To'ydan keyin kelin-kuyov qarindoshlarinikiga mehmonga borishdi."
+      ]
     },
     {
       "w": "тамада",
@@ -1326,7 +1658,11 @@
         "Tamada chiroyli qadah so'zlari aytyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тамада был такой весёлый, что гости смеялись весь вечер.",
+        "Tamada shunchalik quvnoq ediki, mehmonlar kechqurun bo'yi kulishdi."
+      ]
     },
     {
       "w": "ведущий",
@@ -1339,7 +1675,11 @@
         "Boshlovchi bayramni ochdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ведущий концерта забыл имя певицы, и все засмеялись.",
+        "Konsert boshlovchisi xonandaning ismini unutib qo'ydi va hamma kulib yubordi."
+      ]
     },
     {
       "w": "празднование",
@@ -1352,7 +1692,11 @@
         "Bayram tonggacha davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Празднование Навруза в парке продолжалось три дня.",
+        "Bog'da Navro'z nishonlanishi uch kun davom etdi."
+      ]
     },
     {
       "w": "юбиляр",
@@ -1365,7 +1709,11 @@
         "Hamma yubilyarni tabrikladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Юбиляр был очень рад, что приехали все его старые друзья.",
+        "Yubilyar barcha eski do'stlari kelganidan juda xursand edi."
+      ]
     },
     {
       "w": "именинник",
@@ -1378,7 +1726,11 @@
         "Tug'ilgan kun egasi shamlarni puflab o'chirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гости спели песню, а именинник смутился и покраснел.",
+        "Mehmonlar qo'shiq aytishdi, tug'ilgan kun egasi esa uyalib qizarib ketdi."
+      ]
     },
     {
       "w": "именинница",
@@ -1391,7 +1743,11 @@
         "Tug'ilgan kun egasi ko'p sovg'a oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Именинница пригласила к себе всех девочек из класса.",
+        "Tug'ilgan kun egasi sinfdagi barcha qizlarni uyiga taklif qildi."
+      ]
     },
     {
       "w": "пожелание",
@@ -1404,7 +1760,11 @@
         "Yaxshi tilaklar uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гости написали свои пожелания в красивой книге для молодожёнов.",
+        "Mehmonlar kelin-kuyov uchun chiroyli kitobga o'z tilaklarini yozishdi."
+      ]
     },
     {
       "w": "ритуал",
@@ -1417,7 +1777,11 @@
         "Har bir xalqning o'z marosimlari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утренний чай с бабушкой стал для меня настоящим ритуалом.",
+        "Buvim bilan ertalabki choy men uchun haqiqiy marosimga aylandi."
+      ]
     },
     {
       "w": "куранты",
@@ -1430,7 +1794,11 @@
         "Yarim tunda kurantlar bong uradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда начали бить куранты, вся семья подняла бокалы с соком.",
+        "Kurant zarb bera boshlaganda, butun oila sharbatli qadahlarini ko'tardi."
+      ]
     },
     {
       "w": "дискотека",
@@ -1443,7 +1811,11 @@
         "Yoshlar diskotekaga ketishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детском лагере каждую субботу была дискотека.",
+        "Bolalar oromgohida har shanba diskoteka bo'lardi."
+      ]
     },
     {
       "w": "поздравительный",
@@ -1455,7 +1827,11 @@
         "Men tabriknoma yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор прочитал поздравительное письмо от министра.",
+        "Direktor vazirdan kelgan tabrik xatini o'qib berdi."
+      ]
     },
     {
       "w": "памятный",
@@ -1467,7 +1843,11 @@
         "Bu biz uchun esda qolarli kun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждому гостю на свадьбе дали памятный подарок.",
+        "To'ydagi har bir mehmonga esdalik sovg'asi berildi."
+      ]
     },
     {
       "w": "новогодний",
@@ -1479,7 +1859,11 @@
         "Biz yangi yil archasini sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новогодний концерт по телевизору мы смотрим всей семьёй.",
+        "Televizordagi yangi yil konsertini butun oila bilan tomosha qilamiz."
+      ]
     },
     {
       "w": "рождественский",
@@ -1491,7 +1875,11 @@
         "Shaharda Rojdestvo yarmarkasi bo'lyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Европе мы ходили на рождественскую ярмарку и купили подарки.",
+        "Yevropada Rojdestvo yarmarkasiga borib, sovg'alar sotib oldik."
+      ]
     },
     {
       "w": "отметить",
@@ -1524,7 +1912,11 @@
           "отметило",
           "отметили"
         ]
-      }
+      },
+      "a2": [
+        "Мы решили отметить окончание университета поездкой в горы.",
+        "Universitetni tamomlashni tog'larga sayohat bilan nishonlashga qaror qildik."
+      ]
     },
     {
       "w": "задуть",
@@ -1555,7 +1947,11 @@
           "задуло",
           "задули"
         ]
-      }
+      },
+      "a2": [
+        "Мальчику было трудно задуть все десять свечей сразу.",
+        "Bolaga barcha o'nta shamni birdaniga puflab o'chirish qiyin bo'ldi."
+      ]
     },
     {
       "w": "вручать",
@@ -1586,7 +1982,11 @@
           "вручало",
           "вручали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый год в мае в нашей школе вручают награды лучшим ученикам.",
+        "Har yili may oyida maktabimizda eng yaxshi o'quvchilarga mukofotlar topshiriladi."
+      ]
     },
     {
       "w": "завернуть",
@@ -1617,7 +2017,11 @@
           "завернуло",
           "завернули"
         ]
-      }
+      },
+      "a2": [
+        "Продавец спросил, нужно ли завернуть подарок в бумагу.",
+        "Sotuvchi sovg'ani qog'ozga o'rash kerakmi, deb so'radi."
+      ]
     },
     {
       "w": "наряжать",
@@ -1650,7 +2054,11 @@
           "наряжало",
           "наряжали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше мы наряжали ёлку вместе с папой, а теперь с детьми.",
+        "Oldin archani dadam bilan birga bezardik, endi esa bolalar bilan."
+      ]
     },
     {
       "w": "нарядить",
@@ -1683,7 +2091,11 @@
           "нарядило",
           "нарядили"
         ]
-      }
+      },
+      "a2": [
+        "Мама решила нарядить дочь в национальное платье на праздник.",
+        "Onam bayramga qizini milliy ko'ylakda yasantirishga qaror qildi."
+      ]
     }
   ],
   "extra": {

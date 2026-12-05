@@ -14,7 +14,11 @@
         "Men sog'lom turmush tarzini olib boraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С прошлого года Алишер ведёт здоровый образ жизни и чувствует себя лучше.",
+        "O'tgan yildan beri Alisher sog'lom turmush tarziga amal qiladi va o'zini yaxshiroq his qiladi."
+      ]
     },
     {
       "w": "сидячий образ жизни",
@@ -26,7 +30,11 @@
         "Kam harakatli turmush tarzi zararli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за сидячего образа жизни у многих офисных работников болит спина.",
+        "Kam harakatli turmush tarzi sababli ko'plab ofis xodimlarining beli og'riydi."
+      ]
     },
     {
       "w": "питание",
@@ -39,7 +47,11 @@
         "Ovqatlanish juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что моё питание нужно изменить, если я хочу быть здоровым.",
+        "Shifokor sog'lom bo'lishni xohlasam, ovqatlanishimni o'zgartirishim kerakligini aytdi."
+      ]
     },
     {
       "w": "здоровое питание",
@@ -51,7 +63,11 @@
         "Sog'lom ovqatlanish kuch beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей школе начали говорить детям о здоровом питании.",
+        "Maktabimizda bolalarga sog'lom ovqatlanish haqida gapira boshlashdi."
+      ]
     },
     {
       "w": "правильное питание",
@@ -63,7 +79,11 @@
         "Men to'g'ri ovqatlanishni tanlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря правильному питанию мама похудела на пять килограммов.",
+        "To'g'ri ovqatlanish tufayli onam besh kilogramm ozdi."
+      ]
     },
     {
       "w": "режим питания",
@@ -75,7 +95,11 @@
         "Ovqatlanish tartibi juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я начал работать ночью, мой режим питания совсем испортился.",
+        "Kechasi ishlay boshlaganimda, ovqatlanish tartibim butunlay buzildi."
+      ]
     },
     {
       "w": "диета",
@@ -88,7 +112,11 @@
         "Bu juda qattiq parhez."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора начала новую диету, но через неделю снова ела сладкое.",
+        "Nigora yangi parhezni boshladi, lekin bir haftadan keyin yana shirinlik yedi."
+      ]
     },
     {
       "w": "калория",
@@ -101,7 +129,11 @@
         "Tortda kaloriya ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В одной тарелке плова больше калорий, чем в целом обеде из салатов.",
+        "Bir likopcha palovda salatlardan iborat butun tushlikdan ko'ra ko'proq kaloriya bor."
+      ]
     },
     {
       "w": "считать калории",
@@ -113,7 +145,11 @@
         "Men kaloriyalarni sanayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты хочешь похудеть, не обязательно считать калории каждый день.",
+        "Agar ozmoqchi bo'lsang, har kuni kaloriya sanash shart emas."
+      ]
     },
     {
       "w": "углеводы",
@@ -126,7 +162,11 @@
         "Nonda uglevodlar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спортсмены перед соревнованием едят больше углеводов, например макароны.",
+        "Sportchilar musobaqa oldidan ko'proq uglevodlar, masalan makaron yeyishadi."
+      ]
     },
     {
       "w": "клетчатка",
@@ -139,7 +179,11 @@
         "Sabzavotlar kletchatkaga boy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В капусте и моркови много клетчатки, которая полезна для желудка.",
+        "Karam va sabzida oshqozon uchun foydali kletchatka ko'p."
+      ]
     },
     {
       "w": "минерал",
@@ -152,7 +196,11 @@
         "Suvda minerallar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач посоветовал пить воду, в которой много полезных минералов.",
+        "Shifokor tarkibida foydali minerallar ko'p bo'lgan suv ichishni maslahat berdi."
+      ]
     },
     {
       "w": "чипсы",
@@ -165,7 +213,11 @@
         "Ko'p chips yema."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера мы смотрели футбол и съели две большие пачки чипсов.",
+        "Kecha futbol ko'rib, ikkita katta paket chips yeb qo'ydik."
+      ]
     },
     {
       "w": "вредная еда",
@@ -179,6 +231,10 @@
       "syn": [],
       "ant": [
         "полезная еда"
+      ],
+      "a2": [
+        "Если ты будешь есть вредную еду каждый день, у тебя будут проблемы с желудком.",
+        "Agar har kuni zararli ovqat yesang, oshqozoning bilan muammolar bo'ladi."
       ]
     },
     {
@@ -193,6 +249,10 @@
       "syn": [],
       "ant": [
         "вредная еда"
+      ],
+      "a2": [
+        "Полезная еда не всегда дорогая: овощи на базаре стоят недорого.",
+        "Foydali ovqat har doim ham qimmat emas: bozorda sabzavotlar arzon."
       ]
     },
     {
@@ -206,7 +266,11 @@
         "Qahvada kofein bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я перестал пить кофе вечером, потому что кофеин мешает мне спать.",
+        "Kechqurun qahva ichishni to'xtatdim, chunki kofein uxlashimga xalaqit beradi."
+      ]
     },
     {
       "w": "лишний вес",
@@ -218,7 +282,11 @@
         "Uning ortiqcha vazni bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка начал гулять каждый день, чтобы избавиться от лишнего веса.",
+        "Bobom ortiqcha vazndan qutulish uchun har kuni sayr qila boshladi."
+      ]
     },
     {
       "w": "ожирение",
@@ -231,7 +299,11 @@
         "Semizlik — jiddiy muammo."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи говорят, что ожирение у детей часто начинается из-за сладких напитков.",
+        "Shifokorlarning aytishicha, bolalardagi semizlik ko'pincha shirin ichimliklardan boshlanadi."
+      ]
     },
     {
       "w": "похудение",
@@ -244,7 +316,11 @@
         "Bu ozish uchun choy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для похудения важнее правильно есть, чем долго бегать.",
+        "Ozish uchun uzoq yugurishdan ko'ra to'g'ri ovqatlanish muhimroq."
+      ]
     },
     {
       "w": "выносливость",
@@ -257,7 +333,11 @@
         "Yugurish chidamlilikni rivojlantiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы подняться на эту гору, нужна хорошая выносливость.",
+        "Bu tog'ga chiqish uchun yaxshi chidamlilik kerak."
+      ]
     },
     {
       "w": "усталость",
@@ -272,6 +352,10 @@
       "syn": [],
       "ant": [
         "бодрость"
+      ],
+      "a2": [
+        "После долгой поездки я почувствовал такую усталость, что сразу уснул.",
+        "Uzoq safardan keyin shunday charchoq his qildimki, darhol uxlab qoldim."
       ]
     },
     {
@@ -287,6 +371,10 @@
       "syn": [],
       "ant": [
         "сила"
+      ],
+      "a2": [
+        "Если вы почувствуете слабость после таблетки, сразу позвоните врачу.",
+        "Agar tabletkadan keyin holsizlik sezsangiz, darhol shifokorga qo'ng'iroq qiling."
       ]
     },
     {
@@ -302,6 +390,10 @@
       "syn": [],
       "ant": [
         "усталость"
+      ],
+      "a2": [
+        "Холодный душ утром даёт мне бодрость на весь день.",
+        "Ertalabki sovuq dush menga kun bo'yi tetiklik beradi."
       ]
     },
     {
@@ -315,7 +407,11 @@
         "Ahvolingiz qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После отпуска в горах у мамы улучшилось самочувствие.",
+        "Tog'dagi ta'tildan keyin onamning ahvoli yaxshilandi."
+      ]
     },
     {
       "w": "иммунитет",
@@ -328,7 +424,11 @@
         "Sport immunitetni mustahkamlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой нужно есть больше фруктов, чтобы иммунитет был сильным.",
+        "Qishda immunitet kuchli bo'lishi uchun ko'proq meva yeyish kerak."
+      ]
     },
     {
       "w": "профилактика",
@@ -341,7 +441,11 @@
         "Oldini olish davolashdan yaxshiroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для профилактики гриппа врачи советуют чаще мыть руки.",
+        "Grippning oldini olish uchun shifokorlar qo'lni tez-tez yuvishni maslahat berishadi."
+      ]
     },
     {
       "w": "мотивация",
@@ -354,7 +458,11 @@
         "Menga motivatsiya kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У меня пропала мотивация, когда я понял, что результат будет не скоро.",
+        "Natija tez orada bo'lmasligini tushunganimda, motivatsiyam yo'qoldi."
+      ]
     },
     {
       "w": "нервы",
@@ -367,7 +475,11 @@
         "Uning asablari mustahkam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед экзаменом нервы у всех студентов были на пределе.",
+        "Imtihon oldidan barcha talabalarning asablari tarang edi."
+      ]
     },
     {
       "w": "бессонница",
@@ -380,7 +492,11 @@
         "Dadamda uyqusizlik bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у меня бессонница, я читаю книгу или слушаю спокойную музыку.",
+        "Uyqusizlik bo'lganda, kitob o'qiyman yoki sokin musiqa tinglayman."
+      ]
     },
     {
       "w": "здоровый сон",
@@ -392,7 +508,11 @@
         "Sog'lom uyqu — sakkiz soat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без здорового сна трудно хорошо учиться и работать.",
+        "Sog'lom uyqusiz yaxshi o'qish va ishlash qiyin."
+      ]
     },
     {
       "w": "лень",
@@ -405,7 +525,11 @@
         "Dangasalik sportga xalaqit beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодня из-за лени я не пошёл в спортзал, а теперь жалею.",
+        "Bugun dangasalik tufayli sport zaliga bormadim, endi esa afsuslanyapman."
+      ]
     },
     {
       "w": "медитация",
@@ -418,7 +542,11 @@
         "Meditatsiya stressga qarshi yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После десяти минут медитации я стал спокойнее и перестал нервничать.",
+        "O'n daqiqalik meditatsiyadan keyin tinchlanib, asabiylashishni to'xtatdim."
+      ]
     },
     {
       "w": "дыхание",
@@ -431,7 +559,11 @@
         "Nafas olishingga e'tibor ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тренер учит нас правильному дыханию во время бега.",
+        "Murabbiy bizga yugurish paytida to'g'ri nafas olishni o'rgatadi."
+      ]
     },
     {
       "w": "вдох",
@@ -446,6 +578,10 @@
       "syn": [],
       "ant": [
         "выдох"
+      ],
+      "a2": [
+        "Перед выступлением Нигора сделала глубокий вдох и вышла на сцену.",
+        "Chiqishdan oldin Nigora chuqur nafas olib, sahnaga chiqdi."
       ]
     },
     {
@@ -461,6 +597,10 @@
       "syn": [],
       "ant": [
         "вдох"
+      ],
+      "a2": [
+        "На каждом выдохе старайтесь расслабить плечи и шею.",
+        "Har bir nafas chiqarishda yelka va bo'yningizni bo'shashtirishga harakat qiling."
       ]
     },
     {
@@ -474,7 +614,11 @@
         "Chiniqish sog'liqni mustahkamlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Закаливание нужно начинать летом, когда вода ещё тёплая.",
+        "Chiniqishni suv hali iliq bo'lgan yozda boshlash kerak."
+      ]
     },
     {
       "w": "физическая активность",
@@ -486,7 +630,11 @@
         "Jismoniy faollik hammaga kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Детям нужна физическая активность не меньше часа в день.",
+        "Bolalarga kuniga kamida bir soat jismoniy faollik kerak."
+      ]
     },
     {
       "w": "утренняя зарядка",
@@ -498,7 +646,11 @@
         "Men ertalabki badantarbiya qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если утренняя зарядка станет привычкой, вы будете меньше болеть.",
+        "Agar ertalabki badantarbiya odatga aylansa, kamroq kasal bo'lasiz."
+      ]
     },
     {
       "w": "ходить пешком",
@@ -510,7 +662,11 @@
         "Men piyoda yurishni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше я ездил на работу на машине, а теперь стараюсь ходить пешком.",
+        "Ilgari ishga mashinada borardim, endi esa piyoda yurishga harakat qilaman."
+      ]
     },
     {
       "w": "нагрузка",
@@ -523,7 +679,11 @@
         "Yuklamani sekin oshir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После болезни тренер дал мне меньшую нагрузку, чем другим.",
+        "Kasallikdan keyin murabbiy menga boshqalarga qaraganda kamroq yuklama berdi."
+      ]
     },
     {
       "w": "растяжка",
@@ -536,7 +696,11 @@
         "Yugurishdan keyin cho'zilish mashqi kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если не делать растяжку после тренировки, на следующий день будут болеть мышцы.",
+        "Mashg'ulotdan keyin cho'zilish mashqini qilmasang, ertasi kuni mushaklar og'riydi."
+      ]
     },
     {
       "w": "пресс",
@@ -549,7 +713,11 @@
         "U press mashq qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы накачать пресс, нужно тренироваться и правильно питаться.",
+        "Qorin mushaklarini chiqarish uchun mashq qilish va to'g'ri ovqatlanish kerak."
+      ]
     },
     {
       "w": "отжимание",
@@ -562,7 +730,11 @@
         "Men yigirmata otjimaniya qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сначала я мог сделать только пять отжиманий, а теперь делаю тридцать.",
+        "Avval faqat beshta otjimaniya qila olardim, endi esa o'ttizta qilaman."
+      ]
     },
     {
       "w": "приседание",
@@ -575,7 +747,11 @@
         "O'nta o'tirib-turish mashqini qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Приседания помогают сделать ноги сильнее, если делать их правильно.",
+        "O'tirib-turish mashqlari to'g'ri bajarilsa, oyoqlarni kuchliroq qilishga yordam beradi."
+      ]
     },
     {
       "w": "турник",
@@ -588,7 +764,11 @@
         "Hovlida turnik bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое утро соседские мальчики подтягиваются на турнике во дворе.",
+        "Har kuni ertalab qo'shni bolalar hovlidagi turnikda tortilishadi."
+      ]
     },
     {
       "w": "гантель",
@@ -601,7 +781,11 @@
         "Men gantel sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я тренируюсь дома, потому что купил две лёгкие гантели.",
+        "Uyda mashq qilaman, chunki ikkita yengil gantel sotib oldim."
+      ]
     },
     {
       "w": "вредная привычка",
@@ -613,7 +797,11 @@
         "Chekish — zararli odat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа говорит, что поздно ложиться спать — тоже вредная привычка.",
+        "Dadam kech uxlash ham zararli odat, deydi."
+      ]
     },
     {
       "w": "курение",
@@ -626,7 +814,11 @@
         "Chekish sog'liqqa zarar yetkazadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за курения у дяди начались проблемы с лёгкими.",
+        "Chekish tufayli amakimning o'pkasida muammolar boshlandi."
+      ]
     },
     {
       "w": "сигарета",
@@ -639,7 +831,11 @@
         "U sigaretni tashlab yubordi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой сосед курил по двадцать сигарет в день, но в этом году бросил.",
+        "Qo'shnim kuniga yigirmatadan sigaret chekardi, lekin bu yil tashladi."
+      ]
     },
     {
       "w": "табак",
@@ -652,7 +848,11 @@
         "Tamaki o'pka uchun xavfli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Запах табака долго остаётся на одежде и в волосах.",
+        "Tamaki hidi kiyim va sochda uzoq vaqt qoladi."
+      ]
     },
     {
       "w": "курильщик",
@@ -665,7 +865,11 @@
         "Amakim — chekuvchi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Курильщикам труднее бегать, потому что им не хватает воздуха.",
+        "Chekuvchilarga yugurish qiyinroq, chunki ularga havo yetishmaydi."
+      ]
     },
     {
       "w": "кальян",
@@ -678,7 +882,11 @@
         "Kalyan ham zararli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Многие молодые люди думают, что кальян не вредный, но это не так.",
+        "Ko'p yoshlar kalyanni zararsiz deb o'ylashadi, lekin bu unday emas."
+      ]
     },
     {
       "w": "бросить курить",
@@ -690,7 +898,11 @@
         "U chekishni tashladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой отец смог бросить курить, когда родилась моя сестра.",
+        "Singlim tug'ilganda, otam chekishni tashlay oldi."
+      ]
     },
     {
       "w": "алкоголь",
@@ -705,7 +917,11 @@
       "syn": [
         "спиртное"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал дедушке, что алкоголь нельзя пить вместе с этими таблетками.",
+        "Shifokor bobomga bu tabletkalar bilan birga spirtli ichimlik ichish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "спиртное",
@@ -720,7 +936,11 @@
       "syn": [
         "алкоголь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На нашей свадьбе спиртного не было, но всем было очень весело.",
+        "To'yimizda spirtli ichimlik bo'lmadi, lekin hammaga juda qiziqarli bo'ldi."
+      ]
     },
     {
       "w": "наркотик",
@@ -733,7 +953,11 @@
         "Giyohvand modda hayotni buzadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На уроке нам объяснили, почему наркотики так опасны для молодых людей.",
+        "Darsda bizga giyohvand moddalar yoshlar uchun nima sababdan xavfli ekanini tushuntirishdi."
+      ]
     },
     {
       "w": "зависимость",
@@ -746,7 +970,11 @@
         "Bu kuchli qaramlik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У многих подростков есть зависимость от телефона и социальных сетей.",
+        "Ko'p o'smirlarda telefon va ijtimoiy tarmoqlarga qaramlik bor."
+      ]
     },
     {
       "w": "голодание",
@@ -759,7 +987,11 @@
         "Och qolish bolalar uchun xavfli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Долгое голодание может быть опасным, если вы не посоветовались с врачом.",
+        "Agar shifokor bilan maslahatlashmagan bo'lsangiz, uzoq och qolish xavfli bo'lishi mumkin."
+      ]
     },
     {
       "w": "пить воду",
@@ -771,7 +1003,11 @@
         "Har kuni ko'proq suv iching."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в Ташкенте очень жарко, поэтому нужно пить воду чаще.",
+        "Yozda Toshkentda juda issiq, shuning uchun tez-tez suv ichish kerak."
+      ]
     },
     {
       "w": "активный отдых",
@@ -783,7 +1019,11 @@
         "Men faol dam olishni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В выходные мы выбрали активный отдых и поехали в горы на велосипедах.",
+        "Dam olish kunlari faol dam olishni tanladik va tog'ga velosipedda bordik."
+      ]
     },
     {
       "w": "быть в форме",
@@ -795,7 +1035,11 @@
         "Men yaxshi jismoniy holatda bo'lishni xohlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы быть в форме, тренер бегает каждое утро по пять километров.",
+        "Yaxshi jismoniy holatda bo'lish uchun murabbiy har kuni ertalab besh kilometr yuguradi."
+      ]
     },
     {
       "w": "пьянство",
@@ -808,7 +1052,11 @@
         "Ichkilikbozlik oilani buzadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом фильме герой потерял работу и семью из-за пьянства.",
+        "Bu filmda qahramon ichkilikbozlik tufayli ishi va oilasini yo'qotdi."
+      ]
     },
     {
       "w": "тонус",
@@ -821,7 +1069,11 @@
         "Badantarbiya tetiklik beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Контрастный душ помогает держать мышцы в тонусе.",
+        "Kontrast dush mushaklarni tonusda saqlashga yordam beradi."
+      ]
     },
     {
       "w": "заниматься спортом",
@@ -833,7 +1085,11 @@
         "Men har kuni sport bilan shug'ullanaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я начал заниматься спортом, я стал лучше спать.",
+        "Sport bilan shug'ullana boshlaganimda, yaxshiroq uxlaydigan bo'ldim."
+      ]
     },
     {
       "w": "режим сна",
@@ -845,7 +1101,11 @@
         "Uyqu tartibiga rioya qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время каникул дети часто нарушают режим сна и ложатся поздно.",
+        "Ta'til paytida bolalar ko'pincha uyqu tartibini buzib, kech yotishadi."
+      ]
     },
     {
       "w": "сидеть на диете",
@@ -857,7 +1117,11 @@
         "Onam parhez tutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя подруга сидит на диете, поэтому отказалась от торта.",
+        "Dugonam parhez tutayotgani uchun tortdan voz kechdi."
+      ]
     },
     {
       "w": "полнота",
@@ -870,7 +1134,11 @@
         "To'liqlik — bu kasallik emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач объяснил, что полнота может быть связана с плохим сном.",
+        "Shifokor semizlik yomon uyqu bilan bog'liq bo'lishi mumkinligini tushuntirdi."
+      ]
     },
     {
       "w": "пьяный",
@@ -884,6 +1152,10 @@
       "syn": [],
       "ant": [
         "трезвый"
+      ],
+      "a2": [
+        "Полиция остановила машину, потому что водитель был пьяный.",
+        "Haydovchi mast bo'lgani uchun politsiya mashinani to'xtatdi."
       ]
     },
     {
@@ -898,6 +1170,10 @@
       "syn": [],
       "ant": [
         "пьяный"
+      ],
+      "a2": [
+        "Он пообещал жене, что всегда будет садиться за руль трезвым.",
+        "U xotiniga doim rulga hushyor holda o'tirishga va'da berdi."
       ]
     },
     {
@@ -912,6 +1188,10 @@
       "syn": [],
       "ant": [
         "безалкогольный"
+      ],
+      "a2": [
+        "В этом кафе не продают алкогольные напитки, только чай и соки.",
+        "Bu kafeda spirtli ichimliklar sotilmaydi, faqat choy va sharbatlar."
       ]
     },
     {
@@ -926,6 +1206,10 @@
       "syn": [],
       "ant": [
         "алкогольный"
+      ],
+      "a2": [
+        "На празднике для гостей приготовили вкусный безалкогольный коктейль.",
+        "Bayramda mehmonlar uchun mazali alkogolsiz kokteyl tayyorlashdi."
       ]
     },
     {
@@ -938,7 +1222,11 @@
         "Muvozanatli ovqat yeng."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сбалансированный завтрак должен быть сытным, но не тяжёлым.",
+        "Muvozanatli nonushta to'yimli, lekin og'ir bo'lmasligi kerak."
+      ]
     },
     {
       "w": "калорийный",
@@ -950,7 +1238,11 @@
         "Tort juda kaloriyali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Плов очень калорийный, поэтому вечером лучше есть его меньше.",
+        "Palov juda kaloriyali, shuning uchun kechqurun uni kamroq yegan ma'qul."
+      ]
     },
     {
       "w": "умеренный",
@@ -962,7 +1254,11 @@
         "Me'yoriy yuklama kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для пожилых людей полезны умеренные прогулки на свежем воздухе.",
+        "Keksa odamlar uchun toza havoda me'yoriy sayrlar foydali."
+      ]
     },
     {
       "w": "регулярный",
@@ -974,7 +1270,11 @@
         "Muntazam sport foydali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Регулярные тренировки дают лучший результат, чем редкие и тяжёлые.",
+        "Muntazam mashg'ulotlar kamdan-kam va og'ir mashg'ulotlardan ko'ra yaxshiroq natija beradi."
+      ]
     },
     {
       "w": "малоподвижный",
@@ -988,6 +1288,10 @@
       "syn": [],
       "ant": [
         "подвижный"
+      ],
+      "a2": [
+        "Программисты часто ведут малоподвижную жизнь и мало гуляют.",
+        "Dasturchilar ko'pincha kam harakatli hayot kechirishadi va kam sayr qilishadi."
       ]
     },
     {
@@ -1002,6 +1306,10 @@
       "syn": [],
       "ant": [
         "малоподвижный"
+      ],
+      "a2": [
+        "Дети любят подвижные игры, в которых нужно много бегать.",
+        "Bolalar ko'p yugurish kerak bo'lgan serharakat o'yinlarni yaxshi ko'rishadi."
       ]
     },
     {
@@ -1014,7 +1322,11 @@
         "Sportchilar juda chidamli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы пробежать марафон, нужно быть очень выносливым.",
+        "Marafonni yugurib o'tish uchun juda chidamli bo'lish kerak."
+      ]
     },
     {
       "w": "энергичный",
@@ -1026,7 +1338,11 @@
         "Ertalab men g'ayratliman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш новый учитель такой энергичный, что все уроки проходят быстро.",
+        "Yangi o'qituvchimiz shunchalik g'ayratliki, hamma darslar tez o'tadi."
+      ]
     },
     {
       "w": "уставший",
@@ -1040,7 +1356,11 @@
       "syn": [
         "усталый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Уставший после работы, папа уснул прямо перед телевизором.",
+        "Ishdan charchagan dadam to'g'ri televizor oldida uxlab qoldi."
+      ]
     },
     {
       "w": "полезно",
@@ -1054,6 +1374,10 @@
       "syn": [],
       "ant": [
         "вредно"
+      ],
+      "a2": [
+        "Врачи считают, что гулять после ужина очень полезно для желудка.",
+        "Shifokorlar kechki ovqatdan keyin sayr qilish oshqozon uchun juda foydali, deb hisoblaydi."
       ]
     },
     {
@@ -1068,6 +1392,10 @@
       "syn": [],
       "ant": [
         "полезно"
+      ],
+      "a2": [
+        "Мама всегда говорит, что вредно долго сидеть в телефоне перед сном.",
+        "Onam doim uxlashdan oldin telefonda uzoq o'tirish zararli, deydi."
       ]
     },
     {
@@ -1080,7 +1408,11 @@
         "Men muntazam sport zaliga boraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если регулярно заниматься, через месяц вы увидите результат.",
+        "Agar muntazam shug'ullansangiz, bir oydan keyin natijani ko'rasiz."
+      ]
     },
     {
       "w": "умеренно",
@@ -1092,7 +1424,11 @@
         "Me'yorida ye."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Можно есть сладкое, но только умеренно и не каждый день.",
+        "Shirinlik yeyish mumkin, lekin faqat me'yorida va har kuni emas."
+      ]
     },
     {
       "w": "сбросить вес",
@@ -1106,6 +1442,10 @@
       "syn": [],
       "ant": [
         "набрать вес"
+      ],
+      "a2": [
+        "Чтобы сбросить вес до лета, Алишер перестал есть хлеб вечером.",
+        "Yozgacha vazn tashlash uchun Alisher kechqurun non yemay qo'ydi."
       ]
     },
     {
@@ -1120,6 +1460,10 @@
       "syn": [],
       "ant": [
         "сбросить вес"
+      ],
+      "a2": [
+        "Во время праздников легко набрать вес, потому что везде много еды.",
+        "Bayramlarda vazn olish oson, chunki hamma joyda ovqat ko'p."
       ]
     },
     {
@@ -1151,7 +1495,11 @@
           "курило",
           "курили"
         ]
-      }
+      },
+      "a2": [
+        "Дядя обещал больше не курить, если врач разрешит ему играть в футбол.",
+        "Amakim agar shifokor futbol o'ynashga ruxsat bersa, boshqa chekmaslikka va'da berdi."
+      ]
     },
     {
       "w": "переедать",
@@ -1182,7 +1530,11 @@
           "переедало",
           "переедали"
         ]
-      }
+      },
+      "a2": [
+        "В гостях я всегда переедаю, потому что хозяйка готовит очень вкусно.",
+        "Mehmonda doim ortiqcha yeyman, chunki uy bekasi juda mazali ovqat pishiradi."
+      ]
     },
     {
       "w": "переесть",
@@ -1213,7 +1565,11 @@
           "переело",
           "переели"
         ]
-      }
+      },
+      "a2": [
+        "На свадьбе я так переел, что не мог танцевать.",
+        "To'yda shunchalik ko'p yeb qo'ydimki, raqsga tusha olmadim."
+      ]
     },
     {
       "w": "голодать",
@@ -1244,7 +1600,11 @@
           "голодало",
           "голодали"
         ]
-      }
+      },
+      "a2": [
+        "Тренер сказал, что голодать перед соревнованием нельзя.",
+        "Murabbiy musobaqa oldidan och qolish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "питаться",
@@ -1275,7 +1635,11 @@
           "питалось",
           "питались"
         ]
-      }
+      },
+      "a2": [
+        "Студенты, которые живут одни, часто плохо питаются.",
+        "Yolg'iz yashaydigan talabalar ko'pincha yomon ovqatlanishadi."
+      ]
     },
     {
       "w": "выпивать",
@@ -1306,7 +1670,11 @@
           "выпивало",
           "выпивали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше сосед часто выпивал, но теперь занимается спортом.",
+        "Ilgari qo'shnim tez-tez ichardi, endi esa sport bilan shug'ullanadi."
+      ]
     },
     {
       "w": "расслабляться",
@@ -1337,7 +1705,11 @@
           "расслаблялось",
           "расслаблялись"
         ]
-      }
+      },
+      "a2": [
+        "После тяжёлой недели я люблю расслабляться в бане с друзьями.",
+        "Og'ir haftadan keyin do'stlarim bilan hammomda hordiq chiqarishni yaxshi ko'raman."
+      ]
     },
     {
       "w": "расслабиться",
@@ -1368,7 +1740,11 @@
           "расслабилось",
           "расслабились"
         ]
-      }
+      },
+      "a2": [
+        "Закрой глаза и постарайся расслабиться, пока играет музыка.",
+        "Musiqa chalayotganda ko'zlaringni yumib, bo'shashishga harakat qil."
+      ]
     },
     {
       "w": "восстанавливаться",
@@ -1399,7 +1775,11 @@
           "восстанавливалось",
           "восстанавливались"
         ]
-      }
+      },
+      "a2": [
+        "После тяжёлой тренировки организму нужно время, чтобы восстанавливаться.",
+        "Og'ir mashg'ulotdan keyin organizmga tiklanish uchun vaqt kerak."
+      ]
     },
     {
       "w": "восстановиться",
@@ -1430,7 +1810,11 @@
           "восстановилось",
           "восстановились"
         ]
-      }
+      },
+      "a2": [
+        "Врач надеется, что после операции дедушка восстановится за месяц.",
+        "Shifokor operatsiyadan keyin bobom bir oyda tiklanishiga umid qiladi."
+      ]
     },
     {
       "w": "закаляться",
@@ -1461,7 +1845,11 @@
           "закалялось",
           "закалялись"
         ]
-      }
+      },
+      "a2": [
+        "Мой брат начал закаляться осенью и за всю зиму ни разу не заболел.",
+        "Akam kuzda chiniqa boshladi va butun qish davomida bir marta ham kasal bo'lmadi."
+      ]
     },
     {
       "w": "укреплять",
@@ -1492,7 +1880,11 @@
           "укрепляло",
           "укрепляли"
         ]
-      }
+      },
+      "a2": [
+        "Ежедневные прогулки укрепляют сердце и помогают лучше спать.",
+        "Har kungi sayrlar yurakni mustahkamlaydi va yaxshiroq uxlashga yordam beradi."
+      ]
     },
     {
       "w": "укрепить",
@@ -1523,7 +1915,11 @@
           "укрепило",
           "укрепили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы укрепить спину, врач посоветовал мне заниматься плаванием.",
+        "Belimni mustahkamlash uchun shifokor menga suzish bilan shug'ullanishni maslahat berdi."
+      ]
     },
     {
       "w": "отжиматься",
@@ -1554,7 +1950,11 @@
           "отжималось",
           "отжимались"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро перед школой мой сын отжимается двадцать раз.",
+        "O'g'lim har kuni ertalab maktabdan oldin yigirma marta otjimaniya qiladi."
+      ]
     },
     {
       "w": "приседать",
@@ -1585,7 +1985,11 @@
           "приседало",
           "приседали"
         ]
-      }
+      },
+      "a2": [
+        "Когда болит колено, приседать лучше не надо.",
+        "Tizza og'riganda o'tirib-turish mashqini qilmagan ma'qul."
+      ]
     },
     {
       "w": "взвешиваться",
@@ -1616,7 +2020,11 @@
           "взвешивалось",
           "взвешивались"
         ]
-      }
+      },
+      "a2": [
+        "Лучше взвешиваться утром, когда вы ещё ничего не ели.",
+        "Ertalab, hali hech narsa yemagan paytingizda tarozida tortilgan yaxshiroq."
+      ]
     },
     {
       "w": "медитировать",
@@ -1647,7 +2055,11 @@
           "медитировало",
           "медитировали"
         ]
-      }
+      },
+      "a2": [
+        "Нигора начала медитировать, когда у неё было много стресса на работе.",
+        "Nigora ishda stressi ko'p bo'lganida meditatsiya qila boshladi."
+      ]
     },
     {
       "w": "прогуливаться",
@@ -1678,7 +2090,11 @@
           "прогуливалось",
           "прогуливались"
         ]
-      }
+      },
+      "a2": [
+        "Вечером пожилые соседи любят прогуливаться по парку у реки.",
+        "Kechqurun keksa qo'shnilar daryo bo'yidagi bog'da sayr qilishni yaxshi ko'rishadi."
+      ]
     },
     {
       "w": "обливаться",
@@ -1709,7 +2125,11 @@
           "обливалось",
           "обливались"
         ]
-      }
+      },
+      "a2": [
+        "Сначала было страшно обливаться холодной водой, но теперь мне нравится.",
+        "Avval ustimdan sovuq suv quyish qo'rqinchli edi, lekin endi menga yoqadi."
+      ]
     }
   ],
   "extra": {}

@@ -17,7 +17,11 @@
       "syn": [
         "беседа"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После разговора с отцом я понял, что он был прав.",
+        "Otam bilan suhbatdan keyin uning haq ekanini tushundim."
+      ]
     },
     {
       "w": "беседа",
@@ -32,7 +36,11 @@
       "syn": [
         "разговор"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша беседа за чаем продолжалась до позднего вечера.",
+        "Choy ustidagi suhbatimiz kech kechgacha davom etdi."
+      ]
     },
     {
       "w": "вопрос",
@@ -47,6 +55,10 @@
       "syn": [],
       "ant": [
         "ответ"
+      ],
+      "a2": [
+        "Если у вас будут вопросы, позвоните мне после обеда.",
+        "Agar savollaringiz bo'lsa, tushlikdan keyin menga qo'ng'iroq qiling."
       ]
     },
     {
@@ -62,6 +74,10 @@
       "syn": [],
       "ant": [
         "вопрос"
+      ],
+      "a2": [
+        "Я написал письмо в банк, но ответа пока нет.",
+        "Bankka xat yozdim, lekin hozircha javob yo'q."
       ]
     },
     {
@@ -75,7 +91,11 @@
         "Bu yangi so'z."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый день я учу десять новых слов и повторяю старые.",
+        "Har kuni o'nta yangi so'z o'rganaman va eskilarini takrorlayman."
+      ]
     },
     {
       "w": "речь",
@@ -88,7 +108,11 @@
         "Uning nutqi chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На свадьбе дедушка сказал короткую, но очень тёплую речь.",
+        "To'yda bobom qisqa, lekin juda samimiy nutq so'zladi."
+      ]
     },
     {
       "w": "спор",
@@ -101,7 +125,11 @@
         "Bu bema'ni bahs."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спор начался из-за футбола, но потом все помирились.",
+        "Bahs futbol tufayli boshlandi, lekin keyin hamma yarashdi."
+      ]
     },
     {
       "w": "совет",
@@ -114,7 +142,11 @@
         "Maslahat uchun rahmat!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я послушал совет врача и стал больше гулять.",
+        "Shifokorning maslahatiga quloq solib, ko'proq sayr qila boshladim."
+      ]
     },
     {
       "w": "просьба",
@@ -127,7 +159,11 @@
         "Sizga bir iltimosim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сосед выполнил мою просьбу и полил цветы, пока я был в отпуске.",
+        "Ta'tilda bo'lganimda qo'shnim iltimosimni bajarib, gullarni sug'ordi."
+      ]
     },
     {
       "w": "шутка",
@@ -140,7 +176,11 @@
         "Bu hazil edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все засмеялись после его шутки, даже строгий директор.",
+        "Uning hazilidan keyin hamma, hatto qattiqqo'l direktor ham kulib yubordi."
+      ]
     },
     {
       "w": "фраза",
@@ -153,7 +193,11 @@
         "Bu iborani takrorla."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эту фразу я услышал в фильме и сразу запомнил.",
+        "Bu iborani filmda eshitib, darhol eslab qoldim."
+      ]
     },
     {
       "w": "собеседник",
@@ -166,7 +210,11 @@
         "U yaxshi suhbatdosh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший собеседник умеет не только говорить, но и слушать.",
+        "Yaxshi suhbatdosh nafaqat gapirishni, balki tinglashni ham biladi."
+      ]
     },
     {
       "w": "обещание",
@@ -179,7 +227,11 @@
         "Bu mening va'dam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер всегда выполняет обещания, поэтому ему все доверяют.",
+        "Alisher doim va'dalarini bajaradi, shuning uchun unga hamma ishonadi."
+      ]
     },
     {
       "w": "сказать",
@@ -210,7 +262,11 @@
           "сказало",
           "сказали"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал, что через неделю я буду здоров.",
+        "Shifokor bir haftadan keyin sog'ayib ketishimni aytdi."
+      ]
     },
     {
       "w": "поговорить",
@@ -241,7 +297,11 @@
           "поговорило",
           "поговорили"
         ]
-      }
+      },
+      "a2": [
+        "Мне нужно поговорить с тобой, когда ты вернёшься с работы.",
+        "Ishdan qaytganingda sen bilan gaplashib olishim kerak."
+      ]
     },
     {
       "w": "рассказывать",
@@ -272,7 +332,11 @@
           "рассказывало",
           "рассказывали"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка часто рассказывала нам, как она жила в молодости.",
+        "Buvim bizga yoshligida qanday yashaganini tez-tez aytib berardi."
+      ]
     },
     {
       "w": "рассказать",
@@ -303,7 +367,11 @@
           "рассказало",
           "рассказали"
         ]
-      }
+      },
+      "a2": [
+        "Нигора рассказала нам о своей поездке в Японию.",
+        "Nigora bizga Yaponiyaga qilgan safari haqida aytib berdi."
+      ]
     },
     {
       "w": "спрашивать",
@@ -336,7 +404,11 @@
           "спрашивало",
           "спрашивали"
         ]
-      }
+      },
+      "a2": [
+        "Если ты что-то не понимаешь, не бойся спрашивать учителя.",
+        "Agar biror narsani tushunmasang, o'qituvchidan so'rashdan qo'rqma."
+      ]
     },
     {
       "w": "спросить",
@@ -369,7 +441,11 @@
           "спросило",
           "спросили"
         ]
-      }
+      },
+      "a2": [
+        "Я хотел спросить дорогу, но рядом никого не было.",
+        "Yo'lni so'ramoqchi edim, lekin yaqinda hech kim yo'q edi."
+      ]
     },
     {
       "w": "отвечать",
@@ -402,7 +478,11 @@
           "отвечало",
           "отвечали"
         ]
-      }
+      },
+      "a2": [
+        "Он всегда отвечает на сообщения быстро, даже ночью.",
+        "U xabarlarga doim, hatto kechasi ham tez javob beradi."
+      ]
     },
     {
       "w": "ответить",
@@ -435,7 +515,11 @@
           "ответило",
           "ответили"
         ]
-      }
+      },
+      "a2": [
+        "Я не смог ответить на последний вопрос, потому что не знал тему.",
+        "Oxirgi savolga javob bera olmadim, chunki mavzuni bilmasdim."
+      ]
     },
     {
       "w": "объяснять",
@@ -466,7 +550,11 @@
           "объясняло",
           "объясняли"
         ]
-      }
+      },
+      "a2": [
+        "Наш учитель объясняет грамматику так, что её понимают все.",
+        "O'qituvchimiz grammatikani hamma tushunadigan qilib tushuntiradi."
+      ]
     },
     {
       "w": "объяснить",
@@ -497,7 +585,11 @@
           "объяснило",
           "объяснили"
         ]
-      }
+      },
+      "a2": [
+        "Можешь объяснить мне, как работает эта программа?",
+        "Bu dastur qanday ishlashini menga tushuntirib bera olasanmi?"
+      ]
     },
     {
       "w": "разговаривать",
@@ -530,7 +622,11 @@
           "разговаривало",
           "разговаривали"
         ]
-      }
+      },
+      "a2": [
+        "Мы разговаривали по телефону целый час и не заметили время.",
+        "Telefonda bir soat gaplashdik va vaqt qanday o'tganini sezmadik."
+      ]
     },
     {
       "w": "спорить",
@@ -561,7 +657,11 @@
           "спорило",
           "спорили"
         ]
-      }
+      },
+      "a2": [
+        "Мои братья спорили о том, какая команда сильнее.",
+        "Akalarim qaysi jamoa kuchliroq ekani haqida bahslashishdi."
+      ]
     },
     {
       "w": "ссориться",
@@ -594,7 +694,11 @@
           "ссорилось",
           "ссорились"
         ]
-      }
+      },
+      "a2": [
+        "Раньше мы с сестрой часто ссорились, а теперь мы лучшие подруги.",
+        "Ilgari opam bilan tez-tez urishardik, endi esa eng yaqin dugonalarmiz."
+      ]
     },
     {
       "w": "повторить",
@@ -625,7 +729,11 @@
           "повторило",
           "повторили"
         ]
-      }
+      },
+      "a2": [
+        "Учитель попросил нас повторить новые слова дома.",
+        "O'qituvchi bizdan yangi so'zlarni uyda takrorlashni so'radi."
+      ]
     },
     {
       "w": "слышать",
@@ -656,7 +764,11 @@
           "слышало",
           "слышали"
         ]
-      }
+      },
+      "a2": [
+        "Я плохо слышал, что говорил гид, потому что вокруг было шумно.",
+        "Atrof shovqinli bo'lgani uchun gid nima deganini yaxshi eshitmadim."
+      ]
     },
     {
       "w": "услышать",
@@ -687,7 +799,11 @@
           "услышало",
           "услышали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я услышал эту новость, я сразу позвонил маме.",
+        "Bu yangilikni eshitganimda darhol onamga qo'ng'iroq qildim."
+      ]
     },
     {
       "w": "кричать",
@@ -720,7 +836,11 @@
           "кричало",
           "кричали"
         ]
-      }
+      },
+      "a2": [
+        "Не нужно кричать, я тебя прекрасно слышу.",
+        "Baqirish shart emas, men seni yaxshi eshityapman."
+      ]
     },
     {
       "w": "молчать",
@@ -763,7 +883,11 @@
             "ular jim turibdilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Он долго молчал, а потом рассказал нам правду.",
+        "U uzoq jim turdi, keyin bizga haqiqatni aytib berdi."
+      ]
     },
     {
       "w": "шептать",
@@ -796,7 +920,11 @@
           "шептало",
           "шептали"
         ]
-      }
+      },
+      "a2": [
+        "В библиотеке студенты шептали, чтобы никому не мешать.",
+        "Kutubxonada talabalar hech kimga xalaqit bermaslik uchun shivirlashardi."
+      ]
     },
     {
       "w": "просить",
@@ -827,7 +955,11 @@
           "просило",
           "просили"
         ]
-      }
+      },
+      "a2": [
+        "Я никогда не прошу денег у друзей, даже если мне трудно.",
+        "Qiyin bo'lsa ham, do'stlarimdan hech qachon pul so'ramayman."
+      ]
     },
     {
       "w": "попросить",
@@ -858,7 +990,11 @@
           "попросило",
           "попросили"
         ]
-      }
+      },
+      "a2": [
+        "Нигора попросила соседа помочь ей поднять шкаф.",
+        "Nigora qo'shnisidan shkafni ko'tarishga yordam berishni so'radi."
+      ]
     },
     {
       "w": "советовать",
@@ -889,7 +1025,11 @@
           "советовало",
           "советовали"
         ]
-      }
+      },
+      "a2": [
+        "Врачи советуют пить больше воды, когда на улице жарко.",
+        "Shifokorlar ko'chada issiq bo'lganda ko'proq suv ichishni maslahat berishadi."
+      ]
     },
     {
       "w": "обещать",
@@ -920,7 +1060,11 @@
           "обещало",
           "обещали"
         ]
-      }
+      },
+      "a2": [
+        "Брат обещал приехать на мой день рождения, но не смог.",
+        "Akam tug'ilgan kunimga kelishga va'da bergan edi, lekin kela olmadi."
+      ]
     },
     {
       "w": "шутить",
@@ -951,7 +1095,11 @@
           "шутило",
           "шутили"
         ]
-      }
+      },
+      "a2": [
+        "Наш преподаватель любит шутить, поэтому на уроках всегда весело.",
+        "O'qituvchimiz hazillashishni yaxshi ko'radi, shuning uchun darslarda doim qiziqarli."
+      ]
     },
     {
       "w": "обсуждать",
@@ -982,7 +1130,11 @@
           "обсуждало",
           "обсуждали"
         ]
-      }
+      },
+      "a2": [
+        "Вчера на собрании мы обсуждали, куда поедем летом.",
+        "Kecha yig'ilishda yozda qayerga borishimizni muhokama qildik."
+      ]
     },
     {
       "w": "предлагать",
@@ -1013,7 +1165,11 @@
           "предлагало",
           "предлагали"
         ]
-      }
+      },
+      "a2": [
+        "Официант предлагал нам десерт, но мы уже наелись.",
+        "Ofitsiant bizga shirinlik taklif qildi, lekin biz allaqachon to'yib qolgan edik."
+      ]
     },
     {
       "w": "хвалить",
@@ -1044,7 +1200,11 @@
           "хвалило",
           "хвалили"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда хвалит меня, когда я помогаю ей на кухне.",
+        "Oshxonada yordam berganimda onam meni doim maqtaydi."
+      ]
     },
     {
       "w": "тихо",
@@ -1058,6 +1218,10 @@
       "syn": [],
       "ant": [
         "громко"
+      ],
+      "a2": [
+        "Мы тихо вошли в комнату, чтобы не разбудить малыша.",
+        "Chaqaloqni uyg'otmaslik uchun xonaga sekin kirdik."
       ]
     },
     {
@@ -1070,7 +1234,11 @@
         "Endi hammasi tushunarli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель объяснил задачу ещё раз, и всем стало понятно.",
+        "O'qituvchi masalani yana bir marta tushuntirdi va hammaga tushunarli bo'ldi."
+      ]
     },
     {
       "w": "общаться",
@@ -1101,7 +1269,11 @@
           "общалось",
           "общались"
         ]
-      }
+      },
+      "a2": [
+        "Мы с другом живём в разных странах, но общаемся каждую неделю.",
+        "Do'stim bilan turli mamlakatlarda yashaymiz, lekin har hafta muloqot qilamiz."
+      ]
     },
     {
       "w": "общение",
@@ -1114,7 +1286,11 @@
         "Muloqot juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для изучения языка живое общение важнее, чем учебник.",
+        "Til o'rganish uchun jonli muloqot darslikdan muhimroq."
+      ]
     },
     {
       "w": "ссора",
@@ -1127,7 +1303,11 @@
         "Ular o'rtasida janjal bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После ссоры они не разговаривали три дня, но потом помирились.",
+        "Janjaldan keyin ular uch kun gaplashishmadi, lekin keyin yarashishdi."
+      ]
     },
     {
       "w": "крик",
@@ -1140,7 +1320,11 @@
         "Men qichqiriq eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью нас разбудил громкий крик на улице.",
+        "Kechasi bizni ko'chadagi baland qichqiriq uyg'otib yubordi."
+      ]
     },
     {
       "w": "диалог",
@@ -1153,7 +1337,11 @@
         "Dialogni o'qing."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На уроке мы составили диалог о покупках на базаре.",
+        "Darsda bozordagi xaridlar haqida dialog tuzdik."
+      ]
     },
     {
       "w": "договориться",
@@ -1184,7 +1372,11 @@
           "договорилось",
           "договорились"
         ]
-      }
+      },
+      "a2": [
+        "Мы договорились встретиться у метро в шесть, но он опоздал.",
+        "Metro yonida soat oltida uchrashishga kelishdik, lekin u kechikdi."
+      ]
     },
     {
       "w": "жаловаться",
@@ -1215,7 +1407,11 @@
           "жаловалось",
           "жаловались"
         ]
-      }
+      },
+      "a2": [
+        "Соседи жаловались, что наша собака лает по ночам.",
+        "Qo'shnilar itimiz kechalari hurishidan shikoyat qilishdi."
+      ]
     },
     {
       "w": "болтать",
@@ -1246,7 +1442,11 @@
           "болтало",
           "болтали"
         ]
-      }
+      },
+      "a2": [
+        "На уроке нельзя болтать, а на перемене можно.",
+        "Darsda gap sotish mumkin emas, tanaffusda esa mumkin."
+      ]
     },
     {
       "w": "замолчать",
@@ -1277,7 +1477,11 @@
           "замолчало",
           "замолчали"
         ]
-      }
+      },
+      "a2": [
+        "Когда учитель вошёл в класс, все сразу замолчали.",
+        "O'qituvchi sinfga kirganda hamma darhol jim bo'lib qoldi."
+      ]
     },
     {
       "w": "молчаливый",
@@ -1291,6 +1495,10 @@
       "syn": [],
       "ant": [
         "разговорчивый"
+      ],
+      "a2": [
+        "Раньше Алишер был молчаливым, а теперь он говорит больше всех.",
+        "Ilgari Alisher kamgap edi, endi esa hammadan ko'p gapiradi."
       ]
     },
     {
@@ -1305,6 +1513,10 @@
       "syn": [],
       "ant": [
         "молчаливый"
+      ],
+      "a2": [
+        "Таксист был очень разговорчивый и всю дорогу рассказывал о Ташкенте.",
+        "Taksichi juda sergap edi va butun yo'l davomida Toshkent haqida gapirib bordi."
       ]
     },
     {
@@ -1336,7 +1548,11 @@
           "сообщало",
           "сообщали"
         ]
-      }
+      },
+      "a2": [
+        "Сайт аэропорта сообщает, что наш рейс задерживается на час.",
+        "Aeroport sayti reysimiz bir soatga kechikayotganini xabar qilmoqda."
+      ]
     },
     {
       "w": "сообщить",
@@ -1367,7 +1583,11 @@
           "сообщило",
           "сообщили"
         ]
-      }
+      },
+      "a2": [
+        "Пожалуйста, сообщите нам, если вы не сможете прийти на встречу.",
+        "Iltimos, uchrashuvga kela olmasangiz, bizga xabar bering."
+      ]
     },
     {
       "w": "позвать",
@@ -1398,7 +1618,11 @@
           "позвало",
           "позвали"
         ]
-      }
+      },
+      "a2": [
+        "Когда плов был готов, мама позвала всех к столу.",
+        "Palov tayyor bo'lganda onam hammani dasturxonga chaqirdi."
+      ]
     },
     {
       "w": "обсудить",
@@ -1429,7 +1653,11 @@
           "обсудило",
           "обсудили"
         ]
-      }
+      },
+      "a2": [
+        "Нам нужно обсудить этот вопрос с директором, прежде чем начать работу.",
+        "Ishni boshlashdan oldin bu masalani direktor bilan muhokama qilishimiz kerak."
+      ]
     },
     {
       "w": "предложить",
@@ -1460,7 +1688,11 @@
           "предложило",
           "предложили"
         ]
-      }
+      },
+      "a2": [
+        "Друг предложил мне поехать с ним в Самарканд на выходные.",
+        "Do'stim menga dam olish kunlari u bilan Samarqandga borishni taklif qildi."
+      ]
     },
     {
       "w": "переспросить",
@@ -1491,7 +1723,11 @@
           "переспросило",
           "переспросили"
         ]
-      }
+      },
+      "a2": [
+        "Я не расслышал номер телефона, поэтому пришлось переспросить.",
+        "Telefon raqamini yaxshi eshitmadim, shuning uchun qayta so'rashga to'g'ri keldi."
+      ]
     },
     {
       "w": "уточнить",
@@ -1522,7 +1758,11 @@
           "уточнило",
           "уточнили"
         ]
-      }
+      },
+      "a2": [
+        "Перед поездкой я позвонил в гостиницу, чтобы уточнить цену.",
+        "Safar oldidan narxni aniqlashtirish uchun mehmonxonaga qo'ng'iroq qildim."
+      ]
     },
     {
       "w": "уточнять",
@@ -1553,7 +1793,11 @@
           "уточняло",
           "уточняли"
         ]
-      }
+      },
+      "a2": [
+        "Прежде чем покупать билеты, всегда уточняйте время вылета.",
+        "Chipta sotib olishdan oldin doim uchish vaqtini aniqlashtiring."
+      ]
     },
     {
       "w": "описать",
@@ -1584,7 +1828,11 @@
           "описало",
           "описали"
         ]
-      }
+      },
+      "a2": [
+        "Полицейский попросил меня описать человека, который взял мою сумку.",
+        "Politsiyachi mendan sumkamni olgan odamni ta'riflab berishimni so'radi."
+      ]
     },
     {
       "w": "приказ",
@@ -1597,7 +1845,11 @@
         "Bu direktorning buyrug'i."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Солдаты ждали приказа, прежде чем начать движение.",
+        "Askarlar harakatni boshlashdan oldin buyruqni kutishdi."
+      ]
     },
     {
       "w": "приказать",
@@ -1628,7 +1880,11 @@
           "приказало",
           "приказали"
         ]
-      }
+      },
+      "a2": [
+        "Капитан приказал всем пассажирам надеть спасательные жилеты.",
+        "Kapitan barcha yo'lovchilarga qutqaruv nimchalarini kiyishni buyurdi."
+      ]
     },
     {
       "w": "требовать",
@@ -1659,7 +1915,11 @@
           "требовало",
           "требовали"
         ]
-      }
+      },
+      "a2": [
+        "Начальник требует, чтобы мы приходили на работу ровно в девять.",
+        "Boshliq ishga roppa-rosa soat to'qqizda kelishimizni talab qiladi."
+      ]
     },
     {
       "w": "убеждать",
@@ -1690,7 +1950,11 @@
           "убеждало",
           "убеждали"
         ]
-      }
+      },
+      "a2": [
+        "Я долго убеждал отца купить новую машину, но он не согласился.",
+        "Otamni yangi mashina olishga uzoq ko'ndirdim, lekin u rozi bo'lmadi."
+      ]
     },
     {
       "w": "возражать",
@@ -1721,7 +1985,11 @@
           "возражало",
           "возражали"
         ]
-      }
+      },
+      "a2": [
+        "Если никто не возражает, мы начнём собрание прямо сейчас.",
+        "Agar hech kim e'tiroz bildirmasa, yig'ilishni hoziroq boshlaymiz."
+      ]
     },
     {
       "w": "пообещать",
@@ -1752,7 +2020,11 @@
           "пообещало",
           "пообещали"
         ]
-      }
+      },
+      "a2": [
+        "Я пообещал маме, что вернусь домой до десяти.",
+        "Onamga soat o'ngacha uyga qaytishimni va'da qildim."
+      ]
     },
     {
       "w": "похвалить",
@@ -1783,7 +2055,11 @@
           "похвалило",
           "похвалили"
         ]
-      }
+      },
+      "a2": [
+        "Начальник похвалил Нигору за хорошую работу и дал ей премию.",
+        "Boshliq Nigorani yaxshi ishi uchun maqtadi va unga mukofot berdi."
+      ]
     },
     {
       "w": "перебивать",
@@ -1814,7 +2090,11 @@
           "перебивало",
           "перебивали"
         ]
-      }
+      },
+      "a2": [
+        "Невежливо перебивать человека, когда он говорит.",
+        "Odam gapirayotganda uning gapini bo'lish odobsizlikdir."
+      ]
     },
     {
       "w": "крикнуть",
@@ -1845,7 +2125,11 @@
           "крикнуло",
           "крикнули"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик крикнул что-то с другого берега, но мы не поняли.",
+        "Bola narigi qirg'oqdan nimadir deb qichqirdi, lekin biz tushunmadik."
+      ]
     },
     {
       "w": "прошептать",
@@ -1876,7 +2160,11 @@
           "прошептало",
           "прошептали"
         ]
-      }
+      },
+      "a2": [
+        "Сестра прошептала мне секрет, чтобы мама не услышала.",
+        "Onam eshitmasligi uchun opam menga sirni shivirlab aytdi."
+      ]
     },
     {
       "w": "шёпот",
@@ -1891,6 +2179,10 @@
       "syn": [],
       "ant": [
         "крик"
+      ],
+      "a2": [
+        "Во время концерта в зале был слышен только шёпот.",
+        "Konsert paytida zalda faqat shivir eshitilardi."
       ]
     },
     {
@@ -1904,7 +2196,11 @@
         "Bu g'iybatga ishonma."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта сплетня быстро разошлась по всей махалле.",
+        "Bu g'iybat butun mahallaga tez tarqaldi."
+      ]
     },
     {
       "w": "выступать",
@@ -1935,7 +2231,11 @@
           "выступало",
           "выступали"
         ]
-      }
+      },
+      "a2": [
+        "Завтра наш хор будет выступать на городском празднике.",
+        "Ertaga xorimiz shahar bayramida chiqish qiladi."
+      ]
     },
     {
       "w": "выступление",
@@ -1948,7 +2248,11 @@
         "Uning chiqishi qisqa bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После выступления певицы зрители долго хлопали.",
+        "Xonandaning chiqishidan keyin tomoshabinlar uzoq qarsak chalishdi."
+      ]
     },
     {
       "w": "доклад",
@@ -1961,7 +2265,11 @@
         "Men ma'ruza tayyorlayapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я делал доклад на конференции и очень волновался.",
+        "Konferensiyada ma'ruza qildim va juda hayajonlandim."
+      ]
     },
     {
       "w": "поспорить",
@@ -1992,7 +2300,11 @@
           "поспорило",
           "поспорили"
         ]
-      }
+      },
+      "a2": [
+        "Мы с другом поспорили, кто первым добежит до дерева.",
+        "Do'stim bilan daraxtgacha kim birinchi yugurib borishi haqida garov o'ynadik."
+      ]
     },
     {
       "w": "аргумент",
@@ -2007,7 +2319,11 @@
       "syn": [
         "довод"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У него были сильные аргументы, поэтому мы с ним согласились.",
+        "Uning kuchli dalillari bor edi, shuning uchun biz u bilan rozi bo'ldik."
+      ]
     },
     {
       "w": "признаться",
@@ -2038,7 +2354,11 @@
           "призналось",
           "признались"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик признался, что разбил окно, и попросил прощения.",
+        "Bola derazani sindirganini tan oldi va kechirim so'radi."
+      ]
     },
     {
       "w": "пожаловаться",
@@ -2069,7 +2389,11 @@
           "пожаловалось",
           "пожаловались"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотели пожаловаться на шум, но администратора не было.",
+        "Shovqindan shikoyat qilmoqchi edik, lekin administrator yo'q edi."
+      ]
     },
     {
       "w": "обманывать",
@@ -2100,7 +2424,11 @@
           "обманывало",
           "обманывали"
         ]
-      }
+      },
+      "a2": [
+        "Если ты будешь обманывать друзей, они перестанут тебе верить.",
+        "Agar do'stlaringni aldasang, ular senga ishonmay qo'yishadi."
+      ]
     },
     {
       "w": "обмануть",
@@ -2131,7 +2459,11 @@
           "обмануло",
           "обманули"
         ]
-      }
+      },
+      "a2": [
+        "Таксист хотел нас обмануть и попросил двойную цену.",
+        "Taksichi bizni aldamoqchi bo'lib, ikki baravar narx so'radi."
+      ]
     },
     {
       "w": "врать",
@@ -2164,7 +2496,11 @@
           "врало",
           "врали"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда говорила, что врать нехорошо, даже в мелочах.",
+        "Onam doim hatto mayda narsalarda ham yolg'on gapirish yaxshi emasligini aytardi."
+      ]
     },
     {
       "w": "вслух",
@@ -2176,7 +2512,11 @@
         "Matnni ovoz chiqarib o'qi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я читаю вслух, я лучше запоминаю новые слова.",
+        "Ovoz chiqarib o'qiganimda yangi so'zlarni yaxshiroq eslab qolaman."
+      ]
     },
     {
       "w": "молча",
@@ -2188,7 +2528,11 @@
         "U indamay tingladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец молча выслушал меня, а потом дал хороший совет.",
+        "Otam meni indamay tingladi, keyin yaxshi maslahat berdi."
+      ]
     },
     {
       "w": "подробно",
@@ -2200,7 +2544,11 @@
         "Menga hammasini batafsil gapirib ber."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гид подробно рассказал нам об истории Регистана.",
+        "Gid bizga Registon tarixi haqida batafsil aytib berdi."
+      ]
     },
     {
       "w": "кстати",
@@ -2212,7 +2560,11 @@
         "Aytgancha, akang qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кстати, ты не забыл, что завтра у Нигоры день рождения?",
+        "Aytgancha, ertaga Nigoraning tug'ilgan kuni ekanini unutmadingmi?"
+      ]
     },
     {
       "w": "болтун",
@@ -2225,7 +2577,11 @@
         "Qo'shnim — vaysaqi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не рассказывай ему секреты, потому что он большой болтун.",
+        "Unga sirlaringni aytma, chunki u juda ezma."
+      ]
     },
     {
       "w": "обсуждение",
@@ -2238,7 +2594,11 @@
         "Muhokama uzoq davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После долгого обсуждения мы решили поехать в Бухару.",
+        "Uzoq muhokamadan keyin Buxoroga borishga qaror qildik."
+      ]
     },
     {
       "w": "беседовать",
@@ -2271,7 +2631,11 @@
           "беседовало",
           "беседовали"
         ]
-      }
+      },
+      "a2": [
+        "Вечером старики сидели в чайхане и спокойно беседовали.",
+        "Kechqurun qariyalar choyxonada o'tirib, xotirjam suhbatlashishardi."
+      ]
     },
     {
       "w": "высказаться",
@@ -2302,7 +2666,11 @@
           "высказалось",
           "высказались"
         ]
-      }
+      },
+      "a2": [
+        "На собрании каждый смог высказаться о новом проекте.",
+        "Yig'ilishda har kim yangi loyiha haqida fikr bildira oldi."
+      ]
     },
     {
       "w": "упомянуть",
@@ -2333,7 +2701,11 @@
           "упомянуло",
           "упомянули"
         ]
-      }
+      },
+      "a2": [
+        "В своей речи директор упомянул всех, кто помогал с проектом.",
+        "Direktor nutqida loyihaga yordam bergan barchani tilga oldi."
+      ]
     },
     {
       "w": "поболтать",
@@ -2364,7 +2736,11 @@
           "поболтало",
           "поболтали"
         ]
-      }
+      },
+      "a2": [
+        "После работы мы зашли в кафе, чтобы поболтать и выпить чаю.",
+        "Ishdan keyin gaplashib, choy ichish uchun kafega kirdik."
+      ]
     },
     {
       "w": "соврать",
@@ -2395,7 +2771,11 @@
           "соврало",
           "соврали"
         ]
-      }
+      },
+      "a2": [
+        "Он соврал учителю, что забыл тетрадь дома, но учитель всё понял.",
+        "U o'qituvchiga daftarini uyda unutganini aytib yolg'on gapirdi, lekin o'qituvchi hammasini tushundi."
+      ]
     },
     {
       "w": "лгать",
@@ -2428,7 +2808,11 @@
           "лгало",
           "лгали"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка учил нас никогда не лгать, даже если правда неприятная.",
+        "Bobom bizga haqiqat yoqimsiz bo'lsa ham, hech qachon yolg'on gapirmaslikni o'rgatgan."
+      ]
     },
     {
       "w": "утверждать",
@@ -2461,7 +2845,11 @@
           "утверждало",
           "утверждали"
         ]
-      }
+      },
+      "a2": [
+        "Продавец утверждал, что телефон новый, но он был старый.",
+        "Sotuvchi telefon yangi ekanini ta'kidladi, lekin u eski edi."
+      ]
     },
     {
       "w": "отрицать",
@@ -2494,7 +2882,11 @@
           "отрицало",
           "отрицали"
         ]
-      }
+      },
+      "a2": [
+        "Никто не будет отрицать, что Ташкент сильно изменился.",
+        "Toshkent ancha o'zgarganini hech kim inkor qilmaydi."
+      ]
     },
     {
       "w": "сплетничать",
@@ -2525,7 +2917,11 @@
           "сплетничало",
           "сплетничали"
         ]
-      }
+      },
+      "a2": [
+        "Нехорошо сплетничать о людях, которых нет рядом.",
+        "Yonida bo'lmagan odamlar haqida g'iybat qilish yaxshi emas."
+      ]
     },
     {
       "w": "возразить",
@@ -2556,7 +2952,11 @@
           "возразило",
           "возразили"
         ]
-      }
+      },
+      "a2": [
+        "Я хотел возразить, но решил, что лучше промолчать.",
+        "E'tiroz bildirmoqchi edim, lekin indamay qolgan yaxshiroq deb qaror qildim."
+      ]
     },
     {
       "w": "потребовать",
@@ -2587,7 +2987,11 @@
           "потребовало",
           "потребовали"
         ]
-      }
+      },
+      "a2": [
+        "Когда суп оказался холодным, гость потребовал позвать администратора.",
+        "Sho'rva sovuq bo'lib chiqqach, mehmon administratorni chaqirishni talab qildi."
+      ]
     },
     {
       "w": "перебить",
@@ -2618,7 +3022,11 @@
           "перебило",
           "перебили"
         ]
-      }
+      },
+      "a2": [
+        "Извините, что я вас перебил, но нам пора идти.",
+        "Gapingizni bo'lganim uchun kechirasiz, lekin bizga ketish vaqti bo'ldi."
+      ]
     },
     {
       "w": "намёк",
@@ -2631,7 +3039,11 @@
         "Men ishorangni tushundim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он не понял мой намёк и остался в гостях до полуночи.",
+        "U mening ishoramni tushunmadi va yarim tungacha mehmonda qoldi."
+      ]
     },
     {
       "w": "промолчать",
@@ -2662,7 +3074,11 @@
           "промолчало",
           "промолчали"
         ]
-      }
+      },
+      "a2": [
+        "Иногда лучше промолчать, чем сказать что-то обидное.",
+        "Ba'zan xafa qiladigan narsa aytgandan ko'ra indamay qolgan yaxshiroq."
+      ]
     }
   ],
   "extra": {

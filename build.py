@@ -9,7 +9,7 @@ Run from the project folder:
 
 Writes, for every part:
   data_part1.js / data.js            words: Russian word, stress, part of speech, gender, Uzbek translation
-  examples_part1.js / examples.js    example sentences (Russian), one per level in VOCAB_LEVELS (now: A1)
+  examples_part1.js / examples.js    example sentences (Russian), one per level in VOCAB_LEVELS (now: A2)
   translations/part<P>/NNNN.js       Uzbek translations of the example sentences (loaded per topic)
 and for all parts together:
   synonyms-data.js                   synonyms and opposites (used by synonyms.js)
@@ -32,7 +32,8 @@ VOWELS = 'аеёиоуыэюяАЕЁИОУЫЭЮЯ'
 POS = {'noun', 'verb', 'adjective', 'adverb', 'pronoun', 'numeral', 'preposition',
        'conjunction', 'particle', 'interjection', 'phrase'}
 GENDERS = {'m', 'f', 'n', 'pl'}
-LEVELS = ['A1']                       # example sentence levels in use (A2 etc. can be added later)
+LEVELS = ['A2']                       # example sentence levels shown on the site (now: A2 only)
+ALL_LEVELS = ['A1', 'A2']             # levels a source may contain; A1 sentences are kept in src/ but not shown
 FUT_AUX = ['буду', 'будешь', 'будет', 'будем', 'будете', 'будут']
 UZ_PRON = ['men', 'sen', 'u', 'biz', 'siz', 'ular']
 PART_FILES = {
@@ -277,23 +278,28 @@ def build():
                 tr = (item.get('tr') or '').strip()
                 if not tr:
                     err(wh, 'missing Uzbek translation "tr"')
-                if 'a2' in item:
-                    err(wh, 'only A1 examples are used for now: remove "a2"')
                 vf = None
                 if p == 'verb':
                     vf = check_verb(wh, item)
                 elif item.get('verb'):
                     err(wh, '"verb" forms on a word that is not a verb')
-                check_sentence(wh, 'a1', item.get('a1'), w, vf)
+                # Every level in LEVELS is required and published; other levels ("a1") are kept in the sources only.
+                for lv in ALL_LEVELS:
+                    lkey = lv.lower()
+                    if lv in LEVELS or lkey in item:
+                        check_sentence(wh, lkey, item.get(lkey), w, vf)
                 entry = {'w': w, 'p': p}
                 if g:
                     entry['g'] = g
                 entry['st'] = item.get('st', w)
                 entry['tr'] = tr
                 dw.append(entry)
-                if isinstance(item.get('a1'), list) and len(item['a1']) == 2:
-                    ex[w] = [item['a1'][0].strip()]
-                    tr_lv['A1'][w] = item['a1'][1].strip()
+                ex[w] = []
+                for lv in LEVELS:
+                    pair = item.get(lv.lower())
+                    if isinstance(pair, list) and len(pair) == 2:
+                        ex[w].append(pair[0].strip())
+                        tr_lv[lv][w] = pair[1].strip()
                 syn, ant = item.get('syn', []), item.get('ant', [])
                 if not isinstance(syn, list) or not isinstance(ant, list):
                     err(wh, '"syn" and "ant" must be lists')

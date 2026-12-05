@@ -17,6 +17,10 @@
       "syn": [],
       "ant": [
         "отдых"
+      ],
+      "a2": [
+        "Новая работа нравится мне больше, потому что она ближе к дому.",
+        "Yangi ish menga ko'proq yoqadi, chunki u uyga yaqinroq."
       ]
     },
     {
@@ -30,7 +34,11 @@
         "Bu bizning maktabimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Школа, в которой я учился, находится рядом с базаром.",
+        "Men o'qigan maktab bozor yonida joylashgan."
+      ]
     },
     {
       "w": "университет",
@@ -43,7 +51,11 @@
         "Men universitetda o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После школы Нигора хочет поступить в университет в Ташкенте.",
+        "Maktabdan keyin Nigora Toshkentdagi universitetga kirmoqchi."
+      ]
     },
     {
       "w": "учитель",
@@ -60,6 +72,10 @@
       ],
       "ant": [
         "ученик"
+      ],
+      "a2": [
+        "Наш учитель объяснил правило так хорошо, что все поняли.",
+        "O'qituvchimiz qoidani shunchalik yaxshi tushuntirdiki, hamma tushundi."
       ]
     },
     {
@@ -73,7 +89,11 @@
         "Men talabaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты, которые хорошо учатся, получают стипендию.",
+        "Yaxshi o'qiydigan talabalar stipendiya olishadi."
+      ]
     },
     {
       "w": "урок",
@@ -88,7 +108,11 @@
       "syn": [
         "занятие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я пропустил урок, потому что был у врача.",
+        "Kecha shifokorda bo'lganim uchun darsni qoldirdim."
+      ]
     },
     {
       "w": "офис",
@@ -101,7 +125,11 @@
         "Ofis ikkinchi qavatda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш офис переехал в новое здание в центре города.",
+        "Ofisimiz shahar markazidagi yangi binoga ko'chdi."
+      ]
     },
     {
       "w": "экзамен",
@@ -114,7 +142,11 @@
         "Ertaga bizda imtihon bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если я сдам экзамен хорошо, родители купят мне велосипед.",
+        "Agar imtihonni yaxshi topshirsam, ota-onam menga velosiped sotib olishadi."
+      ]
     },
     {
       "w": "профессия",
@@ -129,7 +161,11 @@
       "syn": [
         "специальность"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я выбрал профессию врача, потому что хочу помогать людям.",
+        "Shifokorlik kasbini tanladim, chunki odamlarga yordam berishni xohlayman."
+      ]
     },
     {
       "w": "задание",
@@ -142,7 +178,11 @@
         "Bu qiyin topshiriq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель дал нам задание, которое нужно сделать до пятницы.",
+        "O'qituvchi bizga jumagacha bajarish kerak bo'lgan topshiriq berdi."
+      ]
     },
     {
       "w": "работать",
@@ -175,7 +215,11 @@
           "работали"
         ],
         "uz": "ishlamoq"
-      }
+      },
+      "a2": [
+        "Раньше мой отец работал на заводе, а теперь он на пенсии.",
+        "Ilgari otam zavodda ishlagan, endi esa nafaqada."
+      ]
     },
     {
       "w": "учиться",
@@ -206,7 +250,11 @@
           "учились"
         ],
         "uz": "o'qimoq"
-      }
+      },
+      "a2": [
+        "Мой брат будет учиться в Москве, потому что получил грант.",
+        "Akam Moskvada o'qiydi, chunki u grant oldi."
+      ]
     },
     {
       "w": "изучать",
@@ -237,7 +285,11 @@
           "изучали"
         ],
         "uz": "o'rganmoq"
-      }
+      },
+      "a2": [
+        "В университете я начал изучать английский и немецкий языки.",
+        "Universitetda ingliz va nemis tillarini o'rganishni boshladim."
+      ]
     },
     {
       "w": "писать",
@@ -268,7 +320,11 @@
           "писали"
         ],
         "uz": "yozmoq"
-      }
+      },
+      "a2": [
+        "Мне нужно писать отчёт весь вечер, поэтому я не пойду в кино.",
+        "Kechqurun bo'yi hisobot yozishim kerak, shuning uchun kinoga bormayman."
+      ]
     },
     {
       "w": "читать",
@@ -299,7 +355,11 @@
           "читали"
         ],
         "uz": "o'qimoq"
-      }
+      },
+      "a2": [
+        "Когда я был маленьким, бабушка часто читала мне сказки.",
+        "Kichkinaligimda buvim menga tez-tez ertak o'qib berardi."
+      ]
     },
     {
       "w": "понимать",
@@ -330,7 +390,11 @@
           "понимали"
         ],
         "uz": "tushunmoq"
-      }
+      },
+      "a2": [
+        "Я стал лучше понимать русский язык, когда начал смотреть фильмы.",
+        "Film ko'ra boshlaganimdan keyin rus tilini yaxshiroq tushuna boshladim."
+      ]
     },
     {
       "w": "трудный",
@@ -346,6 +410,10 @@
       ],
       "ant": [
         "лёгкий"
+      ],
+      "a2": [
+        "Математика для меня труднее, чем история, но я стараюсь.",
+        "Matematika men uchun tarixdan qiyinroq, lekin men harakat qilaman."
       ]
     },
     {
@@ -362,6 +430,10 @@
       ],
       "ant": [
         "трудный"
+      ],
+      "a2": [
+        "Первое задание было лёгким, а второе мы не смогли сделать.",
+        "Birinchi topshiriq oson edi, ikkinchisini esa bajara olmadik."
       ]
     },
     {
@@ -376,6 +448,10 @@
       "syn": [],
       "ant": [
         "скучный"
+      ],
+      "a2": [
+        "Вчера профессор прочитал очень интересную лекцию о Тимуре.",
+        "Kecha professor Temur haqida juda qiziqarli ma'ruza o'qidi."
       ]
     },
     {
@@ -390,6 +466,10 @@
       "syn": [],
       "ant": [
         "неправильно"
+      ],
+      "a2": [
+        "Если вы правильно ответите на все вопросы, вы получите пятёрку.",
+        "Agar barcha savollarga to'g'ri javob bersangiz, besh baho olasiz."
       ]
     },
     {
@@ -405,7 +485,11 @@
       "syn": [
         "совещание"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На собрании директор рассказал о планах на следующий год.",
+        "Yig'ilishda direktor kelasi yilgi rejalar haqida gapirib berdi."
+      ]
     },
     {
       "w": "проект",
@@ -418,7 +502,11 @@
         "Bu bizning yangi loyihamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша группа закончила проект на неделю раньше, чем планировала.",
+        "Guruhimiz loyihani rejalashtirganidan bir hafta oldin tugatdi."
+      ]
     },
     {
       "w": "компания",
@@ -433,7 +521,11 @@
       "syn": [
         "фирма"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Компания, где работает Алишер, открыла новый офис в Самарканде.",
+        "Alisher ishlaydigan kompaniya Samarqandda yangi ofis ochdi."
+      ]
     },
     {
       "w": "лекция",
@@ -446,7 +538,11 @@
         "Ma'ruza soat to'qqizda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я опоздал на лекцию, потому что автобус долго не приходил.",
+        "Avtobus uzoq kelmagani uchun ma'ruzaga kechikdim."
+      ]
     },
     {
       "w": "курс",
@@ -459,7 +555,11 @@
         "Men ikkinchi kursda o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я записался на курс программирования, который начнётся в марте.",
+        "Martda boshlanadigan dasturlash kursiga yozildim."
+      ]
     },
     {
       "w": "факультет",
@@ -472,7 +572,11 @@
         "Bu bizning fakultetimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На нашем факультете учатся студенты из разных стран.",
+        "Fakultetimizda turli mamlakatlardan kelgan talabalar o'qiydi."
+      ]
     },
     {
       "w": "группа",
@@ -485,7 +589,11 @@
         "Guruhda o'nta talaba bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей группе есть студенты из Бухары, Ферганы и Хивы.",
+        "Guruhimizda Buxoro, Farg'ona va Xivadan kelgan talabalar bor."
+      ]
     },
     {
       "w": "практика",
@@ -498,7 +606,11 @@
         "Yozda bizda amaliyot bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом у нас будет практика в больнице, и я очень жду её.",
+        "Yozda shifoxonada amaliyotimiz bo'ladi va men uni juda kutyapman."
+      ]
     },
     {
       "w": "учёба",
@@ -511,7 +623,11 @@
         "O'qishing qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учёба в университете оказалась труднее, чем в школе.",
+        "Universitetda o'qish maktabdagidan qiyinroq bo'lib chiqdi."
+      ]
     },
     {
       "w": "образование",
@@ -524,7 +640,11 @@
         "Uning oliy ma'lumoti bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошее образование помогает найти интересную работу.",
+        "Yaxshi ta'lim qiziqarli ish topishga yordam beradi."
+      ]
     },
     {
       "w": "диплом",
@@ -537,7 +657,11 @@
         "Opam diplom oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда брат получил диплом, вся семья пришла на праздник.",
+        "Akam diplom olganda butun oila bayramga keldi."
+      ]
     },
     {
       "w": "семестр",
@@ -550,7 +674,11 @@
         "Semestr sentyabrda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом семестре у нас больше экзаменов, чем в прошлом.",
+        "Bu semestrda o'tganidagidan ko'proq imtihonlarimiz bor."
+      ]
     },
     {
       "w": "семинар",
@@ -563,7 +691,11 @@
         "Ertaga bizda seminar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На семинаре каждый студент должен рассказать о своей теме.",
+        "Seminarda har bir talaba o'z mavzusi haqida gapirib berishi kerak."
+      ]
     },
     {
       "w": "сотрудник",
@@ -576,7 +708,11 @@
         "Ofisda o'nta xodim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый сотрудник быстро понял, как работает наша система.",
+        "Yangi xodim tizimimiz qanday ishlashini tezda tushunib oldi."
+      ]
     },
     {
       "w": "фирма",
@@ -591,7 +727,11 @@
       "syn": [
         "компания"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дядя открыл небольшую фирму, которая продаёт мебель.",
+        "Amakim mebel sotadigan kichik firma ochdi."
+      ]
     },
     {
       "w": "совещание",
@@ -604,7 +744,11 @@
         "Direktorda hozir yig'ilish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Совещание закончилось поздно, поэтому я не успел на ужин.",
+        "Yig'ilish kech tugadi, shuning uchun kechki ovqatga ulgurmadim."
+      ]
     },
     {
       "w": "отчёт",
@@ -617,7 +761,11 @@
         "Men hisobot yozyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор попросил меня написать отчёт до конца недели.",
+        "Direktor mendan hafta oxirigacha hisobot yozishimni so'radi."
+      ]
     },
     {
       "w": "командировка",
@@ -630,7 +778,11 @@
         "Dadam hozir xizmat safarida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В следующем месяце папа поедет в командировку в Москву.",
+        "Kelasi oy dadam Moskvaga xizmat safariga boradi."
+      ]
     },
     {
       "w": "карьера",
@@ -643,7 +795,11 @@
         "U martabasi haqida o'ylaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он начал карьеру простым работником, а теперь он директор.",
+        "U martabasini oddiy xodim sifatida boshlagan, endi esa direktor."
+      ]
     },
     {
       "w": "успех",
@@ -656,7 +812,11 @@
         "Senga muvaffaqiyat tilayman!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Успех пришёл к ней, потому что она много работала.",
+        "Unga muvaffaqiyat keldi, chunki u ko'p ishlagan edi."
+      ]
     },
     {
       "w": "результат",
@@ -669,7 +829,11 @@
         "Mening natijam yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Результаты экзамена будут известны только через неделю.",
+        "Imtihon natijalari faqat bir haftadan keyin ma'lum bo'ladi."
+      ]
     },
     {
       "w": "готовиться",
@@ -700,7 +864,11 @@
           "готовилось",
           "готовились"
         ]
-      }
+      },
+      "a2": [
+        "Я буду готовиться к экзамену в библиотеке, потому что там тихо.",
+        "Imtihonga kutubxonada tayyorlanaman, chunki u yerda jimjit."
+      ]
     },
     {
       "w": "стараться",
@@ -731,7 +899,11 @@
           "старалось",
           "старались"
         ]
-      }
+      },
+      "a2": [
+        "Нужно стараться каждый день, если хочешь говорить по-русски хорошо.",
+        "Rus tilida yaxshi gapirishni istasang, har kuni harakat qilish kerak."
+      ]
     },
     {
       "w": "выполнять",
@@ -762,7 +934,11 @@
           "выполняло",
           "выполняли"
         ]
-      }
+      },
+      "a2": [
+        "Хороший работник всегда выполняет задания вовремя.",
+        "Yaxshi xodim topshiriqlarni doim o'z vaqtida bajaradi."
+      ]
     },
     {
       "w": "преподавать",
@@ -793,7 +969,11 @@
           "преподавало",
           "преподавали"
         ]
-      }
+      },
+      "a2": [
+        "Моя тётя будет преподавать русский язык в новой школе.",
+        "Xolam yangi maktabda rus tilidan dars beradi."
+      ]
     },
     {
       "w": "заканчивать",
@@ -824,7 +1004,11 @@
           "заканчивало",
           "заканчивали"
         ]
-      }
+      },
+      "a2": [
+        "По пятницам мы заканчиваем работу раньше, чем в другие дни.",
+        "Juma kunlari ishni boshqa kunlardagidan ertaroq tugatamiz."
+      ]
     },
     {
       "w": "окончить",
@@ -855,7 +1039,11 @@
           "окончило",
           "окончили"
         ]
-      }
+      },
+      "a2": [
+        "Когда я окончу школу, я хочу учиться на врача.",
+        "Maktabni bitirgach, shifokorlikka o'qimoqchiman."
+      ]
     },
     {
       "w": "увольняться",
@@ -886,7 +1074,11 @@
           "увольнялось",
           "увольнялись"
         ]
-      }
+      },
+      "a2": [
+        "Он не хочет увольняться, хотя зарплата у него небольшая.",
+        "Maoshi katta bo'lmasa ham, u ishdan bo'shashni xohlamaydi."
+      ]
     },
     {
       "w": "учебный",
@@ -898,7 +1090,11 @@
         "O'quv yili kuzda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новом учебном году у нас будет больше уроков русского языка.",
+        "Yangi o'quv yilida rus tili darslarimiz ko'proq bo'ladi."
+      ]
     },
     {
       "w": "внимательно",
@@ -910,7 +1106,11 @@
         "Juda diqqat bilan tinglang."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прочитайте текст внимательно, а потом ответьте на вопросы.",
+        "Matnni diqqat bilan o'qing, keyin savollarga javob bering."
+      ]
     },
     {
       "w": "труд",
@@ -927,6 +1127,10 @@
       ],
       "ant": [
         "отдых"
+      ],
+      "a2": [
+        "Бабушка говорит, что без труда ничего хорошего не бывает.",
+        "Buvim mehnatsiz hech qanday yaxshi narsa bo'lmasligini aytadi."
       ]
     },
     {
@@ -960,7 +1164,11 @@
           "трудилось",
           "трудились"
         ]
-      }
+      },
+      "a2": [
+        "Мои родители трудились всю жизнь, чтобы дать нам образование.",
+        "Ota-onam bizga ta'lim berish uchun butun umr mehnat qilishdi."
+      ]
     },
     {
       "w": "занятие",
@@ -975,7 +1183,11 @@
       "syn": [
         "урок"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодня занятие будет не в классе, а в компьютерном зале.",
+        "Bugun mashg'ulot sinfda emas, kompyuter xonasida bo'ladi."
+      ]
     },
     {
       "w": "обучение",
@@ -990,7 +1202,11 @@
       "syn": [
         "образование"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обучение в этой школе длится два года и стоит недорого.",
+        "Bu maktabda o'qish ikki yil davom etadi va arzon turadi."
+      ]
     },
     {
       "w": "навык",
@@ -1005,7 +1221,11 @@
       "syn": [
         "умение"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На курсах я получил полезные навыки, которые нужны в работе.",
+        "Kurslarda ish uchun kerak bo'ladigan foydali ko'nikmalarga ega bo'ldim."
+      ]
     },
     {
       "w": "умение",
@@ -1020,7 +1240,11 @@
       "syn": [
         "навык"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Умение работать в команде очень важно в любой компании.",
+        "Jamoada ishlash mahorati har qanday kompaniyada juda muhim."
+      ]
     },
     {
       "w": "учить",
@@ -1053,7 +1277,11 @@
           "учило",
           "учили"
         ]
-      }
+      },
+      "a2": [
+        "Каждый вечер я учу двадцать новых слов, а утром их повторяю.",
+        "Har kecha yigirmata yangi so'z yodlayman, ertalab esa ularni takrorlayman."
+      ]
     },
     {
       "w": "выучить",
@@ -1084,7 +1312,11 @@
           "выучило",
           "выучили"
         ]
-      }
+      },
+      "a2": [
+        "Я хочу выучить русский язык, чтобы работать в Москве.",
+        "Moskvada ishlash uchun rus tilini o'rganib olmoqchiman."
+      ]
     },
     {
       "w": "научиться",
@@ -1115,7 +1347,11 @@
           "научилось",
           "научились"
         ]
-      }
+      },
+      "a2": [
+        "В этом году я хочу научиться готовить плов, как моя мама.",
+        "Bu yil onamdek palov pishirishni o'rganib olmoqchiman."
+      ]
     },
     {
       "w": "научить",
@@ -1146,7 +1382,11 @@
           "научило",
           "научили"
         ]
-      }
+      },
+      "a2": [
+        "Папа обещал научить меня водить машину этим летом.",
+        "Dadam shu yozda menga mashina haydashni o'rgatishga va'da berdi."
+      ]
     },
     {
       "w": "обучать",
@@ -1179,7 +1419,11 @@
           "обучало",
           "обучали"
         ]
-      }
+      },
+      "a2": [
+        "Опытный мастер будет обучать молодых работников целый месяц.",
+        "Tajribali usta yosh ishchilarni bir oy davomida o'qitadi."
+      ]
     },
     {
       "w": "обучить",
@@ -1212,7 +1456,11 @@
           "обучило",
           "обучили"
         ]
-      }
+      },
+      "a2": [
+        "Компания должна обучить новых сотрудников, прежде чем они начнут работать.",
+        "Kompaniya yangi xodimlarni ishlay boshlashlaridan oldin o'qitishi kerak."
+      ]
     },
     {
       "w": "повторять",
@@ -1243,7 +1491,11 @@
           "повторяло",
           "повторяли"
         ]
-      }
+      },
+      "a2": [
+        "Перед экзаменом нужно повторять всё, что мы изучали в семестре.",
+        "Imtihondan oldin semestrda o'rgangan hamma narsani takrorlash kerak."
+      ]
     },
     {
       "w": "запомнить",
@@ -1274,7 +1526,11 @@
           "запомнило",
           "запомнили"
         ]
-      }
+      },
+      "a2": [
+        "Мне трудно запомнить так много новых слов за один день.",
+        "Bir kunda shuncha ko'p yangi so'zni eslab qolish menga qiyin."
+      ]
     },
     {
       "w": "обязанность",
@@ -1287,7 +1543,11 @@
         "Bu mening vazifam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В мои обязанности входит отвечать на письма клиентов.",
+        "Mijozlarning xatlariga javob berish mening vazifalarimga kiradi."
+      ]
     },
     {
       "w": "ответственность",
@@ -1300,7 +1560,11 @@
         "Bu katta mas'uliyat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новая должность — это большая ответственность, но и хорошая зарплата.",
+        "Yangi lavozim katta mas'uliyat, lekin yaxshi maosh ham."
+      ]
     },
     {
       "w": "уставать",
@@ -1331,7 +1595,11 @@
           "уставало",
           "уставали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я сильно уставал на работе, а теперь работаю меньше.",
+        "Ilgari ishda qattiq charchardim, endi esa kamroq ishlayman."
+      ]
     },
     {
       "w": "прилежный",
@@ -1347,6 +1615,10 @@
       ],
       "ant": [
         "ленивый"
+      ],
+      "a2": [
+        "Учитель похвалил прилежных учеников и дал им подарки.",
+        "O'qituvchi tirishqoq o'quvchilarni maqtadi va ularga sovg'alar berdi."
       ]
     },
     {
@@ -1363,6 +1635,10 @@
       ],
       "ant": [
         "ленивый"
+      ],
+      "a2": [
+        "Нигора — самая старательная студентка в нашей группе.",
+        "Nigora guruhimizdagi eng g'ayratli talaba."
       ]
     },
     {
@@ -1375,7 +1651,11 @@
         "Bu qobiliyatli bola."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот способный мальчик выиграл олимпиаду по математике.",
+        "Bu qobiliyatli bola matematika olimpiadasida g'olib bo'ldi."
+      ]
     },
     {
       "w": "практиковаться",
@@ -1406,7 +1686,11 @@
           "практиковалось",
           "практиковались"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы говорить свободно, нужно практиковаться с носителями языка.",
+        "Erkin gapirish uchun til egalari bilan mashq qilish kerak."
+      ]
     },
     {
       "w": "исправлять",
@@ -1437,7 +1721,11 @@
           "исправляло",
           "исправляли"
         ]
-      }
+      },
+      "a2": [
+        "Учитель будет исправлять наши работы все выходные.",
+        "O'qituvchi dam olish kunlari bo'yi ishlarimizni tuzatadi."
+      ]
     },
     {
       "w": "исправить",
@@ -1468,7 +1756,11 @@
           "исправило",
           "исправили"
         ]
-      }
+      },
+      "a2": [
+        "Мне нужно исправить ошибки в отчёте, прежде чем отправить его.",
+        "Hisobotni yuborishdan oldin undagi xatolarni tuzatishim kerak."
+      ]
     },
     {
       "w": "проверять",
@@ -1499,7 +1791,11 @@
           "проверяло",
           "проверяли"
         ]
-      }
+      },
+      "a2": [
+        "Перед экзаменом учитель всегда проверяет, есть ли у нас ручки.",
+        "Imtihondan oldin o'qituvchi doim ruchkalarimiz bor-yo'qligini tekshiradi."
+      ]
     },
     {
       "w": "проверить",
@@ -1530,7 +1826,11 @@
           "проверило",
           "проверили"
         ]
-      }
+      },
+      "a2": [
+        "Можешь проверить моё сочинение, пока я готовлю чай?",
+        "Men choy tayyorlayotganimda inshoimni tekshirib bera olasanmi?"
+      ]
     },
     {
       "w": "объяснение",
@@ -1543,7 +1843,11 @@
         "Tushuntirish uchun rahmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После объяснения учителя задание стало намного понятнее.",
+        "O'qituvchining tushuntirishidan keyin topshiriq ancha tushunarli bo'ldi."
+      ]
     },
     {
       "w": "тема",
@@ -1556,7 +1860,11 @@
         "Darsning mavzusi qanday?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тема моего доклада — история Самарканда.",
+        "Ma'ruzamning mavzusi — Samarqand tarixi."
+      ]
     },
     {
       "w": "записывать",
@@ -1587,7 +1895,11 @@
           "записывало",
           "записывали"
         ]
-      }
+      },
+      "a2": [
+        "На лекциях я всегда записываю главные мысли в тетрадь.",
+        "Ma'ruzalarda asosiy fikrlarni doim daftarga yozib olaman."
+      ]
     },
     {
       "w": "записать",
@@ -1618,7 +1930,11 @@
           "записало",
           "записали"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл записать номер телефона, который мне дал директор.",
+        "Direktor bergan telefon raqamini yozib olishni unutibman."
+      ]
     },
     {
       "w": "смена",
@@ -1631,7 +1947,11 @@
         "Mening tungi smenam bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На этой неделе у меня ночная смена, поэтому днём я сплю.",
+        "Bu hafta mening tungi smenam, shuning uchun kunduzi uxlayman."
+      ]
     },
     {
       "w": "усердный",
@@ -1647,6 +1967,10 @@
       ],
       "ant": [
         "ленивый"
+      ],
+      "a2": [
+        "Благодаря усердной работе он быстро стал начальником отдела.",
+        "G'ayratli mehnati tufayli u tezda bo'lim boshlig'i bo'ldi."
       ]
     },
     {
@@ -1662,7 +1986,11 @@
       "syn": [
         "перемена"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время перерыва мы пьём чай и обсуждаем новости.",
+        "Tanaffus paytida choy ichib, yangiliklarni muhokama qilamiz."
+      ]
     },
     {
       "w": "пропускать",
@@ -1693,7 +2021,11 @@
           "пропускало",
           "пропускали"
         ]
-      }
+      },
+      "a2": [
+        "Если ты будешь пропускать занятия, тебе будет трудно сдать экзамен.",
+        "Agar darslarni qoldirib yursang, imtihon topshirish senga qiyin bo'ladi."
+      ]
     },
     {
       "w": "пропустить",
@@ -1724,7 +2056,11 @@
           "пропустило",
           "пропустили"
         ]
-      }
+      },
+      "a2": [
+        "Я не хочу пропустить завтрашнюю лекцию, потому что она важная.",
+        "Ertangi ma'ruzani qoldirishni xohlamayman, chunki u muhim."
+      ]
     },
     {
       "w": "присутствовать",
@@ -1757,7 +2093,11 @@
           "присутствовало",
           "присутствовали"
         ]
-      }
+      },
+      "a2": [
+        "На собрании должны присутствовать все сотрудники отдела.",
+        "Yig'ilishda bo'limning barcha xodimlari qatnashishi kerak."
+      ]
     },
     {
       "w": "отсутствовать",
@@ -1816,7 +2156,11 @@
             "ular yo'q bo'ladilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Алишер будет отсутствовать неделю, потому что поедет в командировку.",
+        "Alisher bir hafta bo'lmaydi, chunki xizmat safariga ketadi."
+      ]
     },
     {
       "w": "справляться",
@@ -1847,7 +2191,11 @@
           "справлялось",
           "справлялись"
         ]
-      }
+      },
+      "a2": [
+        "Новый сотрудник пока плохо справляется, но он быстро учится.",
+        "Yangi xodim hozircha yaxshi uddalay olmayapti, lekin u tez o'rganyapti."
+      ]
     },
     {
       "w": "справиться",
@@ -1878,7 +2226,11 @@
           "справилось",
           "справились"
         ]
-      }
+      },
+      "a2": [
+        "Без помощи друга я бы не смог справиться с этой задачей.",
+        "Do'stimning yordamisiz bu vazifani uddalay olmagan bo'lardim."
+      ]
     },
     {
       "w": "старательно",
@@ -1890,7 +2242,11 @@
         "U astoydil o'qiydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весь год он старательно занимался и поступил в университет.",
+        "U butun yil astoydil shug'ullandi va universitetga kirdi."
+      ]
     },
     {
       "w": "уметь",
@@ -1947,7 +2303,11 @@
             "ular qila oladilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Чтобы получить эту работу, нужно уметь говорить по-английски.",
+        "Bu ishni olish uchun ingliz tilida gapira bilish kerak."
+      ]
     },
     {
       "w": "работник",
@@ -1962,7 +2322,11 @@
       "syn": [
         "сотрудник"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор сказал, что ему нужен опытный работник для нового проекта.",
+        "Direktor yangi loyiha uchun tajribali xodim kerakligini aytdi."
+      ]
     },
     {
       "w": "труженик",
@@ -1977,6 +2341,10 @@
       "syn": [],
       "ant": [
         "лентяй"
+      ],
+      "a2": [
+        "Мой дедушка был настоящим тружеником и работал до семидесяти лет.",
+        "Bobom haqiqiy mehnatkash edi va yetmish yoshgacha ishladi."
       ]
     },
     {
@@ -2008,7 +2376,11 @@
           "ленилось",
           "ленились"
         ]
-      }
+      },
+      "a2": [
+        "Не надо лениться, если хочешь сдать экзамен на пятёрку.",
+        "Imtihonni beshga topshirmoqchi bo'lsang, erinmaslik kerak."
+      ]
     },
     {
       "w": "лентяй",
@@ -2023,6 +2395,10 @@
       "syn": [],
       "ant": [
         "труженик"
+      ],
+      "a2": [
+        "Брат был лентяем в школе, но в университете стал учиться лучше.",
+        "Akam maktabda dangasa edi, lekin universitetda yaxshiroq o'qiy boshladi."
       ]
     },
     {
@@ -2036,7 +2412,11 @@
         "Imtihonga tayyorgarlik yaxshi ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Подготовка к свадьбе заняла у нас почти три месяца.",
+        "To'yga tayyorgarlik bizdan deyarli uch oy vaqt oldi."
+      ]
     },
     {
       "w": "рабочий день",
@@ -2048,7 +2428,11 @@
         "Mening ish kunim erta boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой рабочий день закончился поздно, потому что было много клиентов.",
+        "Mijozlar ko'p bo'lgani uchun ish kunim kech tugadi."
+      ]
     }
   ],
   "extra": {

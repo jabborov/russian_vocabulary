@@ -17,6 +17,10 @@
       "syn": [],
       "ant": [
         "смерть"
+      ],
+      "a2": [
+        "Дедушка рассказал нам много историй из своей долгой жизни.",
+        "Bobom bizga o'zining uzoq hayotidan ko'plab hikoyalar aytib berdi."
       ]
     },
     {
@@ -33,6 +37,10 @@
       "ant": [
         "жизнь",
         "рождение"
+      ],
+      "a2": [
+        "После смерти отца старший сын стал помогать матери.",
+        "Otasining vafotidan keyin katta o'g'il onasiga yordam bera boshladi."
       ]
     },
     {
@@ -48,6 +56,10 @@
       "syn": [],
       "ant": [
         "смерть"
+      ],
+      "a2": [
+        "Мы поздравили соседей с рождением дочери и принесли подарок.",
+        "Biz qo'shnilarni qizi tug'ilgani bilan tabrikladik va sovg'a olib bordik."
       ]
     },
     {
@@ -61,7 +73,11 @@
         "U go'dakligida kasal bo'lgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама говорит, что в младенчестве я почти не плакал.",
+        "Onamning aytishicha, go'daklikda men deyarli yig'lamaganman."
+      ]
     },
     {
       "w": "юность",
@@ -78,6 +94,10 @@
       ],
       "ant": [
         "старость"
+      ],
+      "a2": [
+        "Отец часто вспоминает свою юность, когда он учился в Самарканде.",
+        "Dadam Samarqandda o'qigan o'smirlik davrini tez-tez eslaydi."
       ]
     },
     {
@@ -95,6 +115,10 @@
       ],
       "ant": [
         "старость"
+      ],
+      "a2": [
+        "Бабушка часто рассказывает о своей молодости, когда она жила в Намангане.",
+        "Buvim Namanganda yashagan yoshligi haqida tez-tez gapirib beradi."
       ]
     },
     {
@@ -108,7 +132,11 @@
         "Yetuklik tajriba bilan keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В зрелости человек лучше понимает, что для него важно.",
+        "Yetuklik davrida odam o'zi uchun nima muhimligini yaxshiroq tushunadi."
+      ]
     },
     {
       "w": "старость",
@@ -124,6 +152,10 @@
       "ant": [
         "молодость",
         "юность"
+      ],
+      "a2": [
+        "Чтобы встретить старость здоровым, нужно больше двигаться.",
+        "Qarilikni sog'lom kutib olish uchun ko'proq harakat qilish kerak."
       ]
     },
     {
@@ -137,7 +169,11 @@
         "Chaqaloq karavotchada uxlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Младенец проснулся, потому что на улице громко лаяла собака.",
+        "Ko'chada it qattiq akillagani uchun chaqaloq uyg'onib ketdi."
+      ]
     },
     {
       "w": "новорождённый",
@@ -150,7 +186,11 @@
         "Yangi tug'ilgan chaqaloq uch kilo keladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что новорождённый здоров и скоро их выпишут.",
+        "Shifokor yangi tug'ilgan chaqaloq sog'lom ekanini va ularni tez orada chiqarishlarini aytdi."
+      ]
     },
     {
       "w": "подросток",
@@ -163,7 +203,11 @@
         "O'g'lim allaqachon o'smir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я был подростком, я мечтал стать футболистом.",
+        "O'smir bo'lganimda futbolchi bo'lishni orzu qilardim."
+      ]
     },
     {
       "w": "юноша",
@@ -176,7 +220,11 @@
         "Bu yigit — mening akam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вежливый юноша уступил место пожилой женщине в автобусе.",
+        "Odobli yigit avtobusda keksa ayolga joy berdi."
+      ]
     },
     {
       "w": "старик",
@@ -191,6 +239,10 @@
       "syn": [],
       "ant": [
         "юноша"
+      ],
+      "a2": [
+        "Старик, который живёт рядом, каждое утро гуляет в парке.",
+        "Yonimizda yashaydigan chol har kuni ertalab bog'da sayr qiladi."
       ]
     },
     {
@@ -204,7 +256,11 @@
         "Kampir kaptarlarga don beryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы помогли старушке донести тяжёлые сумки с базара.",
+        "Biz kampirga bozordan og'ir sumkalarni olib borishga yordam berdik."
+      ]
     },
     {
       "w": "пенсионер",
@@ -217,7 +273,11 @@
         "Bobom — nafaqaxo'r."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пенсионеры могут ездить в метро дешевле, чем студенты.",
+        "Nafaqaxo'rlar metroda talabalarga qaraganda arzonroq yurishlari mumkin."
+      ]
     },
     {
       "w": "пенсионерка",
@@ -230,7 +290,11 @@
         "Buvim ancha vaqtdan beri nafaqaxo'r."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша соседка-пенсионерка каждый день ходит в бассейн.",
+        "Nafaqaxo'r qo'shnimiz har kuni basseynga boradi."
+      ]
     },
     {
       "w": "ровесник",
@@ -243,7 +307,11 @@
         "U bilan tengdoshmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новом классе Алишер быстро нашёл друзей среди ровесников.",
+        "Yangi sinfda Alisher tengdoshlari orasidan tezda do'st topdi."
+      ]
     },
     {
       "w": "ровесница",
@@ -256,7 +324,11 @@
         "U mening tengdoshim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора — моя ровесница, но она уже закончила университет.",
+        "Nigora mening tengdoshim, lekin u allaqachon universitetni tugatgan."
+      ]
     },
     {
       "w": "поколение",
@@ -269,7 +341,11 @@
         "Bu yangi avlod."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наше поколение выросло без смартфонов и интернета.",
+        "Bizning avlodimiz smartfon va internetsiz ulg'aygan."
+      ]
     },
     {
       "w": "молодёжь",
@@ -282,7 +358,11 @@
         "Yoshlar musiqani yaxshi ko'radi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом молодёжь собирается в парке, чтобы играть в футбол.",
+        "Yozda yoshlar futbol o'ynash uchun bog'da yig'ilishadi."
+      ]
     },
     {
       "w": "долгожитель",
@@ -295,7 +375,11 @@
         "Qishloqda uzoq umr ko'rgan odam yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Журналисты приехали в кишлак, чтобы поговорить с долгожителем.",
+        "Jurnalistlar uzoq umr ko'rgan odam bilan suhbatlashish uchun qishloqqa kelishdi."
+      ]
     },
     {
       "w": "потомок",
@@ -310,6 +394,10 @@
       "syn": [],
       "ant": [
         "предок"
+      ],
+      "a2": [
+        "Потомки этого мастера до сих пор делают керамику в Риштане.",
+        "Bu ustaning avlodlari hozirgacha Rishtonda kulolchilik qilishadi."
       ]
     },
     {
@@ -323,7 +411,11 @@
         "Chevara bobosi bilan o'ynayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На юбилей прабабушки приехала её маленькая правнучка из Москвы.",
+        "Katta buvining yubileyiga Moskvadan uning kichkina chevarasi keldi."
+      ]
     },
     {
       "w": "беременность",
@@ -336,7 +428,11 @@
         "Homiladorlik to'qqiz oy davom etadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время беременности сестра много гуляла и правильно питалась.",
+        "Homiladorlik paytida opam ko'p sayr qildi va to'g'ri ovqatlandi."
+      ]
     },
     {
       "w": "роды",
@@ -349,7 +445,11 @@
         "Tug'ruq yaxshi o'tdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После родов мама и ребёнок провели в больнице три дня.",
+        "Tug'ruqdan keyin ona va bola kasalxonada uch kun bo'lishdi."
+      ]
     },
     {
       "w": "роддом",
@@ -362,7 +462,11 @@
         "Onam hozir tug'ruqxonada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа приехал в роддом с цветами, чтобы забрать маму и сына.",
+        "Dadam onam va o'g'lini olib ketish uchun tug'ruqxonaga gul bilan keldi."
+      ]
     },
     {
       "w": "двойня",
@@ -375,7 +479,11 @@
         "Qo'shnilarda egizaklar tug'ildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у них родилась двойня, вся родня приехала поздравить.",
+        "Ularning egizaklari tug'ilganda, butun qarindoshlar tabriklagani kelishdi."
+      ]
     },
     {
       "w": "совершеннолетие",
@@ -388,7 +496,11 @@
         "Bugun u voyaga yetdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На совершеннолетие родители подарили сыну новые часы.",
+        "Voyaga yetgan kunida ota-onasi o'g'liga yangi soat sovg'a qilishdi."
+      ]
     },
     {
       "w": "похороны",
@@ -401,7 +513,11 @@
         "Dafn marosimi kecha bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На похороны учителя пришли сотни его бывших учеников.",
+        "O'qituvchining dafn marosimiga uning yuzlab sobiq o'quvchilari kelishdi."
+      ]
     },
     {
       "w": "могила",
@@ -414,7 +530,11 @@
         "Bobomning qabrida bo'ldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждую весну мы ездим на могилу дедушки и сажаем там цветы.",
+        "Har bahor biz bobomning qabriga boramiz va u yerga gul ekamiz."
+      ]
     },
     {
       "w": "поминки",
@@ -427,7 +547,11 @@
         "Ehson uyda bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На поминки соседи принесли хлеб и помогли приготовить плов.",
+        "Ehsonga qo'shnilar non olib kelishdi va palov tayyorlashga yordam berishdi."
+      ]
     },
     {
       "w": "взросление",
@@ -440,7 +564,11 @@
         "Ulg'ayish — qiyin davr."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Первая работа стала важным шагом в его взрослении.",
+        "Birinchi ish uning ulg'ayishida muhim qadam bo'ldi."
+      ]
     },
     {
       "w": "наследник",
@@ -453,7 +581,11 @@
         "O'g'li — uning merosxo'ri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старый мастер долго искал наследника, которому можно передать дело.",
+        "Keksa usta ishini topshirish mumkin bo'lgan vorisni uzoq izladi."
+      ]
     },
     {
       "w": "старение",
@@ -466,7 +598,11 @@
         "Qarish — bu tabiiy hol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врачи говорят, что спорт может замедлить старение.",
+        "Shifokorlarning aytishicha, sport qarishni sekinlashtirishi mumkin."
+      ]
     },
     {
       "w": "долголетие",
@@ -479,7 +615,11 @@
         "Bu uzoq umr siri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка считает, что секрет её долголетия — это труд и зелёный чай.",
+        "Buvimning fikricha, uning uzoq umr ko'rish siri — mehnat va ko'k choy."
+      ]
     },
     {
       "w": "этап",
@@ -492,7 +632,11 @@
         "Bu hayotning yangi bosqichi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Окончание школы — важный этап, после которого начинается взрослая жизнь.",
+        "Maktabni tugatish — undan keyin kattalar hayoti boshlanadigan muhim bosqich."
+      ]
     },
     {
       "w": "бессмертие",
@@ -505,7 +649,11 @@
         "Odamlar o'lmaslikni orzu qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этой старой сказке царь искал секрет бессмертия.",
+        "Bu eski ertakda podshoh o'lmaslik sirini izlagan."
+      ]
     },
     {
       "w": "колыбель",
@@ -518,7 +666,11 @@
         "Bola beshikda uxlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка пела песню, а мама качала колыбель с малышом.",
+        "Buvim qo'shiq aytardi, onam esa chaqaloq yotgan beshikni tebratardi."
+      ]
     },
     {
       "w": "коляска",
@@ -531,7 +683,11 @@
         "Onam aravacha bilan sayr qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили новую коляску, потому что старая сломалась.",
+        "Biz yangi aravacha sotib oldik, chunki eskisi buzilib qoldi."
+      ]
     },
     {
       "w": "пелёнка",
@@ -544,7 +700,11 @@
         "Onam yo'rgakni almashtiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше пелёнки стирали руками, а сейчас есть подгузники.",
+        "Ilgari yo'rgaklar qo'lda yuvilardi, hozir esa tagliklar bor."
+      ]
     },
     {
       "w": "соска",
@@ -557,7 +717,11 @@
         "Chaqaloq so'rg'ich bilan uxlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Малыш долго не мог уснуть, пока ему не дали соску.",
+        "Chaqaloqqa so'rg'ich berishmaguncha u uzoq uxlay olmadi."
+      ]
     },
     {
       "w": "бутылочка",
@@ -570,7 +734,11 @@
         "Shishachada iliq sut bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед сном папа подогрел молоко и налил его в бутылочку.",
+        "Uxlashdan oldin dadam sutni isitib, shishachaga quydi."
+      ]
     },
     {
       "w": "рождаться",
@@ -603,7 +771,11 @@
           "рождалось",
           "рождались"
         ]
-      }
+      },
+      "a2": [
+        "В нашем роддоме каждый день рождаются десятки детей.",
+        "Bizning tug'ruqxonada har kuni o'nlab bolalar tug'iladi."
+      ]
     },
     {
       "w": "умирать",
@@ -636,7 +808,11 @@
           "умирало",
           "умирали"
         ]
-      }
+      },
+      "a2": [
+        "Если не поливать деревья летом, они начинают умирать.",
+        "Yozda daraxtlarni sug'ormasang, ular nobud bo'la boshlaydi."
+      ]
     },
     {
       "w": "умереть",
@@ -669,7 +845,11 @@
           "умерло",
           "умерли"
         ]
-      }
+      },
+      "a2": [
+        "Великий поэт умер молодым, но его стихи читают до сих пор.",
+        "Buyuk shoir yosh vafot etgan, lekin uning she'rlarini hozirgacha o'qishadi."
+      ]
     },
     {
       "w": "рожать",
@@ -700,7 +880,11 @@
           "рожало",
           "рожали"
         ]
-      }
+      },
+      "a2": [
+        "Моя подруга будет рожать в новой клинике в Ташкенте.",
+        "Dugonam Toshkentdagi yangi klinikada tug'adi."
+      ]
     },
     {
       "w": "родить",
@@ -731,7 +915,11 @@
           "родило",
           "родили"
         ]
-      }
+      },
+      "a2": [
+        "В прошлом месяце жена Алишера родила здорового сына.",
+        "O'tgan oy Alisherning xotini sog'lom o'g'il tug'di."
+      ]
     },
     {
       "w": "взрослеть",
@@ -762,7 +950,11 @@
           "взрослело",
           "взрослели"
         ]
-      }
+      },
+      "a2": [
+        "Дети взрослеют так быстро, что родители не успевают заметить.",
+        "Bolalar shunchalik tez ulg'ayadiki, ota-onalar sezmay qolishadi."
+      ]
     },
     {
       "w": "повзрослеть",
@@ -793,7 +985,11 @@
           "повзрослело",
           "повзрослели"
         ]
-      }
+      },
+      "a2": [
+        "За год в армии брат сильно повзрослел и стал серьёзнее.",
+        "Armiyadagi bir yil davomida akam ancha ulg'aydi va jiddiyroq bo'ldi."
+      ]
     },
     {
       "w": "постареть",
@@ -824,7 +1020,11 @@
           "постарело",
           "постарели"
         ]
-      }
+      },
+      "a2": [
+        "Я не видел учителя десять лет, и он очень постарел.",
+        "Men o'qituvchini o'n yil ko'rmagan edim va u juda qarib qolibdi."
+      ]
     },
     {
       "w": "прожить",
@@ -855,7 +1055,11 @@
           "прожило",
           "прожили"
         ]
-      }
+      },
+      "a2": [
+        "Мои родители прожили вместе сорок лет и ни разу не поссорились.",
+        "Ota-onam birga qirq yil umr ko'rishdi va bir marta ham urishishmadi."
+      ]
     },
     {
       "w": "дожить",
@@ -886,7 +1090,11 @@
           "дожило",
           "дожили"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка мечтает дожить до свадьбы своей внучки.",
+        "Buvim nevarasining to'yigacha yashashni orzu qiladi."
+      ]
     },
     {
       "w": "исполниться",
@@ -917,7 +1125,11 @@
           "исполнилось",
           "исполнились"
         ]
-      }
+      },
+      "a2": [
+        "Когда мне исполнится восемнадцать, я получу водительские права.",
+        "O'n sakkiz yoshga to'lganimda, haydovchilik guvohnomasini olaman."
+      ]
     },
     {
       "w": "хоронить",
@@ -948,7 +1160,11 @@
           "хоронило",
           "хоронили"
         ]
-      }
+      },
+      "a2": [
+        "По традиции мусульмане хоронят умерших в тот же день.",
+        "An'anaga ko'ra, musulmonlar marhumlarni o'sha kuni dafn qilishadi."
+      ]
     },
     {
       "w": "похоронить",
@@ -979,7 +1195,11 @@
           "похоронило",
           "похоронили"
         ]
-      }
+      },
+      "a2": [
+        "Героя похоронили в родном кишлаке рядом с его отцом.",
+        "Qahramonni ona qishlog'ida otasining yoniga dafn qilishdi."
+      ]
     },
     {
       "w": "воспитать",
@@ -1010,7 +1230,11 @@
           "воспитало",
           "воспитали"
         ]
-      }
+      },
+      "a2": [
+        "Родители хотят воспитать детей честными и добрыми людьми.",
+        "Ota-onalar bolalarini halol va mehribon insonlar qilib tarbiyalashni xohlashadi."
+      ]
     },
     {
       "w": "выйти на пенсию",
@@ -1022,7 +1246,11 @@
         "Dadam nafaqaga chiqdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мама выйдет на пенсию, она будет больше времени проводить с внуками.",
+        "Onam nafaqaga chiqqanida, nevaralari bilan ko'proq vaqt o'tkazadi."
+      ]
     },
     {
       "w": "юный",
@@ -1036,7 +1264,11 @@
       "syn": [
         "молодой"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Юные спортсмены из Ташкента выиграли турнир в Бухаре.",
+        "Toshkentlik yosh sportchilar Buxorodagi turnirda g'olib chiqishdi."
+      ]
     },
     {
       "w": "живой",
@@ -1050,6 +1282,10 @@
       "syn": [],
       "ant": [
         "мёртвый"
+      ],
+      "a2": [
+        "Мы долго искали котёнка и нашли его живым под машиной.",
+        "Biz mushukchani uzoq qidirdik va uni mashina tagidan tirik topdik."
       ]
     },
     {
@@ -1064,6 +1300,10 @@
       "syn": [],
       "ant": [
         "живой"
+      ],
+      "a2": [
+        "После сильного мороза в саду остались мёртвые деревья.",
+        "Qattiq sovuqdan keyin bog'da qurib qolgan daraxtlar qoldi."
       ]
     },
     {
@@ -1076,7 +1316,11 @@
         "Bu marhum bobomning surati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот дом построил мой покойный дедушка своими руками.",
+        "Bu uyni mening marhum bobom o'z qo'llari bilan qurgan."
+      ]
     },
     {
       "w": "смертный",
@@ -1088,7 +1332,11 @@
         "Hamma odamlar foniy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все люди смертны, поэтому нужно ценить каждый день.",
+        "Barcha odamlar foniy, shuning uchun har bir kunni qadrlash kerak."
+      ]
     },
     {
       "w": "жизненный",
@@ -1100,7 +1348,11 @@
         "Uning hayotiy tajribasi katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец дал мне жизненный совет, который я помню до сих пор.",
+        "Dadam menga hozirgacha eslab yuradigan hayotiy maslahat berdi."
+      ]
     },
     {
       "w": "подростковый",
@@ -1112,7 +1364,11 @@
         "Bu o'smirlar jurnali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В подростковом возрасте у многих детей бывают проблемы с родителями.",
+        "O'smirlik yoshida ko'p bolalarning ota-onasi bilan muammolari bo'ladi."
+      ]
     },
     {
       "w": "возрастной",
@@ -1124,7 +1380,11 @@
         "Bu yoshga oid muammo."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом фильме есть возрастное ограничение: только с шестнадцати лет.",
+        "Bu filmda yosh cheklovi bor: faqat o'n olti yoshdan."
+      ]
     },
     {
       "w": "пенсионный",
@@ -1136,7 +1396,11 @@
         "Dadam nafaqa yoshida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Узбекистане пенсионный возраст для мужчин — шестьдесят лет.",
+        "O'zbekistonda erkaklar uchun nafaqa yoshi — oltmish yosh."
+      ]
     },
     {
       "w": "беременная",
@@ -1148,7 +1412,11 @@
         "Opam homilador."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В автобусе нужно уступать место беременным женщинам.",
+        "Avtobusda homilador ayollarga joy berish kerak."
+      ]
     },
     {
       "w": "совершеннолетний",
@@ -1162,6 +1430,10 @@
       "syn": [],
       "ant": [
         "несовершеннолетний"
+      ],
+      "a2": [
+        "Только совершеннолетний гражданин может голосовать на выборах.",
+        "Faqat voyaga yetgan fuqaro saylovlarda ovoz berishi mumkin."
       ]
     },
     {
@@ -1176,6 +1448,10 @@
       "syn": [],
       "ant": [
         "совершеннолетний"
+      ],
+      "a2": [
+        "Несовершеннолетним детям нельзя работать ночью.",
+        "Voyaga yetmagan bolalarga tunda ishlash mumkin emas."
       ]
     },
     {
@@ -1188,7 +1464,11 @@
         "Uning emizikli bolasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С грудным ребёнком трудно ездить в далёкие поездки.",
+        "Emizikli bola bilan uzoq safarlarga borish qiyin."
+      ]
     },
     {
       "w": "годовалый",
@@ -1200,7 +1480,11 @@
         "Bu mening bir yashar o'g'lim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш годовалый сын уже говорит слова «мама» и «папа».",
+        "Bir yashar o'g'limiz allaqachon «mama» va «papa» so'zlarini aytadi."
+      ]
     },
     {
       "w": "столетний",
@@ -1212,7 +1496,11 @@
         "Bu yerda yuz yillik eman o'sadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во дворе мечети растёт столетний чинар, под которым всегда прохладно.",
+        "Masjid hovlisida yuz yillik chinor o'sadi, uning tagida doim salqin."
+      ]
     },
     {
       "w": "молодёжный",
@@ -1224,7 +1512,11 @@
         "Bu yoshlar klubi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В субботу в нашем городе пройдёт молодёжный фестиваль музыки.",
+        "Shanba kuni shahrimizda yoshlar musiqa festivali bo'lib o'tadi."
+      ]
     },
     {
       "w": "престарелый",
@@ -1236,7 +1528,11 @@
         "U keksa odamlarga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты помогают престарелым людям покупать продукты.",
+        "Talabalar keksa odamlarga oziq-ovqat sotib olishga yordam berishadi."
+      ]
     },
     {
       "w": "старше",
@@ -1251,6 +1547,10 @@
       "ant": [
         "младше",
         "моложе"
+      ],
+      "a2": [
+        "Мой брат на пять лет старше меня, но выглядит моложе.",
+        "Akam mendan besh yosh katta, lekin yoshroq ko'rinadi."
       ]
     },
     {
@@ -1267,6 +1567,10 @@
       ],
       "ant": [
         "старше"
+      ],
+      "a2": [
+        "Хотя Нигора младше всех в семье, она готовит лучше всех.",
+        "Nigora oiladagi eng kichigi bo'lsa ham, hammadan yaxshi ovqat pishiradi."
       ]
     },
     {
@@ -1283,6 +1587,10 @@
       ],
       "ant": [
         "старше"
+      ],
+      "a2": [
+        "Бабушка выглядит намного моложе, чем её подруги.",
+        "Buvim dugonalaridan ancha yoshroq ko'rinadi."
       ]
     },
     {
@@ -1295,7 +1603,11 @@
         "Necha yoshdasan?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мальчик, скажи мне, сколько тебе лет и в каком ты классе?",
+        "Bolakay, ayt-chi, necha yoshdasan va nechanchi sinfda o'qiysan?"
+      ]
     },
     {
       "w": "средний возраст",
@@ -1307,7 +1619,11 @@
         "U o'rta yoshli odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей компании работают в основном люди среднего возраста.",
+        "Kompaniyamizda asosan o'rta yoshdagi odamlar ishlaydi."
+      ]
     },
     {
       "w": "переходный возраст",
@@ -1319,7 +1635,11 @@
         "O'g'limning o'tish davri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда у дочери начался переходный возраст, она стала часто спорить.",
+        "Qizimning o'tish davri boshlanganda, u tez-tez bahslashadigan bo'ldi."
+      ]
     },
     {
       "w": "в детстве",
@@ -1331,7 +1651,11 @@
         "Bolaligimda qishloqda yashardim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве я каждое лето ездил к дедушке в Хиву.",
+        "Bolalikda men har yozda bobomnikiga Xivaga borardim."
+      ]
     },
     {
       "w": "в молодости",
@@ -1343,7 +1667,11 @@
         "Yoshligida dadam futbol o'ynagan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В молодости мама хотела стать врачом, но стала учителем.",
+        "Yoshlikda onam shifokor bo'lishni xohlagan, lekin o'qituvchi bo'lgan."
+      ]
     },
     {
       "w": "в старости",
@@ -1355,7 +1683,11 @@
         "Qariganda g'amxo'rlik kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он хочет в старости жить в тихом доме у реки.",
+        "U qariganda daryo bo'yidagi tinch uyda yashashni xohlaydi."
+      ]
     },
     {
       "w": "всю жизнь",
@@ -1367,7 +1699,11 @@
         "U butun umr shu yerda yashadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка всю жизнь работал на заводе и очень любил свою работу.",
+        "Bobom butun umr zavodda ishladi va o'z ishini juda yaxshi ko'rdi."
+      ]
     },
     {
       "w": "на пенсии",
@@ -1379,7 +1715,11 @@
         "Buvim allaqachon nafaqada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Теперь, когда отец на пенсии, он больше времени проводит в саду.",
+        "Endi dadam nafaqada bo'lgani uchun bog'da ko'proq vaqt o'tkazadi."
+      ]
     },
     {
       "w": "продолжительность жизни",
@@ -1391,7 +1731,11 @@
         "Umr davomiyligi oshyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Японии продолжительность жизни больше, чем во многих других странах.",
+        "Yaponiyada umr davomiyligi boshqa ko'p mamlakatlarga qaraganda uzoqroq."
+      ]
     },
     {
       "w": "детский дом",
@@ -1403,7 +1747,11 @@
         "U bolalar uyida o'sgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты собрали игрушки и отвезли их в детский дом.",
+        "Talabalar o'yinchoqlar yig'ib, ularni bolalar uyiga olib borishdi."
+      ]
     },
     {
       "w": "дом престарелых",
@@ -1415,7 +1763,11 @@
         "Biz qariyalar uyida bo'ldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждую неделю волонтёры приходят в дом престарелых и читают книги.",
+        "Har hafta ko'ngillilar qariyalar uyiga kelib kitob o'qib berishadi."
+      ]
     },
     {
       "w": "смысл жизни",
@@ -1427,7 +1779,11 @@
         "Bolalar — hayotimning mazmuni."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой учитель считал, что смысл жизни — помогать другим людям.",
+        "Ustozim hayot mazmuni boshqa odamlarga yordam berishda deb hisoblardi."
+      ]
     },
     {
       "w": "образ жизни",
@@ -1439,7 +1795,11 @@
         "Uning turmush tarzi sog'lom."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После болезни папа решил изменить свой образ жизни и бросил курить.",
+        "Kasallikdan keyin dadam turmush tarzini o'zgartirishga qaror qildi va chekishni tashladi."
+      ]
     },
     {
       "w": "кроватка",
@@ -1452,7 +1812,11 @@
         "Chaqaloq karavotchada uxlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа сам собрал детскую кроватку, пока мама была в роддоме.",
+        "Onam tug'ruqxonada bo'lganida, dadam bolalar karavotini o'zi yig'di."
+      ]
     },
     {
       "w": "покойник",
@@ -1465,7 +1829,11 @@
         "Marhumni qabristonga olib borishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "По обычаю, покойника провожают в последний путь всей махаллей.",
+        "Odatga ko'ra, marhumni butun mahalla bilan so'nggi yo'lga kuzatishadi."
+      ]
     },
     {
       "w": "надгробие",
@@ -1478,7 +1846,11 @@
         "Qabr toshida uning ismi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы заказали надгробие из белого мрамора для могилы деда.",
+        "Biz bobomning qabri uchun oq marmardan qabr toshi buyurtma qildik."
+      ]
     },
     {
       "w": "молодеть",
@@ -1509,7 +1881,11 @@
           "молодело",
           "молодели"
         ]
-      }
+      },
+      "a2": [
+        "Когда бабушка играет с внуками, она будто молодеет на глазах.",
+        "Buvim nevaralari bilan o'ynaganda, ko'z oldimizda yasharib ketgandek bo'ladi."
+      ]
     },
     {
       "w": "помолодеть",
@@ -1542,7 +1918,11 @@
           "помолодело",
           "помолодели"
         ]
-      }
+      },
+      "a2": [
+        "После поездки в горы отец помолодел лет на десять.",
+        "Tog'ga sayohatdan keyin dadam o'n yoshcha yasharib qoldi."
+      ]
     },
     {
       "w": "младенческий",
@@ -1554,7 +1934,11 @@
         "Bu go'daklik yoshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В альбоме есть мои младенческие фотографии, где я совсем маленький.",
+        "Albomda mening go'daklik suratlarim bor, ularda men juda kichkinaman."
+      ]
     },
     {
       "w": "юношеский",
@@ -1566,7 +1950,11 @@
         "Bu mening yoshlik kundaligim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он рассказал нам о своей юношеской мечте стать лётчиком.",
+        "U bizga uchuvchi bo'lish haqidagi yoshlik orzusi haqida gapirib berdi."
+      ]
     },
     {
       "w": "пожилой возраст",
@@ -1578,7 +1966,11 @@
         "Keksa yoshda dam olish kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В пожилом возрасте особенно важно регулярно ходить к врачу.",
+        "Keksa yoshda shifokorga muntazam borish ayniqsa muhim."
+      ]
     },
     {
       "w": "старшее поколение",
@@ -1592,6 +1984,10 @@
       "syn": [],
       "ant": [
         "молодое поколение"
+      ],
+      "a2": [
+        "Старшее поколение помнит, как раньше выглядел старый Ташкент.",
+        "Katta avlod eski Toshkent ilgari qanday ko'rinishda bo'lganini eslaydi."
       ]
     },
     {
@@ -1606,6 +2002,10 @@
       "syn": [],
       "ant": [
         "старшее поколение"
+      ],
+      "a2": [
+        "Молодое поколение проводит больше времени в интернете, чем на улице.",
+        "Yosh avlod ko'chaga qaraganda internetda ko'proq vaqt o'tkazadi."
       ]
     },
     {
@@ -1618,7 +2018,11 @@
         "Bolalik yillarimni eslayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Свои детские годы я провёл в маленьком доме у реки.",
+        "Bolalik yillarimni daryo bo'yidagi kichkina uyda o'tkazganman."
+      ]
     },
     {
       "w": "первые шаги",
@@ -1630,7 +2034,11 @@
         "Chaqaloq birinchi qadamlarini qo'ydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда сын сделал первые шаги, вся семья радостно хлопала.",
+        "O'g'lim birinchi qadamlarini qo'yganda, butun oila xursand bo'lib qarsak chaldi."
+      ]
     },
     {
       "w": "детское питание",
@@ -1642,7 +2050,11 @@
         "Onam bolalar ovqatini sotib olyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аптеке можно купить детское питание, но в магазине оно дешевле.",
+        "Dorixonadan bolalar ovqatini sotib olish mumkin, lekin do'konda u arzonroq."
+      ]
     }
   ],
   "extra": {}

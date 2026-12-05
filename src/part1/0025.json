@@ -15,7 +15,11 @@
         "Men bankka ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я ходил в банк, чтобы открыть новую карту.",
+        "Kecha yangi karta ochish uchun bankka bordim."
+      ]
     },
     {
       "w": "банковская карта",
@@ -28,7 +32,11 @@
         "Mening bank kartam bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если потеряешь банковскую карту, сразу позвони в банк.",
+        "Agar bank kartangni yo'qotsang, darhol bankka qo'ng'iroq qil."
+      ]
     },
     {
       "w": "рубль",
@@ -41,7 +49,11 @@
         "Bu yuz rubl turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат прислал мне из Москвы пять тысяч рублей.",
+        "Akam Moskvadan menga besh ming rubl yubordi."
+      ]
     },
     {
       "w": "доллар",
@@ -54,7 +66,11 @@
         "Menda o'n dollar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За последний месяц доллар стал дороже.",
+        "So'nggi bir oyda dollar qimmatlashdi."
+      ]
     },
     {
       "w": "евро",
@@ -67,7 +83,11 @@
         "Bir yevro qancha turadi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед поездкой в Германию мы поменяли деньги на евро.",
+        "Germaniyaga safar oldidan pulni yevroga almashtirdik."
+      ]
     },
     {
       "w": "сум",
@@ -80,7 +100,11 @@
         "Non besh ming so'm turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На базаре килограмм яблок стоит двенадцать тысяч сумов.",
+        "Bozorda bir kilogramm olma o'n ikki ming so'm turadi."
+      ]
     },
     {
       "w": "копейка",
@@ -93,7 +117,11 @@
         "Menda bir tiyin ham yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В магазине мне дали сдачу до последней копейки.",
+        "Do'konda menga qaytimni oxirgi tiyinigacha berishdi."
+      ]
     },
     {
       "w": "монета",
@@ -106,7 +134,11 @@
         "Bu eski tanga."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой дедушка собирает старые монеты из разных стран.",
+        "Bobom turli mamlakatlarning eski tangalarini yig'adi."
+      ]
     },
     {
       "w": "купюра",
@@ -121,7 +153,11 @@
       "syn": [
         "банкнота"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец не взял купюру, потому что она была порвана.",
+        "Sotuvchi pul qog'ozini olmadi, chunki u yirtilgan edi."
+      ]
     },
     {
       "w": "наличные",
@@ -134,7 +170,11 @@
         "Sizda naqd pul bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На базаре лучше платить наличными, чем картой.",
+        "Bozorda karta bilan emas, naqd pul bilan to'lagan yaxshiroq."
+      ]
     },
     {
       "w": "кошелёк",
@@ -147,7 +187,11 @@
         "Mening hamyonim bo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я нашёл на улице кошелёк и отнёс его в полицию.",
+        "Ko'chada hamyon topib, uni politsiyaga olib bordim."
+      ]
     },
     {
       "w": "банкомат",
@@ -160,7 +204,11 @@
         "Bu yerda bankomat qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Банкомат возле дома не работал, поэтому я пошёл в другой.",
+        "Uy yonidagi bankomat ishlamadi, shuning uchun boshqasiga bordim."
+      ]
     },
     {
       "w": "кредит",
@@ -173,7 +221,11 @@
         "Akam kredit oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Они взяли кредит, чтобы купить новую машину.",
+        "Ular yangi mashina sotib olish uchun kredit olishdi."
+      ]
     },
     {
       "w": "долг",
@@ -186,7 +238,11 @@
         "Mening qarzim yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я верну тебе долг, когда получу зарплату.",
+        "Maosh olganimda qarzimni qaytaraman."
+      ]
     },
     {
       "w": "зарплата",
@@ -199,7 +255,11 @@
         "Mening maoshim yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На новой работе зарплата будет больше, чем на старой.",
+        "Yangi ishda maosh eskisidagidan ko'proq bo'ladi."
+      ]
     },
     {
       "w": "пенсия",
@@ -212,7 +272,11 @@
         "Buvim pensiya oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка вышел на пенсию и теперь много времени проводит в саду.",
+        "Bobom pensiyaga chiqdi va endi bog'da ko'p vaqt o'tkazadi."
+      ]
     },
     {
       "w": "стипендия",
@@ -225,7 +289,11 @@
         "Talabaning stipendiyasi kichik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если хорошо сдашь экзамены, будешь получать стипендию.",
+        "Imtihonlarni yaxshi topshirsang, stipendiya olasan."
+      ]
     },
     {
       "w": "налог",
@@ -238,7 +306,11 @@
         "Biz soliq to'laymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый год мы должны платить налог за квартиру.",
+        "Har yili kvartira uchun soliq to'lashimiz kerak."
+      ]
     },
     {
       "w": "сумма",
@@ -251,7 +323,11 @@
         "Bu katta summa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не помню, какую сумму я перевёл брату.",
+        "Akamga qancha summa o'tkazganimni eslay olmayman."
+      ]
     },
     {
       "w": "перевод",
@@ -264,7 +340,11 @@
         "Men pul o'tkazmasini kutyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перевод из Москвы придёт только через два дня.",
+        "Moskvadan pul o'tkazmasi faqat ikki kundan keyin keladi."
+      ]
     },
     {
       "w": "доход",
@@ -279,6 +359,10 @@
       "syn": [],
       "ant": [
         "расход"
+      ],
+      "a2": [
+        "Когда доход вырос, семья смогла купить новую квартиру.",
+        "Daromad oshganda, oila yangi kvartira sotib ola oldi."
       ]
     },
     {
@@ -292,7 +376,11 @@
         "Bolaning kopilkasi bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын положил в копилку все деньги, которые ему дали на праздник.",
+        "O'g'lim bayramda berilgan barcha pullarni kopilkaga soldi."
+      ]
     },
     {
       "w": "клиент",
@@ -305,7 +393,11 @@
         "Mijoz bankda kutyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сотрудник банка вежливо ответил на все вопросы клиента.",
+        "Bank xodimi mijozning barcha savollariga xushmuomalalik bilan javob berdi."
+      ]
     },
     {
       "w": "обмен",
@@ -318,7 +410,11 @@
         "Bu yerda valyuta almashtirish bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В аэропорту обмен валюты стоит дороже, чем в городе.",
+        "Aeroportda valyuta almashtirish shahardagidan qimmatroq."
+      ]
     },
     {
       "w": "штраф",
@@ -331,7 +427,11 @@
         "Bu katta jarima."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа заплатил штраф, потому что ехал слишком быстро.",
+        "Dadam juda tez yurgani uchun jarima to'ladi."
+      ]
     },
     {
       "w": "оплата",
@@ -344,7 +444,11 @@
         "To'lov karta orqali, iltimos."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Оплата за квартиру должна прийти до десятого числа.",
+        "Kvartira uchun to'lov o'ninchi sanagacha kelishi kerak."
+      ]
     },
     {
       "w": "вклад",
@@ -357,7 +461,11 @@
         "Onamning bankda omonati bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама открыла вклад, чтобы накопить на учёбу сына.",
+        "Onam o'g'lining o'qishi uchun pul yig'ish maqsadida omonat ochdi."
+      ]
     },
     {
       "w": "пин-код",
@@ -370,7 +478,11 @@
         "Men PIN-kodni unutdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Никому не говори пин-код от своей карты.",
+        "Kartangning PIN-kodini hech kimga aytma."
+      ]
     },
     {
       "w": "услуга",
@@ -383,7 +495,11 @@
         "Bu pullik xizmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Банк предлагает новую услугу для студентов.",
+        "Bank talabalar uchun yangi xizmat taklif qilmoqda."
+      ]
     },
     {
       "w": "валюта",
@@ -396,7 +512,11 @@
         "Bu yerda qaysi valyuta?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В какой валюте ты будешь платить за гостиницу?",
+        "Mehmonxona uchun qaysi valyutada to'laysan?"
+      ]
     },
     {
       "w": "банковский",
@@ -408,7 +528,11 @@
         "Bu mening bank hisobim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для зарплаты мне нужно дать номер банковского счёта.",
+        "Maosh uchun bank hisobi raqamini berishim kerak."
+      ]
     },
     {
       "w": "богатый",
@@ -422,6 +546,10 @@
       "syn": [],
       "ant": [
         "бедный"
+      ],
+      "a2": [
+        "Он стал богатым, но остался простым и добрым человеком.",
+        "U boy bo'ldi, lekin oddiy va mehribon inson bo'lib qoldi."
       ]
     },
     {
@@ -436,6 +564,10 @@
       "syn": [],
       "ant": [
         "богатый"
+      ],
+      "a2": [
+        "Раньше этот район был бедным, а теперь здесь много новых домов.",
+        "Oldin bu tuman kambag'al edi, endi esa bu yerda ko'p yangi uylar bor."
       ]
     },
     {
@@ -450,6 +582,10 @@
       "syn": [],
       "ant": [
         "платный"
+      ],
+      "a2": [
+        "В выходные в парке будет бесплатный концерт.",
+        "Dam olish kunlari bog'da bepul konsert bo'ladi."
       ]
     },
     {
@@ -464,6 +600,10 @@
       "syn": [],
       "ant": [
         "бесплатный"
+      ],
+      "a2": [
+        "Платная парковка возле вокзала стоит недорого.",
+        "Vokzal yonidagi pullik avtoturargoh arzon turadi."
       ]
     },
     {
@@ -476,7 +616,11 @@
         "Bu pul o'tkazmasi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка получила денежный перевод от внука из Казани.",
+        "Buvim Qozondagi nevarasidan pul o'tkazmasini oldi."
+      ]
     },
     {
       "w": "копить",
@@ -509,7 +653,11 @@
           "копило",
           "копили"
         ]
-      }
+      },
+      "a2": [
+        "Нигора начала копить деньги, чтобы поехать на море.",
+        "Nigora dengizga borish uchun pul yig'a boshladi."
+      ]
     },
     {
       "w": "накопить",
@@ -550,7 +698,11 @@
             "ular yig'ib qo'yadilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "За год Алишер смог накопить на новый ноутбук.",
+        "Bir yilda Alisher yangi noutbuk uchun pul yig'ib oldi."
+      ]
     },
     {
       "w": "тратить",
@@ -584,7 +736,11 @@
           "тратило",
           "тратили"
         ]
-      }
+      },
+      "a2": [
+        "Не надо тратить все деньги в первый день отпуска.",
+        "Ta'tilning birinchi kunida hamma pulni sarflamaslik kerak."
+      ]
     },
     {
       "w": "потратить",
@@ -615,7 +771,11 @@
           "потратило",
           "потратили"
         ]
-      }
+      },
+      "a2": [
+        "На подарки к празднику мы потратили больше, чем думали.",
+        "Bayram sovg'alariga o'ylagandan ko'proq sarfladik."
+      ]
     },
     {
       "w": "обменять",
@@ -646,7 +806,11 @@
           "обменяло",
           "обменяли"
         ]
-      }
+      },
+      "a2": [
+        "Где можно обменять доллары по хорошему курсу?",
+        "Dollarlarni qayerda yaxshi kurs bo'yicha almashtirish mumkin?"
+      ]
     },
     {
       "w": "снимать",
@@ -677,7 +841,11 @@
           "снимало",
           "снимали"
         ]
-      }
+      },
+      "a2": [
+        "Я не люблю снимать деньги в банкомате ночью.",
+        "Kechasi bankomatdan pul yechishni yoqtirmayman."
+      ]
     },
     {
       "w": "снять",
@@ -708,7 +876,11 @@
           "сняло",
           "сняли"
         ]
-      }
+      },
+      "a2": [
+        "Перед поездкой на базар мне нужно снять наличные.",
+        "Bozorga borishdan oldin naqd pul yechib olishim kerak."
+      ]
     },
     {
       "w": "перевести",
@@ -739,7 +911,11 @@
           "перевело",
           "перевели"
         ]
-      }
+      },
+      "a2": [
+        "Я переведу тебе деньги, как только приду домой.",
+        "Uyga kelishim bilan senga pul o'tkazaman."
+      ]
     },
     {
       "w": "занимать",
@@ -770,7 +946,11 @@
           "занимало",
           "занимали"
         ]
-      }
+      },
+      "a2": [
+        "Папа говорит, что лучше не занимать деньги у друзей.",
+        "Dadam do'stlardan qarz olmagan yaxshiroq deydi."
+      ]
     },
     {
       "w": "занять",
@@ -801,7 +981,11 @@
           "заняло",
           "заняли"
         ]
-      }
+      },
+      "a2": [
+        "Мне пришлось занять деньги у брата, чтобы заплатить за учёбу.",
+        "O'qish uchun to'lash maqsadida akamdan qarz olishga majbur bo'ldim."
+      ]
     },
     {
       "w": "заработать",
@@ -832,7 +1016,11 @@
           "заработало",
           "заработали"
         ]
-      }
+      },
+      "a2": [
+        "Летом студенты хотят заработать немного денег на каникулы.",
+        "Yozda talabalar ta'til uchun biroz pul ishlab topmoqchi."
+      ]
     },
     {
       "w": "экономить",
@@ -865,7 +1053,11 @@
           "экономило",
           "экономили"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы копим на квартиру, приходится экономить на всём.",
+        "Kvartira uchun pul yig'ayotganimizda hamma narsada tejashga to'g'ri keladi."
+      ]
     },
     {
       "w": "оплатить",
@@ -896,7 +1088,11 @@
           "оплатило",
           "оплатили"
         ]
-      }
+      },
+      "a2": [
+        "Квартиру нужно оплатить до конца месяца.",
+        "Kvartira uchun oy oxirigacha to'lash kerak."
+      ]
     },
     {
       "w": "одолжить",
@@ -927,7 +1123,11 @@
           "одолжило",
           "одолжили"
         ]
-      }
+      },
+      "a2": [
+        "Ты не можешь одолжить мне немного денег до пятницы?",
+        "Jumagacha menga biroz pul qarz berolmaysanmi?"
+      ]
     },
     {
       "w": "кредитная карта",
@@ -940,7 +1140,11 @@
         "Menda kredit karta bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С кредитной картой легко потратить больше, чем нужно.",
+        "Kredit karta bilan keragidan ko'proq sarflab qo'yish oson."
+      ]
     },
     {
       "w": "банковский счёт",
@@ -953,7 +1157,11 @@
         "Men bank hisobi ochdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стипендию переводят прямо на банковский счёт студента.",
+        "Stipendiya to'g'ridan-to'g'ri talabaning bank hisobiga o'tkaziladi."
+      ]
     },
     {
       "w": "остаток",
@@ -966,7 +1174,11 @@
         "Kartada qancha qoldiq bor?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После покупки на карте остался небольшой остаток.",
+        "Xariddan keyin kartada ozgina qoldiq qoldi."
+      ]
     },
     {
       "w": "комиссия",
@@ -979,7 +1191,11 @@
         "Bank kichik komissiya oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За перевод в другой банк придётся заплатить комиссию.",
+        "Boshqa bankka o'tkazma uchun komissiya to'lashga to'g'ri keladi."
+      ]
     },
     {
       "w": "ипотека",
@@ -992,7 +1208,11 @@
         "Ular kvartirani ipotekaga sotib oldilar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ипотека помогла молодой семье купить своё жильё.",
+        "Ipoteka yosh oilaga o'z uyini sotib olishga yordam berdi."
+      ]
     },
     {
       "w": "заём",
@@ -1007,7 +1227,11 @@
       "syn": [
         "кредит"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фермер взял заём в банке, чтобы купить трактор.",
+        "Fermer traktor sotib olish uchun bankdan qarz oldi."
+      ]
     },
     {
       "w": "сбережения",
@@ -1020,7 +1244,11 @@
         "Barcha jamg'armalar bankda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Они потратили все сбережения на свадьбу сына.",
+        "Ular barcha jamg'armalarini o'g'lining to'yiga sarflashdi."
+      ]
     },
     {
       "w": "бюджет",
@@ -1033,7 +1261,11 @@
         "Bizning byudjetimiz kichik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы составили бюджет на месяц, чтобы меньше тратить.",
+        "Kamroq sarflash uchun bir oylik byudjet tuzdik."
+      ]
     },
     {
       "w": "расход",
@@ -1048,6 +1280,10 @@
       "syn": [],
       "ant": [
         "доход"
+      ],
+      "a2": [
+        "В этом месяце расходы были больше, чем доходы.",
+        "Bu oy xarajatlar daromaddan ko'p bo'ldi."
       ]
     },
     {
@@ -1061,7 +1297,11 @@
         "Sizda mayda pul bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Водитель попросил мелочь, потому что у него не было сдачи.",
+        "Haydovchi mayda pul so'radi, chunki unda qaytim yo'q edi."
+      ]
     },
     {
       "w": "сейф",
@@ -1074,7 +1314,11 @@
         "Pul seyfda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостинице документы лучше держать в сейфе.",
+        "Mehmonxonada hujjatlarni seyfda saqlagan yaxshiroq."
+      ]
     },
     {
       "w": "обменный пункт",
@@ -1087,7 +1331,11 @@
         "Ayirboshlash shoxobchasi bank yonida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обменный пункт закрылся, поэтому мы не смогли поменять деньги.",
+        "Valyuta ayirboshlash shoxobchasi yopildi, shuning uchun pulni almashtira olmadik."
+      ]
     },
     {
       "w": "курс валют",
@@ -1100,7 +1348,11 @@
         "Bugun valyuta kursi yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед поездкой я всегда проверяю курс валют в интернете.",
+        "Safar oldidan har doim internetda valyuta kursini tekshiraman."
+      ]
     },
     {
       "w": "выписка",
@@ -1113,7 +1365,11 @@
         "Menga bankdan hisob ko'chirmasi kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для визы мне нужна выписка с банковского счёта.",
+        "Viza uchun menga bank hisobidan ko'chirma kerak."
+      ]
     },
     {
       "w": "платёж",
@@ -1128,7 +1384,11 @@
       "syn": [
         "оплата"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если платёж не пройдёт, банк пришлёт сообщение.",
+        "Agar to'lov o'tmasa, bank xabar yuboradi."
+      ]
     },
     {
       "w": "взнос",
@@ -1141,7 +1401,11 @@
         "Birinchi badal yuz dollar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый месяц мы делаем взнос за квартиру.",
+        "Har oy kvartira uchun badal to'laymiz."
+      ]
     },
     {
       "w": "депозит",
@@ -1156,7 +1420,11 @@
       "syn": [
         "вклад"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Деньги на депозите приносят небольшой доход каждый месяц.",
+        "Depozitdagi pul har oy ozgina daromad keltiradi."
+      ]
     },
     {
       "w": "кешбэк",
@@ -1169,7 +1437,11 @@
         "Bu karta keshbek beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С этой картой я получаю кешбэк за все покупки в супермаркете.",
+        "Bu karta bilan supermarketdagi barcha xaridlar uchun keshbek olaman."
+      ]
     },
     {
       "w": "должник",
@@ -1182,7 +1454,11 @@
         "U mening qarzdorim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Банк звонит должникам, которые не платят вовремя.",
+        "Bank o'z vaqtida to'lamaydigan qarzdorlarga qo'ng'iroq qiladi."
+      ]
     },
     {
       "w": "финансы",
@@ -1195,7 +1471,11 @@
         "U moliyani yaxshi biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В семье финансами занимается мама, потому что она лучше считает.",
+        "Oilada moliya bilan onam shug'ullanadi, chunki u yaxshiroq hisoblaydi."
+      ]
     },
     {
       "w": "лимит",
@@ -1208,7 +1488,11 @@
         "Kartada limit bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не смог снять больше денег, потому что дневной лимит закончился.",
+        "Ko'proq pul yecha olmadim, chunki kunlik limit tugadi."
+      ]
     },
     {
       "w": "богатство",
@@ -1223,6 +1507,10 @@
       "syn": [],
       "ant": [
         "бедность"
+      ],
+      "a2": [
+        "Дедушка говорит, что дети — самое большое богатство.",
+        "Bobom bolalar eng katta boylik deydi."
       ]
     },
     {
@@ -1238,6 +1526,10 @@
       "syn": [],
       "ant": [
         "богатство"
+      ],
+      "a2": [
+        "После войны многие семьи жили в бедности.",
+        "Urushdan keyin ko'p oilalar kambag'allikda yashagan."
       ]
     },
     {
@@ -1253,6 +1545,10 @@
       "syn": [],
       "ant": [
         "богач"
+      ],
+      "a2": [
+        "Возле мечети нищий попросил у нас немного денег.",
+        "Masjid yonida gado bizdan biroz pul so'radi."
       ]
     },
     {
@@ -1268,6 +1564,10 @@
       "syn": [],
       "ant": [
         "нищий"
+      ],
+      "a2": [
+        "В сказке бедный парень стал богачом благодаря своему уму.",
+        "Ertakda kambag'al yigit aqli tufayli boy odamga aylandi."
       ]
     },
     {
@@ -1281,7 +1581,11 @@
         "Mening qo'shnim millioner."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он мечтает стать миллионером, но пока работает таксистом.",
+        "U millioner bo'lishni orzu qiladi, lekin hozircha taksichi bo'lib ishlaydi."
+      ]
     },
     {
       "w": "премия",
@@ -1294,7 +1598,11 @@
         "Men mukofot puli oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В конце года всем сотрудникам дали премию за хорошую работу.",
+        "Yil oxirida barcha xodimlarga yaxshi ish uchun mukofot puli berildi."
+      ]
     },
     {
       "w": "аванс",
@@ -1307,7 +1615,11 @@
         "Ertaga bizga avans berishadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аванс нам платят пятнадцатого числа каждого месяца.",
+        "Bizga avans har oyning o'n beshinchi sanasida to'lanadi."
+      ]
     },
     {
       "w": "пособие",
@@ -1320,7 +1632,11 @@
         "U nafaqa oladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда родился ребёнок, семья стала получать пособие.",
+        "Bola tug'ilganda oila nafaqa ola boshladi."
+      ]
     },
     {
       "w": "терминал",
@@ -1333,7 +1649,11 @@
         "Karta bilan terminal orqali to'lang."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Терминал в магазине не работал, поэтому пришлось платить наличными.",
+        "Do'kondagi terminal ishlamadi, shuning uchun naqd pul bilan to'lashga to'g'ri keldi."
+      ]
     },
     {
       "w": "стоимость",
@@ -1348,7 +1668,11 @@
       "syn": [
         "цена"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Стоимость билетов летом выше, чем зимой.",
+        "Yozda chiptalar narxi qishdagidan yuqori."
+      ]
     },
     {
       "w": "финансовый",
@@ -1360,7 +1684,11 @@
         "Uning moliyaviy muammolari bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы избежать финансовых проблем, нужно планировать расходы.",
+        "Moliyaviy muammolardan qochish uchun xarajatlarni rejalashtirish kerak."
+      ]
     },
     {
       "w": "безналичный",
@@ -1372,7 +1700,11 @@
         "Men naqd pulsiz to'lovni yoqtiraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сейчас безналичная оплата есть почти в каждом магазине Ташкента.",
+        "Hozir Toshkentning deyarli har bir do'konida naqd pulsiz to'lov bor."
+      ]
     },
     {
       "w": "фальшивый",
@@ -1384,7 +1716,11 @@
         "Bu qalbaki kupyura."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кассир сразу увидел, что купюра фальшивая.",
+        "Kassir pul qog'ozi qalbaki ekanini darhol ko'rdi."
+      ]
     },
     {
       "w": "валютный",
@@ -1396,7 +1732,11 @@
         "Men valyuta hisobi ochdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы получать доллары из-за границы, я открыл валютный счёт.",
+        "Chet eldan dollar olish uchun valyuta hisobi ochdim."
+      ]
     },
     {
       "w": "бесплатно",
@@ -1410,6 +1750,10 @@
       "syn": [],
       "ant": [
         "платно"
+      ],
+      "a2": [
+        "Студенты могут посещать этот музей бесплатно по средам.",
+        "Talabalar bu muzeyga chorshanba kunlari bepul kirishlari mumkin."
       ]
     },
     {
@@ -1424,6 +1768,10 @@
       "syn": [],
       "ant": [
         "бесплатно"
+      ],
+      "a2": [
+        "Раньше здесь можно было парковаться бесплатно, а теперь только платно.",
+        "Oldin bu yerda bepul to'xtash mumkin edi, endi esa faqat pullik."
       ]
     },
     {
@@ -1455,7 +1803,11 @@
           "разменяло",
           "разменяли"
         ]
-      }
+      },
+      "a2": [
+        "Можете разменять мне сто тысяч, мне нужно заплатить за такси?",
+        "Menga yuz mingni maydalab bera olasizmi, taksiga to'lashim kerak?"
+      ]
     },
     {
       "w": "пересчитать",
@@ -1486,7 +1838,11 @@
           "пересчитало",
           "пересчитали"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как уйти из банка, обязательно пересчитай деньги.",
+        "Bankdan ketishdan oldin pulni albatta qayta sanab chiq."
+      ]
     },
     {
       "w": "дорожать",
@@ -1519,7 +1875,11 @@
           "дорожало",
           "дорожали"
         ]
-      }
+      },
+      "a2": [
+        "Фрукты зимой дорожают, потому что их привозят издалека.",
+        "Qishda mevalar qimmatlashadi, chunki ularni uzoqdan olib kelishadi."
+      ]
     },
     {
       "w": "подорожать",
@@ -1550,7 +1910,11 @@
           "подорожало",
           "подорожали"
         ]
-      }
+      },
+      "a2": [
+        "За один год проезд в метро подорожал на тысячу сумов.",
+        "Bir yilda metroda yo'l haqi ming so'mga qimmatlashdi."
+      ]
     },
     {
       "w": "пополнить",
@@ -1581,7 +1945,11 @@
           "пополнило",
           "пополнили"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл пополнить карту, и в магазине не хватило денег.",
+        "Kartani to'ldirishni unutibman va do'konda pul yetmadi."
+      ]
     },
     {
       "w": "пополнять",
@@ -1612,7 +1980,11 @@
           "пополняло",
           "пополняли"
         ]
-      }
+      },
+      "a2": [
+        "Мама каждую неделю пополняет мне баланс телефона.",
+        "Onam har hafta menga telefon balansini to'ldirib beradi."
+      ]
     },
     {
       "w": "сэкономить",
@@ -1645,7 +2017,11 @@
           "сэкономило",
           "сэкономили"
         ]
-      }
+      },
+      "a2": [
+        "Если будем готовить дома, сможем сэкономить много денег.",
+        "Agar uyda ovqat pishirsak, ko'p pul tejay olamiz."
+      ]
     },
     {
       "w": "одалживать",
@@ -1676,7 +2052,11 @@
           "одалживало",
           "одалживали"
         ]
-      }
+      },
+      "a2": [
+        "Я больше не буду одалживать ему деньги, потому что он не возвращает.",
+        "Endi unga qarz bermayman, chunki u qaytarmaydi."
+      ]
     },
     {
       "w": "оплачивать",
@@ -1707,7 +2087,11 @@
           "оплачивало",
           "оплачивали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый месяц я оплачиваю интернет через приложение.",
+        "Har oy internet uchun ilova orqali to'layman."
+      ]
     },
     {
       "w": "расплачиваться",
@@ -1738,7 +2122,11 @@
           "расплачивалось",
           "расплачивались"
         ]
-      }
+      },
+      "a2": [
+        "В этом кафе можно расплачиваться и картой, и наличными.",
+        "Bu kafeda ham karta, ham naqd pul bilan hisob-kitob qilish mumkin."
+      ]
     },
     {
       "w": "расплатиться",
@@ -1769,7 +2157,11 @@
           "расплатилось",
           "расплатились"
         ]
-      }
+      },
+      "a2": [
+        "После ужина Алишер расплатился за всех друзей.",
+        "Kechki ovqatdan keyin Alisher barcha do'stlari uchun to'ladi."
+      ]
     },
     {
       "w": "погасить",
@@ -1800,7 +2192,11 @@
           "погасило",
           "погасили"
         ]
-      }
+      },
+      "a2": [
+        "Через два года мы сможем погасить ипотеку.",
+        "Ikki yildan keyin ipotekani to'lab yopa olamiz."
+      ]
     },
     {
       "w": "откладывать",
@@ -1831,7 +2227,11 @@
           "откладывало",
           "откладывали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый месяц Нигора откладывает часть зарплаты на путешествия.",
+        "Nigora har oy maoshining bir qismini sayohat uchun yig'ib qo'yadi."
+      ]
     },
     {
       "w": "отложить",
@@ -1862,7 +2262,11 @@
           "отложило",
           "отложили"
         ]
-      }
+      },
+      "a2": [
+        "Если хочешь купить машину, нужно отложить деньги заранее.",
+        "Agar mashina sotib olmoqchi bo'lsang, pulni oldindan yig'ib qo'yish kerak."
+      ]
     }
   ],
   "extra": {

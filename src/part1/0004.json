@@ -15,7 +15,11 @@
         "Bu mening uyim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дом, в котором мы живём, построил мой дедушка.",
+        "Biz yashayotgan uyni bobom qurgan."
+      ]
     },
     {
       "w": "квартира",
@@ -28,7 +32,11 @@
         "Kvartira juda yorug'."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы хотим купить квартиру ближе к центру, но там дороже.",
+        "Markazga yaqinroq kvartira sotib olmoqchimiz, lekin u yerda qimmatroq."
+      ]
     },
     {
       "w": "комната",
@@ -41,7 +49,11 @@
         "Bu mening xonam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя комната больше, чем комната брата, но в ней меньше света.",
+        "Mening xonam akamning xonasidan kattaroq, lekin unda yorug'lik kamroq."
+      ]
     },
     {
       "w": "кухня",
@@ -54,7 +66,11 @@
         "Onam oshxonada."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером вся семья собирается на кухне, чтобы пить чай.",
+        "Kechqurun butun oila choy ichish uchun oshxonaga yig'iladi."
+      ]
     },
     {
       "w": "спальня",
@@ -67,7 +83,11 @@
         "Yotoqxona juda shinam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В новой квартире у детей будет своя спальня.",
+        "Yangi kvartirada bolalarning o'z yotoqxonasi bo'ladi."
+      ]
     },
     {
       "w": "стол",
@@ -80,7 +100,11 @@
         "Kitob stol ustida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама попросила меня поставить тарелки на стол перед ужином.",
+        "Onam kechki ovqatdan oldin likopchalarni stolga qo'yishimni so'radi."
+      ]
     },
     {
       "w": "стул",
@@ -93,7 +117,11 @@
         "Stulga o'tiring."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гостей было много, поэтому мы принесли стулья от соседей.",
+        "Mehmonlar ko'p edi, shuning uchun qo'shnilardan stullar olib keldik."
+      ]
     },
     {
       "w": "кровать",
@@ -106,7 +134,11 @@
         "Karavot juda qulay."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили новую кровать, потому что старая сломалась.",
+        "Biz yangi karavot sotib oldik, chunki eskisi sinib qoldi."
+      ]
     },
     {
       "w": "окно",
@@ -119,7 +151,11 @@
         "Iltimos, derazani oching."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из моего окна видно горы, когда погода хорошая.",
+        "Havo yaxshi bo'lganda derazamdan tog'lar ko'rinadi."
+      ]
     },
     {
       "w": "дверь",
@@ -132,7 +168,11 @@
         "Eshikni yop!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кто-то постучал в дверь, когда мы ужинали.",
+        "Biz kechki ovqat qilayotganimizda kimdir eshikni taqillatdi."
+      ]
     },
     {
       "w": "спать",
@@ -165,7 +205,11 @@
           "спали"
         ],
         "uz": "uxlamoq"
-      }
+      },
+      "a2": [
+        "Вчера я лёг спать поздно, потому что смотрел футбол.",
+        "Kecha futbol ko'rganim uchun kech uxlagani yotdim."
+      ]
     },
     {
       "w": "убирать",
@@ -196,7 +240,11 @@
           "убирали"
         ],
         "uz": "yig'ishtirmoq"
-      }
+      },
+      "a2": [
+        "По субботам мы всей семьёй убираем квартиру.",
+        "Shanba kunlari butun oila bo'lib kvartirani tozalaymiz."
+      ]
     },
     {
       "w": "мыть",
@@ -227,7 +275,11 @@
           "мыли"
         ],
         "uz": "yuvmoq"
-      }
+      },
+      "a2": [
+        "После обеда моя очередь мыть посуду, а брат вытирает стол.",
+        "Tushlikdan keyin idish yuvish mening navbatim, akam esa stolni artadi."
+      ]
     },
     {
       "w": "открывать",
@@ -260,7 +312,11 @@
           "открывали"
         ],
         "uz": "ochmoq"
-      }
+      },
+      "a2": [
+        "Не открывай окно, потому что на улице очень холодно.",
+        "Derazani ochma, chunki tashqarida juda sovuq."
+      ]
     },
     {
       "w": "закрывать",
@@ -293,7 +349,11 @@
           "закрывали"
         ],
         "uz": "yopmoq"
-      }
+      },
+      "a2": [
+        "Магазин на первом этаже закрывают в десять часов вечера.",
+        "Birinchi qavatdagi do'konni kechqurun soat o'nda yopishadi."
+      ]
     },
     {
       "w": "большой",
@@ -307,6 +367,10 @@
       "syn": [],
       "ant": [
         "маленький"
+      ],
+      "a2": [
+        "Раньше у нас была маленькая квартира, а теперь большой дом.",
+        "Ilgari kichkina kvartiramiz bor edi, endi esa katta uyimiz bor."
       ]
     },
     {
@@ -321,6 +385,10 @@
       "syn": [],
       "ant": [
         "большой"
+      ],
+      "a2": [
+        "Кухня маленькая, но мы поставили туда большой холодильник.",
+        "Oshxona kichkina, lekin biz u yerga katta muzlatgich qo'ydik."
       ]
     },
     {
@@ -335,6 +403,10 @@
       "syn": [],
       "ant": [
         "грязный"
+      ],
+      "a2": [
+        "Когда гости пришли, в доме уже было чисто и красиво.",
+        "Mehmonlar kelganda uyda allaqachon toza va chiroyli edi."
       ]
     },
     {
@@ -349,6 +421,10 @@
       "syn": [],
       "ant": [
         "неудобный"
+      ],
+      "a2": [
+        "Это кресло удобнее, чем диван, поэтому папа всегда сидит в нём.",
+        "Bu kreslo divandan qulayroq, shuning uchun dadam doim unda o'tiradi."
       ]
     },
     {
@@ -361,7 +437,11 @@
         "Men hozir uydaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я весь день был дома, потому что шёл сильный дождь.",
+        "Kecha kuchli yomg'ir yog'gani uchun kun bo'yi uyda bo'ldim."
+      ]
     },
     {
       "w": "этаж",
@@ -374,7 +454,11 @@
         "Men beshinchi qavatda yashayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша квартира на девятом этаже, поэтому лифт очень нужен.",
+        "Kvartiramiz to'qqizinchi qavatda, shuning uchun lift juda zarur."
+      ]
     },
     {
       "w": "лестница",
@@ -387,7 +471,11 @@
         "Zinapoya juda tor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лифт не работал, и нам пришлось подниматься по лестнице.",
+        "Lift ishlamadi va biz zinapoyadan ko'tarilishga majbur bo'ldik."
+      ]
     },
     {
       "w": "лифт",
@@ -400,7 +488,11 @@
         "Lift ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я застрял в лифте и ждал мастера полчаса.",
+        "Kecha liftda qolib ketdim va ustani yarim soat kutdim."
+      ]
     },
     {
       "w": "балкон",
@@ -413,7 +505,11 @@
         "Balkonda gullar bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы пьём чай на балконе и смотрим на город.",
+        "Yozda balkonda choy ichib, shaharni tomosha qilamiz."
+      ]
     },
     {
       "w": "стена",
@@ -426,7 +522,11 @@
         "Bu devor oq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы повесили на стену фотографии всей нашей семьи.",
+        "Devorga butun oilamizning suratlarini osdik."
+      ]
     },
     {
       "w": "пол",
@@ -441,6 +541,10 @@
       "syn": [],
       "ant": [
         "потолок"
+      ],
+      "a2": [
+        "Мама попросила не ходить по полу, потому что она его помыла.",
+        "Onam polni yuvgani uchun ustidan yurmaslikni so'radi."
       ]
     },
     {
@@ -456,6 +560,10 @@
       "syn": [],
       "ant": [
         "пол"
+      ],
+      "a2": [
+        "В старых домах потолок выше, чем в новых.",
+        "Eski uylarda shift yangilarnikidan balandroq."
       ]
     },
     {
@@ -469,7 +577,11 @@
         "Uyning tomi qizil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После дождя крыша протекла, и папа вызвал мастера.",
+        "Yomg'irdan keyin tom chakka o'tkazdi va dadam ustani chaqirdi."
+      ]
     },
     {
       "w": "шкаф",
@@ -482,7 +594,11 @@
         "Kiyimlar shkafda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил зимнюю одежду в шкаф, потому что уже весна.",
+        "Bahor kelgani uchun qishki kiyimlarni shkafga solib qo'ydim."
+      ]
     },
     {
       "w": "диван",
@@ -495,7 +611,11 @@
         "Dadam divanda o'tiribdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером папа заснул на диване, пока смотрел новости.",
+        "Kechqurun dadam yangiliklarni ko'rayotib divanda uxlab qoldi."
+      ]
     },
     {
       "w": "кресло",
@@ -508,7 +628,11 @@
         "Bu mening sevimli kreslom."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка любит читать газету в старом кресле у окна.",
+        "Bobom deraza yonidagi eski kresloda gazeta o'qishni yaxshi ko'radi."
+      ]
     },
     {
       "w": "полка",
@@ -521,7 +645,11 @@
         "Kitoblar javonda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа повесил новую полку, и я поставил на неё свои книги.",
+        "Dadam yangi javon osdi va men unga kitoblarimni qo'ydim."
+      ]
     },
     {
       "w": "лампа",
@@ -534,7 +662,11 @@
         "Stol ustida chiroq turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужна новая лампа, потому что вечером трудно читать.",
+        "Menga yangi chiroq kerak, chunki kechqurun o'qish qiyin."
+      ]
     },
     {
       "w": "холодильник",
@@ -547,7 +679,11 @@
         "Sut muzlatgichda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Положи мясо в холодильник, а то оно испортится.",
+        "Go'shtni muzlatgichga qo'y, aks holda u buziladi."
+      ]
     },
     {
       "w": "телевизор",
@@ -560,7 +696,11 @@
         "Biz televizor ko'ryapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше мы смотрели телевизор каждый вечер, а теперь редко.",
+        "Ilgari har kecha televizor ko'rardik, endi esa kamdan-kam ko'ramiz."
+      ]
     },
     {
       "w": "ковёр",
@@ -573,7 +713,11 @@
         "Polda katta gilam bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка подарила нам красивый ковёр, который она купила в Хиве.",
+        "Buvim bizga Xivadan sotib olgan chiroyli gilamini sovg'a qildi."
+      ]
     },
     {
       "w": "подушка",
@@ -586,7 +730,11 @@
         "Bu yostiq juda yumshoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне трудно спать в гостинице, потому что там жёсткие подушки.",
+        "Mehmonxonada uxlash menga qiyin, chunki u yerda yostiqlar qattiq."
+      ]
     },
     {
       "w": "одеяло",
@@ -599,7 +747,11 @@
         "Bu issiq ko'rpa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой ночью холодно, поэтому мама дала мне тёплое одеяло.",
+        "Qishda kechasi sovuq, shuning uchun onam menga issiq ko'rpa berdi."
+      ]
     },
     {
       "w": "ключ",
@@ -612,7 +764,11 @@
         "Kvartiraning kaliti qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я потерял ключ от квартиры и ждал маму у двери.",
+        "Kvartira kalitini yo'qotib qo'ydim va onamni eshik oldida kutdim."
+      ]
     },
     {
       "w": "гостиная",
@@ -625,7 +781,11 @@
         "Mehmonlar mehmonxonada o'tirishibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостиной мы поставили большой стол для праздников.",
+        "Mehmonxonaga bayramlar uchun katta stol qo'ydik."
+      ]
     },
     {
       "w": "сосед",
@@ -638,7 +798,11 @@
         "Qo'shnim juda mehribon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш сосед помог нам перенести мебель на пятый этаж.",
+        "Qo'shnimiz bizga mebelni beshinchi qavatga olib chiqishga yordam berdi."
+      ]
     },
     {
       "w": "домой",
@@ -650,7 +814,11 @@
         "Men uyga ketyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я вернулся домой, вся семья уже спала.",
+        "Uyga qaytganimda butun oila allaqachon uxlayotgan edi."
+      ]
     },
     {
       "w": "стирать",
@@ -681,7 +849,11 @@
           "стирало",
           "стирали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше бабушка стирала бельё руками, а теперь у неё есть машина.",
+        "Ilgari buvim kirni qo'lda yuvardi, endi esa uning kir yuvish mashinasi bor."
+      ]
     },
     {
       "w": "гладить",
@@ -712,7 +884,11 @@
           "гладило",
           "гладили"
         ]
-      }
+      },
+      "a2": [
+        "Вечером я буду гладить рубашки, которые надену на работу.",
+        "Kechqurun ishga kiyadigan ko'ylaklarimni dazmollayman."
+      ]
     },
     {
       "w": "включать",
@@ -745,7 +921,11 @@
           "включало",
           "включали"
         ]
-      }
+      },
+      "a2": [
+        "Летом мы включаем кондиционер, потому что в квартире жарко.",
+        "Yozda konditsionerni yoqamiz, chunki kvartirada issiq."
+      ]
     },
     {
       "w": "выключать",
@@ -778,7 +958,11 @@
           "выключало",
           "выключали"
         ]
-      }
+      },
+      "a2": [
+        "Не забывай выключать свет, когда уходишь из комнаты.",
+        "Xonadan chiqayotganingda chiroqni o'chirishni unutma."
+      ]
     },
     {
       "w": "переезжать",
@@ -809,7 +993,11 @@
           "переезжало",
           "переезжали"
         ]
-      }
+      },
+      "a2": [
+        "Мы не хотим переезжать, потому что нам нравятся соседи.",
+        "Biz ko'chishni xohlamaymiz, chunki qo'shnilar bizga yoqadi."
+      ]
     },
     {
       "w": "пылесосить",
@@ -840,7 +1028,11 @@
           "пылесосило",
           "пылесосили"
         ]
-      }
+      },
+      "a2": [
+        "Перед приходом гостей мне нужно пылесосить все ковры.",
+        "Mehmonlar kelishidan oldin barcha gilamlarni changyutgich bilan tozalashim kerak."
+      ]
     },
     {
       "w": "уютный",
@@ -852,7 +1044,11 @@
         "Bizning kvartiramiz shinam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы нашли уютное кафе, где можно спокойно посидеть вечером.",
+        "Kechqurun bemalol o'tirish mumkin bo'lgan shinam kafe topdik."
+      ]
     },
     {
       "w": "грязный",
@@ -866,6 +1062,10 @@
       "syn": [],
       "ant": [
         "чистый"
+      ],
+      "a2": [
+        "После футбола мальчик пришёл домой в грязной одежде.",
+        "Futboldan keyin bola uyga kir kiyimda keldi."
       ]
     },
     {
@@ -879,7 +1079,11 @@
         "Poyabzal dahlizda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В прихожей мы повесили зеркало, чтобы смотреть на себя перед выходом.",
+        "Chiqishdan oldin o'zimizga qarash uchun dahlizga oyna osdik."
+      ]
     },
     {
       "w": "коридор",
@@ -892,7 +1096,11 @@
         "Bizning yo'lagimiz uzun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети бегали по коридору, и соседи попросили их не шуметь.",
+        "Bolalar yo'lakda yugurishdi va qo'shnilar ulardan shovqin qilmaslikni so'rashdi."
+      ]
     },
     {
       "w": "кабинет",
@@ -905,7 +1113,11 @@
         "Dadam ish xonasida ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда папа работает в кабинете, мы стараемся не шуметь.",
+        "Dadam ish xonasida ishlaganda biz shovqin qilmaslikka harakat qilamiz."
+      ]
     },
     {
       "w": "детская",
@@ -918,7 +1130,11 @@
         "Bolalar bolalar xonasida o'ynayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы покрасили стены в детской в светло-зелёный цвет.",
+        "Bolalar xonasidagi devorlarni och yashil rangga bo'yadik."
+      ]
     },
     {
       "w": "чердак",
@@ -931,7 +1147,11 @@
         "Eski narsalar chordoqda yotibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На чердаке мы нашли старые фотографии, которые искали много лет.",
+        "Chordoqdan ko'p yillar qidirgan eski suratlarimizni topdik."
+      ]
     },
     {
       "w": "крыльцо",
@@ -944,7 +1164,11 @@
         "Buvim ayvonchada o'tiribdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы приехали, дедушка уже ждал нас на крыльце.",
+        "Biz kelganimizda bobom allaqachon bizni ayvonchada kutib turgan edi."
+      ]
     },
     {
       "w": "забор",
@@ -957,7 +1181,11 @@
         "Uyning baland devori bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Соседи построили новый забор между нашими садами.",
+        "Qo'shnilar bog'larimiz orasiga yangi devor qurishdi."
+      ]
     },
     {
       "w": "калитка",
@@ -970,7 +1198,11 @@
         "Iltimos, eshikchani yop."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Калитка была открыта, поэтому собака убежала на улицу.",
+        "Eshikcha ochiq qolgan edi, shuning uchun it ko'chaga qochib ketdi."
+      ]
     },
     {
       "w": "замок",
@@ -983,7 +1215,11 @@
         "Eshikda yangi qulf bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поменяли замок, потому что потеряли старые ключи.",
+        "Eski kalitlarni yo'qotganimiz uchun qulfni almashtirdik."
+      ]
     },
     {
       "w": "порог",
@@ -996,7 +1232,11 @@
         "Ostonada turma."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка говорит, что нельзя здороваться через порог.",
+        "Buvim ostona orqali salomlashish mumkin emasligini aytadi."
+      ]
     },
     {
       "w": "подоконник",
@@ -1009,7 +1249,11 @@
         "Gullar deraza tokchasida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кошка любит спать на подоконнике, когда светит солнце.",
+        "Quyosh charaqlaganda mushuk deraza tokchasida uxlashni yaxshi ko'radi."
+      ]
     },
     {
       "w": "форточка",
@@ -1022,7 +1266,11 @@
         "Fortochkani och, bu yer dim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью я оставляю форточку открытой, потому что люблю свежий воздух.",
+        "Kechasi fortochkani ochiq qoldiraman, chunki toza havoni yaxshi ko'raman."
+      ]
     },
     {
       "w": "дверная ручка",
@@ -1035,7 +1283,11 @@
         "Eshik dastasi sinib qoldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дверная ручка сломалась, и я не мог выйти из ванной.",
+        "Eshik dastasi sinib qoldi va men hammomdan chiqa olmadim."
+      ]
     },
     {
       "w": "входная дверь",
@@ -1048,7 +1300,11 @@
         "Kirish eshigi yopiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы поставили новую входную дверь, которая лучше держит тепло.",
+        "Issiqni yaxshiroq saqlaydigan yangi kirish eshigi o'rnatdik."
+      ]
     },
     {
       "w": "ступенька",
@@ -1061,7 +1317,11 @@
         "Ehtiyot bo'l, bu yerda pog'ona bor!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бабушка упала, потому что не увидела ступеньку в темноте.",
+        "Buvim qorong'ida pog'onani ko'rmay yiqilib tushdi."
+      ]
     },
     {
       "w": "перила",
@@ -1074,7 +1334,11 @@
         "Panjaradan ushlab tur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я спускался по лестнице, я крепко держался за перила.",
+        "Zinadan tushayotganimda panjarani mahkam ushlab bordim."
+      ]
     },
     {
       "w": "лестничная площадка",
@@ -1087,7 +1351,11 @@
         "Qo'shnilar zina maydonchasida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На лестничной площадке стоят велосипеды наших соседей.",
+        "Zina maydonchasida qo'shnilarimizning velosipedlari turibdi."
+      ]
     },
     {
       "w": "лоджия",
@@ -1100,7 +1368,11 @@
         "Lodjiyada kir quriyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы сделали на лоджии маленький кабинет, где можно работать.",
+        "Lodjiyada ishlash mumkin bo'lgan kichik ish xonasi qildik."
+      ]
     },
     {
       "w": "терраса",
@@ -1113,7 +1385,11 @@
         "Yozda biz terrasada tushlik qilamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером гости сидели на террасе и слушали музыку.",
+        "Kechqurun mehmonlar terrasada o'tirib, musiqa tinglashdi."
+      ]
     },
     {
       "w": "веранда",
@@ -1126,7 +1402,11 @@
         "Biz ayvonda choy ichamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда идёт дождь, мы обедаем на веранде, а не в саду.",
+        "Yomg'ir yoqqanda bog'da emas, verandada tushlik qilamiz."
+      ]
     },
     {
       "w": "кладовка",
@@ -1139,7 +1419,11 @@
         "Bankalar omborxonada turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама попросила меня принести из кладовки банку варенья.",
+        "Onam omborxonadan bir banka murabbo olib kelishimni so'radi."
+      ]
     },
     {
       "w": "гараж",
@@ -1152,7 +1436,11 @@
         "Uyning yonida garaj bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Папа целый день чинил машину в гараже вместе с соседом.",
+        "Dadam qo'shnisi bilan birga kun bo'yi garajda mashinani tuzatdi."
+      ]
     },
     {
       "w": "домофон",
@@ -1165,7 +1453,11 @@
         "Kimdir domofonga qo'ng'iroq qilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Домофон не работает, поэтому позвони мне, когда придёшь.",
+        "Domofon ishlamayapti, shuning uchun kelganingda menga qo'ng'iroq qil."
+      ]
     },
     {
       "w": "глазок",
@@ -1178,7 +1470,11 @@
         "Ko'zchadan qara, kim ekan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прежде чем открыть дверь, посмотри в глазок, кто пришёл.",
+        "Eshikni ochishdan oldin kim kelganini ko'zchadan qarab ko'r."
+      ]
     },
     {
       "w": "частный дом",
@@ -1191,7 +1487,11 @@
         "Biz hovli uyda yashaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В частном доме больше места, но нужно много работать в саду.",
+        "Hovli uyda joy ko'proq, lekin bog'da ko'p ishlash kerak."
+      ]
     },
     {
       "w": "многоэтажка",
@@ -1204,7 +1504,11 @@
         "Bizning ko'p qavatli uyimiz juda katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рядом с парком построили новую многоэтажку на двадцать этажей.",
+        "Bog' yonida yigirma qavatli yangi ko'p qavatli uy qurishdi."
+      ]
     },
     {
       "w": "новостройка",
@@ -1217,7 +1521,11 @@
         "Ular yangi uydan kvartira sotib olishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Квартиры в новостройке дешевле, если покупать их заранее.",
+        "Yangi qurilgan uydagi kvartiralar oldindan sotib olinsa arzonroq bo'ladi."
+      ]
     },
     {
       "w": "особняк",
@@ -1230,7 +1538,11 @@
         "U katta hashamatli uyda yashaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За городом стоит старый особняк, который сейчас стал музеем.",
+        "Shahar tashqarisida hozir muzeyga aylangan eski hashamatli uy bor."
+      ]
     },
     {
       "w": "дача",
@@ -1243,7 +1555,11 @@
         "Yozda biz dala hovlida yashaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В выходные мы поедем на дачу, чтобы собрать абрикосы.",
+        "Dam olish kunlari o'rik terish uchun dala hovliga boramiz."
+      ]
     },
     {
       "w": "коттедж",
@@ -1256,7 +1572,11 @@
         "Ularning chiroyli kotteji bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы сняли коттедж в горах и жили там неделю.",
+        "Yozda tog'da kottej ijaraga olib, u yerda bir hafta yashadik."
+      ]
     },
     {
       "w": "домик",
@@ -1269,7 +1589,11 @@
         "Qishloqda kichkina uycha turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дети построили в саду маленький домик для собаки.",
+        "Bolalar bog'da it uchun kichkina uycha qurishdi."
+      ]
     },
     {
       "w": "жильё",
@@ -1282,7 +1606,11 @@
         "Talabalar arzon turar joy qidiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В большом городе студентам трудно найти недорогое жильё.",
+        "Katta shaharda talabalarga arzon turar joy topish qiyin."
+      ]
     },
     {
       "w": "хозяйка",
@@ -1295,7 +1623,11 @@
         "Uy bekasi kechki ovqat tayyorlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хозяйка квартиры сказала, что мы можем жить здесь до лета.",
+        "Kvartira egasi bu yerda yozgacha yashashimiz mumkinligini aytdi."
+      ]
     },
     {
       "w": "кондиционер",
@@ -1308,7 +1640,11 @@
         "Yozda konditsioner ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без кондиционера в Ташкенте летом очень трудно спать.",
+        "Yozda Toshkentda konditsionersiz uxlash juda qiyin."
+      ]
     },
     {
       "w": "обогреватель",
@@ -1321,7 +1657,11 @@
         "Qishda isitgichni yoqamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда отключили отопление, мы включили обогреватель.",
+        "Isitish o'chirilganda biz isitgichni yoqdik."
+      ]
     },
     {
       "w": "вентилятор",
@@ -1334,7 +1674,11 @@
         "Ventilyator deraza yonida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кондиционер сломался, поэтому мы купили вентилятор.",
+        "Konditsioner buzilib qoldi, shuning uchun ventilyator sotib oldik."
+      ]
     },
     {
       "w": "бытовая техника",
@@ -1347,7 +1691,11 @@
         "Biz yangi maishiy texnika sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом магазине бытовая техника дешевле, чем в центре.",
+        "Bu do'konda maishiy texnika markazdagidan arzonroq."
+      ]
     },
     {
       "w": "пульт",
@@ -1360,7 +1708,11 @@
         "Televizor pulti qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не могу найти пульт, поэтому не могу включить телевизор.",
+        "Pultni topa olmayapman, shuning uchun televizorni yoqa olmayman."
+      ]
     },
     {
       "w": "камин",
@@ -1373,7 +1725,11 @@
         "Kechqurun biz kamin yonida o'tiramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Зимой мы любим сидеть у камина и рассказывать истории.",
+        "Qishda kamin yonida o'tirib, hikoyalar aytib berishni yaxshi ko'ramiz."
+      ]
     },
     {
       "w": "уют",
@@ -1386,7 +1742,11 @@
         "Uyimizda doim shinamlik bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама умеет создавать уют даже в маленькой квартире.",
+        "Onam hatto kichkina kvartirada ham shinamlik yarata oladi."
+      ]
     },
     {
       "w": "двухкомнатный",
@@ -1398,7 +1758,11 @@
         "Bizda ikki xonali kvartira."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы снимаем двухкомнатную квартиру, но хотим купить свою.",
+        "Biz ikki xonali kvartirani ijaraga olib turibmiz, lekin o'zimiznikini sotib olmoqchimiz."
+      ]
     },
     {
       "w": "однокомнатный",
@@ -1410,7 +1774,11 @@
         "Men bir xonali kvartira ijaraga olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я учился, я жил в однокомнатной квартире с другом.",
+        "O'qiganimda do'stim bilan bir xonali kvartirada yashardim."
+      ]
     },
     {
       "w": "двухэтажный",
@@ -1422,7 +1790,11 @@
         "Bu ikki qavatli uy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дядя построил двухэтажный дом, где живёт вся его семья.",
+        "Amakim butun oilasi yashaydigan ikki qavatli uy qurdi."
+      ]
     },
     {
       "w": "просторный",
@@ -1436,6 +1808,10 @@
       "syn": [],
       "ant": [
         "тесный"
+      ],
+      "a2": [
+        "Новая квартира просторнее старой, и у каждого есть своя комната.",
+        "Yangi kvartira eskisidan kengroq va har kimning o'z xonasi bor."
       ]
     },
     {
@@ -1450,6 +1826,10 @@
       "syn": [],
       "ant": [
         "просторный"
+      ],
+      "a2": [
+        "Наша старая кухня была такой тесной, что двое не могли там стоять.",
+        "Eski oshxonamiz shunchalik tor ediki, u yerda ikki kishi tura olmasdi."
       ]
     },
     {
@@ -1462,7 +1842,11 @@
         "Bu turar joy binosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рядом с нашим районом строят новый жилой комплекс.",
+        "Mahallamiz yonida yangi turar-joy majmuasi qurilyapti."
+      ]
     },
     {
       "w": "уютно",
@@ -1474,7 +1858,11 @@
         "Uyda iliq va shinam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда за окном идёт снег, дома особенно уютно.",
+        "Derazadan tashqarida qor yog'ayotganda uyda ayniqsa shinam bo'ladi."
+      ]
     },
     {
       "w": "по дому",
@@ -1486,7 +1874,11 @@
         "Men onamga uy ishlarida yordam beraman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В выходные у меня много дел по дому, поэтому я не пойду гулять.",
+        "Dam olish kunlari uyda ishlarim ko'p, shuning uchun sayrga chiqmayman."
+      ]
     },
     {
       "w": "открыть",
@@ -1519,7 +1911,11 @@
           "открыло",
           "открыли"
         ]
-      }
+      },
+      "a2": [
+        "Я не смог открыть дверь, потому что ключ не подходил.",
+        "Kalit to'g'ri kelmagani uchun eshikni ocha olmadim."
+      ]
     },
     {
       "w": "закрыть",
@@ -1552,7 +1948,11 @@
           "закрыло",
           "закрыли"
         ]
-      }
+      },
+      "a2": [
+        "Не забудь закрыть окна, если будет сильный ветер.",
+        "Agar kuchli shamol bo'lsa, derazalarni yopishni unutma."
+      ]
     },
     {
       "w": "убрать",
@@ -1583,7 +1983,11 @@
           "убрало",
           "убрали"
         ]
-      }
+      },
+      "a2": [
+        "Мама сказала, что я пойду гулять, когда уберу комнату.",
+        "Onam xonamni yig'ishtirganimdan keyin sayrga chiqishimni aytdi."
+      ]
     },
     {
       "w": "переехать",
@@ -1614,7 +2018,11 @@
           "переехало",
           "переехали"
         ]
-      }
+      },
+      "a2": [
+        "В следующем году мы хотим переехать в Ташкент из Намангана.",
+        "Kelasi yili Namangandan Toshkentga ko'chib o'tmoqchimiz."
+      ]
     },
     {
       "w": "запирать",
@@ -1645,7 +2053,11 @@
           "запирало",
           "запирали"
         ]
-      }
+      },
+      "a2": [
+        "Мы всегда запираем калитку на ночь, потому что так спокойнее.",
+        "Kechasi eshikchani doim qulflaymiz, chunki shunday xotirjamroq."
+      ]
     },
     {
       "w": "запереть",
@@ -1676,7 +2088,11 @@
           "заперло",
           "заперли"
         ]
-      }
+      },
+      "a2": [
+        "Я вернулся домой, потому что забыл запереть входную дверь.",
+        "Kirish eshigini qulflashni unutganim uchun uyga qaytdim."
+      ]
     },
     {
       "w": "проветривать",
@@ -1707,7 +2123,11 @@
           "проветривало",
           "проветривали"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал, что спальню нужно проветривать каждый вечер.",
+        "Shifokor yotoqxonani har kecha shamollatish kerakligini aytdi."
+      ]
     },
     {
       "w": "проветрить",
@@ -1738,7 +2158,11 @@
           "проветрило",
           "проветрили"
         ]
-      }
+      },
+      "a2": [
+        "После ремонта нужно хорошо проветрить квартиру, а потом помыть пол.",
+        "Ta'mirdan keyin kvartirani yaxshilab shamollatib olish, keyin esa polni yuvish kerak."
+      ]
     },
     {
       "w": "поселиться",
@@ -1769,7 +2193,11 @@
           "поселилось",
           "поселились"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы приехали в Бухару, мы поселились в старой гостинице.",
+        "Buxoroga kelganimizda eski mehmonxonaga joylashdik."
+      ]
     }
   ],
   "extra": {

@@ -15,7 +15,11 @@
         "Harakat — bu hayot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В центре города движение такое сильное, что лучше ехать на метро.",
+        "Shahar markazida harakat shunchalik kuchliki, metroda borgan yaxshiroq."
+      ]
     },
     {
       "w": "шаг",
@@ -28,7 +32,11 @@
         "Bir qadam oldinga yur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сделал несколько шагов и понял, что забыл телефон.",
+        "Bir necha qadam tashladim va telefonimni unutganimni tushundim."
+      ]
     },
     {
       "w": "прыжок",
@@ -41,7 +49,11 @@
         "Bu yaxshi sakrash edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спортсмен сделал прыжок и получил золотую медаль.",
+        "Sportchi sakrash bajarib, oltin medal oldi."
+      ]
     },
     {
       "w": "ходьба",
@@ -54,7 +66,11 @@
         "Piyoda yurish sog'liq uchun foydali."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После ходьбы по горам у меня два дня болели ноги.",
+        "Tog'larda piyoda yurishdan keyin ikki kun oyoqlarim og'ridi."
+      ]
     },
     {
       "w": "ходить",
@@ -85,7 +101,11 @@
           "ходило",
           "ходили"
         ]
-      }
+      },
+      "a2": [
+        "Раньше я ходил на работу пешком, а теперь езжу на машине.",
+        "Ilgari ishga piyoda borardim, endi esa mashinada boraman."
+      ]
     },
     {
       "w": "бегать",
@@ -116,7 +136,11 @@
           "бегало",
           "бегали"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро Алишер бегает в парке, даже когда идёт дождь.",
+        "Alisher har kuni ertalab, hatto yomg'ir yog'sa ham, bog'da yuguradi."
+      ]
     },
     {
       "w": "бежать",
@@ -147,7 +171,11 @@
           "бежало",
           "бежали"
         ]
-      }
+      },
+      "a2": [
+        "Мы бежали к остановке, но автобус уже уехал.",
+        "Bekatga yugurdik, lekin avtobus ketib bo'lgan edi."
+      ]
     },
     {
       "w": "прыгать",
@@ -178,7 +206,11 @@
           "прыгало",
           "прыгали"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал, что после операции нельзя прыгать и бегать.",
+        "Shifokor operatsiyadan keyin sakrash va yugurish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "прыгнуть",
@@ -209,7 +241,11 @@
           "прыгнуло",
           "прыгнули"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик боялся прыгнуть в воду, потому что было глубоко.",
+        "Bola suvga sakrashdan qo'rqdi, chunki u yer chuqur edi."
+      ]
     },
     {
       "w": "нести",
@@ -240,7 +276,11 @@
           "несло",
           "несли"
         ]
-      }
+      },
+      "a2": [
+        "Помоги мне, пожалуйста, нести эти тяжёлые сумки с базара.",
+        "Iltimos, bozordan bu og'ir sumkalarni ko'tarib borishga yordam ber."
+      ]
     },
     {
       "w": "входить",
@@ -273,7 +313,11 @@
           "входило",
           "входили"
         ]
-      }
+      },
+      "a2": [
+        "Когда директор входит в класс, все ученики встают.",
+        "Direktor sinfga kirganda barcha o'quvchilar o'rnidan turadi."
+      ]
     },
     {
       "w": "войти",
@@ -306,7 +350,11 @@
           "вошло",
           "вошли"
         ]
-      }
+      },
+      "a2": [
+        "Я не мог войти в квартиру, потому что потерял ключи.",
+        "Kvartiraga kira olmadim, chunki kalitlarimni yo'qotib qo'ygan edim."
+      ]
     },
     {
       "w": "выйти",
@@ -339,7 +387,11 @@
           "вышло",
           "вышли"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы выйдем из метро, нужно будет повернуть направо.",
+        "Metrodan chiqqanimizda o'ngga burilish kerak bo'ladi."
+      ]
     },
     {
       "w": "подходить",
@@ -370,7 +422,11 @@
           "подходило",
           "подходили"
         ]
-      }
+      },
+      "a2": [
+        "Не подходи близко к собаке, если не знаешь её.",
+        "Agar itni tanimasang, unga yaqin borma."
+      ]
     },
     {
       "w": "подойти",
@@ -401,7 +457,11 @@
           "подошло",
           "подошли"
         ]
-      }
+      },
+      "a2": [
+        "После урока ко мне подошёл новый студент и спросил дорогу.",
+        "Darsdan keyin yonimga yangi talaba kelib, yo'lni so'radi."
+      ]
     },
     {
       "w": "бросать",
@@ -434,7 +494,11 @@
           "бросало",
           "бросали"
         ]
-      }
+      },
+      "a2": [
+        "Пожалуйста, не бросайте мусор на улице, рядом есть урна.",
+        "Iltimos, ko'chaga axlat tashlamang, yonida axlat qutisi bor."
+      ]
     },
     {
       "w": "бросить",
@@ -465,7 +529,11 @@
           "бросило",
           "бросили"
         ]
-      }
+      },
+      "a2": [
+        "Брат решил бросить курить, потому что у него родился сын.",
+        "Akam chekishni tashlashga qaror qildi, chunki uning o'g'li tug'ildi."
+      ]
     },
     {
       "w": "поймать",
@@ -496,7 +564,11 @@
           "поймало",
           "поймали"
         ]
-      }
+      },
+      "a2": [
+        "Вчера мы с отцом поймали на озере три большие рыбы.",
+        "Kecha otam bilan ko'lda uchta katta baliq tutdik."
+      ]
     },
     {
       "w": "падать",
@@ -527,7 +599,11 @@
           "падало",
           "падали"
         ]
-      }
+      },
+      "a2": [
+        "Осенью листья падают с деревьев, и дворник убирает их каждый день.",
+        "Kuzda daraxtlardan barglar to'kiladi va farrosh ularni har kuni supuradi."
+      ]
     },
     {
       "w": "упасть",
@@ -558,7 +634,11 @@
           "упало",
           "упали"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка упала на льду, поэтому зимой она не выходит одна.",
+        "Buvim muz ustida yiqilib tushgan, shuning uchun qishda yolg'iz chiqmaydi."
+      ]
     },
     {
       "w": "поднимать",
@@ -591,7 +671,11 @@
           "поднимало",
           "поднимали"
         ]
-      }
+      },
+      "a2": [
+        "Врач сказал, что после операции нельзя поднимать тяжёлые вещи.",
+        "Shifokor operatsiyadan keyin og'ir narsalarni ko'tarish mumkin emasligini aytdi."
+      ]
     },
     {
       "w": "поднять",
@@ -622,7 +706,11 @@
           "подняло",
           "подняли"
         ]
-      }
+      },
+      "a2": [
+        "Если ты знаешь ответ, нужно поднять руку.",
+        "Agar javobni bilsang, qo'lingni ko'tarishing kerak."
+      ]
     },
     {
       "w": "класть",
@@ -653,7 +741,11 @@
           "клало",
           "клали"
         ]
-      }
+      },
+      "a2": [
+        "Не клади телефон на край стола, он может упасть.",
+        "Telefonni stol chetiga qo'yma, u tushib ketishi mumkin."
+      ]
     },
     {
       "w": "положить",
@@ -684,7 +776,11 @@
           "положило",
           "положили"
         ]
-      }
+      },
+      "a2": [
+        "Я не помню, куда положил паспорт, когда вернулся из поездки.",
+        "Safardan qaytganimda pasportni qayerga qo'yganimni eslay olmayapman."
+      ]
     },
     {
       "w": "ставить",
@@ -715,7 +811,11 @@
           "ставило",
           "ставили"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда ставит на стол лепёшки, прежде чем подать плов.",
+        "Onam palov tortishdan oldin doim dasturxonga non qo'yadi."
+      ]
     },
     {
       "w": "поставить",
@@ -746,7 +846,11 @@
           "поставило",
           "поставили"
         ]
-      }
+      },
+      "a2": [
+        "Куда нам поставить новый шкаф, который мы купили вчера?",
+        "Kecha sotib olgan yangi shkafimizni qayerga qo'yaylik?"
+      ]
     },
     {
       "w": "брать",
@@ -779,7 +883,11 @@
           "брало",
           "брали"
         ]
-      }
+      },
+      "a2": [
+        "Я всегда беру с собой воду, когда иду в горы.",
+        "Tog'ga borganimda doim o'zim bilan suv olaman."
+      ]
     },
     {
       "w": "взять",
@@ -812,7 +920,11 @@
           "взяло",
           "взяли"
         ]
-      }
+      },
+      "a2": [
+        "Если будет дождь, нужно взять зонт и куртку.",
+        "Agar yomg'ir yog'sa, soyabon va kurtka olish kerak."
+      ]
     },
     {
       "w": "давать",
@@ -845,7 +957,11 @@
           "давало",
           "давали"
         ]
-      }
+      },
+      "a2": [
+        "Учитель давал нам много домашних заданий, но объяснял всё хорошо.",
+        "O'qituvchi bizga ko'p uy vazifasi berardi, lekin hammasini yaxshi tushuntirardi."
+      ]
     },
     {
       "w": "дать",
@@ -878,7 +994,11 @@
           "дало",
           "дали"
         ]
-      }
+      },
+      "a2": [
+        "Можешь дать мне свою книгу на неделю? Я быстро прочитаю.",
+        "Kitobingni menga bir haftaga bera olasanmi? Tez o'qib chiqaman."
+      ]
     },
     {
       "w": "держать",
@@ -919,7 +1039,11 @@
             "ular ushlab turibdilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Держи ребёнка за руку, когда мы будем переходить дорогу.",
+        "Yo'ldan o'tayotganimizda bolaning qo'lidan ushlab tur."
+      ]
     },
     {
       "w": "стоять",
@@ -960,7 +1084,11 @@
             "ular turibdilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Мы долго стояли в очереди, потому что работала только одна касса.",
+        "Navbatda uzoq turdik, chunki faqat bitta kassa ishlayotgan edi."
+      ]
     },
     {
       "w": "сидеть",
@@ -1001,7 +1129,11 @@
             "ular o'tiribdilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "В автобусе я сидел у окна и смотрел на горы.",
+        "Avtobusda deraza yonida o'tirib, tog'larga qarab bordim."
+      ]
     },
     {
       "w": "лежать",
@@ -1042,7 +1174,11 @@
             "ular yotibdilar"
           ]
         }
-      }
+      },
+      "a2": [
+        "Когда у меня болела спина, врач сказал мне лежать три дня.",
+        "Belim og'riganida shifokor menga uch kun yotishimni aytdi."
+      ]
     },
     {
       "w": "сесть",
@@ -1075,7 +1211,11 @@
           "село",
           "сели"
         ]
-      }
+      },
+      "a2": [
+        "Мы не успели сесть в поезд, и нам пришлось ждать следующий.",
+        "Poyezdga chiqishga ulgurmadik va keyingisini kutishga to'g'ri keldi."
+      ]
     },
     {
       "w": "тянуть",
@@ -1108,7 +1248,11 @@
           "тянуло",
           "тянули"
         ]
-      }
+      },
+      "a2": [
+        "Дверь не открывается, потому что ты тянешь, а нужно толкать.",
+        "Eshik ochilmayapti, chunki sen tortyapsan, itarish kerak esa."
+      ]
     },
     {
       "w": "толкать",
@@ -1141,7 +1285,11 @@
           "толкало",
           "толкали"
         ]
-      }
+      },
+      "a2": [
+        "Наша машина сломалась, и нам пришлось толкать её до заправки.",
+        "Mashinamiz buzilib qoldi va uni yoqilg'i quyish shoxobchasigacha itarishga to'g'ri keldi."
+      ]
     },
     {
       "w": "двигаться",
@@ -1172,7 +1320,11 @@
           "двигалось",
           "двигались"
         ]
-      }
+      },
+      "a2": [
+        "Если ты будешь больше двигаться, то будешь лучше спать.",
+        "Agar ko'proq harakatlansang, yaxshiroq uxlaysan."
+      ]
     },
     {
       "w": "делать",
@@ -1203,7 +1355,11 @@
           "делало",
           "делали"
         ]
-      }
+      },
+      "a2": [
+        "Вчера вечером мы делали домашнее задание вместе с братом.",
+        "Kecha kechqurun akam bilan birga uy vazifasini qildik."
+      ]
     },
     {
       "w": "сделать",
@@ -1234,7 +1390,11 @@
           "сделало",
           "сделали"
         ]
-      }
+      },
+      "a2": [
+        "Я обязательно сделаю этот проект до конца недели.",
+        "Bu loyihani albatta hafta oxirigacha qilib bo'laman."
+      ]
     },
     {
       "w": "трогать",
@@ -1265,7 +1425,11 @@
           "трогало",
           "трогали"
         ]
-      }
+      },
+      "a2": [
+        "В музее нельзя трогать картины, можно только смотреть.",
+        "Muzeyda rasmlarga tegish mumkin emas, faqat qarash mumkin."
+      ]
     },
     {
       "w": "махать",
@@ -1296,7 +1460,11 @@
           "махало",
           "махали"
         ]
-      }
+      },
+      "a2": [
+        "Когда поезд уходил, бабушка долго махала нам рукой.",
+        "Poyezd jo'nab ketayotganda buvim bizga uzoq qo'l silkitib turdi."
+      ]
     },
     {
       "w": "показывать",
@@ -1327,7 +1495,11 @@
           "показывало",
           "показывали"
         ]
-      }
+      },
+      "a2": [
+        "Гид показывал нам старые мечети и рассказывал их историю.",
+        "Gid bizga eski masjidlarni ko'rsatib, ularning tarixini aytib berardi."
+      ]
     },
     {
       "w": "показать",
@@ -1358,7 +1530,11 @@
           "показало",
           "показали"
         ]
-      }
+      },
+      "a2": [
+        "Можете показать мне на карте, где находится музей?",
+        "Muzey qayerda joylashganini xaritada ko'rsata olasizmi?"
+      ]
     },
     {
       "w": "искать",
@@ -1389,7 +1565,11 @@
           "искало",
           "искали"
         ]
-      }
+      },
+      "a2": [
+        "Мы целый час искали кошку, а она спала в шкафу.",
+        "Biz mushukni bir soat qidirdik, u esa shkafda uxlab yotgan ekan."
+      ]
     },
     {
       "w": "найти",
@@ -1422,7 +1602,11 @@
           "нашло",
           "нашли"
         ]
-      }
+      },
+      "a2": [
+        "Нигора долго не могла найти работу, но теперь она работает в банке.",
+        "Nigora uzoq vaqt ish topa olmadi, lekin hozir u bankda ishlaydi."
+      ]
     },
     {
       "w": "опускать",
@@ -1455,7 +1639,11 @@
           "опускало",
           "опускали"
         ]
-      }
+      },
+      "a2": [
+        "Мама сказала не опускать руки, если что-то не получается.",
+        "Onam biror narsa chiqmasa, qo'l tushirmaslikni aytdi."
+      ]
     },
     {
       "w": "толкнуть",
@@ -1486,7 +1674,11 @@
           "толкнуло",
           "толкнули"
         ]
-      }
+      },
+      "a2": [
+        "Кто-то толкнул меня в автобусе, и я уронил телефон.",
+        "Avtobusda kimdir meni turtib yubordi va telefonimni tushirib yubordim."
+      ]
     },
     {
       "w": "передавать",
@@ -1517,7 +1709,11 @@
           "передавало",
           "передавали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый раз, когда я звоню бабушке, она передаёт всем привет.",
+        "Har safar buvimga qo'ng'iroq qilganimda, u hammaga salom yo'llaydi."
+      ]
     },
     {
       "w": "передать",
@@ -1548,7 +1744,11 @@
           "передало",
           "передали"
         ]
-      }
+      },
+      "a2": [
+        "Передай, пожалуйста, Алишеру, что встреча будет завтра в десять.",
+        "Iltimos, Alisherga uchrashuv ertaga soat o'nda bo'lishini yetkaz."
+      ]
     },
     {
       "w": "отдать",
@@ -1579,7 +1779,11 @@
           "отдало",
           "отдали"
         ]
-      }
+      },
+      "a2": [
+        "Я должен отдать книгу в библиотеку до пятницы.",
+        "Kitobni jumagacha kutubxonaga qaytarib berishim kerak."
+      ]
     },
     {
       "w": "повесить",
@@ -1610,7 +1814,11 @@
           "повесило",
           "повесили"
         ]
-      }
+      },
+      "a2": [
+        "Мы повесили новые шторы, и комната стала светлее.",
+        "Yangi pardalarni osdik va xona yorug'roq bo'lib qoldi."
+      ]
     },
     {
       "w": "вверх",
@@ -1624,6 +1832,10 @@
       "syn": [],
       "ant": [
         "вниз"
+      ],
+      "a2": [
+        "Мы долго поднимались вверх по узкой дороге, пока не увидели озеро.",
+        "Ko'lni ko'rgunimizcha tor yo'l bo'ylab uzoq yuqoriga ko'tarildik."
       ]
     },
     {
@@ -1638,6 +1850,10 @@
       "syn": [],
       "ant": [
         "вверх"
+      ],
+      "a2": [
+        "Спускаться вниз было легче, но ноги всё равно устали.",
+        "Pastga tushish osonroq edi, lekin baribir oyoqlar charchadi."
       ]
     },
     {
@@ -1669,7 +1885,11 @@
           "вешало",
           "вешали"
         ]
-      }
+      },
+      "a2": [
+        "Раньше мы вешали бельё во дворе, а теперь сушим его на балконе.",
+        "Ilgari kirlarni hovliga osardik, endi esa ularni balkonda quritamiz."
+      ]
     },
     {
       "w": "повернуться",
@@ -1702,7 +1922,11 @@
           "повернулось",
           "повернулись"
         ]
-      }
+      },
+      "a2": [
+        "Я повернулся, потому что кто-то позвал меня по имени.",
+        "Kimdir meni ismim bilan chaqirgani uchun o'girildim."
+      ]
     },
     {
       "w": "поворачиваться",
@@ -1733,7 +1957,11 @@
           "поворачивалось",
           "поворачивались"
         ]
-      }
+      },
+      "a2": [
+        "Подсолнух поворачивается к солнцу в течение всего дня.",
+        "Kungaboqar kun bo'yi quyoshga qarab burilib turadi."
+      ]
     },
     {
       "w": "прятать",
@@ -1764,7 +1992,11 @@
           "прятало",
           "прятали"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда прятала сладости, чтобы мы не ели их до обеда.",
+        "Onam tushlikkacha yemasligimiz uchun shirinliklarni doim yashirardi."
+      ]
     },
     {
       "w": "спрятать",
@@ -1795,7 +2027,11 @@
           "спрятало",
           "спрятали"
         ]
-      }
+      },
+      "a2": [
+        "Я спрятал подарок в шкафу, но сестра его нашла.",
+        "Sovg'ani shkafga yashirib qo'ydim, lekin opam uni topib oldi."
+      ]
     },
     {
       "w": "спрятаться",
@@ -1826,7 +2062,11 @@
           "спряталось",
           "спрятались"
         ]
-      }
+      },
+      "a2": [
+        "Когда начался дождь, мы спрятались под большим деревом.",
+        "Yomg'ir boshlanganda katta daraxt tagiga yashirindik."
+      ]
     },
     {
       "w": "лезть",
@@ -1857,7 +2097,11 @@
           "лезло",
           "лезли"
         ]
-      }
+      },
+      "a2": [
+        "Не лезь на этот забор, ты можешь упасть и сломать ногу.",
+        "Bu devorga tirmashma, yiqilib oyog'ingni sindirishing mumkin."
+      ]
     },
     {
       "w": "лазить",
@@ -1888,7 +2132,11 @@
           "лазило",
           "лазили"
         ]
-      }
+      },
+      "a2": [
+        "В детстве я любил лазить по деревьям в саду у дедушки.",
+        "Bolaligimda bobomning bog'ida daraxtlarga tirmashishni yaxshi ko'rardim."
+      ]
     },
     {
       "w": "ползти",
@@ -1919,7 +2167,11 @@
           "ползло",
           "ползли"
         ]
-      }
+      },
+      "a2": [
+        "Мы увидели, как черепаха медленно ползла через дорогу.",
+        "Toshbaqaning yo'l orqali sekin o'rmalab o'tayotganini ko'rdik."
+      ]
     },
     {
       "w": "катить",
@@ -1950,7 +2202,11 @@
           "катило",
           "катили"
         ]
-      }
+      },
+      "a2": [
+        "Отец катил тяжёлую тележку с арбузами по базару.",
+        "Otam tarvuzli og'ir aravachani bozor bo'ylab dumalatib borardi."
+      ]
     },
     {
       "w": "бить",
@@ -1981,7 +2237,11 @@
           "било",
           "били"
         ]
-      }
+      },
+      "a2": [
+        "В матче наш футболист бил по воротам, но не забил гол.",
+        "O'yinda futbolchimiz darvozaga zarba berdi, lekin gol urmadi."
+      ]
     },
     {
       "w": "ударять",
@@ -2012,7 +2272,11 @@
           "ударяло",
           "ударяли"
         ]
-      }
+      },
+      "a2": [
+        "Когда начинается урок, учитель ударяет в маленький колокольчик.",
+        "Dars boshlanganda o'qituvchi kichik qo'ng'iroqchani chaladi."
+      ]
     },
     {
       "w": "ударить",
@@ -2043,7 +2307,11 @@
           "ударило",
           "ударили"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик сильно ударил по мячу, и мяч разбил окно.",
+        "Bola to'pni kuchli tepdi va to'p derazani sindirdi."
+      ]
     },
     {
       "w": "потянуть",
@@ -2074,7 +2342,11 @@
           "потянуло",
           "потянули"
         ]
-      }
+      },
+      "a2": [
+        "Я потянул за ручку, но ящик не открылся.",
+        "Dastagidan tortdim, lekin tortma ochilmadi."
+      ]
     },
     {
       "w": "тянуться",
@@ -2105,7 +2377,11 @@
           "тянулось",
           "тянулись"
         ]
-      }
+      },
+      "a2": [
+        "Малыш тянулся к коту, но кот убежал.",
+        "Chaqaloq mushukka intildi, lekin mushuk qochib ketdi."
+      ]
     },
     {
       "w": "крутить",
@@ -2136,7 +2412,11 @@
           "крутило",
           "крутили"
         ]
-      }
+      },
+      "a2": [
+        "Когда я волнуюсь, я всегда кручу ручку в руках.",
+        "Hayajonlanganimda doim qo'limda ruchkani aylantiraman."
+      ]
     },
     {
       "w": "качать",
@@ -2167,7 +2447,11 @@
           "качало",
           "качали"
         ]
-      }
+      },
+      "a2": [
+        "Бабушка качала внука, пока он не заснул.",
+        "Buvim nevarasini uxlab qolguncha tebratdi."
+      ]
     },
     {
       "w": "качаться",
@@ -2198,7 +2482,11 @@
           "качалось",
           "качались"
         ]
-      }
+      },
+      "a2": [
+        "Дети качались на качелях во дворе, пока не стемнело.",
+        "Bolalar qorong'i tushguncha hovlida arg'imchoqda tebranishdi."
+      ]
     },
     {
       "w": "наклоняться",
@@ -2229,7 +2517,11 @@
           "наклонялось",
           "наклонялись"
         ]
-      }
+      },
+      "a2": [
+        "Когда у меня болит спина, мне трудно наклоняться.",
+        "Belim og'riganda egilishim qiyin bo'ladi."
+      ]
     },
     {
       "w": "наклониться",
@@ -2260,7 +2552,11 @@
           "наклонилось",
           "наклонились"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы поднять монету, мне пришлось наклониться под стол.",
+        "Tangani olish uchun stol tagiga egilishimga to'g'ri keldi."
+      ]
     },
     {
       "w": "поскользнуться",
@@ -2291,7 +2587,11 @@
           "поскользнулось",
           "поскользнулись"
         ]
-      }
+      },
+      "a2": [
+        "Будь осторожен, потому что на мокром полу легко поскользнуться.",
+        "Ehtiyot bo'l, chunki ho'l polda toyib ketish oson."
+      ]
     },
     {
       "w": "споткнуться",
@@ -2322,7 +2622,11 @@
           "споткнулось",
           "споткнулись"
         ]
-      }
+      },
+      "a2": [
+        "Я споткнулся на лестнице и чуть не уронил торт.",
+        "Zinada qoqilib ketdim va tortni sal bo'lmasa tushirib yuborardim."
+      ]
     },
     {
       "w": "кидать",
@@ -2355,7 +2659,11 @@
           "кидало",
           "кидали"
         ]
-      }
+      },
+      "a2": [
+        "Нельзя кидать камни в уток, им больно.",
+        "O'rdaklarga tosh otish mumkin emas, ularga og'riq beradi."
+      ]
     },
     {
       "w": "кинуть",
@@ -2388,7 +2696,11 @@
           "кинуло",
           "кинули"
         ]
-      }
+      },
+      "a2": [
+        "Кинь мне ключи из окна, я не хочу подниматься.",
+        "Derazadan menga kalitlarni tashla, yuqoriga chiqqim kelmayapti."
+      ]
     },
     {
       "w": "хватать",
@@ -2419,7 +2731,11 @@
           "хватало",
           "хватали"
         ]
-      }
+      },
+      "a2": [
+        "Не хватай горячую сковородку без полотенца!",
+        "Issiq tovani sochiqsiz ushlama!"
+      ]
     },
     {
       "w": "схватить",
@@ -2450,7 +2766,11 @@
           "схватило",
           "схватили"
         ]
-      }
+      },
+      "a2": [
+        "Ребёнок схватил маму за руку, потому что испугался собаки.",
+        "Bola itdan qo'rqib, onasining qo'lidan ushlab oldi."
+      ]
     },
     {
       "w": "держаться",
@@ -2481,7 +2801,11 @@
           "держалось",
           "держались"
         ]
-      }
+      },
+      "a2": [
+        "В метро всегда нужно держаться за поручень, особенно если едешь стоя.",
+        "Metroda doim tutqichdan ushlab turish kerak, ayniqsa tik turib ketayotgan bo'lsang."
+      ]
     },
     {
       "w": "трясти",
@@ -2512,7 +2836,11 @@
           "трясло",
           "трясли"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы ехали по плохой дороге, машину сильно трясло.",
+        "Yomon yo'ldan ketayotganimizda mashina qattiq silkindi."
+      ]
     },
     {
       "w": "тащить",
@@ -2543,7 +2871,11 @@
           "тащило",
           "тащили"
         ]
-      }
+      },
+      "a2": [
+        "Брат тащил чемодан по лестнице, потому что лифт не работал.",
+        "Akam chamadonni zinadan sudrab chiqdi, chunki lift ishlamayotgan edi."
+      ]
     },
     {
       "w": "двигать",
@@ -2574,7 +2906,11 @@
           "двигало",
           "двигали"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы двигали диван, мы нашли под ним старые фотографии.",
+        "Divanni surayotganimizda uning tagidan eski suratlarni topdik."
+      ]
     },
     {
       "w": "подвинуть",
@@ -2605,7 +2941,11 @@
           "подвинуло",
           "подвинули"
         ]
-      }
+      },
+      "a2": [
+        "Можете немного подвинуть сумку, чтобы я мог сесть?",
+        "O'tira olishim uchun sumkangizni biroz surib qo'ya olasizmi?"
+      ]
     },
     {
       "w": "поворот",
@@ -2618,7 +2958,11 @@
         "Burilishdan keyin bizning uyimiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После второго поворота налево вы увидите нашу школу.",
+        "Chapga ikkinchi burilishdan keyin maktabimizni ko'rasiz."
+      ]
     },
     {
       "w": "падение",
@@ -2631,7 +2975,11 @@
         "Yiqilishdan keyin oyoq og'riyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После падения с велосипеда у мальчика неделю болело колено.",
+        "Velosipeddan yiqilgandan keyin bolaning tizzasi bir hafta og'ridi."
+      ]
     },
     {
       "w": "толчок",
@@ -2644,7 +2992,11 @@
         "Yengil turtki — va eshik ochildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Автобус резко остановился, и от толчка я чуть не упал.",
+        "Avtobus keskin to'xtadi va turtkidan sal bo'lmasa yiqilib tushdim."
+      ]
     },
     {
       "w": "жест",
@@ -2657,7 +3009,11 @@
         "U g'alati imo-ishora qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Иностранец не знал языка, поэтому объяснял всё жестами.",
+        "Chet ellik tilni bilmasdi, shuning uchun hammasini imo-ishoralar bilan tushuntirdi."
+      ]
     },
     {
       "w": "поза",
@@ -2670,7 +3026,11 @@
         "Qulay holatda o'tir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Фотограф попросил нас встать в другую позу и улыбнуться.",
+        "Fotograf bizdan boshqa holatda turib, jilmayishimizni so'radi."
+      ]
     },
     {
       "w": "шевелиться",
@@ -2701,7 +3061,11 @@
           "шевелилось",
           "шевелились"
         ]
-      }
+      },
+      "a2": [
+        "Кот сидел так тихо, что даже не шевелился.",
+        "Mushuk shunchalik jim o'tirardiki, hatto qimirlamasdi ham."
+      ]
     },
     {
       "w": "оглянуться",
@@ -2732,7 +3096,11 @@
           "оглянулось",
           "оглянулись"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как перейти дорогу, нужно оглянуться по сторонам.",
+        "Yo'ldan o'tishdan oldin atrofga qarab olish kerak."
+      ]
     },
     {
       "w": "обернуться",
@@ -2765,7 +3133,11 @@
           "обернулось",
           "обернулись"
         ]
-      }
+      },
+      "a2": [
+        "Когда я обернулся, я увидел старого друга, которого не видел десять лет.",
+        "O'girilganimda o'n yildan beri ko'rmagan eski do'stimni ko'rdim."
+      ]
     },
     {
       "w": "сжать",
@@ -2796,7 +3168,11 @@
           "сжало",
           "сжали"
         ]
-      }
+      },
+      "a2": [
+        "Перед экзаменом Нигора сжала руку подруги и улыбнулась.",
+        "Imtihon oldidan Nigora dugonasining qo'lini siqib, jilmaydi."
+      ]
     },
     {
       "w": "дёргать",
@@ -2827,7 +3203,11 @@
           "дёргало",
           "дёргали"
         ]
-      }
+      },
+      "a2": [
+        "Перестань дёргать меня за рукав, я тебя слышу.",
+        "Yengimdan tortqilashni bas qil, men seni eshityapman."
+      ]
     },
     {
       "w": "махнуть",
@@ -2858,7 +3238,11 @@
           "махнуло",
           "махнули"
         ]
-      }
+      },
+      "a2": [
+        "Когда я вышел из дома, сосед махнул мне рукой из окна.",
+        "Uydan chiqqanimda qo'shnim derazadan menga qo'l silkitdi."
+      ]
     },
     {
       "w": "кивать",
@@ -2889,7 +3273,11 @@
           "кивало",
           "кивали"
         ]
-      }
+      },
+      "a2": [
+        "Студенты кивали, но было видно, что они ничего не поняли.",
+        "Talabalar bosh irg'ab turishardi, lekin ular hech narsani tushunmagani ko'rinib turardi."
+      ]
     },
     {
       "w": "кивнуть",
@@ -2920,7 +3308,11 @@
           "кивнуло",
           "кивнули"
         ]
-      }
+      },
+      "a2": [
+        "Отец молча кивнул, и я понял, что он согласен.",
+        "Otam indamay bosh irg'adi va men uning rozi ekanini tushundim."
+      ]
     },
     {
       "w": "хлопать",
@@ -2951,7 +3343,11 @@
           "хлопало",
           "хлопали"
         ]
-      }
+      },
+      "a2": [
+        "После концерта зрители так долго хлопали, что певица спела ещё раз.",
+        "Konsertdan keyin tomoshabinlar shunchalik uzoq qarsak chalishdiki, xonanda yana bir marta kuyladi."
+      ]
     },
     {
       "w": "уронить",
@@ -2982,7 +3378,11 @@
           "уронило",
           "уронили"
         ]
-      }
+      },
+      "a2": [
+        "Официант уронил поднос, и все тарелки разбились.",
+        "Ofitsiant patnisni tushirib yubordi va barcha likopchalar sinib ketdi."
+      ]
     },
     {
       "w": "ронять",
@@ -3013,7 +3413,11 @@
           "роняло",
           "роняли"
         ]
-      }
+      },
+      "a2": [
+        "Когда я устаю, я всё время роняю вещи из рук.",
+        "Charchaganimda doim narsalarni qo'limdan tushirib yuboraman."
+      ]
     },
     {
       "w": "ловкий",
@@ -3025,7 +3429,11 @@
         "Mushuk juda chaqqon."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш вратарь очень ловкий, поэтому он поймал почти все мячи.",
+        "Darvozabonimiz juda chaqqon, shuning uchun u deyarli barcha to'plarni ushlab oldi."
+      ]
     }
   ],
   "extra": {

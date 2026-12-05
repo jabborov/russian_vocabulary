@@ -17,7 +17,11 @@
       "syn": [
         "поездка"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Прошлым летом мы отправились в путешествие по Узбекистану на машине.",
+        "O'tgan yozda biz mashinada O'zbekiston bo'ylab sayohatga chiqdik."
+      ]
     },
     {
       "w": "поездка",
@@ -32,7 +36,11 @@
       "syn": [
         "путешествие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поездка в Самарканд на поезде занимает всего два часа.",
+        "Samarqandga poyezdda safar atigi ikki soat davom etadi."
+      ]
     },
     {
       "w": "турист",
@@ -45,7 +53,11 @@
         "Sayyoh xaritaga qarayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждый год в Бухару приезжает всё больше туристов.",
+        "Har yili Buxoroga tobora ko'proq sayyohlar keladi."
+      ]
     },
     {
       "w": "отпуск",
@@ -58,7 +70,11 @@
         "Yozda mening ta'tilim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этом году я возьму отпуск в сентябре, когда не так жарко.",
+        "Bu yil men ta'tilni unchalik issiq bo'lmagan sentyabrda olaman."
+      ]
     },
     {
       "w": "аэропорт",
@@ -71,7 +87,11 @@
         "Biz aeroportga ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нам нужно приехать в аэропорт за два часа до вылета.",
+        "Biz aeroportga uchishdan ikki soat oldin yetib kelishimiz kerak."
+      ]
     },
     {
       "w": "самолёт",
@@ -84,7 +104,11 @@
         "Samolyot Toshkentga uchyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Самолёт опоздал на час из-за плохой погоды.",
+        "Yomon ob-havo tufayli samolyot bir soat kechikdi."
+      ]
     },
     {
       "w": "рейс",
@@ -97,7 +121,11 @@
         "Bizning reysimiz soat sakkizda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш рейс отменили, поэтому мы ночевали в гостинице у аэропорта.",
+        "Reysimiz bekor qilindi, shuning uchun aeroport yonidagi mehmonxonada tunadik."
+      ]
     },
     {
       "w": "полёт",
@@ -110,7 +138,11 @@
         "Parvoz juda uzoq davom etdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время полёта я спал и ничего не видел.",
+        "Parvoz paytida men uxladim va hech narsani ko'rmadim."
+      ]
     },
     {
       "w": "посадка",
@@ -123,7 +155,11 @@
         "Samolyotga chiqish allaqachon boshlandi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Посадка на рейс в Москву закончится через десять минут.",
+        "Moskvaga reysga chiqish o'n daqiqadan keyin tugaydi."
+      ]
     },
     {
       "w": "багаж",
@@ -136,7 +172,11 @@
         "Mening yukim qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой багаж потерялся, и я ждал его два дня.",
+        "Yukim yo'qolib qoldi va men uni ikki kun kutdim."
+      ]
     },
     {
       "w": "чемодан",
@@ -149,7 +189,11 @@
         "Mening chamadonim juda og'ir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора положила в чемодан слишком много одежды.",
+        "Nigora chamadoniga juda ko'p kiyim solib qo'ydi."
+      ]
     },
     {
       "w": "рюкзак",
@@ -162,7 +206,11 @@
         "Mening katta ryukzagim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В горы лучше взять рюкзак, а не тяжёлую сумку.",
+        "Tog'ga og'ir sumka emas, ryukzak olgan yaxshiroq."
+      ]
     },
     {
       "w": "гостиница",
@@ -177,7 +225,11 @@
       "syn": [
         "отель"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы нашли недорогую гостиницу недалеко от вокзала.",
+        "Biz vokzaldan uzoq bo'lmagan arzon mehmonxona topdik."
+      ]
     },
     {
       "w": "отель",
@@ -192,7 +244,11 @@
       "syn": [
         "гостиница"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот отель дороже, но завтрак там намного лучше.",
+        "Bu otel qimmatroq, lekin u yerdagi nonushta ancha yaxshi."
+      ]
     },
     {
       "w": "достопримечательность",
@@ -205,7 +261,11 @@
         "Bu shaharning asosiy diqqatga sazovor joyi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Гид показал нам все главные достопримечательности Хивы за один день.",
+        "Gid bizga bir kunda Xivaning barcha asosiy diqqatga sazovor joylarini ko'rsatdi."
+      ]
     },
     {
       "w": "экскурсия",
@@ -218,7 +278,11 @@
         "Ertaga bizda ekskursiya bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На экскурсии мы узнали много интересного о старом городе.",
+        "Ekskursiyada eski shahar haqida ko'p qiziqarli narsalarni bilib oldik."
+      ]
     },
     {
       "w": "гид",
@@ -231,7 +295,11 @@
         "Gid ruscha gapiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш гид хорошо знал историю и отвечал на все вопросы.",
+        "Gidimiz tarixni yaxshi bilardi va barcha savollarga javob berdi."
+      ]
     },
     {
       "w": "карта",
@@ -244,7 +312,11 @@
         "Senda xarita bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без карты мы бы не нашли дорогу к озеру.",
+        "Xaritasiz biz ko'lga yo'l topa olmagan bo'lardik."
+      ]
     },
     {
       "w": "путеводитель",
@@ -257,7 +329,11 @@
         "Men yo'lko'rsatkich kitobni o'qiyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед поездкой я купил путеводитель по Самарканду.",
+        "Safardan oldin Samarqand bo'yicha yo'lko'rsatkich kitob sotib oldim."
+      ]
     },
     {
       "w": "сувенир",
@@ -270,7 +346,11 @@
         "Men esdalik sovg'a sotib oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На базаре в Бухаре мы купили сувениры для всех друзей.",
+        "Buxorodagi bozorda barcha do'stlarimiz uchun suvenirlar sotib oldik."
+      ]
     },
     {
       "w": "граница",
@@ -283,7 +363,11 @@
         "Biz allaqachon chegaradamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На границе нам пришлось долго ждать в очереди.",
+        "Chegarada biz navbatda uzoq kutishga majbur bo'ldik."
+      ]
     },
     {
       "w": "таможня",
@@ -296,7 +380,11 @@
         "Bojxona aeroportda joylashgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На таможне проверили наши чемоданы и отпустили нас.",
+        "Bojxonada chamadonlarimizni tekshirib, bizni qo'yib yuborishdi."
+      ]
     },
     {
       "w": "пляж",
@@ -309,7 +397,11 @@
         "Biz plyajga ketyapmiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вечером на пляже было меньше людей, и мы долго плавали.",
+        "Kechqurun plyajda odam kamroq edi va biz uzoq suzdik."
+      ]
     },
     {
       "w": "маршрут",
@@ -322,7 +414,11 @@
         "Bu yaxshi yo'nalish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы выбрали маршрут через горы, потому что он красивее.",
+        "Biz tog'lar orqali o'tadigan yo'nalishni tanladik, chunki u chiroyliroq."
+      ]
     },
     {
       "w": "вид",
@@ -335,7 +431,11 @@
         "Derazadan chiroyli manzara ko'rinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из нашего номера открывался прекрасный вид на море.",
+        "Xonamizdan dengizga ajoyib manzara ochilardi."
+      ]
     },
     {
       "w": "впечатление",
@@ -348,7 +448,11 @@
         "Menda taassurotlar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта поездка оставила у нас самые лучшие впечатления.",
+        "Bu safar bizda eng yaxshi taassurotlar qoldirdi."
+      ]
     },
     {
       "w": "вылет",
@@ -363,6 +467,10 @@
       "syn": [],
       "ant": [
         "прилёт"
+      ],
+      "a2": [
+        "Вылет перенесли на вечер, и мы успели пообедать в городе.",
+        "Uchish kechqurunga ko'chirildi va biz shaharda tushlik qilishga ulgurdik."
       ]
     },
     {
@@ -378,6 +486,10 @@
       "syn": [],
       "ant": [
         "вылет"
+      ],
+      "a2": [
+        "После прилёта в Ташкент я сразу позвоню тебе.",
+        "Toshkentga uchib kelganimdan keyin darhol senga qo'ng'iroq qilaman."
       ]
     },
     {
@@ -391,7 +503,11 @@
         "Biz dengizga yo'llanma sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Родители подарили нам путёвку в Турцию на свадьбу.",
+        "Ota-onamiz to'yimizga Turkiyaga yo'llanma sovg'a qilishdi."
+      ]
     },
     {
       "w": "палатка",
@@ -404,7 +520,11 @@
         "Biz chodirda uxlaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью в горах было холодно, но в палатке было тепло.",
+        "Kechasi tog'da sovuq edi, lekin chodirda iliq edi."
+      ]
     },
     {
       "w": "регистрация",
@@ -417,7 +537,11 @@
         "Ro'yxatdan o'tish allaqachon ochiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Регистрация на рейс заканчивается за сорок минут до вылета.",
+        "Reysga ro'yxatdan o'tish uchishdan qirq daqiqa oldin tugaydi."
+      ]
     },
     {
       "w": "путешествовать",
@@ -448,7 +572,11 @@
           "путешествовало",
           "путешествовали"
         ]
-      }
+      },
+      "a2": [
+        "Когда я выйду на пенсию, я буду больше путешествовать.",
+        "Nafaqaga chiqqanimda ko'proq sayohat qilaman."
+      ]
     },
     {
       "w": "лететь",
@@ -479,7 +607,11 @@
           "летело",
           "летели"
         ]
-      }
+      },
+      "a2": [
+        "Мы летели в Стамбул всего четыре часа.",
+        "Biz Istanbulga atigi to'rt soat uchdik."
+      ]
     },
     {
       "w": "прилетать",
@@ -512,7 +644,11 @@
           "прилетало",
           "прилетали"
         ]
-      }
+      },
+      "a2": [
+        "Брат обычно прилетает домой на праздники в марте.",
+        "Akam odatda mart oyidagi bayramlarga uyga uchib keladi."
+      ]
     },
     {
       "w": "улетать",
@@ -545,7 +681,11 @@
           "улетало",
           "улетали"
         ]
-      }
+      },
+      "a2": [
+        "Самолёты в Москву улетают из этого аэропорта каждый день.",
+        "Moskvaga samolyotlar bu aeroportdan har kuni uchib ketadi."
+      ]
     },
     {
       "w": "приезжать",
@@ -578,7 +718,11 @@
           "приезжало",
           "приезжали"
         ]
-      }
+      },
+      "a2": [
+        "Каждое лето к нам приезжают родственники из Ферганы.",
+        "Har yozda bizga Farg'onadan qarindoshlar keladi."
+      ]
     },
     {
       "w": "уезжать",
@@ -611,7 +755,11 @@
           "уезжало",
           "уезжали"
         ]
-      }
+      },
+      "a2": [
+        "Мне грустно, когда друзья уезжают в другой город.",
+        "Do'stlarim boshqa shaharga ketganda, men xafa bo'laman."
+      ]
     },
     {
       "w": "возвращаться",
@@ -642,7 +790,11 @@
           "возвращалось",
           "возвращались"
         ]
-      }
+      },
+      "a2": [
+        "Мы возвращались из Хивы поздно ночью на поезде.",
+        "Biz Xivadan kechasi kech poyezdda qaytdik."
+      ]
     },
     {
       "w": "бронировать",
@@ -673,7 +825,11 @@
           "бронировало",
           "бронировали"
         ]
-      }
+      },
+      "a2": [
+        "Летом лучше бронировать гостиницу заранее, потому что много туристов.",
+        "Yozda mehmonxonani oldindan bron qilgan yaxshiroq, chunki sayyohlar ko'p."
+      ]
     },
     {
       "w": "посещать",
@@ -704,7 +860,11 @@
           "посещало",
           "посещали"
         ]
-      }
+      },
+      "a2": [
+        "Туристы, которые посещают Самарканд, обязательно идут на Регистан.",
+        "Samarqandga tashrif buyurgan sayyohlar albatta Registonga borishadi."
+      ]
     },
     {
       "w": "фотографировать",
@@ -735,7 +895,11 @@
           "фотографировало",
           "фотографировали"
         ]
-      }
+      },
+      "a2": [
+        "В этом музее нельзя фотографировать картины.",
+        "Bu muzeyda rasmlarni suratga olish mumkin emas."
+      ]
     },
     {
       "w": "загорать",
@@ -766,7 +930,11 @@
           "загорало",
           "загорали"
         ]
-      }
+      },
+      "a2": [
+        "Врачи говорят, что нельзя долго загорать днём.",
+        "Shifokorlar kunduzi uzoq quyoshda toblanish mumkin emasligini aytishadi."
+      ]
     },
     {
       "w": "курорт",
@@ -779,7 +947,11 @@
         "Yozda biz kurortga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот курорт стал популярным, потому что там чистое озеро.",
+        "Bu kurort mashhur bo'ldi, chunki u yerda toza ko'l bor."
+      ]
     },
     {
       "w": "провожать",
@@ -812,7 +984,11 @@
           "провожало",
           "провожали"
         ]
-      }
+      },
+      "a2": [
+        "Вся семья провожала Алишера, когда он уезжал учиться.",
+        "Alisher o'qishga ketayotganda butun oila uni kuzatib qo'ydi."
+      ]
     },
     {
       "w": "осматривать",
@@ -843,7 +1019,11 @@
           "осматривало",
           "осматривали"
         ]
-      }
+      },
+      "a2": [
+        "Мы осматривали старый город три часа и очень устали.",
+        "Biz eski shaharni uch soat tomosha qildik va juda charchadik."
+      ]
     },
     {
       "w": "туристический",
@@ -855,7 +1035,11 @@
         "Bu sayyohlik shahri."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в туристических районах цены выше, чем зимой.",
+        "Yozda turistik hududlarda narxlar qishdagiga qaraganda balandroq."
+      ]
     },
     {
       "w": "международный",
@@ -867,7 +1051,11 @@
         "Bu xalqaro aeroport."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скоро в нашем городе откроют новый международный аэропорт.",
+        "Tez orada shahrimizda yangi xalqaro aeroport ochiladi."
+      ]
     },
     {
       "w": "двухместный",
@@ -879,7 +1067,11 @@
         "Bizga ikki kishilik xona kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Двухместный номер стоит ненамного дороже, чем одноместный.",
+        "Ikki kishilik xona bir kishilik xonadan unchalik qimmat emas."
+      ]
     },
     {
       "w": "вещи",
@@ -892,7 +1084,11 @@
         "Men narsalarimni allaqachon yig'dim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл свои вещи в такси и долго их искал.",
+        "Narsalarimni taksida unutib qoldirdim va ularni uzoq qidirdim."
+      ]
     },
     {
       "w": "одноместный",
@@ -904,7 +1100,11 @@
         "Menga bir kishilik xona kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостинице остался только один одноместный номер.",
+        "Mehmonxonada faqat bitta bir kishilik xona qoldi."
+      ]
     },
     {
       "w": "обратно",
@@ -916,7 +1116,11 @@
         "Ertaga biz qaytib uchamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туда мы ехали на поезде, а обратно летели на самолёте.",
+        "U yerga poyezdda bordik, qaytib esa samolyotda uchdik."
+      ]
     },
     {
       "w": "за границей",
@@ -928,7 +1132,11 @@
         "Yozda men chet elda dam olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Моя сестра два года училась за границей и хорошо знает английский.",
+        "Opam ikki yil chet elda o'qigan va ingliz tilini yaxshi biladi."
+      ]
     },
     {
       "w": "счастливого пути",
@@ -940,7 +1148,11 @@
         "Oq yo'l, ona!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы уезжали, бабушка сказала нам: «Счастливого пути!»",
+        "Biz ketayotganimizda buvim bizga: «Oq yo'l!» dedi."
+      ]
     },
     {
       "w": "туризм",
@@ -953,7 +1165,11 @@
         "O'zbekistonda turizm rivojlanyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туризм в Хиве помогает местным жителям зарабатывать деньги.",
+        "Xivadagi turizm mahalliy aholiga pul topishga yordam beradi."
+      ]
     },
     {
       "w": "путешественник",
@@ -966,7 +1182,11 @@
         "Sayyoh ko'p mamlakatlarni ko'rgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Известный путешественник рассказал студентам о своих поездках.",
+        "Mashhur sayyoh talabalarga o'z sayohatlari haqida gapirib berdi."
+      ]
     },
     {
       "w": "путешественница",
@@ -979,7 +1199,11 @@
         "U tajribali sayyoh ayol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодая путешественница объехала всю Азию на велосипеде.",
+        "Yosh sayyoh qiz butun Osiyoni velosipedda aylanib chiqdi."
+      ]
     },
     {
       "w": "туристка",
@@ -992,7 +1216,11 @@
         "Turist ayol suvenir sotib oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Туристка из Италии спросила меня, где можно попробовать плов.",
+        "Italiyalik sayyoh ayol mendan palovni qayerda tatib ko'rish mumkinligini so'radi."
+      ]
     },
     {
       "w": "турагентство",
@@ -1005,7 +1233,11 @@
         "Biz yo'llanmani turistik agentlikdan oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы пошли в турагентство, чтобы выбрать недорогую поездку на море.",
+        "Dengizga arzon sayohat tanlash uchun turistik agentlikka bordik."
+      ]
     },
     {
       "w": "виза",
@@ -1018,7 +1250,11 @@
         "Menga viza kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для поездки в эту страну визу нужно получить заранее.",
+        "Bu mamlakatga borish uchun vizani oldindan olish kerak."
+      ]
     },
     {
       "w": "загранпаспорт",
@@ -1031,7 +1267,11 @@
         "Senda xorijga chiqish pasporti bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед поездкой проверьте, что ваш загранпаспорт ещё действует.",
+        "Safardan oldin xorijga chiqish pasportingiz hali amalda ekanini tekshiring."
+      ]
     },
     {
       "w": "турфирма",
@@ -1046,7 +1286,11 @@
       "syn": [
         "турагентство"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Турфирма, в которую мы обратились, всё организовала очень хорошо.",
+        "Biz murojaat qilgan turistik firma hammasini juda yaxshi tashkil qildi."
+      ]
     },
     {
       "w": "приезжий",
@@ -1061,6 +1305,10 @@
       "syn": [],
       "ant": [
         "местный житель"
+      ],
+      "a2": [
+        "Приезжие часто не знают, на каком автобусе ехать в центр.",
+        "Boshqa joydan kelganlar ko'pincha markazga qaysi avtobusda borishni bilishmaydi."
       ]
     },
     {
@@ -1074,7 +1322,11 @@
         "Men rus tili so'zlashgichini oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Разговорник помог мне заказать еду в кафе в Москве.",
+        "So'zlashgich Moskvadagi kafeda ovqat buyurtma qilishimga yordam berdi."
+      ]
     },
     {
       "w": "страховка",
@@ -1087,7 +1339,11 @@
         "Viza uchun sug'urta kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошо, что у нас была страховка, когда брат заболел в поездке.",
+        "Akam safarda kasal bo'lib qolganda, sug'urtamiz bo'lgani yaxshi bo'ldi."
+      ]
     },
     {
       "w": "выезд",
@@ -1102,6 +1358,10 @@
       "syn": [],
       "ant": [
         "въезд"
+      ],
+      "a2": [
+        "Выезд из гостиницы должен быть до двенадцати часов.",
+        "Mehmonxonadan chiqish soat o'n ikkigacha bo'lishi kerak."
       ]
     },
     {
@@ -1117,6 +1377,10 @@
       "syn": [],
       "ant": [
         "выезд"
+      ],
+      "a2": [
+        "Для въезда в страну нужно показать паспорт и билет обратно.",
+        "Mamlakatga kirish uchun pasport va qaytish chiptasini ko'rsatish kerak."
       ]
     },
     {
@@ -1132,6 +1396,10 @@
       "syn": [],
       "ant": [
         "приезд"
+      ],
+      "a2": [
+        "За день до отъезда мама приготовила нам вкусный плов.",
+        "Jo'nab ketishimizdan bir kun oldin onam bizga mazali palov pishirdi."
       ]
     },
     {
@@ -1147,6 +1415,10 @@
       "syn": [],
       "ant": [
         "отъезд"
+      ],
+      "a2": [
+        "К приезду гостей мы убрали весь дом.",
+        "Mehmonlar kelishiga butun uyni tozaladik."
       ]
     },
     {
@@ -1160,7 +1432,11 @@
         "Yetib kelish vaqti — soat o'n."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После прибытия в отель туристы сразу пошли на ужин.",
+        "Otelga yetib kelgandan keyin sayyohlar darhol kechki ovqatga borishdi."
+      ]
     },
     {
       "w": "автостоп",
@@ -1173,7 +1449,11 @@
         "Ular avtostop bilan sayohat qilishadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Студенты доехали автостопом от Ташкента до Самарканда.",
+        "Talabalar Toshkentdan Samarqandgacha avtostop bilan yetib borishdi."
+      ]
     },
     {
       "w": "попутчик",
@@ -1186,7 +1466,11 @@
         "Yo'ldoshim juda quvnoq edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В поезде мой попутчик рассказал мне много историй о своей жизни.",
+        "Poyezdda hamrohim menga hayoti haqida ko'p voqealarni aytib berdi."
+      ]
     },
     {
       "w": "панорама",
@@ -1199,7 +1483,11 @@
         "Bu yerdan shahar manzarasi ko'rinadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С крыши гостиницы мы фотографировали панораму старого города.",
+        "Mehmonxona tomidan eski shahar panoramasini suratga oldik."
+      ]
     },
     {
       "w": "посещение",
@@ -1212,7 +1500,11 @@
         "Muzeyga kirish bepul."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После посещения музея мы пошли обедать в чайхану.",
+        "Muzeyga borgandan keyin tushlik qilish uchun choyxonaga bordik."
+      ]
     },
     {
       "w": "осмотр",
@@ -1225,7 +1517,11 @@
         "Shaharni tomosha qilish butun kunni oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осмотр крепости занял больше времени, чем мы думали.",
+        "Qal'ani ko'zdan kechirish biz o'ylagandan ko'proq vaqt oldi."
+      ]
     },
     {
       "w": "навигатор",
@@ -1238,7 +1534,11 @@
         "Navigator yo'lni ko'rsatyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Навигатор показал неправильную дорогу, и мы потерялись.",
+        "Navigator noto'g'ri yo'lni ko'rsatdi va biz adashib qoldik."
+      ]
     },
     {
       "w": "смотровая площадка",
@@ -1251,7 +1551,11 @@
         "Biz kuzatuv maydonchasiga chiqdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Со смотровой площадки на телебашне видно весь Ташкент.",
+        "Teleminoradagi kuzatuv maydonchasidan butun Toshkent ko'rinadi."
+      ]
     },
     {
       "w": "местный житель",
@@ -1264,7 +1568,11 @@
         "Mahalliy odam bizga yo'l ko'rsatdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Местный житель посоветовал нам маленькое кафе, где готовят вкусный лагман.",
+        "Mahalliy aholi vakili bizga mazali lag'mon tayyorlaydigan kichik kafeni maslahat berdi."
+      ]
     },
     {
       "w": "туристический сезон",
@@ -1277,7 +1585,11 @@
         "Yozda turistik mavsum boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время туристического сезона в Бухаре трудно найти свободный номер.",
+        "Turistik mavsum paytida Buxoroda bo'sh xona topish qiyin."
+      ]
     },
     {
       "w": "туристическая группа",
@@ -1290,7 +1602,11 @@
         "Turistlar guruhi muzeyga ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша туристическая группа опоздала на поезд, потому что гид заблудился.",
+        "Turistlar guruhimiz poyezdga kechikdi, chunki gid adashib qoldi."
+      ]
     },
     {
       "w": "дом отдыха",
@@ -1303,7 +1619,11 @@
         "Yozda biz dam olish uyida yashadik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушке понравился дом отдыха в горах, и он хочет поехать туда снова.",
+        "Bobomga tog'dagi dam olish uyi yoqdi va u yana u yerga bormoqchi."
+      ]
     },
     {
       "w": "известный",
@@ -1317,7 +1637,11 @@
       "syn": [
         "знаменитый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Регистан — самое известное место в Самарканде.",
+        "Registon — Samarqanddagi eng mashhur joy."
+      ]
     },
     {
       "w": "незабываемый",
@@ -1329,7 +1653,11 @@
         "Bu unutilmas sayohat edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы провели незабываемую неделю на озере Иссык-Куль.",
+        "Biz Issiqko'lda unutilmas bir haftani o'tkazdik."
+      ]
     },
     {
       "w": "экзотический",
@@ -1341,7 +1669,11 @@
         "Biz ekzotik mamlakatda bo'ldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На рынке продавали экзотические фрукты, которые я никогда не пробовал.",
+        "Bozorda men hech qachon tatib ko'rmagan ekzotik mevalar sotilardi."
+      ]
     },
     {
       "w": "заграничный",
@@ -1353,7 +1685,11 @@
         "Bu mening birinchi xorijiy sayohatim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец привёз из заграничной командировки красивые подарки.",
+        "Otam xorijiy xizmat safaridan chiroyli sovg'alar olib keldi."
+      ]
     },
     {
       "w": "кругосветный",
@@ -1365,7 +1701,11 @@
         "U dunyo bo'ylab sayohatni orzu qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы совершить кругосветное путешествие, нужно много денег и времени.",
+        "Dunyo bo'ylab sayohat qilish uchun ko'p pul va vaqt kerak."
+      ]
     },
     {
       "w": "дорожный",
@@ -1377,7 +1717,11 @@
         "Mening safar sumkam qayerda?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я положил документы в дорожную сумку, чтобы не потерять их.",
+        "Hujjatlarni yo'qotmaslik uchun ularni yo'l sumkasiga solib qo'ydim."
+      ]
     },
     {
       "w": "обзорный",
@@ -1389,7 +1733,11 @@
         "Biz shahar bo'ylab umumiy ekskursiyada bo'ldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обзорная экскурсия по городу длится три часа.",
+        "Shahar bo'ylab umumiy tanishtiruvchi ekskursiya uch soat davom etadi."
+      ]
     },
     {
       "w": "экскурсионный",
@@ -1401,7 +1749,11 @@
         "Ekskursiya avtobusi mehmonxona oldida turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экскурсионный автобус отправится от гостиницы ровно в девять.",
+        "Ekskursiya avtobusi mehmonxonadan roppa-rosa soat to'qqizda jo'naydi."
+      ]
     },
     {
       "w": "сувенирный",
@@ -1413,7 +1765,11 @@
         "Yaqinda suvenir do'koni bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сувенирных лавках у Регистана можно купить красивые тарелки.",
+        "Registon yonidagi suvenir do'konlarida chiroyli likopchalar sotib olish mumkin."
+      ]
     },
     {
       "w": "приехать",
@@ -1446,7 +1802,11 @@
           "приехало",
           "приехали"
         ]
-      }
+      },
+      "a2": [
+        "Когда мы приехали в Бухару, уже было темно.",
+        "Buxoroga yetib kelganimizda allaqachon qorong'i edi."
+      ]
     },
     {
       "w": "уехать",
@@ -1479,7 +1839,11 @@
           "уехало",
           "уехали"
         ]
-      }
+      },
+      "a2": [
+        "Алишер уехал в командировку и вернётся только в пятницу.",
+        "Alisher xizmat safariga ketdi va faqat juma kuni qaytadi."
+      ]
     },
     {
       "w": "прибыть",
@@ -1510,7 +1874,11 @@
           "прибыло",
           "прибыли"
         ]
-      }
+      },
+      "a2": [
+        "Поезд должен прибыть в Ургенч в семь часов утра.",
+        "Poyezd Urganchga ertalab soat yettida yetib kelishi kerak."
+      ]
     },
     {
       "w": "отправиться",
@@ -1541,7 +1909,11 @@
           "отправилось",
           "отправились"
         ]
-      }
+      },
+      "a2": [
+        "Утром мы отправились в горы, а вечером вернулись домой.",
+        "Ertalab biz tog'larga yo'lga chiqdik, kechqurun esa uyga qaytdik."
+      ]
     },
     {
       "w": "отправляться",
@@ -1572,7 +1944,11 @@
           "отправлялось",
           "отправлялись"
         ]
-      }
+      },
+      "a2": [
+        "Каждое утро туристы отправляются на экскурсию в девять часов.",
+        "Har kuni ertalab sayyohlar soat to'qqizda ekskursiyaga yo'lga chiqishadi."
+      ]
     },
     {
       "w": "посетить",
@@ -1603,7 +1979,11 @@
           "посетило",
           "посетили"
         ]
-      }
+      },
+      "a2": [
+        "В следующем году мы хотим посетить Хиву и Нукус.",
+        "Kelasi yili biz Xiva va Nukusga borib ko'rmoqchimiz."
+      ]
     },
     {
       "w": "побывать",
@@ -1634,7 +2014,11 @@
           "побывало",
           "побывали"
         ]
-      }
+      },
+      "a2": [
+        "Я мечтаю побывать в Японии, потому что люблю японскую культуру.",
+        "Men Yaponiyada bo'lib kelishni orzu qilaman, chunki yapon madaniyatini yaxshi ko'raman."
+      ]
     },
     {
       "w": "съездить",
@@ -1665,7 +2049,11 @@
           "съездило",
           "съездили"
         ]
-      }
+      },
+      "a2": [
+        "На выходных можно съездить на Чарвак, это недалеко от Ташкента.",
+        "Dam olish kunlari Chorvoqqa borib kelish mumkin, u Toshkentdan uzoq emas."
+      ]
     },
     {
       "w": "объехать",
@@ -1696,7 +2084,11 @@
           "объехало",
           "объехали"
         ]
-      }
+      },
+      "a2": [
+        "За две недели мы объехали все главные города Узбекистана.",
+        "Ikki haftada O'zbekistonning barcha asosiy shaharlarini aylanib chiqdik."
+      ]
     },
     {
       "w": "забронировать",
@@ -1727,7 +2119,11 @@
           "забронировало",
           "забронировали"
         ]
-      }
+      },
+      "a2": [
+        "Я забыл забронировать билеты, и теперь их уже нет.",
+        "Chiptalarni bron qilishni unutibman, endi ular qolmagan."
+      ]
     },
     {
       "w": "запланировать",
@@ -1758,7 +2154,11 @@
           "запланировало",
           "запланировали"
         ]
-      }
+      },
+      "a2": [
+        "Мы запланировали поездку на май, когда ещё не очень жарко.",
+        "Biz safarni hali unchalik issiq bo'lmagan may oyiga rejalashtirdik."
+      ]
     },
     {
       "w": "любоваться",
@@ -1789,7 +2189,11 @@
           "любовалось",
           "любовались"
         ]
-      }
+      },
+      "a2": [
+        "Вечером мы сидели на берегу и любовались закатом.",
+        "Kechqurun biz qirg'oqda o'tirib, quyosh botishini zavqlanib tomosha qildik."
+      ]
     }
   ],
   "extra": {

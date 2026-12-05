@@ -15,7 +15,11 @@
         "Men dasturlashni o'rganyapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Алишер начал изучать программирование, когда ему было четырнадцать лет.",
+        "Alisher o'n to'rt yoshida dasturlashni o'rgana boshlagan."
+      ]
     },
     {
       "w": "код",
@@ -28,7 +32,11 @@
         "U kod yozyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если код написан аккуратно, его легко понять другим людям.",
+        "Agar kod tartibli yozilgan bo'lsa, uni boshqalar oson tushunadi."
+      ]
     },
     {
       "w": "исходный код",
@@ -40,7 +48,11 @@
         "Menga manba kodini ko'rsat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Компания открыла исходный код программы, и теперь любой может его изучать.",
+        "Kompaniya dasturning manba kodini ochdi va endi uni har kim o'rganishi mumkin."
+      ]
     },
     {
       "w": "данные",
@@ -53,7 +65,11 @@
         "Ma'lumotlar qayerda saqlanadi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все данные клиентов мы храним на защищённом сервере.",
+        "Mijozlarning barcha ma'lumotlarini himoyalangan serverda saqlaymiz."
+      ]
     },
     {
       "w": "база данных",
@@ -65,7 +81,11 @@
         "Ma'lumotlar bazasi juda katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера база данных работала медленно, потому что было много запросов.",
+        "Kecha ma'lumotlar bazasi sekin ishladi, chunki so'rovlar ko'p edi."
+      ]
     },
     {
       "w": "сервер",
@@ -78,7 +98,11 @@
         "Server ishlamayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью мы перенесём сайт на новый сервер, который работает быстрее.",
+        "Kechasi saytni tezroq ishlaydigan yangi serverga ko'chiramiz."
+      ]
     },
     {
       "w": "искусственный интеллект",
@@ -90,7 +114,11 @@
         "Sun'iy intellekt odamlarga yordam beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сейчас искусственный интеллект помогает врачам находить болезни раньше.",
+        "Hozir sun'iy intellekt shifokorlarga kasalliklarni ertaroq aniqlashga yordam beradi."
+      ]
     },
     {
       "w": "нейросеть",
@@ -103,7 +131,11 @@
         "Neyron tarmoq rasm chizdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора попросила нейросеть перевести письмо на английский язык.",
+        "Nigora neyron tarmoqdan xatni ingliz tiliga tarjima qilishni so'radi."
+      ]
     },
     {
       "w": "машинное обучение",
@@ -115,7 +147,11 @@
         "Mashinali o'qitish — qiziq mavzu."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Чтобы заниматься машинным обучением, нужно хорошо знать математику.",
+        "Mashinali o'qitish bilan shug'ullanish uchun matematikani yaxshi bilish kerak."
+      ]
     },
     {
       "w": "чат-бот",
@@ -130,7 +166,11 @@
       "syn": [
         "бот"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Банк запустил чат-бот, который отвечает на вопросы клиентов круглосуточно.",
+        "Bank mijozlar savollariga kecha-kunduz javob beradigan chat-bot ishga tushirdi."
+      ]
     },
     {
       "w": "бот",
@@ -145,7 +185,11 @@
       "syn": [
         "чат-бот"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сделал простого бота для Телеграма, который присылает погоду.",
+        "Telegram uchun ob-havoni yuboradigan oddiy bot yaratdim."
+      ]
     },
     {
       "w": "разработчик",
@@ -160,7 +204,11 @@
       "syn": [
         "программист"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша компания ищет разработчика, который умеет делать мобильные приложения.",
+        "Kompaniyamiz mobil ilovalar yarata oladigan dasturchini qidiryapti."
+      ]
     },
     {
       "w": "разработка",
@@ -173,7 +221,11 @@
         "Ishlab chiqish tez ketyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Разработка нового приложения заняла больше времени, чем мы планировали.",
+        "Yangi ilovani ishlab chiqish biz rejalashtirganimizdan ko'proq vaqt oldi."
+      ]
     },
     {
       "w": "тестировщик",
@@ -186,7 +238,11 @@
         "Testlovchi xato topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хороший тестировщик должен быть внимательным и терпеливым.",
+        "Yaxshi testlovchi diqqatli va sabrli bo'lishi kerak."
+      ]
     },
     {
       "w": "тестирование",
@@ -199,7 +255,11 @@
         "Testlash bir hafta oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед релизом мы проведём тестирование на разных телефонах.",
+        "Relizdan oldin turli telefonlarda testlash o'tkazamiz."
+      ]
     },
     {
       "w": "аналитика",
@@ -212,7 +272,11 @@
         "Bizga yaxshi tahlil kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Аналитика показала, что большинство пользователей заходят на сайт вечером.",
+        "Tahlil ko'pchilik foydalanuvchilar saytga kechqurun kirishini ko'rsatdi."
+      ]
     },
     {
       "w": "администратор",
@@ -225,7 +289,11 @@
         "Tarmoq administratoriga qo'ng'iroq qil."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Администратор поменял пароль, поэтому я не могу войти в систему.",
+        "Administrator parolni o'zgartirdi, shuning uchun tizimga kira olmayapman."
+      ]
     },
     {
       "w": "тимлид",
@@ -238,7 +306,11 @@
         "Bizning jamoa rahbarimiz juda aqlli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тимлид объяснил новую задачу и попросил закончить её к пятнице.",
+        "Jamoa rahbari yangi vazifani tushuntirib, uni jumagacha tugatishni so'radi."
+      ]
     },
     {
       "w": "айтишник",
@@ -251,7 +323,11 @@
         "Do'stim — IT mutaxassisi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашем офисе только один айтишник, и он очень занят.",
+        "Ofisimizda faqat bitta IT mutaxassisi bor va u juda band."
+      ]
     },
     {
       "w": "хакер",
@@ -264,7 +340,11 @@
         "Xaker saytni buzib kirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хакеры пытались украсть данные, но защита сработала.",
+        "Xakerlar ma'lumotlarni o'g'irlashga urinishdi, lekin himoya ishladi."
+      ]
     },
     {
       "w": "алгоритм",
@@ -277,7 +357,11 @@
         "Bu oddiy algoritm."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот алгоритм работает быстрее, если данные уже отсортированы.",
+        "Agar ma'lumotlar allaqachon saralangan bo'lsa, bu algoritm tezroq ishlaydi."
+      ]
     },
     {
       "w": "баг",
@@ -290,7 +374,11 @@
         "Dasturda xato bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Пользователи нашли баг, из-за которого приложение закрывалось.",
+        "Foydalanuvchilar ilovaning yopilib qolishiga sabab bo'lgan xatoni topishdi."
+      ]
     },
     {
       "w": "сбой",
@@ -303,7 +391,11 @@
         "Kecha tizimda nosozlik bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за сбоя в системе банк не работал два часа.",
+        "Tizimdagi nosozlik sababli bank ikki soat ishlamadi."
+      ]
     },
     {
       "w": "отладка",
@@ -316,7 +408,11 @@
         "Xatolarni tuzatish butun kunni oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Во время отладки я понял, что ошибка была в одной строке.",
+        "Xatolarni tuzatish paytida xato bitta qatorda ekanini tushundim."
+      ]
     },
     {
       "w": "функция",
@@ -329,7 +425,11 @@
         "Yangi funksiya yoz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта функция считает сумму всех чисел в списке.",
+        "Bu funksiya ro'yxatdagi barcha sonlar yig'indisini hisoblaydi."
+      ]
     },
     {
       "w": "переменная",
@@ -342,7 +442,11 @@
         "Bu o'zgaruvchi — son."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лучше давать переменной понятное имя, чем одну букву.",
+        "O'zgaruvchiga bitta harf emas, tushunarli nom bergan yaxshiroq."
+      ]
     },
     {
       "w": "цикл",
@@ -355,7 +459,11 @@
         "Sikl o'n marta ishlaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Программа зависла, потому что цикл никогда не заканчивался.",
+        "Dastur qotib qoldi, chunki sikl hech qachon tugamasdi."
+      ]
     },
     {
       "w": "массив",
@@ -368,7 +476,11 @@
         "Massiv bo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сначала мы сохраним все имена в массив, а потом отсортируем его.",
+        "Avval barcha ismlarni massivga saqlaymiz, keyin uni saralaymiz."
+      ]
     },
     {
       "w": "скрипт",
@@ -381,7 +493,11 @@
         "Men qisqa skript yozdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот скрипт каждый вечер автоматически копирует файлы на сервер.",
+        "Bu skript har kech fayllarni avtomatik ravishda serverga nusxalaydi."
+      ]
     },
     {
       "w": "компилятор",
@@ -394,7 +510,11 @@
         "Kompilyator xato topdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Компилятор показал ошибку, потому что я забыл точку с запятой.",
+        "Kompilyator xato ko'rsatdi, chunki nuqta-vergulni unutib qo'ygandim."
+      ]
     },
     {
       "w": "фреймворк",
@@ -407,7 +527,11 @@
         "Qaysi freymvorkdan foydalanasan?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для нового проекта мы выбрали фреймворк, который проще изучить.",
+        "Yangi loyiha uchun o'rganish osonroq bo'lgan freymvorkni tanladik."
+      ]
     },
     {
       "w": "модуль",
@@ -420,7 +544,11 @@
         "Yangi modul qo'sh."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я написал отдельный модуль для работы с базой данных.",
+        "Ma'lumotlar bazasi bilan ishlash uchun alohida modul yozdim."
+      ]
     },
     {
       "w": "репозиторий",
@@ -433,7 +561,11 @@
         "Kod repozitoriyda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Все изменения нужно сохранять в общий репозиторий команды.",
+        "Barcha o'zgarishlarni jamoaning umumiy repozitoriysiga saqlash kerak."
+      ]
     },
     {
       "w": "релиз",
@@ -446,7 +578,11 @@
         "Reliz juma kuni bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Релиз перенесли на понедельник, потому что тестировщики нашли ошибки.",
+        "Reliz dushanbaga ko'chirildi, chunki testlovchilar xatolar topishdi."
+      ]
     },
     {
       "w": "документация",
@@ -459,7 +595,11 @@
         "Hujjatlarni o'qi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Без хорошей документации новому сотруднику трудно понять проект.",
+        "Yaxshi hujjatlarsiz yangi xodimga loyihani tushunish qiyin."
+      ]
     },
     {
       "w": "интерфейс",
@@ -472,7 +612,11 @@
         "Interfeys juda oddiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый интерфейс приложения стал удобнее для пожилых людей.",
+        "Ilovaning yangi interfeysi keksa odamlar uchun qulayroq bo'ldi."
+      ]
     },
     {
       "w": "логин",
@@ -485,7 +629,11 @@
         "Login va parolni kirit."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я забыл свой логин, поэтому написал в службу поддержки.",
+        "Loginimni unutib qo'ydim, shuning uchun qo'llab-quvvatlash xizmatiga yozdim."
+      ]
     },
     {
       "w": "домен",
@@ -498,7 +646,11 @@
         "Biz domen sotib oldik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы хотели купить короткий домен, но он уже был занят.",
+        "Qisqa domen sotib olmoqchi edik, lekin u allaqachon band edi."
+      ]
     },
     {
       "w": "хостинг",
@@ -511,7 +663,11 @@
         "Xosting arzon turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы сменили хостинг, потому что старый был слишком медленным.",
+        "Xostingni almashtirdik, chunki eskisi juda sekin edi."
+      ]
     },
     {
       "w": "хранилище",
@@ -524,7 +680,11 @@
         "Fayllar omborda turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В облачном хранилище можно бесплатно хранить до пяти гигабайт.",
+        "Bulutli omborda besh gigabaytgacha bepul saqlash mumkin."
+      ]
     },
     {
       "w": "платформа",
@@ -537,7 +697,11 @@
         "Bu qulay platforma."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На этой платформе студенты могут учиться онлайн в любое время.",
+        "Bu platformada talabalar istalgan vaqtda onlayn o'qishlari mumkin."
+      ]
     },
     {
       "w": "система",
@@ -550,7 +714,11 @@
         "Tizim yaxshi ishlayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После обновления система стала работать быстрее и стабильнее.",
+        "Yangilanishdan keyin tizim tezroq va barqarorroq ishlay boshladi."
+      ]
     },
     {
       "w": "операционная система",
@@ -562,7 +730,11 @@
         "Senda qanday operatsion tizim bor?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед установкой программы проверь, какая у тебя операционная система.",
+        "Dasturni o'rnatishdan oldin qanday operatsion tiziming borligini tekshir."
+      ]
     },
     {
       "w": "видеокарта",
@@ -575,7 +747,11 @@
         "Menga yangi videokarta kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для новых игр нужна мощная видеокарта, а она стоит дорого.",
+        "Yangi o'yinlar uchun kuchli videokarta kerak, u esa qimmat turadi."
+      ]
     },
     {
       "w": "чип",
@@ -588,7 +764,11 @@
         "Bu kichkina chip."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый чип в телефоне тратит меньше энергии, чем старый.",
+        "Telefondagi yangi chip eskisiga qaraganda kamroq energiya sarflaydi."
+      ]
     },
     {
       "w": "пиксель",
@@ -601,7 +781,11 @@
         "Har bir piksel muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если увеличить фото, можно увидеть каждый пиксель.",
+        "Agar suratni kattalashtirsang, har bir pikselni ko'rish mumkin."
+      ]
     },
     {
       "w": "графика",
@@ -614,7 +798,11 @@
         "O'yinda grafika yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Графика в этой игре лучше, чем в прошлой части.",
+        "Bu o'yindagi grafika oldingi qismidagidan yaxshiroq."
+      ]
     },
     {
       "w": "мегабайт",
@@ -627,7 +815,11 @@
         "Fayl o'n megabayt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Почта не отправила письмо, потому что файл весил больше двадцати мегабайт.",
+        "Pochta xatni yubormadi, chunki fayl yigirma megabaytdan og'irroq edi."
+      ]
     },
     {
       "w": "гигабайт",
@@ -640,7 +832,11 @@
         "Menda yuz gigabayt bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На телефоне осталось всего два гигабайта, поэтому я удалил старые видео.",
+        "Telefonda atigi ikki gigabayt qoldi, shuning uchun eski videolarni o'chirdim."
+      ]
     },
     {
       "w": "взлом",
@@ -653,7 +849,11 @@
         "Kecha saytga buzib kirishdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После взлома компания сразу попросила всех сменить пароли.",
+        "Buzib kirishdan keyin kompaniya darhol hammadan parollarni almashtirishni so'radi."
+      ]
     },
     {
       "w": "шифрование",
@@ -666,7 +866,11 @@
         "Shifrlash ma'lumotlarni himoya qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Благодаря шифрованию никто не сможет прочитать ваши сообщения.",
+        "Shifrlash tufayli hech kim xabarlaringizni o'qiy olmaydi."
+      ]
     },
     {
       "w": "кибербезопасность",
@@ -679,7 +883,11 @@
         "Kiberxavfsizlik juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В университете Нигора будет изучать кибербезопасность.",
+        "Universitetda Nigora kiberxavfsizlikni o'rganadi."
+      ]
     },
     {
       "w": "резервная копия",
@@ -693,7 +901,11 @@
       "syn": [
         "бэкап"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Хорошо, что у меня была резервная копия, когда сломался ноутбук.",
+        "Noutbuk buzilganda zaxira nusxam borligi yaxshi bo'ldi."
+      ]
     },
     {
       "w": "бэкап",
@@ -708,7 +920,11 @@
       "syn": [
         "резервная копия"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если бы мы не сделали бэкап, все фотографии пропали бы.",
+        "Agar bekap qilmaganimizda, barcha suratlar yo'qolib ketardi."
+      ]
     },
     {
       "w": "синхронизация",
@@ -721,7 +937,11 @@
         "Sinxronlash allaqachon tugadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Синхронизация не закончилась, потому что пропал интернет.",
+        "Internet uzilib qolgani uchun sinxronlash tugamadi."
+      ]
     },
     {
       "w": "перезагрузка",
@@ -734,7 +954,11 @@
         "Qayta yuklash kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После перезагрузки компьютер снова начал работать нормально.",
+        "Qayta yuklashdan keyin kompyuter yana normal ishlay boshladi."
+      ]
     },
     {
       "w": "расширение",
@@ -747,7 +971,11 @@
         "Brauzer uchun kengaytma o'rnat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это расширение блокирует рекламу, и страницы открываются быстрее.",
+        "Bu kengaytma reklamani bloklaydi va sahifalar tezroq ochiladi."
+      ]
     },
     {
       "w": "запрос",
@@ -760,7 +988,11 @@
         "Server so'rov oldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждую минуту сервер получает тысячи запросов от пользователей.",
+        "Server har daqiqada foydalanuvchilardan minglab so'rovlar oladi."
+      ]
     },
     {
       "w": "оптимизация",
@@ -773,7 +1005,11 @@
         "Kodga optimallashtirish kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После оптимизации сайт стал загружаться в два раза быстрее.",
+        "Optimallashtirishdan keyin sayt ikki baravar tezroq yuklanadigan bo'ldi."
+      ]
     },
     {
       "w": "софт",
@@ -786,7 +1022,11 @@
         "Bu bepul dasturiy ta'minot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы купили лицензионный софт, потому что бесплатный нам не подошёл.",
+        "Litsenziyali dasturiy ta'minot sotib oldik, chunki bepuli bizga to'g'ri kelmadi."
+      ]
     },
     {
       "w": "программный",
@@ -798,7 +1038,11 @@
         "Bu dasturiy mahsulot."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Программная ошибка была исправлена в последнем обновлении.",
+        "Dasturiy xato oxirgi yangilanishda tuzatildi."
+      ]
     },
     {
       "w": "сетевой",
@@ -810,7 +1054,11 @@
         "Bu tarmoq xatosi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если появилась сетевая ошибка, проверь кабель и роутер.",
+        "Agar tarmoq xatosi chiqsa, kabel va routerni tekshir."
+      ]
     },
     {
       "w": "локальный",
@@ -824,6 +1072,10 @@
       "syn": [],
       "ant": [
         "удалённый"
+      ],
+      "a2": [
+        "Сначала я проверяю сайт на локальном компьютере, а потом загружаю на сервер.",
+        "Avval saytni lokal kompyuterda tekshiraman, keyin serverga yuklayman."
       ]
     },
     {
@@ -855,7 +1107,11 @@
           "программировало",
           "программировали"
         ]
-      }
+      },
+      "a2": [
+        "Сестра научилась программировать на онлайн-курсах за полгода.",
+        "Singlim yarim yilda onlayn kurslarda dasturlashni o'rganib oldi."
+      ]
     },
     {
       "w": "запрограммировать",
@@ -886,7 +1142,11 @@
           "запрограммировало",
           "запрограммировали"
         ]
-      }
+      },
+      "a2": [
+        "Мы хотим запрограммировать робота, чтобы он сам убирал комнату.",
+        "Robotni xonani o'zi yig'ishtiradigan qilib dasturlab qo'ymoqchimiz."
+      ]
     },
     {
       "w": "разрабатывать",
@@ -917,7 +1177,11 @@
           "разрабатывало",
           "разрабатывали"
         ]
-      }
+      },
+      "a2": [
+        "Наша команда уже год разрабатывает приложение для заказа такси.",
+        "Jamoamiz bir yildan beri taksi chaqirish ilovasini ishlab chiqyapti."
+      ]
     },
     {
       "w": "разработать",
@@ -948,7 +1212,11 @@
           "разработало",
           "разработали"
         ]
-      }
+      },
+      "a2": [
+        "Студенты разработали сайт для школы, где учились раньше.",
+        "Talabalar ilgari o'qigan maktablari uchun sayt ishlab chiqishdi."
+      ]
     },
     {
       "w": "тестировать",
@@ -979,7 +1247,11 @@
           "тестировало",
           "тестировали"
         ]
-      }
+      },
+      "a2": [
+        "Мы будем тестировать новую версию всю следующую неделю.",
+        "Yangi versiyani kelasi hafta davomida test qilamiz."
+      ]
     },
     {
       "w": "протестировать",
@@ -1010,7 +1282,11 @@
           "протестировало",
           "протестировали"
         ]
-      }
+      },
+      "a2": [
+        "Перед тем как отправить код, нужно его протестировать.",
+        "Kodni yuborishdan oldin uni test qilib ko'rish kerak."
+      ]
     },
     {
       "w": "отладить",
@@ -1041,7 +1317,11 @@
           "отладило",
           "отладили"
         ]
-      }
+      },
+      "a2": [
+        "Мне не удалось отладить программу вчера, поэтому продолжу сегодня.",
+        "Kecha dasturning xatolarini tuzata olmadim, shuning uchun bugun davom ettiraman."
+      ]
     },
     {
       "w": "скопировать",
@@ -1072,7 +1352,11 @@
           "скопировало",
           "скопировали"
         ]
-      }
+      },
+      "a2": [
+        "Перед переустановкой системы я скопировал все документы на флешку.",
+        "Tizimni qayta o'rnatishdan oldin barcha hujjatlarni fleshkaga nusxalab oldim."
+      ]
     },
     {
       "w": "взломать",
@@ -1103,7 +1387,11 @@
           "взломало",
           "взломали"
         ]
-      }
+      },
+      "a2": [
+        "Если пароль простой, аккаунт легко взломать.",
+        "Agar parol oddiy bo'lsa, akkauntni buzib kirish oson."
+      ]
     },
     {
       "w": "зашифровать",
@@ -1134,7 +1422,11 @@
           "зашифровало",
           "зашифровали"
         ]
-      }
+      },
+      "a2": [
+        "Важные файлы лучше зашифровать, прежде чем отправлять их по почте.",
+        "Muhim fayllarni pochta orqali yuborishdan oldin shifrlagan yaxshiroq."
+      ]
     },
     {
       "w": "оптимизировать",
@@ -1165,7 +1457,11 @@
           "оптимизировало",
           "оптимизировали"
         ]
-      }
+      },
+      "a2": [
+        "Нам нужно оптимизировать базу данных, потому что она работает медленно.",
+        "Ma'lumotlar bazasini optimallashtirishimiz kerak, chunki u sekin ishlayapti."
+      ]
     }
   ],
   "extra": {}

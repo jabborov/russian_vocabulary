@@ -17,6 +17,10 @@
       "syn": [],
       "ant": [
         "тишина"
+      ],
+      "a2": [
+        "Из-за шума на улице я не мог уснуть всю ночь.",
+        "Ko'chadagi shovqin tufayli butun tun uxlay olmadim."
       ]
     },
     {
@@ -30,7 +34,11 @@
         "Uning ovozi chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я сразу узнал голос бабушки, когда она позвонила.",
+        "Buvim qo'ng'iroq qilganda, uning ovozini darhol tanidim."
+      ]
     },
     {
       "w": "тишина",
@@ -45,6 +53,10 @@
       "syn": [],
       "ant": [
         "шум"
+      ],
+      "a2": [
+        "Когда учитель вошёл в класс, наступила полная тишина.",
+        "O'qituvchi sinfga kirganda, to'liq jimjitlik cho'kdi."
       ]
     },
     {
@@ -58,7 +70,11 @@
         "Eshik taqillayotganini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью меня разбудил громкий стук в окно.",
+        "Kechasi derazadagi qattiq taqillash meni uyg'otib yubordi."
+      ]
     },
     {
       "w": "скрип",
@@ -71,7 +87,11 @@
         "Eshikning g'ichirlashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы смазали дверь маслом, и скрип наконец исчез.",
+        "Eshikni moyladik va g'ichirlash nihoyat yo'qoldi."
+      ]
     },
     {
       "w": "треск",
@@ -84,7 +104,11 @@
         "Gulxanda chirsillash eshitiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вдруг мы услышали треск, и ветка упала с дерева.",
+        "To'satdan qarsillashni eshitdik va shox daraxtdan yiqildi."
+      ]
     },
     {
       "w": "грохот",
@@ -97,7 +121,11 @@
         "Bu qanaqa taraq-turuq?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "С кухни раздался грохот, потому что кошка уронила кастрюлю.",
+        "Oshxonadan taraq-turuq eshitildi, chunki mushuk qozonni tushirib yuborgan edi."
+      ]
     },
     {
       "w": "свист",
@@ -110,7 +138,11 @@
         "Shamolning vishillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы услышали свист чайника, мы поняли, что вода вскипела.",
+        "Choynakning hushtak ovozini eshitganimizda, suv qaynaganini tushundik."
+      ]
     },
     {
       "w": "рёв",
@@ -123,7 +155,11 @@
         "Biz sherning o'kirishini eshitdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мимо проехал мотоцикл, его рёв испугал детей.",
+        "Yonidan mototsikl o'tganda, uning gurillashi bolalarni qo'rqitib yubordi."
+      ]
     },
     {
       "w": "лай",
@@ -136,7 +172,11 @@
         "Kechasi men it hurishini eshitdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Лай соседской собаки было слышно на всей улице.",
+        "Qo'shnining itining hurishi butun ko'chaga eshitilardi."
+      ]
     },
     {
       "w": "писк",
@@ -149,7 +189,11 @@
         "Bu sichqonning chiyillashi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из коробки под кроватью доносился тихий писк котят.",
+        "Karavot tagidagi qutidan mushukchalarning sekin chiyillashi eshitilardi."
+      ]
     },
     {
       "w": "шорох",
@@ -162,7 +206,11 @@
         "Butalar orasida shitirlashni eshitdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Кошка услышала шорох за шкафом и сразу побежала туда.",
+        "Mushuk shkaf ortidagi shitirlashni eshitdi va darhol u yerga yugurdi."
+      ]
     },
     {
       "w": "плеск",
@@ -175,7 +223,11 @@
         "Suvning shaldirashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом мы любим сидеть у реки и слушать плеск волн.",
+        "Yozda daryo bo'yida o'tirib to'lqinlarning shaldirashini tinglashni yaxshi ko'ramiz."
+      ]
     },
     {
       "w": "вой",
@@ -188,7 +240,11 @@
         "Kechasi bo'rining uvillashi eshitiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Всю ночь за окном был слышен вой холодного ветра.",
+        "Butun tun deraza ortida sovuq shamolning uvillashi eshitildi."
+      ]
     },
     {
       "w": "стон",
@@ -201,7 +257,11 @@
         "Xonadan ingrash eshitilyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Медсестра услышала стон больного и сразу позвала врача.",
+        "Hamshira bemorning ingrashini eshitdi va darhol shifokorni chaqirdi."
+      ]
     },
     {
       "w": "вздох",
@@ -214,7 +274,11 @@
         "U buni xo'rsinib aytdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама закрыла книгу с тяжёлым вздохом и пошла спать.",
+        "Onam og'ir xo'rsinib kitobni yopdi va uxlagani ketdi."
+      ]
     },
     {
       "w": "плач",
@@ -227,7 +291,11 @@
         "Bolaning yig'isini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда малыш проснулся, его плач было слышно у соседей.",
+        "Chaqaloq uyg'onganda, uning yig'isi qo'shnilarga ham eshitildi."
+      ]
     },
     {
       "w": "храп",
@@ -240,7 +308,11 @@
         "Uning xurragi uxlashga xalaqit beradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В поезде я не мог спать, потому что сосед мешал своим храпом.",
+        "Poyezdda uxlay olmadim, chunki yonimdagi odam xurragi bilan xalaqit berdi."
+      ]
     },
     {
       "w": "визг",
@@ -253,7 +325,11 @@
         "Bolalar chinqirib yugurishyapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда на кухне появилась мышь, сестра подняла такой визг!",
+        "Oshxonada sichqon paydo bo'lganda, opam shunday chinqiriq ko'tardi!"
+      ]
     },
     {
       "w": "вопль",
@@ -266,7 +342,11 @@
         "Biz baland qichqiriqni eshitdik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из окна раздался громкий вопль, и все соседи выбежали во двор.",
+        "Derazadan baland qichqiriq eshitildi va barcha qo'shnilar hovliga yugurib chiqishdi."
+      ]
     },
     {
       "w": "колокольчик",
@@ -279,7 +359,11 @@
         "Eshikda qo'ng'iroqcha osilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда кто-то входит в магазин, над дверью звенит колокольчик.",
+        "Kimdir do'konga kirganda, eshik tepasidagi qo'ng'iroqcha jiringlaydi."
+      ]
     },
     {
       "w": "громкость",
@@ -292,7 +376,11 @@
         "Iltimos, ovozni pasaytir."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сделай громкость телевизора меньше, потому что дедушка спит.",
+        "Televizor ovozini pasaytir, chunki bobom uxlayapti."
+      ]
     },
     {
       "w": "динамик",
@@ -305,7 +393,11 @@
         "Telefonning dinamigi buzildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я купил новый динамик, потому что в старом звук был плохой.",
+        "Yangi dinamik sotib oldim, chunki eskisining ovozi yomon edi."
+      ]
     },
     {
       "w": "тон",
@@ -318,7 +410,11 @@
         "Bunday ohangda gapirma!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Отец говорил спокойным тоном, но мы поняли, что он сердится.",
+        "Dadam xotirjam ohangda gapirdi, lekin biz uning jahli chiqqanini tushundik."
+      ]
     },
     {
       "w": "бас",
@@ -331,7 +427,11 @@
         "Dadamning ovozi yo'g'on bas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда дядя запел своим глубоким басом, все замолчали.",
+        "Amakim o'zining chuqur basida kuylay boshlaganda, hamma jim bo'ldi."
+      ]
     },
     {
       "w": "молчание",
@@ -344,7 +444,11 @@
         "Sinfda jimlik edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После его вопроса в комнате было долгое молчание.",
+        "Uning savolidan keyin xonada uzoq sukut cho'kdi."
+      ]
     },
     {
       "w": "выстрел",
@@ -357,7 +461,11 @@
         "To'satdan o'q ovozi eshitildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Спортсмены побежали сразу после выстрела стартового пистолета.",
+        "Sportchilar start to'pponchasining o'q ovozidan so'ng darhol yugurishdi."
+      ]
     },
     {
       "w": "гул",
@@ -370,7 +478,11 @@
         "Samolyotning guvillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за постоянного гула машин мы переехали в тихий район.",
+        "Mashinalarning doimiy g'uvillashi tufayli biz tinch tumanga ko'chib o'tdik."
+      ]
     },
     {
       "w": "хохот",
@@ -383,7 +495,11 @@
         "Zalda baland qah-qaha bor edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда клоун упал, в цирке раздался громкий хохот.",
+        "Masxaraboz yiqilganda, sirkda baland qah-qaha yangradi."
+      ]
     },
     {
       "w": "шелест",
@@ -396,7 +512,11 @@
         "Barglarning shitirlashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осенью в парке приятно гулять и слушать шелест сухих листьев.",
+        "Kuzda bog'da sayr qilib, quruq barglarning shitirlashini tinglash yoqimli."
+      ]
     },
     {
       "w": "громкоговоритель",
@@ -409,7 +529,11 @@
         "E'lon karnaydan yangrayapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На вокзале через громкоговоритель объявили, что поезд опаздывает.",
+        "Vokzalda karnay orqali poyezd kechikayotgani e'lon qilindi."
+      ]
     },
     {
       "w": "звон",
@@ -422,7 +546,11 @@
         "Qo'ng'iroqlarning jaranglashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Звон разбитой тарелки было слышно в каждой комнате.",
+        "Singan likopchaning jarangi har bir xonaga eshitildi."
+      ]
     },
     {
       "w": "гам",
@@ -435,7 +563,11 @@
         "Tanaffusda g'ala-g'ovur bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда дети вернулись с прогулки, в доме поднялся гам.",
+        "Bolalar sayrdan qaytganda, uyda g'ala-g'ovur ko'tarildi."
+      ]
     },
     {
       "w": "топот",
@@ -448,7 +580,11 @@
         "Oyoq dupurini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Над нами живут дети, и мы весь день слышим их топот.",
+        "Tepamizda bolalar yashaydi va biz kun bo'yi ularning oyoq dupurini eshitamiz."
+      ]
     },
     {
       "w": "хруст",
@@ -461,7 +597,11 @@
         "Qorning g'archillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром в лесу был слышен только хруст снега под ногами.",
+        "Ertalab o'rmonda faqat oyoq ostidagi qorning g'archillashi eshitilardi."
+      ]
     },
     {
       "w": "хрип",
@@ -474,7 +614,11 @@
         "Uning ko'kragida xirillash bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач послушал лёгкие и сказал, что хрип скоро пройдёт.",
+        "Shifokor o'pkani eshitib ko'rdi va xirillash tez orada o'tib ketishini aytdi."
+      ]
     },
     {
       "w": "скрежет",
@@ -487,7 +631,11 @@
         "Tormozlarning chiyillashi eshitildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скрежет металла был такой громкий, что мы закрыли уши.",
+        "Temirning g'ijirlashi shunchalik baland ediki, biz quloqlarimizni yopdik."
+      ]
     },
     {
       "w": "звучание",
@@ -500,7 +648,11 @@
         "Gitaraning jarangi chiroyli."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне больше нравится звучание живой музыки, чем записи.",
+        "Menga yozuvdan ko'ra jonli musiqaning jaranglashi ko'proq yoqadi."
+      ]
     },
     {
       "w": "жужжание",
@@ -513,7 +665,11 @@
         "Asalarining g'uvillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в саду с утра до вечера слышно жужжание пчёл.",
+        "Yozda bog'da ertalabdan kechgacha asalarilarning g'uvillashi eshitiladi."
+      ]
     },
     {
       "w": "гудение",
@@ -526,7 +682,11 @@
         "Muzlatgichning guvillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Старый холодильник работает с таким гудением, что мешает спать.",
+        "Eski muzlatgich shunday g'uvillab ishlaydiki, uxlashga xalaqit beradi."
+      ]
     },
     {
       "w": "звякнуть",
@@ -557,7 +717,11 @@
           "звякнуло",
           "звякнули"
         ]
-      }
+      },
+      "a2": [
+        "Когда я поставил чашку на стол, ложка громко звякнула.",
+        "Piyolani stolga qo'yganimda, qoshiq qattiq jarang etdi."
+      ]
     },
     {
       "w": "тиканье",
@@ -570,7 +734,11 @@
         "Soatning chiqillashi meni bezovta qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В тихой комнате было слышно только тиканье старых часов.",
+        "Jimjit xonada faqat eski soatning chiqillashi eshitilardi."
+      ]
     },
     {
       "w": "сопеть",
@@ -601,7 +769,11 @@
           "сопело",
           "сопели"
         ]
-      }
+      },
+      "a2": [
+        "Когда я вошёл, сын уже спокойно сопел в своей кровати.",
+        "Men kirganimda, o'g'lim allaqachon karavotida tinch pishillab uxlayotgan edi."
+      ]
     },
     {
       "w": "ахнуть",
@@ -632,7 +804,11 @@
           "ахнуло",
           "ахнули"
         ]
-      }
+      },
+      "a2": [
+        "Когда гости увидели огромный торт, все громко ахнули.",
+        "Mehmonlar ulkan tortni ko'rganda, hammasi baland ovozda voy deb yuborishdi."
+      ]
     },
     {
       "w": "хрустнуть",
@@ -663,7 +839,11 @@
           "хрустнуло",
           "хрустнули"
         ]
-      }
+      },
+      "a2": [
+        "Я сел на стул, и он вдруг хрустнул подо мной.",
+        "Men stulga o'tirdim va u to'satdan tagimda qirs etdi."
+      ]
     },
     {
       "w": "хлопанье",
@@ -676,7 +856,11 @@
         "Qanotlarning qarsillashini eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из соседней квартиры весь вечер доносилось хлопанье дверей.",
+        "Qo'shni kvartiradan butun kech eshiklarning qarsillashi eshitildi."
+      ]
     },
     {
       "w": "громогласный",
@@ -688,7 +872,11 @@
         "Uning ovozi juda baland."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Громогласный голос директора было слышно даже в коридоре.",
+        "Direktorning baland ovozi hatto yo'lakda ham eshitildi."
+      ]
     },
     {
       "w": "шуметь",
@@ -719,7 +907,11 @@
           "шумело",
           "шумели"
         ]
-      }
+      },
+      "a2": [
+        "Ребята, нельзя шуметь в библиотеке, здесь люди читают.",
+        "Bolalar, kutubxonada shovqin qilish mumkin emas, bu yerda odamlar kitob o'qiyapti."
+      ]
     },
     {
       "w": "звенеть",
@@ -750,7 +942,11 @@
           "звенело",
           "звенели"
         ]
-      }
+      },
+      "a2": [
+        "Будильник звенел уже пять минут, но я не хотел вставать.",
+        "Budilnik besh daqiqadan beri jiringlardi, lekin men turgim kelmasdi."
+      ]
     },
     {
       "w": "стукнуть",
@@ -781,7 +977,11 @@
           "стукнуло",
           "стукнули"
         ]
-      }
+      },
+      "a2": [
+        "Кто-то тихо стукнул в окно, и я выглянул на улицу.",
+        "Kimdir derazani sekin taqillatib qo'ydi va men ko'chaga qaradim."
+      ]
     },
     {
       "w": "скрипеть",
@@ -812,7 +1012,11 @@
           "скрипело",
           "скрипели"
         ]
-      }
+      },
+      "a2": [
+        "Пол в старом доме скрипел, когда мы ходили ночью.",
+        "Eski uyda kechasi yurganimizda pol g'ichirlardi."
+      ]
     },
     {
       "w": "трещать",
@@ -843,7 +1047,11 @@
           "трещало",
           "трещали"
         ]
-      }
+      },
+      "a2": [
+        "Мороз был такой сильный, что деревья трещали в лесу.",
+        "Sovuq shunchalik kuchli ediki, o'rmonda daraxtlar qarsillardi."
+      ]
     },
     {
       "w": "хлопнуть",
@@ -874,7 +1082,11 @@
           "хлопнуло",
           "хлопнули"
         ]
-      }
+      },
+      "a2": [
+        "Брат рассердился и громко хлопнул дверью, когда уходил.",
+        "Akam jahli chiqib, ketayotganda eshikni qarsillatib yopdi."
+      ]
     },
     {
       "w": "гудеть",
@@ -905,7 +1117,11 @@
           "гудело",
           "гудели"
         ]
-      }
+      },
+      "a2": [
+        "После концерта у меня ещё долго гудело в ушах.",
+        "Konsertdan keyin qulog'imda hali uzoq guvillab turdi."
+      ]
     },
     {
       "w": "свистеть",
@@ -936,7 +1152,11 @@
           "свистело",
           "свистели"
         ]
-      }
+      },
+      "a2": [
+        "Ветер так сильно свистел в трубе, что ребёнок испугался.",
+        "Shamol mo'rida shunchalik kuchli vishilladiki, bola qo'rqib ketdi."
+      ]
     },
     {
       "w": "свистнуть",
@@ -967,7 +1187,11 @@
           "свистнуло",
           "свистнули"
         ]
-      }
+      },
+      "a2": [
+        "Алишер свистнул, и его собака сразу прибежала к нему.",
+        "Alisher hushtak chalib yubordi va iti darhol uning oldiga yugurib keldi."
+      ]
     },
     {
       "w": "реветь",
@@ -998,7 +1222,11 @@
           "ревело",
           "ревели"
         ]
-      }
+      },
+      "a2": [
+        "Самолёт ревел так громко, что мы не слышали друг друга.",
+        "Samolyot shunchalik qattiq gurilladiki, biz bir-birimizni eshitmadik."
+      ]
     },
     {
       "w": "мычать",
@@ -1029,7 +1257,11 @@
           "мычало",
           "мычали"
         ]
-      }
+      },
+      "a2": [
+        "Утром корова громко мычала, потому что хотела есть.",
+        "Ertalab sigir qattiq mo'radi, chunki qorni och edi."
+      ]
     },
     {
       "w": "кукарекать",
@@ -1060,7 +1292,11 @@
           "кукарекало",
           "кукарекали"
         ]
-      }
+      },
+      "a2": [
+        "В кишлаке у бабушки петух начинает кукарекать в пять утра.",
+        "Buvimning qishlog'ida xo'roz ertalab soat beshda qichqira boshlaydi."
+      ]
     },
     {
       "w": "чирикать",
@@ -1091,7 +1327,11 @@
           "чирикало",
           "чирикали"
         ]
-      }
+      },
+      "a2": [
+        "Весной воробьи чирикают под окном с самого утра.",
+        "Bahorda chumchuqlar tong saharlardan deraza ostida chirqillashadi."
+      ]
     },
     {
       "w": "жужжать",
@@ -1122,7 +1362,11 @@
           "жужжало",
           "жужжали"
         ]
-      }
+      },
+      "a2": [
+        "Над столом всё время жужжала муха, и я не мог читать.",
+        "Stol ustida doim pashsha g'ing'illardi va men o'qiy olmadim."
+      ]
     },
     {
       "w": "квакать",
@@ -1153,7 +1397,11 @@
           "квакало",
           "квакали"
         ]
-      }
+      },
+      "a2": [
+        "Вечером лягушки в пруду квакали так громко, что мы не могли уснуть.",
+        "Kechqurun hovuzdagi qurbaqalar shunchalik baland vaqilladiki, uxlay olmadik."
+      ]
     },
     {
       "w": "хрюкать",
@@ -1184,7 +1432,11 @@
           "хрюкало",
           "хрюкали"
         ]
-      }
+      },
+      "a2": [
+        "На ферме дети смеялись, когда поросята начали хрюкать.",
+        "Fermada cho'chqa bolalari xurillay boshlaganda, bolalar kulishdi."
+      ]
     },
     {
       "w": "блеять",
@@ -1215,7 +1467,11 @@
           "блеяло",
           "блеяли"
         ]
-      }
+      },
+      "a2": [
+        "Ягнята громко блеяли, когда пастух увёл их маму.",
+        "Cho'pon onasini olib ketganda, qo'zichoqlar qattiq marashdi."
+      ]
     },
     {
       "w": "щебетать",
@@ -1246,7 +1502,11 @@
           "щебетало",
           "щебетали"
         ]
-      }
+      },
+      "a2": [
+        "Утром в саду птицы щебетали так красиво, что я открыл окно.",
+        "Ertalab bog'da qushlar shunchalik chiroyli sayradiki, men derazani ochdim."
+      ]
     },
     {
       "w": "пищать",
@@ -1277,7 +1537,11 @@
           "пищало",
           "пищали"
         ]
-      }
+      },
+      "a2": [
+        "Если не закрыть дверь холодильника, он начинает пищать.",
+        "Agar muzlatgich eshigini yopmasang, u chiyillay boshlaydi."
+      ]
     },
     {
       "w": "пискнуть",
@@ -1308,7 +1572,11 @@
           "пискнуло",
           "пискнули"
         ]
-      }
+      },
+      "a2": [
+        "Телефон пискнул, и я понял, что пришло сообщение.",
+        "Telefon chiyillab qo'ydi va men xabar kelganini tushundim."
+      ]
     },
     {
       "w": "шуршать",
@@ -1339,7 +1607,11 @@
           "шуршало",
           "шуршали"
         ]
-      }
+      },
+      "a2": [
+        "Мама шуршала пакетами на кухне, и кошка сразу прибежала.",
+        "Onam oshxonada paketlarni shitirlatdi va mushuk darhol yugurib keldi."
+      ]
     },
     {
       "w": "журчать",
@@ -1370,7 +1642,11 @@
           "журчало",
           "журчали"
         ]
-      }
+      },
+      "a2": [
+        "Рядом с нашей дачей журчит маленький ручей, который идёт с гор.",
+        "Dala hovlimiz yonida tog'dan oqib keladigan kichkina soy shildiraydi."
+      ]
     },
     {
       "w": "тикать",
@@ -1401,7 +1677,11 @@
           "тикало",
           "тикали"
         ]
-      }
+      },
+      "a2": [
+        "Часы на стене тикали так громко, что я не мог сосредоточиться.",
+        "Devordagi soat shunchalik baland chiqilladiki, diqqatimni jamlay olmadim."
+      ]
     },
     {
       "w": "выть",
@@ -1432,7 +1712,11 @@
           "выло",
           "выли"
         ]
-      }
+      },
+      "a2": [
+        "Ночью собака выла во дворе, потому что ей было одиноко.",
+        "Kechasi it hovlida uvilladi, chunki u yolg'iz edi."
+      ]
     },
     {
       "w": "стонать",
@@ -1463,7 +1747,11 @@
           "стонало",
           "стонали"
         ]
-      }
+      },
+      "a2": [
+        "Брат стонал от боли, пока мы ждали скорую помощь.",
+        "Biz tez yordamni kutayotganimizda, akam og'riqdan ingradi."
+      ]
     },
     {
       "w": "вздыхать",
@@ -1494,7 +1782,11 @@
           "вздыхало",
           "вздыхали"
         ]
-      }
+      },
+      "a2": [
+        "Нигора вздыхала весь вечер, потому что скучала по дому.",
+        "Nigora butun kech xo'rsindi, chunki uyini sog'ingan edi."
+      ]
     },
     {
       "w": "храпеть",
@@ -1525,7 +1817,11 @@
           "храпело",
           "храпели"
         ]
-      }
+      },
+      "a2": [
+        "Если дедушка будет храпеть, ты можешь спать в другой комнате.",
+        "Agar bobom xurrak otsa, sen boshqa xonada uxlashing mumkin."
+      ]
     },
     {
       "w": "визжать",
@@ -1556,7 +1852,11 @@
           "визжало",
           "визжали"
         ]
-      }
+      },
+      "a2": [
+        "Когда поросёнок убежал, дети визжали и бегали за ним.",
+        "Cho'chqa bolasi qochib ketganda, bolalar chinqirib, uning ortidan yugurishdi."
+      ]
     },
     {
       "w": "бормотать",
@@ -1587,7 +1887,11 @@
           "бормотало",
           "бормотали"
         ]
-      }
+      },
+      "a2": [
+        "Студент что-то бормотал у доски, потому что не выучил урок.",
+        "Talaba doska oldida nimadir g'o'ldiradi, chunki darsni o'rganmagan edi."
+      ]
     },
     {
       "w": "ворчать",
@@ -1618,7 +1922,11 @@
           "ворчало",
           "ворчали"
         ]
-      }
+      },
+      "a2": [
+        "Дедушка ворчал, что молодёжь слушает слишком громкую музыку.",
+        "Bobom yoshlar juda baland musiqa tinglashidan to'ng'illadi."
+      ]
     },
     {
       "w": "орать",
@@ -1649,7 +1957,11 @@
           "орало",
           "орали"
         ]
-      }
+      },
+      "a2": [
+        "Болельщики орали на стадионе, когда наша команда забила гол.",
+        "Jamoamiz gol urganda, ishqibozlar stadionda baqirishdi."
+      ]
     },
     {
       "w": "звучать",
@@ -1680,7 +1992,11 @@
           "звучало",
           "звучали"
         ]
-      }
+      },
+      "a2": [
+        "Твой голос по телефону звучит устало, ты хорошо спал?",
+        "Telefonda ovozing charchagan eshitilyapti, yaxshi uxladingmi?"
+      ]
     },
     {
       "w": "прозвучать",
@@ -1711,7 +2027,11 @@
           "прозвучало",
           "прозвучали"
         ]
-      }
+      },
+      "a2": [
+        "Как только прозвучал звонок, ученики выбежали из класса.",
+        "Qo'ng'iroq yangrashi bilan o'quvchilar sinfdan yugurib chiqishdi."
+      ]
     },
     {
       "w": "хохотать",
@@ -1742,7 +2062,11 @@
           "хохотало",
           "хохотали"
         ]
-      }
+      },
+      "a2": [
+        "Мы хохотали весь вечер, когда смотрели старую комедию.",
+        "Eski komediyani ko'rganimizda, butun kech qah-qah urib kuldik."
+      ]
     },
     {
       "w": "греметь",
@@ -1773,7 +2097,11 @@
           "гремело",
           "гремели"
         ]
-      }
+      },
+      "a2": [
+        "Вчера весь вечер гремел гром, а потом пошёл сильный дождь.",
+        "Kecha butun kech momaqaldiroq gumburladi, keyin kuchli yomg'ir yog'di."
+      ]
     },
     {
       "w": "хрустеть",
@@ -1804,7 +2132,11 @@
           "хрустело",
           "хрустели"
         ]
-      }
+      },
+      "a2": [
+        "Свежие огурцы с базара хрустят, когда их ешь.",
+        "Bozordan olingan yangi bodringlar yeganda qarsillaydi."
+      ]
     },
     {
       "w": "хрипеть",
@@ -1835,7 +2167,11 @@
           "хрипело",
           "хрипели"
         ]
-      }
+      },
+      "a2": [
+        "После футбольного матча тренер хрипел, потому что много кричал.",
+        "Futbol o'yinidan keyin murabbiy xirilladi, chunki ko'p baqirgan edi."
+      ]
     },
     {
       "w": "громкий",
@@ -1849,6 +2185,10 @@
       "syn": [],
       "ant": [
         "тихий"
+      ],
+      "a2": [
+        "Громкий смех соседей был слышен даже через закрытое окно.",
+        "Qo'shnilarning baland kulgisi yopiq derazadan ham eshitilardi."
       ]
     },
     {
@@ -1861,7 +2201,11 @@
         "Qizchaning kulgisi jarangdor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Звонкий голос девочки было слышно на всей площадке.",
+        "Qizchaning jarangdor ovozi butun maydonchaga eshitildi."
+      ]
     },
     {
       "w": "хриплый",
@@ -1873,7 +2217,11 @@
         "Ovozim xirildoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром у певца был хриплый голос, поэтому концерт перенесли.",
+        "Ertalab xonandaning ovozi bo'g'iq edi, shuning uchun konsert ko'chirildi."
+      ]
     },
     {
       "w": "оглушительный",
@@ -1885,7 +2233,11 @@
         "Quloqni kar qiladigan portlash bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда команда вышла на поле, раздались оглушительные аплодисменты.",
+        "Jamoa maydonga chiqqanda, quloqni qomatga keltiradigan qarsaklar yangradi."
+      ]
     },
     {
       "w": "бесшумный",
@@ -1899,6 +2251,10 @@
       "syn": [],
       "ant": [
         "шумный"
+      ],
+      "a2": [
+        "Мы купили бесшумный кондиционер, чтобы спать спокойно летом.",
+        "Yozda tinch uxlash uchun shovqinsiz konditsioner sotib oldik."
       ]
     },
     {
@@ -1911,7 +2267,11 @@
         "Men ovozli xabar oldim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты не можешь писать, отправь мне звуковое сообщение.",
+        "Agar yoza olmasang, menga ovozli xabar yubor."
+      ]
     },
     {
       "w": "писклявый",
@@ -1923,7 +2283,11 @@
         "O'yinchoqning ovozi chiyildoq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мультфильм был смешной, потому что у героя был писклявый голос.",
+        "Multfilm kulgili edi, chunki qahramonning ovozi chiyildoq edi."
+      ]
     },
     {
       "w": "громко",
@@ -1937,6 +2301,10 @@
       "syn": [],
       "ant": [
         "тихо"
+      ],
+      "a2": [
+        "В автобусе пассажир громко говорил по телефону, и все его слышали.",
+        "Avtobusda yo'lovchi telefonda baland ovozda gapirdi va hamma uni eshitdi."
       ]
     },
     {
@@ -1949,7 +2317,11 @@
         "Seni yomon eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В нашей квартире слышно всё, что говорят соседи.",
+        "Kvartiramizda qo'shnilar gapirgan hamma narsa eshitiladi."
+      ]
     },
     {
       "w": "неслышно",
@@ -1961,7 +2333,11 @@
         "Mushuk sezdirmay kirdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын неслышно вошёл в комнату, чтобы не разбудить сестру.",
+        "O'g'lim singlisini uyg'otmaslik uchun xonaga sezdirmay kirdi."
+      ]
     },
     {
       "w": "шумно",
@@ -1973,7 +2349,11 @@
         "Sinfda juda shovqin."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В кафе было так шумно, что мы решили пойти в парк.",
+        "Kafeda shunchalik shovqinli ediki, biz bog'ga borishga qaror qildik."
+      ]
     },
     {
       "w": "шёпотом",
@@ -1987,6 +2367,10 @@
       "syn": [],
       "ant": [
         "громко"
+      ],
+      "a2": [
+        "В театре мы говорили шёпотом, чтобы не мешать другим зрителям.",
+        "Teatrda boshqa tomoshabinlarga xalaqit bermaslik uchun shivirlab gapirdik."
       ]
     },
     {
@@ -1999,7 +2383,11 @@
         "U eshikni sekingina yopdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я тихонько вышел из дома, пока вся семья ещё спала.",
+        "Butun oila hali uxlayotganda, men uydan sekingina chiqib ketdim."
+      ]
     },
     {
       "w": "громче",
@@ -2013,6 +2401,10 @@
       "syn": [],
       "ant": [
         "тише"
+      ],
+      "a2": [
+        "Сделай музыку громче, мне очень нравится эта песня!",
+        "Musiqani balandroq qil, bu qo'shiq menga juda yoqadi!"
       ]
     },
     {
@@ -2027,6 +2419,10 @@
       "syn": [],
       "ant": [
         "громче"
+      ],
+      "a2": [
+        "Говорите тише, пожалуйста, потому что в соседней комнате идёт урок.",
+        "Iltimos, sekinroq gapiring, chunki qo'shni xonada dars ketyapti."
       ]
     },
     {
@@ -2039,7 +2435,11 @@
         "Tss! Shovqin qilmanglar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Тсс, не говори маме про подарок, это сюрприз!",
+        "Tss, onamga sovg'a haqida aytma, bu syurpriz!"
+      ]
     },
     {
       "w": "бах",
@@ -2051,7 +2451,11 @@
         "Taq! Eshik yopildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы спокойно сидели во дворе, и вдруг — бах! — лопнул шарик.",
+        "Biz hovlida tinch o'tirgan edik, to'satdan — gup! — shar yorilib ketdi."
+      ]
     },
     {
       "w": "тук-тук",
@@ -2063,7 +2467,11 @@
         "Taq-taq! Kim u?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью я услышал тихое «тук-тук» и пошёл открывать дверь.",
+        "Kechasi sekin «taq-taq»ni eshitdim va eshikni ochgani bordim."
+      ]
     },
     {
       "w": "мяу",
@@ -2075,7 +2483,11 @@
         "Mushukcha: «Miyov!», dedi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждое утро котёнок громко говорит «мяу», потому что хочет есть.",
+        "Har kuni ertalab mushukcha qattiq «miyov» deydi, chunki qorni och."
+      ]
     },
     {
       "w": "гав",
@@ -2087,7 +2499,11 @@
         "It: «Vov!», dedi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда почтальон подошёл к воротам, собака громко сказала «гав».",
+        "Pochtachi darvozaga yaqinlashganda, it qattiq «vov» dedi."
+      ]
     },
     {
       "w": "кукареку",
@@ -2099,7 +2515,11 @@
         "Xo'roz: «Qu-qu-qu!», deb qichqiryapti."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Рано утром петух прокричал «кукареку» и разбудил весь кишлак.",
+        "Erta tongda xo'roz «qu-qu-qu» deb qichqirdi va butun qishloqni uyg'otdi."
+      ]
     }
   ],
   "extra": {}

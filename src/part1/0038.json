@@ -16,6 +16,10 @@
       "syn": [],
       "ant": [
         "плохой"
+      ],
+      "a2": [
+        "Мой брат посоветовал мне хороший ресторан, где готовят вкусный плов.",
+        "Akam menga mazali osh pishiradigan yaxshi restoranni tavsiya qildi."
       ]
     },
     {
@@ -30,6 +34,10 @@
       "syn": [],
       "ant": [
         "хороший"
+      ],
+      "a2": [
+        "Из-за плохой погоды мы не поехали в горы в субботу.",
+        "Yomon ob-havo sababli shanba kuni tog'ga bormadik."
       ]
     },
     {
@@ -42,7 +50,11 @@
         "Bu muhim savol."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Завтра у меня будет важный разговор с директором.",
+        "Ertaga direktor bilan muhim suhbatim bo'ladi."
+      ]
     },
     {
       "w": "главный",
@@ -56,7 +68,11 @@
       "syn": [
         "основной"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Главный вход в музей сегодня закрыт, поэтому идите направо.",
+        "Bugun muzeyning asosiy kirish joyi yopiq, shuning uchun o'ngga yuring."
+      ]
     },
     {
       "w": "правильный",
@@ -70,6 +86,10 @@
       "syn": [],
       "ant": [
         "неправильный"
+      ],
+      "a2": [
+        "Учитель сказал, что я выбрал правильный ответ в тесте.",
+        "O'qituvchi testda to'g'ri javobni tanlaganimni aytdi."
       ]
     },
     {
@@ -84,6 +104,10 @@
       "syn": [],
       "ant": [
         "правильный"
+      ],
+      "a2": [
+        "Таксист поехал по неправильной дороге, и мы опоздали.",
+        "Taksichi noto'g'ri yo'ldan ketdi va biz kechikdik."
       ]
     },
     {
@@ -100,6 +124,10 @@
       ],
       "ant": [
         "сложный"
+      ],
+      "a2": [
+        "Этот рецепт очень простой, поэтому я приготовлю ужин сам.",
+        "Bu retsept juda oddiy, shuning uchun kechki ovqatni o'zim tayyorlayman."
       ]
     },
     {
@@ -116,6 +144,10 @@
       ],
       "ant": [
         "простой"
+      ],
+      "a2": [
+        "Вчерашний экзамен был сложнее, чем я думал.",
+        "Kechagi imtihon men o'ylaganimdan qiyinroq bo'ldi."
       ]
     },
     {
@@ -130,7 +162,11 @@
       "syn": [
         "необходимый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я долго искал в библиотеке нужную книгу, но не нашёл.",
+        "Kutubxonada kerakli kitobni uzoq qidirdim, lekin topmadim."
+      ]
     },
     {
       "w": "необходимый",
@@ -144,7 +180,11 @@
       "syn": [
         "нужный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для визы нужно собрать все необходимые документы заранее.",
+        "Viza uchun barcha zarur hujjatlarni oldindan yig'ish kerak."
+      ]
     },
     {
       "w": "вредный",
@@ -158,6 +198,10 @@
       "syn": [],
       "ant": [
         "полезный"
+      ],
+      "a2": [
+        "Врач сказал, что сладкие напитки вредны для зубов.",
+        "Shifokor shirin ichimliklar tishlar uchun zararli ekanini aytdi."
       ]
     },
     {
@@ -172,6 +216,10 @@
       "syn": [],
       "ant": [
         "новый"
+      ],
+      "a2": [
+        "Мы продали старую машину и купили новую в прошлом месяце.",
+        "O'tgan oy eski mashinani sotib, yangisini oldik."
       ]
     },
     {
@@ -188,6 +236,10 @@
       ],
       "ant": [
         "обычный"
+      ],
+      "a2": [
+        "В Хиве мы увидели необычный минарет, который не закончили строить.",
+        "Xivada qurib bitkazilmagan g'ayrioddiy minorani ko'rdik."
       ]
     },
     {
@@ -202,7 +254,11 @@
       "syn": [
         "необычный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ночью я услышал странный звук на кухне и проснулся.",
+        "Kechasi oshxonada g'alati tovushni eshitib uyg'onib ketdim."
+      ]
     },
     {
       "w": "разный",
@@ -216,6 +272,10 @@
       "syn": [],
       "ant": [
         "одинаковый"
+      ],
+      "a2": [
+        "У нас с сестрой разные интересы, но мы хорошо понимаем друг друга.",
+        "Opam bilan qiziqishlarimiz har xil, lekin bir-birimizni yaxshi tushunamiz."
       ]
     },
     {
@@ -230,6 +290,10 @@
       "syn": [],
       "ant": [
         "разный"
+      ],
+      "a2": [
+        "Близнецы пришли в школу в одинаковых куртках, и учитель их перепутал.",
+        "Egizaklar maktabga bir xil kurtkada kelishdi va o'qituvchi ularni adashtirib yubordi."
       ]
     },
     {
@@ -245,6 +309,10 @@
       "ant": [
         "шумный",
         "громкий"
+      ],
+      "a2": [
+        "Мы хотим снять квартиру в тихом районе, где мало машин.",
+        "Biz mashinalar kam yuradigan tinch tumandan kvartira ijaraga olmoqchimiz."
       ]
     },
     {
@@ -259,7 +327,11 @@
       "syn": [
         "реальный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Только в Самарканде я попробовал настоящий самаркандский хлеб.",
+        "Haqiqiy Samarqand nonini faqat Samarqandda tatib ko'rdim."
+      ]
     },
     {
       "w": "реальный",
@@ -273,7 +345,11 @@
       "syn": [
         "настоящий"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Этот фильм снят по реальной истории, которая случилась в Ташкенте.",
+        "Bu film Toshkentda sodir bo'lgan haqiqiy voqea asosida suratga olingan."
+      ]
     },
     {
       "w": "открытый",
@@ -287,6 +363,10 @@
       "syn": [],
       "ant": [
         "закрытый"
+      ],
+      "a2": [
+        "Когда мы пришли, аптека была ещё открыта, и я купил лекарство.",
+        "Biz kelganimizda dorixona hali ochiq edi va men dori sotib oldim."
       ]
     },
     {
@@ -301,6 +381,10 @@
       "syn": [],
       "ant": [
         "открытый"
+      ],
+      "a2": [
+        "Музей был закрыт на ремонт, поэтому мы пошли в парк.",
+        "Muzey ta'mirga yopiq edi, shuning uchun parkka bordik."
       ]
     },
     {
@@ -315,6 +399,10 @@
       "syn": [],
       "ant": [
         "твёрдый"
+      ],
+      "a2": [
+        "После долгой дороги я лёг на мягкий диван и сразу уснул.",
+        "Uzoq yo'ldan keyin yumshoq divanga yotib, darhol uxlab qoldim."
       ]
     },
     {
@@ -329,6 +417,10 @@
       "syn": [],
       "ant": [
         "мягкий"
+      ],
+      "a2": [
+        "Этот хлеб стал твёрдым, потому что лежал на столе два дня.",
+        "Bu non ikki kun stol ustida yotgani uchun qattiq bo'lib qoldi."
       ]
     },
     {
@@ -345,6 +437,10 @@
       ],
       "ant": [
         "ужасный"
+      ],
+      "a2": [
+        "Вчера мы смотрели отличный фильм, который всем очень понравился.",
+        "Kecha hammaga juda yoqqan zo'r film ko'rdik."
       ]
     },
     {
@@ -361,6 +457,10 @@
       ],
       "ant": [
         "ужасный"
+      ],
+      "a2": [
+        "Из окна гостиницы открывается прекрасный вид на горы.",
+        "Mehmonxona derazasidan tog'larning ajoyib manzarasi ochiladi."
       ]
     },
     {
@@ -375,6 +475,10 @@
       "syn": [],
       "ant": [
         "прекрасный"
+      ],
+      "a2": [
+        "Вчера была ужасная погода, и мы весь день сидели дома.",
+        "Kecha havo dahshatli edi va biz kun bo'yi uyda o'tirdik."
       ]
     },
     {
@@ -389,6 +493,10 @@
       "syn": [],
       "ant": [
         "удобный"
+      ],
+      "a2": [
+        "Новые туфли оказались неудобными, поэтому я их вернул в магазин.",
+        "Yangi tuflilar noqulay bo'lib chiqdi, shuning uchun ularni do'konga qaytardim."
       ]
     },
     {
@@ -401,7 +509,11 @@
         "Men butun bir soat kutdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы потратили целый день, чтобы найти подарок для мамы.",
+        "Onamga sovg'a topish uchun butun bir kunni sarfladik."
+      ]
     },
     {
       "w": "лучший",
@@ -415,6 +527,10 @@
       "syn": [],
       "ant": [
         "худший"
+      ],
+      "a2": [
+        "Нигора получила приз как лучшая студентка нашего курса.",
+        "Nigora kursimizdagi eng yaxshi talaba sifatida mukofot oldi."
       ]
     },
     {
@@ -429,6 +545,10 @@
       "syn": [],
       "ant": [
         "лучший"
+      ],
+      "a2": [
+        "Это был худший день в моей жизни, потому что я потерял паспорт.",
+        "Bu hayotimdagi eng yomon kun edi, chunki pasportimni yo'qotdim."
       ]
     },
     {
@@ -441,7 +561,11 @@
         "Bugun alohida kun."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для мамы мы приготовили особенный подарок на её юбилей.",
+        "Onamning yubileyi uchun alohida sovg'a tayyorladik."
+      ]
     },
     {
       "w": "общий",
@@ -455,6 +579,10 @@
       "syn": [],
       "ant": [
         "личный"
+      ],
+      "a2": [
+        "У нас с Алишером много общих друзей из университета.",
+        "Alisher bilan universitetdan ko'plab umumiy do'stlarimiz bor."
       ]
     },
     {
@@ -469,7 +597,11 @@
       "syn": [
         "главный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Основная проблема в том, что у нас мало времени.",
+        "Asosiy muammo shundaki, vaqtimiz kam."
+      ]
     },
     {
       "w": "знаменитый",
@@ -483,7 +615,11 @@
       "syn": [
         "известный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Регистан — знаменитая площадь, которую хотят увидеть все туристы.",
+        "Registon barcha sayyohlar ko'rishni istaydigan mashhur maydon."
+      ]
     },
     {
       "w": "верный",
@@ -497,7 +633,11 @@
       "syn": [
         "правильный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ты выбрал верную дорогу, вокзал будет через пять минут.",
+        "Sen to'g'ri yo'lni tanlading, vokzal besh daqiqadan keyin bo'ladi."
+      ]
     },
     {
       "w": "нормальный",
@@ -509,7 +649,11 @@
         "Bu normal narx."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я долго искал нормальную квартиру по нормальной цене.",
+        "Normal narxdagi durust kvartirani uzoq qidirdim."
+      ]
     },
     {
       "w": "специальный",
@@ -521,7 +665,11 @@
         "Bu maxsus dastur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для этой работы нужны специальные инструменты, которых у нас нет.",
+        "Bu ish uchun bizda yo'q maxsus asboblar kerak."
+      ]
     },
     {
       "w": "лишний",
@@ -533,7 +681,11 @@
         "Senda ortiqcha ruchka bormi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если у тебя есть лишний билет, я пойду с тобой на концерт.",
+        "Agar ortiqcha chiptang bo'lsa, sen bilan konsertga boraman."
+      ]
     },
     {
       "w": "подходящий",
@@ -545,7 +697,11 @@
         "Bu mos vaqt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго не могли найти подходящий подарок для учителя.",
+        "O'qituvchiga mos sovg'ani uzoq vaqt topa olmadik."
+      ]
     },
     {
       "w": "редкий",
@@ -559,6 +715,10 @@
       "syn": [],
       "ant": [
         "частый"
+      ],
+      "a2": [
+        "В этом музее можно увидеть редкие старинные книги.",
+        "Bu muzeyda kamyob qadimiy kitoblarni ko'rish mumkin."
       ]
     },
     {
@@ -572,7 +732,11 @@
         "Sifati juda yaxshi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Эта куртка дороже, но качество у неё намного лучше.",
+        "Bu kurtka qimmatroq, lekin sifati ancha yaxshi."
+      ]
     },
     {
       "w": "описание",
@@ -585,7 +749,11 @@
         "Kitob tavsifini o'qi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед покупкой я внимательно прочитал описание телефона.",
+        "Sotib olishdan oldin telefon tavsifini diqqat bilan o'qib chiqdim."
+      ]
     },
     {
       "w": "описывать",
@@ -616,7 +784,11 @@
           "описывало",
           "описывали"
         ]
-      }
+      },
+      "a2": [
+        "В письме Нигора подробно описывала свою новую квартиру.",
+        "Nigora xatida yangi kvartirasini batafsil tasvirlab bergan edi."
+      ]
     },
     {
       "w": "отличаться",
@@ -647,7 +819,11 @@
           "отличалось",
           "отличались"
         ]
-      }
+      },
+      "a2": [
+        "Узбекский плов отличается от других блюд своим вкусом.",
+        "O'zbek oshi ta'mi bilan boshqa taomlardan farq qiladi."
+      ]
     },
     {
       "w": "меняться",
@@ -678,7 +854,11 @@
           "менялось",
           "менялись"
         ]
-      }
+      },
+      "a2": [
+        "За последние десять лет Ташкент сильно менялся.",
+        "So'nggi o'n yil ichida Toshkent ancha o'zgarib bordi."
+      ]
     },
     {
       "w": "улучшать",
@@ -709,7 +889,11 @@
           "улучшало",
           "улучшали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый день я читаю книги, чтобы улучшать свой русский.",
+        "Rus tilimni yaxshilash uchun har kuni kitob o'qiyman."
+      ]
     },
     {
       "w": "становиться",
@@ -740,7 +924,11 @@
           "становилось",
           "становились"
         ]
-      }
+      },
+      "a2": [
+        "Осенью дни становятся короче, а ночи длиннее.",
+        "Kuzda kunlar qisqarib, tunlar uzayib boradi."
+      ]
     },
     {
       "w": "важно",
@@ -752,7 +940,11 @@
         "Bu juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Перед экзаменом важно хорошо выспаться и позавтракать.",
+        "Imtihondan oldin yaxshilab uxlab olish va nonushta qilish muhim."
+      ]
     },
     {
       "w": "нормально",
@@ -764,7 +956,11 @@
         "Menda hammasi joyida."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера я плохо себя чувствовал, но сегодня всё нормально.",
+        "Kecha o'zimni yomon his qildim, lekin bugun hammasi joyida."
+      ]
     },
     {
       "w": "отлично",
@@ -778,6 +974,10 @@
       "syn": [],
       "ant": [
         "ужасно"
+      ],
+      "a2": [
+        "Алишер отлично сдал экзамен, потому что много занимался.",
+        "Alisher imtihonni a'lo topshirdi, chunki ko'p shug'ullangan edi."
       ]
     },
     {
@@ -792,6 +992,10 @@
       "syn": [],
       "ant": [
         "отлично"
+      ],
+      "a2": [
+        "Вчера я ужасно устал, потому что работал до ночи.",
+        "Kecha juda charchadim, chunki tungacha ishladim."
       ]
     },
     {
@@ -804,7 +1008,11 @@
         "Sen yomon kuylamaysan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для первого раза ты неплохо приготовил плов.",
+        "Birinchi marta uchun oshni durust pishirding."
+      ]
     },
     {
       "w": "обязательно",
@@ -816,7 +1024,11 @@
         "Men albatta kelaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда будешь в Бухаре, обязательно посети старый город.",
+        "Buxoroda bo'lganingda eski shaharga albatta bor."
+      ]
     },
     {
       "w": "бесполезный",
@@ -830,6 +1042,10 @@
       "syn": [],
       "ant": [
         "полезный"
+      ],
+      "a2": [
+        "Продавец дал мне бесполезный совет, который совсем не помог.",
+        "Sotuvchi menga umuman yordam bermagan foydasiz maslahat berdi."
       ]
     },
     {
@@ -844,6 +1060,10 @@
       "syn": [],
       "ant": [
         "полный"
+      ],
+      "a2": [
+        "Когда я пришёл в магазин, полки были уже пустые.",
+        "Do'konga kelganimda javonlar allaqachon bo'sh edi."
       ]
     },
     {
@@ -858,6 +1078,10 @@
       "syn": [],
       "ant": [
         "известный"
+      ],
+      "a2": [
+        "Вчера мне позвонили с неизвестного номера, но я не ответил.",
+        "Kecha menga noma'lum raqamdan qo'ng'iroq qilishdi, lekin javob bermadim."
       ]
     },
     {
@@ -874,6 +1098,10 @@
       ],
       "ant": [
         "необычный"
+      ],
+      "a2": [
+        "Это был обыкновенный день, пока мне не позвонил старый друг.",
+        "Eski do'stim qo'ng'iroq qilmaguncha bu oddiy kun edi."
       ]
     },
     {
@@ -890,6 +1118,10 @@
       ],
       "ant": [
         "обычный"
+      ],
+      "a2": [
+        "На праздник Навруз мама готовит особое блюдо — сумаляк.",
+        "Navro'z bayramida onam alohida taom — sumalak tayyorlaydi."
       ]
     },
     {
@@ -904,6 +1136,10 @@
       "syn": [],
       "ant": [
         "неточный"
+      ],
+      "a2": [
+        "Скажите, пожалуйста, точный адрес, чтобы таксист не ошибся.",
+        "Taksichi adashmasligi uchun, iltimos, aniq manzilni ayting."
       ]
     },
     {
@@ -918,6 +1154,10 @@
       "syn": [],
       "ant": [
         "точный"
+      ],
+      "a2": [
+        "Из-за неточной карты мы долго искали гостиницу.",
+        "Noaniq xarita sababli mehmonxonani uzoq qidirdik."
       ]
     },
     {
@@ -930,7 +1170,11 @@
         "Kechki ovqat allaqachon tayyor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда гости пришли, плов был уже готов.",
+        "Mehmonlar kelganida osh allaqachon tayyor edi."
+      ]
     },
     {
       "w": "крепкий",
@@ -942,7 +1186,11 @@
         "Men quyuq choyni yaxshi ko'raman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Утром я всегда пью крепкий кофе, чтобы проснуться.",
+        "Ertalab uyg'onish uchun doim quyuq qahva ichaman."
+      ]
     },
     {
       "w": "ненужный",
@@ -958,6 +1206,10 @@
       ],
       "ant": [
         "нужный"
+      ],
+      "a2": [
+        "Перед переездом мы выбросили много ненужных вещей.",
+        "Ko'chishdan oldin ko'plab keraksiz narsalarni tashlab yubordik."
       ]
     },
     {
@@ -972,6 +1224,10 @@
       "syn": [],
       "ant": [
         "приятный"
+      ],
+      "a2": [
+        "У меня был неприятный разговор с соседом из-за машины.",
+        "Mashina sababli qo'shnim bilan yoqimsiz suhbatim bo'ldi."
       ]
     },
     {
@@ -984,7 +1240,11 @@
         "Bu xususiy uy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сын ходит в частную школу, которая находится рядом с домом.",
+        "O'g'lim uy yonidagi xususiy maktabga qatnaydi."
+      ]
     },
     {
       "w": "личный",
@@ -1000,6 +1260,10 @@
       ],
       "ant": [
         "общий"
+      ],
+      "a2": [
+        "Извините, но я не хочу говорить о своей личной жизни.",
+        "Kechirasiz, lekin shaxsiy hayotim haqida gapirishni xohlamayman."
       ]
     },
     {
@@ -1014,6 +1278,10 @@
       "syn": [],
       "ant": [
         "натуральный"
+      ],
+      "a2": [
+        "На Новый год мы купили искусственную ёлку, потому что она дешевле.",
+        "Yangi yilga sun'iy archa sotib oldik, chunki u arzonroq."
       ]
     },
     {
@@ -1028,6 +1296,10 @@
       "syn": [],
       "ant": [
         "искусственный"
+      ],
+      "a2": [
+        "На базаре можно купить натуральный мёд прямо у фермеров.",
+        "Bozorda tabiiy asalni to'g'ridan-to'g'ri fermerlardan sotib olish mumkin."
       ]
     },
     {
@@ -1042,6 +1314,10 @@
       "syn": [],
       "ant": [
         "временный"
+      ],
+      "a2": [
+        "После учёбы Алишер нашёл постоянную работу в банке.",
+        "O'qishdan keyin Alisher bankda doimiy ish topdi."
       ]
     },
     {
@@ -1056,6 +1332,10 @@
       "syn": [],
       "ant": [
         "постоянный"
+      ],
+      "a2": [
+        "Летом я нашёл временную работу в кафе около дома.",
+        "Yozda uy yonidagi kafeda vaqtinchalik ish topdim."
       ]
     },
     {
@@ -1068,7 +1348,11 @@
         "Mening shoshilinch ishim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужно уйти раньше, потому что у меня срочная встреча.",
+        "Ertaroq ketishim kerak, chunki shoshilinch uchrashuvim bor."
+      ]
     },
     {
       "w": "отдельный",
@@ -1082,6 +1366,10 @@
       "syn": [],
       "ant": [
         "общий"
+      ],
+      "a2": [
+        "Когда мы переедем, у каждого ребёнка будет отдельная комната.",
+        "Ko'chib o'tganimizda har bir bolaning alohida xonasi bo'ladi."
       ]
     },
     {
@@ -1094,7 +1382,11 @@
         "U mening yagona akam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это был единственный автобус, который шёл до нашей деревни.",
+        "Bu bizning qishloqqacha boradigan yagona avtobus edi."
+      ]
     },
     {
       "w": "бывший",
@@ -1106,7 +1398,11 @@
         "Bu mening sobiq o'qituvchim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера в магазине я встретил свою бывшую учительницу.",
+        "Kecha do'konda sobiq o'qituvchimni uchratdim."
+      ]
     },
     {
       "w": "равный",
@@ -1120,7 +1416,11 @@
       "syn": [
         "одинаковый"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы разделили торт на шесть равных частей.",
+        "Tortni oltita teng bo'lakka bo'ldik."
+      ]
     },
     {
       "w": "удачный",
@@ -1134,6 +1434,10 @@
       "syn": [],
       "ant": [
         "неудачный"
+      ],
+      "a2": [
+        "Поездка в Самарканд была очень удачной, погода была отличная.",
+        "Samarqandga sayohat juda muvaffaqiyatli bo'ldi, havo a'lo edi."
       ]
     },
     {
@@ -1148,6 +1452,10 @@
       "syn": [],
       "ant": [
         "удачный"
+      ],
+      "a2": [
+        "Первая попытка была неудачной, но во второй раз я сдал экзамен.",
+        "Birinchi urinish muvaffaqiyatsiz bo'ldi, lekin ikkinchi marta imtihonni topshirdim."
       ]
     },
     {
@@ -1162,6 +1470,10 @@
       "syn": [],
       "ant": [
         "незаметный"
+      ],
+      "a2": [
+        "После ремонта в квартире стала заметна большая разница.",
+        "Ta'mirdan keyin kvartirada katta farq ko'zga tashlanib qoldi."
       ]
     },
     {
@@ -1176,6 +1488,10 @@
       "syn": [],
       "ant": [
         "заметный"
+      ],
+      "a2": [
+        "Ошибка была почти незаметной, но учитель её нашёл.",
+        "Xato deyarli sezilmas edi, lekin o'qituvchi uni topdi."
       ]
     },
     {
@@ -1188,7 +1504,11 @@
         "Bu qimmatli sovg'a."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка дал мне ценный совет, который я помню до сих пор.",
+        "Bobom menga hozirgacha eslab yuradigan qimmatli maslahat berdi."
+      ]
     },
     {
       "w": "ненадёжный",
@@ -1202,6 +1522,10 @@
       "syn": [],
       "ant": [
         "надёжный"
+      ],
+      "a2": [
+        "Не покупай эту машину, потому что она старая и ненадёжная.",
+        "Bu mashinani sotib olma, chunki u eski va ishonchsiz."
       ]
     },
     {
@@ -1216,7 +1540,11 @@
       "syn": [
         "прекрасный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы провели чудесный вечер у бабушки в саду.",
+        "Buvimning bog'ida ajoyib oqshom o'tkazdik."
+      ]
     },
     {
       "w": "замечательный",
@@ -1230,7 +1558,11 @@
       "syn": [
         "отличный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нигора — замечательный человек, она всегда помогает друзьям.",
+        "Nigora ajoyib inson, u doim do'stlariga yordam beradi."
+      ]
     },
     {
       "w": "великолепный",
@@ -1244,7 +1576,11 @@
       "syn": [
         "прекрасный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера в театре мы смотрели великолепный спектакль.",
+        "Kecha teatrda ajoyib spektakl tomosha qildik."
+      ]
     },
     {
       "w": "отвратительный",
@@ -1260,6 +1596,10 @@
       ],
       "ant": [
         "прекрасный"
+      ],
+      "a2": [
+        "Кофе в этом кафе был отвратительный, поэтому мы туда больше не ходим.",
+        "Bu kafedagi qahva juda yomon edi, shuning uchun u yerga boshqa bormaymiz."
       ]
     },
     {
@@ -1272,7 +1612,11 @@
         "Bu durust restoran."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нам нужно найти приличный ресторан для встречи с партнёрами.",
+        "Hamkorlar bilan uchrashuv uchun durust restoran topishimiz kerak."
+      ]
     },
     {
       "w": "ложный",
@@ -1286,6 +1630,10 @@
       "syn": [],
       "ant": [
         "верный"
+      ],
+      "a2": [
+        "В интернете часто бывает ложная информация, поэтому надо проверять.",
+        "Internetda ko'pincha yolg'on ma'lumot bo'ladi, shuning uchun tekshirish kerak."
       ]
     },
     {
@@ -1298,7 +1646,11 @@
         "Bu tasodifiy uchrashuv edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша случайная встреча в аэропорту стала началом дружбы.",
+        "Aeroportdagi tasodifiy uchrashuvimiz do'stlikning boshlanishi bo'ldi."
+      ]
     },
     {
       "w": "неожиданный",
@@ -1310,7 +1662,11 @@
         "Bu kutilmagan sovg'a."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера к нам пришли неожиданные гости из Ферганы.",
+        "Kecha bizga Farg'onadan kutilmagan mehmonlar kelishdi."
+      ]
     },
     {
       "w": "чужой",
@@ -1324,6 +1680,10 @@
       "syn": [],
       "ant": [
         "свой"
+      ],
+      "a2": [
+        "Я случайно взял чужой зонт, когда уходил из кафе.",
+        "Kafedan ketayotganimda tasodifan birovning soyabonini olib qo'ydim."
       ]
     },
     {
@@ -1338,7 +1698,11 @@
       "syn": [
         "личный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через несколько лет Алишер хочет открыть собственный бизнес.",
+        "Bir necha yildan keyin Alisher o'z biznesini ochmoqchi."
+      ]
     },
     {
       "w": "подробный",
@@ -1352,6 +1716,10 @@
       "syn": [],
       "ant": [
         "краткий"
+      ],
+      "a2": [
+        "Менеджер прислал мне подробное письмо о новом проекте.",
+        "Menejer menga yangi loyiha haqida batafsil xat yubordi."
       ]
     },
     {
@@ -1368,6 +1736,10 @@
       ],
       "ant": [
         "подробный"
+      ],
+      "a2": [
+        "Учитель попросил нас написать краткое содержание рассказа.",
+        "O'qituvchi bizdan hikoyaning qisqa mazmunini yozishni so'radi."
       ]
     },
     {
@@ -1384,6 +1756,10 @@
       ],
       "ant": [
         "интересный"
+      ],
+      "a2": [
+        "Фильм был неинтересный, поэтому мы ушли из кинотеатра раньше.",
+        "Film qiziqarsiz edi, shuning uchun kinoteatrdan ertaroq chiqib ketdik."
       ]
     },
     {
@@ -1396,7 +1772,11 @@
         "Bu noyob joy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В Хиве сохранился уникальный старый город, который похож на музей.",
+        "Xivada muzeyga o'xshagan noyob eski shahar saqlanib qolgan."
+      ]
     },
     {
       "w": "идеальный",
@@ -1408,7 +1788,11 @@
         "Bu dam olish uchun ideal joy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Весна — идеальное время, чтобы поехать в Самарканд.",
+        "Bahor Samarqandga borish uchun ideal vaqt."
+      ]
     },
     {
       "w": "необязательный",
@@ -1422,6 +1806,10 @@
       "syn": [],
       "ant": [
         "обязательный"
+      ],
+      "a2": [
+        "Этот курс необязательный, но я хочу его посещать.",
+        "Bu kurs majburiy emas, lekin men unga qatnashmoqchiman."
       ]
     },
     {
@@ -1434,7 +1822,11 @@
         "Bu katta summa."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За год цены на квартиры выросли на значительную сумму.",
+        "Bir yilda kvartira narxlari sezilarli miqdorga oshdi."
+      ]
     },
     {
       "w": "неважный",
@@ -1448,6 +1840,10 @@
       "syn": [],
       "ant": [
         "важный"
+      ],
+      "a2": [
+        "Вчера у меня было неважное настроение, и я рано лёг спать.",
+        "Kecha kayfiyatim unchalik yaxshi emasdi va erta yotdim."
       ]
     },
     {
@@ -1462,6 +1858,10 @@
       "syn": [],
       "ant": [
         "главный"
+      ],
+      "a2": [
+        "Сначала решим главные вопросы, а второстепенные обсудим потом.",
+        "Avval asosiy masalalarni hal qilamiz, ikkinchi darajalilarini esa keyin muhokama qilamiz."
       ]
     },
     {
@@ -1476,7 +1876,11 @@
       "syn": [
         "обычный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Для Ташкента летом типичная погода — жарко и сухо.",
+        "Yozda Toshkent uchun odatiy ob-havo — issiq va quruq."
+      ]
     },
     {
       "w": "дополнительный",
@@ -1488,7 +1892,11 @@
         "Menga qo'shimcha vaqt kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если вы хотите, мы можем дать вам дополнительную подушку.",
+        "Agar xohlasangiz, sizga qo'shimcha yostiq berishimiz mumkin."
+      ]
     },
     {
       "w": "легко",
@@ -1502,6 +1910,10 @@
       "syn": [],
       "ant": [
         "трудно"
+      ],
+      "a2": [
+        "С новым словарём мне стало легко переводить тексты.",
+        "Yangi lug'at bilan matnlarni tarjima qilish menga oson bo'lib qoldi."
       ]
     },
     {
@@ -1518,6 +1930,10 @@
       ],
       "ant": [
         "легко"
+      ],
+      "a2": [
+        "Сначала мне было трудно жить одному в чужом городе.",
+        "Avvaliga begona shaharda yolg'iz yashash menga qiyin edi."
       ]
     },
     {
@@ -1534,6 +1950,10 @@
       ],
       "ant": [
         "легко"
+      ],
+      "a2": [
+        "Найти квартиру в центре сложно, потому что там всё дорого.",
+        "Markazdan kvartira topish qiyin, chunki u yerda hamma narsa qimmat."
       ]
     },
     {
@@ -1546,7 +1966,11 @@
         "Menga juda qiziq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне было интересно узнать, как раньше жили люди в Бухаре.",
+        "Ilgari Buxoroda odamlar qanday yashaganini bilish menga qiziq edi."
+      ]
     },
     {
       "w": "удобно",
@@ -1558,7 +1982,11 @@
         "Bu yerda o'tirish qulay."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если тебе удобно, давай встретимся завтра в шесть часов.",
+        "Agar senga qulay bo'lsa, ertaga soat oltida uchrashaylik."
+      ]
     },
     {
       "w": "странно",
@@ -1570,7 +1998,11 @@
         "Bu juda g'alati."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Странно, что Алишер не позвонил, ведь он обещал.",
+        "Alisher qo'ng'iroq qilmagani g'alati, axir u va'da bergan edi."
+      ]
     }
   ],
   "extra": {

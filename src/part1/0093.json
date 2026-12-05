@@ -15,7 +15,11 @@
         "Halollik — bu juda muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мой отец всегда говорил, что честность важнее денег.",
+        "Otam doim halollik puldan muhimroq ekanini aytardi."
+      ]
     },
     {
       "w": "доброта",
@@ -30,6 +34,10 @@
       "syn": [],
       "ant": [
         "жестокость"
+      ],
+      "a2": [
+        "Мы никогда не забудем доброту нашей соседки Нигоры.",
+        "Biz qo'shnimiz Nigoraning mehribonligini hech qachon unutmaymiz."
       ]
     },
     {
@@ -45,7 +53,11 @@
       "syn": [
         "ложь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда Алишер узнал про обман, он очень расстроился.",
+        "Alisher aldov haqida bilganida, juda xafa bo'ldi."
+      ]
     },
     {
       "w": "обманщик",
@@ -60,7 +72,11 @@
       "syn": [
         "лжец"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец на базаре оказался обманщиком и взял лишние деньги.",
+        "Bozordagi sotuvchi aldoqchi bo'lib chiqdi va ortiqcha pul oldi."
+      ]
     },
     {
       "w": "лжец",
@@ -76,7 +92,11 @@
         "обманщик",
         "врун"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты будешь часто врать, все будут считать тебя лжецом.",
+        "Agar tez-tez yolg'on gapirsang, hamma seni yolg'onchi deb hisoblaydi."
+      ]
     },
     {
       "w": "уважение",
@@ -91,6 +111,10 @@
       "syn": [],
       "ant": [
         "неуважение"
+      ],
+      "a2": [
+        "В нашей семье дети относятся к родителям с большим уважением.",
+        "Oilamizda bolalar ota-onaga katta hurmat bilan munosabatda bo'lishadi."
       ]
     },
     {
@@ -106,6 +130,10 @@
       "syn": [],
       "ant": [
         "уважение"
+      ],
+      "a2": [
+        "Опаздывать на встречу — это неуважение к другим людям.",
+        "Uchrashuvga kechikish boshqa odamlarga nisbatan hurmatsizlikdir."
       ]
     },
     {
@@ -121,6 +149,10 @@
       "syn": [],
       "ant": [
         "несправедливость"
+      ],
+      "a2": [
+        "Каждый человек хочет, чтобы в жизни была справедливость.",
+        "Har bir inson hayotda adolat bo'lishini xohlaydi."
       ]
     },
     {
@@ -136,6 +168,10 @@
       "syn": [],
       "ant": [
         "справедливость"
+      ],
+      "a2": [
+        "Он не мог молчать, когда видел несправедливость на работе.",
+        "U ishda adolatsizlikni ko'rganida jim turolmasdi."
       ]
     },
     {
@@ -151,6 +187,10 @@
       "syn": [],
       "ant": [
         "честь"
+      ],
+      "a2": [
+        "Для него было позором проиграть младшему брату.",
+        "Uning uchun ukasiga yutqazish sharmandalik edi."
       ]
     },
     {
@@ -166,6 +206,10 @@
       "syn": [],
       "ant": [
         "позор"
+      ],
+      "a2": [
+        "Для нашей школы было честью принять известного писателя.",
+        "Mashhur yozuvchini qabul qilish maktabimiz uchun sharaf edi."
       ]
     },
     {
@@ -179,7 +223,11 @@
         "U qadr-qimmat bilan gapiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Даже после проигрыша команда ушла с поля с достоинством.",
+        "Mag'lubiyatdan keyin ham jamoa maydondan qadr-qimmat bilan chiqib ketdi."
+      ]
     },
     {
       "w": "подлость",
@@ -194,6 +242,10 @@
       "syn": [],
       "ant": [
         "благородство"
+      ],
+      "a2": [
+        "Я никогда не прощу ему эту подлость по отношению к другу.",
+        "Uning do'stiga qilgan bu pastkashligini hech qachon kechirmayman."
       ]
     },
     {
@@ -207,7 +259,11 @@
         "Bu yaxshi qilmish."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Вчера мой сын совершил смелый поступок и помог старику.",
+        "Kecha o'g'lim jasoratli ish qilib, keksa odamga yordam berdi."
+      ]
     },
     {
       "w": "скромность",
@@ -220,7 +276,11 @@
         "Kamtarlik insonni bezaydi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Несмотря на успех, Нигора сохранила свою скромность.",
+        "Muvaffaqiyatga qaramay, Nigora o'z kamtarligini saqlab qoldi."
+      ]
     },
     {
       "w": "идеал",
@@ -233,7 +293,11 @@
         "Onam — mening idealim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В детстве моим идеалом был дедушка, который работал врачом.",
+        "Bolaligimda vrach bo'lib ishlagan bobom mening idealim edi."
+      ]
     },
     {
       "w": "жестокость",
@@ -248,6 +312,10 @@
       "syn": [],
       "ant": [
         "доброта"
+      ],
+      "a2": [
+        "Нельзя относиться к животным с жестокостью.",
+        "Hayvonlarga shafqatsizlik bilan munosabatda bo'lish mumkin emas."
       ]
     },
     {
@@ -261,7 +329,11 @@
         "Men samimiylikni qadrlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне понравилась искренность, с которой он рассказал о своей ошибке.",
+        "U o'z xatosi haqida gapirgandagi samimiylik menga yoqdi."
+      ]
     },
     {
       "w": "лицемерие",
@@ -274,7 +346,11 @@
         "Bu sof ikkiyuzlamachilik."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Она улыбается всем, но я вижу в этом только лицемерие.",
+        "U hammaga jilmayadi, lekin men bunda faqat ikkiyuzlamachilikni ko'raman."
+      ]
     },
     {
       "w": "эгоизм",
@@ -287,7 +363,11 @@
         "Xudbinlik do'stlikni buzadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Из-за его эгоизма друзья перестали ему звонить.",
+        "Uning xudbinligi tufayli do'stlari unga qo'ng'iroq qilmay qo'yishdi."
+      ]
     },
     {
       "w": "равнодушие",
@@ -300,7 +380,11 @@
         "Befarqlik — katta kulfat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Меня удивило равнодушие людей, которые прошли мимо.",
+        "Yonidan o'tib ketgan odamlarning befarqligi meni hayron qoldirdi."
+      ]
     },
     {
       "w": "оскорбление",
@@ -313,7 +397,11 @@
         "Bu haqorat edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он принял мои слова как оскорбление, хотя я просто шутил.",
+        "U mening so'zlarimni haqorat deb qabul qildi, holbuki men shunchaki hazillashgandim."
+      ]
     },
     {
       "w": "терпимость",
@@ -326,7 +414,11 @@
         "Jamiyatda bag'rikenglik muhim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В большом городе нужна терпимость к людям разных культур.",
+        "Katta shaharda turli madaniyatdagi odamlarga bag'rikenglik kerak."
+      ]
     },
     {
       "w": "человечность",
@@ -339,7 +431,11 @@
         "Insoniylik puldan muhimroq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач показал настоящую человечность, когда лечил больных бесплатно.",
+        "Vrach bemorlarni bepul davolaganda haqiqiy insoniylik ko'rsatdi."
+      ]
     },
     {
       "w": "клятва",
@@ -352,7 +448,11 @@
         "U qasam ichdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Молодые врачи дают клятву, что будут помогать людям.",
+        "Yosh vrachlar odamlarga yordam berishga qasamyod qilishadi."
+      ]
     },
     {
       "w": "порок",
@@ -367,6 +467,10 @@
       "syn": [],
       "ant": [
         "добродетель"
+      ],
+      "a2": [
+        "Дедушка считал, что жадность — самый страшный порок.",
+        "Bobom ochko'zlikni eng dahshatli illat deb hisoblardi."
       ]
     },
     {
@@ -382,6 +486,10 @@
       "syn": [],
       "ant": [
         "порок"
+      ],
+      "a2": [
+        "Терпение — это добродетель, которой мне не хватает.",
+        "Sabr — menga yetishmaydigan fazilat."
       ]
     },
     {
@@ -397,6 +505,10 @@
       "syn": [],
       "ant": [
         "смелость"
+      ],
+      "a2": [
+        "Он потом долго стыдился своей трусости.",
+        "U keyin uzoq vaqt o'z qo'rqoqligidan uyaldi."
       ]
     },
     {
@@ -412,6 +524,10 @@
       "syn": [],
       "ant": [
         "трусость"
+      ],
+      "a2": [
+        "У Алишера хватило смелости выступить перед всей школой.",
+        "Alisherda butun maktab oldida chiqish qilishga jasorat yetdi."
       ]
     },
     {
@@ -425,7 +541,11 @@
         "Shifokorlar tibbiy etikani biladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "На курсе мы будем изучать деловую этику и общение.",
+        "Kursda biz ishbilarmonlik odob-axloqi va muloqotni o'rganamiz."
+      ]
     },
     {
       "w": "нравы",
@@ -438,7 +558,11 @@
         "Bu yerda odatlar oddiy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В деревне нравы были проще, чем в Ташкенте.",
+        "Qishloqda urf-odatlar Toshkentdagidan soddaroq edi."
+      ]
     },
     {
       "w": "правдивость",
@@ -451,7 +575,11 @@
         "Men uning rostgo'yligini qadrlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Учитель похвалил мальчика за правдивость, потому что тот признал ошибку.",
+        "O'qituvchi bolani rostgo'yligi uchun maqtadi, chunki u xatosini tan oldi."
+      ]
     },
     {
       "w": "подлец",
@@ -464,7 +592,11 @@
         "Faqat nomard shunday qiladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Только подлец мог взять деньги у больного человека.",
+        "Faqat nomard odamgina kasal odamdan pul olishi mumkin edi."
+      ]
     },
     {
       "w": "негодяй",
@@ -477,7 +609,11 @@
         "Bu yaramas qariyani aldadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Полиция быстро нашла негодяя, который украл сумку.",
+        "Politsiya sumkani o'g'irlagan yaramasni tezda topdi."
+      ]
     },
     {
       "w": "благородство",
@@ -492,6 +628,10 @@
       "syn": [],
       "ant": [
         "подлость"
+      ],
+      "a2": [
+        "Он проявил благородство и отдал свой приз другу.",
+        "U olijanoblik ko'rsatib, sovrinini do'stiga berdi."
       ]
     },
     {
@@ -505,7 +645,11 @@
         "Insoflilik — kamyob fazilat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Директор ценит в сотрудниках порядочность больше, чем опыт.",
+        "Direktor xodimlarida tajribadan ko'ra insoflilikni ko'proq qadrlaydi."
+      ]
     },
     {
       "w": "неблагодарность",
@@ -518,7 +662,11 @@
         "Uning nonko'rligi meni xafa qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "После всей помощи его неблагодарность очень удивила маму.",
+        "Shuncha yordamdan keyin uning noshukurligi onamni juda hayron qoldirdi."
+      ]
     },
     {
       "w": "клевета",
@@ -531,7 +679,11 @@
         "Bu yolg'on va tuhmat."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Всё, что он написал о соседе, оказалось клеветой.",
+        "U qo'shnisi haqida yozgan hamma narsa tuhmat bo'lib chiqdi."
+      ]
     },
     {
       "w": "врун",
@@ -546,7 +698,11 @@
       "syn": [
         "лжец"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Никто больше не верит ему, потому что он известный врун.",
+        "Endi unga hech kim ishonmaydi, chunki u taniqli yolg'onchi."
+      ]
     },
     {
       "w": "лесть",
@@ -559,7 +715,11 @@
         "Men xushomadni yoqtirmayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Начальник сразу понял, что это была не похвала, а лесть.",
+        "Boshliq bu maqtov emas, xushomad ekanini darhol tushundi."
+      ]
     },
     {
       "w": "лицемер",
@@ -572,7 +732,11 @@
         "U haqiqiy ikkiyuzlamachi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не хочу дружить с лицемером, который говорит за спиной гадости.",
+        "Orqadan yomon gaplar gapiradigan ikkiyuzlamachi bilan do'st bo'lishni xohlamayman."
+      ]
     },
     {
       "w": "бескорыстие",
@@ -585,7 +749,11 @@
         "Uning beg'arazligi hammani hayratlantiradi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Люди уважают Нигору за бескорыстие и доброе сердце.",
+        "Odamlar Nigorani beg'arazligi va mehribon qalbi uchun hurmat qilishadi."
+      ]
     },
     {
       "w": "раскаяние",
@@ -598,7 +766,11 @@
         "U pushaymonlik his qildi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В его глазах я увидел искреннее раскаяние.",
+        "Uning ko'zlarida samimiy pushaymonlikni ko'rdim."
+      ]
     },
     {
       "w": "оправдание",
@@ -611,7 +783,11 @@
         "Sening bahonang yo'q."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он долго искал оправдание, но так и не нашёл.",
+        "U uzoq vaqt bahona qidirdi, lekin baribir topa olmadi."
+      ]
     },
     {
       "w": "осуждение",
@@ -624,7 +800,11 @@
         "Uning qilmishi qoralashga sabab bo'ldi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я боялся осуждения родственников, но они меня поддержали.",
+        "Qarindoshlarning qoralashidan qo'rqqandim, lekin ular meni qo'llab-quvvatlashdi."
+      ]
     },
     {
       "w": "упрёк",
@@ -637,7 +817,11 @@
         "Ovozda ta'na eshityapman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мама ничего не сказала, но в её взгляде был упрёк.",
+        "Onam hech narsa demadi, lekin uning nigohida ta'na bor edi."
+      ]
     },
     {
       "w": "наглость",
@@ -650,7 +834,11 @@
         "Bu shunchaki surbetlik!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У него хватило наглости пройти без очереди.",
+        "Unda navbatsiz o'tib ketishga surbetlik yetdi."
+      ]
     },
     {
       "w": "авторитет",
@@ -663,7 +851,11 @@
         "O'qituvchining obro'si katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наш директор имеет большой авторитет среди учеников и учителей.",
+        "Direktorimiz o'quvchilar va o'qituvchilar orasida katta obro'ga ega."
+      ]
     },
     {
       "w": "моральный",
@@ -677,7 +869,11 @@
       "syn": [
         "нравственный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы долго обсуждали моральную сторону этого решения.",
+        "Biz bu qarorning axloqiy tomonini uzoq muhokama qildik."
+      ]
     },
     {
       "w": "нравственный",
@@ -691,7 +887,11 @@
       "syn": [
         "моральный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Родители должны думать о нравственном воспитании детей.",
+        "Ota-onalar bolalarning axloqiy tarbiyasi haqida o'ylashlari kerak."
+      ]
     },
     {
       "w": "нечестный",
@@ -707,6 +907,10 @@
       ],
       "ant": [
         "честный"
+      ],
+      "a2": [
+        "Я не буду работать с нечестным партнёром, который обманул меня.",
+        "Meni aldagan insofsiz sherik bilan ishlamayman."
       ]
     },
     {
@@ -721,6 +925,10 @@
       "syn": [],
       "ant": [
         "несправедливый"
+      ],
+      "a2": [
+        "Судья был справедливым, поэтому все приняли его решение.",
+        "Hakam adolatli edi, shuning uchun hamma uning qarorini qabul qildi."
       ]
     },
     {
@@ -735,6 +943,10 @@
       "syn": [],
       "ant": [
         "справедливый"
+      ],
+      "a2": [
+        "Многие студенты считают новое правило несправедливым.",
+        "Ko'p talabalar yangi qoidani adolatsiz deb hisoblashadi."
       ]
     },
     {
@@ -747,7 +959,11 @@
         "U insofli odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мне нужен порядочный человек, которому можно доверить деньги.",
+        "Menga pul ishonib topshirsa bo'ladigan insofli odam kerak."
+      ]
     },
     {
       "w": "благородный",
@@ -761,6 +977,10 @@
       "syn": [],
       "ant": [
         "подлый"
+      ],
+      "a2": [
+        "В старых книгах часто пишут о благородных героях.",
+        "Eski kitoblarda ko'pincha olijanob qahramonlar haqida yoziladi."
       ]
     },
     {
@@ -775,6 +995,10 @@
       "syn": [],
       "ant": [
         "благородный"
+      ],
+      "a2": [
+        "Он сделал подлый шаг и рассказал мой секрет всем.",
+        "U pastkash ish qilib, sirimni hammaga aytib berdi."
       ]
     },
     {
@@ -787,7 +1011,11 @@
         "Men aybdor emasman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Брат стоял с виноватым лицом, потому что разбил чашку.",
+        "Akam piyolani sindirgani uchun aybdor qiyofada turardi."
+      ]
     },
     {
       "w": "бескорыстный",
@@ -801,6 +1029,10 @@
       "syn": [],
       "ant": [
         "корыстный"
+      ],
+      "a2": [
+        "Спасибо вам за бескорыстную помощь нашей семье в трудное время.",
+        "Qiyin paytda oilamizga beg'araz yordamingiz uchun sizga rahmat."
       ]
     },
     {
@@ -815,6 +1047,10 @@
       "syn": [],
       "ant": [
         "бескорыстный"
+      ],
+      "a2": [
+        "Он помогает не просто так, а по корыстным причинам.",
+        "U shunchaki yordam bermaydi, balki g'arazli sabablarga ko'ra yordam beradi."
       ]
     },
     {
@@ -829,6 +1065,10 @@
       "syn": [],
       "ant": [
         "лживый"
+      ],
+      "a2": [
+        "Журналист написал правдивую статью о жизни в деревне.",
+        "Jurnalist qishloqdagi hayot haqida haqqoniy maqola yozdi."
       ]
     },
     {
@@ -843,6 +1083,10 @@
       "syn": [],
       "ant": [
         "правдивый"
+      ],
+      "a2": [
+        "Не надо верить лживой рекламе в интернете.",
+        "Internetdagi yolg'on reklamaga ishonish kerak emas."
       ]
     },
     {
@@ -859,6 +1103,10 @@
       ],
       "ant": [
         "искренний"
+      ],
+      "a2": [
+        "Его лицемерная улыбка сразу мне не понравилась.",
+        "Uning ikkiyuzlamachi tabassumi menga darhol yoqmadi."
       ]
     },
     {
@@ -873,7 +1121,11 @@
       "syn": [
         "лицемерный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Оказалось, что мой коллега — двуличный человек, и я перестал ему доверять.",
+        "Hamkasbim ikkiyuzlamachi odam ekan, va men unga ishonmay qo'ydim."
+      ]
     },
     {
       "w": "уважительный",
@@ -885,7 +1137,11 @@
         "Kattalarga hurmatli bo'l."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Нам нужно найти уважительный тон, когда мы пишем клиентам.",
+        "Mijozlarga yozganimizda hurmatli ohang topishimiz kerak."
+      ]
     },
     {
       "w": "человечный",
@@ -897,7 +1153,11 @@
         "U juda insonparvar."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Новый начальник оказался очень человечным и понимающим.",
+        "Yangi boshliq juda insonparvar va tushunadigan odam bo'lib chiqdi."
+      ]
     },
     {
       "w": "бесчестный",
@@ -911,7 +1171,11 @@
       "syn": [
         "нечестный"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он получил деньги бесчестным путём, и все об этом узнали.",
+        "U pulni nomussiz yo'l bilan oldi va hamma bundan xabar topdi."
+      ]
     },
     {
       "w": "бессовестный",
@@ -923,7 +1187,11 @@
         "Qanday vijdonsiz odam!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Бессовестный водитель поставил машину прямо у входа в больницу.",
+        "Vijdonsiz haydovchi mashinani to'g'ridan-to'g'ri kasalxona kirishiga qo'ydi."
+      ]
     },
     {
       "w": "неблагодарный",
@@ -935,7 +1203,11 @@
         "Nonko'r bo'lma."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не хочу быть неблагодарным, поэтому позвоню и скажу спасибо.",
+        "Noshukur bo'lishni xohlamayman, shuning uchun qo'ng'iroq qilib rahmat aytaman."
+      ]
     },
     {
       "w": "бессердечный",
@@ -947,7 +1219,11 @@
         "U bag'ritosh odam."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Только бессердечный человек может выгнать собаку на мороз.",
+        "Faqat bag'ritosh odamgina itni sovuqqa haydab chiqarishi mumkin."
+      ]
     },
     {
       "w": "безжалостный",
@@ -959,7 +1235,11 @@
         "U rahmsiz edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Летом в пустыне солнце бывает безжалостным.",
+        "Yozda cho'lda quyosh rahmsiz bo'ladi."
+      ]
     },
     {
       "w": "наглый",
@@ -971,7 +1251,11 @@
         "Qanday surbet yigit!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наглый кот опять украл со стола кусок мяса.",
+        "Surbet mushuk yana stoldan bir bo'lak go'sht o'g'irladi."
+      ]
     },
     {
       "w": "достойный",
@@ -985,6 +1269,10 @@
       "syn": [],
       "ant": [
         "недостойный"
+      ],
+      "a2": [
+        "Наш сын вырос достойным человеком, и мы им гордимся.",
+        "O'g'limiz munosib inson bo'lib ulg'aydi va biz u bilan faxrlanamiz."
       ]
     },
     {
@@ -999,6 +1287,10 @@
       "syn": [],
       "ant": [
         "достойный"
+      ],
+      "a2": [
+        "Учитель сказал, что такое поведение недостойно студента.",
+        "O'qituvchi bunday xulq talabaga nomunosib ekanini aytdi."
       ]
     },
     {
@@ -1011,7 +1303,11 @@
         "Menga rostini ayt."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если честно, мне больше нравится плов моей бабушки.",
+        "Rostini aytsam, menga buvimning palovi ko'proq yoqadi."
+      ]
     },
     {
       "w": "справедливо",
@@ -1025,6 +1321,10 @@
       "syn": [],
       "ant": [
         "несправедливо"
+      ],
+      "a2": [
+        "Мама разделила торт справедливо, и все получили одинаково.",
+        "Onam tortni adolat bilan bo'lib berdi va hamma bir xil oldi."
       ]
     },
     {
@@ -1039,6 +1339,10 @@
       "syn": [],
       "ant": [
         "справедливо"
+      ],
+      "a2": [
+        "Мне кажется, что учитель несправедливо поставил мне двойку.",
+        "Menimcha, o'qituvchi menga nohaq ikki baho qo'ydi."
       ]
     },
     {
@@ -1051,7 +1355,11 @@
         "O'zingni yaxshi tut!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В гостях дети вели себя тихо, и хозяева их похвалили.",
+        "Mehmondorchilikda bolalar o'zlarini jim tutishdi va mezbonlar ularni maqtashdi."
+      ]
     },
     {
       "w": "честное слово",
@@ -1063,7 +1371,11 @@
         "Rostdan, men bilmagandim!"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Честное слово, я верну тебе книгу в понедельник.",
+        "So'z beraman, kitobingni dushanba kuni qaytaraman."
+      ]
     },
     {
       "w": "держать слово",
@@ -1075,7 +1387,11 @@
         "U doim so'zida turadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты хочешь, чтобы тебе верили, нужно держать слово.",
+        "Agar senga ishonishlarini istasang, so'zingda turishing kerak."
+      ]
     },
     {
       "w": "по совести",
@@ -1087,7 +1403,11 @@
         "Vijdonan yashash kerak."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он решил поступить по совести и вернул найденный кошелёк.",
+        "U vijdonan ish tutishga qaror qildi va topilgan hamyonni qaytardi."
+      ]
     },
     {
       "w": "по-честному",
@@ -1099,7 +1419,11 @@
         "Keling, halol o'ynaymiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Давайте разделим работу по-честному, чтобы никто не обиделся.",
+        "Hech kim xafa bo'lmasligi uchun ishni insof bilan bo'lib olaylik."
+      ]
     },
     {
       "w": "солгать",
@@ -1132,7 +1456,11 @@
           "солгало",
           "солгали"
         ]
-      }
+      },
+      "a2": [
+        "Он не смог солгать маме и рассказал всю правду.",
+        "U onasiga yolg'on gapira olmadi va butun haqiqatni aytib berdi."
+      ]
     },
     {
       "w": "стыдиться",
@@ -1163,7 +1491,11 @@
           "стыдилось",
           "стыдились"
         ]
-      }
+      },
+      "a2": [
+        "Не нужно стыдиться, если ты чего-то не знаешь.",
+        "Agar biror narsani bilmasang, uyalish kerak emas."
+      ]
     },
     {
       "w": "предавать",
@@ -1194,7 +1526,11 @@
           "предавало",
           "предавали"
         ]
-      }
+      },
+      "a2": [
+        "Настоящий друг никогда не будет предавать тебя, даже в трудный момент.",
+        "Haqiqiy do'st qiyin paytda ham senga hech qachon xiyonat qilmaydi."
+      ]
     },
     {
       "w": "заслуживать",
@@ -1225,7 +1561,11 @@
           "заслуживало",
           "заслуживали"
         ]
-      }
+      },
+      "a2": [
+        "Каждый ребёнок заслуживает любви и заботы родителей.",
+        "Har bir bola ota-onasining mehri va g'amxo'rligiga loyiq."
+      ]
     },
     {
       "w": "заслужить",
@@ -1256,7 +1596,11 @@
           "заслужило",
           "заслужили"
         ]
-      }
+      },
+      "a2": [
+        "Чтобы заслужить доверие клиентов, нужно много работать.",
+        "Mijozlarning ishonchiga sazovor bo'lish uchun ko'p ishlash kerak."
+      ]
     },
     {
       "w": "оскорбить",
@@ -1287,7 +1631,11 @@
           "оскорбило",
           "оскорбили"
         ]
-      }
+      },
+      "a2": [
+        "Я не хотел оскорбить вас, просто неудачно пошутил.",
+        "Men sizni haqorat qilmoqchi emasdim, shunchaki noo'rin hazillashdim."
+      ]
     },
     {
       "w": "терпеть",
@@ -1318,7 +1666,11 @@
           "терпело",
           "терпели"
         ]
-      }
+      },
+      "a2": [
+        "Мне пришлось терпеть шум соседей целую неделю.",
+        "Butun hafta qo'shnilarning shovqiniga chidashimga to'g'ri keldi."
+      ]
     },
     {
       "w": "клясться",
@@ -1349,7 +1701,11 @@
           "клялось",
           "клялись"
         ]
-      }
+      },
+      "a2": [
+        "Он клялся, что больше никогда не будет опаздывать.",
+        "U boshqa hech qachon kechikmasligiga qasam ichdi."
+      ]
     },
     {
       "w": "воровать",
@@ -1380,7 +1736,11 @@
           "воровало",
           "воровали"
         ]
-      }
+      },
+      "a2": [
+        "Мальчик перестал воровать, когда понял, как это плохо.",
+        "Bola bu qanchalik yomonligini tushunganda o'g'irlik qilishni to'xtatdi."
+      ]
     },
     {
       "w": "клеветать",
@@ -1411,7 +1771,11 @@
           "клеветало",
           "клеветали"
         ]
-      }
+      },
+      "a2": [
+        "Если вы будете клеветать на меня, я пойду в суд.",
+        "Agar menga tuhmat qilsangiz, sudga boraman."
+      ]
     },
     {
       "w": "льстить",
@@ -1442,7 +1806,11 @@
           "льстило",
           "льстили"
         ]
-      }
+      },
+      "a2": [
+        "Он любит льстить начальнику, потому что хочет повышения.",
+        "U boshliqqa xushomad qilishni yaxshi ko'radi, chunki lavozim ko'tarilishini xohlaydi."
+      ]
     },
     {
       "w": "почитать",
@@ -1473,7 +1841,11 @@
           "почитало",
           "почитали"
         ]
-      }
+      },
+      "a2": [
+        "В Узбекистане принято почитать старших и слушать их советы.",
+        "O'zbekistonda kattalarni e'zozlash va ularning maslahatlarini tinglash odat tusiga kirgan."
+      ]
     },
     {
       "w": "раскаиваться",
@@ -1504,7 +1876,11 @@
           "раскаивалось",
           "раскаивались"
         ]
-      }
+      },
+      "a2": [
+        "Сейчас он раскаивается, что не слушал советов отца.",
+        "Hozir u otasining maslahatlariga quloq solmaganidan pushaymon."
+      ]
     },
     {
       "w": "исправиться",
@@ -1535,7 +1911,11 @@
           "исправилось",
           "исправились"
         ]
-      }
+      },
+      "a2": [
+        "Учитель дал ему ещё один шанс, чтобы он мог исправиться.",
+        "O'qituvchi unga tuzalishi uchun yana bir imkoniyat berdi."
+      ]
     },
     {
       "w": "оправдывать",
@@ -1566,7 +1946,11 @@
           "оправдывало",
           "оправдывали"
         ]
-      }
+      },
+      "a2": [
+        "Мама всегда оправдывает младшего брата, даже когда он виноват.",
+        "Onam ukamni u aybdor bo'lganda ham doim oqlaydi."
+      ]
     },
     {
       "w": "осуждать",
@@ -1597,7 +1981,11 @@
           "осуждало",
           "осуждали"
         ]
-      }
+      },
+      "a2": [
+        "Не стоит осуждать человека, если ты не знаешь всей истории.",
+        "Agar butun voqeani bilmasang, odamni qoralash kerak emas."
+      ]
     },
     {
       "w": "упрекать",
@@ -1628,7 +2016,11 @@
           "упрекало",
           "упрекали"
         ]
-      }
+      },
+      "a2": [
+        "Жена упрекала мужа за то, что он забыл про её день рождения.",
+        "Xotini erini tug'ilgan kunini unutgani uchun ta'na qilardi."
+      ]
     },
     {
       "w": "уважительно",
@@ -1640,7 +2032,11 @@
         "Kattalar bilan hurmat bilan gaplash."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Продавец уважительно ответил на все вопросы пожилой женщины.",
+        "Sotuvchi keksa ayolning barcha savollariga hurmat bilan javob berdi."
+      ]
     },
     {
       "w": "достойно",
@@ -1652,7 +2048,11 @@
         "U o'zini munosib tutdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наша команда играла достойно, хотя и проиграла в финале.",
+        "Jamoamiz finalda yutqazgan bo'lsa ham, munosib o'ynadi."
+      ]
     },
     {
       "w": "раскаяться",
@@ -1683,7 +2083,11 @@
           "раскаялось",
           "раскаялись"
         ]
-      }
+      },
+      "a2": [
+        "Если он искренне раскается, мы его простим.",
+        "Agar u chin dildan tavba qilsa, biz uni kechiramiz."
+      ]
     }
   ],
   "extra": {}

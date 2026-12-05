@@ -15,7 +15,11 @@
         "Hozir soat necha?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "У меня нет времени сегодня, но завтра я смогу тебе помочь.",
+        "Bugun vaqtim yo'q, lekin ertaga senga yordam bera olaman."
+      ]
     },
     {
       "w": "час",
@@ -28,7 +32,11 @@
         "Hozir soat ikki."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы ждали поезд целый час, потому что он опоздал.",
+        "Poyezd kechikkani uchun uni bir soat kutdik."
+      ]
     },
     {
       "w": "минута",
@@ -41,7 +49,11 @@
         "Bir daqiqa kutib tur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если ты подождёшь пять минут, я пойду с тобой.",
+        "Agar besh daqiqa kutsang, men sen bilan boraman."
+      ]
     },
     {
       "w": "утро",
@@ -56,6 +68,10 @@
       "syn": [],
       "ant": [
         "вечер"
+      ],
+      "a2": [
+        "Каждое утро я пью чай и читаю новости в телефоне.",
+        "Har kuni ertalab choy ichib, telefonda yangiliklarni o'qiyman."
       ]
     },
     {
@@ -71,6 +87,10 @@
       "syn": [],
       "ant": [
         "утро"
+      ],
+      "a2": [
+        "Вчерашний вечер мы провели у друзей, и было очень весело.",
+        "Kechagi oqshomni do'stlarimiznikida o'tkazdik va juda qiziqarli bo'ldi."
       ]
     },
     {
@@ -86,6 +106,10 @@
       "syn": [],
       "ant": [
         "день"
+      ],
+      "a2": [
+        "Всю ночь шёл дождь, поэтому утром на улицах было много воды.",
+        "Tun bo'yi yomg'ir yog'di, shuning uchun ertalab ko'chalarda suv ko'p edi."
       ]
     },
     {
@@ -99,7 +123,11 @@
         "Hafta tez o'tdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через неделю у нас начнутся каникулы, и мы поедем к бабушке.",
+        "Bir haftadan keyin ta'tilimiz boshlanadi va buvimnikiga boramiz."
+      ]
     },
     {
       "w": "месяц",
@@ -112,7 +140,11 @@
         "Mening sevimli oyim — may."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В прошлом месяце я начал изучать русский язык на курсах.",
+        "O'tgan oy kurslarda rus tilini o'rganishni boshladim."
+      ]
     },
     {
       "w": "год",
@@ -125,7 +157,11 @@
         "Bir yilda o'n ikki oy bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В следующем году мой брат закончит университет в Ташкенте.",
+        "Kelasi yili akam Toshkentda universitetni tugatadi."
+      ]
     },
     {
       "w": "день",
@@ -140,6 +176,10 @@
       "syn": [],
       "ant": [
         "ночь"
+      ],
+      "a2": [
+        "В тот день, когда я приехал в Самарканд, было очень жарко.",
+        "Men Samarqandga kelgan kuni havo juda issiq edi."
       ]
     },
     {
@@ -171,7 +211,11 @@
           "опаздывали"
         ],
         "uz": "kechikmoq"
-      }
+      },
+      "a2": [
+        "Если ты будешь опаздывать на работу, директор будет недоволен.",
+        "Agar ishga kechikib yursang, direktor norozi bo'ladi."
+      ]
     },
     {
       "w": "начинаться",
@@ -204,7 +248,11 @@
           "начинались"
         ],
         "uz": "boshlanmoq"
-      }
+      },
+      "a2": [
+        "Фильм начинается в восемь, поэтому нам нужно выйти в семь.",
+        "Film soat sakkizda boshlanadi, shuning uchun biz yettida chiqishimiz kerak."
+      ]
     },
     {
       "w": "кончаться",
@@ -239,7 +287,11 @@
           "кончались"
         ],
         "uz": "tugamoq"
-      }
+      },
+      "a2": [
+        "Когда урок кончается, все студенты идут в столовую.",
+        "Dars tugaganda barcha talabalar oshxonaga borishadi."
+      ]
     },
     {
       "w": "успевать",
@@ -270,7 +322,11 @@
           "успевали"
         ],
         "uz": "ulgurmoq"
-      }
+      },
+      "a2": [
+        "Я не успеваю сделать всю работу, потому что у меня мало времени.",
+        "Barcha ishni qilishga ulgurmayapman, chunki vaqtim kam."
+      ]
     },
     {
       "w": "просыпаться",
@@ -303,7 +359,11 @@
           "просыпались"
         ],
         "uz": "uyg'onmoq"
-      }
+      },
+      "a2": [
+        "Зимой мне трудно просыпаться рано, потому что на улице темно.",
+        "Qishda erta uyg'onish menga qiyin, chunki tashqarida qorong'i."
+      ]
     },
     {
       "w": "ранний",
@@ -317,6 +377,10 @@
       "syn": [],
       "ant": [
         "поздний"
+      ],
+      "a2": [
+        "Мы поедем на базар ранним утром, когда там меньше людей.",
+        "Bozorga erta tongda, u yerda odam kamroq bo'lganda boramiz."
       ]
     },
     {
@@ -331,6 +395,10 @@
       "syn": [],
       "ant": [
         "ранний"
+      ],
+      "a2": [
+        "Мы вернулись домой поздней ночью, потому что поезд опоздал.",
+        "Poyezd kechikkani uchun uyga kech tunda qaytdik."
       ]
     },
     {
@@ -345,6 +413,10 @@
       "syn": [],
       "ant": [
         "прошлый"
+      ],
+      "a2": [
+        "На следующей неделе я буду в командировке в Бухаре.",
+        "Keyingi haftada men Buxoroda xizmat safarida bo'laman."
       ]
     },
     {
@@ -357,7 +429,11 @@
         "Bugun nechanchi sana?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодня я не пойду в спортзал, потому что очень устал.",
+        "Bugun sport zaliga bormayman, chunki juda charchadim."
+      ]
     },
     {
       "w": "завтра",
@@ -371,6 +447,10 @@
       "syn": [],
       "ant": [
         "вчера"
+      ],
+      "a2": [
+        "Если завтра будет хорошая погода, мы поедем в горы.",
+        "Agar ertaga havo yaxshi bo'lsa, tog'ga boramiz."
       ]
     },
     {
@@ -384,7 +464,11 @@
         "Bir soniya kutib tur."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поезд остановился всего на тридцать секунд, и я едва успел выйти.",
+        "Poyezd atigi o'ttiz soniyaga to'xtadi va men zo'rg'a tushib ulgurdim."
+      ]
     },
     {
       "w": "полдень",
@@ -397,7 +481,11 @@
         "Tushlik peshinda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В полдень в Ташкенте так жарко, что люди сидят дома.",
+        "Tush paytida Toshkentda shunchalik issiqki, odamlar uyda o'tirishadi."
+      ]
     },
     {
       "w": "понедельник",
@@ -410,7 +498,11 @@
         "Dushanba kuni men ishlayman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В понедельник у меня всегда много работы, поэтому я прихожу рано.",
+        "Dushanba kuni ishim doim ko'p bo'ladi, shuning uchun erta kelaman."
+      ]
     },
     {
       "w": "вторник",
@@ -423,7 +515,11 @@
         "Seshanba kuni darsim bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что я могу прийти к нему во вторник после обеда.",
+        "Shifokor seshanba kuni tushlikdan keyin uning oldiga kelishim mumkinligini aytdi."
+      ]
     },
     {
       "w": "среда",
@@ -436,7 +532,11 @@
         "Chorshanba kuni men ofisdaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Каждую среду мы с друзьями играем в футбол после работы.",
+        "Har chorshanba do'stlarim bilan ishdan keyin futbol o'ynaymiz."
+      ]
     },
     {
       "w": "четверг",
@@ -449,7 +549,11 @@
         "Payshanba kuni kinoga boramiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Экзамен перенесли с четверга на пятницу, и я рад.",
+        "Imtihonni payshanbadan jumaga ko'chirishdi va men xursandman."
+      ]
     },
     {
       "w": "пятница",
@@ -462,7 +566,11 @@
         "Juma — mening sevimli kunim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В пятницу вечером мы обычно собираемся у Алишера и едим плов.",
+        "Juma kuni kechqurun odatda Alishernikida yig'ilib, palov yeymiz."
+      ]
     },
     {
       "w": "суббота",
@@ -475,7 +583,11 @@
         "Shanba kuni men dam olaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В эту субботу у моего двоюродного брата будет свадьба.",
+        "Shu shanba kuni amakivachchamning to'yi bo'ladi."
+      ]
     },
     {
       "w": "воскресенье",
@@ -488,7 +600,11 @@
         "Yakshanba kuni biz uydamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В воскресенье магазины открываются позже, чем в другие дни.",
+        "Yakshanba kuni do'konlar boshqa kunlarga qaraganda kechroq ochiladi."
+      ]
     },
     {
       "w": "январь",
@@ -501,7 +617,11 @@
         "Yanvarda juda sovuq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В январе мы ездили в горы, чтобы кататься на лыжах.",
+        "Yanvarda chang'i uchish uchun tog'ga borgan edik."
+      ]
     },
     {
       "w": "февраль",
@@ -514,7 +634,11 @@
         "Fevral — qisqa oy."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В феврале ещё холодно, но иногда бывают тёплые дни.",
+        "Fevralda hali sovuq, lekin ba'zan iliq kunlar bo'lib turadi."
+      ]
     },
     {
       "w": "март",
@@ -527,7 +651,11 @@
         "Mening tug'ilgan kunim martda."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В марте мы празднуем Навруз и готовим сумаляк.",
+        "Martda Navro'zni nishonlaymiz va sumalak tayyorlaymiz."
+      ]
     },
     {
       "w": "апрель",
@@ -540,7 +668,11 @@
         "Aprelda havo iliq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В апреле в Ташкенте цветут деревья, и город очень красивый.",
+        "Aprelda Toshkentda daraxtlar gullaydi va shahar juda chiroyli bo'ladi."
+      ]
     },
     {
       "w": "май",
@@ -553,7 +685,11 @@
         "May oyida gullar ko'p."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В мае на базаре появляется первая клубника и черешня.",
+        "Mayda bozorda birinchi qulupnay va gilos paydo bo'ladi."
+      ]
     },
     {
       "w": "июнь",
@@ -566,7 +702,11 @@
         "Yoz iyunda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В июне у студентов экзамены, поэтому они много занимаются.",
+        "Iyunda talabalarning imtihonlari bo'ladi, shuning uchun ular ko'p shug'ullanishadi."
+      ]
     },
     {
       "w": "июль",
@@ -579,7 +719,11 @@
         "Iyulda juda issiq."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В июле так жарко, что мы уезжаем на дачу в горы.",
+        "Iyulda shunchalik issiqki, biz tog'dagi dala hovliga ketamiz."
+      ]
     },
     {
       "w": "август",
@@ -592,7 +736,11 @@
         "Avgustda biz dam olamiz."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В августе на базаре можно купить самые сладкие дыни.",
+        "Avgustda bozorda eng shirin qovunlarni sotib olish mumkin."
+      ]
     },
     {
       "w": "сентябрь",
@@ -605,7 +753,11 @@
         "O'qish sentyabrda boshlanadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В сентябре дети снова пойдут в школу после летних каникул.",
+        "Sentyabrda bolalar yozgi ta'tildan keyin yana maktabga boradi."
+      ]
     },
     {
       "w": "октябрь",
@@ -618,7 +770,11 @@
         "Akam oktyabrda tug'ilgan."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В октябре погода стала прохладнее, и мы надели куртки.",
+        "Oktyabrda havo salqinroq bo'ldi va biz kurtkalarni kiydik."
+      ]
     },
     {
       "w": "ноябрь",
@@ -631,7 +787,11 @@
         "Noyabrda tez-tez yomg'ir yog'adi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В ноябре дни становятся короче, а ночи длиннее.",
+        "Noyabrda kunlar qisqarib, tunlar uzayadi."
+      ]
     },
     {
       "w": "декабрь",
@@ -644,7 +804,11 @@
         "Dekabr — yilning oxirgi oyi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В конце декабря все готовятся к Новому году и покупают подарки.",
+        "Dekabr oxirida hamma Yangi yilga tayyorlanib, sovg'alar sotib oladi."
+      ]
     },
     {
       "w": "календарь",
@@ -657,7 +821,11 @@
         "Devorda taqvim osilib turibdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я отметил в календаре день, когда у мамы будет день рождения.",
+        "Taqvimda onamning tug'ilgan kunini belgilab qo'ydim."
+      ]
     },
     {
       "w": "выходной",
@@ -670,7 +838,11 @@
         "Ertaga mening dam olish kunim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В следующий выходной я хочу поехать на рыбалку с отцом.",
+        "Keyingi dam olish kunida otam bilan baliq oviga bormoqchiman."
+      ]
     },
     {
       "w": "прошлый",
@@ -684,6 +856,10 @@
       "syn": [],
       "ant": [
         "следующий"
+      ],
+      "a2": [
+        "В прошлом году мы ездили отдыхать на Иссык-Куль.",
+        "O'tgan yili Issiqko'lga dam olishga borgan edik."
       ]
     },
     {
@@ -698,6 +874,10 @@
       "syn": [],
       "ant": [
         "завтра"
+      ],
+      "a2": [
+        "Вчера я не смог прийти на урок, потому что заболел.",
+        "Kecha kasal bo'lib qolganim uchun darsga kela olmadim."
       ]
     },
     {
@@ -712,6 +892,10 @@
       "syn": [],
       "ant": [
         "редко"
+      ],
+      "a2": [
+        "Раньше мы часто ходили в кино, а теперь у нас мало времени.",
+        "Ilgari tez-tez kinoga borardik, endi esa vaqtimiz kam."
       ]
     },
     {
@@ -726,6 +910,10 @@
       "syn": [],
       "ant": [
         "часто"
+      ],
+      "a2": [
+        "Я редко пишу письма, потому что обычно звоню друзьям.",
+        "Men kamdan-kam xat yozaman, chunki odatda do'stlarimga qo'ng'iroq qilaman."
       ]
     },
     {
@@ -740,6 +928,10 @@
       "syn": [],
       "ant": [
         "никогда"
+      ],
+      "a2": [
+        "Бабушка всегда говорит, что утром нужно есть горячую еду.",
+        "Buvim ertalab issiq ovqat yeyish kerakligini doim aytadi."
       ]
     },
     {
@@ -754,6 +946,10 @@
       "syn": [],
       "ant": [
         "всегда"
+      ],
+      "a2": [
+        "Я никогда не был в Хиве, но очень хочу туда поехать.",
+        "Men hech qachon Xivada bo'lmaganman, lekin u yerga juda borgim keladi."
       ]
     },
     {
@@ -785,7 +981,11 @@
           "спешило",
           "спешили"
         ]
-      }
+      },
+      "a2": [
+        "Не надо спешить, до начала концерта ещё целый час.",
+        "Shoshilish shart emas, konsert boshlanishiga hali bir soat bor."
+      ]
     },
     {
       "w": "полночь",
@@ -800,6 +1000,10 @@
       "syn": [],
       "ant": [
         "полдень"
+      ],
+      "a2": [
+        "Мы смотрели фильм до полуночи, а утром не могли проснуться.",
+        "Yarim tungacha film ko'rdik, ertalab esa uyg'ona olmadik."
       ]
     },
     {
@@ -815,6 +1019,10 @@
       "syn": [],
       "ant": [
         "закат"
+      ],
+      "a2": [
+        "Чтобы увидеть рассвет в горах, мы встали в пять часов.",
+        "Tog'da tong otishini ko'rish uchun soat beshda turdik."
       ]
     },
     {
@@ -830,6 +1038,10 @@
       "syn": [],
       "ant": [
         "рассвет"
+      ],
+      "a2": [
+        "Вечером мы сидели на берегу и смотрели на красивый закат.",
+        "Kechqurun qirg'oqda o'tirib, chiroyli quyosh botishini tomosha qildik."
       ]
     },
     {
@@ -843,7 +1055,11 @@
         "Bir sutkada yigirma to'rt soat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Поезд до Москвы идёт почти трое суток, поэтому я полечу самолётом.",
+        "Moskvagacha poyezd deyarli uch kecha-kunduz yuradi, shuning uchun samolyotda uchaman."
+      ]
     },
     {
       "w": "полчаса",
@@ -856,7 +1072,11 @@
         "Men yarim soat kutdim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Если пробки не будет, мы доедем до аэропорта за полчаса.",
+        "Agar tirbandlik bo'lmasa, aeroportga yarim soatda yetib boramiz."
+      ]
     },
     {
       "w": "век",
@@ -871,7 +1091,11 @@
       "syn": [
         "столетие"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Это здание построили в пятнадцатом веке, и оно до сих пор красивое.",
+        "Bu bino o'n beshinchi asrda qurilgan va hali ham chiroyli."
+      ]
     },
     {
       "w": "столетие",
@@ -886,7 +1110,11 @@
       "syn": [
         "век"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За последнее столетие город очень сильно изменился.",
+        "So'nggi yuz yilda shahar juda kuchli o'zgardi."
+      ]
     },
     {
       "w": "десятилетие",
@@ -899,7 +1127,11 @@
         "O'n yil o'tdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "За последнее десятилетие в Ташкенте построили много новых домов.",
+        "So'nggi o'n yillikda Toshkentda ko'plab yangi uylar qurildi."
+      ]
     },
     {
       "w": "сезон",
@@ -912,7 +1144,11 @@
         "Yoz — mening sevimli faslim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Осень — лучший сезон для поездки в Самарканд, потому что не жарко.",
+        "Kuz Samarqandga sayohat uchun eng yaxshi fasl, chunki issiq bo'lmaydi."
+      ]
     },
     {
       "w": "дата",
@@ -927,7 +1163,11 @@
       "syn": [
         "число"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мы ещё не знаем точную дату свадьбы, но это будет осенью.",
+        "To'yning aniq sanasini hali bilmaymiz, lekin u kuzda bo'ladi."
+      ]
     },
     {
       "w": "момент",
@@ -942,7 +1182,11 @@
       "syn": [
         "мгновение"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В этот момент зазвонил телефон, и я не услышал ответ.",
+        "Shu payt telefon jiringladi va men javobni eshitmay qoldim."
+      ]
     },
     {
       "w": "мгновение",
@@ -957,7 +1201,11 @@
       "syn": [
         "момент"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Он открыл подарок, и через мгновение на его лице появилась улыбка.",
+        "U sovg'ani ochdi va bir lahzadan keyin yuzida tabassum paydo bo'ldi."
+      ]
     },
     {
       "w": "период",
@@ -970,7 +1218,11 @@
         "Bu qiyin davr edi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "В период экзаменов студенты мало спят и много занимаются.",
+        "Imtihonlar davrida talabalar kam uxlab, ko'p shug'ullanishadi."
+      ]
     },
     {
       "w": "прошлое",
@@ -985,6 +1237,10 @@
       "syn": [],
       "ant": [
         "будущее"
+      ],
+      "a2": [
+        "Дедушка любит рассказывать о прошлом, когда он был молодым.",
+        "Bobom o'zi yosh bo'lgan o'tmish haqida gapirib berishni yaxshi ko'radi."
       ]
     },
     {
@@ -1000,6 +1256,10 @@
       "syn": [],
       "ant": [
         "прошлое"
+      ],
+      "a2": [
+        "В будущем я хочу открыть своё кафе в центре Ташкента.",
+        "Kelajakda Toshkent markazida o'z kafemni ochmoqchiman."
       ]
     },
     {
@@ -1013,7 +1273,11 @@
         "Hozirgi kun bilan yasha."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Не думай так много о завтра, важнее то, что происходит в настоящем.",
+        "Ertangi kun haqida ko'p o'ylama, hozir sodir bo'layotgan narsa muhimroq."
+      ]
     },
     {
       "w": "часы",
@@ -1026,7 +1290,11 @@
         "Menda yangi soat bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Мои часы остановились, поэтому я опоздал на встречу.",
+        "Soatim to'xtab qolgani uchun uchrashuvga kechikdim."
+      ]
     },
     {
       "w": "начало",
@@ -1041,6 +1309,10 @@
       "syn": [],
       "ant": [
         "конец"
+      ],
+      "a2": [
+        "Мы опоздали и не видели начало концерта, но конец был отличный.",
+        "Kechikib qolib, konsertning boshini ko'rmadik, lekin oxiri ajoyib edi."
       ]
     },
     {
@@ -1056,6 +1328,10 @@
       "syn": [],
       "ant": [
         "начало"
+      ],
+      "a2": [
+        "В конце месяца я получу зарплату и куплю новый телефон.",
+        "Oy oxirida maosh olib, yangi telefon sotib olaman."
       ]
     },
     {
@@ -1069,7 +1345,11 @@
         "Men u yerda yarim yil yashadim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Через полгода я закончу курсы и буду лучше говорить по-русски.",
+        "Yarim yildan keyin kurslarni tugatib, rus tilida yaxshiroq gapiraman."
+      ]
     },
     {
       "w": "циферблат",
@@ -1082,7 +1362,11 @@
         "Soatning siferblati katta."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка плохо видит, поэтому купил часы с большим циферблатом.",
+        "Bobom yaxshi ko'rmaydi, shuning uchun katta siferblatli soat sotib oldi."
+      ]
     },
     {
       "w": "стрелка",
@@ -1095,7 +1379,11 @@
         "Kichik mil soatni ko'rsatadi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда большая стрелка будет на двенадцати, урок закончится.",
+        "Katta mil o'n ikkida bo'lganda dars tugaydi."
+      ]
     },
     {
       "w": "послезавтра",
@@ -1107,7 +1395,11 @@
         "Indinga shanba bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Послезавтра мы поедем в аэропорт встречать бабушку из Москвы.",
+        "Indinga Moskvadan keladigan buvimni kutib olish uchun aeroportga boramiz."
+      ]
     },
     {
       "w": "позавчера",
@@ -1119,7 +1411,11 @@
         "O'tgan kuni yomg'ir yog'di."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Позавчера я встретил старого друга, которого не видел десять лет.",
+        "O'tgan kuni o'n yildan beri ko'rmagan eski do'stimni uchratdim."
+      ]
     },
     {
       "w": "теперь",
@@ -1133,7 +1429,11 @@
       "syn": [
         "сейчас"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Раньше я жил в Фергане, а теперь работаю в Ташкенте.",
+        "Ilgari Farg'onada yashardim, endi esa Toshkentda ishlayman."
+      ]
     },
     {
       "w": "сейчас",
@@ -1147,7 +1447,11 @@
       "syn": [
         "теперь"
       ],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я не могу говорить сейчас, потому что я на уроке.",
+        "Hozir gaplasha olmayman, chunki darsdaman."
+      ]
     },
     {
       "w": "скоро",
@@ -1159,7 +1463,11 @@
         "Tez orada yoz bo'ladi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Скоро начнутся каникулы, и мы поедем отдыхать на море.",
+        "Tez orada ta'til boshlanadi va dam olish uchun dengizga boramiz."
+      ]
     },
     {
       "w": "недавно",
@@ -1173,6 +1481,10 @@
       "syn": [],
       "ant": [
         "давно"
+      ],
+      "a2": [
+        "Мы недавно переехали, поэтому ещё не знаем соседей.",
+        "Yaqinda ko'chib keldik, shuning uchun hali qo'shnilarni tanimaymiz."
       ]
     },
     {
@@ -1187,6 +1499,10 @@
       "syn": [],
       "ant": [
         "недавно"
+      ],
+      "a2": [
+        "Я давно хотел побывать в Бухаре, и наконец поехал туда.",
+        "Ko'pdan beri Buxoroda bo'lishni xohlardim va nihoyat u yerga bordim."
       ]
     },
     {
@@ -1199,7 +1515,11 @@
         "Ba'zan men kechqurun sayr qilaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Иногда по вечерам мы ходим в чайхану, чтобы поговорить с друзьями.",
+        "Ba'zan kechqurunlari do'stlar bilan suhbatlashish uchun choyxonaga boramiz."
+      ]
     },
     {
       "w": "обычно",
@@ -1211,7 +1531,11 @@
         "Odatda men yettida turaman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Обычно я езжу на работу на метро, но сегодня поехал на такси.",
+        "Odatda ishga metroda boraman, lekin bugun taksida bordim."
+      ]
     },
     {
       "w": "ежедневно",
@@ -1223,7 +1547,11 @@
         "Men har kuni gazeta o'qiyman."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Врач сказал, что мне нужно ежедневно гулять хотя бы час.",
+        "Shifokor har kuni kamida bir soat sayr qilishim kerakligini aytdi."
+      ]
     },
     {
       "w": "раньше",
@@ -1237,6 +1565,10 @@
       "syn": [],
       "ant": [
         "позже"
+      ],
+      "a2": [
+        "Раньше здесь был маленький базар, а теперь большой магазин.",
+        "Ilgari bu yerda kichik bozor bor edi, endi esa katta do'kon."
       ]
     },
     {
@@ -1251,6 +1583,10 @@
       "syn": [],
       "ant": [
         "раньше"
+      ],
+      "a2": [
+        "Я сейчас занят, поэтому позвоню тебе немного позже.",
+        "Hozir bandman, shuning uchun senga birozdan keyin qo'ng'iroq qilaman."
       ]
     },
     {
@@ -1263,7 +1599,11 @@
         "Men darhol tushundim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда я вернулся домой, я сразу лёг спать, потому что устал.",
+        "Uyga qaytganimda charchaganim uchun darhol uxlagani yotdim."
+      ]
     },
     {
       "w": "уже",
@@ -1275,7 +1615,11 @@
         "Men allaqachon ovqatlandim."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Когда мы пришли на вокзал, поезд уже ушёл.",
+        "Biz vokzalga kelganimizda poyezd allaqachon jo'nab ketgan edi."
+      ]
     },
     {
       "w": "днём",
@@ -1289,6 +1633,10 @@
       "syn": [],
       "ant": [
         "ночью"
+      ],
+      "a2": [
+        "Днём в Ташкенте очень жарко, поэтому мы гуляем вечером.",
+        "Kunduzi Toshkentda juda issiq, shuning uchun kechqurun sayr qilamiz."
       ]
     },
     {
@@ -1303,6 +1651,10 @@
       "syn": [],
       "ant": [
         "вечером"
+      ],
+      "a2": [
+        "Завтра утром я пойду на базар, чтобы купить свежее мясо.",
+        "Ertaga ertalab yangi go'sht sotib olish uchun bozorga boraman."
       ]
     },
     {
@@ -1317,6 +1669,10 @@
       "syn": [],
       "ant": [
         "утром"
+      ],
+      "a2": [
+        "Вчера вечером к нам пришли соседи, и мы долго пили чай.",
+        "Kecha kechqurun bizga qo'shnilar keldi va uzoq choy ichdik."
       ]
     },
     {
@@ -1331,6 +1687,10 @@
       "syn": [],
       "ant": [
         "днём"
+      ],
+      "a2": [
+        "Ночью было так холодно, что мы включили обогреватель.",
+        "Kechasi shunchalik sovuq ediki, isitgichni yoqdik."
       ]
     },
     {
@@ -1343,7 +1703,11 @@
         "U butunlay ketdi."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Я навсегда запомню день, когда родился мой сын.",
+        "O'g'lim tug'ilgan kunni abadiy eslab qolaman."
+      ]
     },
     {
       "w": "еженедельный",
@@ -1355,7 +1719,11 @@
         "Bizda haftalik yig'ilish bor."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Наше еженедельное собрание перенесли с понедельника на среду.",
+        "Haftalik yig'ilishimizni dushanbadan chorshanbaga ko'chirishdi."
+      ]
     },
     {
       "w": "ежемесячный",
@@ -1367,7 +1735,11 @@
         "Bu oylik jurnal."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ежемесячный платёж за квартиру стал больше, чем в прошлом году.",
+        "Kvartira uchun oylik to'lov o'tgan yilgidan ko'proq bo'ldi."
+      ]
     },
     {
       "w": "ежегодный",
@@ -1379,7 +1751,11 @@
         "Bu har yilgi bayram."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Ежегодный праздник дыни в Хорезме собирает много гостей.",
+        "Xorazmdagi har yilgi qovun bayrami ko'plab mehmonlarni yig'adi."
+      ]
     },
     {
       "w": "вечный",
@@ -1391,7 +1767,11 @@
         "Hech narsa abadiy emas."
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Дедушка говорит, что дружба — это вечная ценность.",
+        "Bobom do'stlik abadiy qadriyat ekanini aytadi."
+      ]
     },
     {
       "w": "долгий",
@@ -1405,6 +1785,10 @@
       "syn": [],
       "ant": [
         "короткий"
+      ],
+      "a2": [
+        "После долгой дороги мы были рады, что наконец приехали домой.",
+        "Uzoq yo'ldan keyin nihoyat uyga yetib kelganimizdan xursand bo'ldik."
       ]
     },
     {
@@ -1419,6 +1803,10 @@
       "syn": [],
       "ant": [
         "завтрашний"
+      ],
+      "a2": [
+        "Я не успел прочитать вчерашнее письмо, потому что был занят.",
+        "Band bo'lganim uchun kechagi xatni o'qishga ulgurmadim."
       ]
     },
     {
@@ -1431,7 +1819,11 @@
         "Sen bugungi gazetani o'qidingmi?"
       ],
       "syn": [],
-      "ant": []
+      "ant": [],
+      "a2": [
+        "Сегодняшний урок был интереснее, чем вчерашний.",
+        "Bugungi dars kechagisidan qiziqroq bo'ldi."
+      ]
     },
     {
       "w": "завтрашний",
@@ -1445,6 +1837,10 @@
       "syn": [],
       "ant": [
         "вчерашний"
+      ],
+      "a2": [
+        "Учитель рассказал нам, что будет на завтрашнем экзамене.",
+        "O'qituvchi bizga ertangi imtihonda nima bo'lishini aytib berdi."
       ]
     },
     {
@@ -1459,6 +1855,10 @@
       "syn": [],
       "ant": [
         "дневной"
+      ],
+      "a2": [
+        "Мы приехали в Бухару на ночном поезде и сразу пошли в гостиницу.",
+        "Buxoroga tungi poyezdda kelib, darhol mehmonxonaga bordik."
       ]
     },
     {
@@ -1492,7 +1892,11 @@
           "длилось",
           "длились"
         ]
-      }
+      },
+      "a2": [
+        "Свадьба будет длиться весь вечер, поэтому возьми тёплую куртку.",
+        "To'y kechqurun bo'yi davom etadi, shuning uchun issiq kurtka ol."
+      ]
     },
     {
       "w": "продолжаться",
@@ -1527,7 +1931,11 @@
           "продолжалось",
           "продолжались"
         ]
-      }
+      },
+      "a2": [
+        "Если дождь будет продолжаться, мы не поедем на дачу.",
+        "Agar yomg'ir davom etsa, dala hovliga bormaymiz."
+      ]
     }
   ],
   "extra": {
