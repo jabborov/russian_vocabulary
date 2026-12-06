@@ -9,6 +9,7 @@
       "p": "adjective",
       "st": "хоро́ший",
       "tr": "yaxshi",
+      "en": "good",
       "a1": [
         "Это хороший фильм.",
         "Bu yaxshi film."
@@ -43,6 +44,7 @@
       "p": "adjective",
       "st": "плохо́й",
       "tr": "yomon",
+      "en": "bad",
       "a1": [
         "Сегодня плохой день.",
         "Bugun yomon kun."
@@ -77,6 +79,7 @@
       "p": "adjective",
       "st": "ва́жный",
       "tr": "muhim",
+      "en": "important",
       "a1": [
         "Это важный вопрос.",
         "Bu muhim savol."
@@ -109,6 +112,7 @@
       "p": "adjective",
       "st": "гла́вный",
       "tr": "asosiy, bosh",
+      "en": "main, chief",
       "a1": [
         "Где главный вход?",
         "Asosiy kirish qayerda?"
@@ -143,6 +147,7 @@
       "p": "adjective",
       "st": "пра́вильный",
       "tr": "to'g'ri",
+      "en": "right, correct",
       "a1": [
         "Это правильный ответ.",
         "Bu to'g'ri javob."
@@ -177,6 +182,7 @@
       "p": "adjective",
       "st": "непра́вильный",
       "tr": "noto'g'ri",
+      "en": "wrong, incorrect",
       "a1": [
         "Это неправильный ответ.",
         "Bu noto'g'ri javob."
@@ -211,6 +217,7 @@
       "p": "adjective",
       "st": "просто́й",
       "tr": "oddiy, oson",
+      "en": "simple, easy",
       "a1": [
         "Это простой вопрос.",
         "Bu oson savol."
@@ -247,6 +254,7 @@
       "p": "adjective",
       "st": "сло́жный",
       "tr": "murakkab, qiyin",
+      "en": "complicated, difficult",
       "a1": [
         "Это сложное задание.",
         "Bu murakkab topshiriq."
@@ -283,6 +291,7 @@
       "p": "adjective",
       "st": "ну́жный",
       "tr": "kerakli",
+      "en": "needed, necessary",
       "a1": [
         "Это нужная книга.",
         "Bu kerakli kitob."
@@ -317,6 +326,7 @@
       "p": "adjective",
       "st": "необходи́мый",
       "tr": "zarur, kerakli",
+      "en": "essential, necessary",
       "a1": [
         "Это необходимые документы.",
         "Bu zarur hujjatlar."
@@ -351,6 +361,7 @@
       "p": "adjective",
       "st": "вре́дный",
       "tr": "zararli",
+      "en": "harmful",
       "a1": [
         "Курить очень вредно.",
         "Chekish juda zararli."
@@ -385,6 +396,7 @@
       "p": "adjective",
       "st": "ста́рый",
       "tr": "eski; qari",
+      "en": "old",
       "a1": [
         "У меня старый телефон.",
         "Mening telefonim eski."
@@ -419,6 +431,7 @@
       "p": "adjective",
       "st": "необы́чный",
       "tr": "g'ayrioddiy, noodatiy",
+      "en": "unusual",
       "a1": [
         "Это необычный дом.",
         "Bu g'ayrioddiy uy."
@@ -455,6 +468,7 @@
       "p": "adjective",
       "st": "стра́нный",
       "tr": "g'alati",
+      "en": "strange",
       "a1": [
         "Это странный вопрос.",
         "Bu g'alati savol."
@@ -489,6 +503,7 @@
       "p": "adjective",
       "st": "ра́зный",
       "tr": "turli, har xil",
+      "en": "different, various",
       "a1": [
         "У нас разные книги.",
         "Bizda turli kitoblar bor."
@@ -523,6 +538,7 @@
       "p": "adjective",
       "st": "одина́ковый",
       "tr": "bir xil",
+      "en": "identical, the same",
       "a1": [
         "У нас одинаковые сумки.",
         "Sumkalarimiz bir xil."
@@ -557,6 +573,7 @@
       "p": "adjective",
       "st": "ти́хий",
       "tr": "jim, tinch; past (ovoz)",
+      "en": "quiet",
       "a1": [
         "Это тихая улица.",
         "Bu tinch ko'cha."
@@ -592,6 +609,7 @@
       "p": "adjective",
       "st": "настоя́щий",
       "tr": "haqiqiy, chinakam",
+      "en": "real, genuine",
       "a1": [
         "Это настоящее золото.",
         "Bu haqiqiy oltin."
@@ -626,6 +644,7 @@
       "p": "adjective",
       "st": "реа́льный",
       "tr": "haqiqiy, real",
+      "en": "real, true",
       "a1": [
         "Это реальная история.",
         "Bu haqiqiy voqea."
@@ -660,6 +679,7 @@
       "p": "adjective",
       "st": "откры́тый",
       "tr": "ochiq",
+      "en": "open",
       "a1": [
         "Магазин сейчас открыт.",
         "Do'kon hozir ochiq."
@@ -694,6 +714,7 @@
       "p": "adjective",
       "st": "закры́тый",
       "tr": "yopiq",
+      "en": "closed",
       "a1": [
         "Банк сегодня закрыт.",
         "Bank bugun yopiq."
@@ -728,6 +749,7 @@
       "p": "adjective",
       "st": "мя́гкий",
       "tr": "yumshoq",
+      "en": "soft",
       "a1": [
         "Эта кровать мягкая.",
         "Bu karavot yumshoq."
@@ -762,6 +784,7 @@
       "p": "adjective",
       "st": "твёрдый",
       "tr": "qattiq",
+      "en": "hard, firm",
       "a1": [
         "Этот стул твёрдый.",
         "Bu stul qattiq."
@@ -796,6 +819,7 @@
       "p": "adjective",
       "st": "отли́чный",
       "tr": "a'lo, zo'r",
+      "en": "excellent",
       "a1": [
         "Это отличная идея!",
         "Bu zo'r fikr!"
@@ -832,6 +856,7 @@
       "p": "adjective",
       "st": "прекра́сный",
       "tr": "ajoyib, go'zal",
+      "en": "beautiful, wonderful",
       "a1": [
         "Сегодня прекрасный день.",
         "Bugun ajoyib kun."
@@ -868,6 +893,7 @@
       "p": "adjective",
       "st": "ужа́сный",
       "tr": "dahshatli",
+      "en": "terrible, awful",
       "a1": [
         "Это ужасный фильм.",
         "Bu dahshatli film."
@@ -902,6 +928,7 @@
       "p": "adjective",
       "st": "неудо́бный",
       "tr": "noqulay",
+      "en": "uncomfortable, inconvenient",
       "a1": [
         "Этот стул неудобный.",
         "Bu stul noqulay."
@@ -936,6 +963,7 @@
       "p": "adjective",
       "st": "це́лый",
       "tr": "butun",
+      "en": "whole, entire",
       "a1": [
         "Я ждал целый час.",
         "Men butun bir soat kutdim."
@@ -968,6 +996,7 @@
       "p": "adjective",
       "st": "лу́чший",
       "tr": "eng yaxshi",
+      "en": "best",
       "a1": [
         "Он мой лучший друг.",
         "U mening eng yaxshi do'stim."
@@ -1002,6 +1031,7 @@
       "p": "adjective",
       "st": "ху́дший",
       "tr": "eng yomon",
+      "en": "worst",
       "a1": [
         "Это худший день.",
         "Bu eng yomon kun."
@@ -1036,6 +1066,7 @@
       "p": "adjective",
       "st": "осо́бенный",
       "tr": "alohida, o'ziga xos",
+      "en": "special",
       "a1": [
         "Сегодня особенный день.",
         "Bugun alohida kun."
@@ -1068,6 +1099,7 @@
       "p": "adjective",
       "st": "о́бщий",
       "tr": "umumiy",
+      "en": "common, shared",
       "a1": [
         "Это наша общая комната.",
         "Bu bizning umumiy xonamiz."
@@ -1102,6 +1134,7 @@
       "p": "adjective",
       "st": "основно́й",
       "tr": "asosiy",
+      "en": "basic, main",
       "a1": [
         "Это основной вопрос.",
         "Bu asosiy savol."
@@ -1136,6 +1169,7 @@
       "p": "adjective",
       "st": "знамени́тый",
       "tr": "mashhur",
+      "en": "famous",
       "a1": [
         "Это знаменитый музей.",
         "Bu mashhur muzey."
@@ -1170,6 +1204,7 @@
       "p": "adjective",
       "st": "ве́рный",
       "tr": "to'g'ri; sodiq",
+      "en": "faithful, true",
       "a1": [
         "Это верный друг.",
         "Bu sodiq do'st."
@@ -1204,6 +1239,7 @@
       "p": "adjective",
       "st": "норма́льный",
       "tr": "normal, odatdagidek",
+      "en": "normal",
       "a1": [
         "Это нормальная цена.",
         "Bu normal narx."
@@ -1236,6 +1272,7 @@
       "p": "adjective",
       "st": "специа́льный",
       "tr": "maxsus",
+      "en": "special (purpose)",
       "a1": [
         "Это специальная программа.",
         "Bu maxsus dastur."
@@ -1268,6 +1305,7 @@
       "p": "adjective",
       "st": "ли́шний",
       "tr": "ortiqcha",
+      "en": "extra, spare",
       "a1": [
         "У тебя есть лишняя ручка?",
         "Senda ortiqcha ruchka bormi?"
@@ -1300,6 +1338,7 @@
       "p": "adjective",
       "st": "подходя́щий",
       "tr": "mos, to'g'ri keladigan",
+      "en": "suitable",
       "a1": [
         "Это подходящее время.",
         "Bu mos vaqt."
@@ -1332,6 +1371,7 @@
       "p": "adjective",
       "st": "ре́дкий",
       "tr": "kamyob, kam uchraydigan",
+      "en": "rare",
       "a1": [
         "Это редкая книга.",
         "Bu kamyob kitob."
@@ -1367,6 +1407,7 @@
       "g": "n",
       "st": "ка́чество",
       "tr": "sifat",
+      "en": "quality",
       "a1": [
         "Качество очень хорошее.",
         "Sifati juda yaxshi."
@@ -1400,6 +1441,7 @@
       "g": "n",
       "st": "описа́ние",
       "tr": "tavsif",
+      "en": "description",
       "a1": [
         "Прочитай описание книги.",
         "Kitob tavsifini o'qi."
@@ -1432,6 +1474,7 @@
       "p": "verb",
       "st": "опи́сывать",
       "tr": "tasvirlamoq, ta'riflamoq",
+      "en": "to describe",
       "a1": [
         "Он описывает свой дом.",
         "U o'z uyini tasvirlayapti."
@@ -1483,6 +1526,7 @@
       "p": "verb",
       "st": "отлича́ться",
       "tr": "farq qilmoq",
+      "en": "to differ",
       "a1": [
         "Эти слова отличаются.",
         "Bu so'zlar bir-biridan farq qiladi."
@@ -1534,6 +1578,7 @@
       "p": "verb",
       "st": "меня́ться",
       "tr": "o'zgarmoq",
+      "en": "to change",
       "a1": [
         "Город быстро меняется.",
         "Shahar tez o'zgaryapti."
@@ -1585,6 +1630,7 @@
       "p": "verb",
       "st": "улучша́ть",
       "tr": "yaxshilamoq",
+      "en": "to improve",
       "a1": [
         "Мы улучшаем наш город.",
         "Biz shahrimizni yaxshilayapmiz."
@@ -1636,6 +1682,7 @@
       "p": "verb",
       "st": "станови́ться",
       "tr": "bo'lmoq, bo'lib bormoq",
+      "en": "to become",
       "a1": [
         "Город становится красивым.",
         "Shahar chiroyli bo'lib boryapti."
@@ -1687,6 +1734,7 @@
       "p": "adverb",
       "st": "ва́жно",
       "tr": "muhim",
+      "en": "important",
       "a1": [
         "Это очень важно.",
         "Bu juda muhim."
@@ -1719,6 +1767,7 @@
       "p": "adverb",
       "st": "норма́льно",
       "tr": "yaxshi, joyida, normal",
+      "en": "fine, OK",
       "a1": [
         "У меня всё нормально.",
         "Menda hammasi joyida."
@@ -1751,6 +1800,7 @@
       "p": "adverb",
       "st": "отли́чно",
       "tr": "a'lo, juda yaxshi",
+      "en": "excellent, great",
       "a1": [
         "Ты отлично говоришь по-русски.",
         "Sen ruschada a'lo gapirasan."
@@ -1785,6 +1835,7 @@
       "p": "adverb",
       "st": "ужа́сно",
       "tr": "dahshatli; juda",
+      "en": "terribly, awfully",
       "a1": [
         "Сегодня ужасно холодно.",
         "Bugun dahshatli sovuq."
@@ -1819,6 +1870,7 @@
       "p": "adverb",
       "st": "непло́хо",
       "tr": "yomon emas, durust",
+      "en": "not bad, pretty well",
       "a1": [
         "Ты неплохо поёшь.",
         "Sen yomon kuylamaysan."
@@ -1851,6 +1903,7 @@
       "p": "adverb",
       "st": "обяза́тельно",
       "tr": "albatta, majburiy",
+      "en": "definitely, necessarily",
       "a1": [
         "Я обязательно приду.",
         "Men albatta kelaman."
@@ -1883,6 +1936,7 @@
       "p": "adjective",
       "st": "бесполе́зный",
       "tr": "foydasiz",
+      "en": "useless",
       "a1": [
         "Это бесполезный совет.",
         "Bu foydasiz maslahat."
@@ -1917,6 +1971,7 @@
       "p": "adjective",
       "st": "пусто́й",
       "tr": "bo'sh",
+      "en": "empty",
       "a1": [
         "Стакан пустой.",
         "Stakan bo'sh."
@@ -1951,6 +2006,7 @@
       "p": "adjective",
       "st": "неизве́стный",
       "tr": "noma'lum",
+      "en": "unknown",
       "a1": [
         "Мне звонил неизвестный номер.",
         "Menga noma'lum raqam qo'ng'iroq qildi."
@@ -1985,6 +2041,7 @@
       "p": "adjective",
       "st": "обыкнове́нный",
       "tr": "oddiy",
+      "en": "ordinary, common",
       "a1": [
         "Он обыкновенный человек.",
         "U oddiy odam."
@@ -2021,6 +2078,7 @@
       "p": "adjective",
       "st": "осо́бый",
       "tr": "alohida, maxsus",
+      "en": "particular, special",
       "a1": [
         "Сегодня особый день.",
         "Bugun alohida kun."
@@ -2057,6 +2115,7 @@
       "p": "adjective",
       "st": "то́чный",
       "tr": "aniq",
+      "en": "exact, precise",
       "a1": [
         "Скажи точное время.",
         "Aniq vaqtni ayt."
@@ -2091,6 +2150,7 @@
       "p": "adjective",
       "st": "нето́чный",
       "tr": "noaniq",
+      "en": "inaccurate",
       "a1": [
         "Это неточный ответ.",
         "Bu noaniq javob."
@@ -2125,6 +2185,7 @@
       "p": "adjective",
       "st": "гото́вый",
       "tr": "tayyor",
+      "en": "ready",
       "a1": [
         "Ужин уже готов.",
         "Kechki ovqat allaqachon tayyor."
@@ -2157,6 +2218,7 @@
       "p": "adjective",
       "st": "кре́пкий",
       "tr": "mustahkam, kuchli; quyuq (choy)",
+      "en": "strong, sturdy",
       "a1": [
         "Я люблю крепкий чай.",
         "Men quyuq choyni yaxshi ko'raman."
@@ -2189,6 +2251,7 @@
       "p": "adjective",
       "st": "нену́жный",
       "tr": "keraksiz",
+      "en": "unnecessary, unneeded",
       "a1": [
         "Выбрось ненужные вещи.",
         "Keraksiz narsalarni tashla."
@@ -2225,6 +2288,7 @@
       "p": "adjective",
       "st": "неприя́тный",
       "tr": "yoqimsiz",
+      "en": "unpleasant",
       "a1": [
         "Какой неприятный запах!",
         "Qanday yoqimsiz hid!"
@@ -2259,6 +2323,7 @@
       "p": "adjective",
       "st": "ча́стный",
       "tr": "xususiy",
+      "en": "private",
       "a1": [
         "Это частный дом.",
         "Bu xususiy uy."
@@ -2291,6 +2356,7 @@
       "p": "adjective",
       "st": "ли́чный",
       "tr": "shaxsiy",
+      "en": "personal",
       "a1": [
         "Это мой личный телефон.",
         "Bu mening shaxsiy telefonim."
@@ -2327,6 +2393,7 @@
       "p": "adjective",
       "st": "иску́сственный",
       "tr": "sun'iy",
+      "en": "artificial",
       "a1": [
         "Это искусственные цветы.",
         "Bular sun'iy gullar."
@@ -2361,6 +2428,7 @@
       "p": "adjective",
       "st": "натура́льный",
       "tr": "tabiiy",
+      "en": "natural",
       "a1": [
         "Это натуральный сок.",
         "Bu tabiiy sharbat."
@@ -2395,6 +2463,7 @@
       "p": "adjective",
       "st": "постоя́нный",
       "tr": "doimiy",
+      "en": "permanent, constant",
       "a1": [
         "У меня постоянная работа.",
         "Mening doimiy ishim bor."
@@ -2429,6 +2498,7 @@
       "p": "adjective",
       "st": "вре́менный",
       "tr": "vaqtinchalik",
+      "en": "temporary",
       "a1": [
         "Это временная работа.",
         "Bu vaqtinchalik ish."
@@ -2463,6 +2533,7 @@
       "p": "adjective",
       "st": "сро́чный",
       "tr": "shoshilinch",
+      "en": "urgent",
       "a1": [
         "У меня срочное дело.",
         "Mening shoshilinch ishim bor."
@@ -2495,6 +2566,7 @@
       "p": "adjective",
       "st": "отде́льный",
       "tr": "alohida",
+      "en": "separate",
       "a1": [
         "У него отдельная комната.",
         "Uning alohida xonasi bor."
@@ -2529,6 +2601,7 @@
       "p": "adjective",
       "st": "еди́нственный",
       "tr": "yagona",
+      "en": "only, sole",
       "a1": [
         "Он мой единственный брат.",
         "U mening yagona akam."
@@ -2561,6 +2634,7 @@
       "p": "adjective",
       "st": "бы́вший",
       "tr": "sobiq, avvalgi",
+      "en": "former, ex-",
       "a1": [
         "Это мой бывший учитель.",
         "Bu mening sobiq o'qituvchim."
@@ -2593,6 +2667,7 @@
       "p": "adjective",
       "st": "ра́вный",
       "tr": "teng",
+      "en": "equal",
       "a1": [
         "У нас равные права.",
         "Bizning huquqlarimiz teng."
@@ -2627,6 +2702,7 @@
       "p": "adjective",
       "st": "уда́чный",
       "tr": "muvaffaqiyatli, omadli",
+      "en": "successful, lucky",
       "a1": [
         "Это был удачный день.",
         "Bu omadli kun edi."
@@ -2661,6 +2737,7 @@
       "p": "adjective",
       "st": "неуда́чный",
       "tr": "muvaffaqiyatsiz, omadsiz",
+      "en": "unsuccessful, unlucky",
       "a1": [
         "Это неудачная идея.",
         "Bu muvaffaqiyatsiz g'oya."
@@ -2695,6 +2772,7 @@
       "p": "adjective",
       "st": "заме́тный",
       "tr": "sezilarli, ko'zga tashlanadigan",
+      "en": "noticeable",
       "a1": [
         "Это заметная разница.",
         "Bu sezilarli farq."
@@ -2729,6 +2807,7 @@
       "p": "adjective",
       "st": "незаме́тный",
       "tr": "sezilmas, ko'zga tashlanmaydigan",
+      "en": "unnoticeable",
       "a1": [
         "Это незаметная ошибка.",
         "Bu sezilmas xato."
@@ -2763,6 +2842,7 @@
       "p": "adjective",
       "st": "це́нный",
       "tr": "qimmatli",
+      "en": "valuable",
       "a1": [
         "Это ценный подарок.",
         "Bu qimmatli sovg'a."
@@ -2795,6 +2875,7 @@
       "p": "adjective",
       "st": "ненадёжный",
       "tr": "ishonchsiz",
+      "en": "unreliable",
       "a1": [
         "Это ненадёжная машина.",
         "Bu ishonchsiz mashina."
@@ -2829,6 +2910,7 @@
       "p": "adjective",
       "st": "чуде́сный",
       "tr": "ajoyib, mo'jizaviy",
+      "en": "wonderful, marvelous",
       "a1": [
         "Какой чудесный день!",
         "Qanday ajoyib kun!"
@@ -2863,6 +2945,7 @@
       "p": "adjective",
       "st": "замеча́тельный",
       "tr": "ajoyib, zo'r",
+      "en": "remarkable, great",
       "a1": [
         "Это замечательная идея.",
         "Bu ajoyib g'oya."
@@ -2897,6 +2980,7 @@
       "p": "adjective",
       "st": "великоле́пный",
       "tr": "ajoyib, muhtasham",
+      "en": "magnificent, splendid",
       "a1": [
         "Из окна великолепный вид.",
         "Derazadan ajoyib manzara ko'rinadi."
@@ -2931,6 +3015,7 @@
       "p": "adjective",
       "st": "отврати́тельный",
       "tr": "jirkanch, juda yomon",
+      "en": "disgusting, awful",
       "a1": [
         "Погода отвратительная.",
         "Ob-havo juda yomon."
@@ -2967,6 +3052,7 @@
       "p": "adjective",
       "st": "прили́чный",
       "tr": "odobli, durust",
+      "en": "decent",
       "a1": [
         "Это приличный ресторан.",
         "Bu durust restoran."
@@ -2999,6 +3085,7 @@
       "p": "adjective",
       "st": "ло́жный",
       "tr": "yolg'on, soxta",
+      "en": "false",
       "a1": [
         "Это ложная информация.",
         "Bu yolg'on ma'lumot."
@@ -3033,6 +3120,7 @@
       "p": "adjective",
       "st": "случа́йный",
       "tr": "tasodifiy",
+      "en": "random, chance",
       "a1": [
         "Это была случайная встреча.",
         "Bu tasodifiy uchrashuv edi."
@@ -3065,6 +3153,7 @@
       "p": "adjective",
       "st": "неожи́данный",
       "tr": "kutilmagan",
+      "en": "unexpected",
       "a1": [
         "Это неожиданный подарок.",
         "Bu kutilmagan sovg'a."
@@ -3097,6 +3186,7 @@
       "p": "adjective",
       "st": "чужо́й",
       "tr": "begona, o'zganing",
+      "en": "someone else's, strange",
       "a1": [
         "Это чужая сумка.",
         "Bu birovning sumkasi."
@@ -3131,6 +3221,7 @@
       "p": "adjective",
       "st": "со́бственный",
       "tr": "o'z, shaxsiy",
+      "en": "own",
       "a1": [
         "У него собственный дом.",
         "Uning o'z uyi bor."
@@ -3165,6 +3256,7 @@
       "p": "adjective",
       "st": "подро́бный",
       "tr": "batafsil",
+      "en": "detailed",
       "a1": [
         "Дайте подробный ответ.",
         "Batafsil javob bering."
@@ -3199,6 +3291,7 @@
       "p": "adjective",
       "st": "кра́ткий",
       "tr": "qisqa",
+      "en": "brief, short",
       "a1": [
         "Это краткий рассказ.",
         "Bu qisqa hikoya."
@@ -3235,6 +3328,7 @@
       "p": "adjective",
       "st": "неинтере́сный",
       "tr": "qiziqarsiz",
+      "en": "uninteresting, boring",
       "a1": [
         "Это неинтересная книга.",
         "Bu qiziqarsiz kitob."
@@ -3271,6 +3365,7 @@
       "p": "adjective",
       "st": "уника́льный",
       "tr": "noyob, betakror",
+      "en": "unique",
       "a1": [
         "Это уникальное место.",
         "Bu noyob joy."
@@ -3303,6 +3398,7 @@
       "p": "adjective",
       "st": "идеа́льный",
       "tr": "ideal, mukammal",
+      "en": "ideal, perfect",
       "a1": [
         "Это идеальное место для отдыха.",
         "Bu dam olish uchun ideal joy."
@@ -3335,6 +3431,7 @@
       "p": "adjective",
       "st": "необяза́тельный",
       "tr": "majburiy emas, ixtiyoriy",
+      "en": "optional",
       "a1": [
         "Этот урок необязательный.",
         "Bu dars majburiy emas."
@@ -3369,6 +3466,7 @@
       "p": "adjective",
       "st": "значи́тельный",
       "tr": "sezilarli, katta, muhim",
+      "en": "considerable, significant",
       "a1": [
         "Это значительная сумма.",
         "Bu katta summa."
@@ -3401,6 +3499,7 @@
       "p": "adjective",
       "st": "нева́жный",
       "tr": "muhim emas; unchalik yaxshi emas",
+      "en": "unimportant",
       "a1": [
         "Это неважный вопрос.",
         "Bu muhim bo'lmagan savol."
@@ -3435,6 +3534,7 @@
       "p": "adjective",
       "st": "второстепе́нный",
       "tr": "ikkinchi darajali",
+      "en": "secondary, minor",
       "a1": [
         "Это второстепенный вопрос.",
         "Bu ikkinchi darajali savol."
@@ -3469,6 +3569,7 @@
       "p": "adjective",
       "st": "типи́чный",
       "tr": "odatiy, tipik",
+      "en": "typical",
       "a1": [
         "Это типичная ошибка.",
         "Bu odatiy xato."
@@ -3503,6 +3604,7 @@
       "p": "adjective",
       "st": "дополни́тельный",
       "tr": "qo'shimcha",
+      "en": "additional, extra",
       "a1": [
         "Мне нужно дополнительное время.",
         "Menga qo'shimcha vaqt kerak."
@@ -3535,6 +3637,7 @@
       "p": "adverb",
       "st": "легко́",
       "tr": "oson",
+      "en": "easy, easily",
       "a1": [
         "Это легко сделать.",
         "Buni qilish oson."
@@ -3569,6 +3672,7 @@
       "p": "adverb",
       "st": "тру́дно",
       "tr": "qiyin",
+      "en": "hard, difficult",
       "a1": [
         "Мне трудно говорить.",
         "Menga gapirish qiyin."
@@ -3605,6 +3709,7 @@
       "p": "adverb",
       "st": "сло́жно",
       "tr": "qiyin, murakkab",
+      "en": "complicated, difficult",
       "a1": [
         "Это очень сложно.",
         "Bu juda qiyin."
@@ -3641,6 +3746,7 @@
       "p": "adverb",
       "st": "интере́сно",
       "tr": "qiziq, qiziqarli",
+      "en": "interesting",
       "a1": [
         "Мне очень интересно.",
         "Menga juda qiziq."
@@ -3673,6 +3779,7 @@
       "p": "adverb",
       "st": "удо́бно",
       "tr": "qulay",
+      "en": "comfortable, convenient",
       "a1": [
         "Здесь удобно сидеть.",
         "Bu yerda o'tirish qulay."
@@ -3705,6 +3812,7 @@
       "p": "adverb",
       "st": "стра́нно",
       "tr": "g'alati",
+      "en": "strange",
       "a1": [
         "Это очень странно.",
         "Bu juda g'alati."
@@ -3737,22 +3845,26 @@
     "частый": {
       "p": "adjective",
       "st": "ча́стый",
-      "tr": "tez-tez bo'ladigan"
+      "tr": "tez-tez bo'ladigan",
+      "en": "frequent"
     },
     "обычный": {
       "p": "adjective",
       "st": "обы́чный",
-      "tr": "oddiy, odatiy"
+      "tr": "oddiy, odatiy",
+      "en": "usual, ordinary"
     },
     "громкий": {
       "p": "adjective",
       "st": "гро́мкий",
-      "tr": "baland (ovoz)"
+      "tr": "baland (ovoz)",
+      "en": "loud"
     },
     "личный": {
       "p": "adjective",
       "st": "ли́чный",
-      "tr": "shaxsiy"
+      "tr": "shaxsiy",
+      "en": "personal"
     }
   }
 }

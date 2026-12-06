@@ -10,6 +10,7 @@
       "g": "m",
       "st": "дом",
       "tr": "uy",
+      "en": "house, home",
       "a1": [
         "Это мой дом.",
         "Bu mening uyim."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "кварти́ра",
       "tr": "kvartira",
+      "en": "apartment",
       "a1": [
         "Квартира очень светлая.",
         "Kvartira juda yorug'."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "ко́мната",
       "tr": "xona",
+      "en": "room",
       "a1": [
         "Это моя комната.",
         "Bu mening xonam."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "ку́хня",
       "tr": "oshxona",
+      "en": "kitchen",
       "a1": [
         "Мама на кухне.",
         "Onam oshxonada."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "спа́льня",
       "tr": "yotoqxona",
+      "en": "bedroom",
       "a1": [
         "Спальня очень уютная.",
         "Yotoqxona juda shinam."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "стол",
       "tr": "stol",
+      "en": "table",
       "a1": [
         "Книга на столе.",
         "Kitob stol ustida."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "стул",
       "tr": "stul",
+      "en": "chair",
       "a1": [
         "Садитесь на стул.",
         "Stulga o'tiring."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "крова́ть",
       "tr": "karavot",
+      "en": "bed",
       "a1": [
         "Кровать очень удобная.",
         "Karavot juda qulay."
@@ -274,6 +282,7 @@
       "g": "n",
       "st": "окно́",
       "tr": "deraza",
+      "en": "window",
       "a1": [
         "Откройте окно, пожалуйста.",
         "Iltimos, derazani oching."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "дверь",
       "tr": "eshik",
+      "en": "door",
       "a1": [
         "Закрой дверь!",
         "Eshikni yop!"
@@ -339,6 +349,7 @@
       "p": "verb",
       "st": "спать",
       "tr": "uxlamoq",
+      "en": "to sleep",
       "a1": [
         "Ребёнок спит.",
         "Bola uxlayapti."
@@ -392,6 +403,7 @@
       "p": "verb",
       "st": "убира́ть",
       "tr": "yig'ishtirmoq, tozalamoq",
+      "en": "to tidy up, to clean",
       "a1": [
         "Я убираю комнату.",
         "Men xonani yig'ishtiryapman."
@@ -443,6 +455,7 @@
       "p": "verb",
       "st": "мыть",
       "tr": "yuvmoq",
+      "en": "to wash",
       "a1": [
         "Папа моет посуду.",
         "Dadam idish yuvyapti."
@@ -494,6 +507,7 @@
       "p": "verb",
       "st": "открыва́ть",
       "tr": "ochmoq",
+      "en": "to open",
       "a1": [
         "Она открывает дверь.",
         "U eshikni ochyapti."
@@ -547,6 +561,7 @@
       "p": "verb",
       "st": "закрыва́ть",
       "tr": "yopmoq",
+      "en": "to close",
       "a1": [
         "Я закрываю окно.",
         "Men derazani yopyapman."
@@ -600,6 +615,7 @@
       "p": "adjective",
       "st": "большо́й",
       "tr": "katta",
+      "en": "big, large",
       "a1": [
         "У нас большой дом.",
         "Bizning uyimiz katta."
@@ -634,6 +650,7 @@
       "p": "adjective",
       "st": "ма́ленький",
       "tr": "kichkina",
+      "en": "small, little",
       "a1": [
         "Моя комната маленькая.",
         "Mening xonam kichkina."
@@ -668,6 +685,7 @@
       "p": "adjective",
       "st": "чи́стый",
       "tr": "toza",
+      "en": "clean",
       "a1": [
         "Кухня чистая.",
         "Oshxona toza."
@@ -702,6 +720,7 @@
       "p": "adjective",
       "st": "удо́бный",
       "tr": "qulay",
+      "en": "comfortable, convenient",
       "a1": [
         "Это удобный диван.",
         "Bu qulay divan."
@@ -736,6 +755,7 @@
       "p": "adverb",
       "st": "до́ма",
       "tr": "uyda",
+      "en": "at home",
       "a1": [
         "Я сейчас дома.",
         "Men hozir uydaman."
@@ -769,6 +789,7 @@
       "g": "m",
       "st": "эта́ж",
       "tr": "qavat",
+      "en": "floor, story",
       "a1": [
         "Я живу на пятом этаже.",
         "Men beshinchi qavatda yashayman."
@@ -802,6 +823,7 @@
       "g": "f",
       "st": "ле́стница",
       "tr": "zinapoya",
+      "en": "stairs, staircase",
       "a1": [
         "Лестница очень узкая.",
         "Zinapoya juda tor."
@@ -835,6 +857,7 @@
       "g": "m",
       "st": "лифт",
       "tr": "lift",
+      "en": "elevator",
       "a1": [
         "Лифт не работает.",
         "Lift ishlamayapti."
@@ -868,6 +891,7 @@
       "g": "m",
       "st": "балко́н",
       "tr": "balkon",
+      "en": "balcony",
       "a1": [
         "На балконе есть цветы.",
         "Balkonda gullar bor."
@@ -901,6 +925,7 @@
       "g": "f",
       "st": "стена́",
       "tr": "devor",
+      "en": "wall",
       "a1": [
         "Эта стена белая.",
         "Bu devor oq."
@@ -934,6 +959,7 @@
       "g": "m",
       "st": "пол",
       "tr": "pol",
+      "en": "floor",
       "a1": [
         "Пол очень чистый.",
         "Pol juda toza."
@@ -969,6 +995,7 @@
       "g": "m",
       "st": "потоло́к",
       "tr": "shift",
+      "en": "ceiling",
       "a1": [
         "Потолок очень высокий.",
         "Shift juda baland."
@@ -1004,6 +1031,7 @@
       "g": "f",
       "st": "кры́ша",
       "tr": "tom (uyning tomi)",
+      "en": "roof",
       "a1": [
         "У дома красная крыша.",
         "Uyning tomi qizil."
@@ -1037,6 +1065,7 @@
       "g": "m",
       "st": "шкаф",
       "tr": "shkaf",
+      "en": "wardrobe, cupboard",
       "a1": [
         "Одежда лежит в шкафу.",
         "Kiyimlar shkafda turibdi."
@@ -1070,6 +1099,7 @@
       "g": "m",
       "st": "дива́н",
       "tr": "divan",
+      "en": "sofa, couch",
       "a1": [
         "Папа сидит на диване.",
         "Dadam divanda o'tiribdi."
@@ -1103,6 +1133,7 @@
       "g": "n",
       "st": "кре́сло",
       "tr": "kreslo",
+      "en": "armchair",
       "a1": [
         "Это моё любимое кресло.",
         "Bu mening sevimli kreslom."
@@ -1136,6 +1167,7 @@
       "g": "f",
       "st": "по́лка",
       "tr": "javon, tokcha",
+      "en": "shelf",
       "a1": [
         "Книги стоят на полке.",
         "Kitoblar javonda turibdi."
@@ -1169,6 +1201,7 @@
       "g": "f",
       "st": "ла́мпа",
       "tr": "chiroq, lampa",
+      "en": "lamp",
       "a1": [
         "На столе стоит лампа.",
         "Stol ustida chiroq turibdi."
@@ -1202,6 +1235,7 @@
       "g": "m",
       "st": "холоди́льник",
       "tr": "muzlatgich",
+      "en": "refrigerator, fridge",
       "a1": [
         "Молоко в холодильнике.",
         "Sut muzlatgichda."
@@ -1235,6 +1269,7 @@
       "g": "m",
       "st": "телеви́зор",
       "tr": "televizor",
+      "en": "TV, television",
       "a1": [
         "Мы смотрим телевизор.",
         "Biz televizor ko'ryapmiz."
@@ -1268,6 +1303,7 @@
       "g": "m",
       "st": "ковёр",
       "tr": "gilam",
+      "en": "carpet, rug",
       "a1": [
         "На полу большой ковёр.",
         "Polda katta gilam bor."
@@ -1301,6 +1337,7 @@
       "g": "f",
       "st": "поду́шка",
       "tr": "yostiq",
+      "en": "pillow",
       "a1": [
         "Эта подушка очень мягкая.",
         "Bu yostiq juda yumshoq."
@@ -1334,6 +1371,7 @@
       "g": "n",
       "st": "одея́ло",
       "tr": "ko'rpa, adyol",
+      "en": "blanket",
       "a1": [
         "Это тёплое одеяло.",
         "Bu issiq ko'rpa."
@@ -1367,6 +1405,7 @@
       "g": "m",
       "st": "ключ",
       "tr": "kalit",
+      "en": "key",
       "a1": [
         "Где ключ от квартиры?",
         "Kvartiraning kaliti qayerda?"
@@ -1400,6 +1439,7 @@
       "g": "f",
       "st": "гости́ная",
       "tr": "mehmonxona (uydagi xona)",
+      "en": "living room",
       "a1": [
         "Гости сидят в гостиной.",
         "Mehmonlar mehmonxonada o'tirishibdi."
@@ -1433,6 +1473,7 @@
       "g": "m",
       "st": "сосе́д",
       "tr": "qo'shni",
+      "en": "neighbor",
       "a1": [
         "Мой сосед очень добрый.",
         "Qo'shnim juda mehribon."
@@ -1465,6 +1506,7 @@
       "p": "adverb",
       "st": "домо́й",
       "tr": "uyga",
+      "en": "home (direction)",
       "a1": [
         "Я иду домой.",
         "Men uyga ketyapman."
@@ -1497,6 +1539,7 @@
       "p": "verb",
       "st": "стира́ть",
       "tr": "kir yuvmoq",
+      "en": "to do the laundry",
       "a1": [
         "Мама стирает бельё.",
         "Onam kir yuvyapti."
@@ -1548,6 +1591,7 @@
       "p": "verb",
       "st": "гла́дить",
       "tr": "dazmollamoq",
+      "en": "to iron",
       "a1": [
         "Я глажу рубашку.",
         "Men ko'ylakni dazmollayapman."
@@ -1599,6 +1643,7 @@
       "p": "verb",
       "st": "включа́ть",
       "tr": "yoqmoq (chiroq, televizor)",
+      "en": "to turn on",
       "a1": [
         "Я включаю свет.",
         "Men chiroqni yoqyapman."
@@ -1652,6 +1697,7 @@
       "p": "verb",
       "st": "выключа́ть",
       "tr": "o'chirmoq (chiroq, televizor)",
+      "en": "to turn off",
       "a1": [
         "Я выключаю свет.",
         "Men chiroqni o'chiryapman."
@@ -1705,6 +1751,7 @@
       "p": "verb",
       "st": "переезжа́ть",
       "tr": "ko'chmoq (yangi uyga)",
+      "en": "to move (house)",
       "a1": [
         "Мы переезжаем в новую квартиру.",
         "Biz yangi kvartiraga ko'chyapmiz."
@@ -1756,6 +1803,7 @@
       "p": "verb",
       "st": "пылесо́сить",
       "tr": "changyutgich bilan tozalamoq",
+      "en": "to vacuum",
       "a1": [
         "Брат пылесосит ковёр.",
         "Akam gilamni changyutgich bilan tozalayapti."
@@ -1807,6 +1855,7 @@
       "p": "adjective",
       "st": "ую́тный",
       "tr": "shinam",
+      "en": "cozy",
       "a1": [
         "У нас уютная квартира.",
         "Bizning kvartiramiz shinam."
@@ -1839,6 +1888,7 @@
       "p": "adjective",
       "st": "гря́зный",
       "tr": "iflos, kir",
+      "en": "dirty",
       "a1": [
         "Этот пол очень грязный.",
         "Bu pol juda iflos."
@@ -1874,6 +1924,7 @@
       "g": "f",
       "st": "прихо́жая",
       "tr": "dahliz, kiraverish xona",
+      "en": "entrance hall",
       "a1": [
         "Обувь стоит в прихожей.",
         "Poyabzal dahlizda turibdi."
@@ -1907,6 +1958,7 @@
       "g": "m",
       "st": "коридо́р",
       "tr": "yo'lak, koridor",
+      "en": "hallway, corridor",
       "a1": [
         "Коридор у нас длинный.",
         "Bizning yo'lagimiz uzun."
@@ -1940,6 +1992,7 @@
       "g": "m",
       "st": "кабине́т",
       "tr": "kabinet, ish xonasi",
+      "en": "study, office",
       "a1": [
         "Папа работает в кабинете.",
         "Dadam ish xonasida ishlaydi."
@@ -1973,6 +2026,7 @@
       "g": "f",
       "st": "де́тская",
       "tr": "bolalar xonasi",
+      "en": "nursery, children's room",
       "a1": [
         "Дети играют в детской.",
         "Bolalar bolalar xonasida o'ynayapti."
@@ -2006,6 +2060,7 @@
       "g": "m",
       "st": "черда́к",
       "tr": "chordoq",
+      "en": "attic",
       "a1": [
         "Старые вещи лежат на чердаке.",
         "Eski narsalar chordoqda yotibdi."
@@ -2039,6 +2094,7 @@
       "g": "n",
       "st": "крыльцо́",
       "tr": "ayvoncha, kirish zinasi",
+      "en": "porch, front steps",
       "a1": [
         "Бабушка сидит на крыльце.",
         "Buvim ayvonchada o'tiribdi."
@@ -2072,6 +2128,7 @@
       "g": "m",
       "st": "забо́р",
       "tr": "devor, to'siq, panjara",
+      "en": "fence",
       "a1": [
         "У дома высокий забор.",
         "Uyning baland devori bor."
@@ -2105,6 +2162,7 @@
       "g": "f",
       "st": "кали́тка",
       "tr": "kichik darvoza, eshikcha",
+      "en": "gate (garden)",
       "a1": [
         "Закрой калитку, пожалуйста.",
         "Iltimos, eshikchani yop."
@@ -2138,6 +2196,7 @@
       "g": "m",
       "st": "замо́к",
       "tr": "qulf",
+      "en": "lock",
       "a1": [
         "На двери новый замок.",
         "Eshikda yangi qulf bor."
@@ -2171,6 +2230,7 @@
       "g": "m",
       "st": "поро́г",
       "tr": "ostona",
+      "en": "threshold, doorstep",
       "a1": [
         "Не стой на пороге.",
         "Ostonada turma."
@@ -2204,6 +2264,7 @@
       "g": "m",
       "st": "подоко́нник",
       "tr": "deraza tokchasi",
+      "en": "windowsill",
       "a1": [
         "Цветы стоят на подоконнике.",
         "Gullar deraza tokchasida turibdi."
@@ -2237,6 +2298,7 @@
       "g": "f",
       "st": "фо́рточка",
       "tr": "fortochka, kichik deraza",
+      "en": "small window (vent)",
       "a1": [
         "Открой форточку, здесь душно.",
         "Fortochkani och, bu yer dim."
@@ -2270,6 +2332,7 @@
       "g": "f",
       "st": "две́рная ру́чка",
       "tr": "eshik dastasi",
+      "en": "door handle",
       "a1": [
         "Дверная ручка сломалась.",
         "Eshik dastasi sinib qoldi."
@@ -2303,6 +2366,7 @@
       "g": "f",
       "st": "входна́я дверь",
       "tr": "kirish eshigi",
+      "en": "front door",
       "a1": [
         "Входная дверь закрыта.",
         "Kirish eshigi yopiq."
@@ -2336,6 +2400,7 @@
       "g": "f",
       "st": "ступе́нька",
       "tr": "zinapoya pog'onasi",
+      "en": "step",
       "a1": [
         "Осторожно, тут ступенька!",
         "Ehtiyot bo'l, bu yerda pog'ona bor!"
@@ -2369,6 +2434,7 @@
       "g": "pl",
       "st": "пери́ла",
       "tr": "zina panjarasi, tutqich",
+      "en": "railing, banister",
       "a1": [
         "Держись за перила.",
         "Panjaradan ushlab tur."
@@ -2402,6 +2468,7 @@
       "g": "f",
       "st": "ле́стничная площа́дка",
       "tr": "zina maydonchasi",
+      "en": "landing (stairs)",
       "a1": [
         "Соседи стоят на лестничной площадке.",
         "Qo'shnilar zina maydonchasida turibdi."
@@ -2435,6 +2502,7 @@
       "g": "f",
       "st": "ло́джия",
       "tr": "lodjiya, yopiq balkon",
+      "en": "loggia, enclosed balcony",
       "a1": [
         "На лоджии сушится бельё.",
         "Lodjiyada kir quriyapti."
@@ -2468,6 +2536,7 @@
       "g": "f",
       "st": "терра́са",
       "tr": "terrasa, ayvon",
+      "en": "terrace",
       "a1": [
         "Летом мы обедаем на террасе.",
         "Yozda biz terrasada tushlik qilamiz."
@@ -2501,6 +2570,7 @@
       "g": "f",
       "st": "вера́нда",
       "tr": "veranda, ayvon",
+      "en": "veranda",
       "a1": [
         "Мы пьём чай на веранде.",
         "Biz ayvonda choy ichamiz."
@@ -2534,6 +2604,7 @@
       "g": "f",
       "st": "кладо́вка",
       "tr": "omborxona, chulon",
+      "en": "pantry, storeroom",
       "a1": [
         "Банки стоят в кладовке.",
         "Bankalar omborxonada turibdi."
@@ -2567,6 +2638,7 @@
       "g": "m",
       "st": "гара́ж",
       "tr": "garaj",
+      "en": "garage",
       "a1": [
         "Рядом с домом есть гараж.",
         "Uyning yonida garaj bor."
@@ -2600,6 +2672,7 @@
       "g": "m",
       "st": "домофо́н",
       "tr": "domofon",
+      "en": "intercom",
       "a1": [
         "Кто-то звонит в домофон.",
         "Kimdir domofonga qo'ng'iroq qilyapti."
@@ -2633,6 +2706,7 @@
       "g": "m",
       "st": "глазо́к",
       "tr": "eshik ko'zchasi",
+      "en": "peephole",
       "a1": [
         "Посмотри в глазок, кто там.",
         "Ko'zchadan qara, kim ekan."
@@ -2666,6 +2740,7 @@
       "g": "m",
       "st": "ча́стный дом",
       "tr": "hovli uy, xususiy uy",
+      "en": "private house",
       "a1": [
         "Мы живём в частном доме.",
         "Biz hovli uyda yashaymiz."
@@ -2699,6 +2774,7 @@
       "g": "f",
       "st": "многоэта́жка",
       "tr": "ko'p qavatli uy",
+      "en": "apartment building, high-rise",
       "a1": [
         "Наша многоэтажка очень большая.",
         "Bizning ko'p qavatli uyimiz juda katta."
@@ -2732,6 +2808,7 @@
       "g": "f",
       "st": "новостро́йка",
       "tr": "yangi qurilgan uy",
+      "en": "new building",
       "a1": [
         "Они купили квартиру в новостройке.",
         "Ular yangi uydan kvartira sotib olishdi."
@@ -2765,6 +2842,7 @@
       "g": "m",
       "st": "особня́к",
       "tr": "hashamatli uy, qasr",
+      "en": "mansion",
       "a1": [
         "Он живёт в большом особняке.",
         "U katta hashamatli uyda yashaydi."
@@ -2798,6 +2876,7 @@
       "g": "f",
       "st": "да́ча",
       "tr": "dala hovli",
+      "en": "dacha, country house",
       "a1": [
         "Летом мы живём на даче.",
         "Yozda biz dala hovlida yashaymiz."
@@ -2831,6 +2910,7 @@
       "g": "m",
       "st": "котте́дж",
       "tr": "kottej",
+      "en": "cottage",
       "a1": [
         "У них красивый коттедж.",
         "Ularning chiroyli kotteji bor."
@@ -2864,6 +2944,7 @@
       "g": "m",
       "st": "до́мик",
       "tr": "kichkina uy, uycha",
+      "en": "little house",
       "a1": [
         "В деревне стоит маленький домик.",
         "Qishloqda kichkina uycha turibdi."
@@ -2897,6 +2978,7 @@
       "g": "n",
       "st": "жильё",
       "tr": "turar joy, uy-joy",
+      "en": "housing, accommodation",
       "a1": [
         "Студенты ищут дешёвое жильё.",
         "Talabalar arzon turar joy qidiryapti."
@@ -2930,6 +3012,7 @@
       "g": "f",
       "st": "хозя́йка",
       "tr": "uy bekasi, xonadon egasi",
+      "en": "housewife, landlady",
       "a1": [
         "Хозяйка готовит ужин.",
         "Uy bekasi kechki ovqat tayyorlayapti."
@@ -2963,6 +3046,7 @@
       "g": "m",
       "st": "кондиционе́р",
       "tr": "konditsioner",
+      "en": "air conditioner",
       "a1": [
         "Летом работает кондиционер.",
         "Yozda konditsioner ishlaydi."
@@ -2996,6 +3080,7 @@
       "g": "m",
       "st": "обогрева́тель",
       "tr": "isitgich",
+      "en": "heater",
       "a1": [
         "Зимой включаем обогреватель.",
         "Qishda isitgichni yoqamiz."
@@ -3029,6 +3114,7 @@
       "g": "m",
       "st": "вентиля́тор",
       "tr": "ventilyator, yelpig'ich",
+      "en": "fan",
       "a1": [
         "Вентилятор стоит у окна.",
         "Ventilyator deraza yonida turibdi."
@@ -3062,6 +3148,7 @@
       "g": "f",
       "st": "бытова́я те́хника",
       "tr": "maishiy texnika",
+      "en": "household appliances",
       "a1": [
         "Мы купили новую бытовую технику.",
         "Biz yangi maishiy texnika sotib oldik."
@@ -3095,6 +3182,7 @@
       "g": "m",
       "st": "пульт",
       "tr": "pult",
+      "en": "remote control",
       "a1": [
         "Где пульт от телевизора?",
         "Televizor pulti qayerda?"
@@ -3128,6 +3216,7 @@
       "g": "m",
       "st": "ками́н",
       "tr": "kamin",
+      "en": "fireplace",
       "a1": [
         "Вечером мы сидим у камина.",
         "Kechqurun biz kamin yonida o'tiramiz."
@@ -3161,6 +3250,7 @@
       "g": "m",
       "st": "ую́т",
       "tr": "shinamlik, qulaylik",
+      "en": "coziness, comfort",
       "a1": [
         "В нашем доме всегда уют.",
         "Uyimizda doim shinamlik bor."
@@ -3193,6 +3283,7 @@
       "p": "adjective",
       "st": "двухко́мнатный",
       "tr": "ikki xonali",
+      "en": "two-room",
       "a1": [
         "У нас двухкомнатная квартира.",
         "Bizda ikki xonali kvartira."
@@ -3225,6 +3316,7 @@
       "p": "adjective",
       "st": "одноко́мнатный",
       "tr": "bir xonali",
+      "en": "one-room",
       "a1": [
         "Я снимаю однокомнатную квартиру.",
         "Men bir xonali kvartira ijaraga olaman."
@@ -3257,6 +3349,7 @@
       "p": "adjective",
       "st": "двухэта́жный",
       "tr": "ikki qavatli",
+      "en": "two-story",
       "a1": [
         "Это двухэтажный дом.",
         "Bu ikki qavatli uy."
@@ -3289,6 +3382,7 @@
       "p": "adjective",
       "st": "просто́рный",
       "tr": "keng, katta",
+      "en": "spacious",
       "a1": [
         "У нас просторная кухня.",
         "Bizning oshxonamiz keng."
@@ -3323,6 +3417,7 @@
       "p": "adjective",
       "st": "те́сный",
       "tr": "tor, siqiq",
+      "en": "cramped, narrow",
       "a1": [
         "Коридор очень тесный.",
         "Yo'lak juda tor."
@@ -3357,6 +3452,7 @@
       "p": "adjective",
       "st": "жило́й",
       "tr": "turar-joy, yashash uchun mo'ljallangan",
+      "en": "residential",
       "a1": [
         "Это жилой дом.",
         "Bu turar joy binosi."
@@ -3389,6 +3485,7 @@
       "p": "adverb",
       "st": "ую́тно",
       "tr": "shinam, qulay",
+      "en": "cozy, comfortably",
       "a1": [
         "Дома тепло и уютно.",
         "Uyda iliq va shinam."
@@ -3421,6 +3518,7 @@
       "p": "phrase",
       "st": "по до́му",
       "tr": "uy ishlarida, uyda",
+      "en": "around the house",
       "a1": [
         "Я помогаю маме по дому.",
         "Men onamga uy ishlarida yordam beraman."
@@ -3453,6 +3551,7 @@
       "p": "verb",
       "st": "откры́ть",
       "tr": "ochmoq",
+      "en": "to open",
       "a1": [
         "Открой окно, пожалуйста.",
         "Iltimos, derazani och."
@@ -3506,6 +3605,7 @@
       "p": "verb",
       "st": "закры́ть",
       "tr": "yopmoq",
+      "en": "to close",
       "a1": [
         "Я закрыл дверь.",
         "Men eshikni yopdim."
@@ -3559,6 +3659,7 @@
       "p": "verb",
       "st": "убра́ть",
       "tr": "yig'ishtirmoq, tartibga keltirmoq",
+      "en": "to tidy up, to clean",
       "a1": [
         "Я убрал свою комнату.",
         "Men xonamni yig'ishtirdim."
@@ -3610,6 +3711,7 @@
       "p": "verb",
       "st": "перее́хать",
       "tr": "ko'chib o'tmoq",
+      "en": "to move (house)",
       "a1": [
         "Мы переехали в новый дом.",
         "Biz yangi uyga ko'chib o'tdik."
@@ -3661,6 +3763,7 @@
       "p": "verb",
       "st": "запира́ть",
       "tr": "qulflamoq",
+      "en": "to lock",
       "a1": [
         "Я всегда запираю дверь.",
         "Men doim eshikni qulflayman."
@@ -3712,6 +3815,7 @@
       "p": "verb",
       "st": "запере́ть",
       "tr": "qulflab qo'ymoq",
+      "en": "to lock",
       "a1": [
         "Ты запер дверь?",
         "Eshikni qulfladingmi?"
@@ -3763,6 +3867,7 @@
       "p": "verb",
       "st": "прове́тривать",
       "tr": "shamollatmoq",
+      "en": "to air (out)",
       "a1": [
         "Мы проветриваем комнату утром.",
         "Biz ertalab xonani shamollatamiz."
@@ -3814,6 +3919,7 @@
       "p": "verb",
       "st": "прове́трить",
       "tr": "shamollatib olmoq",
+      "en": "to air (out)",
       "a1": [
         "Надо проветрить спальню.",
         "Yotoqxonani shamollatish kerak."
@@ -3865,6 +3971,7 @@
       "p": "verb",
       "st": "посели́ться",
       "tr": "joylashmoq, o'rnashmoq",
+      "en": "to settle, to move in",
       "a1": [
         "Мы поселились в центре города.",
         "Biz shahar markazida joylashdik."
@@ -3916,17 +4023,20 @@
     "грязный": {
       "p": "adjective",
       "st": "гря́зный",
-      "tr": "iflos"
+      "tr": "iflos",
+      "en": "dirty"
     },
     "неудобный": {
       "p": "adjective",
       "st": "неудо́бный",
-      "tr": "noqulay"
+      "tr": "noqulay",
+      "en": "uncomfortable, inconvenient"
     },
     "бодрствовать": {
       "p": "verb",
       "st": "бо́дрствовать",
-      "tr": "bedor bo'lmoq, uxlamay turmoq"
+      "tr": "bedor bo'lmoq, uxlamay turmoq",
+      "en": "to stay awake"
     }
   }
 }

@@ -10,6 +10,7 @@
       "g": "m",
       "st": "рестора́н",
       "tr": "restoran",
+      "en": "restaurant",
       "a1": [
         "Мы идём в ресторан.",
         "Biz restoranga ketyapmiz."
@@ -43,6 +44,7 @@
       "g": "n",
       "st": "кафе́",
       "tr": "kafe",
+      "en": "cafe",
       "a1": [
         "Это кафе очень уютное.",
         "Bu kafe juda shinam."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "столо́вая",
       "tr": "yemakxona, oshxona",
+      "en": "canteen, cafeteria",
       "a1": [
         "Мы обедаем в столовой.",
         "Biz yemakxonada tushlik qilamiz."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "кофе́йня",
       "tr": "qahvaxona",
+      "en": "coffee shop",
       "a1": [
         "Кофейня рядом с домом.",
         "Qahvaxona uyning yonida."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "чайхана́",
       "tr": "choyxona",
+      "en": "teahouse (chaikhana)",
       "a1": [
         "В чайхане вкусный плов.",
         "Choyxonada mazali palov bor."
@@ -175,6 +180,7 @@
       "g": "n",
       "st": "меню́",
       "tr": "menyu",
+      "en": "menu",
       "a1": [
         "Принесите, пожалуйста, меню.",
         "Menyuni olib keling, iltimos."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "официа́нт",
       "tr": "ofitsiant",
+      "en": "waiter",
       "a1": [
         "Официант несёт чай.",
         "Ofitsiant choy olib kelyapti."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "официа́нтка",
       "tr": "ofitsiantka",
+      "en": "waitress",
       "a1": [
         "Официантка очень вежливая.",
         "Ofitsiantka juda xushmuomala."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "счёт",
       "tr": "hisob (to'lov uchun)",
+      "en": "check, bill",
       "a1": [
         "Принесите счёт, пожалуйста.",
         "Hisobni olib keling, iltimos."
@@ -307,6 +316,7 @@
       "g": "pl",
       "st": "чаевы́е",
       "tr": "choychaqa",
+      "en": "tip",
       "a1": [
         "Мы оставили чаевые.",
         "Biz choychaqa qoldirdik."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "зака́з",
       "tr": "buyurtma",
+      "en": "order",
       "a1": [
         "Ваш заказ готов.",
         "Buyurtmangiz tayyor."
@@ -373,6 +384,7 @@
       "g": "n",
       "st": "блю́до",
       "tr": "taom",
+      "en": "dish",
       "a1": [
         "Это моё любимое блюдо.",
         "Bu mening sevimli taomim."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "сала́т",
       "tr": "salat",
+      "en": "salad",
       "a1": [
         "Я хочу салат.",
         "Men salat xohlayman."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "плов",
       "tr": "palov",
+      "en": "plov (pilaf)",
       "a1": [
         "Узбекский плов очень вкусный.",
         "O'zbek palovi juda mazali."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "шашлы́к",
       "tr": "shashlik",
+      "en": "shashlik, shish kebab",
       "a1": [
         "Шашлык очень вкусный.",
         "Shashlik juda mazali."
@@ -505,6 +520,7 @@
       "g": "f",
       "st": "пи́цца",
       "tr": "pitsa",
+      "en": "pizza",
       "a1": [
         "Мы заказали пиццу.",
         "Biz pitsa buyurtma qildik."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "десе́рт",
       "tr": "shirinlik, desert",
+      "en": "dessert",
       "a1": [
         "Что у вас на десерт?",
         "Shirinlikka nima bor?"
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "котле́та",
       "tr": "kotlet",
+      "en": "cutlet, meat patty",
       "a1": [
         "Я буду котлету.",
         "Men kotlet olaman."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "гарни́р",
       "tr": "garnir",
+      "en": "side dish",
       "a1": [
         "Какой гарнир вы хотите?",
         "Qanday garnir xohlaysiz?"
@@ -637,6 +656,7 @@
       "g": "f",
       "st": "по́рция",
       "tr": "porsiya",
+      "en": "portion, serving",
       "a1": [
         "Одну порцию плова, пожалуйста.",
         "Bir porsiya palov, iltimos."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "сто́лик",
       "tr": "stol (kafe va restoranda)",
+      "en": "table (in a cafe)",
       "a1": [
         "Этот столик свободен?",
         "Bu stol bo'shmi?"
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "посети́тель",
       "tr": "mijoz, tashrif buyuruvchi",
+      "en": "customer, visitor",
       "a1": [
         "В кафе много посетителей.",
         "Kafeda mijozlar ko'p."
@@ -736,6 +758,7 @@
       "g": "f",
       "st": "самса́",
       "tr": "somsa",
+      "en": "samsa (baked meat pastry)",
       "a1": [
         "Самса очень горячая.",
         "Somsa juda issiq."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "лагма́н",
       "tr": "lag'mon",
+      "en": "lagman (noodle dish)",
       "a1": [
         "Я заказал лагман.",
         "Men lag'mon buyurtma qildim."
@@ -802,6 +826,7 @@
       "g": "n",
       "st": "пиро́жное",
       "tr": "pirojniy",
+      "en": "pastry, small cake",
       "a1": [
         "Это пирожное очень сладкое.",
         "Bu pirojniy juda shirin."
@@ -835,6 +860,7 @@
       "g": "m",
       "st": "со́ус",
       "tr": "sous",
+      "en": "sauce",
       "a1": [
         "Соус очень острый.",
         "Sous juda achchiq."
@@ -868,6 +894,7 @@
       "g": "f",
       "st": "заку́ска",
       "tr": "gazak, yengil taom",
+      "en": "appetizer, snack",
       "a1": [
         "Какие у вас закуски?",
         "Sizda qanday gazaklar bor?"
@@ -901,6 +928,7 @@
       "g": "m",
       "st": "га́мбургер",
       "tr": "gamburger",
+      "en": "hamburger",
       "a1": [
         "Я ем гамбургер.",
         "Men gamburger yeyapman."
@@ -934,6 +962,7 @@
       "g": "pl",
       "st": "ма́нты",
       "tr": "manti",
+      "en": "manti (steamed dumplings)",
       "a1": [
         "В кафе вкусные манты.",
         "Kafeda mazali manti bor."
@@ -967,6 +996,7 @@
       "g": "f",
       "st": "шурпа́",
       "tr": "shurva",
+      "en": "shurpa (meat soup)",
       "a1": [
         "Шурпа очень горячая.",
         "Shurva juda issiq."
@@ -1000,6 +1030,7 @@
       "g": "n",
       "st": "обслу́живание",
       "tr": "xizmat ko'rsatish",
+      "en": "service",
       "a1": [
         "Здесь хорошее обслуживание.",
         "Bu yerda xizmat yaxshi."
@@ -1033,6 +1064,7 @@
       "g": "m",
       "st": "карто́фель фри",
       "tr": "kartoshka fri",
+      "en": "French fries",
       "a1": [
         "Я буду картофель фри.",
         "Men kartoshka fri olaman."
@@ -1066,6 +1098,7 @@
       "g": "f",
       "st": "пиццери́я",
       "tr": "pitseriya",
+      "en": "pizzeria",
       "a1": [
         "Пиццерия открыта до ночи.",
         "Pitseriya kechgacha ochiq."
@@ -1098,6 +1131,7 @@
       "p": "verb",
       "st": "зака́зывать",
       "tr": "buyurtma bermoq",
+      "en": "to order",
       "a1": [
         "Мы заказываем плов.",
         "Biz palov buyurtma qilyapmiz."
@@ -1149,6 +1183,7 @@
       "p": "verb",
       "st": "приноси́ть",
       "tr": "olib kelmoq",
+      "en": "to bring",
       "a1": [
         "Официант приносит меню.",
         "Ofitsiant menyuni olib kelyapti."
@@ -1200,6 +1235,7 @@
       "p": "verb",
       "st": "рекомендова́ть",
       "tr": "tavsiya qilmoq",
+      "en": "to recommend",
       "a1": [
         "Что вы рекомендуете?",
         "Nimani tavsiya qilasiz?"
@@ -1253,6 +1289,7 @@
       "p": "verb",
       "st": "обслу́живать",
       "tr": "xizmat ko'rsatmoq",
+      "en": "to serve, to wait on",
       "a1": [
         "Нас быстро обслуживают.",
         "Bizga tez xizmat ko'rsatishyapti."
@@ -1304,6 +1341,7 @@
       "p": "adjective",
       "st": "вегетариа́нский",
       "tr": "vegetarian (go'shtsiz)",
+      "en": "vegetarian",
       "a1": [
         "У вас есть вегетарианское меню?",
         "Sizda vegetarian menyu bormi?"
@@ -1336,6 +1374,7 @@
       "p": "adjective",
       "st": "фи́рменный",
       "tr": "maxsus (restoranning o'z taomi)",
+      "en": "signature, house (dish)",
       "a1": [
         "Это наше фирменное блюдо.",
         "Bu bizning maxsus taomimiz."
@@ -1368,6 +1407,7 @@
       "p": "phrase",
       "st": "прия́тного аппети́та",
       "tr": "yoqimli ishtaha",
+      "en": "enjoy your meal, bon appetit",
       "a1": [
         "Приятного аппетита, друзья!",
         "Yoqimli ishtaha, do'stlar!"
@@ -1400,6 +1440,7 @@
       "p": "phrase",
       "st": "на вы́нос",
       "tr": "olib ketish uchun",
+      "en": "to go, takeout",
       "a1": [
         "Кофе на вынос, пожалуйста.",
         "Kofe olib ketishga, iltimos."
@@ -1432,6 +1473,7 @@
       "p": "verb",
       "st": "подава́ть",
       "tr": "tortmoq (taom), xizmatga bermoq",
+      "en": "to serve",
       "a1": [
         "Здесь подают вкусный плов.",
         "Bu yerda mazali palov tortiladi."
@@ -1484,6 +1526,7 @@
       "g": "m",
       "st": "кеба́б",
       "tr": "kabob",
+      "en": "kebab",
       "a1": [
         "Я ем кебаб с хлебом.",
         "Men kabobni non bilan yeyapman."
@@ -1517,6 +1560,7 @@
       "g": "n",
       "st": "су́ши",
       "tr": "sushi",
+      "en": "sushi",
       "a1": [
         "Мы любим суши.",
         "Biz sushini yaxshi ko'ramiz."
@@ -1550,6 +1594,7 @@
       "g": "pl",
       "st": "пельме́ни",
       "tr": "chuchvara (pelmen)",
+      "en": "pelmeni (dumplings)",
       "a1": [
         "Я хочу пельмени.",
         "Men chuchvara xohlayman."
@@ -1583,6 +1628,7 @@
       "g": "m",
       "st": "бар",
       "tr": "bar",
+      "en": "bar",
       "a1": [
         "Бар уже закрыт.",
         "Bar allaqachon yopiq."
@@ -1616,6 +1662,7 @@
       "g": "f",
       "st": "шаурма́",
       "tr": "shaurma",
+      "en": "shawarma",
       "a1": [
         "Шаурма на вынос, пожалуйста.",
         "Shaurma olib ketishga, iltimos."
@@ -1649,6 +1696,7 @@
       "g": "m",
       "st": "шве́дский стол",
       "tr": "shved stoli (bufet)",
+      "en": "buffet",
       "a1": [
         "Завтрак — шведский стол.",
         "Nonushta — shved stoli."
@@ -1682,6 +1730,7 @@
       "g": "m",
       "st": "блин",
       "tr": "quymoq (blin)",
+      "en": "pancake, crepe",
       "a1": [
         "На завтрак у нас блины.",
         "Nonushtaga quymoq bor."
@@ -1715,6 +1764,7 @@
       "g": "m",
       "st": "омле́т",
       "tr": "omlet",
+      "en": "omelet",
       "a1": [
         "Я буду омлет.",
         "Men omlet olaman."
@@ -1748,6 +1798,7 @@
       "g": "m",
       "st": "бутербро́д",
       "tr": "buterbrod",
+      "en": "sandwich",
       "a1": [
         "Дайте бутерброд с сыром.",
         "Pishloqli buterbrod bering."
@@ -1781,6 +1832,7 @@
       "g": "m",
       "st": "аппети́т",
       "tr": "ishtaha",
+      "en": "appetite",
       "a1": [
         "У меня хороший аппетит.",
         "Ishtaham yaxshi."
@@ -1813,6 +1865,7 @@
       "p": "phrase",
       "st": "де́тское меню́",
       "tr": "bolalar menyusi",
+      "en": "kids' menu",
       "a1": [
         "У вас есть детское меню?",
         "Sizda bolalar menyusi bormi?"
@@ -1846,6 +1899,7 @@
       "g": "m",
       "st": "шеф-по́вар",
       "tr": "bosh oshpaz",
+      "en": "chef, head cook",
       "a1": [
         "Шеф-повар готовит плов.",
         "Bosh oshpaz palov tayyorlayapti."
@@ -1879,6 +1933,7 @@
       "g": "n",
       "st": "заведе́ние",
       "tr": "maskan (kafe, restoran)",
+      "en": "establishment, place",
       "a1": [
         "Это хорошее заведение.",
         "Bu yaxshi maskan."
@@ -1912,6 +1967,7 @@
       "g": "m",
       "st": "буфе́т",
       "tr": "bufet",
+      "en": "buffet, refreshment counter",
       "a1": [
         "В театре есть буфет.",
         "Teatrda bufet bor."
@@ -1945,6 +2001,7 @@
       "g": "m",
       "st": "би́знес-ланч",
       "tr": "biznes-lanch (arzon tushlik)",
+      "en": "business lunch, lunch special",
       "a1": [
         "Бизнес-ланч стоит недорого.",
         "Biznes-lanch arzon turadi."
@@ -1978,6 +2035,7 @@
       "g": "n",
       "st": "пе́рвое",
       "tr": "birinchi taom (suyuq ovqat)",
+      "en": "first course (soup)",
       "a1": [
         "На первое у нас борщ.",
         "Birinchi taomga bizda borsh."
@@ -2011,6 +2069,7 @@
       "g": "n",
       "st": "второ́е",
       "tr": "ikkinchi taom (asosiy ovqat)",
+      "en": "main course, second course",
       "a1": [
         "На второе я возьму котлету.",
         "Ikkinchi taomga kotlet olaman."
@@ -2044,6 +2103,7 @@
       "g": "n",
       "st": "основно́е блю́до",
       "tr": "asosiy taom",
+      "en": "main dish",
       "a1": [
         "Мы заказали основное блюдо.",
         "Biz asosiy taomni buyurtma qildik."
@@ -2077,6 +2137,7 @@
       "g": "n",
       "st": "горя́чее",
       "tr": "issiq taom",
+      "en": "hot dish",
       "a1": [
         "Горячее будет через десять минут.",
         "Issiq taom o'n daqiqadan keyin bo'ladi."
@@ -2110,6 +2171,7 @@
       "g": "m",
       "st": "кокте́йль",
       "tr": "kokteyl",
+      "en": "cocktail",
       "a1": [
         "Я хочу молочный коктейль.",
         "Men sutli kokteyl xohlayman."
@@ -2143,6 +2205,7 @@
       "g": "m",
       "st": "капучи́но",
       "tr": "kapuchino",
+      "en": "cappuccino",
       "a1": [
         "Один капучино, пожалуйста.",
         "Bitta kapuchino, iltimos."
@@ -2176,6 +2239,7 @@
       "g": "m",
       "st": "ла́тте",
       "tr": "latte",
+      "en": "latte",
       "a1": [
         "Она пьёт латте.",
         "U latte ichyapti."
@@ -2209,6 +2273,7 @@
       "g": "m",
       "st": "эспре́ссо",
       "tr": "espresso",
+      "en": "espresso",
       "a1": [
         "Мне маленький эспрессо, пожалуйста.",
         "Menga kichkina espresso, iltimos."
@@ -2242,6 +2307,7 @@
       "g": "m",
       "st": "стейк",
       "tr": "steyk",
+      "en": "steak",
       "a1": [
         "Я заказал стейк.",
         "Men steyk buyurtma qildim."
@@ -2275,6 +2341,7 @@
       "g": "m",
       "st": "гриль",
       "tr": "gril",
+      "en": "grill",
       "a1": [
         "Рыба на гриле очень вкусная.",
         "Grilda pishgan baliq juda mazali."
@@ -2308,6 +2375,7 @@
       "g": "m",
       "st": "вегетариа́нец",
       "tr": "vegetarian",
+      "en": "vegetarian",
       "a1": [
         "Мой друг — вегетарианец.",
         "Do'stim — vegetarian."
@@ -2341,6 +2409,7 @@
       "g": "m",
       "st": "зал",
       "tr": "zal",
+      "en": "dining room, hall",
       "a1": [
         "В зале много людей.",
         "Zalda odamlar ko'p."
@@ -2373,6 +2442,7 @@
       "p": "phrase",
       "st": "оста́вить чаевы́е",
       "tr": "choychaqa qoldirmoq",
+      "en": "to leave a tip",
       "a1": [
         "Мы оставили чаевые официанту.",
         "Biz ofitsiantga choychaqa qoldirdik."
@@ -2406,6 +2476,7 @@
       "g": "f",
       "st": "атмосфе́ра",
       "tr": "muhit",
+      "en": "atmosphere",
       "a1": [
         "Здесь приятная атмосфера.",
         "Bu yerda yoqimli muhit bor."
@@ -2439,6 +2510,7 @@
       "g": "m",
       "st": "о́тзыв",
       "tr": "fikr, sharh",
+      "en": "review, feedback",
       "a1": [
         "Я написал хороший отзыв.",
         "Men yaxshi sharh yozdim."
@@ -2472,6 +2544,7 @@
       "g": "f",
       "st": "салфе́тка",
       "tr": "salfetka",
+      "en": "napkin",
       "a1": [
         "Дайте салфетку, пожалуйста.",
         "Salfetka bering, iltimos."
@@ -2505,6 +2578,7 @@
       "g": "f",
       "st": "ска́терть",
       "tr": "dasturxon",
+      "en": "tablecloth",
       "a1": [
         "На столе белая скатерть.",
         "Stolda oq dasturxon bor."
@@ -2538,6 +2612,7 @@
       "g": "f",
       "st": "зубочи́стка",
       "tr": "tish kavlagich",
+      "en": "toothpick",
       "a1": [
         "Здесь есть зубочистки?",
         "Bu yerda tish kavlagich bormi?"
@@ -2571,6 +2646,7 @@
       "g": "m",
       "st": "бу́ргер",
       "tr": "burger",
+      "en": "burger",
       "a1": [
         "Я хочу бургер.",
         "Men burger xohlayman."
@@ -2606,6 +2682,7 @@
       "g": "m",
       "st": "хот-до́г",
       "tr": "hot-dog",
+      "en": "hot dog",
       "a1": [
         "Сын ест хот-дог.",
         "O'g'lim hot-dog yeyapti."
@@ -2639,6 +2716,7 @@
       "g": "m",
       "st": "ролл",
       "tr": "roll (sushi)",
+      "en": "sushi roll",
       "a1": [
         "Мы заказали роллы.",
         "Biz rollar buyurtma qildik."
@@ -2672,6 +2750,7 @@
       "g": "m",
       "st": "фастфу́д",
       "tr": "fastfud, tez tayyor ovqat",
+      "en": "fast food",
       "a1": [
         "Фастфуд вреден для здоровья.",
         "Fastfud sog'liqqa zararli."
@@ -2705,6 +2784,7 @@
       "g": "f",
       "st": "заку́сочная",
       "tr": "tamaddixona",
+      "en": "diner, eatery",
       "a1": [
         "Рядом есть закусочная.",
         "Yaqinda tamaddixona bor."
@@ -2738,6 +2818,7 @@
       "g": "m",
       "st": "банке́т",
       "tr": "banket, ziyofat",
+      "en": "banquet",
       "a1": [
         "Банкет будет в ресторане.",
         "Banket restoranda bo'ladi."
@@ -2771,6 +2852,7 @@
       "g": "f",
       "st": "сервиро́вка",
       "tr": "dasturxon bezatish",
+      "en": "table setting",
       "a1": [
         "Здесь красивая сервировка.",
         "Bu yerda dasturxon chiroyli bezatilgan."
@@ -2804,6 +2886,7 @@
       "g": "f",
       "st": "доба́вка",
       "tr": "qo'shimcha porsiya",
+      "en": "second helping",
       "a1": [
         "Можно мне добавку?",
         "Menga yana solib bera olasizmi?"
@@ -2837,6 +2920,7 @@
       "g": "pl",
       "st": "спаге́тти",
       "tr": "spagetti",
+      "en": "spaghetti",
       "a1": [
         "Я люблю спагетти.",
         "Men spagettini yaxshi ko'raman."
@@ -2870,6 +2954,7 @@
       "g": "f",
       "st": "па́ста",
       "tr": "pasta (makaron taomi)",
+      "en": "pasta",
       "a1": [
         "Паста с курицей очень вкусная.",
         "Tovuqli pasta juda mazali."
@@ -2903,6 +2988,7 @@
       "g": "n",
       "st": "пюре́",
       "tr": "pyure",
+      "en": "mashed potatoes, puree",
       "a1": [
         "Котлету с пюре, пожалуйста.",
         "Pyure bilan kotlet, iltimos."
@@ -2936,6 +3022,7 @@
       "g": "f",
       "st": "отбивна́я",
       "tr": "otbivnoy (urib yumshatilgan go'sht)",
+      "en": "chop, cutlet (pounded)",
       "a1": [
         "Отбивная очень мягкая.",
         "Otbivnoy juda yumshoq."
@@ -2969,6 +3056,7 @@
       "g": "n",
       "st": "рагу́",
       "tr": "ragu, dimlama",
+      "en": "stew, ragout",
       "a1": [
         "Сегодня у нас овощное рагу.",
         "Bugun bizda sabzavotli dimlama."
@@ -3002,6 +3090,7 @@
       "g": "n",
       "st": "жарко́е",
       "tr": "qovurdoq",
+      "en": "roast, braised meat",
       "a1": [
         "Жаркое подают в горшочке.",
         "Qovurdoq sopol idishda tortiladi."
@@ -3035,6 +3124,7 @@
       "g": "m",
       "st": "се́рвис",
       "tr": "servis, xizmat",
+      "en": "service",
       "a1": [
         "Здесь отличный сервис.",
         "Bu yerda xizmat a'lo."
@@ -3070,6 +3160,7 @@
       "g": "pl",
       "st": "на́ггетсы",
       "tr": "naggets",
+      "en": "nuggets",
       "a1": [
         "Дети заказали наггетсы.",
         "Bolalar naggets buyurtma qilishdi."
@@ -3102,6 +3193,7 @@
       "p": "phrase",
       "st": "ко́фе с собо́й",
       "tr": "olib ketish uchun qahva",
+      "en": "coffee to go",
       "a1": [
         "Мне кофе с собой.",
         "Menga olib ketish uchun qahva."
@@ -3134,6 +3226,7 @@
       "p": "phrase",
       "st": "ко́фе с молоко́м",
       "tr": "sutli qahva",
+      "en": "coffee with milk",
       "a1": [
         "Я пью кофе с молоком.",
         "Men sutli qahva ichaman."
@@ -3166,6 +3259,7 @@
       "p": "phrase",
       "st": "чай с лимо́ном",
       "tr": "limonli choy",
+      "en": "tea with lemon",
       "a1": [
         "Мне чай с лимоном.",
         "Menga limonli choy."
@@ -3198,6 +3292,7 @@
       "p": "phrase",
       "st": "сто́лик на двои́х",
       "tr": "ikki kishilik stol",
+      "en": "table for two",
       "a1": [
         "Нам нужен столик на двоих.",
         "Bizga ikki kishilik stol kerak."
@@ -3230,6 +3325,7 @@
       "p": "phrase",
       "st": "блю́до дня",
       "tr": "kun taomi",
+      "en": "dish of the day",
       "a1": [
         "Какое сегодня блюдо дня?",
         "Bugun kun taomi qanaqa?"
@@ -3262,6 +3358,7 @@
       "p": "adjective",
       "st": "зарезерви́рованный",
       "tr": "band qilingan, oldindan buyurtma qilingan",
+      "en": "reserved",
       "a1": [
         "Этот столик зарезервирован.",
         "Bu stol band qilingan."
@@ -3294,6 +3391,7 @@
       "p": "verb",
       "st": "заказа́ть",
       "tr": "buyurtma qilmoq",
+      "en": "to order",
       "a1": [
         "Я заказал пиццу.",
         "Men pitsa buyurtma qildim."
@@ -3345,6 +3443,7 @@
       "p": "verb",
       "st": "принести́",
       "tr": "olib kelmoq",
+      "en": "to bring",
       "a1": [
         "Принесите меню, пожалуйста.",
         "Menyuni olib keling, iltimos."
@@ -3396,6 +3495,7 @@
       "p": "verb",
       "st": "посове́товать",
       "tr": "maslahat bermoq",
+      "en": "to advise, to recommend",
       "a1": [
         "Что вы посоветуете?",
         "Nimani maslahat berasiz?"
@@ -3447,6 +3547,7 @@
       "p": "verb",
       "st": "подожда́ть",
       "tr": "kutib turmoq",
+      "en": "to wait",
       "a1": [
         "Подождите минуту, пожалуйста.",
         "Bir daqiqa kutib turing, iltimos."
@@ -3498,7 +3599,8 @@
     "советовать": {
       "p": "verb",
       "st": "сове́товать",
-      "tr": "maslahat bermoq"
+      "tr": "maslahat bermoq",
+      "en": "to advise"
     }
   }
 }

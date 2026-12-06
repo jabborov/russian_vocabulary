@@ -9,6 +9,7 @@
       "p": "numeral",
       "st": "ноль",
       "tr": "nol",
+      "en": "zero",
       "a1": [
         "На улице ноль градусов.",
         "Tashqarida nol daraja."
@@ -41,6 +42,7 @@
       "p": "numeral",
       "st": "оди́н",
       "tr": "bir, bitta",
+      "en": "one",
       "a1": [
         "У меня один брат.",
         "Mening bitta akam bor."
@@ -73,6 +75,7 @@
       "p": "numeral",
       "st": "два",
       "tr": "ikki, ikkita",
+      "en": "two",
       "a1": [
         "Дай мне два яблока.",
         "Menga ikkita olma ber."
@@ -105,6 +108,7 @@
       "p": "numeral",
       "st": "три",
       "tr": "uch, uchta",
+      "en": "three",
       "a1": [
         "У него три сына.",
         "Uning uchta o'g'li bor."
@@ -137,6 +141,7 @@
       "p": "numeral",
       "st": "четы́ре",
       "tr": "to'rt, to'rtta",
+      "en": "four",
       "a1": [
         "В комнате четыре окна.",
         "Xonada to'rtta deraza bor."
@@ -169,6 +174,7 @@
       "p": "numeral",
       "st": "пять",
       "tr": "besh",
+      "en": "five",
       "a1": [
         "Я работаю пять дней.",
         "Men besh kun ishlayman."
@@ -201,6 +207,7 @@
       "p": "numeral",
       "st": "шесть",
       "tr": "olti",
+      "en": "six",
       "a1": [
         "Сейчас шесть часов.",
         "Hozir soat olti."
@@ -233,6 +240,7 @@
       "p": "numeral",
       "st": "семь",
       "tr": "yetti",
+      "en": "seven",
       "a1": [
         "В неделе семь дней.",
         "Haftada yetti kun bor."
@@ -265,6 +273,7 @@
       "p": "numeral",
       "st": "во́семь",
       "tr": "sakkiz",
+      "en": "eight",
       "a1": [
         "Урок начинается в восемь.",
         "Dars soat sakkizda boshlanadi."
@@ -297,6 +306,7 @@
       "p": "numeral",
       "st": "де́вять",
       "tr": "to'qqiz",
+      "en": "nine",
       "a1": [
         "Моей сестре девять лет.",
         "Singlim to'qqiz yoshda."
@@ -329,6 +339,7 @@
       "p": "numeral",
       "st": "де́сять",
       "tr": "o'n",
+      "en": "ten",
       "a1": [
         "Я считаю до десяти.",
         "Men o'ngacha sanayman."
@@ -361,6 +372,7 @@
       "p": "numeral",
       "st": "оди́ннадцать",
       "tr": "o'n bir",
+      "en": "eleven",
       "a1": [
         "Ему одиннадцать лет.",
         "U o'n bir yoshda."
@@ -393,6 +405,7 @@
       "p": "numeral",
       "st": "двена́дцать",
       "tr": "o'n ikki",
+      "en": "twelve",
       "a1": [
         "В году двенадцать месяцев.",
         "Yilda o'n ikki oy bor."
@@ -425,6 +438,7 @@
       "p": "numeral",
       "st": "пятна́дцать",
       "tr": "o'n besh",
+      "en": "fifteen",
       "a1": [
         "В классе пятнадцать учеников.",
         "Sinfda o'n besh o'quvchi bor."
@@ -457,6 +471,7 @@
       "p": "numeral",
       "st": "два́дцать",
       "tr": "yigirma",
+      "en": "twenty",
       "a1": [
         "Мне двадцать лет.",
         "Men yigirma yoshdaman."
@@ -489,6 +504,7 @@
       "p": "numeral",
       "st": "три́дцать",
       "tr": "o'ttiz",
+      "en": "thirty",
       "a1": [
         "В месяце тридцать дней.",
         "Oyda o'ttiz kun bor."
@@ -521,6 +537,7 @@
       "p": "numeral",
       "st": "со́рок",
       "tr": "qirq",
+      "en": "forty",
       "a1": [
         "Папе сорок лет.",
         "Dadam qirq yoshda."
@@ -553,6 +570,7 @@
       "p": "numeral",
       "st": "пятьдеся́т",
       "tr": "ellik",
+      "en": "fifty",
       "a1": [
         "Это стоит пятьдесят рублей.",
         "Bu ellik rubl turadi."
@@ -585,6 +603,7 @@
       "p": "numeral",
       "st": "сто",
       "tr": "yuz",
+      "en": "one hundred",
       "a1": [
         "Здесь сто человек.",
         "Bu yerda yuz kishi bor."
@@ -617,6 +636,7 @@
       "p": "numeral",
       "st": "ты́сяча",
       "tr": "ming",
+      "en": "thousand",
       "a1": [
         "Билет стоит тысячу рублей.",
         "Chipta ming rubl turadi."
@@ -649,6 +669,7 @@
       "p": "numeral",
       "st": "миллио́н",
       "tr": "million",
+      "en": "million",
       "a1": [
         "В Ташкенте три миллиона человек.",
         "Toshkentda uch million kishi yashaydi."
@@ -681,6 +702,7 @@
       "p": "numeral",
       "st": "пе́рвый",
       "tr": "birinchi",
+      "en": "first",
       "a1": [
         "Это мой первый урок.",
         "Bu mening birinchi darsim."
@@ -715,6 +737,7 @@
       "p": "numeral",
       "st": "второ́й",
       "tr": "ikkinchi",
+      "en": "second",
       "a1": [
         "Я живу на втором этаже.",
         "Men ikkinchi qavatda yashayman."
@@ -747,6 +770,7 @@
       "p": "numeral",
       "st": "тре́тий",
       "tr": "uchinchi",
+      "en": "third",
       "a1": [
         "Он третий в очереди.",
         "U navbatda uchinchi."
@@ -779,6 +803,7 @@
       "p": "numeral",
       "st": "четвёртый",
       "tr": "to'rtinchi",
+      "en": "fourth",
       "a1": [
         "Мы живём на четвёртом этаже.",
         "Biz to'rtinchi qavatda yashaymiz."
@@ -811,6 +836,7 @@
       "p": "numeral",
       "st": "пя́тый",
       "tr": "beshinchi",
+      "en": "fifth",
       "a1": [
         "Это пятый день недели.",
         "Bu haftaning beshinchi kuni."
@@ -843,6 +869,7 @@
       "p": "numeral",
       "st": "деся́тый",
       "tr": "o'ninchi",
+      "en": "tenth",
       "a1": [
         "Сегодня десятое мая.",
         "Bugun o'ninchi may."
@@ -875,6 +902,7 @@
       "p": "adjective",
       "st": "после́дний",
       "tr": "oxirgi",
+      "en": "last",
       "a1": [
         "Это последний автобус.",
         "Bu oxirgi avtobus."
@@ -910,6 +938,7 @@
       "g": "n",
       "st": "число́",
       "tr": "son; sana",
+      "en": "number, date",
       "a1": [
         "Назови любое число.",
         "Istalgan sonni ayt."
@@ -943,6 +972,7 @@
       "g": "f",
       "st": "ци́фра",
       "tr": "raqam",
+      "en": "digit, figure",
       "a1": [
         "Напиши цифру пять.",
         "Besh raqamini yoz."
@@ -976,6 +1006,7 @@
       "g": "m",
       "st": "но́мер",
       "tr": "raqam, nomer",
+      "en": "number",
       "a1": [
         "Какой у тебя номер телефона?",
         "Telefon raqaming qanday?"
@@ -1009,6 +1040,7 @@
       "g": "n",
       "st": "коли́чество",
       "tr": "miqdor, son",
+      "en": "quantity, amount",
       "a1": [
         "Количество мест — двадцать.",
         "Joylar soni — yigirma."
@@ -1042,6 +1074,7 @@
       "g": "f",
       "st": "полови́на",
       "tr": "yarim, yarmi",
+      "en": "half",
       "a1": [
         "Я съел половину торта.",
         "Men tortning yarmini yedim."
@@ -1075,6 +1108,7 @@
       "g": "f",
       "st": "че́тверть",
       "tr": "chorak",
+      "en": "quarter",
       "a1": [
         "Четверть часа — это пятнадцать минут.",
         "Chorak soat — bu o'n besh daqiqa."
@@ -1108,6 +1142,7 @@
       "g": "f",
       "st": "па́ра",
       "tr": "juft",
+      "en": "pair",
       "a1": [
         "У меня новая пара обуви.",
         "Menda yangi bir juft poyabzal bor."
@@ -1141,6 +1176,7 @@
       "g": "f",
       "st": "шту́ка",
       "tr": "dona",
+      "en": "piece, item",
       "a1": [
         "Дайте три штуки, пожалуйста.",
         "Iltimos, uch dona bering."
@@ -1174,6 +1210,7 @@
       "g": "m",
       "st": "кусо́к",
       "tr": "bo'lak",
+      "en": "piece",
       "a1": [
         "Дай мне кусок хлеба.",
         "Menga bir bo'lak non ber."
@@ -1207,6 +1244,7 @@
       "g": "m",
       "st": "килогра́мм",
       "tr": "kilogramm",
+      "en": "kilogram",
       "a1": [
         "Дайте килограмм сахара.",
         "Bir kilogramm shakar bering."
@@ -1240,6 +1278,7 @@
       "g": "m",
       "st": "грамм",
       "tr": "gramm",
+      "en": "gram",
       "a1": [
         "Здесь сто граммов сыра.",
         "Bu yerda yuz gramm pishloq bor."
@@ -1273,6 +1312,7 @@
       "g": "m",
       "st": "литр",
       "tr": "litr",
+      "en": "liter",
       "a1": [
         "Я пью литр воды.",
         "Men bir litr suv ichaman."
@@ -1306,6 +1346,7 @@
       "g": "m",
       "st": "метр",
       "tr": "metr",
+      "en": "meter",
       "a1": [
         "Это всего один метр.",
         "Bu atigi bir metr."
@@ -1339,6 +1380,7 @@
       "g": "m",
       "st": "киломе́тр",
       "tr": "kilometr",
+      "en": "kilometer",
       "a1": [
         "До школы один километр.",
         "Maktabgacha bir kilometr."
@@ -1372,6 +1414,7 @@
       "g": "m",
       "st": "сантиме́тр",
       "tr": "santimetr",
+      "en": "centimeter",
       "a1": [
         "Это десять сантиметров.",
         "Bu o'n santimetr."
@@ -1405,6 +1448,7 @@
       "g": "m",
       "st": "проце́нт",
       "tr": "foiz",
+      "en": "percent",
       "a1": [
         "Я уверен на сто процентов.",
         "Men yuz foiz ishonaman."
@@ -1437,6 +1481,7 @@
       "p": "verb",
       "st": "счита́ть",
       "tr": "sanamoq, hisoblamoq",
+      "en": "to count",
       "a1": [
         "Ребёнок считает до десяти.",
         "Bola o'ngacha sanayapti."
@@ -1488,6 +1533,7 @@
       "p": "verb",
       "st": "добавля́ть",
       "tr": "qo'shmoq",
+      "en": "to add",
       "a1": [
         "Я добавляю сахар в чай.",
         "Men choyga shakar qo'shyapman."
@@ -1539,6 +1585,7 @@
       "p": "verb",
       "st": "дели́ть",
       "tr": "bo'lmoq, taqsimlamoq (qismlarga)",
+      "en": "to divide, to share",
       "a1": [
         "Мы делим торт на четыре части.",
         "Biz tortni to'rt qismga bo'lyapmiz."
@@ -1590,6 +1637,7 @@
       "p": "verb",
       "st": "ве́сить",
       "tr": "og'irligi … bo'lmoq",
+      "en": "to weigh",
       "a1": [
         "Сумка весит два килограмма.",
         "Sumkaning og'irligi ikki kilogramm."
@@ -1667,6 +1715,7 @@
       "p": "verb",
       "st": "измеря́ть",
       "tr": "o'lchamoq",
+      "en": "to measure",
       "a1": [
         "Я измеряю комнату.",
         "Men xonani o'lchayapman."
@@ -1718,6 +1767,7 @@
       "p": "adverb",
       "st": "мно́го",
       "tr": "ko'p",
+      "en": "a lot, many, much",
       "a1": [
         "У меня много друзей.",
         "Mening do'stlarim ko'p."
@@ -1752,6 +1802,7 @@
       "p": "adverb",
       "st": "ма́ло",
       "tr": "kam, oz",
+      "en": "little, few",
       "a1": [
         "У нас мало времени.",
         "Bizda vaqt kam."
@@ -1786,6 +1837,7 @@
       "p": "numeral",
       "st": "не́сколько",
       "tr": "bir nechta",
+      "en": "several, a few",
       "a1": [
         "Дай мне несколько яблок.",
         "Menga bir nechta olma ber."
@@ -1818,6 +1870,7 @@
       "p": "adverb",
       "st": "немно́го",
       "tr": "ozgina, biroz",
+      "en": "a little, a bit",
       "a1": [
         "Дай мне немного воды.",
         "Menga ozgina suv ber."
@@ -1852,6 +1905,7 @@
       "p": "adverb",
       "st": "бо́льше",
       "tr": "ko'proq",
+      "en": "more",
       "a1": [
         "Мне нужно больше времени.",
         "Menga ko'proq vaqt kerak."
@@ -1886,6 +1940,7 @@
       "p": "adverb",
       "st": "ме́ньше",
       "tr": "kamroq",
+      "en": "less, fewer",
       "a1": [
         "Ешь меньше сладкого.",
         "Shirinlikni kamroq ye."
@@ -1920,6 +1975,7 @@
       "p": "numeral",
       "st": "трина́дцать",
       "tr": "o'n uch",
+      "en": "thirteen",
       "a1": [
         "Мне тринадцать лет.",
         "Men o'n uch yoshdaman."
@@ -1952,6 +2008,7 @@
       "p": "numeral",
       "st": "четы́рнадцать",
       "tr": "o'n to'rt",
+      "en": "fourteen",
       "a1": [
         "В классе четырнадцать девочек.",
         "Sinfda o'n to'rtta qiz bor."
@@ -1984,6 +2041,7 @@
       "p": "numeral",
       "st": "шестна́дцать",
       "tr": "o'n olti",
+      "en": "sixteen",
       "a1": [
         "Ей шестнадцать лет.",
         "U o'n olti yoshda."
@@ -2016,6 +2074,7 @@
       "p": "numeral",
       "st": "семна́дцать",
       "tr": "o'n yetti",
+      "en": "seventeen",
       "a1": [
         "Я живу в квартире семнадцать.",
         "Men o'n yettinchi xonadonda yashayman."
@@ -2048,6 +2107,7 @@
       "p": "numeral",
       "st": "восемна́дцать",
       "tr": "o'n sakkiz",
+      "en": "eighteen",
       "a1": [
         "Брату восемнадцать лет.",
         "Akamga o'n sakkiz yosh."
@@ -2080,6 +2140,7 @@
       "p": "numeral",
       "st": "девятна́дцать",
       "tr": "o'n to'qqiz",
+      "en": "nineteen",
       "a1": [
         "Здесь девятнадцать студентов.",
         "Bu yerda o'n to'qqizta talaba bor."
@@ -2112,6 +2173,7 @@
       "p": "numeral",
       "st": "шестьдеся́т",
       "tr": "oltmish",
+      "en": "sixty",
       "a1": [
         "Дедушке шестьдесят лет.",
         "Bobomga oltmish yosh."
@@ -2144,6 +2206,7 @@
       "p": "numeral",
       "st": "се́мьдесят",
       "tr": "yetmish",
+      "en": "seventy",
       "a1": [
         "В книге семьдесят страниц.",
         "Kitobda yetmish sahifa bor."
@@ -2176,6 +2239,7 @@
       "p": "numeral",
       "st": "во́семьдесят",
       "tr": "sakson",
+      "en": "eighty",
       "a1": [
         "Бабушке восемьдесят лет.",
         "Buvimga sakson yosh."
@@ -2208,6 +2272,7 @@
       "p": "numeral",
       "st": "девяно́сто",
       "tr": "to'qson",
+      "en": "ninety",
       "a1": [
         "Он получил девяносто баллов.",
         "U to'qson ball oldi."
@@ -2240,6 +2305,7 @@
       "p": "numeral",
       "st": "две́сти",
       "tr": "ikki yuz",
+      "en": "two hundred",
       "a1": [
         "Это стоит двести рублей.",
         "Bu ikki yuz rubl turadi."
@@ -2272,6 +2338,7 @@
       "p": "numeral",
       "st": "три́ста",
       "tr": "uch yuz",
+      "en": "three hundred",
       "a1": [
         "В школе триста учеников.",
         "Maktabda uch yuz o'quvchi bor."
@@ -2304,6 +2371,7 @@
       "p": "numeral",
       "st": "четы́реста",
       "tr": "to'rt yuz",
+      "en": "four hundred",
       "a1": [
         "До дома четыреста метров.",
         "Uygacha to'rt yuz metr."
@@ -2336,6 +2404,7 @@
       "p": "numeral",
       "st": "пятьсо́т",
       "tr": "besh yuz",
+      "en": "five hundred",
       "a1": [
         "У меня пятьсот рублей.",
         "Menda besh yuz rubl bor."
@@ -2368,6 +2437,7 @@
       "p": "numeral",
       "st": "шестьсо́т",
       "tr": "olti yuz",
+      "en": "six hundred",
       "a1": [
         "В зале шестьсот мест.",
         "Zalda olti yuzta o'rin bor."
@@ -2400,6 +2470,7 @@
       "p": "numeral",
       "st": "семьсо́т",
       "tr": "yetti yuz",
+      "en": "seven hundred",
       "a1": [
         "Книга стоит семьсот рублей.",
         "Kitob yetti yuz rubl turadi."
@@ -2432,6 +2503,7 @@
       "p": "numeral",
       "st": "восемьсо́т",
       "tr": "sakkiz yuz",
+      "en": "eight hundred",
       "a1": [
         "Здесь восемьсот человек.",
         "Bu yerda sakkiz yuz kishi bor."
@@ -2464,6 +2536,7 @@
       "p": "numeral",
       "st": "девятьсо́т",
       "tr": "to'qqiz yuz",
+      "en": "nine hundred",
       "a1": [
         "Этому городу девятьсот лет.",
         "Bu shaharga to'qqiz yuz yil bo'ldi."
@@ -2496,6 +2569,7 @@
       "p": "numeral",
       "st": "миллиа́рд",
       "tr": "milliard",
+      "en": "billion",
       "a1": [
         "В Китае больше миллиарда людей.",
         "Xitoyda bir milliarddan ko'p odam bor."
@@ -2528,6 +2602,7 @@
       "p": "numeral",
       "st": "шесто́й",
       "tr": "oltinchi",
+      "en": "sixth",
       "a1": [
         "Я живу на шестом этаже.",
         "Men oltinchi qavatda yashayman."
@@ -2560,6 +2635,7 @@
       "p": "numeral",
       "st": "седьмо́й",
       "tr": "yettinchi",
+      "en": "seventh",
       "a1": [
         "Мой сын в седьмом классе.",
         "O'g'lim yettinchi sinfda."
@@ -2592,6 +2668,7 @@
       "p": "numeral",
       "st": "восьмо́й",
       "tr": "sakkizinchi",
+      "en": "eighth",
       "a1": [
         "Восьмое марта — праздник.",
         "Sakkizinchi mart — bayram."
@@ -2624,6 +2701,7 @@
       "p": "numeral",
       "st": "девя́тый",
       "tr": "to'qqizinchi",
+      "en": "ninth",
       "a1": [
         "Урок в девятом кабинете.",
         "Dars to'qqizinchi xonada."
@@ -2656,6 +2734,7 @@
       "p": "numeral",
       "st": "оди́ннадцатый",
       "tr": "o'n birinchi",
+      "en": "eleventh",
       "a1": [
         "Он в одиннадцатом классе.",
         "U o'n birinchi sinfda."
@@ -2688,6 +2767,7 @@
       "p": "numeral",
       "st": "двадца́тый",
       "tr": "yigirmanchi",
+      "en": "twentieth",
       "a1": [
         "Сегодня двадцатое мая.",
         "Bugun yigirmanchi may."
@@ -2720,6 +2800,7 @@
       "p": "numeral",
       "st": "со́тый",
       "tr": "yuzinchi",
+      "en": "hundredth",
       "a1": [
         "Это мой сотый урок.",
         "Bu mening yuzinchi darsim."
@@ -2752,6 +2833,7 @@
       "p": "numeral",
       "st": "ты́сячный",
       "tr": "minginchi",
+      "en": "thousandth",
       "a1": [
         "Он наш тысячный покупатель.",
         "U bizning minginchi xaridorimiz."
@@ -2784,6 +2866,7 @@
       "p": "numeral",
       "st": "дво́е",
       "tr": "ikki (kishi), ikkovi",
+      "en": "two (people)",
       "a1": [
         "У нас двое детей.",
         "Bizning ikki farzandimiz bor."
@@ -2816,6 +2899,7 @@
       "p": "numeral",
       "st": "тро́е",
       "tr": "uch (kishi), uchovi",
+      "en": "three (people)",
       "a1": [
         "Нас было трое.",
         "Biz uch kishi edik."
@@ -2848,6 +2932,7 @@
       "p": "numeral",
       "st": "че́тверо",
       "tr": "to'rt (kishi), to'rtovi",
+      "en": "four (people)",
       "a1": [
         "У них четверо детей.",
         "Ularning to'rtta farzandi bor."
@@ -2880,6 +2965,7 @@
       "p": "numeral",
       "st": "о́ба",
       "tr": "ikkalasi, ikkala",
+      "en": "both",
       "a1": [
         "Оба брата учатся в школе.",
         "Ikkala aka-uka maktabda o'qiydi."
@@ -2912,6 +2998,7 @@
       "p": "numeral",
       "st": "полтора́",
       "tr": "bir yarim",
+      "en": "one and a half",
       "a1": [
         "Я ждал полтора часа.",
         "Men bir yarim soat kutdim."
@@ -2945,6 +3032,7 @@
       "g": "m",
       "st": "деся́ток",
       "tr": "o'nta, o'nlik",
+      "en": "ten (a set of ten)",
       "a1": [
         "Купи десяток яиц.",
         "O'nta tuxum sotib ol."
@@ -2978,6 +3066,7 @@
       "g": "f",
       "st": "дю́жина",
       "tr": "dyujina, o'n ikkita",
+      "en": "dozen",
       "a1": [
         "Дюжина — это двенадцать.",
         "Dyujina — bu o'n ikkita."
@@ -3011,6 +3100,7 @@
       "g": "f",
       "st": "со́тня",
       "tr": "yuzta, yuzlik",
+      "en": "a hundred",
       "a1": [
         "Пришли сотни людей.",
         "Yuzlab odamlar keldi."
@@ -3044,6 +3134,7 @@
       "g": "n",
       "st": "мно́жество",
       "tr": "ko'plik, juda ko'p",
+      "en": "a great many, multitude",
       "a1": [
         "В парке множество цветов.",
         "Bog'da juda ko'p gullar bor."
@@ -3077,6 +3168,7 @@
       "g": "n",
       "st": "большинство́",
       "tr": "ko'pchilik",
+      "en": "majority",
       "a1": [
         "Большинство студентов сдали экзамен.",
         "Talabalarning ko'pchiligi imtihon topshirdi."
@@ -3111,6 +3203,7 @@
       "p": "adverb",
       "st": "доста́точно",
       "tr": "yetarli, yetarlicha",
+      "en": "enough",
       "a1": [
         "У меня достаточно денег.",
         "Menda yetarlicha pul bor."
@@ -3143,6 +3236,7 @@
       "p": "verb",
       "st": "посчита́ть",
       "tr": "sanab chiqmoq, hisoblamoq",
+      "en": "to count",
       "a1": [
         "Посчитай деньги, пожалуйста.",
         "Iltimos, pulni sanab chiq."
@@ -3195,7 +3289,8 @@
       "p": "noun",
       "g": "n",
       "st": "меньшинство́",
-      "tr": "ozchilik"
+      "tr": "ozchilik",
+      "en": "minority"
     }
   }
 }

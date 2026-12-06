@@ -9,6 +9,7 @@
       "p": "pronoun",
       "st": "я",
       "tr": "men",
+      "en": "I",
       "a1": [
         "Я люблю чай.",
         "Men choyni yaxshi ko'raman."
@@ -41,6 +42,7 @@
       "p": "pronoun",
       "st": "ты",
       "tr": "sen",
+      "en": "you (informal)",
       "a1": [
         "Ты мой друг.",
         "Sen mening do'stimsan."
@@ -73,6 +75,7 @@
       "p": "pronoun",
       "st": "он",
       "tr": "u (erkak)",
+      "en": "he",
       "a1": [
         "Он мой брат.",
         "U mening akam."
@@ -105,6 +108,7 @@
       "p": "pronoun",
       "st": "она́",
       "tr": "u (ayol)",
+      "en": "she",
       "a1": [
         "Она работает в банке.",
         "U bankda ishlaydi."
@@ -137,6 +141,7 @@
       "p": "pronoun",
       "st": "оно́",
       "tr": "u (narsa)",
+      "en": "it",
       "a1": [
         "Это окно. Оно большое.",
         "Bu deraza. U katta."
@@ -169,6 +174,7 @@
       "p": "pronoun",
       "st": "мы",
       "tr": "biz",
+      "en": "we",
       "a1": [
         "Мы живём в Самарканде.",
         "Biz Samarqandda yashaymiz."
@@ -201,6 +207,7 @@
       "p": "pronoun",
       "st": "вы",
       "tr": "siz",
+      "en": "you (polite, plural)",
       "a1": [
         "Вы говорите по-русски?",
         "Siz ruscha gapirasizmi?"
@@ -233,6 +240,7 @@
       "p": "pronoun",
       "st": "они́",
       "tr": "ular",
+      "en": "they",
       "a1": [
         "Они играют в футбол.",
         "Ular futbol o'ynayapti."
@@ -265,6 +273,7 @@
       "p": "pronoun",
       "st": "мой",
       "tr": "mening",
+      "en": "my, mine",
       "a1": [
         "Это мой телефон.",
         "Bu mening telefonim."
@@ -297,6 +306,7 @@
       "p": "pronoun",
       "st": "твой",
       "tr": "sening",
+      "en": "your, yours (informal)",
       "a1": [
         "Твой чай на столе.",
         "Sening choying stol ustida."
@@ -329,6 +339,7 @@
       "p": "pronoun",
       "st": "его́",
       "tr": "uning (erkak)",
+      "en": "his",
       "a1": [
         "Это его машина.",
         "Bu uning mashinasi."
@@ -361,6 +372,7 @@
       "p": "pronoun",
       "st": "её",
       "tr": "uning (ayol)",
+      "en": "her, hers",
       "a1": [
         "Это её сумка.",
         "Bu uning sumkasi."
@@ -393,6 +405,7 @@
       "p": "pronoun",
       "st": "наш",
       "tr": "bizning",
+      "en": "our, ours",
       "a1": [
         "Наш город красивый.",
         "Bizning shahrimiz chiroyli."
@@ -425,6 +438,7 @@
       "p": "pronoun",
       "st": "ваш",
       "tr": "sizning",
+      "en": "your, yours (polite, plural)",
       "a1": [
         "Это ваш билет?",
         "Bu sizning chiptangizmi?"
@@ -457,6 +471,7 @@
       "p": "pronoun",
       "st": "их",
       "tr": "ularning",
+      "en": "their, theirs",
       "a1": [
         "Их дом очень большой.",
         "Ularning uyi juda katta."
@@ -489,6 +504,7 @@
       "p": "pronoun",
       "st": "свой",
       "tr": "o'z",
+      "en": "one's own",
       "a1": [
         "Он любит свою работу.",
         "U o'z ishini yaxshi ko'radi."
@@ -521,6 +537,7 @@
       "p": "pronoun",
       "st": "э́тот",
       "tr": "bu",
+      "en": "this",
       "a1": [
         "Этот стол новый.",
         "Bu stol yangi."
@@ -555,6 +572,7 @@
       "p": "pronoun",
       "st": "тот",
       "tr": "u, ana u",
+      "en": "that",
       "a1": [
         "Тот дом очень старый.",
         "Ana u uy juda eski."
@@ -589,6 +607,7 @@
       "p": "pronoun",
       "st": "тако́й",
       "tr": "shunday, shunaqa",
+      "en": "such, so",
       "a1": [
         "Он такой добрый!",
         "U shunday mehribon!"
@@ -621,6 +640,7 @@
       "p": "pronoun",
       "st": "э́то",
       "tr": "bu",
+      "en": "this, it",
       "a1": [
         "Это моя сестра.",
         "Bu mening singlim."
@@ -653,6 +673,7 @@
       "p": "pronoun",
       "st": "себя́",
       "tr": "o'zini, o'zi",
+      "en": "oneself",
       "a1": [
         "Он любит только себя.",
         "U faqat o'zini yaxshi ko'radi."
@@ -685,6 +706,7 @@
       "p": "pronoun",
       "st": "сам",
       "tr": "o'zi",
+      "en": "-self (myself, himself...)",
       "a1": [
         "Я сделаю это сам.",
         "Men buni o'zim qilaman."
@@ -717,6 +739,7 @@
       "p": "pronoun",
       "st": "никто́",
       "tr": "hech kim",
+      "en": "nobody, no one",
       "a1": [
         "Никто не знает.",
         "Hech kim bilmaydi."
@@ -751,6 +774,7 @@
       "p": "pronoun",
       "st": "ничего́",
       "tr": "hech narsa",
+      "en": "nothing",
       "a1": [
         "Я ничего не вижу.",
         "Men hech narsani ko'rmayapman."
@@ -785,6 +809,7 @@
       "p": "adverb",
       "st": "нигде́",
       "tr": "hech qayerda",
+      "en": "nowhere",
       "a1": [
         "Ключей нигде нет.",
         "Kalitlar hech qayerda yo'q."
@@ -819,6 +844,7 @@
       "p": "adverb",
       "st": "никуда́",
       "tr": "hech qayerga",
+      "en": "nowhere (direction)",
       "a1": [
         "Я никуда не иду.",
         "Men hech qayerga bormayman."
@@ -851,6 +877,7 @@
       "p": "pronoun",
       "st": "никако́й",
       "tr": "hech qanday",
+      "en": "no, not any",
       "a1": [
         "У меня нет никаких проблем.",
         "Mening hech qanday muammoim yo'q."
@@ -883,6 +910,7 @@
       "p": "pronoun",
       "st": "ниче́й",
       "tr": "hech kimniki",
+      "en": "nobody's",
       "a1": [
         "Эта собака ничья.",
         "Bu it hech kimniki emas."
@@ -915,6 +943,7 @@
       "p": "pronoun",
       "st": "кто-то",
       "tr": "kimdir",
+      "en": "someone",
       "a1": [
         "Там кто-то есть.",
         "U yerda kimdir bor."
@@ -949,6 +978,7 @@
       "p": "pronoun",
       "st": "что-то",
       "tr": "nimadir",
+      "en": "something",
       "a1": [
         "Я хочу что-то сказать.",
         "Men nimadir aytmoqchiman."
@@ -983,6 +1013,7 @@
       "p": "pronoun",
       "st": "како́й-то",
       "tr": "qandaydir, allaqanday",
+      "en": "some, some kind of",
       "a1": [
         "Тебе звонил какой-то человек.",
         "Senga qandaydir odam qo'ng'iroq qildi."
@@ -1015,6 +1046,7 @@
       "p": "adverb",
       "st": "где-то",
       "tr": "qayerdadir",
+      "en": "somewhere",
       "a1": [
         "Мои ключи где-то здесь.",
         "Kalitlarim shu yerda qayerdadir."
@@ -1047,6 +1079,7 @@
       "p": "adverb",
       "st": "куда́-то",
       "tr": "qayergadir",
+      "en": "somewhere (direction)",
       "a1": [
         "Он куда-то ушёл.",
         "U qayergadir ketdi."
@@ -1079,6 +1112,7 @@
       "p": "adverb",
       "st": "почему́-то",
       "tr": "negadir",
+      "en": "for some reason",
       "a1": [
         "Он почему-то не пришёл.",
         "U negadir kelmadi."
@@ -1111,6 +1145,7 @@
       "p": "pronoun",
       "st": "весь",
       "tr": "butun, hamma",
+      "en": "whole, all",
       "a1": [
         "Я работал весь день.",
         "Men kun bo'yi ishladim."
@@ -1143,6 +1178,7 @@
       "p": "pronoun",
       "st": "ка́ждый",
       "tr": "har bir",
+      "en": "each, every",
       "a1": [
         "Я гуляю каждый день.",
         "Men har kuni sayr qilaman."
@@ -1175,6 +1211,7 @@
       "p": "pronoun",
       "st": "друго́й",
       "tr": "boshqa",
+      "en": "other, another",
       "a1": [
         "У меня другой вопрос.",
         "Mening boshqa savolim bor."
@@ -1207,6 +1244,7 @@
       "p": "pronoun",
       "st": "любо́й",
       "tr": "istalgan, har qanday",
+      "en": "any",
       "a1": [
         "Звони в любое время.",
         "Istalgan vaqtda qo'ng'iroq qil."
@@ -1239,6 +1277,7 @@
       "p": "pronoun",
       "st": "друг дру́га",
       "tr": "bir-birini",
+      "en": "each other",
       "a1": [
         "Мы любим друг друга.",
         "Biz bir-birimizni yaxshi ko'ramiz."
@@ -1271,6 +1310,7 @@
       "p": "pronoun",
       "st": "кто",
       "tr": "kim",
+      "en": "who",
       "a1": [
         "Кто твой учитель?",
         "Sening o'qituvching kim?"
@@ -1303,6 +1343,7 @@
       "p": "pronoun",
       "st": "что",
       "tr": "nima",
+      "en": "what",
       "a1": [
         "Что ты делаешь?",
         "Sen nima qilyapsan?"
@@ -1335,6 +1376,7 @@
       "p": "adverb",
       "st": "где",
       "tr": "qayerda",
+      "en": "where",
       "a1": [
         "Где ты живёшь?",
         "Sen qayerda yashaysan?"
@@ -1367,6 +1409,7 @@
       "p": "adverb",
       "st": "куда́",
       "tr": "qayerga",
+      "en": "where (to)",
       "a1": [
         "Куда ты идёшь?",
         "Sen qayerga ketyapsan?"
@@ -1399,6 +1442,7 @@
       "p": "adverb",
       "st": "отку́да",
       "tr": "qayerdan",
+      "en": "where from",
       "a1": [
         "Откуда вы приехали?",
         "Siz qayerdan keldingiz?"
@@ -1431,6 +1475,7 @@
       "p": "adverb",
       "st": "когда́",
       "tr": "qachon",
+      "en": "when",
       "a1": [
         "Когда начинается урок?",
         "Dars qachon boshlanadi?"
@@ -1463,6 +1508,7 @@
       "p": "adverb",
       "st": "почему́",
       "tr": "nega, nima uchun",
+      "en": "why",
       "a1": [
         "Почему ты не спишь?",
         "Nega uxlamayapsan?"
@@ -1497,6 +1543,7 @@
       "p": "adverb",
       "st": "заче́м",
       "tr": "nimaga, nima uchun",
+      "en": "what for, why",
       "a1": [
         "Зачем ты это купил?",
         "Buni nimaga sotib olding?"
@@ -1531,6 +1578,7 @@
       "p": "adverb",
       "st": "как",
       "tr": "qanday, qanday qilib",
+      "en": "how",
       "a1": [
         "Как тебя зовут?",
         "Isming nima?"
@@ -1563,6 +1611,7 @@
       "p": "pronoun",
       "st": "како́й",
       "tr": "qanday, qaysi",
+      "en": "what, which",
       "a1": [
         "Какой твой любимый цвет?",
         "Sening sevimli ranging qaysi?"
@@ -1595,6 +1644,7 @@
       "p": "pronoun",
       "st": "чей",
       "tr": "kimning",
+      "en": "whose",
       "a1": [
         "Чей это телефон?",
         "Bu kimning telefoni?"
@@ -1627,6 +1677,7 @@
       "p": "pronoun",
       "st": "кото́рый",
       "tr": "qaysi; -gan (bog'lovchi olmosh)",
+      "en": "which, who, that",
       "a1": [
         "Вот книга, которую я читаю.",
         "Mana men o'qiyotgan kitob."
@@ -1659,6 +1710,7 @@
       "p": "pronoun",
       "st": "ничто́",
       "tr": "hech narsa",
+      "en": "nothing",
       "a1": [
         "Ничто не помогло.",
         "Hech narsa yordam bermadi."
@@ -1693,6 +1745,7 @@
       "p": "pronoun",
       "st": "кто́-нибудь",
       "tr": "kimdir, biror kishi",
+      "en": "anyone, someone",
       "a1": [
         "Кто-нибудь знает ответ?",
         "Kimdir javobni biladimi?"
@@ -1725,6 +1778,7 @@
       "p": "pronoun",
       "st": "что́-нибудь",
       "tr": "biror narsa",
+      "en": "anything, something",
       "a1": [
         "Хочешь что-нибудь выпить?",
         "Biror narsa ichishni xohlaysanmi?"
@@ -1757,6 +1811,7 @@
       "p": "pronoun",
       "st": "како́й-нибудь",
       "tr": "biror, qandaydir",
+      "en": "any, some",
       "a1": [
         "Дай мне какую-нибудь книгу.",
         "Menga biror kitob ber."
@@ -1789,6 +1844,7 @@
       "p": "pronoun",
       "st": "че́й-нибудь",
       "tr": "birovning, kimningdir",
+      "en": "anyone's, somebody's",
       "a1": [
         "Возьми чей-нибудь зонт.",
         "Birovning soyabonini ol."
@@ -1821,6 +1877,7 @@
       "p": "adverb",
       "st": "где́-нибудь",
       "tr": "biror joyda",
+      "en": "somewhere, anywhere",
       "a1": [
         "Давай поедим где-нибудь.",
         "Keling, biror joyda ovqatlanaylik."
@@ -1853,6 +1910,7 @@
       "p": "adverb",
       "st": "куда́-нибудь",
       "tr": "biror joyga",
+      "en": "somewhere, anywhere (direction)",
       "a1": [
         "Летом поедем куда-нибудь.",
         "Yozda biror joyga boramiz."
@@ -1885,6 +1943,7 @@
       "p": "adverb",
       "st": "когда́-нибудь",
       "tr": "qachondir, biror kun",
+      "en": "ever, someday",
       "a1": [
         "Ты когда-нибудь был в Москве?",
         "Sen qachondir Moskvada bo'lganmisan?"
@@ -1917,6 +1976,7 @@
       "p": "adverb",
       "st": "ка́к-нибудь",
       "tr": "bir amallab, qandaydir yo'l bilan",
+      "en": "somehow",
       "a1": [
         "Я как-нибудь сделаю это.",
         "Men buni bir amallab qilaman."
@@ -1949,6 +2009,7 @@
       "p": "pronoun",
       "st": "кто́-либо",
       "tr": "kimdir, biror kishi",
+      "en": "anyone",
       "a1": [
         "Кто-либо может помочь?",
         "Biror kishi yordam bera oladimi?"
@@ -1983,6 +2044,7 @@
       "p": "pronoun",
       "st": "что́-либо",
       "tr": "biror narsa",
+      "en": "anything",
       "a1": [
         "Он не сказал что-либо новое.",
         "U biror yangi narsa aytmadi."
@@ -2017,6 +2079,7 @@
       "p": "adverb",
       "st": "когда́-то",
       "tr": "bir vaqtlar",
+      "en": "once, at one time",
       "a1": [
         "Когда-то здесь был лес.",
         "Bir vaqtlar bu yerda o'rmon bor edi."
@@ -2049,6 +2112,7 @@
       "p": "adverb",
       "st": "ка́к-то",
       "tr": "qandaydir, negadir; bir kuni",
+      "en": "somehow, once",
       "a1": [
         "Как-то раз я его видел.",
         "Bir kuni men uni ko'rdim."
@@ -2081,6 +2145,7 @@
       "p": "pronoun",
       "st": "ко́е-что",
       "tr": "bir narsa",
+      "en": "something (specific)",
       "a1": [
         "Я хочу кое-что сказать.",
         "Men bir narsa aytmoqchiman."
@@ -2113,6 +2178,7 @@
       "p": "pronoun",
       "st": "ко́е-кто",
       "tr": "ba'zi kishilar, kimdir",
+      "en": "someone, some people",
       "a1": [
         "Кое-кто уже пришёл.",
         "Ba'zilar allaqachon keldi."
@@ -2145,6 +2211,7 @@
       "p": "pronoun",
       "st": "неко́торый",
       "tr": "ba'zi, ayrim",
+      "en": "some, certain",
       "a1": [
         "Некоторые люди любят зиму.",
         "Ba'zi odamlar qishni yaxshi ko'radi."
@@ -2177,6 +2244,7 @@
       "p": "pronoun",
       "st": "всё",
       "tr": "hamma narsa, hammasi",
+      "en": "everything, all",
       "a1": [
         "Я всё понял.",
         "Men hammasini tushundim."
@@ -2211,6 +2279,7 @@
       "p": "pronoun",
       "st": "вся́кий",
       "tr": "har qanday, har xil",
+      "en": "any, every kind of",
       "a1": [
         "Всякий человек хочет счастья.",
         "Har qanday odam baxtni xohlaydi."
@@ -2245,6 +2314,7 @@
       "p": "pronoun",
       "st": "ино́й",
       "tr": "boshqa, o'zga",
+      "en": "other, different",
       "a1": [
         "У меня иное мнение.",
         "Mening boshqacha fikrim bor."
@@ -2279,6 +2349,7 @@
       "p": "pronoun",
       "st": "са́мый",
       "tr": "eng; xuddi o'sha",
+      "en": "the most, the very",
       "a1": [
         "Это самый большой дом.",
         "Bu eng katta uy."
@@ -2311,6 +2382,7 @@
       "p": "pronoun",
       "st": "не́чего",
       "tr": "hech narsa yo'q (qilishga, aytishga)",
+      "en": "nothing (to do, to say)",
       "a1": [
         "Мне нечего делать.",
         "Menga qiladigan ish yo'q."
@@ -2343,6 +2415,7 @@
       "p": "adverb",
       "st": "не́когда",
       "tr": "vaqt yo'q",
+      "en": "no time",
       "a1": [
         "Мне некогда отдыхать.",
         "Menga dam olishga vaqt yo'q."
@@ -2375,6 +2448,7 @@
       "p": "adverb",
       "st": "не́где",
       "tr": "hech joy yo'q",
+      "en": "nowhere (to), no place",
       "a1": [
         "Здесь негде сесть.",
         "Bu yerda o'tiradigan joy yo'q."
@@ -2407,6 +2481,7 @@
       "p": "pronoun",
       "st": "чей-то",
       "tr": "kimningdir",
+      "en": "someone's",
       "a1": [
         "Это чей-то телефон.",
         "Bu kimningdir telefoni."
@@ -2439,6 +2514,7 @@
       "p": "adverb",
       "st": "отку́да-то",
       "tr": "qayerdandir",
+      "en": "from somewhere",
       "a1": [
         "Откуда-то слышна музыка.",
         "Qayerdandir musiqa eshitilyapti."
@@ -2471,6 +2547,7 @@
       "p": "adverb",
       "st": "ника́к",
       "tr": "hech qanday, sira",
+      "en": "in no way, not at all",
       "a1": [
         "Я никак не могу понять.",
         "Men sira tushuna olmayapman."
@@ -2503,6 +2580,7 @@
       "p": "adverb",
       "st": "отчего́",
       "tr": "nega, nimadan",
+      "en": "why, for what reason",
       "a1": [
         "Отчего ты плачешь?",
         "Nega yig'layapsan?"
@@ -2537,6 +2615,7 @@
       "p": "adverb",
       "st": "наско́лько",
       "tr": "qanchalik",
+      "en": "how much, to what extent",
       "a1": [
         "Насколько это важно?",
         "Bu qanchalik muhim?"
@@ -2569,6 +2648,7 @@
       "p": "pronoun",
       "st": "тако́й же",
       "tr": "xuddi shunday",
+      "en": "the same, just like",
       "a1": [
         "У меня такой же телефон.",
         "Menda ham xuddi shunday telefon bor."
@@ -2601,6 +2681,7 @@
       "p": "pronoun",
       "st": "тот же",
       "tr": "xuddi o'sha",
+      "en": "the same",
       "a1": [
         "Он сидит на том же месте.",
         "U o'sha joyda o'tiribdi."
@@ -2633,6 +2714,7 @@
       "p": "phrase",
       "st": "что случи́лось",
       "tr": "nima bo'ldi",
+      "en": "what happened",
       "a1": [
         "Что случилось с тобой?",
         "Senga nima bo'ldi?"
@@ -2665,6 +2747,7 @@
       "p": "phrase",
       "st": "что тако́е",
       "tr": "... nima, nima o'zi",
+      "en": "what is",
       "a1": [
         "Что такое счастье?",
         "Baxt nima?"
@@ -2697,6 +2780,7 @@
       "p": "phrase",
       "st": "кто э́то",
       "tr": "bu kim",
+      "en": "who is this",
       "a1": [
         "Кто это на фото?",
         "Suratdagi bu kim?"
@@ -2729,6 +2813,7 @@
       "p": "phrase",
       "st": "что э́то",
       "tr": "bu nima",
+      "en": "what is this",
       "a1": [
         "Что это у тебя?",
         "Senda bu nima?"
@@ -2761,6 +2846,7 @@
       "p": "phrase",
       "st": "для чего́",
       "tr": "nima uchun",
+      "en": "what for, for what purpose",
       "a1": [
         "Для чего нужен этот ключ?",
         "Bu kalit nima uchun kerak?"
@@ -2795,6 +2881,7 @@
       "p": "phrase",
       "st": "в чём де́ло",
       "tr": "gap nimada",
+      "en": "what's the matter",
       "a1": [
         "В чём дело, Анна?",
         "Gap nimada, Anna?"
@@ -2827,6 +2914,7 @@
       "p": "pronoun",
       "st": "не́кого",
       "tr": "hech kim yo'q",
+      "en": "no one (to)",
       "a1": [
         "Мне некого спросить.",
         "Men so'raydigan hech kim yo'q."
@@ -2859,6 +2947,7 @@
       "p": "phrase",
       "st": "ка́ким о́бразом",
       "tr": "qanday qilib",
+      "en": "how, in what way",
       "a1": [
         "Каким образом ты это сделал?",
         "Buni qanday qilib qilding?"
@@ -2893,6 +2982,7 @@
       "p": "phrase",
       "st": "что за",
       "tr": "qanday, bu qanaqa",
+      "en": "what kind of",
       "a1": [
         "Что за шум на улице?",
         "Ko'chada bu qanaqa shovqin?"
@@ -2925,6 +3015,7 @@
       "p": "phrase",
       "st": "как до́лго",
       "tr": "qancha vaqt",
+      "en": "how long",
       "a1": [
         "Как долго ты ждал?",
         "Qancha vaqt kutding?"
@@ -2957,6 +3048,7 @@
       "p": "phrase",
       "st": "кто тако́й",
       "tr": "kim u, kim o'zi",
+      "en": "who is",
       "a1": [
         "Кто такой этот человек?",
         "Bu odam kim o'zi?"
@@ -2989,6 +3081,7 @@
       "p": "phrase",
       "st": "почему́ нет",
       "tr": "nega endi yo'q, bo'pti",
+      "en": "why not",
       "a1": [
         "Пойдём в кино? Почему нет?",
         "Kinoga boramizmi? Nega endi yo'q?"
@@ -3021,7 +3114,8 @@
     "везде": {
       "p": "adverb",
       "st": "везде́",
-      "tr": "hamma joyda"
+      "tr": "hamma joyda",
+      "en": "everywhere"
     }
   }
 }

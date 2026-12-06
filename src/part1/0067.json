@@ -10,6 +10,7 @@
       "g": "n",
       "st": "положе́ние",
       "tr": "holat, joylashuv",
+      "en": "position",
       "a1": [
         "Измени положение тела.",
         "Tana holatini o'zgartir."
@@ -43,6 +44,7 @@
       "g": "n",
       "st": "расположе́ние",
       "tr": "joylashuv",
+      "en": "location, layout",
       "a1": [
         "Мне нравится расположение квартиры.",
         "Menga kvartiraning joylashuvi yoqadi."
@@ -76,6 +78,7 @@
       "g": "n",
       "st": "местоположе́ние",
       "tr": "joylashuv, turgan joy",
+      "en": "location, whereabouts",
       "a1": [
         "Отправь мне своё местоположение.",
         "Menga joylashuvingni yubor."
@@ -109,6 +112,7 @@
       "g": "n",
       "st": "направле́ние",
       "tr": "yo'nalish",
+      "en": "direction",
       "a1": [
         "Мы идём в правильном направлении.",
         "Biz to'g'ri yo'nalishda ketyapmiz."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "обра́тная сторона́",
       "tr": "orqa tomon, teskari tomon",
+      "en": "back, reverse side",
       "a1": [
         "Пиши на обратной стороне.",
         "Orqa tomoniga yoz."
@@ -175,6 +180,7 @@
       "g": "pl",
       "st": "сто́роны све́та",
       "tr": "dunyo tomonlari",
+      "en": "cardinal directions",
       "a1": [
         "Назови четыре стороны света.",
         "To'rtta dunyo tomonini ayt."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "середи́на",
       "tr": "o'rta",
+      "en": "middle",
       "a1": [
         "Стол стоит в середине комнаты.",
         "Stol xonaning o'rtasida turibdi."
@@ -243,6 +250,7 @@
       "g": "m",
       "st": "край",
       "tr": "chet, qirg'oq",
+      "en": "edge",
       "a1": [
         "Не стой на краю.",
         "Chetda turma."
@@ -278,6 +286,7 @@
       "g": "m",
       "st": "верх",
       "tr": "tepa, yuqori qism",
+      "en": "top",
       "a1": [
         "Верх коробки открыт.",
         "Qutining tepasi ochiq."
@@ -313,6 +322,7 @@
       "g": "m",
       "st": "низ",
       "tr": "past, pastki qism",
+      "en": "bottom",
       "a1": [
         "Низ стены грязный.",
         "Devorning pasti iflos."
@@ -348,6 +358,7 @@
       "g": "m",
       "st": "бок",
       "tr": "yon, biqin",
+      "en": "side",
       "a1": [
         "Он спит на боку.",
         "U yonboshlab uxlaydi."
@@ -381,6 +392,7 @@
       "g": "m",
       "st": "ориенти́р",
       "tr": "mo'ljal",
+      "en": "landmark",
       "a1": [
         "Мечеть — хороший ориентир.",
         "Masjid — yaxshi mo'ljal."
@@ -414,6 +426,7 @@
       "g": "f",
       "st": "окре́стность",
       "tr": "atrof, tevarak",
+      "en": "surroundings, vicinity",
       "a1": [
         "Окрестности города очень красивые.",
         "Shahar atrofi juda chiroyli."
@@ -447,6 +460,7 @@
       "g": "f",
       "st": "зо́на",
       "tr": "zona, hudud",
+      "en": "zone, area",
       "a1": [
         "Это зона отдыха.",
         "Bu dam olish zonasi."
@@ -480,6 +494,7 @@
       "g": "f",
       "st": "пози́ция",
       "tr": "pozitsiya, o'rin",
+      "en": "position",
       "a1": [
         "Займи свою позицию.",
         "O'z o'rningni egalla."
@@ -513,6 +528,7 @@
       "g": "pl",
       "st": "координа́ты",
       "tr": "koordinatalar",
+      "en": "coordinates",
       "a1": [
         "Запиши координаты места.",
         "Joyning koordinatalarini yozib ol."
@@ -546,6 +562,7 @@
       "g": "n",
       "st": "основа́ние",
       "tr": "asos, tag",
+      "en": "base",
       "a1": [
         "Основание башни широкое.",
         "Minoraning asosi keng."
@@ -579,6 +596,7 @@
       "g": "n",
       "st": "дно",
       "tr": "tub",
+      "en": "bottom (of water)",
       "a1": [
         "Я вижу дно реки.",
         "Men daryoning tubini ko'ryapman."
@@ -612,6 +630,7 @@
       "g": "m",
       "st": "фон",
       "tr": "fon, orqa ko'rinish",
+      "en": "background",
       "a1": [
         "Мы сделали фото на фоне гор.",
         "Biz tog'lar fonida surat oldik."
@@ -645,6 +664,7 @@
       "g": "m",
       "st": "се́веро-за́пад",
       "tr": "shimoli-g'arb",
+      "en": "northwest",
       "a1": [
         "Город на северо-западе.",
         "Shahar shimoli-g'arbda."
@@ -680,6 +700,7 @@
       "g": "m",
       "st": "се́веро-восто́к",
       "tr": "shimoli-sharq",
+      "en": "northeast",
       "a1": [
         "Ветер дует с северо-востока.",
         "Shamol shimoli-sharqdan esyapti."
@@ -715,6 +736,7 @@
       "g": "m",
       "st": "ю́го-за́пад",
       "tr": "janubi-g'arb",
+      "en": "southwest",
       "a1": [
         "Деревня на юго-западе.",
         "Qishloq janubi-g'arbda."
@@ -750,6 +772,7 @@
       "g": "m",
       "st": "ю́го-восто́к",
       "tr": "janubi-sharq",
+      "en": "southeast",
       "a1": [
         "Мы едем на юго-восток.",
         "Biz janubi-sharqqa ketyapmiz."
@@ -784,6 +807,7 @@
       "p": "adjective",
       "st": "пра́вый",
       "tr": "o'ng",
+      "en": "right",
       "a1": [
         "Дай правую руку.",
         "O'ng qo'lingni ber."
@@ -818,6 +842,7 @@
       "p": "adjective",
       "st": "ле́вый",
       "tr": "chap",
+      "en": "left",
       "a1": [
         "Левая дверь открыта.",
         "Chap eshik ochiq."
@@ -852,6 +877,7 @@
       "p": "adjective",
       "st": "далёкий",
       "tr": "uzoq, olis",
+      "en": "distant, far",
       "a1": [
         "Это далёкая страна.",
         "Bu uzoq mamlakat."
@@ -888,6 +914,7 @@
       "p": "adjective",
       "st": "да́льний",
       "tr": "olis, uzoqdagi",
+      "en": "far, faraway",
       "a1": [
         "Мы едем в дальний город.",
         "Biz olis shaharga ketyapmiz."
@@ -924,6 +951,7 @@
       "p": "adjective",
       "st": "бли́жний",
       "tr": "yaqindagi",
+      "en": "near, nearby",
       "a1": [
         "Мы пошли в ближний парк.",
         "Biz yaqindagi bog'ga bordik."
@@ -958,6 +986,7 @@
       "p": "adjective",
       "st": "отдалённый",
       "tr": "olis, chekka",
+      "en": "remote",
       "a1": [
         "Он живёт в отдалённой деревне.",
         "U olis qishloqda yashaydi."
@@ -992,6 +1021,7 @@
       "p": "adjective",
       "st": "пере́дний",
       "tr": "old, oldingi",
+      "en": "front",
       "a1": [
         "Сядь на переднее сиденье.",
         "Oldingi o'rindiqqa o'tir."
@@ -1026,6 +1056,7 @@
       "p": "adjective",
       "st": "за́дний",
       "tr": "orqa, orqadagi",
+      "en": "back, rear",
       "a1": [
         "Задняя дверь закрыта.",
         "Orqa eshik yopiq."
@@ -1060,6 +1091,7 @@
       "p": "adjective",
       "st": "ве́рхний",
       "tr": "yuqori, ustki",
+      "en": "upper, top",
       "a1": [
         "Книга на верхней полке.",
         "Kitob yuqori tokchada."
@@ -1094,6 +1126,7 @@
       "p": "adjective",
       "st": "ни́жний",
       "tr": "pastki, quyi",
+      "en": "lower, bottom",
       "a1": [
         "Обувь на нижней полке.",
         "Poyabzal pastki tokchada."
@@ -1128,6 +1161,7 @@
       "p": "adjective",
       "st": "боково́й",
       "tr": "yon, yondagi",
+      "en": "side",
       "a1": [
         "Выход через боковую дверь.",
         "Chiqish yon eshikdan."
@@ -1160,6 +1194,7 @@
       "p": "adjective",
       "st": "вну́тренний",
       "tr": "ichki",
+      "en": "inner, internal",
       "a1": [
         "Это внутренний двор.",
         "Bu ichki hovli."
@@ -1194,6 +1229,7 @@
       "p": "adjective",
       "st": "вне́шний",
       "tr": "tashqi",
+      "en": "outer, external",
       "a1": [
         "Внешняя стена белая.",
         "Tashqi devor oq."
@@ -1230,6 +1266,7 @@
       "p": "adjective",
       "st": "нару́жный",
       "tr": "tashqi",
+      "en": "outside, outer",
       "a1": [
         "Наружная дверь железная.",
         "Tashqi eshik temir."
@@ -1266,6 +1303,7 @@
       "p": "adjective",
       "st": "противополо́жный",
       "tr": "qarama-qarshi",
+      "en": "opposite",
       "a1": [
         "Он на противоположной стороне.",
         "U qarama-qarshi tomonda."
@@ -1298,6 +1336,7 @@
       "p": "adjective",
       "st": "углово́й",
       "tr": "burchakdagi",
+      "en": "corner",
       "a1": [
         "Мы живём в угловом доме.",
         "Biz burchakdagi uyda yashaymiz."
@@ -1330,6 +1369,7 @@
       "p": "adjective",
       "st": "кра́йний",
       "tr": "eng chetdagi, chekka",
+      "en": "outermost, end",
       "a1": [
         "Я сижу на крайнем месте.",
         "Men eng chetdagi joyda o'tiraman."
@@ -1362,6 +1402,7 @@
       "p": "adjective",
       "st": "глубо́кий",
       "tr": "chuqur",
+      "en": "deep",
       "a1": [
         "Это глубокое место.",
         "Bu chuqur joy."
@@ -1394,6 +1435,7 @@
       "p": "adverb",
       "st": "спра́ва",
       "tr": "o'ngda, o'ng tomonda",
+      "en": "on the right",
       "a1": [
         "Аптека справа.",
         "Dorixona o'ng tomonda."
@@ -1428,6 +1470,7 @@
       "p": "adverb",
       "st": "сле́ва",
       "tr": "chapda, chap tomonda",
+      "en": "on the left",
       "a1": [
         "Слева большое окно.",
         "Chap tomonda katta deraza."
@@ -1462,6 +1505,7 @@
       "p": "adverb",
       "st": "впра́во",
       "tr": "o'ngga",
+      "en": "to the right",
       "a1": [
         "Посмотри вправо.",
         "O'ngga qara."
@@ -1498,6 +1542,7 @@
       "p": "adverb",
       "st": "вле́во",
       "tr": "chapga",
+      "en": "to the left",
       "a1": [
         "Машина повернула влево.",
         "Mashina chapga burildi."
@@ -1534,6 +1579,7 @@
       "p": "adverb",
       "st": "вперёд",
       "tr": "oldinga",
+      "en": "forward",
       "a1": [
         "Идите вперёд.",
         "Oldinga yuring."
@@ -1568,6 +1614,7 @@
       "p": "adverb",
       "st": "наза́д",
       "tr": "orqaga",
+      "en": "back, backward",
       "a1": [
         "Не смотри назад.",
         "Orqaga qarama."
@@ -1602,6 +1649,7 @@
       "p": "adverb",
       "st": "наве́рх",
       "tr": "yuqoriga, tepaga",
+      "en": "up, upstairs",
       "a1": [
         "Поднимись наверх.",
         "Yuqoriga chiq."
@@ -1638,6 +1686,7 @@
       "p": "adverb",
       "st": "вверху́",
       "tr": "yuqorida, tepada",
+      "en": "above, at the top",
       "a1": [
         "Вверху висит лампа.",
         "Tepada chiroq osilib turibdi."
@@ -1674,6 +1723,7 @@
       "p": "adverb",
       "st": "све́рху",
       "tr": "yuqoridan, tepadan",
+      "en": "from above",
       "a1": [
         "Сверху видно весь город.",
         "Tepadan butun shahar ko'rinadi."
@@ -1708,6 +1758,7 @@
       "p": "adverb",
       "st": "сни́зу",
       "tr": "pastdan",
+      "en": "from below",
       "a1": [
         "Снизу дом кажется большим.",
         "Pastdan uy katta ko'rinadi."
@@ -1742,6 +1793,7 @@
       "p": "adverb",
       "st": "спе́реди",
       "tr": "oldida, old tomonda",
+      "en": "in front",
       "a1": [
         "Спереди сидит водитель.",
         "Oldinda haydovchi o'tiradi."
@@ -1776,6 +1828,7 @@
       "p": "adverb",
       "st": "сза́ди",
       "tr": "orqada, orqa tomonda",
+      "en": "behind, at the back",
       "a1": [
         "Сзади сидят дети.",
         "Orqada bolalar o'tiribdi."
@@ -1810,6 +1863,7 @@
       "p": "adverb",
       "st": "впереди́",
       "tr": "oldinda",
+      "en": "ahead",
       "a1": [
         "Впереди большая река.",
         "Oldinda katta daryo bor."
@@ -1844,6 +1898,7 @@
       "p": "adverb",
       "st": "позади́",
       "tr": "orqada, ortda",
+      "en": "behind",
       "a1": [
         "Дом остался позади.",
         "Uy ortda qoldi."
@@ -1880,6 +1935,7 @@
       "p": "adverb",
       "st": "сбо́ку",
       "tr": "yonda, yon tomonda",
+      "en": "at the side",
       "a1": [
         "Вход сбоку.",
         "Kirish yon tomonda."
@@ -1912,6 +1968,7 @@
       "p": "adverb",
       "st": "внутри́",
       "tr": "ichida, ichkarida",
+      "en": "inside",
       "a1": [
         "Внутри тепло.",
         "Ichkarida issiq."
@@ -1946,6 +2003,7 @@
       "p": "adverb",
       "st": "снару́жи",
       "tr": "tashqarida",
+      "en": "outside",
       "a1": [
         "Снаружи холодно.",
         "Tashqarida sovuq."
@@ -1980,6 +2038,7 @@
       "p": "adverb",
       "st": "внутрь",
       "tr": "ichkariga",
+      "en": "inside (direction)",
       "a1": [
         "Заходи внутрь.",
         "Ichkariga kir."
@@ -2014,6 +2073,7 @@
       "p": "adverb",
       "st": "нару́жу",
       "tr": "tashqariga",
+      "en": "outside (direction), out",
       "a1": [
         "Кошка вышла наружу.",
         "Mushuk tashqariga chiqdi."
@@ -2048,6 +2108,7 @@
       "p": "adverb",
       "st": "изнутри́",
       "tr": "ichkaridan",
+      "en": "from inside",
       "a1": [
         "Дверь закрыта изнутри.",
         "Eshik ichkaridan yopilgan."
@@ -2082,6 +2143,7 @@
       "p": "adverb",
       "st": "круго́м",
       "tr": "atrofda, hamma yoqda",
+      "en": "all around",
       "a1": [
         "Кругом было тихо.",
         "Atrof jimjit edi."
@@ -2116,6 +2178,7 @@
       "p": "adverb",
       "st": "напро́тив",
       "tr": "qarshisida, ro'parasida",
+      "en": "opposite",
       "a1": [
         "Школа прямо напротив.",
         "Maktab naq ro'parada."
@@ -2148,6 +2211,7 @@
       "p": "adverb",
       "st": "посереди́не",
       "tr": "o'rtada",
+      "en": "in the middle",
       "a1": [
         "Посередине стоит стол.",
         "O'rtada stol turibdi."
@@ -2180,6 +2244,7 @@
       "p": "adverb",
       "st": "поблизо́сти",
       "tr": "yaqin atrofda",
+      "en": "nearby",
       "a1": [
         "Поблизости есть кафе.",
         "Yaqin atrofda kafe bor."
@@ -2216,6 +2281,7 @@
       "p": "adverb",
       "st": "неподалёку",
       "tr": "yaqinda, uzoq emas joyda",
+      "en": "not far away",
       "a1": [
         "Мы живём неподалёку.",
         "Biz yaqin joyda yashaymiz."
@@ -2250,6 +2316,7 @@
       "p": "adverb",
       "st": "недалеко́",
       "tr": "uzoq emas, yaqin",
+      "en": "not far",
       "a1": [
         "Вокзал недалеко.",
         "Vokzal uzoq emas."
@@ -2286,6 +2353,7 @@
       "p": "adverb",
       "st": "вблизи́",
       "tr": "yaqindan, yaqinda",
+      "en": "close up, nearby",
       "a1": [
         "Вблизи он выглядит старым.",
         "Yaqindan u eski ko'rinadi."
@@ -2320,6 +2388,7 @@
       "p": "adverb",
       "st": "вдали́",
       "tr": "uzoqda",
+      "en": "in the distance",
       "a1": [
         "Вдали видны горы.",
         "Uzoqda tog'lar ko'rinadi."
@@ -2354,6 +2423,7 @@
       "p": "adverb",
       "st": "вдаль",
       "tr": "uzoqqa",
+      "en": "into the distance",
       "a1": [
         "Он смотрит вдаль.",
         "U uzoqqa qarayapti."
@@ -2386,6 +2456,7 @@
       "p": "adverb",
       "st": "издалека́",
       "tr": "uzoqdan",
+      "en": "from afar",
       "a1": [
         "Я вижу тебя издалека.",
         "Men seni uzoqdan ko'ryapman."
@@ -2418,6 +2489,7 @@
       "p": "adverb",
       "st": "отту́да",
       "tr": "u yerdan, o'sha yerdan",
+      "en": "from there",
       "a1": [
         "Он приехал оттуда вчера.",
         "U kecha o'sha yerdan keldi."
@@ -2452,6 +2524,7 @@
       "p": "adverb",
       "st": "отсю́да",
       "tr": "bu yerdan, shu yerdan",
+      "en": "from here",
       "a1": [
         "Отсюда видно море.",
         "Bu yerdan dengiz ko'rinadi."
@@ -2486,6 +2559,7 @@
       "p": "adverb",
       "st": "всю́ду",
       "tr": "hamma joyda",
+      "en": "everywhere",
       "a1": [
         "Всюду лежит снег.",
         "Hamma joyda qor yotibdi."
@@ -2522,6 +2596,7 @@
       "p": "adverb",
       "st": "поперёк",
       "tr": "ko'ndalangiga",
+      "en": "across",
       "a1": [
         "Машина стоит поперёк дороги.",
         "Mashina yo'lga ko'ndalang turibdi."
@@ -2554,6 +2629,7 @@
       "p": "adverb",
       "st": "навстре́чу",
       "tr": "qarshi, ro'paradan",
+      "en": "toward",
       "a1": [
         "Он идёт мне навстречу.",
         "U menga qarab kelyapti."
@@ -2586,6 +2662,7 @@
       "p": "phrase",
       "st": "по часово́й стре́лке",
       "tr": "soat mili bo'ylab",
+      "en": "clockwise",
       "a1": [
         "Поверни ключ по часовой стрелке.",
         "Kalitni soat mili bo'ylab bur."
@@ -2620,6 +2697,7 @@
       "p": "phrase",
       "st": "про́тив часово́й стре́лки",
       "tr": "soat miliga teskari",
+      "en": "counterclockwise",
       "a1": [
         "Иди против часовой стрелки.",
         "Soat miliga teskari yur."
@@ -2654,6 +2732,7 @@
       "p": "verb",
       "st": "указа́ть",
       "tr": "ko'rsatmoq",
+      "en": "to point, to show",
       "a1": [
         "Укажи мне дорогу.",
         "Menga yo'lni ko'rsat."
@@ -2705,6 +2784,7 @@
       "p": "verb",
       "st": "ука́зывать",
       "tr": "ko'rsatmoq",
+      "en": "to point, to show",
       "a1": [
         "Стрелка указывает на юг.",
         "Strelka janubni ko'rsatyapti."
@@ -2756,6 +2836,7 @@
       "p": "verb",
       "st": "ориенти́роваться",
       "tr": "mo'ljal olmoq, yo'lni topa olmoq",
+      "en": "to find one's way",
       "a1": [
         "Я хорошо ориентируюсь здесь.",
         "Men bu yerda yo'lni yaxshi topaman."
@@ -2807,6 +2888,7 @@
       "p": "verb",
       "st": "приближа́ться",
       "tr": "yaqinlashmoq",
+      "en": "to approach",
       "a1": [
         "Поезд приближается к станции.",
         "Poyezd bekatga yaqinlashyapti."
@@ -2860,6 +2942,7 @@
       "p": "verb",
       "st": "прибли́зиться",
       "tr": "yaqinlashmoq",
+      "en": "to approach",
       "a1": [
         "Собака приблизилась ко мне.",
         "It menga yaqinlashdi."
@@ -2911,6 +2994,7 @@
       "p": "verb",
       "st": "удаля́ться",
       "tr": "uzoqlashmoq",
+      "en": "to move away",
       "a1": [
         "Корабль удаляется от берега.",
         "Kema qirg'oqdan uzoqlashyapti."
@@ -2964,6 +3048,7 @@
       "p": "verb",
       "st": "висе́ть",
       "tr": "osilib turmoq",
+      "en": "to hang",
       "a1": [
         "Картина висит на стене.",
         "Rasm devorda osilib turibdi."
@@ -3015,6 +3100,7 @@
       "p": "verb",
       "st": "напра́виться",
       "tr": "yo'l olmoq, yo'naltirmoq",
+      "en": "to head for",
       "a1": [
         "Мы направились к реке.",
         "Biz daryo tomon yo'l oldik."
@@ -3067,6 +3153,7 @@
       "g": "f",
       "st": "даль",
       "tr": "olislik, uzoqlik",
+      "en": "distance, expanse",
       "a1": [
         "Я люблю морскую даль.",
         "Men dengizning olis manzarasini yaxshi ko'raman."
@@ -3100,6 +3187,7 @@
       "g": "m",
       "st": "пере́дний план",
       "tr": "oldingi plan",
+      "en": "foreground",
       "a1": [
         "На переднем плане цветы.",
         "Oldingi planda gullar."
@@ -3135,6 +3223,7 @@
       "g": "m",
       "st": "за́дний план",
       "tr": "orqa plan",
+      "en": "background",
       "a1": [
         "На заднем плане видны горы.",
         "Orqa planda tog'lar ko'rinadi."
@@ -3170,6 +3259,7 @@
       "g": "f",
       "st": "верху́шка",
       "tr": "uchi, tepasi",
+      "en": "top, tip",
       "a1": [
         "Кошка сидит на верхушке дерева.",
         "Mushuk daraxt uchida o'tiribdi."
@@ -3202,6 +3292,7 @@
       "p": "adjective",
       "st": "близлежа́щий",
       "tr": "yaqin atrofdagi",
+      "en": "nearby",
       "a1": [
         "Мы ходим в близлежащий магазин.",
         "Biz yaqin atrofdagi do'konga boramiz."
@@ -3234,6 +3325,7 @@
       "p": "adverb",
       "st": "вдалеке́",
       "tr": "uzoqda",
+      "en": "far away, in the distance",
       "a1": [
         "Вдалеке видна деревня.",
         "Uzoqda qishloq ko'rinadi."
@@ -3270,6 +3362,7 @@
       "p": "adverb",
       "st": "наискосо́к",
       "tr": "qiyalab, diagonal bo'ylab",
+      "en": "diagonally",
       "a1": [
         "Мы пошли через поле наискосок.",
         "Biz daladan qiyalab o'tdik."
@@ -3302,6 +3395,7 @@
       "p": "adverb",
       "st": "вглубь",
       "tr": "ichkariga, chuqurga",
+      "en": "deep into",
       "a1": [
         "Мы пошли вглубь леса.",
         "Biz o'rmon ichkarisiga kirdik."
@@ -3334,6 +3428,7 @@
       "p": "adverb",
       "st": "вбок",
       "tr": "yonga, chetga",
+      "en": "sideways",
       "a1": [
         "Сделай шаг вбок.",
         "Yonga bir qadam qo'y."
@@ -3366,6 +3461,7 @@
       "p": "adverb",
       "st": "вплотну́ю",
       "tr": "yonma-yon, zich",
+      "en": "close together",
       "a1": [
         "Машины стоят вплотную.",
         "Mashinalar zich turibdi."
@@ -3398,6 +3494,7 @@
       "p": "phrase",
       "st": "за́дом наперёд",
       "tr": "teskari (orqasi oldinga)",
+      "en": "back to front",
       "a1": [
         "Ты надел футболку задом наперёд.",
         "Sen futbolkani teskari kiyibsan."
@@ -3430,6 +3527,7 @@
       "p": "phrase",
       "st": "вверх нога́ми",
       "tr": "ostin-ustun, teskari",
+      "en": "upside down",
       "a1": [
         "Картина висит вверх ногами.",
         "Rasm teskari osilgan."
@@ -3462,6 +3560,7 @@
       "p": "adverb",
       "st": "по́одаль",
       "tr": "biroz narida",
+      "en": "at a distance",
       "a1": [
         "Он стоял поодаль.",
         "U biroz narida turdi."
@@ -3494,6 +3593,7 @@
       "p": "adverb",
       "st": "отовсю́ду",
       "tr": "hamma joydan, har yerdan",
+      "en": "from everywhere",
       "a1": [
         "Люди приехали отовсюду.",
         "Odamlar har yerdan kelishdi."
@@ -3526,6 +3626,7 @@
       "p": "phrase",
       "st": "со всех сторо́н",
       "tr": "har tomondan",
+      "en": "from all sides",
       "a1": [
         "Ветер дует со всех сторон.",
         "Shamol har tomondan esyapti."
@@ -3558,6 +3659,7 @@
       "p": "phrase",
       "st": "в стороне́",
       "tr": "chetda, bir chekkada",
+      "en": "aside, off to the side",
       "a1": [
         "Дом стоит в стороне от дороги.",
         "Uy yo'ldan chetda turibdi."
@@ -3590,6 +3692,7 @@
       "p": "phrase",
       "st": "в сто́рону",
       "tr": "chetga, tomonga",
+      "en": "aside, to the side",
       "a1": [
         "Отойди в сторону.",
         "Chetga chiq."
@@ -3622,6 +3725,7 @@
       "p": "adverb",
       "st": "и́здали",
       "tr": "uzoqdan",
+      "en": "from a distance",
       "a1": [
         "Я узнал его издали.",
         "Men uni uzoqdan tanidim."
@@ -3656,6 +3760,7 @@
       "p": "verb",
       "st": "размести́ть",
       "tr": "joylashtirmoq",
+      "en": "to place, to accommodate",
       "a1": [
         "Мы разместили гостей в зале.",
         "Biz mehmonlarni zalga joylashtirdik."
@@ -3707,6 +3812,7 @@
       "p": "verb",
       "st": "размеща́ть",
       "tr": "joylashtirmoq",
+      "en": "to place, to accommodate",
       "a1": [
         "Гостиница размещает туристов.",
         "Mehmonxona sayyohlarni joylashtiradi."
@@ -3758,6 +3864,7 @@
       "p": "verb",
       "st": "направля́ть",
       "tr": "yo'naltirmoq",
+      "en": "to direct",
       "a1": [
         "Полицейский направляет машины.",
         "Politsiyachi mashinalarni yo'naltiryapti."

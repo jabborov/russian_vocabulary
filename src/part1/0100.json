@@ -10,6 +10,7 @@
       "g": "f",
       "st": "певи́ца",
       "tr": "qo'shiqchi (ayol), xonanda ayol",
+      "en": "singer (female)",
       "a1": [
         "Певица поёт очень красиво.",
         "Qo'shiqchi ayol juda chiroyli kuylaydi."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "музыка́нт",
       "tr": "musiqachi, sozanda",
+      "en": "musician",
       "a1": [
         "Мой брат — музыкант.",
         "Akam — musiqachi."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "исполни́тель",
       "tr": "ijrochi",
+      "en": "performer",
       "a1": [
         "Это мой любимый исполнитель.",
         "Bu mening sevimli ijrochim."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "компози́тор",
       "tr": "bastakor",
+      "en": "composer",
       "a1": [
         "Композитор написал новую песню.",
         "Bastakor yangi qo'shiq yozdi."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "дирижёр",
       "tr": "dirijyor",
+      "en": "conductor",
       "a1": [
         "Дирижёр стоит перед оркестром.",
         "Dirijyor orkestr oldida turibdi."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "соли́ст",
       "tr": "yakkaxon ijrochi, solist",
+      "en": "soloist, lead singer",
       "a1": [
         "Солист вышел на сцену.",
         "Solist sahnaga chiqdi."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "соли́стка",
       "tr": "yakkaxon ijrochi (ayol), solistka",
+      "en": "soloist (female), lead singer (female)",
       "a1": [
         "Солистка группы очень молодая.",
         "Guruh solistkasi juda yosh."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "гитари́ст",
       "tr": "gitarachi",
+      "en": "guitarist",
       "a1": [
         "Гитарист играет на сцене.",
         "Gitarachi sahnada chalyapti."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "пиани́ст",
       "tr": "pianinochi, pianist",
+      "en": "pianist",
       "a1": [
         "Пианист играет Моцарта.",
         "Pianist Motsartni chalyapti."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "скрипа́ч",
       "tr": "skripkachi",
+      "en": "violinist",
       "a1": [
         "Скрипач играет очень тихо.",
         "Skripkachi juda sekin chalyapti."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "бараба́нщик",
       "tr": "nog'orachi, barabanchi",
+      "en": "drummer",
       "a1": [
         "Барабанщик играет громко.",
         "Barabanchi baland chalyapti."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "мелома́н",
       "tr": "musiqa ishqibozi",
+      "en": "music lover",
       "a1": [
         "Мой друг — большой меломан.",
         "Do'stim — katta musiqa ishqibozi."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "ро́кер",
       "tr": "rok ijrochisi, rok muxlisi",
+      "en": "rocker",
       "a1": [
         "Мой дядя был рокером.",
         "Amakim rokchi edi."
@@ -439,6 +452,7 @@
       "g": "f",
       "st": "покло́нница",
       "tr": "muxlis (ayol)",
+      "en": "fan (female)",
       "a1": [
         "Она поклонница этого певца.",
         "U bu qo'shiqchining muxlisi."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "медиа́тор",
       "tr": "mediator (gitara chalish uchun plastinka)",
+      "en": "guitar pick, plectrum",
       "a1": [
         "Я потерял медиатор для гитары.",
         "Men gitara mediatorini yo'qotib qo'ydim."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "хор",
       "tr": "xor",
+      "en": "choir",
       "a1": [
         "Дети поют в хоре.",
         "Bolalar xorda kuylaydi."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "анса́мбль",
       "tr": "ansambl",
+      "en": "ensemble",
       "a1": [
         "Ансамбль играет народную музыку.",
         "Ansambl xalq musiqasini chalyapti."
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "дуэ́т",
       "tr": "duet",
+      "en": "duet",
       "a1": [
         "Они поют дуэтом.",
         "Ular duet bo'lib kuylashadi."
@@ -604,6 +622,7 @@
       "g": "f",
       "st": "рок-гру́ппа",
       "tr": "rok guruhi",
+      "en": "rock band",
       "a1": [
         "Мой друг играет в рок-группе.",
         "Do'stim rok guruhida chaladi."
@@ -637,6 +656,7 @@
       "g": "m",
       "st": "бард",
       "tr": "bard, o'z qo'shig'ini gitarada ijro etuvchi",
+      "en": "bard, singer-songwriter",
       "a1": [
         "Бард поёт под гитару.",
         "Bard gitara jo'rligida kuylaydi."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "роя́ль",
       "tr": "royal",
+      "en": "grand piano",
       "a1": [
         "В зале стоит рояль.",
         "Zalda royal turibdi."
@@ -703,6 +724,7 @@
       "g": "n",
       "st": "фортепиа́но",
       "tr": "fortepiano",
+      "en": "piano",
       "a1": [
         "Я учусь играть на фортепиано.",
         "Men fortepiano chalishni o'rganyapman."
@@ -736,6 +758,7 @@
       "g": "f",
       "st": "фле́йта",
       "tr": "fleyta",
+      "en": "flute",
       "a1": [
         "Девочка играет на флейте.",
         "Qizcha fleyta chalyapti."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "саксофони́ст",
       "tr": "saksofonchi",
+      "en": "saxophonist",
       "a1": [
         "Саксофонист играет джаз.",
         "Saksofonchi jaz chalyapti."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "саксофо́н",
       "tr": "saksofon",
+      "en": "saxophone",
       "a1": [
         "Саксофон звучит красиво.",
         "Saksofon chiroyli yangraydi."
@@ -835,6 +860,7 @@
       "g": "m",
       "st": "кларне́т",
       "tr": "klarnet",
+      "en": "clarinet",
       "a1": [
         "Мой сын играет на кларнете.",
         "O'g'lim klarnet chaladi."
@@ -868,6 +894,7 @@
       "g": "m",
       "st": "аккордео́н",
       "tr": "akkordeon",
+      "en": "accordion",
       "a1": [
         "Дедушка играет на аккордеоне.",
         "Bobom akkordeon chaladi."
@@ -901,6 +928,7 @@
       "g": "n",
       "st": "три́о",
       "tr": "trio",
+      "en": "trio",
       "a1": [
         "Трио играет в кафе.",
         "Trio kafeda chalyapti."
@@ -933,6 +961,7 @@
       "p": "adjective",
       "st": "оркестро́вый",
       "tr": "orkestr (...)",
+      "en": "orchestral",
       "a1": [
         "Это оркестровая музыка.",
         "Bu orkestr musiqasi."
@@ -966,6 +995,7 @@
       "g": "f",
       "st": "компози́ция",
       "tr": "kompozitsiya, musiqa asari",
+      "en": "composition, piece",
       "a1": [
         "Это новая композиция группы.",
         "Bu guruhning yangi kompozitsiyasi."
@@ -999,6 +1029,7 @@
       "g": "f",
       "st": "а́рфа",
       "tr": "arfa",
+      "en": "harp",
       "a1": [
         "Арфа — большой инструмент.",
         "Arfa — katta cholg'u."
@@ -1032,6 +1063,7 @@
       "g": "f",
       "st": "виолонче́ль",
       "tr": "violonchel",
+      "en": "cello",
       "a1": [
         "Виолончель звучит низко.",
         "Violonchel past ovozda yangraydi."
@@ -1065,6 +1097,7 @@
       "g": "m",
       "st": "синтеза́тор",
       "tr": "sintezator",
+      "en": "synthesizer",
       "a1": [
         "Я купил новый синтезатор.",
         "Men yangi sintezator sotib oldim."
@@ -1098,6 +1131,7 @@
       "g": "m",
       "st": "бу́бен",
       "tr": "childirma, bubn",
+      "en": "tambourine",
       "a1": [
         "Мальчик бьёт в бубен.",
         "Bola childirma chalyapti."
@@ -1131,6 +1165,7 @@
       "g": "m",
       "st": "дута́р",
       "tr": "dutor",
+      "en": "dutar (Uzbek two-stringed lute)",
       "a1": [
         "Отец играет на дутаре.",
         "Otam dutor chaladi."
@@ -1164,6 +1199,7 @@
       "g": "m",
       "st": "руба́б",
       "tr": "rubob",
+      "en": "rubab (Uzbek lute)",
       "a1": [
         "Рубаб звучит очень красиво.",
         "Rubob juda chiroyli yangraydi."
@@ -1197,6 +1233,7 @@
       "g": "f",
       "st": "дойра́",
       "tr": "doira",
+      "en": "doira (Uzbek frame drum)",
       "a1": [
         "Он хорошо играет на дойре.",
         "U doirani yaxshi chaladi."
@@ -1230,6 +1267,7 @@
       "g": "m",
       "st": "карна́й",
       "tr": "karnay",
+      "en": "karnay (long Uzbek trumpet)",
       "a1": [
         "На свадьбе играет карнай.",
         "To'yda karnay chalinyapti."
@@ -1263,6 +1301,7 @@
       "g": "m",
       "st": "сурна́й",
       "tr": "surnay",
+      "en": "surnay (Uzbek oboe)",
       "a1": [
         "Сурнай звучит громко.",
         "Surnay baland yangraydi."
@@ -1296,6 +1335,7 @@
       "g": "m",
       "st": "чанг",
       "tr": "chang (cholg'u asbob)",
+      "en": "chang (Uzbek hammered dulcimer)",
       "a1": [
         "Моя сестра играет на чанге.",
         "Singlim chang chaladi."
@@ -1329,6 +1369,7 @@
       "g": "m",
       "st": "гиджа́к",
       "tr": "g'ijjak",
+      "en": "gijak (Uzbek spike fiddle)",
       "a1": [
         "Гиджак похож на скрипку.",
         "G'ijjak skripkaga o'xshaydi."
@@ -1362,6 +1403,7 @@
       "g": "m",
       "st": "най",
       "tr": "nay",
+      "en": "nay (flute)",
       "a1": [
         "Старик играет на нае.",
         "Chol nay chalyapti."
@@ -1395,6 +1437,7 @@
       "g": "f",
       "st": "струна́",
       "tr": "tor (cholg'u tori)",
+      "en": "string",
       "a1": [
         "На гитаре шесть струн.",
         "Gitarada oltita tor bor."
@@ -1428,6 +1471,7 @@
       "g": "m",
       "st": "смычо́к",
       "tr": "kamon (skripka kamoni)",
+      "en": "bow",
       "a1": [
         "Возьми смычок в руку.",
         "Kamonni qo'lingga ol."
@@ -1461,6 +1505,7 @@
       "g": "m",
       "st": "вокали́ст",
       "tr": "vokalchi, qo'shiqchi",
+      "en": "vocalist",
       "a1": [
         "Вокалист группы поёт громко.",
         "Guruh vokalchisi baland kuylaydi."
@@ -1494,6 +1539,7 @@
       "g": "f",
       "st": "вокали́стка",
       "tr": "vokalchi (ayol)",
+      "en": "vocalist (female)",
       "a1": [
         "Вокалистка поёт на английском.",
         "Vokalchi qiz ingliz tilida kuylaydi."
@@ -1527,6 +1573,7 @@
       "g": "f",
       "st": "но́та",
       "tr": "nota",
+      "en": "note",
       "a1": [
         "Я знаю все ноты.",
         "Men hamma notalarni bilaman."
@@ -1560,6 +1607,7 @@
       "g": "m",
       "st": "акко́рд",
       "tr": "akkord",
+      "en": "chord",
       "a1": [
         "Это простой аккорд.",
         "Bu oddiy akkord."
@@ -1593,6 +1641,7 @@
       "g": "m",
       "st": "вока́л",
       "tr": "vokal, qo'shiq aytish",
+      "en": "vocals, singing",
       "a1": [
         "Она занимается вокалом.",
         "U vokal bilan shug'ullanadi."
@@ -1626,6 +1675,7 @@
       "g": "m",
       "st": "купле́т",
       "tr": "kuplet, qo'shiq bandi",
+      "en": "verse",
       "a1": [
         "В песне три куплета.",
         "Qo'shiqda uchta band bor."
@@ -1659,6 +1709,7 @@
       "g": "m",
       "st": "припе́в",
       "tr": "naqarot",
+      "en": "chorus, refrain",
       "a1": [
         "Припев очень простой.",
         "Naqarot juda oddiy."
@@ -1692,6 +1743,7 @@
       "g": "f",
       "st": "текст пе́сни",
       "tr": "qo'shiq matni",
+      "en": "lyrics",
       "a1": [
         "Я не знаю текст песни.",
         "Men qo'shiq matnini bilmayman."
@@ -1725,6 +1777,7 @@
       "g": "f",
       "st": "пе́сенка",
       "tr": "qo'shiqcha",
+      "en": "little song, ditty",
       "a1": [
         "Дети поют весёлую песенку.",
         "Bolalar quvnoq qo'shiqcha kuylashyapti."
@@ -1758,6 +1811,7 @@
       "g": "m",
       "st": "рэ́пер",
       "tr": "reper",
+      "en": "rapper",
       "a1": [
         "Этот рэпер очень популярен.",
         "Bu reper juda mashhur."
@@ -1791,6 +1845,7 @@
       "g": "f",
       "st": "наро́дная пе́сня",
       "tr": "xalq qo'shig'i",
+      "en": "folk song",
       "a1": [
         "Это старая народная песня.",
         "Bu eski xalq qo'shig'i."
@@ -1824,6 +1879,7 @@
       "g": "n",
       "st": "карао́ке",
       "tr": "karaoke",
+      "en": "karaoke",
       "a1": [
         "Вечером мы пели караоке.",
         "Kechqurun biz karaoke kuyladik."
@@ -1857,6 +1913,7 @@
       "g": "m",
       "st": "мако́м",
       "tr": "maqom",
+      "en": "maqom (classical Uzbek music)",
       "a1": [
         "Он поёт узбекский маком.",
         "U o'zbek maqomini kuylaydi."
@@ -1890,6 +1947,7 @@
       "g": "m",
       "st": "хит",
       "tr": "xit, mashhur qo'shiq",
+      "en": "hit",
       "a1": [
         "Эта песня — новый хит.",
         "Bu qo'shiq — yangi xit."
@@ -1923,6 +1981,7 @@
       "g": "m",
       "st": "альбо́м",
       "tr": "albom",
+      "en": "album",
       "a1": [
         "Группа выпустила новый альбом.",
         "Guruh yangi albom chiqardi."
@@ -1956,6 +2015,7 @@
       "g": "m",
       "st": "трек",
       "tr": "trek, qo'shiq (yozuv)",
+      "en": "track",
       "a1": [
         "Мне нравится этот трек.",
         "Menga bu trek yoqadi."
@@ -1989,6 +2049,7 @@
       "g": "m",
       "st": "плейли́ст",
       "tr": "pleylist, qo'shiqlar ro'yxati",
+      "en": "playlist",
       "a1": [
         "Это мой плейлист для спорта.",
         "Bu sport uchun pleylistim."
@@ -2022,6 +2083,7 @@
       "g": "m",
       "st": "ка́вер",
       "tr": "kaver, boshqa ijrochi qo'shig'ining yangi ijrosi",
+      "en": "cover (version)",
       "a1": [
         "Они сделали кавер на старую песню.",
         "Ular eski qo'shiqqa kaver qilishdi."
@@ -2055,6 +2117,7 @@
       "g": "f",
       "st": "пласти́нка",
       "tr": "plastinka",
+      "en": "record, vinyl",
       "a1": [
         "У деда много пластинок.",
         "Bobomning plastinkalari ko'p."
@@ -2088,6 +2151,7 @@
       "g": "f",
       "st": "звукоза́пись",
       "tr": "ovoz yozish",
+      "en": "sound recording",
       "a1": [
         "Здесь студия звукозаписи.",
         "Bu yerda ovoz yozish studiyasi."
@@ -2121,6 +2185,7 @@
       "g": "m",
       "st": "репертуа́р",
       "tr": "repertuar",
+      "en": "repertoire",
       "a1": [
         "У певца большой репертуар.",
         "Qo'shiqchining repertuari katta."
@@ -2154,6 +2219,7 @@
       "g": "m",
       "st": "дидже́й",
       "tr": "dijey",
+      "en": "DJ",
       "a1": [
         "Диджей включил весёлую музыку.",
         "Dijey quvnoq musiqa qo'ydi."
@@ -2187,6 +2253,7 @@
       "g": "m",
       "st": "рок",
       "tr": "rok (musiqa)",
+      "en": "rock (music)",
       "a1": [
         "Мой брат любит рок.",
         "Akam rokni yaxshi ko'radi."
@@ -2220,6 +2287,7 @@
       "g": "m",
       "st": "джаз",
       "tr": "jaz",
+      "en": "jazz",
       "a1": [
         "Вечером мы слушали джаз.",
         "Kechqurun biz jaz tingladik."
@@ -2253,6 +2321,7 @@
       "g": "f",
       "st": "поп-му́зыка",
       "tr": "pop musiqa",
+      "en": "pop music",
       "a1": [
         "Сестра слушает поп-музыку.",
         "Opam pop musiqa tinglaydi."
@@ -2286,6 +2355,7 @@
       "g": "m",
       "st": "кварте́т",
       "tr": "kvartet",
+      "en": "quartet",
       "a1": [
         "В квартете четыре музыканта.",
         "Kvartetda to'rtta musiqachi bor."
@@ -2319,6 +2389,7 @@
       "g": "m",
       "st": "рэп",
       "tr": "rep",
+      "en": "rap",
       "a1": [
         "Молодёжь любит рэп.",
         "Yoshlar repni yaxshi ko'radi."
@@ -2352,6 +2423,7 @@
       "g": "f",
       "st": "эстра́да",
       "tr": "estrada",
+      "en": "pop music scene, variety",
       "a1": [
         "Он звезда эстрады.",
         "U estrada yulduzi."
@@ -2385,6 +2457,7 @@
       "g": "m",
       "st": "мю́зикл",
       "tr": "myuzikl",
+      "en": "musical",
       "a1": [
         "Вчера мы смотрели мюзикл.",
         "Kecha biz myuzikl tomosha qildik."
@@ -2418,6 +2491,7 @@
       "g": "n",
       "st": "сопра́но",
       "tr": "soprano",
+      "en": "soprano",
       "a1": [
         "У певицы красивое сопрано.",
         "Qo'shiqchi ayolning sopranosi chiroyli."
@@ -2451,6 +2525,7 @@
       "g": "n",
       "st": "со́ло",
       "tr": "solo, yakkaxon ijro",
+      "en": "solo",
       "a1": [
         "Гитарист играет соло.",
         "Gitarachi solo chalyapti."
@@ -2484,6 +2559,7 @@
       "g": "pl",
       "st": "гастро́ли",
       "tr": "gastrol",
+      "en": "tour",
       "a1": [
         "Группа едет на гастроли.",
         "Guruh gastrolga ketyapti."
@@ -2517,6 +2593,7 @@
       "g": "f",
       "st": "фоногра́мма",
       "tr": "fonogramma",
+      "en": "backing track",
       "a1": [
         "Певец поёт под фонограмму.",
         "Qo'shiqchi fonogramma ostida kuylayapti."
@@ -2550,6 +2627,7 @@
       "g": "f",
       "st": "музыка́льная шко́ла",
       "tr": "musiqa maktabi",
+      "en": "music school",
       "a1": [
         "Сын ходит в музыкальную школу.",
         "O'g'lim musiqa maktabiga qatnaydi."
@@ -2582,6 +2660,7 @@
       "p": "adjective",
       "st": "мелоди́чный",
       "tr": "ohangdor, yoqimli",
+      "en": "melodic, melodious",
       "a1": [
         "У неё мелодичный голос.",
         "Uning ovozi ohangdor."
@@ -2614,6 +2693,7 @@
       "p": "adjective",
       "st": "стру́нный",
       "tr": "torli (cholg'u)",
+      "en": "string, stringed",
       "a1": [
         "Гитара — струнный инструмент.",
         "Gitara — torli cholg'u."
@@ -2646,6 +2726,7 @@
       "p": "adjective",
       "st": "духово́й",
       "tr": "puflab chalinadigan, damli",
+      "en": "wind",
       "a1": [
         "Флейта — духовой инструмент.",
         "Fleyta — damli cholg'u."
@@ -2678,6 +2759,7 @@
       "p": "adjective",
       "st": "уда́рный",
       "tr": "zarbli (cholg'u)",
+      "en": "percussion",
       "a1": [
         "Барабан — ударный инструмент.",
         "Baraban — zarbli cholg'u."
@@ -2710,6 +2792,7 @@
       "p": "adjective",
       "st": "кла́вишный",
       "tr": "klavishli",
+      "en": "keyboard",
       "a1": [
         "Рояль — клавишный инструмент.",
         "Royal — klavishli cholg'u."
@@ -2742,6 +2825,7 @@
       "p": "adjective",
       "st": "вока́льный",
       "tr": "vokal, ashula (...)",
+      "en": "vocal",
       "a1": [
         "Это вокальный конкурс.",
         "Bu vokal tanlovi."
@@ -2774,6 +2858,7 @@
       "p": "adjective",
       "st": "конце́ртный",
       "tr": "konsert (...)",
+      "en": "concert",
       "a1": [
         "Концертный зал очень большой.",
         "Konsert zali juda katta."
@@ -2806,6 +2891,7 @@
       "p": "adjective",
       "st": "джа́зовый",
       "tr": "jaz (...)",
+      "en": "jazz",
       "a1": [
         "Мы были в джазовом клубе.",
         "Biz jaz klubida bo'ldik."
@@ -2838,6 +2924,7 @@
       "p": "adverb",
       "st": "вживу́ю",
       "tr": "jonli (ijroda)",
+      "en": "live",
       "a1": [
         "Группа играет вживую.",
         "Guruh jonli ijroda chalyapti."
@@ -2870,6 +2957,7 @@
       "p": "verb",
       "st": "исполня́ть",
       "tr": "ijro etmoq",
+      "en": "to perform",
       "a1": [
         "Она исполняет старые песни.",
         "U eski qo'shiqlarni ijro etadi."
@@ -2921,6 +3009,7 @@
       "p": "verb",
       "st": "испо́лнить",
       "tr": "ijro etmoq (bir marta)",
+      "en": "to perform",
       "a1": [
         "Он исполнил новую песню.",
         "U yangi qo'shiqni ijro etdi."
@@ -2972,6 +3061,7 @@
       "p": "verb",
       "st": "разу́чивать",
       "tr": "yod olmoq, o'rganmoq (qo'shiq, kuy)",
+      "en": "to learn (a song, a tune)",
       "a1": [
         "Дети разучивают новую песню.",
         "Bolalar yangi qo'shiqni yod olishyapti."
@@ -3023,6 +3113,7 @@
       "p": "verb",
       "st": "разучи́ть",
       "tr": "yod olib bo'lmoq, o'rganib olmoq",
+      "en": "to learn (a song, a tune)",
       "a1": [
         "Я разучил эту мелодию.",
         "Men bu kuyni o'rganib oldim."
@@ -3074,6 +3165,7 @@
       "p": "verb",
       "st": "подпева́ть",
       "tr": "jo'r bo'lib kuylamoq",
+      "en": "to sing along",
       "a1": [
         "Все подпевают певцу.",
         "Hamma qo'shiqchiga jo'r bo'lib kuylayapti."
@@ -3125,6 +3217,7 @@
       "p": "verb",
       "st": "напева́ть",
       "tr": "xirgoyi qilmoq",
+      "en": "to hum",
       "a1": [
         "Бабушка напевает песню.",
         "Buvim qo'shiq xirgoyi qilyapti."
@@ -3177,6 +3270,7 @@
       "g": "m",
       "st": "со́льный конце́рт",
       "tr": "yakkaxon konsert",
+      "en": "solo concert",
       "a1": [
         "У певицы скоро сольный концерт.",
         "Qo'shiqchi ayolning yaqinda yakkaxon konserti bor."
@@ -3209,6 +3303,7 @@
       "p": "phrase",
       "st": "на бис",
       "tr": "yana bir bor (ijroni takrorlashni so'rab)",
+      "en": "encore",
       "a1": [
         "Зрители кричат: «На бис!»",
         "Tomoshabinlar: «Yana!» deb baqirishyapti."
@@ -3241,6 +3336,7 @@
       "p": "adverb",
       "st": "фальши́во",
       "tr": "noto'g'ri (ohangdan chiqib), soxta",
+      "en": "out of tune",
       "a1": [
         "Он поёт фальшиво.",
         "U ohangdan chiqib kuylaydi."
@@ -3274,6 +3370,7 @@
       "g": "m",
       "st": "музыка́льный слух",
       "tr": "musiqiy eshitish qobiliyati",
+      "en": "ear for music",
       "a1": [
         "У девочки хороший музыкальный слух.",
         "Qizchaning musiqiy eshitish qobiliyati yaxshi."
@@ -3306,6 +3403,7 @@
       "p": "verb",
       "st": "настра́ивать",
       "tr": "sozlamoq (cholg'uni)",
+      "en": "to tune",
       "a1": [
         "Он настраивает гитару.",
         "U gitarani sozlayapti."
@@ -3358,6 +3456,7 @@
       "g": "m",
       "st": "те́нор",
       "tr": "tenor",
+      "en": "tenor",
       "a1": [
         "У него красивый тенор.",
         "Uning tenori chiroyli."
@@ -3390,6 +3489,7 @@
       "p": "verb",
       "st": "дирижи́ровать",
       "tr": "dirijyorlik qilmoq",
+      "en": "to conduct",
       "a1": [
         "Он дирижирует оркестром.",
         "U orkestrga dirijyorlik qiladi."
@@ -3441,6 +3541,7 @@
       "p": "verb",
       "st": "аккомпани́ровать",
       "tr": "jo'rnavozlik qilmoq, jo'r bo'lmoq",
+      "en": "to accompany",
       "a1": [
         "Я аккомпанирую сестре.",
         "Men singlimga jo'rnavozlik qilaman."
@@ -3493,6 +3594,7 @@
       "g": "m",
       "st": "ксилофо́н",
       "tr": "ksilofon",
+      "en": "xylophone",
       "a1": [
         "Ребёнок играет на ксилофоне.",
         "Bola ksilofon chalyapti."
@@ -3526,6 +3628,7 @@
       "g": "f",
       "st": "губна́я гармо́шка",
       "tr": "lab garmoni, gubnaya garmoshka",
+      "en": "harmonica",
       "a1": [
         "Дедушка играет на губной гармошке.",
         "Bobom lab garmonini chaladi."

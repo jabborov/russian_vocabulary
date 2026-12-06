@@ -10,6 +10,7 @@
       "g": "f",
       "st": "го́стья",
       "tr": "mehmon (ayol)",
+      "en": "guest (female)",
       "a1": [
         "К нам пришла гостья.",
         "Bizga mehmon ayol keldi."
@@ -43,6 +44,7 @@
       "g": "n",
       "st": "гостеприи́мство",
       "tr": "mehmondo'stlik",
+      "en": "hospitality",
       "a1": [
         "Спасибо за гостеприимство!",
         "Mehmondo'stligingiz uchun rahmat!"
@@ -78,6 +80,7 @@
       "g": "m",
       "st": "пир",
       "tr": "ziyofat, bazm",
+      "en": "feast",
       "a1": [
         "У нас был настоящий пир.",
         "Bizda haqiqiy ziyofat bo'ldi."
@@ -113,6 +116,7 @@
       "g": "n",
       "st": "засто́лье",
       "tr": "ziyofat, dasturxon atrofidagi yig'in",
+      "en": "dinner party, meal with guests",
       "a1": [
         "Застолье было весёлым.",
         "Ziyofat quvnoq o'tdi."
@@ -148,6 +152,7 @@
       "g": "n",
       "st": "чаепи́тие",
       "tr": "choyxo'rlik",
+      "en": "tea party, tea drinking",
       "a1": [
         "Бабушка любит чаепитие.",
         "Buvim choyxo'rlikni yaxshi ko'radi."
@@ -181,6 +186,7 @@
       "g": "m",
       "st": "дастарха́н",
       "tr": "dasturxon",
+      "en": "dastarkhan (table spread for guests)",
       "a1": [
         "Дастархан полон угощений.",
         "Dasturxon noz-ne'matlarga to'la."
@@ -214,6 +220,7 @@
       "g": "pl",
       "st": "мане́ры",
       "tr": "odob, xulq-atvor",
+      "en": "manners",
       "a1": [
         "У него хорошие манеры.",
         "Uning xulq-atvori yaxshi."
@@ -247,6 +254,7 @@
       "g": "pl",
       "st": "посиде́лки",
       "tr": "o'tirish, gurung",
+      "en": "get-together",
       "a1": [
         "Мы любим вечерние посиделки.",
         "Biz kechki o'tirishlarni yaxshi ko'ramiz."
@@ -280,6 +288,7 @@
       "g": "f",
       "st": "ще́дрость",
       "tr": "saxiylik",
+      "en": "generosity",
       "a1": [
         "Его щедрость все знают.",
         "Uning saxiyligini hamma biladi."
@@ -313,6 +322,7 @@
       "g": "m",
       "st": "приём",
       "tr": "qabul, ziyofat",
+      "en": "reception",
       "a1": [
         "Вечером у нас приём.",
         "Kechqurun bizda ziyofat bor."
@@ -346,6 +356,7 @@
       "g": "n",
       "st": "хлебосо́льство",
       "tr": "non-tuzlik, saxovatli mehmondo'stlik",
+      "en": "generous hospitality",
       "a1": [
         "Узбеки славятся хлебосольством.",
         "O'zbeklar mehmondo'stligi bilan mashhur."
@@ -381,6 +392,7 @@
       "g": "m",
       "st": "гости́нец",
       "tr": "tortiq, sovg'a",
+      "en": "small gift, treat (brought by a guest)",
       "a1": [
         "Бабушка привезла гостинец.",
         "Buvim tortiq olib keldi."
@@ -414,6 +426,7 @@
       "g": "n",
       "st": "ла́комство",
       "tr": "noz-ne'mat, shirinlik",
+      "en": "treat, delicacy",
       "a1": [
         "Мёд — любимое лакомство.",
         "Asal — sevimli noz-ne'mat."
@@ -447,6 +460,7 @@
       "g": "n",
       "st": "новосе́лье",
       "tr": "yangi uy to'yi",
+      "en": "housewarming",
       "a1": [
         "Приходите к нам на новоселье!",
         "Yangi uy to'yimizga keling!"
@@ -480,6 +494,7 @@
       "g": "n",
       "st": "ку́шанье",
       "tr": "taom",
+      "en": "dish, food",
       "a1": [
         "На столе много кушаний.",
         "Dasturxonda taomlar ko'p."
@@ -512,6 +527,7 @@
       "p": "adjective",
       "st": "негостеприи́мный",
       "tr": "mehmondo'st emas",
+      "en": "inhospitable",
       "a1": [
         "Это негостеприимный дом.",
         "Bu mehmondo'st bo'lmagan uy."
@@ -546,6 +562,7 @@
       "p": "adjective",
       "st": "воспи́танный",
       "tr": "tarbiyali, odobli",
+      "en": "well-mannered, well-bred",
       "a1": [
         "Он воспитанный мальчик.",
         "U tarbiyali bola."
@@ -580,6 +597,7 @@
       "p": "adjective",
       "st": "невоспи́танный",
       "tr": "tarbiyasiz, odobsiz",
+      "en": "ill-mannered, rude",
       "a1": [
         "Какой невоспитанный гость!",
         "Qanday tarbiyasiz mehmon!"
@@ -614,6 +632,7 @@
       "p": "adjective",
       "st": "раду́шный",
       "tr": "samimiy, ochiq chehrali",
+      "en": "cordial, warm",
       "a1": [
         "Хозяева были очень радушные.",
         "Mezbonlar juda samimiy edi."
@@ -648,6 +667,7 @@
       "p": "adjective",
       "st": "незва́ный",
       "tr": "chaqirilmagan",
+      "en": "uninvited",
       "a1": [
         "Пришёл незваный гость.",
         "Chaqirilmagan mehmon keldi."
@@ -680,6 +700,7 @@
       "p": "adjective",
       "st": "приглашённый",
       "tr": "taklif qilingan",
+      "en": "invited",
       "a1": [
         "Все приглашённые гости пришли.",
         "Barcha taklif qilingan mehmonlar keldi."
@@ -712,6 +733,7 @@
       "p": "adjective",
       "st": "хлебосо́льный",
       "tr": "mehmondo'st, saxiy",
+      "en": "hospitable, generous",
       "a1": [
         "У них хлебосольный дом.",
         "Ularning uyi mehmondo'st."
@@ -746,6 +768,7 @@
       "p": "adjective",
       "st": "гостево́й",
       "tr": "mehmonlar uchun",
+      "en": "guest",
       "a1": [
         "Это гостевая комната.",
         "Bu mehmonlar uchun xona."
@@ -778,6 +801,7 @@
       "p": "adjective",
       "st": "долгожда́нный",
       "tr": "uzoq kutilgan",
+      "en": "long-awaited",
       "a1": [
         "Пришёл долгожданный гость.",
         "Uzoq kutilgan mehmon keldi."
@@ -810,6 +834,7 @@
       "p": "adjective",
       "st": "засто́льный",
       "tr": "dasturxon atrofidagi, ziyofat",
+      "en": "table, drinking (songs)",
       "a1": [
         "Мы пели застольные песни.",
         "Biz ziyofat qo'shiqlarini kuyladik."
@@ -842,6 +867,7 @@
       "p": "adverb",
       "st": "прили́чно",
       "tr": "odob bilan, munosib",
+      "en": "properly, decently",
       "a1": [
         "Веди себя прилично.",
         "O'zingni odobli tut."
@@ -876,6 +902,7 @@
       "p": "adverb",
       "st": "неприли́чно",
       "tr": "odobsizlik, nojo'ya",
+      "en": "impolite, improper",
       "a1": [
         "Опаздывать неприлично.",
         "Kechikish odobsizlik."
@@ -910,6 +937,7 @@
       "p": "adverb",
       "st": "раду́шно",
       "tr": "samimiy, ochiq chehra bilan",
+      "en": "warmly, cordially",
       "a1": [
         "Нас радушно встретили.",
         "Bizni samimiy kutib olishdi."
@@ -942,6 +970,7 @@
       "p": "phrase",
       "st": "бу́дьте как до́ма",
       "tr": "o'z uyingizdagidek bo'ling",
+      "en": "make yourself at home",
       "a1": [
         "Проходите, будьте как дома!",
         "Kiring, o'z uyingizdagidek bo'ling!"
@@ -974,6 +1003,7 @@
       "p": "phrase",
       "st": "на здоро́вье",
       "tr": "osh bo'lsin, salomatlik uchun",
+      "en": "enjoy (your meal), to your health",
       "a1": [
         "Ешьте на здоровье!",
         "Osh bo'lsin, yeyavering!"
@@ -1006,6 +1036,7 @@
       "p": "phrase",
       "st": "в гостя́х",
       "tr": "mehmonda",
+      "en": "visiting, as a guest",
       "a1": [
         "Мы были в гостях у бабушки.",
         "Biz buvimnikida mehmonda bo'ldik."
@@ -1038,6 +1069,7 @@
       "p": "phrase",
       "st": "угоща́йтесь",
       "tr": "marhamat, oling",
+      "en": "help yourself",
       "a1": [
         "Угощайтесь, это очень вкусно!",
         "Marhamat oling, bu juda mazali!"
@@ -1070,6 +1102,7 @@
       "p": "phrase",
       "st": "проходи́те",
       "tr": "kiring, marhamat",
+      "en": "come in",
       "a1": [
         "Проходите в комнату, пожалуйста.",
         "Xonaga kiring, iltimos."
@@ -1102,6 +1135,7 @@
       "p": "phrase",
       "st": "заходи́те",
       "tr": "kirib turing, keling",
+      "en": "come in, drop by",
       "a1": [
         "Заходите к нам ещё!",
         "Bizga yana kirib turing!"
@@ -1134,6 +1168,7 @@
       "p": "phrase",
       "st": "приса́живайтесь",
       "tr": "o'tiring",
+      "en": "have a seat",
       "a1": [
         "Присаживайтесь за стол, пожалуйста.",
         "Dasturxonga o'tiring, iltimos."
@@ -1166,6 +1201,7 @@
       "p": "phrase",
       "st": "спаси́бо за угоще́ние",
       "tr": "mehmondorchilik uchun rahmat",
+      "en": "thank you for the meal",
       "a1": [
         "Спасибо за угощение, всё вкусно!",
         "Mehmondorchilik uchun rahmat, hammasi mazali!"
@@ -1198,6 +1234,7 @@
       "p": "phrase",
       "st": "зва́ный у́жин",
       "tr": "kechki ziyofat",
+      "en": "dinner party",
       "a1": [
         "У нас сегодня званый ужин.",
         "Bugun bizda kechki ziyofat."
@@ -1230,6 +1267,7 @@
       "p": "phrase",
       "st": "пра́здничный стол",
       "tr": "bayram dasturxoni",
+      "en": "festive table, holiday meal",
       "a1": [
         "Мама готовит праздничный стол.",
         "Onam bayram dasturxonini tayyorlayapti."
@@ -1262,6 +1300,7 @@
       "p": "phrase",
       "st": "почётный гость",
       "tr": "hurmatli mehmon",
+      "en": "guest of honor",
       "a1": [
         "Вы наш почётный гость.",
         "Siz bizning hurmatli mehmonimizsiz."
@@ -1294,6 +1333,7 @@
       "p": "phrase",
       "st": "почётное ме́сто",
       "tr": "to'r, hurmatli joy",
+      "en": "place of honor",
       "a1": [
         "Гостя посадили на почётное место.",
         "Mehmonni to'rga o'tqazishdi."
@@ -1326,6 +1366,7 @@
       "p": "phrase",
       "st": "без приглаше́ния",
       "tr": "taklifsiz",
+      "en": "without an invitation",
       "a1": [
         "Он пришёл без приглашения.",
         "U taklifsiz keldi."
@@ -1358,6 +1399,7 @@
       "p": "verb",
       "st": "отка́зываться",
       "tr": "bosh tortmoq, voz kechmoq",
+      "en": "to refuse, to decline",
       "a1": [
         "Гость отказывается от еды.",
         "Mehmon ovqatdan bosh tortyapti."
@@ -1409,6 +1451,7 @@
       "p": "verb",
       "st": "отказа́ться",
       "tr": "bosh tortmoq, voz kechmoq",
+      "en": "to refuse, to decline",
       "a1": [
         "Он отказался от чая.",
         "U choydan bosh tortdi."
@@ -1460,6 +1503,7 @@
       "p": "verb",
       "st": "встре́тить",
       "tr": "kutib olmoq",
+      "en": "to meet, to welcome",
       "a1": [
         "Мы встретили гостей у двери.",
         "Biz mehmonlarni eshik oldida kutib oldik."
@@ -1511,6 +1555,7 @@
       "p": "verb",
       "st": "заночева́ть",
       "tr": "tunab qolmoq",
+      "en": "to stay overnight",
       "a1": [
         "Мы заночевали у друзей.",
         "Biz do'stlarnikida tunab qoldik."
@@ -1562,6 +1607,7 @@
       "p": "verb",
       "st": "стуча́ть",
       "tr": "taqillatmoq",
+      "en": "to knock",
       "a1": [
         "Кто-то стучит в дверь.",
         "Kimdir eshikni taqillatyapti."
@@ -1613,6 +1659,7 @@
       "p": "verb",
       "st": "постуча́ть",
       "tr": "taqillatmoq",
+      "en": "to knock",
       "a1": [
         "Гость постучал в дверь.",
         "Mehmon eshikni taqillatdi."
@@ -1664,6 +1711,7 @@
       "p": "verb",
       "st": "развлека́ть",
       "tr": "ko'nglini ochmoq",
+      "en": "to entertain",
       "a1": [
         "Хозяин развлекает гостей.",
         "Mezbon mehmonlarning ko'nglini ochyapti."
@@ -1715,6 +1763,7 @@
       "p": "verb",
       "st": "развле́чь",
       "tr": "ko'nglini ochmoq",
+      "en": "to entertain",
       "a1": [
         "Дети развлекли гостей песней.",
         "Bolalar qo'shiq bilan mehmonlarning ko'nglini ochishdi."
@@ -1766,6 +1815,7 @@
       "p": "verb",
       "st": "гости́ть",
       "tr": "mehmon bo'lib turmoq",
+      "en": "to stay (as a guest)",
       "a1": [
         "Бабушка гостит у нас.",
         "Buvim bizda mehmon bo'lib turibdi."
@@ -1843,6 +1893,7 @@
       "p": "verb",
       "st": "погости́ть",
       "tr": "biroz mehmon bo'lmoq",
+      "en": "to stay for a while (as a guest)",
       "a1": [
         "Мы погостили у тёти неделю.",
         "Biz xolamnikida bir hafta mehmon bo'ldik."
@@ -1894,6 +1945,7 @@
       "p": "verb",
       "st": "приня́ть",
       "tr": "qabul qilmoq",
+      "en": "to receive, to welcome",
       "a1": [
         "Нас тепло приняли.",
         "Bizni iliq qabul qilishdi."
@@ -1945,6 +1997,7 @@
       "p": "verb",
       "st": "уса́живать",
       "tr": "o'tqazmoq",
+      "en": "to seat",
       "a1": [
         "Хозяйка усаживает гостей за стол.",
         "Uy bekasi mehmonlarni dasturxonga o'tqazyapti."
@@ -1996,6 +2049,7 @@
       "p": "verb",
       "st": "усади́ть",
       "tr": "o'tqazmoq",
+      "en": "to seat",
       "a1": [
         "Он усадил гостя рядом.",
         "U mehmonni yoniga o'tqazdi."
@@ -2047,6 +2101,7 @@
       "p": "verb",
       "st": "присе́сть",
       "tr": "bir oz o'tirmoq",
+      "en": "to sit down (for a while)",
       "a1": [
         "Можно мне присесть здесь?",
         "Shu yerga o'tirsam bo'ladimi?"
@@ -2098,6 +2153,7 @@
       "p": "verb",
       "st": "навести́ть",
       "tr": "ko'rgani bormoq, yo'qlamoq",
+      "en": "to visit",
       "a1": [
         "Мы навестили бабушку.",
         "Biz buvimni ko'rgani bordik."
@@ -2149,6 +2205,7 @@
       "p": "verb",
       "st": "оста́ться",
       "tr": "qolmoq",
+      "en": "to stay",
       "a1": [
         "Останьтесь на ужин!",
         "Kechki ovqatga qoling!"
@@ -2200,6 +2257,7 @@
       "p": "verb",
       "st": "загляну́ть",
       "tr": "kirib o'tmoq, bir yo'qlab ketmoq",
+      "en": "to drop in, to stop by",
       "a1": [
         "Загляни к нам вечером!",
         "Kechqurun bizga kirib o't!"
@@ -2251,6 +2309,7 @@
       "p": "verb",
       "st": "загля́дывать",
       "tr": "kirib turmoq",
+      "en": "to drop in, to stop by",
       "a1": [
         "Сосед часто заглядывает к нам.",
         "Qo'shnimiz tez-tez bizga kirib turadi."
@@ -2328,6 +2387,7 @@
       "p": "verb",
       "st": "хозя́йничать",
       "tr": "bekalik qilmoq, xo'jayinlik qilmoq",
+      "en": "to be in charge, to run things",
       "a1": [
         "Сегодня на кухне хозяйничает папа.",
         "Bugun oshxonada dadam bekalik qilyapti."
@@ -2379,6 +2439,7 @@
       "p": "verb",
       "st": "сервирова́ть",
       "tr": "dasturxon bezamoq",
+      "en": "to set (the table)",
       "a1": [
         "Дочь красиво сервирует стол.",
         "Qizim dasturxonni chiroyli bezaydi."
@@ -2430,6 +2491,7 @@
       "p": "verb",
       "st": "напои́ть",
       "tr": "ichirmoq",
+      "en": "to give a drink, to serve (tea)",
       "a1": [
         "Хозяйка напоила нас чаем.",
         "Uy bekasi bizga choy ichirdi."
@@ -2481,6 +2543,7 @@
       "p": "verb",
       "st": "разлива́ть",
       "tr": "quyib chiqmoq",
+      "en": "to pour (out)",
       "a1": [
         "Хозяин разливает чай.",
         "Mezbon choy quyib chiqyapti."
@@ -2532,6 +2595,7 @@
       "p": "verb",
       "st": "разли́ть",
       "tr": "quyib chiqmoq",
+      "en": "to pour (out)",
       "a1": [
         "Он разлил чай по пиалам.",
         "U choyni piyolalarga quyib chiqdi."
@@ -2583,6 +2647,7 @@
       "p": "phrase",
       "st": "принима́ть госте́й",
       "tr": "mehmon kutmoq, mehmon qabul qilmoq",
+      "en": "to have guests, to entertain guests",
       "a1": [
         "Мы любим принимать гостей.",
         "Biz mehmon kutishni yaxshi ko'ramiz."
@@ -2615,6 +2680,7 @@
       "p": "phrase",
       "st": "ждать госте́й",
       "tr": "mehmonlarni kutmoq",
+      "en": "to expect guests",
       "a1": [
         "Сегодня мы ждём гостей.",
         "Bugun biz mehmon kutyapmiz."
@@ -2647,6 +2713,7 @@
       "p": "phrase",
       "st": "встреча́ть госте́й",
       "tr": "mehmonlarni kutib olmoq",
+      "en": "to welcome guests",
       "a1": [
         "Хозяин встречает гостей у ворот.",
         "Mezbon mehmonlarni darvoza oldida kutib oladi."
@@ -2679,6 +2746,7 @@
       "p": "phrase",
       "st": "провожа́ть госте́й",
       "tr": "mehmonlarni kuzatib qo'ymoq",
+      "en": "to see guests off",
       "a1": [
         "Мы провожаем гостей до машины.",
         "Biz mehmonlarni mashinagacha kuzatib qo'yamiz."
@@ -2711,6 +2779,7 @@
       "p": "phrase",
       "st": "накры́ть на стол",
       "tr": "dasturxon yozmoq",
+      "en": "to set the table",
       "a1": [
         "Помоги мне накрыть на стол.",
         "Dasturxon yozishga yordam ber."
@@ -2743,6 +2812,7 @@
       "p": "phrase",
       "st": "сиде́ть за столо́м",
       "tr": "dasturxon atrofida o'tirmoq",
+      "en": "to sit at the table",
       "a1": [
         "Гости сидят за столом.",
         "Mehmonlar dasturxon atrofida o'tirishibdi."
@@ -2775,6 +2845,7 @@
       "p": "phrase",
       "st": "убра́ть со стола́",
       "tr": "dasturxonni yig'ishtirmoq",
+      "en": "to clear the table",
       "a1": [
         "Дочь убрала со стола.",
         "Qizim dasturxonni yig'ishtirdi."
@@ -2807,6 +2878,7 @@
       "p": "phrase",
       "st": "подня́ть бока́л",
       "tr": "qadah ko'tarmoq",
+      "en": "to raise a glass",
       "a1": [
         "Поднимем бокалы за хозяйку!",
         "Uy bekasi uchun qadah ko'taramiz!"
@@ -2839,6 +2911,7 @@
       "p": "phrase",
       "st": "произнести́ тост",
       "tr": "qadah so'zi aytmoq",
+      "en": "to make a toast",
       "a1": [
         "Отец произнёс тост.",
         "Otam qadah so'zi aytdi."
@@ -2871,6 +2944,7 @@
       "p": "phrase",
       "st": "за ва́ше здоро́вье",
       "tr": "sog'ligingiz uchun",
+      "en": "to your health, cheers",
       "a1": [
         "Пьём сок за ваше здоровье!",
         "Sog'ligingiz uchun sharbat ichamiz!"
@@ -2903,6 +2977,7 @@
       "p": "phrase",
       "st": "чу́вствуйте себя́ как до́ма",
       "tr": "o'zingizni uyingizdagidek his qiling",
+      "en": "feel at home",
       "a1": [
         "Чувствуйте себя как дома, пожалуйста.",
         "Iltimos, o'zingizni uyingizdagidek his qiling."
@@ -2937,6 +3012,7 @@
       "p": "phrase",
       "st": "приходи́те ещё",
       "tr": "yana keling",
+      "en": "come again",
       "a1": [
         "Приходите ещё, мы будем рады!",
         "Yana keling, xursand bo'lamiz!"
@@ -2969,6 +3045,7 @@
       "p": "phrase",
       "st": "не стесня́йтесь",
       "tr": "tortinmang",
+      "en": "don't be shy",
       "a1": [
         "Берите ещё, не стесняйтесь!",
         "Yana oling, tortinmang!"
@@ -3001,6 +3078,7 @@
       "p": "phrase",
       "st": "ра́ды вас ви́деть",
       "tr": "sizni ko'rganimizdan xursandmiz",
+      "en": "nice to see you, glad to see you",
       "a1": [
         "Мы очень рады вас видеть!",
         "Sizni ko'rganimizdan juda xursandmiz!"
@@ -3033,6 +3111,7 @@
       "p": "phrase",
       "st": "как добрали́сь",
       "tr": "yaxshi yetib keldingizmi",
+      "en": "how was your trip",
       "a1": [
         "Здравствуйте! Как добрались?",
         "Assalomu alaykum! Yaxshi yetib keldingizmi?"
@@ -3065,6 +3144,7 @@
       "p": "phrase",
       "st": "ходи́ть в го́сти",
       "tr": "mehmonga bormoq",
+      "en": "to visit (friends, relatives)",
       "a1": [
         "Мы часто ходим в гости.",
         "Biz tez-tez mehmonga boramiz."
@@ -3097,6 +3177,7 @@
       "p": "phrase",
       "st": "спаси́бо за приглаше́ние",
       "tr": "taklif uchun rahmat",
+      "en": "thank you for the invitation",
       "a1": [
         "Спасибо за приглашение, мы придём!",
         "Taklif uchun rahmat, kelamiz!"
@@ -3129,6 +3210,7 @@
       "p": "phrase",
       "st": "хлеб-со́ль",
       "tr": "non-tuz (mehmonni non-tuz bilan kutib olish)",
+      "en": "bread and salt (traditional welcome)",
       "a1": [
         "Гостей встретили хлебом-солью.",
         "Mehmonlarni non-tuz bilan kutib olishdi."
@@ -3161,6 +3243,7 @@
       "p": "phrase",
       "st": "прия́тного ве́чера",
       "tr": "kechingiz xush o'tsin",
+      "en": "have a nice evening",
       "a1": [
         "Спасибо, приятного вечера!",
         "Rahmat, kechingiz xush o'tsin!"
@@ -3193,6 +3276,7 @@
       "p": "adverb",
       "st": "ще́дро",
       "tr": "saxiylik bilan",
+      "en": "generously",
       "a1": [
         "Нас щедро угостили.",
         "Bizni saxiylik bilan mehmon qilishdi."
@@ -3226,6 +3310,7 @@
       "g": "n",
       "st": "раду́шие",
       "tr": "samimiyat, ochiq chehralik",
+      "en": "cordiality, warm welcome",
       "a1": [
         "Спасибо за ваше радушие.",
         "Samimiyatingiz uchun rahmat."
@@ -3261,6 +3346,7 @@
       "g": "f",
       "st": "приве́тливость",
       "tr": "ochiq yuzlilik, xushmuomalalik",
+      "en": "friendliness",
       "a1": [
         "Мне нравится её приветливость.",
         "Menga uning ochiq yuzliligi yoqadi."
@@ -3293,6 +3379,7 @@
       "p": "adjective",
       "st": "хозя́йский",
       "tr": "mezbonga oid, egasining",
+      "en": "host's, owner's",
       "a1": [
         "Это хозяйская комната.",
         "Bu mezbonning xonasi."
@@ -3326,6 +3413,7 @@
       "g": "m",
       "st": "фуже́р",
       "tr": "qadah, fujer",
+      "en": "wine glass",
       "a1": [
         "На столе стоят фужеры.",
         "Dasturxonda qadahlar turibdi."
@@ -3359,6 +3447,7 @@
       "g": "f",
       "st": "конфе́тница",
       "tr": "konfetdon",
+      "en": "candy dish",
       "a1": [
         "Конфетница стоит на столе.",
         "Konfetdon stolda turibdi."
@@ -3391,6 +3480,7 @@
       "p": "verb",
       "st": "пирова́ть",
       "tr": "bazm qilmoq, ziyofat qilmoq",
+      "en": "to feast",
       "a1": [
         "Гости пировали до утра.",
         "Mehmonlar tonggacha bazm qilishdi."
@@ -3442,6 +3532,7 @@
       "p": "verb",
       "st": "зазва́ть",
       "tr": "chaqirib olmoq",
+      "en": "to invite over, to call in",
       "a1": [
         "Сосед зазвал нас на чай.",
         "Qo'shni bizni choyga chaqirib oldi."
@@ -3493,6 +3584,7 @@
       "p": "verb",
       "st": "подлива́ть",
       "tr": "yana quymoq",
+      "en": "to top up, to pour more",
       "a1": [
         "Хозяин подливает нам чай.",
         "Mezbon bizga yana choy quyyapti."
@@ -3544,6 +3636,7 @@
       "p": "verb",
       "st": "подли́ть",
       "tr": "yana quymoq",
+      "en": "to top up, to pour more",
       "a1": [
         "Подлей гостю чаю.",
         "Mehmonga yana choy quy."
@@ -3595,6 +3688,7 @@
       "p": "verb",
       "st": "подкла́дывать",
       "tr": "solib bermoq (ovqat)",
+      "en": "to give more (food), to add to a plate",
       "a1": [
         "Бабушка подкладывает мне плов.",
         "Buvim menga palov solib beryapti."
@@ -3646,6 +3740,7 @@
       "p": "verb",
       "st": "подложи́ть",
       "tr": "solib bermoq (ovqat)",
+      "en": "to give more (food), to add to a plate",
       "a1": [
         "Мама подложила гостю салат.",
         "Onam mehmonga salat solib berdi."
@@ -3697,6 +3792,7 @@
       "p": "verb",
       "st": "пододви́нуть",
       "tr": "yaqin surmoq",
+      "en": "to move closer, to pull up",
       "a1": [
         "Он пододвинул стул к столу.",
         "U stulni stolga yaqin surdi."
@@ -3748,6 +3844,7 @@
       "p": "verb",
       "st": "развлека́ться",
       "tr": "ko'ngil ochmoq",
+      "en": "to have fun",
       "a1": [
         "Гости весело развлекались.",
         "Mehmonlar quvnoq ko'ngil ochishdi."
@@ -3799,6 +3896,7 @@
       "p": "verb",
       "st": "съезжа́ться",
       "tr": "yig'ilib kelmoq",
+      "en": "to gather, to arrive (together)",
       "a1": [
         "Гости съезжаются к обеду.",
         "Mehmonlar tushlikka yig'ilib kelyapti."
@@ -3850,6 +3948,7 @@
       "p": "verb",
       "st": "съе́хаться",
       "tr": "yig'ilib kelmoq",
+      "en": "to gather, to arrive (together)",
       "a1": [
         "Вся родня съехалась на праздник.",
         "Butun qarindoshlar bayramga yig'ilib keldi."
@@ -3901,6 +4000,7 @@
       "p": "verb",
       "st": "угоди́ть",
       "tr": "ko'nglini topmoq",
+      "en": "to please",
       "a1": [
         "Хозяйка хочет угодить гостям.",
         "Uy bekasi mehmonlarning ko'nglini topmoqchi."
@@ -3952,6 +4052,7 @@
       "p": "verb",
       "st": "чаёвничать",
       "tr": "choy ichib o'tirmoq",
+      "en": "to sit over tea",
       "a1": [
         "Мы чаёвничали весь вечер.",
         "Biz butun kech choy ichib o'tirdik."
@@ -4004,6 +4105,7 @@
       "g": "pl",
       "st": "про́воды",
       "tr": "kuzatish, kuzatuv",
+      "en": "seeing off, send-off",
       "a1": [
         "Проводы гостей были тёплыми.",
         "Mehmonlarni kuzatish samimiy o'tdi."
@@ -4037,6 +4139,7 @@
       "g": "m",
       "st": "почёт",
       "tr": "izzat, hurmat",
+      "en": "honor, respect",
       "a1": [
         "Гостю у нас почёт и уважение.",
         "Bizda mehmonga izzat va hurmat."
@@ -4070,6 +4173,7 @@
       "g": "pl",
       "st": "оста́тки",
       "tr": "ortib qolgan ovqat, qoldiq",
+      "en": "leftovers",
       "a1": [
         "Остатки ужина в холодильнике.",
         "Kechki ovqat qoldig'i muzlatgichda."
@@ -4102,6 +4206,7 @@
       "p": "adjective",
       "st": "нежда́нный",
       "tr": "kutilmagan",
+      "en": "unexpected",
       "a1": [
         "К нам пришёл нежданный гость.",
         "Bizga kutilmagan mehmon keldi."
@@ -4134,6 +4239,7 @@
       "p": "adjective",
       "st": "жела́нный",
       "tr": "aziz, kutilgan",
+      "en": "welcome",
       "a1": [
         "Вы всегда желанный гость.",
         "Siz har doim aziz mehmonsiz."

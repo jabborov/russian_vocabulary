@@ -10,6 +10,7 @@
       "g": "f",
       "st": "семья́",
       "tr": "oila",
+      "en": "family",
       "a1": [
         "У меня большая семья.",
         "Mening katta oilam bor."
@@ -43,6 +44,7 @@
       "g": "pl",
       "st": "роди́тели",
       "tr": "ota-ona",
+      "en": "parents",
       "a1": [
         "Мои родители дома.",
         "Ota-onam uyda."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "ма́ма",
       "tr": "ona, oyi",
+      "en": "mom",
       "a1": [
         "Это моя мама.",
         "Bu mening onam."
@@ -113,6 +116,7 @@
       "g": "m",
       "st": "па́па",
       "tr": "ota, dada",
+      "en": "dad",
       "a1": [
         "Мой папа — врач.",
         "Dadam — shifokor."
@@ -150,6 +154,7 @@
       "g": "m",
       "st": "сын",
       "tr": "o'g'il",
+      "en": "son",
       "a1": [
         "У них есть сын.",
         "Ularning o'g'li bor."
@@ -185,6 +190,7 @@
       "g": "f",
       "st": "дочь",
       "tr": "qiz (farzand)",
+      "en": "daughter",
       "a1": [
         "Это моя дочь.",
         "Bu mening qizim."
@@ -220,6 +226,7 @@
       "g": "m",
       "st": "брат",
       "tr": "aka, uka",
+      "en": "brother",
       "a1": [
         "Мой брат высокий.",
         "Akam baland bo'yli."
@@ -255,6 +262,7 @@
       "g": "f",
       "st": "сестра́",
       "tr": "opa, singil",
+      "en": "sister",
       "a1": [
         "У меня есть сестра.",
         "Mening singlim bor."
@@ -290,6 +298,7 @@
       "g": "f",
       "st": "ба́бушка",
       "tr": "buvi",
+      "en": "grandmother, grandma",
       "a1": [
         "Бабушка пьёт чай.",
         "Buvim choy ichyapti."
@@ -325,6 +334,7 @@
       "g": "m",
       "st": "де́душка",
       "tr": "bobo",
+      "en": "grandfather, grandpa",
       "a1": [
         "Мой дедушка добрый.",
         "Bobom mehribon."
@@ -359,6 +369,7 @@
       "p": "verb",
       "st": "люби́ть",
       "tr": "sevmoq, yaxshi ko'rmoq",
+      "en": "to love",
       "a1": [
         "Я люблю маму.",
         "Men onamni yaxshi ko'raman."
@@ -412,6 +423,7 @@
       "p": "verb",
       "st": "жить",
       "tr": "yashamoq",
+      "en": "to live",
       "a1": [
         "Мы живём вместе.",
         "Biz birga yashaymiz."
@@ -463,6 +475,7 @@
       "p": "verb",
       "st": "помога́ть",
       "tr": "yordam bermoq",
+      "en": "to help",
       "a1": [
         "Я помогаю маме.",
         "Men onamga yordam beraman."
@@ -514,6 +527,7 @@
       "p": "verb",
       "st": "забо́титься",
       "tr": "g'amxo'rlik qilmoq",
+      "en": "to take care of",
       "a1": [
         "Она заботится о детях.",
         "U bolalarga g'amxo'rlik qiladi."
@@ -565,6 +579,7 @@
       "p": "verb",
       "st": "скуча́ть",
       "tr": "sog'inmoq; zerikmoq",
+      "en": "to miss, to be bored",
       "a1": [
         "Я скучаю по маме.",
         "Men onamni sog'inyapman."
@@ -616,6 +631,7 @@
       "p": "adjective",
       "st": "ста́рший",
       "tr": "katta (yoshi katta)",
+      "en": "older, elder",
       "a1": [
         "Это мой старший брат.",
         "Bu mening akam."
@@ -650,6 +666,7 @@
       "p": "adjective",
       "st": "мла́дший",
       "tr": "kichik (yoshi kichik)",
+      "en": "younger",
       "a1": [
         "Где твоя младшая сестра?",
         "Singling qayerda?"
@@ -684,6 +701,7 @@
       "p": "adjective",
       "st": "родно́й",
       "tr": "tug'ishgan; ona (til), jonajon",
+      "en": "native, own (by blood)",
       "a1": [
         "Он мой родной брат.",
         "U mening tug'ishgan akam."
@@ -718,6 +736,7 @@
       "p": "adjective",
       "st": "дру́жный",
       "tr": "ahil, inoq",
+      "en": "close-knit, friendly",
       "a1": [
         "У нас дружная семья.",
         "Bizning oilamiz ahil."
@@ -750,6 +769,7 @@
       "p": "adverb",
       "st": "вме́сте",
       "tr": "birga",
+      "en": "together",
       "a1": [
         "Мы всегда вместе.",
         "Biz doim birgamiz."
@@ -785,6 +805,7 @@
       "g": "m",
       "st": "муж",
       "tr": "er (turmush o'rtog'i)",
+      "en": "husband",
       "a1": [
         "Её муж — врач.",
         "Uning eri — shifokor."
@@ -818,6 +839,7 @@
       "g": "f",
       "st": "жена́",
       "tr": "xotin, rafiqa",
+      "en": "wife",
       "a1": [
         "Моя жена готовит обед.",
         "Xotinim tushlik tayyorlayapti."
@@ -851,6 +873,7 @@
       "g": "m",
       "st": "ребёнок",
       "tr": "bola, farzand",
+      "en": "child",
       "a1": [
         "Маленький ребёнок спит дома.",
         "Kichkina bola uyda uxlayapti."
@@ -884,6 +907,7 @@
       "g": "pl",
       "st": "де́ти",
       "tr": "bolalar, farzandlar",
+      "en": "children",
       "a1": [
         "У них двое детей.",
         "Ularning ikki farzandi bor."
@@ -917,6 +941,7 @@
       "g": "m",
       "st": "оте́ц",
       "tr": "ota",
+      "en": "father",
       "a1": [
         "Мой отец работает в банке.",
         "Otam bankda ishlaydi."
@@ -952,6 +977,7 @@
       "g": "f",
       "st": "мать",
       "tr": "ona",
+      "en": "mother",
       "a1": [
         "Моя мать — учитель.",
         "Onam — o'qituvchi."
@@ -987,6 +1013,7 @@
       "g": "m",
       "st": "дя́дя",
       "tr": "amaki; tog'a",
+      "en": "uncle",
       "a1": [
         "Мой дядя живёт в Самарканде.",
         "Amakim Samarqandda yashaydi."
@@ -1020,6 +1047,7 @@
       "g": "f",
       "st": "тётя",
       "tr": "xola; amma",
+      "en": "aunt",
       "a1": [
         "Моя тётя — врач.",
         "Xolam — shifokor."
@@ -1053,6 +1081,7 @@
       "g": "m",
       "st": "внук",
       "tr": "nevara (o'g'il)",
+      "en": "grandson",
       "a1": [
         "Бабушка любит внука.",
         "Buvi nevarasini yaxshi ko'radi."
@@ -1086,6 +1115,7 @@
       "g": "f",
       "st": "вну́чка",
       "tr": "nevara (qiz)",
+      "en": "granddaughter",
       "a1": [
         "Его внучка ходит в школу.",
         "Uning nevarasi maktabga boradi."
@@ -1119,6 +1149,7 @@
       "g": "m",
       "st": "племя́нник",
       "tr": "jiyan",
+      "en": "nephew",
       "a1": [
         "Мой племянник учится в школе.",
         "Jiyanim maktabda o'qiydi."
@@ -1152,6 +1183,7 @@
       "g": "m",
       "st": "ро́дственник",
       "tr": "qarindosh",
+      "en": "relative",
       "a1": [
         "У меня много родственников.",
         "Mening qarindoshlarim ko'p."
@@ -1185,6 +1217,7 @@
       "g": "m",
       "st": "двою́родный брат",
       "tr": "amakivachcha, xolavachcha (aka yoki uka)",
+      "en": "cousin (male)",
       "a1": [
         "Это мой двоюродный брат.",
         "Bu mening amakivachcham."
@@ -1218,6 +1251,7 @@
       "g": "m",
       "st": "малы́ш",
       "tr": "bolakay, chaqaloq",
+      "en": "little one, toddler",
       "a1": [
         "Малыш играет с мамой.",
         "Bolakay onasi bilan o'ynayapti."
@@ -1251,6 +1285,7 @@
       "g": "m",
       "st": "ма́льчик",
       "tr": "o'g'il bola",
+      "en": "boy",
       "a1": [
         "Мальчик читает книгу.",
         "Bola kitob o'qiyapti."
@@ -1286,6 +1321,7 @@
       "g": "f",
       "st": "де́вочка",
       "tr": "qiz bola",
+      "en": "girl",
       "a1": [
         "Девочка любит рисовать.",
         "Qizcha rasm chizishni yaxshi ko'radi."
@@ -1321,6 +1357,7 @@
       "g": "pl",
       "st": "близнецы́",
       "tr": "egizaklar",
+      "en": "twins",
       "a1": [
         "Мои сёстры — близнецы.",
         "Opa-singillarim egizak."
@@ -1354,6 +1391,7 @@
       "g": "n",
       "st": "де́тство",
       "tr": "bolalik",
+      "en": "childhood",
       "a1": [
         "Моё детство было счастливым.",
         "Bolaligim baxtli o'tgan."
@@ -1386,6 +1424,7 @@
       "p": "adjective",
       "st": "жена́тый",
       "tr": "uylangan (erkak haqida)",
+      "en": "married (of a man)",
       "a1": [
         "Мой брат женат.",
         "Akam uylangan."
@@ -1420,6 +1459,7 @@
       "p": "adverb",
       "st": "за́мужем",
       "tr": "turmushga chiqqan (ayol haqida)",
+      "en": "married (of a woman)",
       "a1": [
         "Моя сестра замужем.",
         "Opam turmushga chiqqan."
@@ -1452,6 +1492,7 @@
       "p": "adjective",
       "st": "семе́йный",
       "tr": "oilaviy",
+      "en": "family",
       "a1": [
         "Это наш семейный альбом.",
         "Bu bizning oilaviy albomimiz."
@@ -1484,6 +1525,7 @@
       "p": "adjective",
       "st": "взро́слый",
       "tr": "katta, voyaga yetgan",
+      "en": "grown-up, adult",
       "a1": [
         "Мой сын уже взрослый.",
         "O'g'lim endi katta."
@@ -1518,6 +1560,7 @@
       "p": "adjective",
       "st": "похо́жий",
       "tr": "o'xshash",
+      "en": "similar, alike",
       "a1": [
         "Сын похож на отца.",
         "O'g'il otasiga o'xshaydi."
@@ -1550,6 +1593,7 @@
       "p": "verb",
       "st": "роди́ться",
       "tr": "tug'ilmoq",
+      "en": "to be born",
       "a1": [
         "Я родился в Ташкенте.",
         "Men Toshkentda tug'ilganman."
@@ -1601,6 +1645,7 @@
       "p": "verb",
       "st": "воспи́тывать",
       "tr": "tarbiyalamoq",
+      "en": "to bring up, to raise",
       "a1": [
         "Бабушка воспитывает внука.",
         "Buvi nevarasini tarbiyalayapti."
@@ -1652,6 +1697,7 @@
       "p": "verb",
       "st": "уважа́ть",
       "tr": "hurmat qilmoq",
+      "en": "to respect",
       "a1": [
         "Я уважаю своих родителей.",
         "Men ota-onamni hurmat qilaman."
@@ -1713,6 +1759,7 @@
       "p": "verb",
       "st": "слу́шаться",
       "tr": "gapiga kirmoq, itoat qilmoq",
+      "en": "to obey",
       "a1": [
         "Дети слушаются маму.",
         "Bolalar onasining gapiga kiradi."
@@ -1764,6 +1811,7 @@
       "p": "verb",
       "st": "навеща́ть",
       "tr": "yo'qlamoq, borib ko'rmoq",
+      "en": "to visit",
       "a1": [
         "Мы навещаем бабушку.",
         "Biz buvimizni yo'qlab boramiz."
@@ -1815,6 +1863,7 @@
       "p": "verb",
       "st": "обнима́ть",
       "tr": "quchoqlamoq",
+      "en": "to hug",
       "a1": [
         "Мама обнимает дочь.",
         "Onasi qizini quchoqlayapti."
@@ -1866,6 +1915,7 @@
       "p": "verb",
       "st": "корми́ть",
       "tr": "ovqatlantirmoq, boqmoq",
+      "en": "to feed",
       "a1": [
         "Мама кормит малыша.",
         "Onasi bolakayni ovqatlantiryapti."
@@ -1918,6 +1968,7 @@
       "g": "m",
       "st": "супру́г",
       "tr": "er, turmush o'rtog'i",
+      "en": "spouse, husband",
       "a1": [
         "Её супруг работает врачом.",
         "Uning eri shifokor bo'lib ishlaydi."
@@ -1953,6 +2004,7 @@
       "g": "f",
       "st": "супру́га",
       "tr": "xotin, rafiqa",
+      "en": "spouse, wife",
       "a1": [
         "Это моя супруга Лола.",
         "Bu mening rafiqam Lola."
@@ -1988,6 +2040,7 @@
       "g": "m",
       "st": "брак",
       "tr": "nikoh",
+      "en": "marriage",
       "a1": [
         "Их брак очень счастливый.",
         "Ularning nikohi juda baxtli."
@@ -2021,6 +2074,7 @@
       "g": "m",
       "st": "разво́д",
       "tr": "ajralish, ajrashish",
+      "en": "divorce",
       "a1": [
         "Развод — это всегда трудно.",
         "Ajrashish har doim qiyin."
@@ -2053,6 +2107,7 @@
       "p": "verb",
       "st": "разводи́ться",
       "tr": "ajrashmoq",
+      "en": "to get divorced",
       "a1": [
         "Они не разводятся.",
         "Ular ajrashmayapti."
@@ -2104,6 +2159,7 @@
       "p": "verb",
       "st": "развести́сь",
       "tr": "ajrashmoq",
+      "en": "to get divorced",
       "a1": [
         "Мои соседи развелись.",
         "Qo'shnilarim ajrashishdi."
@@ -2155,6 +2211,7 @@
       "p": "verb",
       "st": "жени́ться",
       "tr": "uylanmoq",
+      "en": "to get married (of a man)",
       "a1": [
         "Мой брат женился весной.",
         "Akam bahorda uylandi."
@@ -2206,6 +2263,7 @@
       "p": "verb",
       "st": "вы́йти за́муж",
       "tr": "turmushga chiqmoq",
+      "en": "to get married (of a woman)",
       "a1": [
         "Сестра вышла замуж.",
         "Opam turmushga chiqdi."
@@ -2257,6 +2315,7 @@
       "p": "phrase",
       "st": "не за́мужем",
       "tr": "turmushga chiqmagan",
+      "en": "unmarried (of a woman)",
       "a1": [
         "Моя подруга не замужем.",
         "Dugonam turmushga chiqmagan."
@@ -2291,6 +2350,7 @@
       "p": "adjective",
       "st": "холосто́й",
       "tr": "uylanmagan, bo'ydoq",
+      "en": "single, unmarried (of a man)",
       "a1": [
         "Мой дядя холостой.",
         "Amakim uylanmagan."
@@ -2325,6 +2385,7 @@
       "p": "adjective",
       "st": "разведённый",
       "tr": "ajrashgan",
+      "en": "divorced",
       "a1": [
         "Он разведённый мужчина.",
         "U ajrashgan erkak."
@@ -2358,6 +2419,7 @@
       "g": "f",
       "st": "вдова́",
       "tr": "beva ayol",
+      "en": "widow",
       "a1": [
         "Соседка — вдова.",
         "Qo'shni ayol — beva."
@@ -2391,6 +2453,7 @@
       "g": "m",
       "st": "вдове́ц",
       "tr": "beva erkak, xotini o'lgan erkak",
+      "en": "widower",
       "a1": [
         "Дедушка давно вдовец.",
         "Bobom ancha yildan beri beva."
@@ -2424,6 +2487,7 @@
       "g": "m",
       "st": "сирота́",
       "tr": "yetim",
+      "en": "orphan",
       "a1": [
         "Этот мальчик — сирота.",
         "Bu bola — yetim."
@@ -2456,6 +2520,7 @@
       "p": "adjective",
       "st": "приёмный",
       "tr": "asrab olingan, asrandi",
+      "en": "adopted, foster",
       "a1": [
         "У них есть приёмный сын.",
         "Ularning asrandi o'g'li bor."
@@ -2490,6 +2555,7 @@
       "p": "verb",
       "st": "усынови́ть",
       "tr": "asrab olmoq (o'g'il qilib)",
+      "en": "to adopt",
       "a1": [
         "Они усыновили мальчика.",
         "Ular bir bolani asrab olishdi."
@@ -2542,6 +2608,7 @@
       "g": "f",
       "st": "тёща",
       "tr": "qaynona (xotinning onasi)",
+      "en": "mother-in-law (wife's mother)",
       "a1": [
         "Моя тёща хорошо готовит.",
         "Qaynonam yaxshi ovqat pishiradi."
@@ -2575,6 +2642,7 @@
       "g": "m",
       "st": "тесть",
       "tr": "qaynota (xotinning otasi)",
+      "en": "father-in-law (wife's father)",
       "a1": [
         "Тесть живёт в Самарканде.",
         "Qaynotam Samarqandda yashaydi."
@@ -2608,6 +2676,7 @@
       "g": "f",
       "st": "свекро́вь",
       "tr": "qaynona (erning onasi)",
+      "en": "mother-in-law (husband's mother)",
       "a1": [
         "Свекровь любит внуков.",
         "Qaynona nevaralarini yaxshi ko'radi."
@@ -2641,6 +2710,7 @@
       "g": "m",
       "st": "свёкор",
       "tr": "qaynota (erning otasi)",
+      "en": "father-in-law (husband's father)",
       "a1": [
         "Свёкор помогает нам.",
         "Qaynotam bizga yordam beradi."
@@ -2674,6 +2744,7 @@
       "g": "m",
       "st": "зять",
       "tr": "kuyov (qizning eri), pochcha",
+      "en": "son-in-law, brother-in-law",
       "a1": [
         "Наш зять — инженер.",
         "Kuyovimiz — muhandis."
@@ -2707,6 +2778,7 @@
       "g": "f",
       "st": "неве́стка",
       "tr": "kelin (o'g'ilning xotini)",
+      "en": "daughter-in-law",
       "a1": [
         "Невестка живёт с нами.",
         "Kelin biz bilan yashaydi."
@@ -2740,6 +2812,7 @@
       "g": "m",
       "st": "праде́душка",
       "tr": "katta bobo, bobokalon",
+      "en": "great-grandfather",
       "a1": [
         "Мой прадедушка был учителем.",
         "Katta bobom o'qituvchi edi."
@@ -2773,6 +2846,7 @@
       "g": "f",
       "st": "праба́бушка",
       "tr": "katta buvi, buvikalon",
+      "en": "great-grandmother",
       "a1": [
         "Прабабушке девяносто лет.",
         "Katta buvim to'qson yoshda."
@@ -2806,6 +2880,7 @@
       "g": "m",
       "st": "пра́внук",
       "tr": "chevara",
+      "en": "great-grandson",
       "a1": [
         "У бабушки есть правнук.",
         "Buvimning chevarasi bor."
@@ -2839,6 +2914,7 @@
       "g": "m",
       "st": "пре́док",
       "tr": "ajdod, ota-bobo",
+      "en": "ancestor",
       "a1": [
         "Наши предки жили здесь.",
         "Ajdodlarimiz shu yerda yashagan."
@@ -2873,6 +2949,7 @@
       "p": "phrase",
       "st": "двою́родная сестра́",
       "tr": "amakivachcha (xolavachcha, tog'avachcha) opa yoki singil",
+      "en": "cousin (female)",
       "a1": [
         "Моя двоюродная сестра учится в Москве.",
         "Amakivachcha singlim Moskvada o'qiydi."
@@ -2906,6 +2983,7 @@
       "g": "m",
       "st": "о́тчим",
       "tr": "o'gay ota",
+      "en": "stepfather",
       "a1": [
         "Отчим очень добрый.",
         "O'gay otam juda mehribon."
@@ -2939,6 +3017,7 @@
       "g": "f",
       "st": "ма́чеха",
       "tr": "o'gay ona",
+      "en": "stepmother",
       "a1": [
         "В сказке мачеха злая.",
         "Ertakda o'gay ona yovuz."
@@ -2971,6 +3050,7 @@
       "p": "phrase",
       "st": "еди́нственный ребёнок",
       "tr": "yolg'iz farzand, yagona bola",
+      "en": "only child",
       "a1": [
         "Я единственный ребёнок в семье.",
         "Men oiladagi yagona farzandman."
@@ -3004,6 +3084,7 @@
       "g": "m",
       "st": "сыно́к",
       "tr": "o'g'ilcham, bolam",
+      "en": "sonny, my boy",
       "a1": [
         "Иди сюда, сынок!",
         "Bu yoqqa kel, o'g'ilcham!"
@@ -3039,6 +3120,7 @@
       "g": "f",
       "st": "до́чка",
       "tr": "qizcham, qizim",
+      "en": "little daughter, my girl",
       "a1": [
         "Моя дочка ходит в школу.",
         "Qizim maktabga boradi."
@@ -3074,6 +3156,7 @@
       "g": "f",
       "st": "бабу́ля",
       "tr": "buvijon",
+      "en": "granny",
       "a1": [
         "Бабуля печёт пирог.",
         "Buvijon pirog pishiryapti."
@@ -3109,6 +3192,7 @@
       "g": "m",
       "st": "дед",
       "tr": "bobo",
+      "en": "grandfather, granddad",
       "a1": [
         "Мой дед живёт в деревне.",
         "Bobom qishloqda yashaydi."
@@ -3144,6 +3228,7 @@
       "g": "m",
       "st": "брати́шка",
       "tr": "ukacha, ukajon",
+      "en": "little brother",
       "a1": [
         "Мой братишка ещё маленький.",
         "Ukacham hali kichkina."
@@ -3177,6 +3262,7 @@
       "g": "f",
       "st": "сестрёнка",
       "tr": "singilcha, singiljon",
+      "en": "little sister",
       "a1": [
         "Сестрёнка любит рисовать.",
         "Singilcham rasm chizishni yaxshi ko'radi."
@@ -3210,6 +3296,7 @@
       "g": "f",
       "st": "племя́нница",
       "tr": "jiyan (qiz)",
+      "en": "niece",
       "a1": [
         "Моя племянница учится в школе.",
         "Jiyanim maktabda o'qiydi."
@@ -3243,6 +3330,7 @@
       "g": "f",
       "st": "ро́дственница",
       "tr": "qarindosh ayol",
+      "en": "relative (female)",
       "a1": [
         "Это наша дальняя родственница.",
         "Bu bizning uzoq qarindoshimiz."
@@ -3276,6 +3364,7 @@
       "g": "f",
       "st": "родня́",
       "tr": "qarindosh-urug'",
+      "en": "relatives, kin",
       "a1": [
         "Вся родня пришла в гости.",
         "Butun qarindosh-urug' mehmonga keldi."
@@ -3309,6 +3398,7 @@
       "g": "m",
       "st": "семьяни́н",
       "tr": "oilaparvar odam",
+      "en": "family man",
       "a1": [
         "Отец — хороший семьянин.",
         "Otam yaxshi oilaparvar odam."
@@ -3342,6 +3432,7 @@
       "g": "f",
       "st": "домохозя́йка",
       "tr": "uy bekasi",
+      "en": "housewife",
       "a1": [
         "Мама — домохозяйка.",
         "Onam — uy bekasi."
@@ -3374,6 +3465,7 @@
       "p": "phrase",
       "st": "глава́ семьи́",
       "tr": "oila boshlig'i",
+      "en": "head of the family",
       "a1": [
         "Дедушка — глава семьи.",
         "Bobom — oila boshlig'i."
@@ -3406,6 +3498,7 @@
       "p": "adjective",
       "st": "многоде́тный",
       "tr": "ko'p bolali",
+      "en": "with many children",
       "a1": [
         "Это многодетная семья.",
         "Bu ko'p bolali oila."
@@ -3438,6 +3531,7 @@
       "p": "phrase",
       "st": "семе́йное положе́ние",
       "tr": "oilaviy ahvol",
+      "en": "marital status",
       "a1": [
         "Укажите ваше семейное положение.",
         "Oilaviy ahvolingizni ko'rsating."
@@ -3470,6 +3564,7 @@
       "p": "adjective",
       "st": "роди́тельский",
       "tr": "ota-onaga oid, ota-ona",
+      "en": "parental, parents'",
       "a1": [
         "Это родительский дом.",
         "Bu ota-ona uyi."
@@ -3502,6 +3597,7 @@
       "p": "adjective",
       "st": "матери́нский",
       "tr": "onalik, onaga oid",
+      "en": "maternal, mother's",
       "a1": [
         "Материнская любовь сильная.",
         "Ona mehri kuchli."
@@ -3534,6 +3630,7 @@
       "p": "adjective",
       "st": "отцо́вский",
       "tr": "otalik, otaga oid",
+      "en": "paternal, father's",
       "a1": [
         "Это отцовская машина.",
         "Bu otamning mashinasi."
@@ -3567,6 +3664,7 @@
       "g": "n",
       "st": "воспита́ние",
       "tr": "tarbiya",
+      "en": "upbringing",
       "a1": [
         "У него хорошее воспитание.",
         "Uning tarbiyasi yaxshi."
@@ -3599,6 +3697,7 @@
       "p": "verb",
       "st": "расти́ть",
       "tr": "o'stirmoq, voyaga yetkazmoq",
+      "en": "to raise, to grow",
       "a1": [
         "Бабушка растит внука.",
         "Buvim nevarasini o'stiryapti."
@@ -3652,6 +3751,7 @@
       "p": "verb",
       "st": "вы́растить",
       "tr": "voyaga yetkazmoq, o'stirmoq",
+      "en": "to raise, to bring up",
       "a1": [
         "Они вырастили трёх детей.",
         "Ular uchta farzandni voyaga yetkazishdi."
@@ -3703,6 +3803,7 @@
       "p": "verb",
       "st": "балова́ть",
       "tr": "erkalatmoq, erka qilmoq",
+      "en": "to spoil",
       "a1": [
         "Дедушка балует внуков.",
         "Bobom nevaralarini erkalatadi."
@@ -3754,6 +3855,7 @@
       "p": "verb",
       "st": "нака́зывать",
       "tr": "jazolamoq",
+      "en": "to punish",
       "a1": [
         "Мама редко наказывает детей.",
         "Onam bolalarni kamdan-kam jazolaydi."
@@ -3805,6 +3907,7 @@
       "p": "verb",
       "st": "наказа́ть",
       "tr": "jazolamoq",
+      "en": "to punish",
       "a1": [
         "Папа наказал сына.",
         "Dadam o'g'lini jazoladi."
@@ -3857,44 +3960,52 @@
       "p": "noun",
       "g": "f",
       "st": "мать",
-      "tr": "ona"
+      "tr": "ona",
+      "en": "mother"
     },
     "отец": {
       "p": "noun",
       "g": "m",
       "st": "оте́ц",
-      "tr": "ota"
+      "tr": "ota",
+      "en": "father"
     },
     "ненавидеть": {
       "p": "verb",
       "st": "ненави́деть",
-      "tr": "nafratlanmoq, yomon ko'rmoq"
+      "tr": "nafratlanmoq, yomon ko'rmoq",
+      "en": "to hate"
     },
     "чужой": {
       "p": "adjective",
       "st": "чужо́й",
-      "tr": "begona, o'zganing"
+      "tr": "begona, o'zganing",
+      "en": "someone else's, strange"
     },
     "отдельно": {
       "p": "adverb",
       "st": "отде́льно",
-      "tr": "alohida"
+      "tr": "alohida",
+      "en": "separately"
     },
     "холостой": {
       "p": "adjective",
       "st": "холосто́й",
-      "tr": "bo'ydoq"
+      "tr": "bo'ydoq",
+      "en": "single, unmarried (of a man)"
     },
     "маленький": {
       "p": "adjective",
       "st": "ма́ленький",
-      "tr": "kichkina"
+      "tr": "kichkina",
+      "en": "small, little"
     },
     "потомок": {
       "p": "noun",
       "g": "m",
       "st": "пото́мок",
-      "tr": "avlod, zurriyot"
+      "tr": "avlod, zurriyot",
+      "en": "descendant"
     }
   }
 }

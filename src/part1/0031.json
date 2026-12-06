@@ -10,6 +10,7 @@
       "g": "f",
       "st": "гигие́на",
       "tr": "gigiena",
+      "en": "hygiene",
       "a1": [
         "Гигиена очень важна.",
         "Gigiena juda muhim."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "ва́нная",
       "tr": "vannaxona",
+      "en": "bathroom",
       "a1": [
         "Где здесь ванная?",
         "Vannaxona qayerda?"
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "ва́нна",
       "tr": "vanna",
+      "en": "bathtub, bath",
       "a1": [
         "Ребёнок сидит в ванне.",
         "Bola vannada o'tiribdi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "душ",
       "tr": "dush",
+      "en": "shower",
       "a1": [
         "Я принимаю душ утром.",
         "Men ertalab dush qabul qilaman."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "туале́т",
       "tr": "hojatxona, tualet",
+      "en": "toilet, restroom",
       "a1": [
         "Извините, где здесь туалет?",
         "Kechirasiz, hojatxona qayerda?"
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "ра́ковина",
       "tr": "rakovina, qo'l yuvgich",
+      "en": "sink",
       "a1": [
         "Раковина очень грязная.",
         "Rakovina juda iflos."
@@ -210,6 +216,7 @@
       "g": "m",
       "st": "умыва́льник",
       "tr": "qo'l yuvgich",
+      "en": "washbasin",
       "a1": [
         "Умывальник в коридоре.",
         "Qo'l yuvgich yo'lakda."
@@ -245,6 +252,7 @@
       "g": "m",
       "st": "кран",
       "tr": "jo'mrak",
+      "en": "faucet, tap",
       "a1": [
         "Закрой кран, пожалуйста.",
         "Iltimos, jo'mrakni yop."
@@ -278,6 +286,7 @@
       "g": "n",
       "st": "мы́ло",
       "tr": "sovun",
+      "en": "soap",
       "a1": [
         "Вот мыло и полотенце.",
         "Mana sovun va sochiq."
@@ -311,6 +320,7 @@
       "g": "f",
       "st": "мы́льница",
       "tr": "sovundon",
+      "en": "soap dish",
       "a1": [
         "Мыло лежит в мыльнице.",
         "Sovun sovundonda turibdi."
@@ -344,6 +354,7 @@
       "g": "m",
       "st": "шампу́нь",
       "tr": "shampun",
+      "en": "shampoo",
       "a1": [
         "Это хороший шампунь.",
         "Bu yaxshi shampun."
@@ -377,6 +388,7 @@
       "g": "n",
       "st": "полоте́нце",
       "tr": "sochiq",
+      "en": "towel",
       "a1": [
         "Дай мне полотенце, пожалуйста.",
         "Iltimos, menga sochiq ber."
@@ -410,6 +422,7 @@
       "g": "f",
       "st": "щётка",
       "tr": "cho'tka",
+      "en": "brush",
       "a1": [
         "Где моя щётка?",
         "Mening cho'tkam qayerda?"
@@ -442,6 +455,7 @@
       "p": "phrase",
       "st": "зубна́я щётка",
       "tr": "tish cho'tkasi",
+      "en": "toothbrush",
       "a1": [
         "У меня новая зубная щётка.",
         "Mening yangi tish cho'tkam bor."
@@ -474,6 +488,7 @@
       "p": "phrase",
       "st": "зубна́я па́ста",
       "tr": "tish pastasi",
+      "en": "toothpaste",
       "a1": [
         "Зубная паста закончилась.",
         "Tish pastasi tugadi."
@@ -507,6 +522,7 @@
       "g": "f",
       "st": "расчёска",
       "tr": "taroq",
+      "en": "comb, hairbrush",
       "a1": [
         "Это моя расчёска.",
         "Bu mening tarog'im."
@@ -540,6 +556,7 @@
       "g": "n",
       "st": "зе́ркало",
       "tr": "ko'zgu, oyna",
+      "en": "mirror",
       "a1": [
         "Я смотрю в зеркало.",
         "Men ko'zguga qarayapman."
@@ -573,6 +590,7 @@
       "g": "m",
       "st": "крем",
       "tr": "krem",
+      "en": "cream",
       "a1": [
         "Мама покупает крем для рук.",
         "Onam qo'l uchun krem sotib oladi."
@@ -606,6 +624,7 @@
       "g": "f",
       "st": "бри́тва",
       "tr": "ustara, britva",
+      "en": "razor",
       "a1": [
         "У папы новая бритва.",
         "Dadamning yangi ustarasi bor."
@@ -639,6 +658,7 @@
       "g": "pl",
       "st": "но́жницы",
       "tr": "qaychi",
+      "en": "scissors",
       "a1": [
         "Дай мне ножницы, пожалуйста.",
         "Iltimos, menga qaychini ber."
@@ -671,6 +691,7 @@
       "p": "phrase",
       "st": "гель для ду́ша",
       "tr": "dush geli",
+      "en": "shower gel",
       "a1": [
         "Это мой гель для душа.",
         "Bu mening dush gelim."
@@ -703,6 +724,7 @@
       "p": "phrase",
       "st": "туале́тная бума́га",
       "tr": "hojatxona qog'ozi",
+      "en": "toilet paper",
       "a1": [
         "Купи туалетную бумагу.",
         "Hojatxona qog'ozi sotib ol."
@@ -735,6 +757,7 @@
       "p": "phrase",
       "st": "но́совой плато́к",
       "tr": "dastro'mol",
+      "en": "handkerchief",
       "a1": [
         "У тебя есть носовой платок?",
         "Dastro'moling bormi?"
@@ -768,6 +791,7 @@
       "g": "m",
       "st": "дезодора́нт",
       "tr": "dezodorant",
+      "en": "deodorant",
       "a1": [
         "Это мой дезодорант.",
         "Bu mening dezodorantim."
@@ -801,6 +825,7 @@
       "g": "pl",
       "st": "духи́",
       "tr": "atir",
+      "en": "perfume",
       "a1": [
         "Это мамины духи.",
         "Bu onamning atiri."
@@ -834,6 +859,7 @@
       "g": "f",
       "st": "косме́тика",
       "tr": "kosmetika, pardoz buyumlari",
+      "en": "cosmetics, makeup",
       "a1": [
         "У сестры много косметики.",
         "Opamning kosmetikasi ko'p."
@@ -867,6 +893,7 @@
       "g": "f",
       "st": "моча́лка",
       "tr": "mochalka, lif",
+      "en": "washcloth, bath sponge",
       "a1": [
         "Мне нужна новая мочалка.",
         "Menga yangi mochalka kerak."
@@ -900,6 +927,7 @@
       "g": "f",
       "st": "пе́на",
       "tr": "ko'pik",
+      "en": "foam, bubbles",
       "a1": [
         "В ванне много пены.",
         "Vannada ko'pik ko'p."
@@ -933,6 +961,7 @@
       "g": "f",
       "st": "пома́да",
       "tr": "lab bo'yog'i, pomada",
+      "en": "lipstick",
       "a1": [
         "Это красная помада.",
         "Bu qizil lab bo'yog'i."
@@ -966,6 +995,7 @@
       "g": "m",
       "st": "фен",
       "tr": "fen (soch quritgich)",
+      "en": "hair dryer",
       "a1": [
         "Где мой фен?",
         "Mening fenim qayerda?"
@@ -999,6 +1029,7 @@
       "g": "f",
       "st": "ба́ня",
       "tr": "hammom",
+      "en": "bathhouse, sauna",
       "a1": [
         "В субботу мы идём в баню.",
         "Shanba kuni biz hammomga boramiz."
@@ -1032,6 +1063,7 @@
       "g": "m",
       "st": "за́пах",
       "tr": "hid",
+      "en": "smell",
       "a1": [
         "Какой приятный запах!",
         "Qanday yoqimli hid!"
@@ -1065,6 +1097,7 @@
       "g": "f",
       "st": "чистота́",
       "tr": "tozalik",
+      "en": "cleanliness",
       "a1": [
         "В ванной всегда чистота.",
         "Vannaxonada doim tozalik."
@@ -1100,6 +1133,7 @@
       "g": "f",
       "st": "грязь",
       "tr": "kir, iflos",
+      "en": "dirt",
       "a1": [
         "На руках грязь.",
         "Qo'llarda kir bor."
@@ -1135,6 +1169,7 @@
       "g": "m",
       "st": "ухо́д",
       "tr": "parvarish",
+      "en": "care",
       "a1": [
         "Уход за кожей очень важен.",
         "Teri parvarishi juda muhim."
@@ -1167,6 +1202,7 @@
       "p": "verb",
       "st": "умыва́ться",
       "tr": "yuvinmoq (yuz-qo'lni yuvmoq)",
+      "en": "to wash one's face",
       "a1": [
         "Я умываюсь холодной водой.",
         "Men sovuq suv bilan yuvinaman."
@@ -1218,6 +1254,7 @@
       "p": "verb",
       "st": "мы́ться",
       "tr": "yuvinmoq, cho'milmoq",
+      "en": "to wash (oneself), to bathe",
       "a1": [
         "Ребёнок моется в ванне.",
         "Bola vannada yuvinyapti."
@@ -1269,6 +1306,7 @@
       "p": "verb",
       "st": "вытира́ться",
       "tr": "artinmoq",
+      "en": "to dry oneself",
       "a1": [
         "Я вытираюсь полотенцем.",
         "Men sochiq bilan artinaman."
@@ -1320,6 +1358,7 @@
       "p": "phrase",
       "st": "чи́стить зу́бы",
       "tr": "tish yuvmoq, tishni tozalamoq",
+      "en": "to brush one's teeth",
       "a1": [
         "Я чищу зубы утром.",
         "Men ertalab tishimni yuvaman."
@@ -1352,6 +1391,7 @@
       "p": "verb",
       "st": "причёсываться",
       "tr": "taranmoq (sochini taramoq)",
+      "en": "to comb one's hair",
       "a1": [
         "Девочка причёсывается у зеркала.",
         "Qizcha ko'zgu oldida taranyapti."
@@ -1403,6 +1443,7 @@
       "p": "verb",
       "st": "бри́ться",
       "tr": "soqol olmoq",
+      "en": "to shave",
       "a1": [
         "Папа бреется каждое утро.",
         "Dadam har kuni ertalab soqol oladi."
@@ -1454,6 +1495,7 @@
       "p": "verb",
       "st": "стри́чься",
       "tr": "soch oldirmoq",
+      "en": "to get a haircut",
       "a1": [
         "Я стригусь раз в месяц.",
         "Men oyda bir marta soch oldiraman."
@@ -1505,6 +1547,7 @@
       "p": "verb",
       "st": "кра́ситься",
       "tr": "pardoz qilmoq, bo'yanmoq",
+      "en": "to put on makeup",
       "a1": [
         "Сестра красится перед зеркалом.",
         "Opam ko'zgu oldida pardoz qilyapti."
@@ -1556,6 +1599,7 @@
       "p": "verb",
       "st": "полоска́ть",
       "tr": "chayqamoq",
+      "en": "to rinse",
       "a1": [
         "Полощи рот после еды.",
         "Ovqatdan keyin og'zingni chayqa."
@@ -1607,6 +1651,7 @@
       "p": "verb",
       "st": "па́хнуть",
       "tr": "hid taratmoq, hidi kelmoq",
+      "en": "to smell",
       "a1": [
         "Мыло хорошо пахнет.",
         "Sovundan yoqimli hid keladi."
@@ -1658,6 +1703,7 @@
       "p": "verb",
       "st": "суши́ть",
       "tr": "quritmoq",
+      "en": "to dry",
       "a1": [
         "Я сушу волосы феном.",
         "Men sochimni fen bilan quritaman."
@@ -1709,6 +1755,7 @@
       "p": "verb",
       "st": "уха́живать",
       "tr": "parvarish qilmoq, qaramoq",
+      "en": "to take care of",
       "a1": [
         "Она ухаживает за кожей.",
         "U terisini parvarish qiladi."
@@ -1760,6 +1807,7 @@
       "p": "adjective",
       "st": "мо́крый",
       "tr": "ho'l",
+      "en": "wet",
       "a1": [
         "Это полотенце мокрое.",
         "Bu sochiq ho'l."
@@ -1794,6 +1842,7 @@
       "p": "adjective",
       "st": "сухо́й",
       "tr": "quruq",
+      "en": "dry",
       "a1": [
         "Возьми сухое полотенце.",
         "Quruq sochiqni ol."
@@ -1828,6 +1877,7 @@
       "p": "adjective",
       "st": "арома́тный",
       "tr": "xushbo'y",
+      "en": "fragrant",
       "a1": [
         "Это ароматное мыло.",
         "Bu xushbo'y sovun."
@@ -1860,6 +1910,7 @@
       "p": "adverb",
       "st": "чи́сто",
       "tr": "toza",
+      "en": "clean",
       "a1": [
         "В ванной очень чисто.",
         "Vannaxonada juda toza."
@@ -1894,6 +1945,7 @@
       "p": "adverb",
       "st": "гря́зно",
       "tr": "iflos",
+      "en": "dirty",
       "a1": [
         "Здесь очень грязно.",
         "Bu yer juda iflos."
@@ -1929,6 +1981,7 @@
       "g": "f",
       "st": "зубна́я нить",
       "tr": "tish ipi",
+      "en": "dental floss",
       "a1": [
         "Я чищу зубы зубной нитью.",
         "Men tishlarimni tish ipi bilan tozalayman."
@@ -1962,6 +2015,7 @@
       "g": "m",
       "st": "ополаскива́тель",
       "tr": "chayqash suyuqligi",
+      "en": "mouthwash",
       "a1": [
         "Ополаскиватель стоит у раковины.",
         "Chayqash suyuqligi rakovina yonida turibdi."
@@ -1995,6 +2049,7 @@
       "g": "m",
       "st": "лосьо́н",
       "tr": "losyon",
+      "en": "lotion",
       "a1": [
         "Это лосьон для лица.",
         "Bu yuz uchun losyon."
@@ -2028,6 +2083,7 @@
       "g": "m",
       "st": "крем для рук",
       "tr": "qo'l kremi",
+      "en": "hand cream",
       "a1": [
         "Зимой нужен крем для рук.",
         "Qishda qo'l kremi kerak."
@@ -2061,6 +2117,7 @@
       "g": "m",
       "st": "бальза́м для воло́с",
       "tr": "soch balzami",
+      "en": "hair conditioner",
       "a1": [
         "Я купила бальзам для волос.",
         "Men soch balzamini sotib oldim."
@@ -2094,6 +2151,7 @@
       "g": "pl",
       "st": "вла́жные салфе́тки",
       "tr": "nam salfetkalar",
+      "en": "wet wipes",
       "a1": [
         "В сумке есть влажные салфетки.",
         "Sumkada nam salfetkalar bor."
@@ -2127,6 +2185,7 @@
       "g": "m",
       "st": "ва́тный диск",
       "tr": "paxta disk",
+      "en": "cotton pad",
       "a1": [
         "Дай мне ватный диск.",
         "Menga paxta disk ber."
@@ -2160,6 +2219,7 @@
       "g": "f",
       "st": "ва́тная па́лочка",
       "tr": "quloq tayoqchasi, paxtali tayoqcha",
+      "en": "cotton swab",
       "a1": [
         "Ватные палочки лежат в ящике.",
         "Paxtali tayoqchalar tortmada yotibdi."
@@ -2193,6 +2253,7 @@
       "g": "m",
       "st": "пинце́т",
       "tr": "pinset, qisqich",
+      "en": "tweezers",
       "a1": [
         "Где мой пинцет?",
         "Mening pinsetim qayerda?"
@@ -2226,6 +2287,7 @@
       "g": "n",
       "st": "бритьё",
       "tr": "soqol olish",
+      "en": "shaving",
       "a1": [
         "Бритьё занимает пять минут.",
         "Soqol olish besh daqiqa vaqt oladi."
@@ -2259,6 +2321,7 @@
       "g": "f",
       "st": "пе́на для бритья́",
       "tr": "soqol ko'pigi",
+      "en": "shaving foam",
       "a1": [
         "Пена для бритья закончилась.",
         "Soqol ko'pigi tugab qoldi."
@@ -2292,6 +2355,7 @@
       "g": "f",
       "st": "электробри́тва",
       "tr": "elektr ustara",
+      "en": "electric razor",
       "a1": [
         "У папы новая электробритва.",
         "Dadamning yangi elektr ustarasi bor."
@@ -2325,6 +2389,7 @@
       "g": "m",
       "st": "подгу́зник",
       "tr": "taglik, pampers",
+      "en": "diaper",
       "a1": [
         "Малышу нужен новый подгузник.",
         "Chaqaloqqa yangi taglik kerak."
@@ -2358,6 +2423,7 @@
       "g": "m",
       "st": "пот",
       "tr": "ter",
+      "en": "sweat",
       "a1": [
         "После спорта я весь в поту.",
         "Sportdan keyin men jiqqa terga botaman."
@@ -2391,6 +2457,7 @@
       "g": "f",
       "st": "све́жесть",
       "tr": "tetiklik, yangilik",
+      "en": "freshness",
       "a1": [
         "Мне нравится свежесть после душа.",
         "Menga dushdan keyingi tetiklik yoqadi."
@@ -2424,6 +2491,7 @@
       "g": "n",
       "st": "ба́нное полоте́нце",
       "tr": "hammom sochig'i, katta sochiq",
+      "en": "bath towel",
       "a1": [
         "Банное полотенце висит на крючке.",
         "Hammom sochig'i ilgakda osilib turibdi."
@@ -2457,6 +2525,7 @@
       "g": "f",
       "st": "ша́почка для ду́ша",
       "tr": "dush qalpoqchasi",
+      "en": "shower cap",
       "a1": [
         "Я надеваю шапочку для душа.",
         "Men dush qalpoqchasini kiyaman."
@@ -2490,6 +2559,7 @@
       "g": "m",
       "st": "унита́з",
       "tr": "unitaz",
+      "en": "toilet bowl",
       "a1": [
         "Унитаз в туалете чистый.",
         "Hojatxonadagi unitaz toza."
@@ -2523,6 +2593,7 @@
       "g": "m",
       "st": "ко́врик для ва́нной",
       "tr": "vanna gilamchasi",
+      "en": "bath mat",
       "a1": [
         "Коврик для ванной мокрый.",
         "Vanna gilamchasi ho'l."
@@ -2556,6 +2627,7 @@
       "g": "f",
       "st": "што́рка для ду́ша",
       "tr": "dush pardasi",
+      "en": "shower curtain",
       "a1": [
         "Закрой шторку для душа.",
         "Dush pardasini yop."
@@ -2589,6 +2661,7 @@
       "g": "f",
       "st": "душева́я каби́на",
       "tr": "dush kabinasi",
+      "en": "shower stall",
       "a1": [
         "В ванной есть душевая кабина.",
         "Vannaxonada dush kabinasi bor."
@@ -2622,6 +2695,7 @@
       "g": "m",
       "st": "сану́зел",
       "tr": "sanuzel, hammom va hojatxona",
+      "en": "bathroom (with toilet)",
       "a1": [
         "В квартире один санузел.",
         "Kvartirada bitta sanuzel bor."
@@ -2655,6 +2729,7 @@
       "g": "m",
       "st": "антисе́птик",
       "tr": "antiseptik",
+      "en": "hand sanitizer, antiseptic",
       "a1": [
         "Я мою руки антисептиком.",
         "Men qo'llarimni antiseptik bilan tozalayman."
@@ -2688,6 +2763,7 @@
       "g": "m",
       "st": "микро́б",
       "tr": "mikrob",
+      "en": "germ",
       "a1": [
         "На грязных руках много микробов.",
         "Iflos qo'llarda mikroblar ko'p."
@@ -2721,6 +2797,7 @@
       "g": "f",
       "st": "пе́рхоть",
       "tr": "kepak (sochdagi)",
+      "en": "dandruff",
       "a1": [
         "Этот шампунь от перхоти.",
         "Bu shampun kepakka qarshi."
@@ -2754,6 +2831,7 @@
       "g": "f",
       "st": "ли́чная гигие́на",
       "tr": "shaxsiy gigiena",
+      "en": "personal hygiene",
       "a1": [
         "Личная гигиена очень важна.",
         "Shaxsiy gigiena juda muhim."
@@ -2787,6 +2865,7 @@
       "g": "n",
       "st": "бума́жное полоте́нце",
       "tr": "qog'oz sochiq",
+      "en": "paper towel",
       "a1": [
         "Возьми бумажное полотенце.",
         "Qog'oz sochiqni ol."
@@ -2820,6 +2899,7 @@
       "g": "n",
       "st": "жи́дкое мы́ло",
       "tr": "suyuq sovun",
+      "en": "liquid soap",
       "a1": [
         "Жидкое мыло стоит у крана.",
         "Suyuq sovun jo'mrak yonida turibdi."
@@ -2853,6 +2933,7 @@
       "g": "pl",
       "st": "щи́пчики для ногте́й",
       "tr": "tirnoq olgich",
+      "en": "nail clippers",
       "a1": [
         "Где щипчики для ногтей?",
         "Tirnoq olgich qayerda?"
@@ -2886,6 +2967,7 @@
       "g": "m",
       "st": "гре́бень",
       "tr": "taroq",
+      "en": "comb (wide-toothed)",
       "a1": [
         "У бабушки старый гребень.",
         "Buvimning eski tarog'i bor."
@@ -2920,6 +3002,7 @@
       "p": "adjective",
       "st": "мы́льный",
       "tr": "sovunli",
+      "en": "soapy",
       "a1": [
         "У меня мыльные руки.",
         "Qo'llarim sovunli."
@@ -2952,6 +3035,7 @@
       "p": "adjective",
       "st": "чистопло́тный",
       "tr": "ozoda, pokiza",
+      "en": "clean, tidy (person)",
       "a1": [
         "Мой брат очень чистоплотный.",
         "Akam juda pokiza."
@@ -2984,6 +3068,7 @@
       "p": "adjective",
       "st": "гигиени́ческий",
       "tr": "gigienik",
+      "en": "hygienic",
       "a1": [
         "Это гигиеническая помада.",
         "Bu gigienik lab bo'yog'i."
@@ -3016,6 +3101,7 @@
       "p": "verb",
       "st": "поте́ть",
       "tr": "terlamoq",
+      "en": "to sweat",
       "a1": [
         "Летом я сильно потею.",
         "Yozda men qattiq terlayman."
@@ -3067,6 +3153,7 @@
       "p": "verb",
       "st": "вспоте́ть",
       "tr": "terlab ketmoq",
+      "en": "to sweat, to get sweaty",
       "a1": [
         "Я вспотел после бега.",
         "Men yugurishdan keyin terlab ketdim."
@@ -3118,6 +3205,7 @@
       "p": "verb",
       "st": "умы́ться",
       "tr": "yuvinmoq, yuzini yuvmoq",
+      "en": "to wash one's face",
       "a1": [
         "Я умылся холодной водой.",
         "Men sovuq suv bilan yuvindim."
@@ -3169,6 +3257,7 @@
       "p": "verb",
       "st": "помы́ться",
       "tr": "yuvinmoq, cho'milmoq",
+      "en": "to wash (oneself), to bathe",
       "a1": [
         "Я помылся и лёг спать.",
         "Men yuvindim va uxlagani yotdim."
@@ -3220,6 +3309,7 @@
       "p": "verb",
       "st": "причеса́ться",
       "tr": "taranmoq, sochini taramoq",
+      "en": "to comb one's hair",
       "a1": [
         "Она быстро причесалась.",
         "U tezda tarandi."
@@ -3271,6 +3361,7 @@
       "p": "verb",
       "st": "вы́тереться",
       "tr": "artinmoq",
+      "en": "to dry oneself",
       "a1": [
         "Вытрись этим полотенцем.",
         "Mana bu sochiq bilan artin."
@@ -3322,6 +3413,7 @@
       "p": "verb",
       "st": "вы́тереть",
       "tr": "artmoq",
+      "en": "to wipe, to dry",
       "a1": [
         "Вытри руки полотенцем.",
         "Qo'lingni sochiq bilan art."
@@ -3373,6 +3465,7 @@
       "p": "verb",
       "st": "побри́ться",
       "tr": "soqol olmoq",
+      "en": "to shave",
       "a1": [
         "Утром папа побрился.",
         "Ertalab dadam soqol oldi."
@@ -3424,6 +3517,7 @@
       "p": "verb",
       "st": "брить",
       "tr": "qirmoq, soqolini olmoq",
+      "en": "to shave (someone, something)",
       "a1": [
         "Он бреет голову летом.",
         "U yozda boshini qiradi."
@@ -3475,6 +3569,7 @@
       "p": "verb",
       "st": "подстри́чься",
       "tr": "soch oldirmoq",
+      "en": "to get a haircut",
       "a1": [
         "Вчера я подстригся.",
         "Kecha men soch oldirdim."
@@ -3526,6 +3621,7 @@
       "p": "verb",
       "st": "расчёсывать",
       "tr": "taramoq",
+      "en": "to comb",
       "a1": [
         "Мама расчёсывает дочке волосы.",
         "Onam qizining sochini tarayapti."
@@ -3577,6 +3673,7 @@
       "p": "verb",
       "st": "расчеса́ть",
       "tr": "tarab qo'ymoq",
+      "en": "to comb",
       "a1": [
         "Я расчесала волосы.",
         "Men sochimni taradim."
@@ -3628,6 +3725,7 @@
       "p": "verb",
       "st": "намы́ливать",
       "tr": "sovunlamoq",
+      "en": "to lather, to soap",
       "a1": [
         "Он намыливает руки.",
         "U qo'llarini sovunlayapti."
@@ -3679,6 +3777,7 @@
       "p": "verb",
       "st": "намы́лить",
       "tr": "sovunlab olmoq",
+      "en": "to lather, to soap",
       "a1": [
         "Намыль руки хорошо.",
         "Qo'lingni yaxshilab sovunla."
@@ -3730,6 +3829,7 @@
       "p": "verb",
       "st": "смыва́ть",
       "tr": "yuvib tashlamoq",
+      "en": "to wash off",
       "a1": [
         "Вода смывает мыло.",
         "Suv sovunni yuvib tashlaydi."
@@ -3781,6 +3881,7 @@
       "p": "verb",
       "st": "смыть",
       "tr": "yuvib tashlamoq",
+      "en": "to wash off",
       "a1": [
         "Смой пену водой.",
         "Ko'pikni suv bilan yuvib tashla."
@@ -3832,6 +3933,7 @@
       "p": "verb",
       "st": "прополоска́ть",
       "tr": "chayqamoq",
+      "en": "to rinse",
       "a1": [
         "Прополощи рот водой.",
         "Og'zingni suv bilan chayqa."
@@ -3883,6 +3985,7 @@
       "p": "verb",
       "st": "вы́сушить",
       "tr": "quritmoq",
+      "en": "to dry",
       "a1": [
         "Я высушила волосы феном.",
         "Men sochimni fen bilan quritdim."
@@ -3934,6 +4037,7 @@
       "p": "phrase",
       "st": "принима́ть душ",
       "tr": "dush qabul qilmoq, dushga tushmoq",
+      "en": "to take a shower",
       "a1": [
         "Я принимаю душ утром.",
         "Men ertalab dushga tushaman."
@@ -3966,6 +4070,7 @@
       "p": "phrase",
       "st": "приня́ть душ",
       "tr": "dushga tushib olmoq",
+      "en": "to take a shower",
       "a1": [
         "Я хочу принять душ.",
         "Men dushga tushmoqchiman."
@@ -3998,6 +4103,7 @@
       "p": "phrase",
       "st": "принима́ть ва́нну",
       "tr": "vannada cho'milmoq",
+      "en": "to take a bath",
       "a1": [
         "Вечером она принимает ванну.",
         "Kechqurun u vannada cho'miladi."
@@ -4030,6 +4136,7 @@
       "p": "phrase",
       "st": "мыть ру́ки",
       "tr": "qo'l yuvmoq",
+      "en": "to wash one's hands",
       "a1": [
         "Мой руки перед едой!",
         "Ovqatdan oldin qo'lingni yuv!"
@@ -4062,6 +4169,7 @@
       "p": "phrase",
       "st": "мыть го́лову",
       "tr": "bosh yuvmoq",
+      "en": "to wash one's hair",
       "a1": [
         "Я мою голову каждый день.",
         "Men har kuni boshimni yuvaman."

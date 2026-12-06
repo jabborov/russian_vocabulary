@@ -10,6 +10,7 @@
       "g": "m",
       "st": "компью́тер",
       "tr": "kompyuter",
+      "en": "computer",
       "a1": [
         "У меня новый компьютер.",
         "Mening yangi kompyuterim bor."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "ноутбу́к",
       "tr": "noutbuk",
+      "en": "laptop",
       "a1": [
         "Мой ноутбук очень лёгкий.",
         "Mening noutbukim juda yengil."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "планше́т",
       "tr": "planshet",
+      "en": "tablet",
       "a1": [
         "Сын играет на планшете.",
         "O'g'lim planshetda o'ynayapti."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "экра́н",
       "tr": "ekran",
+      "en": "screen",
       "a1": [
         "Экран очень большой.",
         "Ekran juda katta."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "монито́р",
       "tr": "monitor",
+      "en": "monitor",
       "a1": [
         "На столе стоит монитор.",
         "Stol ustida monitor turibdi."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "клавиату́ра",
       "tr": "klaviatura",
+      "en": "keyboard",
       "a1": [
         "Клавиатура не работает.",
         "Klaviatura ishlamayapti."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "мы́шка",
       "tr": "sichqoncha (kompyuter)",
+      "en": "mouse (computer)",
       "a1": [
         "Где моя мышка?",
         "Mening sichqoncham qayerda?"
@@ -243,6 +250,7 @@
       "g": "f",
       "st": "клави́ша",
       "tr": "klavisha, tugma (klaviaturada)",
+      "en": "key (on a keyboard)",
       "a1": [
         "Нажми эту клавишу.",
         "Bu klavishani bos."
@@ -276,6 +284,7 @@
       "g": "f",
       "st": "кно́пка",
       "tr": "tugma",
+      "en": "button",
       "a1": [
         "Это красная кнопка.",
         "Bu qizil tugma."
@@ -309,6 +318,7 @@
       "g": "m",
       "st": "при́нтер",
       "tr": "printer",
+      "en": "printer",
       "a1": [
         "Принтер в офисе.",
         "Printer ofisda."
@@ -342,6 +352,7 @@
       "g": "m",
       "st": "ска́нер",
       "tr": "skaner",
+      "en": "scanner",
       "a1": [
         "У нас есть сканер.",
         "Bizda skaner bor."
@@ -375,6 +386,7 @@
       "g": "f",
       "st": "програ́мма",
       "tr": "dastur",
+      "en": "program, software",
       "a1": [
         "Это хорошая программа.",
         "Bu yaxshi dastur."
@@ -408,6 +420,7 @@
       "g": "m",
       "st": "файл",
       "tr": "fayl",
+      "en": "file",
       "a1": [
         "Где этот файл?",
         "Bu fayl qayerda?"
@@ -441,6 +454,7 @@
       "g": "f",
       "st": "па́пка",
       "tr": "papka, jild",
+      "en": "folder",
       "a1": [
         "Файл в этой папке.",
         "Fayl shu papkada."
@@ -474,6 +488,7 @@
       "g": "f",
       "st": "фле́шка",
       "tr": "fleshka",
+      "en": "flash drive, USB stick",
       "a1": [
         "Дай мне флешку, пожалуйста.",
         "Menga fleshkani ber, iltimos."
@@ -507,6 +522,7 @@
       "g": "m",
       "st": "диск",
       "tr": "disk",
+      "en": "disk, disc",
       "a1": [
         "Это старый диск.",
         "Bu eski disk."
@@ -540,6 +556,7 @@
       "g": "m",
       "st": "паро́ль",
       "tr": "parol",
+      "en": "password",
       "a1": [
         "Какой у тебя пароль?",
         "Paroling qanday?"
@@ -573,6 +590,7 @@
       "g": "f",
       "st": "ка́мера",
       "tr": "kamera",
+      "en": "camera",
       "a1": [
         "Камера на ноутбуке.",
         "Kamera noutbukda."
@@ -606,6 +624,7 @@
       "g": "pl",
       "st": "нау́шники",
       "tr": "quloqchinlar",
+      "en": "headphones",
       "a1": [
         "Мои наушники чёрные.",
         "Mening quloqchinlarim qora."
@@ -639,6 +658,7 @@
       "g": "m",
       "st": "про́вод",
       "tr": "sim, kabel",
+      "en": "wire, cable",
       "a1": [
         "Этот провод очень длинный.",
         "Bu sim juda uzun."
@@ -672,6 +692,7 @@
       "g": "f",
       "st": "техноло́гия",
       "tr": "texnologiya",
+      "en": "technology",
       "a1": [
         "Это новая технология.",
         "Bu yangi texnologiya."
@@ -705,6 +726,7 @@
       "g": "f",
       "st": "те́хника",
       "tr": "texnika",
+      "en": "equipment, appliances",
       "a1": [
         "Дома много техники.",
         "Uyda texnika ko'p."
@@ -738,6 +760,7 @@
       "g": "n",
       "st": "устро́йство",
       "tr": "qurilma",
+      "en": "device",
       "a1": [
         "Это маленькое устройство.",
         "Bu kichkina qurilma."
@@ -771,6 +794,7 @@
       "g": "m",
       "st": "ро́бот",
       "tr": "robot",
+      "en": "robot",
       "a1": [
         "Робот моет пол.",
         "Robot polni yuvyapti."
@@ -804,6 +828,7 @@
       "g": "n",
       "st": "электри́чество",
       "tr": "elektr, elektr toki",
+      "en": "electricity",
       "a1": [
         "Сегодня нет электричества.",
         "Bugun elektr yo'q."
@@ -837,6 +862,7 @@
       "g": "f",
       "st": "карти́нка",
       "tr": "rasm, surat",
+      "en": "picture, image",
       "a1": [
         "Посмотри на эту картинку.",
         "Bu rasmga qara."
@@ -872,6 +898,7 @@
       "g": "m",
       "st": "звук",
       "tr": "ovoz, tovush",
+      "en": "sound",
       "a1": [
         "Звук очень тихий.",
         "Ovoz juda past."
@@ -905,6 +932,7 @@
       "g": "f",
       "st": "инстру́кция",
       "tr": "yo'riqnoma, ko'rsatma",
+      "en": "instructions, manual",
       "a1": [
         "Читай инструкцию.",
         "Yo'riqnomani o'qi."
@@ -937,6 +965,7 @@
       "p": "adjective",
       "st": "компью́терный",
       "tr": "kompyuter (sifat), kompyuterga oid",
+      "en": "computer",
       "a1": [
         "Это компьютерный класс.",
         "Bu kompyuter xonasi."
@@ -969,6 +998,7 @@
       "p": "adjective",
       "st": "электро́нный",
       "tr": "elektron",
+      "en": "electronic",
       "a1": [
         "У меня электронная книга.",
         "Menda elektron kitob bor."
@@ -1001,6 +1031,7 @@
       "p": "adjective",
       "st": "совреме́нный",
       "tr": "zamonaviy",
+      "en": "modern",
       "a1": [
         "Это современный телефон.",
         "Bu zamonaviy telefon."
@@ -1035,6 +1066,7 @@
       "p": "adjective",
       "st": "цифрово́й",
       "tr": "raqamli",
+      "en": "digital",
       "a1": [
         "У меня цифровой фотоаппарат.",
         "Menda raqamli fotoapparat bor."
@@ -1067,6 +1099,7 @@
       "p": "adjective",
       "st": "техни́ческий",
       "tr": "texnik",
+      "en": "technical",
       "a1": [
         "Это техническая проблема.",
         "Bu texnik muammo."
@@ -1099,6 +1132,7 @@
       "p": "adjective",
       "st": "сло́манный",
       "tr": "buzilgan, singan",
+      "en": "broken",
       "a1": [
         "Это сломанный принтер.",
         "Bu buzilgan printer."
@@ -1131,6 +1165,7 @@
       "p": "adverb",
       "st": "автомати́чески",
       "tr": "avtomatik ravishda",
+      "en": "automatically",
       "a1": [
         "Компьютер выключается автоматически.",
         "Kompyuter avtomatik ravishda o'chadi."
@@ -1165,6 +1200,7 @@
       "p": "verb",
       "st": "включи́ть",
       "tr": "yoqmoq",
+      "en": "to turn on, to switch on",
       "a1": [
         "Включи свет, пожалуйста.",
         "Chiroqni yoq, iltimos."
@@ -1218,6 +1254,7 @@
       "p": "verb",
       "st": "вы́ключить",
       "tr": "o'chirmoq",
+      "en": "to turn off, to switch off",
       "a1": [
         "Выключи компьютер!",
         "Kompyuterni o'chir!"
@@ -1271,6 +1308,7 @@
       "p": "verb",
       "st": "печа́тать",
       "tr": "chop etmoq; (klaviaturada) yozmoq",
+      "en": "to print, to type",
       "a1": [
         "Я печатаю очень быстро.",
         "Men juda tez yozaman."
@@ -1322,6 +1360,7 @@
       "p": "verb",
       "st": "напеча́тать",
       "tr": "chop etmoq",
+      "en": "to print, to type",
       "a1": [
         "Я напечатал документ.",
         "Men hujjatni chop etdim."
@@ -1373,6 +1412,7 @@
       "p": "verb",
       "st": "нажима́ть",
       "tr": "bosmoq",
+      "en": "to press",
       "a1": [
         "Не нажимай эту кнопку!",
         "Bu tugmani bosma!"
@@ -1424,6 +1464,7 @@
       "p": "verb",
       "st": "нажа́ть",
       "tr": "bosmoq",
+      "en": "to press",
       "a1": [
         "Нажми на кнопку.",
         "Tugmani bos."
@@ -1475,6 +1516,7 @@
       "p": "verb",
       "st": "сохраня́ть",
       "tr": "saqlamoq",
+      "en": "to save",
       "a1": [
         "Я всегда сохраняю файлы.",
         "Men doim fayllarni saqlayman."
@@ -1526,6 +1568,7 @@
       "p": "verb",
       "st": "сохрани́ть",
       "tr": "saqlamoq",
+      "en": "to save",
       "a1": [
         "Сохрани этот файл.",
         "Bu faylni saqla."
@@ -1577,6 +1620,7 @@
       "p": "verb",
       "st": "удаля́ть",
       "tr": "o'chirib tashlamoq",
+      "en": "to delete",
       "a1": [
         "Не удаляй мои фото!",
         "Mening rasmlarimni o'chirib tashlama!"
@@ -1628,6 +1672,7 @@
       "p": "verb",
       "st": "удали́ть",
       "tr": "o'chirib tashlamoq",
+      "en": "to delete",
       "a1": [
         "Я удалил старый файл.",
         "Men eski faylni o'chirib tashladim."
@@ -1679,6 +1724,7 @@
       "p": "verb",
       "st": "копи́ровать",
       "tr": "nusxa olmoq, nusxalamoq",
+      "en": "to copy",
       "a1": [
         "Я копирую текст.",
         "Men matnni nusxalayapman."
@@ -1730,6 +1776,7 @@
       "p": "verb",
       "st": "устана́вливать",
       "tr": "o'rnatmoq",
+      "en": "to install",
       "a1": [
         "Брат устанавливает игру.",
         "Akam o'yinni o'rnatyapti."
@@ -1781,6 +1828,7 @@
       "p": "verb",
       "st": "установи́ть",
       "tr": "o'rnatmoq",
+      "en": "to install",
       "a1": [
         "Я установил новую программу.",
         "Men yangi dastur o'rnatdim."
@@ -1832,6 +1880,7 @@
       "p": "verb",
       "st": "лома́ться",
       "tr": "buzilmoq",
+      "en": "to break (down)",
       "a1": [
         "Мой принтер часто ломается.",
         "Mening printerim tez-tez buziladi."
@@ -1883,6 +1932,7 @@
       "p": "verb",
       "st": "слома́ться",
       "tr": "buzilmoq, sinmoq",
+      "en": "to break (down)",
       "a1": [
         "Компьютер сломался.",
         "Kompyuter buzildi."
@@ -1935,6 +1985,7 @@
       "g": "m",
       "st": "процессо́р",
       "tr": "protsessor",
+      "en": "processor",
       "a1": [
         "Это мощный процессор.",
         "Bu kuchli protsessor."
@@ -1968,6 +2019,7 @@
       "g": "f",
       "st": "коло́нка",
       "tr": "kolonka, karnay",
+      "en": "speaker",
       "a1": [
         "Колонка играет громко.",
         "Kolonka baland chalyapti."
@@ -2001,6 +2053,7 @@
       "g": "f",
       "st": "веб-ка́мера",
       "tr": "veb-kamera",
+      "en": "webcam",
       "a1": [
         "У меня новая веб-камера.",
         "Menda yangi veb-kamera bor."
@@ -2034,6 +2087,7 @@
       "g": "m",
       "st": "микрофо́н",
       "tr": "mikrofon",
+      "en": "microphone",
       "a1": [
         "Микрофон не работает.",
         "Mikrofon ishlamayapti."
@@ -2067,6 +2121,7 @@
       "g": "m",
       "st": "джо́йстик",
       "tr": "joystik",
+      "en": "joystick",
       "a1": [
         "Брат купил джойстик.",
         "Akam joystik sotib oldi."
@@ -2100,6 +2155,7 @@
       "g": "f",
       "st": "приста́вка",
       "tr": "o'yin pristavkasi",
+      "en": "game console",
       "a1": [
         "Дети играют на приставке.",
         "Bolalar pristavkada o'ynayapti."
@@ -2133,6 +2189,7 @@
       "g": "f",
       "st": "ико́нка",
       "tr": "ikonka, belgi",
+      "en": "icon",
       "a1": [
         "Нажми на эту иконку.",
         "Bu ikonkani bos."
@@ -2166,6 +2223,7 @@
       "g": "m",
       "st": "курсо́р",
       "tr": "kursor",
+      "en": "cursor",
       "a1": [
         "Курсор не двигается.",
         "Kursor qimirlamayapti."
@@ -2199,6 +2257,7 @@
       "g": "m",
       "st": "ка́ртридж",
       "tr": "kartrij",
+      "en": "cartridge",
       "a1": [
         "В принтере нет картриджа.",
         "Printerda kartrij yo'q."
@@ -2232,6 +2291,7 @@
       "g": "m",
       "st": "га́джет",
       "tr": "gadjet, qurilma",
+      "en": "gadget",
       "a1": [
         "Он любит новые гаджеты.",
         "U yangi gadjetlarni yaxshi ko'radi."
@@ -2267,6 +2327,7 @@
       "g": "m",
       "st": "тачпа́д",
       "tr": "tachpad, sensorli panel",
+      "en": "touchpad",
       "a1": [
         "У ноутбука удобный тачпад.",
         "Noutbukning tachpadi qulay."
@@ -2300,6 +2361,7 @@
       "g": "f",
       "st": "видеока́мера",
       "tr": "videokamera",
+      "en": "video camera, camcorder",
       "a1": [
         "Папа снимает на видеокамеру.",
         "Dadam videokamerada suratga olyapti."
@@ -2333,6 +2395,7 @@
       "g": "m",
       "st": "прое́ктор",
       "tr": "proyektor",
+      "en": "projector",
       "a1": [
         "В классе есть проектор.",
         "Sinfda proyektor bor."
@@ -2366,6 +2429,7 @@
       "g": "m",
       "st": "разъём",
       "tr": "ulagich, razyom",
+      "en": "connector, port",
       "a1": [
         "Вставь провод в разъём.",
         "Simni ulagichga tiq."
@@ -2399,6 +2463,7 @@
       "g": "n",
       "st": "обновле́ние",
       "tr": "yangilanish",
+      "en": "update",
       "a1": [
         "Вышло новое обновление.",
         "Yangi yangilanish chiqdi."
@@ -2432,6 +2497,7 @@
       "g": "f",
       "st": "загру́зка",
       "tr": "yuklash, yuklanish",
+      "en": "download, loading",
       "a1": [
         "Загрузка идёт медленно.",
         "Yuklash sekin ketyapti."
@@ -2465,6 +2531,7 @@
       "g": "m",
       "st": "антиви́рус",
       "tr": "antivirus",
+      "en": "antivirus",
       "a1": [
         "Установи антивирус на компьютер.",
         "Kompyuterga antivirus o'rnat."
@@ -2498,6 +2565,7 @@
       "g": "f",
       "st": "настро́йка",
       "tr": "sozlama, sozlash",
+      "en": "setting, setup",
       "a1": [
         "Открой настройки компьютера.",
         "Kompyuter sozlamalarini och."
@@ -2531,6 +2599,7 @@
       "g": "f",
       "st": "ве́рсия",
       "tr": "versiya",
+      "en": "version",
       "a1": [
         "Это старая версия программы.",
         "Bu dasturning eski versiyasi."
@@ -2564,6 +2633,7 @@
       "g": "m",
       "st": "по́льзователь",
       "tr": "foydalanuvchi",
+      "en": "user",
       "a1": [
         "Пользователь забыл пароль.",
         "Foydalanuvchi parolni unutdi."
@@ -2597,6 +2667,7 @@
       "g": "m",
       "st": "пробе́л",
       "tr": "probel, bo'sh joy",
+      "en": "space (bar)",
       "a1": [
         "Нажми на пробел.",
         "Probelni bos."
@@ -2630,6 +2701,7 @@
       "g": "m",
       "st": "си́мвол",
       "tr": "belgi, simvol",
+      "en": "character, symbol",
       "a1": [
         "В пароле восемь символов.",
         "Parolda sakkizta belgi bor."
@@ -2663,6 +2735,7 @@
       "g": "m",
       "st": "шрифт",
       "tr": "shrift",
+      "en": "font",
       "a1": [
         "Этот шрифт очень мелкий.",
         "Bu shrift juda mayda."
@@ -2696,6 +2769,7 @@
       "g": "m",
       "st": "форма́т",
       "tr": "format",
+      "en": "format",
       "a1": [
         "Какой формат у файла?",
         "Faylning formati qanday?"
@@ -2729,6 +2803,7 @@
       "g": "m",
       "st": "диспле́й",
       "tr": "displey, ekran",
+      "en": "display",
       "a1": [
         "У ноутбука большой дисплей.",
         "Noutbukning displeyi katta."
@@ -2764,6 +2839,7 @@
       "g": "f",
       "st": "видеоигра́",
       "tr": "videoo'yin",
+      "en": "video game",
       "a1": [
         "Сын любит видеоигры.",
         "O'g'lim videoo'yinlarni yaxshi ko'radi."
@@ -2797,6 +2873,7 @@
       "g": "m",
       "st": "ге́ймер",
       "tr": "geymer, kompyuter o'yinchisi",
+      "en": "gamer",
       "a1": [
         "Мой брат — геймер.",
         "Akam geymer."
@@ -2830,6 +2907,7 @@
       "g": "m",
       "st": "компью́терщик",
       "tr": "kompyuterchi, kompyuter ustasi",
+      "en": "computer technician, IT guy",
       "a1": [
         "Компьютерщик починил ноутбук.",
         "Kompyuterchi noutbukni tuzatdi."
@@ -2863,6 +2941,7 @@
       "g": "pl",
       "st": "смарт-часы́",
       "tr": "aqlli soat",
+      "en": "smartwatch",
       "a1": [
         "Мама купила смарт-часы.",
         "Onam aqlli soat sotib oldi."
@@ -2895,6 +2974,7 @@
       "p": "phrase",
       "st": "жёсткий диск",
       "tr": "qattiq disk",
+      "en": "hard drive",
       "a1": [
         "Жёсткий диск сломался.",
         "Qattiq disk buzildi."
@@ -2927,6 +3007,7 @@
       "p": "phrase",
       "st": "рабо́чий стол",
       "tr": "ish stoli (ekranda)",
+      "en": "desktop (on screen)",
       "a1": [
         "Файл лежит на рабочем столе.",
         "Fayl ish stolida turibdi."
@@ -2959,6 +3040,7 @@
       "p": "phrase",
       "st": "электро́нная кни́га",
       "tr": "elektron kitob",
+      "en": "e-book, e-reader",
       "a1": [
         "Я читаю электронную книгу.",
         "Men elektron kitob o'qiyapman."
@@ -2991,6 +3073,7 @@
       "p": "phrase",
       "st": "систе́мный блок",
       "tr": "tizim bloki",
+      "en": "system unit, computer case",
       "a1": [
         "Системный блок стоит под столом.",
         "Tizim bloki stol ostida turibdi."
@@ -3023,6 +3106,7 @@
       "p": "adjective",
       "st": "беспроводно́й",
       "tr": "simsiz",
+      "en": "wireless",
       "a1": [
         "У меня беспроводная мышка.",
         "Menda simsiz sichqoncha bor."
@@ -3055,6 +3139,7 @@
       "p": "adjective",
       "st": "портати́вный",
       "tr": "ko'chma, portativ",
+      "en": "portable",
       "a1": [
         "Это портативная колонка.",
         "Bu ko'chma kolonka."
@@ -3087,6 +3172,7 @@
       "p": "adjective",
       "st": "мо́щный",
       "tr": "kuchli, quvvatli",
+      "en": "powerful",
       "a1": [
         "Мне нужен мощный компьютер.",
         "Menga kuchli kompyuter kerak."
@@ -3119,6 +3205,7 @@
       "p": "adjective",
       "st": "виртуа́льный",
       "tr": "virtual",
+      "en": "virtual",
       "a1": [
         "Это виртуальная экскурсия.",
         "Bu virtual ekskursiya."
@@ -3151,6 +3238,7 @@
       "p": "adjective",
       "st": "игрово́й",
       "tr": "o'yin uchun, o'yin",
+      "en": "gaming, game",
       "a1": [
         "Он купил игровой ноутбук.",
         "U o'yin noutbuki sotib oldi."
@@ -3183,6 +3271,7 @@
       "p": "adjective",
       "st": "се́нсорный",
       "tr": "sensorli",
+      "en": "touch, touch-sensitive",
       "a1": [
         "У планшета сенсорный экран.",
         "Planshetning ekrani sensorli."
@@ -3215,6 +3304,7 @@
       "p": "verb",
       "st": "обновля́ть",
       "tr": "yangilamoq",
+      "en": "to update",
       "a1": [
         "Я обновляю программу.",
         "Men dasturni yangilayapman."
@@ -3266,6 +3356,7 @@
       "p": "verb",
       "st": "обнови́ть",
       "tr": "yangilamoq",
+      "en": "to update",
       "a1": [
         "Я обновил антивирус.",
         "Men antivirusni yangiladim."
@@ -3317,6 +3408,7 @@
       "p": "verb",
       "st": "загружа́ть",
       "tr": "yuklamoq",
+      "en": "to download, to load",
       "a1": [
         "Я загружаю фото.",
         "Men rasmlarni yuklayapman."
@@ -3368,6 +3460,7 @@
       "p": "verb",
       "st": "загрузи́ть",
       "tr": "yuklamoq",
+      "en": "to download, to load",
       "a1": [
         "Он загрузил файл.",
         "U faylni yukladi."
@@ -3419,6 +3512,7 @@
       "p": "verb",
       "st": "перезагрузи́ть",
       "tr": "qayta yuklamoq",
+      "en": "to restart, to reboot",
       "a1": [
         "Перезагрузи компьютер, пожалуйста.",
         "Iltimos, kompyuterni qayta yukla."
@@ -3470,6 +3564,7 @@
       "p": "verb",
       "st": "запуска́ть",
       "tr": "ishga tushirmoq",
+      "en": "to launch, to start",
       "a1": [
         "Я запускаю программу.",
         "Men dasturni ishga tushiryapman."
@@ -3521,6 +3616,7 @@
       "p": "verb",
       "st": "запусти́ть",
       "tr": "ishga tushirmoq",
+      "en": "to launch, to start",
       "a1": [
         "Он запустил игру.",
         "U o'yinni ishga tushirdi."
@@ -3572,6 +3668,7 @@
       "p": "verb",
       "st": "вставля́ть",
       "tr": "qo'ymoq, tiqmoq",
+      "en": "to insert",
       "a1": [
         "Я вставляю флешку.",
         "Men fleshkani tiqyapman."
@@ -3623,6 +3720,7 @@
       "p": "verb",
       "st": "вста́вить",
       "tr": "qo'ymoq, tiqmoq",
+      "en": "to insert",
       "a1": [
         "Он вставил диск.",
         "U diskni tiqdi."
@@ -3674,6 +3772,7 @@
       "p": "verb",
       "st": "распеча́тать",
       "tr": "chop etmoq, printerdan chiqarmoq",
+      "en": "to print out",
       "a1": [
         "Я распечатал документ.",
         "Men hujjatni chop etdim."
@@ -3727,6 +3826,7 @@
       "p": "verb",
       "st": "отскани́ровать",
       "tr": "skanerlamoq",
+      "en": "to scan",
       "a1": [
         "Я отсканировал паспорт.",
         "Men pasportni skanerladim."
@@ -3778,6 +3878,7 @@
       "p": "verb",
       "st": "подключа́ть",
       "tr": "ulamoq",
+      "en": "to connect, to plug in",
       "a1": [
         "Я подключаю принтер.",
         "Men printerni ulayapman."
@@ -3831,6 +3932,7 @@
       "p": "verb",
       "st": "подключи́ть",
       "tr": "ulamoq",
+      "en": "to connect, to plug in",
       "a1": [
         "Он подключил колонку.",
         "U kolonkani uladi."
@@ -3884,6 +3986,7 @@
       "p": "verb",
       "st": "отключа́ть",
       "tr": "uzmoq, o'chirmoq",
+      "en": "to disconnect, to switch off",
       "a1": [
         "Я отключаю микрофон.",
         "Men mikrofonni o'chiryapman."
@@ -3937,6 +4040,7 @@
       "p": "verb",
       "st": "отключи́ть",
       "tr": "uzmoq, o'chirmoq",
+      "en": "to disconnect, to switch off",
       "a1": [
         "Он отключил камеру.",
         "U kamerani o'chirdi."
@@ -3990,6 +4094,7 @@
       "p": "verb",
       "st": "зависа́ть",
       "tr": "qotib qolmoq (kompyuter)",
+      "en": "to freeze, to hang",
       "a1": [
         "Ноутбук часто зависает.",
         "Noutbuk tez-tez qotib qoladi."
@@ -4041,6 +4146,7 @@
       "p": "verb",
       "st": "зави́снуть",
       "tr": "qotib qolmoq (kompyuter)",
+      "en": "to freeze, to hang",
       "a1": [
         "Компьютер завис.",
         "Kompyuter qotib qoldi."
@@ -4092,6 +4198,7 @@
       "p": "verb",
       "st": "настро́ить",
       "tr": "sozlamoq",
+      "en": "to set up, to configure",
       "a1": [
         "Папа настроил интернет.",
         "Dadam internetni sozladi."
@@ -4143,6 +4250,7 @@
       "p": "verb",
       "st": "кли́кнуть",
       "tr": "bosmoq (sichqoncha bilan)",
+      "en": "to click",
       "a1": [
         "Кликни на ссылку.",
         "Havolani bos."
@@ -4197,27 +4305,32 @@
       "p": "noun",
       "st": "мышь",
       "tr": "sichqoncha",
+      "en": "mouse",
       "g": "f"
     },
     "старый": {
       "p": "adjective",
       "st": "ста́рый",
-      "tr": "eski"
+      "tr": "eski",
+      "en": "old"
     },
     "вручную": {
       "p": "adverb",
       "st": "вручну́ю",
-      "tr": "qo'lda"
+      "tr": "qo'lda",
+      "en": "manually, by hand"
     },
     "ремонтировать": {
       "p": "verb",
       "st": "ремонти́ровать",
-      "tr": "ta'mirlamoq"
+      "tr": "ta'mirlamoq",
+      "en": "to repair"
     },
     "изображение": {
       "p": "noun",
       "st": "изображе́ние",
       "tr": "tasvir",
+      "en": "image",
       "g": "n"
     }
   }

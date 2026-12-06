@@ -10,6 +10,7 @@
       "g": "n",
       "st": "чу́вство",
       "tr": "tuyg'u, his",
+      "en": "feeling",
       "a1": [
         "Это очень хорошее чувство.",
         "Bu juda yaxshi tuyg'u."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "эмо́ция",
       "tr": "hissiyot, emotsiya",
+      "en": "emotion",
       "a1": [
         "У меня много эмоций.",
         "Menda hissiyotlar ko'p."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "ра́дость",
       "tr": "quvonch, xursandchilik",
+      "en": "joy",
       "a1": [
         "Это большая радость.",
         "Bu katta quvonch."
@@ -112,6 +115,7 @@
       "g": "n",
       "st": "сча́стье",
       "tr": "baxt",
+      "en": "happiness",
       "a1": [
         "Здоровье — это счастье.",
         "Sog'lik — bu baxt."
@@ -145,6 +149,7 @@
       "g": "f",
       "st": "грусть",
       "tr": "g'am, xafalik",
+      "en": "sadness",
       "a1": [
         "В её глазах грусть.",
         "Uning ko'zlarida g'am bor."
@@ -182,6 +187,7 @@
       "g": "f",
       "st": "печа́ль",
       "tr": "qayg'u",
+      "en": "sorrow",
       "a1": [
         "Его печаль прошла.",
         "Uning qayg'usi o'tib ketdi."
@@ -219,6 +225,7 @@
       "g": "m",
       "st": "страх",
       "tr": "qo'rquv",
+      "en": "fear",
       "a1": [
         "У меня нет страха.",
         "Menda qo'rquv yo'q."
@@ -252,6 +259,7 @@
       "g": "f",
       "st": "злость",
       "tr": "jahl, g'azab",
+      "en": "anger",
       "a1": [
         "Он кричит от злости.",
         "U jahldan baqiryapti."
@@ -285,6 +293,7 @@
       "g": "f",
       "st": "любо́вь",
       "tr": "sevgi, muhabbat",
+      "en": "love",
       "a1": [
         "Это настоящая любовь.",
         "Bu haqiqiy muhabbat."
@@ -320,6 +329,7 @@
       "g": "f",
       "st": "наде́жда",
       "tr": "umid",
+      "en": "hope",
       "a1": [
         "У нас есть надежда.",
         "Bizda umid bor."
@@ -353,6 +363,7 @@
       "g": "n",
       "st": "удивле́ние",
       "tr": "hayrat, hayronlik",
+      "en": "surprise",
       "a1": [
         "Он смотрит с удивлением.",
         "U hayrat bilan qarayapti."
@@ -386,6 +397,7 @@
       "g": "m",
       "st": "смех",
       "tr": "kulgi",
+      "en": "laughter",
       "a1": [
         "Я слышу смех детей.",
         "Men bolalarning kulgisini eshityapman."
@@ -419,6 +431,7 @@
       "g": "f",
       "st": "слеза́",
       "tr": "ko'z yoshi",
+      "en": "tear (from the eye)",
       "a1": [
         "У неё слёзы на глазах.",
         "Uning ko'zlarida yosh bor."
@@ -452,6 +465,7 @@
       "g": "f",
       "st": "улы́бка",
       "tr": "tabassum, jilmayish",
+      "en": "smile",
       "a1": [
         "У тебя красивая улыбка.",
         "Sening tabassuming chiroyli."
@@ -485,6 +499,7 @@
       "g": "n",
       "st": "настрое́ние",
       "tr": "kayfiyat",
+      "en": "mood",
       "a1": [
         "У меня хорошее настроение.",
         "Mening kayfiyatim yaxshi."
@@ -518,6 +533,7 @@
       "g": "f",
       "st": "оби́да",
       "tr": "xafalik, ranjish",
+      "en": "resentment, hurt",
       "a1": [
         "Я забыл старую обиду.",
         "Men eski xafalikni unutdim."
@@ -551,6 +567,7 @@
       "g": "m",
       "st": "стыд",
       "tr": "uyat",
+      "en": "shame",
       "a1": [
         "Он покраснел от стыда.",
         "U uyatdan qizarib ketdi."
@@ -584,6 +601,7 @@
       "g": "f",
       "st": "ску́ка",
       "tr": "zerikish",
+      "en": "boredom",
       "a1": [
         "Это такая скука!",
         "Bu shunday zerikarli!"
@@ -617,6 +635,7 @@
       "g": "n",
       "st": "волне́ние",
       "tr": "hayajon, xavotir",
+      "en": "excitement, nervousness",
       "a1": [
         "Я чувствую волнение.",
         "Men hayajonni his qilyapman."
@@ -650,6 +669,7 @@
       "g": "f",
       "st": "не́нависть",
       "tr": "nafrat",
+      "en": "hatred",
       "a1": [
         "Ненависть — плохое чувство.",
         "Nafrat — yomon tuyg'u."
@@ -684,6 +704,7 @@
       "p": "verb",
       "st": "ра́доваться",
       "tr": "xursand bo'lmoq, quvonmoq",
+      "en": "to be glad, to rejoice",
       "a1": [
         "Дети радуются снегу.",
         "Bolalar qorga xursand bo'lyapti."
@@ -737,6 +758,7 @@
       "p": "verb",
       "st": "смея́ться",
       "tr": "kulmoq",
+      "en": "to laugh",
       "a1": [
         "Мы громко смеёмся.",
         "Biz baland ovozda kulyapmiz."
@@ -790,6 +812,7 @@
       "p": "verb",
       "st": "пла́кать",
       "tr": "yig'lamoq",
+      "en": "to cry",
       "a1": [
         "Маленький ребёнок плачет.",
         "Kichkina bola yig'layapti."
@@ -843,6 +866,7 @@
       "p": "verb",
       "st": "боя́ться",
       "tr": "qo'rqmoq",
+      "en": "to be afraid",
       "a1": [
         "Я боюсь собак.",
         "Men itlardan qo'rqaman."
@@ -904,6 +928,7 @@
       "p": "verb",
       "st": "волнова́ться",
       "tr": "hayajonlanmoq, xavotirlanmoq",
+      "en": "to worry, to be nervous",
       "a1": [
         "Не волнуйся, всё хорошо.",
         "Xavotir olma, hammasi yaxshi."
@@ -957,6 +982,7 @@
       "p": "verb",
       "st": "серди́ться",
       "tr": "jahli chiqmoq, achchiqlanmoq",
+      "en": "to be angry",
       "a1": [
         "Папа сердится на меня.",
         "Dadam mendan achchiqlanyapti."
@@ -1010,6 +1036,7 @@
       "p": "verb",
       "st": "обижа́ться",
       "tr": "xafa bo'lmoq, ranjimoq",
+      "en": "to take offense",
       "a1": [
         "Не обижайся на меня.",
         "Mendan xafa bo'lma."
@@ -1061,6 +1088,7 @@
       "p": "verb",
       "st": "удивля́ться",
       "tr": "hayron bo'lmoq, ajablanmoq",
+      "en": "to be surprised",
       "a1": [
         "Мама удивилась подарку.",
         "Onam sovg'adan hayron bo'ldi."
@@ -1112,6 +1140,7 @@
       "p": "verb",
       "st": "нра́виться",
       "tr": "yoqmoq",
+      "en": "to like",
       "a1": [
         "Мне нравится этот город.",
         "Menga bu shahar yoqadi."
@@ -1173,6 +1202,7 @@
       "p": "verb",
       "st": "ненави́деть",
       "tr": "yomon ko'rmoq, nafratlanmoq",
+      "en": "to hate",
       "a1": [
         "Я ненавижу ложь.",
         "Men yolg'onni yomon ko'raman."
@@ -1236,6 +1266,7 @@
       "p": "verb",
       "st": "наде́яться",
       "tr": "umid qilmoq",
+      "en": "to hope",
       "a1": [
         "Мы надеемся на помощь.",
         "Biz yordamga umid qilyapmiz."
@@ -1287,6 +1318,7 @@
       "p": "verb",
       "st": "грусти́ть",
       "tr": "xafa bo'lmoq, qayg'urmoq",
+      "en": "to be sad",
       "a1": [
         "Не грусти, мой друг!",
         "Xafa bo'lma, do'stim!"
@@ -1340,6 +1372,7 @@
       "p": "verb",
       "st": "зли́ться",
       "tr": "jahli chiqmoq, g'azablanmoq",
+      "en": "to be mad, to get angry",
       "a1": [
         "Почему ты злишься?",
         "Nega jahling chiqyapti?"
@@ -1393,6 +1426,7 @@
       "p": "verb",
       "st": "пережива́ть",
       "tr": "xavotirlanmoq, qayg'urmoq",
+      "en": "to worry, to be upset",
       "a1": [
         "Мама переживает за сына.",
         "Onam o'g'li uchun xavotirlanyapti."
@@ -1446,6 +1480,7 @@
       "p": "verb",
       "st": "успоко́иться",
       "tr": "tinchlanmoq",
+      "en": "to calm down",
       "a1": [
         "Он быстро успокоился.",
         "U tez tinchlandi."
@@ -1497,6 +1532,7 @@
       "p": "adjective",
       "st": "счастли́вый",
       "tr": "baxtli",
+      "en": "happy",
       "a1": [
         "Это счастливый день.",
         "Bu baxtli kun."
@@ -1531,6 +1567,7 @@
       "p": "adjective",
       "st": "гру́стный",
       "tr": "g'amgin, xafa",
+      "en": "sad",
       "a1": [
         "Почему ты такой грустный?",
         "Nega bunchalik xafasan?"
@@ -1567,6 +1604,7 @@
       "p": "adjective",
       "st": "весёлый",
       "tr": "quvnoq, xushchaqchaq",
+      "en": "cheerful, merry",
       "a1": [
         "Это весёлая песня.",
         "Bu quvnoq qo'shiq."
@@ -1601,6 +1639,7 @@
       "p": "adjective",
       "st": "споко́йный",
       "tr": "xotirjam, tinch",
+      "en": "calm",
       "a1": [
         "У него спокойный голос.",
         "Uning ovozi xotirjam."
@@ -1635,6 +1674,7 @@
       "p": "adjective",
       "st": "дово́льный",
       "tr": "mamnun, rozi",
+      "en": "pleased, satisfied",
       "a1": [
         "У него довольное лицо.",
         "Uning yuzi mamnun."
@@ -1669,6 +1709,7 @@
       "p": "adjective",
       "st": "несча́стный",
       "tr": "baxtsiz",
+      "en": "unhappy",
       "a1": [
         "Это несчастный человек.",
         "Bu baxtsiz odam."
@@ -1703,6 +1744,7 @@
       "p": "adjective",
       "st": "печа́льный",
       "tr": "qayg'uli, g'amgin",
+      "en": "sorrowful, sad",
       "a1": [
         "Это печальная история.",
         "Bu qayg'uli hikoya."
@@ -1739,6 +1781,7 @@
       "p": "adjective",
       "st": "не́рвный",
       "tr": "asabiy",
+      "en": "nervous",
       "a1": [
         "Сегодня он очень нервный.",
         "Bugun u juda asabiy."
@@ -1773,6 +1816,7 @@
       "p": "adjective",
       "st": "серди́тый",
       "tr": "jahldor, jahli chiqqan",
+      "en": "angry",
       "a1": [
         "У него сердитое лицо.",
         "Uning yuzi jahldor."
@@ -1805,6 +1849,7 @@
       "p": "adjective",
       "st": "ску́чный",
       "tr": "zerikarli",
+      "en": "boring",
       "a1": [
         "Это скучный фильм.",
         "Bu zerikarli film."
@@ -1839,6 +1884,7 @@
       "p": "adjective",
       "st": "одино́кий",
       "tr": "yolg'iz",
+      "en": "lonely",
       "a1": [
         "Он одинокий человек.",
         "U yolg'iz odam."
@@ -1871,6 +1917,7 @@
       "p": "adverb",
       "st": "ве́село",
       "tr": "quvnoq, xursand",
+      "en": "cheerfully, merrily",
       "a1": [
         "Дети весело играют.",
         "Bolalar quvnoq o'ynashyapti."
@@ -1905,6 +1952,7 @@
       "p": "adverb",
       "st": "гру́стно",
       "tr": "g'amgin, xafa",
+      "en": "sadly, sad",
       "a1": [
         "Мне сегодня грустно.",
         "Bugun men xafaman."
@@ -1939,6 +1987,7 @@
       "p": "adverb",
       "st": "ску́чно",
       "tr": "zerikarli",
+      "en": "boring, bored",
       "a1": [
         "Мне здесь скучно.",
         "Bu yerda zerikyapman."
@@ -1973,6 +2022,7 @@
       "p": "adverb",
       "st": "стра́шно",
       "tr": "qo'rqinchli",
+      "en": "scary, frightening",
       "a1": [
         "Мне очень страшно.",
         "Men juda qo'rqyapman."
@@ -2005,6 +2055,7 @@
       "p": "adverb",
       "st": "жаль",
       "tr": "afsus, achinarli",
+      "en": "sorry, a pity",
       "a1": [
         "Мне очень жаль.",
         "Juda afsusdaman."
@@ -2037,6 +2088,7 @@
       "p": "interjection",
       "st": "ура́",
       "tr": "ura",
+      "en": "hooray",
       "a1": [
         "Ура, завтра каникулы!",
         "Ura, ertaga ta'til!"
@@ -2070,6 +2122,7 @@
       "g": "m",
       "st": "гнев",
       "tr": "g'azab",
+      "en": "wrath, rage",
       "a1": [
         "Он не скрыл свой гнев.",
         "U g'azabini yashirmadi."
@@ -2105,6 +2158,7 @@
       "g": "m",
       "st": "восто́рг",
       "tr": "zavq, hayajon",
+      "en": "delight",
       "a1": [
         "Дети были в восторге.",
         "Bolalar zavqqa to'lgan edi."
@@ -2138,6 +2192,7 @@
       "g": "m",
       "st": "у́жас",
       "tr": "dahshat, qo'rquv",
+      "en": "horror",
       "a1": [
         "Она закричала от ужаса.",
         "U dahshatdan qichqirib yubordi."
@@ -2173,6 +2228,7 @@
       "g": "f",
       "st": "трево́га",
       "tr": "xavotir, tashvish",
+      "en": "anxiety, alarm",
       "a1": [
         "В её глазах тревога.",
         "Uning ko'zlarida xavotir bor."
@@ -2210,6 +2266,7 @@
       "g": "f",
       "st": "за́висть",
       "tr": "hasad",
+      "en": "envy",
       "a1": [
         "Зависть — плохое чувство.",
         "Hasad — yomon tuyg'u."
@@ -2243,6 +2300,7 @@
       "g": "f",
       "st": "го́рдость",
       "tr": "faxr, g'urur",
+      "en": "pride",
       "a1": [
         "Сын — моя гордость.",
         "O'g'lim — mening faxrim."
@@ -2278,6 +2336,7 @@
       "g": "f",
       "st": "благода́рность",
       "tr": "minnatdorlik",
+      "en": "gratitude",
       "a1": [
         "Я чувствую благодарность.",
         "Men minnatdorlik his qilyapman."
@@ -2311,6 +2370,7 @@
       "g": "f",
       "st": "жа́лость",
       "tr": "achinish, rahm",
+      "en": "pity",
       "a1": [
         "Мне не нужна жалость.",
         "Menga achinish kerak emas."
@@ -2344,6 +2404,7 @@
       "g": "n",
       "st": "отча́яние",
       "tr": "umidsizlik, tushkunlik",
+      "en": "despair",
       "a1": [
         "Он был в отчаянии.",
         "U tushkunlikda edi."
@@ -2379,6 +2440,7 @@
       "g": "f",
       "st": "тоска́",
       "tr": "g'am, sog'inch",
+      "en": "longing, melancholy",
       "a1": [
         "Вечером пришла тоска.",
         "Kechqurun g'am bosdi."
@@ -2415,6 +2477,7 @@
       "g": "n",
       "st": "разочарова́ние",
       "tr": "hafsala pir bo'lishi, ko'ngil qolishi",
+      "en": "disappointment",
       "a1": [
         "Это большое разочарование.",
         "Bu katta hafsala pir bo'lishi."
@@ -2448,6 +2511,7 @@
       "g": "n",
       "st": "раздраже́ние",
       "tr": "jahl, asabiylik",
+      "en": "irritation",
       "a1": [
         "Он говорил с раздражением.",
         "U jahl bilan gapirdi."
@@ -2481,6 +2545,7 @@
       "g": "n",
       "st": "удово́льствие",
       "tr": "huzur, zavq, rohat",
+      "en": "pleasure",
       "a1": [
         "Я читаю с удовольствием.",
         "Men zavq bilan o'qiyman."
@@ -2514,6 +2579,7 @@
       "g": "n",
       "st": "споко́йствие",
       "tr": "xotirjamlik, tinchlik",
+      "en": "calmness, peace",
       "a1": [
         "Мне нужно спокойствие.",
         "Menga xotirjamlik kerak."
@@ -2550,6 +2616,7 @@
       "g": "f",
       "st": "па́ника",
       "tr": "vahima",
+      "en": "panic",
       "a1": [
         "Не надо паники.",
         "Vahima kerak emas."
@@ -2583,6 +2650,7 @@
       "g": "m",
       "st": "испу́г",
       "tr": "qo'rquv, cho'chish",
+      "en": "fright",
       "a1": [
         "Ребёнок плакал от испуга.",
         "Bola qo'rqqanidan yig'ladi."
@@ -2618,6 +2686,7 @@
       "g": "m",
       "st": "стресс",
       "tr": "stress",
+      "en": "stress",
       "a1": [
         "На работе у меня стресс.",
         "Ishda men stressdaman."
@@ -2651,6 +2720,7 @@
       "g": "n",
       "st": "смуще́ние",
       "tr": "xijolat, uyalish",
+      "en": "embarrassment",
       "a1": [
         "Она покраснела от смущения.",
         "U xijolatdan qizarib ketdi."
@@ -2684,6 +2754,7 @@
       "g": "n",
       "st": "беспоко́йство",
       "tr": "bezovtalik, tashvish",
+      "en": "worry, concern",
       "a1": [
         "Мама чувствует беспокойство.",
         "Onam tashvish his qilyapti."
@@ -2720,6 +2791,7 @@
       "p": "adjective",
       "st": "ра́достный",
       "tr": "quvonchli, shod",
+      "en": "joyful",
       "a1": [
         "Сегодня радостный день.",
         "Bugun quvonchli kun."
@@ -2756,6 +2828,7 @@
       "p": "adjective",
       "st": "благода́рный",
       "tr": "minnatdor",
+      "en": "grateful",
       "a1": [
         "Мы очень благодарны вам.",
         "Biz sizdan juda minnatdormiz."
@@ -2788,6 +2861,7 @@
       "p": "adjective",
       "st": "испу́ганный",
       "tr": "qo'rqib ketgan",
+      "en": "frightened, scared",
       "a1": [
         "Ребёнок был испуганный.",
         "Bola qo'rqib ketgan edi."
@@ -2820,6 +2894,7 @@
       "p": "adjective",
       "st": "удивлённый",
       "tr": "hayron, ajablangan",
+      "en": "surprised",
       "a1": [
         "У неё удивлённое лицо.",
         "Uning yuzi hayron."
@@ -2852,6 +2927,7 @@
       "p": "adjective",
       "st": "расстро́енный",
       "tr": "xafa, ko'ngli cho'kkan",
+      "en": "upset",
       "a1": [
         "Почему ты такой расстроенный?",
         "Nega bunchalik xafasan?"
@@ -2886,6 +2962,7 @@
       "p": "adjective",
       "st": "взволно́ванный",
       "tr": "hayajonlangan",
+      "en": "excited, agitated",
       "a1": [
         "У неё взволнованный голос.",
         "Uning ovozi hayajonli."
@@ -2920,6 +2997,7 @@
       "p": "adjective",
       "st": "раздражённый",
       "tr": "jahli chiqqan, asabiy",
+      "en": "irritated",
       "a1": [
         "Он сегодня раздражённый.",
         "U bugun asabiy."
@@ -2952,6 +3030,7 @@
       "p": "adjective",
       "st": "равноду́шный",
       "tr": "befarq",
+      "en": "indifferent",
       "a1": [
         "Он равнодушный человек.",
         "U befarq odam."
@@ -2984,6 +3063,7 @@
       "p": "adjective",
       "st": "трево́жный",
       "tr": "xavotirli, tashvishli",
+      "en": "anxious, worried",
       "a1": [
         "У мамы тревожный голос.",
         "Onamning ovozi xavotirli."
@@ -3018,6 +3098,7 @@
       "p": "adjective",
       "st": "смешно́й",
       "tr": "kulgili",
+      "en": "funny",
       "a1": [
         "Это очень смешной фильм.",
         "Bu juda kulgili film."
@@ -3050,6 +3131,7 @@
       "p": "adjective",
       "st": "стра́шный",
       "tr": "qo'rqinchli",
+      "en": "scary, terrible",
       "a1": [
         "Это страшная история.",
         "Bu qo'rqinchli hikoya."
@@ -3082,6 +3164,7 @@
       "p": "verb",
       "st": "испуга́ться",
       "tr": "qo'rqib ketmoq",
+      "en": "to get scared",
       "a1": [
         "Девочка испугалась собаки.",
         "Qizcha itdan qo'rqib ketdi."
@@ -3133,6 +3216,7 @@
       "p": "verb",
       "st": "пуга́ть",
       "tr": "qo'rqitmoq",
+      "en": "to frighten, to scare",
       "a1": [
         "Не пугай меня!",
         "Meni qo'rqitma!"
@@ -3184,6 +3268,7 @@
       "p": "verb",
       "st": "обра́доваться",
       "tr": "xursand bo'lmoq, quvonmoq",
+      "en": "to become glad, to rejoice",
       "a1": [
         "Мама обрадовалась подарку.",
         "Onam sovg'adan xursand bo'ldi."
@@ -3237,6 +3322,7 @@
       "p": "verb",
       "st": "расстро́иться",
       "tr": "xafa bo'lmoq, ko'ngli cho'kmoq",
+      "en": "to get upset",
       "a1": [
         "Сын расстроился из-за оценки.",
         "O'g'lim baho uchun xafa bo'ldi."
@@ -3290,6 +3376,7 @@
       "p": "verb",
       "st": "рассерди́ться",
       "tr": "jahllanmoq, achchiqlanmoq",
+      "en": "to get angry",
       "a1": [
         "Учитель рассердился на нас.",
         "O'qituvchi bizdan jahllandi."
@@ -3343,6 +3430,7 @@
       "p": "verb",
       "st": "разозли́ться",
       "tr": "g'azablanmoq",
+      "en": "to become furious",
       "a1": [
         "Папа разозлился на меня.",
         "Dadam mendan g'azablandi."
@@ -3396,6 +3484,7 @@
       "p": "verb",
       "st": "удиви́ть",
       "tr": "hayron qoldirmoq",
+      "en": "to surprise",
       "a1": [
         "Ты меня удивил.",
         "Sen meni hayron qoldirding."
@@ -3447,6 +3536,7 @@
       "p": "verb",
       "st": "оби́деть",
       "tr": "xafa qilmoq",
+      "en": "to offend, to hurt",
       "a1": [
         "Я не хотел тебя обидеть.",
         "Men seni xafa qilmoqchi emasdim."
@@ -3498,6 +3588,7 @@
       "p": "verb",
       "st": "горди́ться",
       "tr": "faxrlanmoq",
+      "en": "to be proud",
       "a1": [
         "Мы гордимся тобой.",
         "Biz sen bilan faxrlanamiz."
@@ -3549,6 +3640,7 @@
       "p": "verb",
       "st": "зави́довать",
       "tr": "hasad qilmoq, havas qilmoq",
+      "en": "to envy",
       "a1": [
         "Я не завидую ему.",
         "Men unga hasad qilmayman."
@@ -3600,6 +3692,7 @@
       "p": "verb",
       "st": "не́рвничать",
       "tr": "asabiylashmoq",
+      "en": "to be nervous",
       "a1": [
         "Не нервничай, всё хорошо.",
         "Asabiylashma, hammasi yaxshi."
@@ -3653,6 +3746,7 @@
       "p": "verb",
       "st": "стесня́ться",
       "tr": "uyalmoq, tortinmoq",
+      "en": "to be shy",
       "a1": [
         "Не стесняйся, заходи.",
         "Tortinma, kiraver."
@@ -3704,6 +3798,7 @@
       "p": "verb",
       "st": "беспоко́иться",
       "tr": "tashvishlanmoq, xavotir olmoq",
+      "en": "to be worried",
       "a1": [
         "Не беспокойся обо мне.",
         "Men haqimda tashvishlanma."
@@ -3757,6 +3852,7 @@
       "p": "verb",
       "st": "волнова́ть",
       "tr": "hayajonlantirmoq, bezovta qilmoq",
+      "en": "to excite, to trouble",
       "a1": [
         "Меня волнует экзамен.",
         "Imtihon meni bezovta qilyapti."
@@ -3808,6 +3904,7 @@
       "p": "verb",
       "st": "тоскова́ть",
       "tr": "qayg'urmoq, sog'inmoq",
+      "en": "to miss, to long for",
       "a1": [
         "Она тоскует по дому.",
         "U uyini sog'inyapti."
@@ -3861,6 +3958,7 @@
       "p": "verb",
       "st": "улыбну́ться",
       "tr": "jilmaymoq",
+      "en": "to smile",
       "a1": [
         "Девушка улыбнулась мне.",
         "Qiz menga jilmaydi."
@@ -3912,6 +4010,7 @@
       "p": "verb",
       "st": "засмея́ться",
       "tr": "kulib yubormoq",
+      "en": "to burst out laughing",
       "a1": [
         "Все громко засмеялись.",
         "Hamma baland ovozda kulib yubordi."
@@ -3965,6 +4064,7 @@
       "p": "verb",
       "st": "запла́кать",
       "tr": "yig'lab yubormoq",
+      "en": "to burst into tears",
       "a1": [
         "Малыш вдруг заплакал.",
         "Chaqaloq birdan yig'lab yubordi."
@@ -4018,6 +4118,7 @@
       "p": "adverb",
       "st": "споко́йно",
       "tr": "xotirjam, tinch",
+      "en": "calmly",
       "a1": [
         "Он говорит спокойно.",
         "U xotirjam gapiradi."
@@ -4050,6 +4151,7 @@
       "p": "adverb",
       "st": "оби́дно",
       "tr": "alam qiladigan, xafa bo'larli",
+      "en": "hurtful, offended",
       "a1": [
         "Мне очень обидно.",
         "Men juda xafaman."
@@ -4082,6 +4184,7 @@
       "p": "adverb",
       "st": "сты́дно",
       "tr": "uyat",
+      "en": "ashamed, shameful",
       "a1": [
         "Мне очень стыдно.",
         "Men juda uyalyapman."
@@ -4114,6 +4217,7 @@
       "p": "adverb",
       "st": "смешно́",
       "tr": "kulgili",
+      "en": "funny",
       "a1": [
         "Нам было очень смешно.",
         "Bizga juda kulgili edi."
@@ -4148,6 +4252,7 @@
       "p": "adverb",
       "st": "прия́тно",
       "tr": "yoqimli",
+      "en": "pleasant, nice",
       "a1": [
         "Мне очень приятно.",
         "Menga juda yoqimli."
@@ -4180,6 +4285,7 @@
       "p": "interjection",
       "st": "ой",
       "tr": "voy",
+      "en": "oh, ouch",
       "a1": [
         "Ой, как больно!",
         "Voy, juda og'riyapti!"
@@ -4212,22 +4318,26 @@
     "недовольный": {
       "p": "adjective",
       "st": "недово́льный",
-      "tr": "norozi"
+      "tr": "norozi",
+      "en": "displeased, dissatisfied"
     },
     "интересно": {
       "p": "adverb",
       "st": "интере́сно",
-      "tr": "qiziq, qiziqarli"
+      "tr": "qiziq, qiziqarli",
+      "en": "interesting"
     },
     "интересный": {
       "p": "adjective",
       "st": "интере́сный",
-      "tr": "qiziqarli"
+      "tr": "qiziqarli",
+      "en": "interesting"
     },
     "любить": {
       "p": "verb",
       "st": "люби́ть",
-      "tr": "sevmoq, yaxshi ko'rmoq"
+      "tr": "sevmoq, yaxshi ko'rmoq",
+      "en": "to love"
     }
   }
 }

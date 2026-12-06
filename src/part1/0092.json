@@ -10,6 +10,7 @@
       "g": "f",
       "st": "вака́нсия",
       "tr": "bo'sh ish o'rni, vakansiya",
+      "en": "vacancy, job opening",
       "a1": [
         "В газете есть вакансия.",
         "Gazetada bo'sh ish o'rni bor."
@@ -43,6 +44,7 @@
       "g": "n",
       "st": "резюме́",
       "tr": "rezyume, tarjimai hol",
+      "en": "resume, CV",
       "a1": [
         "Я написал резюме.",
         "Men rezyume yozdim."
@@ -76,6 +78,7 @@
       "g": "n",
       "st": "собесе́дование",
       "tr": "suhbat (ishga qabul qilishda)",
+      "en": "job interview",
       "a1": [
         "Завтра у меня собеседование.",
         "Ertaga mening suhbatim bor."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "работода́тель",
       "tr": "ish beruvchi",
+      "en": "employer",
       "a1": [
         "Работодатель позвонил мне.",
         "Ish beruvchi menga qo'ng'iroq qildi."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "соиска́тель",
       "tr": "ishga da'vogar, nomzod",
+      "en": "job applicant, candidate",
       "a1": [
         "Соискатель ждёт в коридоре.",
         "Nomzod koridorda kutyapti."
@@ -175,6 +180,7 @@
       "g": "pl",
       "st": "ка́дры",
       "tr": "kadrlar, xodimlar",
+      "en": "personnel, staff",
       "a1": [
         "Нам нужны новые кадры.",
         "Bizga yangi kadrlar kerak."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "стаж",
       "tr": "ish staji",
+      "en": "length of service, seniority",
       "a1": [
         "У меня большой стаж.",
         "Mening ish stajim katta."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "квалифика́ция",
       "tr": "malaka",
+      "en": "qualification",
       "a1": [
         "У него высокая квалификация.",
         "Uning malakasi yuqori."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "рекоменда́ция",
       "tr": "tavsiyanoma, tavsiya",
+      "en": "reference, recommendation",
       "a1": [
         "Мне дали хорошую рекомендацию.",
         "Menga yaxshi tavsiyanoma berishdi."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "характери́стика",
       "tr": "tavsifnoma",
+      "en": "character reference",
       "a1": [
         "Директор написал характеристику.",
         "Direktor tavsifnoma yozdi."
@@ -340,6 +350,7 @@
       "g": "n",
       "st": "повыше́ние",
       "tr": "lavozimda ko'tarilish, oshirish",
+      "en": "promotion, raise",
       "a1": [
         "Я получил повышение.",
         "Men lavozimda ko'tarildim."
@@ -375,6 +386,7 @@
       "g": "n",
       "st": "пониже́ние",
       "tr": "lavozimni pasaytirish, kamaytirish",
+      "en": "demotion",
       "a1": [
         "Это было понижение.",
         "Bu lavozimni pasaytirish edi."
@@ -410,6 +422,7 @@
       "g": "n",
       "st": "увольне́ние",
       "tr": "ishdan bo'shatish",
+      "en": "dismissal",
       "a1": [
         "Увольнение было неожиданным.",
         "Ishdan bo'shatish kutilmagan edi."
@@ -443,6 +456,7 @@
       "g": "m",
       "st": "окла́д",
       "tr": "maosh, oylik stavka",
+      "en": "salary, base pay",
       "a1": [
         "У него хороший оклад.",
         "Uning maoshi yaxshi."
@@ -476,6 +490,7 @@
       "g": "m",
       "st": "бо́нус",
       "tr": "bonus, qo'shimcha to'lov",
+      "en": "bonus",
       "a1": [
         "Это хороший бонус.",
         "Bu yaxshi bonus."
@@ -511,6 +526,7 @@
       "g": "f",
       "st": "надба́вка",
       "tr": "ustama (maoshga)",
+      "en": "allowance, bonus (to salary)",
       "a1": [
         "Мне дали надбавку.",
         "Menga ustama berishdi."
@@ -546,6 +562,7 @@
       "g": "f",
       "st": "приба́вка",
       "tr": "oshirma, qo'shimcha (maoshga)",
+      "en": "raise (in pay)",
       "a1": [
         "Я попросил прибавку.",
         "Men maosh oshirishni so'radim."
@@ -581,6 +598,7 @@
       "g": "f",
       "st": "стажиро́вка",
       "tr": "amaliyot, stajirovka",
+      "en": "internship",
       "a1": [
         "Летом у меня стажировка.",
         "Yozda mening amaliyotim bor."
@@ -614,6 +632,7 @@
       "g": "m",
       "st": "стажёр",
       "tr": "stajyor, amaliyotchi",
+      "en": "intern, trainee",
       "a1": [
         "Он новый стажёр.",
         "U yangi stajyor."
@@ -649,6 +668,7 @@
       "g": "m",
       "st": "практика́нт",
       "tr": "amaliyotchi",
+      "en": "student intern",
       "a1": [
         "Практикант помогает мне.",
         "Amaliyotchi menga yordam beryapti."
@@ -684,6 +704,7 @@
       "g": "n",
       "st": "тре́бование",
       "tr": "talab",
+      "en": "requirement",
       "a1": [
         "Какие у вас требования?",
         "Sizning talablaringiz qanday?"
@@ -717,6 +738,7 @@
       "g": "n",
       "st": "трудоустро́йство",
       "tr": "ishga joylashish",
+      "en": "job placement, employment",
       "a1": [
         "Центр помогает с трудоустройством.",
         "Markaz ishga joylashishda yordam beradi."
@@ -750,6 +772,7 @@
       "g": "n",
       "st": "портфо́лио",
       "tr": "portfolio",
+      "en": "portfolio",
       "a1": [
         "Покажите ваше портфолио.",
         "Portfoliongizni ko'rsating."
@@ -783,6 +806,7 @@
       "g": "m",
       "st": "рекру́тер",
       "tr": "rekruter, xodim tanlovchi",
+      "en": "recruiter",
       "a1": [
         "Рекрутер позвонил вчера.",
         "Rekruter kecha qo'ng'iroq qildi."
@@ -816,6 +840,7 @@
       "g": "n",
       "st": "аге́нтство",
       "tr": "agentlik",
+      "en": "agency",
       "a1": [
         "Я обратился в агентство.",
         "Men agentlikka murojaat qildim."
@@ -849,6 +874,7 @@
       "g": "n",
       "st": "продвиже́ние",
       "tr": "lavozimda ko'tarilish, olg'a siljish",
+      "en": "advancement, career progress",
       "a1": [
         "Здесь быстрое продвижение.",
         "Bu yerda tez ko'tarilish mumkin."
@@ -882,6 +908,7 @@
       "g": "f",
       "st": "перспекти́ва",
       "tr": "istiqbol",
+      "en": "prospect",
       "a1": [
         "У этой работы есть перспектива.",
         "Bu ishning istiqboli bor."
@@ -915,6 +942,7 @@
       "g": "f",
       "st": "подрабо́тка",
       "tr": "qo'shimcha ish",
+      "en": "side job, part-time job",
       "a1": [
         "Я ищу подработку.",
         "Men qo'shimcha ish qidiryapman."
@@ -948,6 +976,7 @@
       "g": "m",
       "st": "фрила́нсер",
       "tr": "frilanser, mustaqil ishlovchi",
+      "en": "freelancer",
       "a1": [
         "Мой брат — фрилансер.",
         "Akam frilanser."
@@ -981,6 +1010,7 @@
       "g": "f",
       "st": "ста́вка",
       "tr": "stavka (ish haqi miqdori)",
+      "en": "rate (of pay)",
       "a1": [
         "Какая у вас ставка?",
         "Sizning stavkangiz qancha?"
@@ -1014,6 +1044,7 @@
       "g": "m",
       "st": "новичо́к",
       "tr": "yangi kelgan, yangi boshlovchi",
+      "en": "newcomer, beginner",
       "a1": [
         "Я здесь новичок.",
         "Men bu yerda yangiman."
@@ -1049,6 +1080,7 @@
       "g": "m",
       "st": "профессиона́л",
       "tr": "professional, ustasi farang",
+      "en": "professional",
       "a1": [
         "Он настоящий профессионал.",
         "U haqiqiy professional."
@@ -1084,6 +1116,7 @@
       "g": "m",
       "st": "тре́нинг",
       "tr": "trening",
+      "en": "training",
       "a1": [
         "Завтра у нас тренинг.",
         "Ertaga bizda trening bor."
@@ -1117,6 +1150,7 @@
       "g": "pl",
       "st": "ку́рсы",
       "tr": "kurslar",
+      "en": "courses",
       "a1": [
         "Я хожу на курсы.",
         "Men kurslarga qatnayman."
@@ -1150,6 +1184,7 @@
       "g": "n",
       "st": "сокраще́ние",
       "tr": "qisqartirish (xodimlarni)",
+      "en": "layoffs, staff cuts",
       "a1": [
         "В компании сокращение.",
         "Kompaniyada xodimlar qisqartirilyapti."
@@ -1183,6 +1218,7 @@
       "g": "m",
       "st": "ко́нкурс",
       "tr": "tanlov",
+      "en": "competition",
       "a1": [
         "На это место большой конкурс.",
         "Bu o'ringa tanlov katta."
@@ -1216,6 +1252,7 @@
       "g": "m",
       "st": "за́работок",
       "tr": "daromad, ish haqi",
+      "en": "earnings",
       "a1": [
         "У него хороший заработок.",
         "Uning daromadi yaxshi."
@@ -1249,6 +1286,7 @@
       "g": "f",
       "st": "льго́та",
       "tr": "imtiyoz",
+      "en": "benefit, privilege",
       "a1": [
         "У нас есть льготы.",
         "Bizda imtiyozlar bor."
@@ -1282,6 +1320,7 @@
       "g": "m",
       "st": "соцпаке́т",
       "tr": "ijtimoiy paket",
+      "en": "benefits package",
       "a1": [
         "Есть полный соцпакет.",
         "To'liq ijtimoiy paket bor."
@@ -1315,6 +1354,7 @@
       "g": "pl",
       "st": "амби́ции",
       "tr": "ambitsiyalar, katta intilishlar",
+      "en": "ambitions",
       "a1": [
         "У него большие амбиции.",
         "Uning ambitsiyalari katta."
@@ -1348,6 +1388,7 @@
       "g": "n",
       "st": "нача́льство",
       "tr": "rahbariyat",
+      "en": "management, bosses",
       "a1": [
         "Начальство довольно нашей работой.",
         "Rahbariyat ishimizdan mamnun."
@@ -1381,6 +1422,7 @@
       "g": "n",
       "st": "назначе́ние",
       "tr": "tayinlash, tayinlanish",
+      "en": "appointment",
       "a1": [
         "Поздравляю с назначением!",
         "Tayinlanishingiz bilan tabriklayman!"
@@ -1414,6 +1456,7 @@
       "g": "n",
       "st": "преиму́щество",
       "tr": "ustunlik, afzallik",
+      "en": "advantage",
       "a1": [
         "Опыт — большое преимущество.",
         "Tajriba — katta ustunlik."
@@ -1449,6 +1492,7 @@
       "g": "m",
       "st": "недоста́ток",
       "tr": "kamchilik",
+      "en": "shortcoming, drawback",
       "a1": [
         "У каждого есть недостатки.",
         "Har kimning kamchiliklari bor."
@@ -1484,6 +1528,7 @@
       "g": "m",
       "st": "наста́вник",
       "tr": "ustoz, murabbiy",
+      "en": "mentor",
       "a1": [
         "Мой наставник очень опытный.",
         "Mening ustozim juda tajribali."
@@ -1517,6 +1562,7 @@
       "g": "n",
       "st": "призва́ние",
       "tr": "kasbiy da'vat, chin yo'l",
+      "en": "calling, vocation",
       "a1": [
         "Учить детей — моё призвание.",
         "Bolalarni o'qitish — mening chin yo'lim."
@@ -1550,6 +1596,7 @@
       "g": "f",
       "st": "за́нятость",
       "tr": "bandlik",
+      "en": "employment",
       "a1": [
         "Здесь полная занятость.",
         "Bu yerda to'liq bandlik."
@@ -1583,6 +1630,7 @@
       "g": "f",
       "st": "зая́вка",
       "tr": "ariza, so'rovnoma",
+      "en": "application",
       "a1": [
         "Я отправил заявку.",
         "Men ariza yubordim."
@@ -1616,6 +1664,7 @@
       "g": "f",
       "st": "трудова́я кни́жка",
       "tr": "mehnat daftarchasi",
+      "en": "employment record book",
       "a1": [
         "Где ваша трудовая книжка?",
         "Mehnat daftarchangiz qayerda?"
@@ -1648,6 +1697,7 @@
       "p": "phrase",
       "st": "испыта́тельный срок",
       "tr": "sinov muddati",
+      "en": "probation period",
       "a1": [
         "Испытательный срок — три месяца.",
         "Sinov muddati — uch oy."
@@ -1680,6 +1730,7 @@
       "p": "phrase",
       "st": "сопроводи́тельное письмо́",
       "tr": "ilova xati (rezyumega)",
+      "en": "cover letter",
       "a1": [
         "Напишите сопроводительное письмо.",
         "Ilova xatini yozing."
@@ -1712,6 +1763,7 @@
       "p": "phrase",
       "st": "по́лный рабо́чий день",
       "tr": "to'liq ish kuni",
+      "en": "full-time",
       "a1": [
         "Я работаю полный рабочий день.",
         "Men to'liq ish kuni ishlayman."
@@ -1746,6 +1798,7 @@
       "p": "phrase",
       "st": "непо́лный рабо́чий день",
       "tr": "to'liq bo'lmagan ish kuni",
+      "en": "part-time",
       "a1": [
         "Она работает неполный рабочий день.",
         "U to'liq bo'lmagan ish kuni ishlaydi."
@@ -1780,6 +1833,7 @@
       "p": "phrase",
       "st": "карье́рный рост",
       "tr": "martaba o'sishi",
+      "en": "career growth",
       "a1": [
         "Здесь есть карьерный рост.",
         "Bu yerda martaba o'sishi bor."
@@ -1812,6 +1866,7 @@
       "p": "phrase",
       "st": "уйти́ на пе́нсию",
       "tr": "nafaqaga chiqmoq",
+      "en": "to retire",
       "a1": [
         "Дедушка ушёл на пенсию.",
         "Bobom nafaqaga chiqdi."
@@ -1844,6 +1899,7 @@
       "p": "phrase",
       "st": "рабо́та мечты́",
       "tr": "orzudagi ish",
+      "en": "dream job",
       "a1": [
         "Это работа мечты!",
         "Bu orzudagi ish!"
@@ -1876,6 +1932,7 @@
       "p": "phrase",
       "st": "по со́бственному жела́нию",
       "tr": "o'z xohishi bilan",
+      "en": "of one's own accord, voluntarily",
       "a1": [
         "Он ушёл по собственному желанию.",
         "U o'z xohishi bilan ketdi."
@@ -1908,6 +1965,7 @@
       "p": "phrase",
       "st": "иска́ть рабо́ту",
       "tr": "ish qidirmoq",
+      "en": "to look for a job",
       "a1": [
         "Я ищу работу.",
         "Men ish qidiryapman."
@@ -1940,6 +1998,7 @@
       "p": "phrase",
       "st": "найти́ рабо́ту",
       "tr": "ish topmoq",
+      "en": "to find a job",
       "a1": [
         "Сестра нашла работу.",
         "Opam ish topdi."
@@ -1972,6 +2031,7 @@
       "p": "adjective",
       "st": "амбицио́зный",
       "tr": "intiluvchan, shuhratparast",
+      "en": "ambitious",
       "a1": [
         "Она очень амбициозная.",
         "U juda intiluvchan."
@@ -2004,6 +2064,7 @@
       "p": "adjective",
       "st": "вака́нтный",
       "tr": "bo'sh (lavozim haqida)",
+      "en": "vacant",
       "a1": [
         "Это место вакантное.",
         "Bu o'rin bo'sh."
@@ -2036,6 +2097,7 @@
       "p": "adjective",
       "st": "шта́тный",
       "tr": "shtatdagi, doimiy",
+      "en": "permanent, full-time (staff)",
       "a1": [
         "Он штатный сотрудник.",
         "U shtatdagi xodim."
@@ -2068,6 +2130,7 @@
       "p": "adjective",
       "st": "нео́пытный",
       "tr": "tajribasiz",
+      "en": "inexperienced",
       "a1": [
         "Я ещё неопытный.",
         "Men hali tajribasizman."
@@ -2102,6 +2165,7 @@
       "p": "adjective",
       "st": "начина́ющий",
       "tr": "yangi boshlovchi",
+      "en": "beginning, novice",
       "a1": [
         "Я начинающий программист.",
         "Men yangi boshlovchi dasturchiman."
@@ -2134,6 +2198,7 @@
       "p": "phrase",
       "st": "смени́ть рабо́ту",
       "tr": "ishni almashtirmoq",
+      "en": "to change jobs",
       "a1": [
         "Я хочу сменить работу.",
         "Men ishimni almashtirmoqchiman."
@@ -2166,6 +2231,7 @@
       "p": "phrase",
       "st": "декре́тный о́тпуск",
       "tr": "dekret ta'tili",
+      "en": "maternity leave",
       "a1": [
         "Жена сейчас в декретном отпуске.",
         "Xotinim hozir dekret ta'tilida."
@@ -2198,6 +2264,7 @@
       "p": "phrase",
       "st": "пройти́ собесе́дование",
       "tr": "suhbatdan o'tmoq",
+      "en": "to pass an interview",
       "a1": [
         "Я прошёл собеседование.",
         "Men suhbatdan o'tdim."
@@ -2230,6 +2297,7 @@
       "p": "phrase",
       "st": "ка́дровое аге́нтство",
       "tr": "kadrlar agentligi",
+      "en": "recruitment agency",
       "a1": [
         "Я позвонил в кадровое агентство.",
         "Men kadrlar agentligiga qo'ng'iroq qildim."
@@ -2262,6 +2330,7 @@
       "p": "phrase",
       "st": "я́рмарка вака́нсий",
       "tr": "vakansiyalar yarmarkasi",
+      "en": "job fair",
       "a1": [
         "Завтра будет ярмарка вакансий.",
         "Ertaga vakansiyalar yarmarkasi bo'ladi."
@@ -2294,6 +2363,7 @@
       "p": "phrase",
       "st": "центр за́нятости",
       "tr": "bandlik markazi",
+      "en": "job center",
       "a1": [
         "Он пошёл в центр занятости.",
         "U bandlik markaziga bordi."
@@ -2326,6 +2396,7 @@
       "p": "phrase",
       "st": "повыше́ние квалифика́ции",
       "tr": "malaka oshirish",
+      "en": "professional development",
       "a1": [
         "Это курсы повышения квалификации.",
         "Bu malaka oshirish kurslari."
@@ -2358,6 +2429,7 @@
       "p": "phrase",
       "st": "приня́ть на рабо́ту",
       "tr": "ishga qabul qilmoq",
+      "en": "to hire",
       "a1": [
         "Меня приняли на работу.",
         "Meni ishga qabul qilishdi."
@@ -2390,6 +2462,7 @@
       "p": "phrase",
       "st": "ме́сто рабо́ты",
       "tr": "ish joyi",
+      "en": "place of work, workplace",
       "a1": [
         "Где ваше место работы?",
         "Sizning ish joyingiz qayerda?"
@@ -2423,6 +2496,7 @@
       "g": "m",
       "st": "карьери́ст",
       "tr": "martabaparast",
+      "en": "careerist",
       "a1": [
         "Он настоящий карьерист.",
         "U haqiqiy martabaparast."
@@ -2456,6 +2530,7 @@
       "g": "m",
       "st": "трудого́лик",
       "tr": "ishga berilgan odam, trudogolik",
+      "en": "workaholic",
       "a1": [
         "Мой папа — трудоголик.",
         "Dadam ishga juda berilgan odam."
@@ -2489,6 +2564,7 @@
       "g": "n",
       "st": "выгора́ние",
       "tr": "charchab ishdan soviyish",
+      "en": "burnout",
       "a1": [
         "У меня выгорание на работе.",
         "Men ishda charchab, ishdan soviyib qoldim."
@@ -2521,6 +2597,7 @@
       "p": "adjective",
       "st": "высокоопла́чиваемый",
       "tr": "yuqori maoshli",
+      "en": "well-paid",
       "a1": [
         "Это высокооплачиваемая работа.",
         "Bu yuqori maoshli ish."
@@ -2555,6 +2632,7 @@
       "p": "adjective",
       "st": "низкоопла́чиваемый",
       "tr": "kam maoshli",
+      "en": "low-paid",
       "a1": [
         "Это низкооплачиваемая работа.",
         "Bu kam maoshli ish."
@@ -2589,6 +2667,7 @@
       "p": "adjective",
       "st": "прести́жный",
       "tr": "nufuzli, obro'li",
+      "en": "prestigious",
       "a1": [
         "У неё престижная работа.",
         "Uning ishi nufuzli."
@@ -2621,6 +2700,7 @@
       "p": "adjective",
       "st": "квалифици́рованный",
       "tr": "malakali",
+      "en": "qualified, skilled",
       "a1": [
         "Нам нужен квалифицированный специалист.",
         "Bizga malakali mutaxassis kerak."
@@ -2653,6 +2733,7 @@
       "p": "adjective",
       "st": "востре́бованный",
       "tr": "talabgir, xaridorgir",
+      "en": "in demand",
       "a1": [
         "Это востребованная профессия.",
         "Bu talabgir kasb."
@@ -2685,6 +2766,7 @@
       "p": "verb",
       "st": "стажирова́ться",
       "tr": "amaliyot o'tamoq, stajirovka qilmoq",
+      "en": "to do an internship",
       "a1": [
         "Я стажируюсь в банке.",
         "Men bankda amaliyot o'tayapman."
@@ -2736,6 +2818,7 @@
       "p": "phrase",
       "st": "уйти́ с рабо́ты",
       "tr": "ishdan ketmoq",
+      "en": "to leave one's job",
       "a1": [
         "Отец ушёл с работы.",
         "Otam ishdan ketdi."
@@ -2768,6 +2851,7 @@
       "p": "phrase",
       "st": "би́ржа труда́",
       "tr": "mehnat birjasi",
+      "en": "labor exchange",
       "a1": [
         "Он встал на биржу труда.",
         "U mehnat birjasida ro'yxatga turdi."
@@ -2800,6 +2884,7 @@
       "p": "phrase",
       "st": "мотивацио́нное письмо́",
       "tr": "motivatsion xat",
+      "en": "motivation letter",
       "a1": [
         "Я написал мотивационное письмо.",
         "Men motivatsion xat yozdim."
@@ -2832,6 +2917,7 @@
       "p": "phrase",
       "st": "взять на рабо́ту",
       "tr": "ishga olmoq",
+      "en": "to take on, to employ",
       "a1": [
         "Его взяли на работу.",
         "Uni ishga olishdi."
@@ -2864,6 +2950,7 @@
       "p": "phrase",
       "st": "за́работная пла́та",
       "tr": "ish haqi",
+      "en": "wages, salary",
       "a1": [
         "Заработная плата — десятого числа.",
         "Ish haqi — o'ninchi sanada."
@@ -2896,6 +2983,7 @@
       "p": "phrase",
       "st": "о́пыт рабо́ты",
       "tr": "ish tajribasi",
+      "en": "work experience",
       "a1": [
         "У меня нет опыта работы.",
         "Mening ish tajribam yo'q."
@@ -2928,6 +3016,7 @@
       "p": "phrase",
       "st": "должностны́е обя́занности",
       "tr": "lavozim majburiyatlari",
+      "en": "job duties",
       "a1": [
         "Прочитайте должностные обязанности.",
         "Lavozim majburiyatlarini o'qing."
@@ -2960,6 +3049,7 @@
       "p": "adjective",
       "st": "уво́ленный",
       "tr": "ishdan bo'shatilgan",
+      "en": "dismissed, fired",
       "a1": [
         "Уволенный сотрудник ушёл домой.",
         "Ishdan bo'shatilgan xodim uyga ketdi."
@@ -2992,6 +3082,7 @@
       "p": "adjective",
       "st": "опла́чиваемый",
       "tr": "haq to'lanadigan",
+      "en": "paid",
       "a1": [
         "Это оплачиваемая стажировка.",
         "Bu haq to'lanadigan amaliyot."
@@ -3024,6 +3115,7 @@
       "p": "verb",
       "st": "нанима́ть",
       "tr": "ishga yollamoq, ishga olmoq",
+      "en": "to hire",
       "a1": [
         "Фирма нанимает людей.",
         "Firma odamlarni ishga yollayapti."
@@ -3077,6 +3169,7 @@
       "p": "verb",
       "st": "наня́ть",
       "tr": "ishga yollamoq, ishga olmoq",
+      "en": "to hire",
       "a1": [
         "Нас наняли вчера.",
         "Bizni kecha ishga olishdi."
@@ -3130,6 +3223,7 @@
       "p": "verb",
       "st": "увольня́ть",
       "tr": "ishdan bo'shatmoq",
+      "en": "to fire, to dismiss",
       "a1": [
         "Начальник никого не увольняет.",
         "Boshliq hech kimni ishdan bo'shatmaydi."
@@ -3183,6 +3277,7 @@
       "p": "verb",
       "st": "уво́лить",
       "tr": "ishdan bo'shatmoq",
+      "en": "to fire, to dismiss",
       "a1": [
         "Его уволили в мае.",
         "Uni mayda ishdan bo'shatishdi."
@@ -3236,6 +3331,7 @@
       "p": "verb",
       "st": "уво́литься",
       "tr": "ishdan ketmoq, ishdan bo'shamoq",
+      "en": "to quit, to resign",
       "a1": [
         "Я уволился вчера.",
         "Men kecha ishdan ketdim."
@@ -3287,6 +3383,7 @@
       "p": "verb",
       "st": "устра́иваться",
       "tr": "ishga kirmoq, joylashmoq",
+      "en": "to get a job",
       "a1": [
         "Он устраивается на завод.",
         "U zavodga ishga kiryapti."
@@ -3338,6 +3435,7 @@
       "p": "verb",
       "st": "устро́иться",
       "tr": "ishga kirmoq, joylashmoq",
+      "en": "to get a job",
       "a1": [
         "Я устроился на работу.",
         "Men ishga kirdim."
@@ -3389,6 +3487,7 @@
       "p": "verb",
       "st": "повыша́ть",
       "tr": "oshirmoq, lavozimda ko'tarmoq",
+      "en": "to raise, to promote",
       "a1": [
         "Нам повышают зарплату.",
         "Bizga maosh oshirishyapti."
@@ -3440,6 +3539,7 @@
       "p": "verb",
       "st": "повы́сить",
       "tr": "oshirmoq, lavozimda ko'tarmoq",
+      "en": "to raise, to promote",
       "a1": [
         "Меня повысили.",
         "Meni lavozimda ko'tarishdi."
@@ -3491,6 +3591,7 @@
       "p": "verb",
       "st": "отклони́ть",
       "tr": "rad etmoq, qabul qilmaslik",
+      "en": "to decline, to reject",
       "a1": [
         "Я отклонил предложение.",
         "Men taklifni rad etdim."
@@ -3542,6 +3643,7 @@
       "p": "verb",
       "st": "откли́кнуться",
       "tr": "javob bermoq (e'longa)",
+      "en": "to respond (to an ad), to apply",
       "a1": [
         "Я откликнулся на вакансию.",
         "Men vakansiyaga javob berdim."

@@ -10,6 +10,7 @@
       "g": "n",
       "st": "вре́мя",
       "tr": "vaqt",
+      "en": "time",
       "a1": [
         "Сколько сейчас времени?",
         "Hozir soat necha?"
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "час",
       "tr": "soat",
+      "en": "hour, o'clock",
       "a1": [
         "Сейчас два часа.",
         "Hozir soat ikki."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "мину́та",
       "tr": "daqiqa",
+      "en": "minute",
       "a1": [
         "Подожди одну минуту.",
         "Bir daqiqa kutib tur."
@@ -109,6 +112,7 @@
       "g": "n",
       "st": "у́тро",
       "tr": "tong, ertalab",
+      "en": "morning",
       "a1": [
         "Я люблю раннее утро.",
         "Men erta tongni yaxshi ko'raman."
@@ -144,6 +148,7 @@
       "g": "m",
       "st": "ве́чер",
       "tr": "kech, oqshom",
+      "en": "evening",
       "a1": [
         "Вечер был очень приятный.",
         "Oqshom juda yoqimli o'tdi."
@@ -179,6 +184,7 @@
       "g": "f",
       "st": "ночь",
       "tr": "tun, kecha",
+      "en": "night",
       "a1": [
         "Уже ночь, пора спать.",
         "Allaqachon tun, uxlash vaqti bo'ldi."
@@ -214,6 +220,7 @@
       "g": "f",
       "st": "неде́ля",
       "tr": "hafta",
+      "en": "week",
       "a1": [
         "Неделя прошла быстро.",
         "Hafta tez o'tdi."
@@ -247,6 +254,7 @@
       "g": "m",
       "st": "ме́сяц",
       "tr": "oy",
+      "en": "month",
       "a1": [
         "Мой любимый месяц — май.",
         "Mening sevimli oyim — may."
@@ -280,6 +288,7 @@
       "g": "m",
       "st": "год",
       "tr": "yil",
+      "en": "year",
       "a1": [
         "В году двенадцать месяцев.",
         "Bir yilda o'n ikki oy bor."
@@ -313,6 +322,7 @@
       "g": "m",
       "st": "день",
       "tr": "kun",
+      "en": "day",
       "a1": [
         "Сегодня хороший день.",
         "Bugun yaxshi kun."
@@ -347,6 +357,7 @@
       "p": "verb",
       "st": "опа́здывать",
       "tr": "kechikmoq",
+      "en": "to be late",
       "a1": [
         "Не опаздывай, пожалуйста!",
         "Iltimos, kechikma!"
@@ -398,6 +409,7 @@
       "p": "verb",
       "st": "начина́ться",
       "tr": "boshlanmoq",
+      "en": "to begin, to start",
       "a1": [
         "Урок начинается в девять.",
         "Dars soat to'qqizda boshlanadi."
@@ -451,6 +463,7 @@
       "p": "verb",
       "st": "конча́ться",
       "tr": "tugamoq",
+      "en": "to end, to finish",
       "a1": [
         "Фильм кончается в десять.",
         "Film soat o'nda tugaydi."
@@ -506,6 +519,7 @@
       "p": "verb",
       "st": "успева́ть",
       "tr": "ulgurmoq",
+      "en": "to make it, to be in time",
       "a1": [
         "Ты успеваешь на поезд?",
         "Poyezdga ulgurasanmi?"
@@ -557,6 +571,7 @@
       "p": "verb",
       "st": "просыпа́ться",
       "tr": "uyg'onmoq",
+      "en": "to wake up",
       "a1": [
         "Я просыпаюсь в семь.",
         "Men soat yettida uyg'onaman."
@@ -610,6 +625,7 @@
       "p": "adjective",
       "st": "ра́нний",
       "tr": "erta",
+      "en": "early",
       "a1": [
         "Сейчас ещё раннее утро.",
         "Hozir hali erta tong."
@@ -644,6 +660,7 @@
       "p": "adjective",
       "st": "по́здний",
       "tr": "kech, kechki",
+      "en": "late",
       "a1": [
         "Уже поздний вечер.",
         "Allaqachon kech oqshom bo'ldi."
@@ -678,6 +695,7 @@
       "p": "adjective",
       "st": "сле́дующий",
       "tr": "keyingi",
+      "en": "next",
       "a1": [
         "До следующей недели!",
         "Keyingi haftagacha!"
@@ -712,6 +730,7 @@
       "p": "adverb",
       "st": "сего́дня",
       "tr": "bugun",
+      "en": "today",
       "a1": [
         "Какое сегодня число?",
         "Bugun nechanchi sana?"
@@ -744,6 +763,7 @@
       "p": "adverb",
       "st": "за́втра",
       "tr": "ertaga",
+      "en": "tomorrow",
       "a1": [
         "Увидимся завтра утром!",
         "Ertaga ertalab ko'rishamiz!"
@@ -779,6 +799,7 @@
       "g": "f",
       "st": "секу́нда",
       "tr": "soniya, sekund",
+      "en": "second",
       "a1": [
         "Подожди одну секунду.",
         "Bir soniya kutib tur."
@@ -812,6 +833,7 @@
       "g": "m",
       "st": "по́лдень",
       "tr": "peshin, tush payti",
+      "en": "noon, midday",
       "a1": [
         "Обед в полдень.",
         "Tushlik peshinda."
@@ -845,6 +867,7 @@
       "g": "m",
       "st": "понеде́льник",
       "tr": "dushanba",
+      "en": "Monday",
       "a1": [
         "В понедельник я работаю.",
         "Dushanba kuni men ishlayman."
@@ -878,6 +901,7 @@
       "g": "m",
       "st": "вто́рник",
       "tr": "seshanba",
+      "en": "Tuesday",
       "a1": [
         "Во вторник у меня урок.",
         "Seshanba kuni darsim bor."
@@ -911,6 +935,7 @@
       "g": "f",
       "st": "среда́",
       "tr": "chorshanba",
+      "en": "Wednesday",
       "a1": [
         "В среду я в офисе.",
         "Chorshanba kuni men ofisdaman."
@@ -944,6 +969,7 @@
       "g": "m",
       "st": "четве́рг",
       "tr": "payshanba",
+      "en": "Thursday",
       "a1": [
         "В четверг мы идём в кино.",
         "Payshanba kuni kinoga boramiz."
@@ -977,6 +1003,7 @@
       "g": "f",
       "st": "пя́тница",
       "tr": "juma",
+      "en": "Friday",
       "a1": [
         "Пятница — мой любимый день.",
         "Juma — mening sevimli kunim."
@@ -1010,6 +1037,7 @@
       "g": "f",
       "st": "суббо́та",
       "tr": "shanba",
+      "en": "Saturday",
       "a1": [
         "В субботу я отдыхаю.",
         "Shanba kuni men dam olaman."
@@ -1043,6 +1071,7 @@
       "g": "n",
       "st": "воскресе́нье",
       "tr": "yakshanba",
+      "en": "Sunday",
       "a1": [
         "В воскресенье мы дома.",
         "Yakshanba kuni biz uydamiz."
@@ -1076,6 +1105,7 @@
       "g": "m",
       "st": "янва́рь",
       "tr": "yanvar",
+      "en": "January",
       "a1": [
         "В январе очень холодно.",
         "Yanvarda juda sovuq."
@@ -1109,6 +1139,7 @@
       "g": "m",
       "st": "февра́ль",
       "tr": "fevral",
+      "en": "February",
       "a1": [
         "Февраль — короткий месяц.",
         "Fevral — qisqa oy."
@@ -1142,6 +1173,7 @@
       "g": "m",
       "st": "март",
       "tr": "mart",
+      "en": "March",
       "a1": [
         "Мой день рождения в марте.",
         "Mening tug'ilgan kunim martda."
@@ -1175,6 +1207,7 @@
       "g": "m",
       "st": "апре́ль",
       "tr": "aprel",
+      "en": "April",
       "a1": [
         "В апреле тепло.",
         "Aprelda havo iliq."
@@ -1208,6 +1241,7 @@
       "g": "m",
       "st": "май",
       "tr": "may",
+      "en": "May",
       "a1": [
         "В мае много цветов.",
         "May oyida gullar ko'p."
@@ -1241,6 +1275,7 @@
       "g": "m",
       "st": "ию́нь",
       "tr": "iyun",
+      "en": "June",
       "a1": [
         "Лето начинается в июне.",
         "Yoz iyunda boshlanadi."
@@ -1274,6 +1309,7 @@
       "g": "m",
       "st": "ию́ль",
       "tr": "iyul",
+      "en": "July",
       "a1": [
         "В июле очень жарко.",
         "Iyulda juda issiq."
@@ -1307,6 +1343,7 @@
       "g": "m",
       "st": "а́вгуст",
       "tr": "avgust",
+      "en": "August",
       "a1": [
         "В августе мы отдыхаем.",
         "Avgustda biz dam olamiz."
@@ -1340,6 +1377,7 @@
       "g": "m",
       "st": "сентя́брь",
       "tr": "sentyabr",
+      "en": "September",
       "a1": [
         "Учёба начинается в сентябре.",
         "O'qish sentyabrda boshlanadi."
@@ -1373,6 +1411,7 @@
       "g": "m",
       "st": "октя́брь",
       "tr": "oktyabr",
+      "en": "October",
       "a1": [
         "Мой брат родился в октябре.",
         "Akam oktyabrda tug'ilgan."
@@ -1406,6 +1445,7 @@
       "g": "m",
       "st": "ноя́брь",
       "tr": "noyabr",
+      "en": "November",
       "a1": [
         "В ноябре часто идёт дождь.",
         "Noyabrda tez-tez yomg'ir yog'adi."
@@ -1439,6 +1479,7 @@
       "g": "m",
       "st": "дека́брь",
       "tr": "dekabr",
+      "en": "December",
       "a1": [
         "Декабрь — последний месяц года.",
         "Dekabr — yilning oxirgi oyi."
@@ -1472,6 +1513,7 @@
       "g": "m",
       "st": "календа́рь",
       "tr": "taqvim, kalendar",
+      "en": "calendar",
       "a1": [
         "На стене висит календарь.",
         "Devorda taqvim osilib turibdi."
@@ -1505,6 +1547,7 @@
       "g": "m",
       "st": "выходно́й",
       "tr": "dam olish kuni",
+      "en": "day off",
       "a1": [
         "Завтра у меня выходной.",
         "Ertaga mening dam olish kunim."
@@ -1537,6 +1580,7 @@
       "p": "adjective",
       "st": "про́шлый",
       "tr": "o'tgan",
+      "en": "last, past",
       "a1": [
         "На прошлой неделе было холодно.",
         "O'tgan hafta sovuq edi."
@@ -1571,6 +1615,7 @@
       "p": "adverb",
       "st": "вчера́",
       "tr": "kecha",
+      "en": "yesterday",
       "a1": [
         "Вчера был понедельник.",
         "Kecha dushanba edi."
@@ -1605,6 +1650,7 @@
       "p": "adverb",
       "st": "ча́сто",
       "tr": "tez-tez, ko'pincha",
+      "en": "often",
       "a1": [
         "Я часто опаздываю.",
         "Men tez-tez kechikaman."
@@ -1639,6 +1685,7 @@
       "p": "adverb",
       "st": "ре́дко",
       "tr": "kamdan-kam",
+      "en": "rarely, seldom",
       "a1": [
         "Он редко звонит.",
         "U kamdan-kam qo'ng'iroq qiladi."
@@ -1673,6 +1720,7 @@
       "p": "adverb",
       "st": "всегда́",
       "tr": "har doim, doim",
+      "en": "always",
       "a1": [
         "Я всегда встаю рано.",
         "Men har doim erta turaman."
@@ -1707,6 +1755,7 @@
       "p": "adverb",
       "st": "никогда́",
       "tr": "hech qachon",
+      "en": "never",
       "a1": [
         "Я никогда не опаздываю.",
         "Men hech qachon kechikmayman."
@@ -1741,6 +1790,7 @@
       "p": "verb",
       "st": "спеши́ть",
       "tr": "shoshilmoq",
+      "en": "to hurry, to be in a hurry",
       "a1": [
         "Извините, я спешу.",
         "Kechirasiz, men shoshilyapman."
@@ -1793,6 +1843,7 @@
       "g": "f",
       "st": "по́лночь",
       "tr": "yarim tun",
+      "en": "midnight",
       "a1": [
         "Он пришёл в полночь.",
         "U yarim tunda keldi."
@@ -1828,6 +1879,7 @@
       "g": "m",
       "st": "рассве́т",
       "tr": "tong, tong otishi",
+      "en": "dawn, sunrise",
       "a1": [
         "Мы встали на рассвете.",
         "Biz tong otganda turdik."
@@ -1863,6 +1915,7 @@
       "g": "m",
       "st": "зака́т",
       "tr": "quyosh botishi, shom",
+      "en": "sunset",
       "a1": [
         "Закат очень красивый.",
         "Quyosh botishi juda chiroyli."
@@ -1898,6 +1951,7 @@
       "g": "pl",
       "st": "су́тки",
       "tr": "sutka, bir kecha-kunduz",
+      "en": "day (24 hours)",
       "a1": [
         "В сутках двадцать четыре часа.",
         "Bir sutkada yigirma to'rt soat bor."
@@ -1931,6 +1985,7 @@
       "g": "m",
       "st": "полчаса́",
       "tr": "yarim soat",
+      "en": "half an hour",
       "a1": [
         "Я ждал полчаса.",
         "Men yarim soat kutdim."
@@ -1964,6 +2019,7 @@
       "g": "m",
       "st": "век",
       "tr": "asr",
+      "en": "century, age",
       "a1": [
         "Сейчас двадцать первый век.",
         "Hozir yigirma birinchi asr."
@@ -1999,6 +2055,7 @@
       "g": "n",
       "st": "столе́тие",
       "tr": "yuz yil, asr",
+      "en": "century, hundred years",
       "a1": [
         "Прошло целое столетие.",
         "Butun bir asr o'tdi."
@@ -2034,6 +2091,7 @@
       "g": "n",
       "st": "десятиле́тие",
       "tr": "o'n yillik",
+      "en": "decade",
       "a1": [
         "Прошло десятилетие.",
         "O'n yil o'tdi."
@@ -2067,6 +2125,7 @@
       "g": "m",
       "st": "сезо́н",
       "tr": "mavsum, fasl",
+      "en": "season",
       "a1": [
         "Лето — мой любимый сезон.",
         "Yoz — mening sevimli faslim."
@@ -2100,6 +2159,7 @@
       "g": "f",
       "st": "да́та",
       "tr": "sana",
+      "en": "date",
       "a1": [
         "Напиши дату в тетради.",
         "Daftarga sanani yoz."
@@ -2135,6 +2195,7 @@
       "g": "m",
       "st": "моме́нт",
       "tr": "lahza, payt",
+      "en": "moment",
       "a1": [
         "Подожди один момент.",
         "Bir lahza kut."
@@ -2170,6 +2231,7 @@
       "g": "n",
       "st": "мгнове́ние",
       "tr": "lahza, on",
+      "en": "instant, moment",
       "a1": [
         "Всё случилось в одно мгновение.",
         "Hammasi bir lahzada sodir bo'ldi."
@@ -2205,6 +2267,7 @@
       "g": "m",
       "st": "пери́од",
       "tr": "davr, muddat",
+      "en": "period",
       "a1": [
         "Это был трудный период.",
         "Bu qiyin davr edi."
@@ -2238,6 +2301,7 @@
       "g": "n",
       "st": "про́шлое",
       "tr": "o'tmish",
+      "en": "the past",
       "a1": [
         "Забудь прошлое.",
         "O'tmishni unut."
@@ -2273,6 +2337,7 @@
       "g": "n",
       "st": "бу́дущее",
       "tr": "kelajak",
+      "en": "the future",
       "a1": [
         "Я думаю о будущем.",
         "Men kelajak haqida o'ylayman."
@@ -2308,6 +2373,7 @@
       "g": "n",
       "st": "настоя́щее",
       "tr": "hozirgi vaqt, hozir",
+      "en": "the present",
       "a1": [
         "Живи в настоящем.",
         "Hozirgi kun bilan yasha."
@@ -2341,6 +2407,7 @@
       "g": "pl",
       "st": "часы́",
       "tr": "soat (asbob)",
+      "en": "clock, watch",
       "a1": [
         "У меня новые часы.",
         "Menda yangi soat bor."
@@ -2374,6 +2441,7 @@
       "g": "n",
       "st": "нача́ло",
       "tr": "boshlanish, bosh",
+      "en": "beginning, start",
       "a1": [
         "Начало фильма было скучным.",
         "Filmning boshi zerikarli edi."
@@ -2409,6 +2477,7 @@
       "g": "m",
       "st": "коне́ц",
       "tr": "oxir, tugash",
+      "en": "end",
       "a1": [
         "В конце дня я устал.",
         "Kun oxirida men charchadim."
@@ -2444,6 +2513,7 @@
       "g": "m",
       "st": "полго́да",
       "tr": "yarim yil",
+      "en": "half a year, six months",
       "a1": [
         "Я жил там полгода.",
         "Men u yerda yarim yil yashadim."
@@ -2477,6 +2547,7 @@
       "g": "m",
       "st": "цифербла́т",
       "tr": "siferblat, soat yuzi",
+      "en": "clock face, dial",
       "a1": [
         "У часов большой циферблат.",
         "Soatning siferblati katta."
@@ -2510,6 +2581,7 @@
       "g": "f",
       "st": "стре́лка",
       "tr": "soat mili, strelka",
+      "en": "hand (of a clock)",
       "a1": [
         "Маленькая стрелка показывает час.",
         "Kichik mil soatni ko'rsatadi."
@@ -2542,6 +2614,7 @@
       "p": "adverb",
       "st": "послеза́втра",
       "tr": "indinga",
+      "en": "the day after tomorrow",
       "a1": [
         "Послезавтра будет суббота.",
         "Indinga shanba bo'ladi."
@@ -2574,6 +2647,7 @@
       "p": "adverb",
       "st": "позавчера́",
       "tr": "o'tgan kuni, kechadan oldingi kun",
+      "en": "the day before yesterday",
       "a1": [
         "Позавчера шёл дождь.",
         "O'tgan kuni yomg'ir yog'di."
@@ -2606,6 +2680,7 @@
       "p": "adverb",
       "st": "тепе́рь",
       "tr": "endi, hozir",
+      "en": "now, nowadays",
       "a1": [
         "Теперь я живу здесь.",
         "Endi men shu yerda yashayman."
@@ -2640,6 +2715,7 @@
       "p": "adverb",
       "st": "сейча́с",
       "tr": "hozir",
+      "en": "now, right now",
       "a1": [
         "Сейчас десять часов.",
         "Hozir soat o'n."
@@ -2674,6 +2750,7 @@
       "p": "adverb",
       "st": "ско́ро",
       "tr": "tez orada, yaqinda",
+      "en": "soon",
       "a1": [
         "Скоро будет лето.",
         "Tez orada yoz bo'ladi."
@@ -2706,6 +2783,7 @@
       "p": "adverb",
       "st": "неда́вно",
       "tr": "yaqinda, yaqin orada",
+      "en": "recently",
       "a1": [
         "Я недавно был в Ташкенте.",
         "Men yaqinda Toshkentda bo'ldim."
@@ -2740,6 +2818,7 @@
       "p": "adverb",
       "st": "давно́",
       "tr": "ancha oldin, ko'pdan beri",
+      "en": "long ago, for a long time",
       "a1": [
         "Я давно его не видел.",
         "Men uni ko'pdan beri ko'rmadim."
@@ -2774,6 +2853,7 @@
       "p": "adverb",
       "st": "иногда́",
       "tr": "ba'zan",
+      "en": "sometimes",
       "a1": [
         "Иногда я гуляю вечером.",
         "Ba'zan men kechqurun sayr qilaman."
@@ -2806,6 +2886,7 @@
       "p": "adverb",
       "st": "обы́чно",
       "tr": "odatda",
+      "en": "usually",
       "a1": [
         "Обычно я встаю в семь.",
         "Odatda men yettida turaman."
@@ -2838,6 +2919,7 @@
       "p": "adverb",
       "st": "ежедне́вно",
       "tr": "har kuni",
+      "en": "daily, every day",
       "a1": [
         "Я ежедневно читаю газету.",
         "Men har kuni gazeta o'qiyman."
@@ -2870,6 +2952,7 @@
       "p": "adverb",
       "st": "ра́ньше",
       "tr": "oldin, ilgari",
+      "en": "before, earlier",
       "a1": [
         "Раньше я жил в деревне.",
         "Ilgari men qishloqda yashardim."
@@ -2904,6 +2987,7 @@
       "p": "adverb",
       "st": "по́зже",
       "tr": "keyinroq",
+      "en": "later",
       "a1": [
         "Позвони мне позже.",
         "Menga keyinroq qo'ng'iroq qil."
@@ -2938,6 +3022,7 @@
       "p": "adverb",
       "st": "сра́зу",
       "tr": "darhol, birdaniga",
+      "en": "immediately, at once",
       "a1": [
         "Я сразу понял.",
         "Men darhol tushundim."
@@ -2970,6 +3055,7 @@
       "p": "adverb",
       "st": "уже́",
       "tr": "allaqachon, endi",
+      "en": "already",
       "a1": [
         "Я уже поел.",
         "Men allaqachon ovqatlandim."
@@ -3002,6 +3088,7 @@
       "p": "adverb",
       "st": "днём",
       "tr": "kunduzi",
+      "en": "in the afternoon, during the day",
       "a1": [
         "Днём я работаю.",
         "Kunduzi men ishlayman."
@@ -3036,6 +3123,7 @@
       "p": "adverb",
       "st": "у́тром",
       "tr": "ertalab",
+      "en": "in the morning",
       "a1": [
         "Утром я пью чай.",
         "Ertalab men choy ichaman."
@@ -3070,6 +3158,7 @@
       "p": "adverb",
       "st": "ве́чером",
       "tr": "kechqurun",
+      "en": "in the evening",
       "a1": [
         "Вечером я смотрю телевизор.",
         "Kechqurun men televizor ko'raman."
@@ -3104,6 +3193,7 @@
       "p": "adverb",
       "st": "но́чью",
       "tr": "kechasi, tunda",
+      "en": "at night",
       "a1": [
         "Ночью я сплю.",
         "Kechasi men uxlayman."
@@ -3138,6 +3228,7 @@
       "p": "adverb",
       "st": "навсегда́",
       "tr": "abadiy, butunlay",
+      "en": "forever",
       "a1": [
         "Он уехал навсегда.",
         "U butunlay ketdi."
@@ -3170,6 +3261,7 @@
       "p": "adjective",
       "st": "еженеде́льный",
       "tr": "haftalik, har haftalik",
+      "en": "weekly",
       "a1": [
         "У нас еженедельное собрание.",
         "Bizda haftalik yig'ilish bor."
@@ -3202,6 +3294,7 @@
       "p": "adjective",
       "st": "ежеме́сячный",
       "tr": "oylik, har oylik",
+      "en": "monthly",
       "a1": [
         "Это ежемесячный журнал.",
         "Bu oylik jurnal."
@@ -3234,6 +3327,7 @@
       "p": "adjective",
       "st": "ежего́дный",
       "tr": "yillik, har yilgi",
+      "en": "annual, yearly",
       "a1": [
         "Это ежегодный праздник.",
         "Bu har yilgi bayram."
@@ -3266,6 +3360,7 @@
       "p": "adjective",
       "st": "ве́чный",
       "tr": "abadiy, mangu",
+      "en": "eternal",
       "a1": [
         "Нет ничего вечного.",
         "Hech narsa abadiy emas."
@@ -3298,6 +3393,7 @@
       "p": "adjective",
       "st": "до́лгий",
       "tr": "uzoq (vaqt), uzun",
+      "en": "long",
       "a1": [
         "Это был долгий день.",
         "Bu uzoq kun edi."
@@ -3332,6 +3428,7 @@
       "p": "adjective",
       "st": "вчера́шний",
       "tr": "kechagi",
+      "en": "yesterday's",
       "a1": [
         "Это вчерашний хлеб.",
         "Bu kechagi non."
@@ -3366,6 +3463,7 @@
       "p": "adjective",
       "st": "сего́дняшний",
       "tr": "bugungi",
+      "en": "today's",
       "a1": [
         "Ты читал сегодняшнюю газету?",
         "Sen bugungi gazetani o'qidingmi?"
@@ -3398,6 +3496,7 @@
       "p": "adjective",
       "st": "за́втрашний",
       "tr": "ertangi",
+      "en": "tomorrow's",
       "a1": [
         "Я готовлюсь к завтрашнему уроку.",
         "Men ertangi darsga tayyorlanyapman."
@@ -3432,6 +3531,7 @@
       "p": "adjective",
       "st": "ночно́й",
       "tr": "tungi",
+      "en": "night, nighttime",
       "a1": [
         "Я люблю ночной город.",
         "Men tungi shaharni yaxshi ko'raman."
@@ -3466,6 +3566,7 @@
       "p": "verb",
       "st": "дли́ться",
       "tr": "davom etmoq, cho'zilmoq",
+      "en": "to last",
       "a1": [
         "Урок длится час.",
         "Dars bir soat davom etadi."
@@ -3519,6 +3620,7 @@
       "p": "verb",
       "st": "продолжа́ться",
       "tr": "davom etmoq",
+      "en": "to continue, to go on",
       "a1": [
         "Фильм продолжается два часа.",
         "Film ikki soat davom etadi."
@@ -3574,27 +3676,32 @@
     "заканчиваться": {
       "p": "verb",
       "st": "зака́нчиваться",
-      "tr": "tugamoq, nihoyasiga yetmoq"
+      "tr": "tugamoq, nihoyasiga yetmoq",
+      "en": "to end, to come to an end"
     },
     "засыпать": {
       "p": "verb",
       "st": "засыпа́ть",
-      "tr": "uxlab qolmoq"
+      "tr": "uxlab qolmoq",
+      "en": "to fall asleep"
     },
     "прошлый": {
       "p": "adjective",
       "st": "про́шлый",
-      "tr": "o'tgan"
+      "tr": "o'tgan",
+      "en": "last, past"
     },
     "вчера": {
       "p": "adverb",
       "st": "вчера́",
-      "tr": "kecha"
+      "tr": "kecha",
+      "en": "yesterday"
     },
     "дневной": {
       "p": "adjective",
       "st": "дневно́й",
-      "tr": "kunduzgi"
+      "tr": "kunduzgi",
+      "en": "daytime, day"
     }
   }
 }

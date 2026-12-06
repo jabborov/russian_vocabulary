@@ -10,6 +10,7 @@
       "g": "n",
       "st": "зда́ние",
       "tr": "bino",
+      "en": "building",
       "a1": [
         "Это высокое здание.",
         "Bu baland bino."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "музе́й",
       "tr": "muzey",
+      "en": "museum",
       "a1": [
         "Мы идём в музей.",
         "Biz muzeyga ketyapmiz."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "мече́ть",
       "tr": "masjid",
+      "en": "mosque",
       "a1": [
         "Мечеть очень красивая.",
         "Masjid juda chiroyli."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "це́рковь",
       "tr": "cherkov",
+      "en": "church",
       "a1": [
         "Там стоит старая церковь.",
         "U yerda eski cherkov bor."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "храм",
       "tr": "ibodatxona",
+      "en": "temple",
       "a1": [
         "Это старый храм.",
         "Bu qadimiy ibodatxona."
@@ -175,6 +180,7 @@
       "g": "n",
       "st": "медресе́",
       "tr": "madrasa",
+      "en": "madrasa",
       "a1": [
         "Это старое медресе.",
         "Bu eski madrasa."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "минаре́т",
       "tr": "minora (masjid minorasi)",
+      "en": "minaret",
       "a1": [
         "Минарет очень высокий.",
         "Minora juda baland."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "ку́пол",
       "tr": "gumbaz",
+      "en": "dome",
       "a1": [
         "У мечети синий купол.",
         "Masjidning gumbazi ko'k."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "мавзоле́й",
       "tr": "maqbara",
+      "en": "mausoleum",
       "a1": [
         "Мы были в мавзолее.",
         "Biz maqbarada bo'ldik."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "кре́пость",
       "tr": "qal'a",
+      "en": "fortress",
       "a1": [
         "На горе стоит крепость.",
         "Tog'da qal'a turibdi."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "дворе́ц",
       "tr": "saroy",
+      "en": "palace",
       "a1": [
         "Это старый дворец.",
         "Bu eski saroy."
@@ -373,6 +384,7 @@
       "g": "f",
       "st": "ба́шня",
       "tr": "minora, baland inshoot",
+      "en": "tower",
       "a1": [
         "Эта башня очень высокая.",
         "Bu minora juda baland."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "па́мятник",
       "tr": "haykal, yodgorlik",
+      "en": "monument",
       "a1": [
         "Это памятник поэту.",
         "Bu shoirga qo'yilgan haykal."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "фонта́н",
       "tr": "favvora",
+      "en": "fountain",
       "a1": [
         "В парке большой фонтан.",
         "Parkda katta favvora bor."
@@ -472,6 +486,7 @@
       "g": "f",
       "st": "библиоте́ка",
       "tr": "kutubxona",
+      "en": "library",
       "a1": [
         "Я читаю в библиотеке.",
         "Men kutubxonada o'qiyman."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "парк",
       "tr": "park, bog'",
+      "en": "park",
       "a1": [
         "Мы гуляем в парке.",
         "Biz parkda sayr qilyapmiz."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "сквер",
       "tr": "xiyobon, kichik bog'",
+      "en": "public garden, small park",
       "a1": [
         "Рядом с домом есть сквер.",
         "Uy yonida xiyobon bor."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "на́бережная",
       "tr": "sohil bo'yi (qirg'oq ko'chasi)",
+      "en": "embankment, waterfront",
       "a1": [
         "Мы гуляем по набережной.",
         "Biz sohil bo'yida sayr qilyapmiz."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "кинотеа́тр",
       "tr": "kinoteatr",
+      "en": "movie theater",
       "a1": [
         "Кинотеатр рядом с домом.",
         "Kinoteatr uyning yonida."
@@ -637,6 +656,7 @@
       "g": "f",
       "st": "галере́я",
       "tr": "galereya",
+      "en": "gallery",
       "a1": [
         "В галерее новая выставка.",
         "Galereyada yangi ko'rgazma bor."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "зоопа́рк",
       "tr": "hayvonot bog'i",
+      "en": "zoo",
       "a1": [
         "Дети любят зоопарк.",
         "Bolalar hayvonot bog'ini yaxshi ko'radi."
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "цирк",
       "tr": "sirk",
+      "en": "circus",
       "a1": [
         "Вечером мы идём в цирк.",
         "Kechqurun biz sirkka boramiz."
@@ -736,6 +758,7 @@
       "g": "m",
       "st": "де́тский сад",
       "tr": "bolalar bog'chasi",
+      "en": "kindergarten",
       "a1": [
         "Сын ходит в детский сад.",
         "O'g'lim bog'chaga boradi."
@@ -769,6 +792,7 @@
       "g": "n",
       "st": "общежи́тие",
       "tr": "yotoqxona",
+      "en": "dormitory",
       "a1": [
         "Студенты живут в общежитии.",
         "Talabalar yotoqxonada yashaydi."
@@ -802,6 +826,7 @@
       "g": "f",
       "st": "мэ́рия",
       "tr": "shahar hokimiyati",
+      "en": "city hall",
       "a1": [
         "Мэрия находится в центре.",
         "Shahar hokimiyati markazda."
@@ -835,6 +860,7 @@
       "g": "m",
       "st": "суд",
       "tr": "sud",
+      "en": "court",
       "a1": [
         "Это здание суда.",
         "Bu sud binosi."
@@ -868,6 +894,7 @@
       "g": "n",
       "st": "посо́льство",
       "tr": "elchixona",
+      "en": "embassy",
       "a1": [
         "Где посольство Узбекистана?",
         "O'zbekiston elchixonasi qayerda?"
@@ -901,6 +928,7 @@
       "g": "m",
       "st": "суперма́ркет",
       "tr": "supermarket",
+      "en": "supermarket",
       "a1": [
         "Я иду в супермаркет.",
         "Men supermarketga ketyapman."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "торго́вый центр",
       "tr": "savdo markazi",
+      "en": "shopping mall",
       "a1": [
         "Это большой торговый центр.",
         "Bu katta savdo markazi."
@@ -967,6 +996,7 @@
       "g": "f",
       "st": "парикма́херская",
       "tr": "sartaroshxona",
+      "en": "hairdresser's, barbershop",
       "a1": [
         "Парикмахерская работает до семи.",
         "Sartaroshxona soat yettigacha ishlaydi."
@@ -1000,6 +1030,7 @@
       "g": "m",
       "st": "кио́ск",
       "tr": "kiosk",
+      "en": "kiosk",
       "a1": [
         "Газеты продают в киоске.",
         "Gazetalar kioskda sotiladi."
@@ -1033,6 +1064,7 @@
       "g": "m",
       "st": "небоскрёб",
       "tr": "osmono'par bino",
+      "en": "skyscraper",
       "a1": [
         "В городе много небоскрёбов.",
         "Shaharda osmono'par binolar ko'p."
@@ -1066,6 +1098,7 @@
       "g": "n",
       "st": "кла́дбище",
       "tr": "qabriston",
+      "en": "cemetery",
       "a1": [
         "Кладбище за городом.",
         "Qabriston shahar tashqarisida."
@@ -1099,6 +1132,7 @@
       "g": "m",
       "st": "двор",
       "tr": "hovli",
+      "en": "yard, courtyard",
       "a1": [
         "Дети играют во дворе.",
         "Bolalar hovlida o'ynayapti."
@@ -1132,6 +1166,7 @@
       "g": "m",
       "st": "подъе́зд",
       "tr": "podyezd (uyning kirish yo'lagi)",
+      "en": "entrance (of an apartment building)",
       "a1": [
         "Я жду у подъезда.",
         "Men podyezd oldida kutyapman."
@@ -1165,6 +1200,7 @@
       "g": "m",
       "st": "подва́л",
       "tr": "yerto'la",
+      "en": "basement",
       "a1": [
         "В подвале темно.",
         "Yerto'lada qorong'i."
@@ -1198,6 +1234,7 @@
       "g": "m",
       "st": "вход",
       "tr": "kirish (joyi)",
+      "en": "entrance",
       "a1": [
         "Где вход в музей?",
         "Muzeyga kirish qayerda?"
@@ -1233,6 +1270,7 @@
       "g": "m",
       "st": "вы́ход",
       "tr": "chiqish (joyi)",
+      "en": "exit",
       "a1": [
         "Выход там, направо.",
         "Chiqish u yerda, o'ngda."
@@ -1268,6 +1306,7 @@
       "g": "pl",
       "st": "воро́та",
       "tr": "darvoza",
+      "en": "gate",
       "a1": [
         "Ворота парка открыты.",
         "Park darvozasi ochiq."
@@ -1301,6 +1340,7 @@
       "g": "f",
       "st": "скаме́йка",
       "tr": "o'rindiq, skameyka",
+      "en": "bench",
       "a1": [
         "Мы сидим на скамейке.",
         "Biz o'rindiqda o'tiribmiz."
@@ -1334,6 +1374,7 @@
       "g": "m",
       "st": "райо́н",
       "tr": "tuman, mahalla",
+      "en": "district, neighborhood",
       "a1": [
         "Мы живём в новом районе.",
         "Biz yangi mahallada yashaymiz."
@@ -1367,6 +1408,7 @@
       "g": "m",
       "st": "кварта́л",
       "tr": "kvartal, mavze",
+      "en": "block, quarter",
       "a1": [
         "Это тихий квартал.",
         "Bu tinch mavze."
@@ -1400,6 +1442,7 @@
       "g": "m",
       "st": "ремо́нт",
       "tr": "ta'mir",
+      "en": "renovation, repair",
       "a1": [
         "В школе идёт ремонт.",
         "Maktabda ta'mir ketyapti."
@@ -1433,6 +1476,7 @@
       "g": "f",
       "st": "стро́йка",
       "tr": "qurilish (joyi)",
+      "en": "construction site",
       "a1": [
         "Рядом с домом стройка.",
         "Uyning yonida qurilish bor."
@@ -1465,6 +1509,7 @@
       "p": "adjective",
       "st": "центра́льный",
       "tr": "markaziy",
+      "en": "central",
       "a1": [
         "Это центральная площадь.",
         "Bu markaziy maydon."
@@ -1497,6 +1542,7 @@
       "p": "adjective",
       "st": "многоэта́жный",
       "tr": "ko'p qavatli",
+      "en": "multi-story",
       "a1": [
         "Это многоэтажный дом.",
         "Bu ko'p qavatli uy."
@@ -1529,6 +1575,7 @@
       "p": "adjective",
       "st": "стари́нный",
       "tr": "qadimiy",
+      "en": "ancient, old",
       "a1": [
         "Это старинная мечеть.",
         "Bu qadimiy masjid."
@@ -1563,6 +1610,7 @@
       "p": "adjective",
       "st": "сосе́дний",
       "tr": "qo'shni",
+      "en": "neighboring",
       "a1": [
         "Он живёт в соседнем доме.",
         "U qo'shni uyda yashaydi."
@@ -1595,6 +1643,7 @@
       "p": "verb",
       "st": "располага́ться",
       "tr": "joylashmoq, joylashgan bo'lmoq",
+      "en": "to be located",
       "a1": [
         "Музей располагается в центре.",
         "Muzey markazda joylashgan."
@@ -1672,6 +1721,7 @@
       "p": "verb",
       "st": "открыва́ться",
       "tr": "ochilmoq",
+      "en": "to open",
       "a1": [
         "Музей открывается в девять.",
         "Muzey soat to'qqizda ochiladi."
@@ -1725,6 +1775,7 @@
       "p": "verb",
       "st": "закрыва́ться",
       "tr": "yopilmoq",
+      "en": "to close",
       "a1": [
         "Библиотека закрывается в шесть.",
         "Kutubxona soat oltida yopiladi."
@@ -1778,6 +1829,7 @@
       "p": "verb",
       "st": "заходи́ть",
       "tr": "kirmoq, kirib o'tmoq",
+      "en": "to go in, to drop in",
       "a1": [
         "Мы заходим в магазин.",
         "Biz do'konga kiryapmiz."
@@ -1829,6 +1881,7 @@
       "p": "verb",
       "st": "моли́ться",
       "tr": "ibodat qilmoq, namoz o'qimoq",
+      "en": "to pray",
       "a1": [
         "Люди молятся в мечети.",
         "Odamlar masjidda namoz o'qiydi."
@@ -1881,6 +1934,7 @@
       "g": "m",
       "st": "база́р",
       "tr": "bozor",
+      "en": "bazaar, market",
       "a1": [
         "Мы ходим на базар в субботу.",
         "Biz shanba kuni bozorga boramiz."
@@ -1916,6 +1970,7 @@
       "g": "m",
       "st": "полице́йский уча́сток",
       "tr": "politsiya bo'limi",
+      "en": "police station",
       "a1": [
         "Полицейский участок рядом с парком.",
         "Politsiya bo'limi bog' yonida."
@@ -1949,6 +2004,7 @@
       "g": "f",
       "st": "пожа́рная часть",
       "tr": "o't o'chirish qismi",
+      "en": "fire station",
       "a1": [
         "Пожарная часть на этой улице.",
         "O't o'chirish qismi shu ko'chada."
@@ -1982,6 +2038,7 @@
       "g": "m",
       "st": "собо́р",
       "tr": "sobor (katta cherkov)",
+      "en": "cathedral",
       "a1": [
         "Это старый собор.",
         "Bu eski sobor."
@@ -2015,6 +2072,7 @@
       "g": "m",
       "st": "планета́рий",
       "tr": "planetariy",
+      "en": "planetarium",
       "a1": [
         "Дети были в планетарии.",
         "Bolalar planetariyda bo'lishdi."
@@ -2048,6 +2106,7 @@
       "g": "m",
       "st": "вы́ставочный зал",
       "tr": "ko'rgazma zali",
+      "en": "exhibition hall",
       "a1": [
         "Выставочный зал открыт до шести.",
         "Ko'rgazma zali oltigacha ochiq."
@@ -2081,6 +2140,7 @@
       "g": "m",
       "st": "конце́ртный зал",
       "tr": "konsert zali",
+      "en": "concert hall",
       "a1": [
         "Концертный зал очень большой.",
         "Konsert zali juda katta."
@@ -2114,6 +2174,7 @@
       "g": "f",
       "st": "филармо́ния",
       "tr": "filarmoniya",
+      "en": "philharmonic hall",
       "a1": [
         "Вечером мы идём в филармонию.",
         "Kechqurun biz filarmoniyaga boramiz."
@@ -2147,6 +2208,7 @@
       "g": "f",
       "st": "консервато́рия",
       "tr": "konservatoriya",
+      "en": "conservatory",
       "a1": [
         "Моя сестра учится в консерватории.",
         "Singlim konservatoriyada o'qiydi."
@@ -2180,6 +2242,7 @@
       "g": "f",
       "st": "пра́чечная",
       "tr": "kir yuvish xonasi (korxonasi)",
+      "en": "laundry",
       "a1": [
         "Прачечная работает до вечера.",
         "Kir yuvish korxonasi kechgacha ishlaydi."
@@ -2213,6 +2276,7 @@
       "g": "f",
       "st": "химчи́стка",
       "tr": "kimyoviy tozalash (joyi)",
+      "en": "dry cleaner's",
       "a1": [
         "Я отнёс куртку в химчистку.",
         "Men kurtkani kimyoviy tozalashga olib bordim."
@@ -2246,6 +2310,7 @@
       "g": "f",
       "st": "бу́лочная",
       "tr": "non do'koni",
+      "en": "bakery",
       "a1": [
         "Булочная открывается в семь.",
         "Non do'koni yettida ochiladi."
@@ -2281,6 +2346,7 @@
       "g": "m",
       "st": "фаса́д",
       "tr": "fasad, binoning old tomoni",
+      "en": "facade",
       "a1": [
         "У здания красивый фасад.",
         "Binoning fasadi chiroyli."
@@ -2314,6 +2380,7 @@
       "g": "f",
       "st": "коло́нна",
       "tr": "ustun",
+      "en": "column",
       "a1": [
         "У театра белые колонны.",
         "Teatrning oq ustunlari bor."
@@ -2347,6 +2414,7 @@
       "g": "f",
       "st": "а́рка",
       "tr": "ark, ravoq",
+      "en": "arch",
       "a1": [
         "Мы прошли через арку.",
         "Biz ravoq ostidan o'tdik."
@@ -2380,6 +2448,7 @@
       "g": "f",
       "st": "огра́да",
       "tr": "to'siq, panjara",
+      "en": "fence",
       "a1": [
         "Вокруг парка высокая ограда.",
         "Bog' atrofida baland panjara bor."
@@ -2413,6 +2482,7 @@
       "g": "f",
       "st": "де́тская площа́дка",
       "tr": "bolalar maydonchasi",
+      "en": "playground",
       "a1": [
         "Дети играют на детской площадке.",
         "Bolalar bolalar maydonchasida o'ynashyapti."
@@ -2446,6 +2516,7 @@
       "g": "f",
       "st": "архитекту́ра",
       "tr": "arxitektura, me'morchilik",
+      "en": "architecture",
       "a1": [
         "Мне нравится архитектура Бухары.",
         "Menga Buxoro me'morchiligi yoqadi."
@@ -2479,6 +2550,7 @@
       "g": "n",
       "st": "сооруже́ние",
       "tr": "inshoot",
+      "en": "structure",
       "a1": [
         "Это древнее сооружение.",
         "Bu qadimiy inshoot."
@@ -2511,6 +2583,7 @@
       "p": "adjective",
       "st": "кирпи́чный",
       "tr": "g'ishtli, g'ishtdan",
+      "en": "brick",
       "a1": [
         "Это кирпичный дом.",
         "Bu g'ishtli uy."
@@ -2543,6 +2616,7 @@
       "p": "verb",
       "st": "осмотре́ть",
       "tr": "ko'zdan kechirmoq, tomosha qilmoq",
+      "en": "to look around, to view",
       "a1": [
         "Мы осмотрели старую крепость.",
         "Biz eski qal'ani tomosha qildik."
@@ -2595,6 +2669,7 @@
       "g": "f",
       "st": "вы́веска",
       "tr": "peshlavha",
+      "en": "signboard, shop sign",
       "a1": [
         "Над дверью новая вывеска.",
         "Eshik ustida yangi peshlavha."
@@ -2628,6 +2703,7 @@
       "g": "f",
       "st": "обсервато́рия",
       "tr": "rasadxona",
+      "en": "observatory",
       "a1": [
         "В Самарканде есть старая обсерватория.",
         "Samarqandda eski rasadxona bor."
@@ -2661,6 +2737,7 @@
       "g": "m",
       "st": "дом культу́ры",
       "tr": "madaniyat uyi",
+      "en": "community center, house of culture",
       "a1": [
         "В доме культуры идёт концерт.",
         "Madaniyat uyida konsert bo'lyapti."
@@ -2694,6 +2771,7 @@
       "g": "m",
       "st": "ботани́ческий сад",
       "tr": "botanika bog'i",
+      "en": "botanical garden",
       "a1": [
         "Мы гуляли в ботаническом саду.",
         "Biz botanika bog'ida sayr qildik."
@@ -2727,6 +2805,7 @@
       "g": "m",
       "st": "аквапа́рк",
       "tr": "akvapark",
+      "en": "water park",
       "a1": [
         "Летом мы ходим в аквапарк.",
         "Yozda biz akvaparkka boramiz."
@@ -2760,6 +2839,7 @@
       "g": "m",
       "st": "парк развлече́ний",
       "tr": "attraksionlar bog'i",
+      "en": "amusement park",
       "a1": [
         "Дети любят парк развлечений.",
         "Bolalar attraksionlar bog'ini yaxshi ko'radi."
@@ -2793,6 +2873,7 @@
       "g": "m",
       "st": "аттракцио́н",
       "tr": "attraksion",
+      "en": "ride, attraction",
       "a1": [
         "Этот аттракцион очень быстрый.",
         "Bu attraksion juda tez."
@@ -2826,6 +2907,7 @@
       "g": "n",
       "st": "колесо́ обозре́ния",
       "tr": "charxpalak, aylanma g'ildirak",
+      "en": "Ferris wheel",
       "a1": [
         "Мы катались на колесе обозрения.",
         "Biz charxpalakda uchdik."
@@ -2859,6 +2941,7 @@
       "g": "m",
       "st": "като́к",
       "tr": "muz maydoni, katok",
+      "en": "skating rink",
       "a1": [
         "Зимой мы ходим на каток.",
         "Qishda biz muz maydoniga boramiz."
@@ -2892,6 +2975,7 @@
       "g": "m",
       "st": "би́знес-це́нтр",
       "tr": "biznes markaz",
+      "en": "business center",
       "a1": [
         "Мой офис в бизнес-центре.",
         "Mening ofisim biznes markazda."
@@ -2925,6 +3009,7 @@
       "g": "n",
       "st": "учрежде́ние",
       "tr": "muassasa",
+      "en": "institution",
       "a1": [
         "Это государственное учреждение.",
         "Bu davlat muassasasi."
@@ -2958,6 +3043,7 @@
       "g": "m",
       "st": "холл",
       "tr": "xoll, kiraverish zali",
+      "en": "lobby, hall",
       "a1": [
         "Встретимся в холле гостиницы.",
         "Mehmonxona xollida uchrashamiz."
@@ -2991,6 +3077,7 @@
       "g": "m",
       "st": "мемориа́л",
       "tr": "memorial, yodgorlik majmuasi",
+      "en": "memorial",
       "a1": [
         "Мы положили цветы у мемориала.",
         "Biz yodgorlik majmuasi oldiga gul qo'ydik."
@@ -3024,6 +3111,7 @@
       "g": "m",
       "st": "ку́кольный теа́тр",
       "tr": "qo'g'irchoq teatri",
+      "en": "puppet theater",
       "a1": [
         "Дети смотрят спектакль в кукольном театре.",
         "Bolalar qo'g'irchoq teatrida spektakl ko'ryapti."
@@ -3057,6 +3145,7 @@
       "g": "f",
       "st": "махалля́",
       "tr": "mahalla",
+      "en": "mahalla (neighborhood community)",
       "a1": [
         "Наша махалля очень дружная.",
         "Bizning mahallamiz juda ahil."
@@ -3090,6 +3179,7 @@
       "g": "m",
       "st": "карава́н-сара́й",
       "tr": "karvonsaroy",
+      "en": "caravanserai",
       "a1": [
         "В Бухаре есть старый караван-сарай.",
         "Buxoroda eski karvonsaroy bor."
@@ -3123,6 +3213,7 @@
       "g": "f",
       "st": "телеба́шня",
       "tr": "teleminora",
+      "en": "TV tower",
       "a1": [
         "Телебашня видна издалека.",
         "Teleminora uzoqdan ko'rinadi."
@@ -3155,6 +3246,7 @@
       "p": "verb",
       "st": "снести́",
       "tr": "buzib tashlamoq",
+      "en": "to demolish",
       "a1": [
         "Старый дом снесли.",
         "Eski uyni buzib tashlashdi."
@@ -3209,6 +3301,7 @@
       "g": "f",
       "st": "реставра́ция",
       "tr": "ta'mirlash, restavratsiya",
+      "en": "restoration",
       "a1": [
         "Музей закрыт на реставрацию.",
         "Muzey restavratsiya uchun yopiq."
@@ -3241,6 +3334,7 @@
       "p": "adjective",
       "st": "архитекту́рный",
       "tr": "me'moriy",
+      "en": "architectural",
       "a1": [
         "Это архитектурный памятник.",
         "Bu me'moriy yodgorlik."
@@ -3273,6 +3367,7 @@
       "p": "adjective",
       "st": "одноэта́жный",
       "tr": "bir qavatli",
+      "en": "one-story",
       "a1": [
         "У нас одноэтажная школа.",
         "Bizda bir qavatli maktab bor."
@@ -3308,6 +3403,7 @@
       "g": "m",
       "st": "дворе́ц спо́рта",
       "tr": "sport saroyi",
+      "en": "sports palace, sports arena",
       "a1": [
         "Во дворце спорта идёт матч.",
         "Sport saroyida o'yin bo'lyapti."
@@ -3341,6 +3437,7 @@
       "g": "f",
       "st": "высо́тка",
       "tr": "baland bino",
+      "en": "high-rise",
       "a1": [
         "Из высотки виден весь город.",
         "Baland binodan butun shahar ko'rinadi."
@@ -3376,6 +3473,7 @@
       "g": "m",
       "st": "шпиль",
       "tr": "shpil, uchli tom",
+      "en": "spire",
       "a1": [
         "У башни высокий шпиль.",
         "Minoraning baland shpili bor."
@@ -3409,6 +3507,7 @@
       "g": "m",
       "st": "ломба́рд",
       "tr": "lombard",
+      "en": "pawnshop",
       "a1": [
         "Ломбард находится рядом с банком.",
         "Lombard bank yonida joylashgan."
@@ -3442,6 +3541,7 @@
       "g": "m",
       "st": "павильо́н",
       "tr": "pavilon",
+      "en": "pavilion",
       "a1": [
         "В парке новый павильон.",
         "Bog'da yangi pavilon bor."
@@ -3475,6 +3575,7 @@
       "g": "f",
       "st": "аре́на",
       "tr": "arena, maydon",
+      "en": "arena",
       "a1": [
         "В цирке круглая арена.",
         "Sirkda dumaloq arena bor."
@@ -3508,6 +3609,7 @@
       "g": "m",
       "st": "телеце́нтр",
       "tr": "telemarkaz",
+      "en": "TV center",
       "a1": [
         "Мой брат работает в телецентре.",
         "Akam telemarkazda ishlaydi."
@@ -3541,6 +3643,7 @@
       "g": "m",
       "st": "спорти́вный ко́мплекс",
       "tr": "sport majmuasi",
+      "en": "sports complex",
       "a1": [
         "Рядом с домом новый спортивный комплекс.",
         "Uy yonida yangi sport majmuasi bor."
@@ -3573,7 +3676,8 @@
     "построить": {
       "p": "verb",
       "st": "постро́ить",
-      "tr": "qurmoq"
+      "tr": "qurmoq",
+      "en": "to build"
     }
   }
 }

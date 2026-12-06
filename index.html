@@ -33,6 +33,7 @@
     --text: #E7E9EC;
     --muted: #8B93A1;
     --accent: #F2B84B;
+    --en: #FFFFFF;          /* English translation: white */
     --accent-dim: #7A6435;
     --shadow: rgba(0,0,0,0.35);
     --star: #FFC53D;
@@ -44,6 +45,7 @@
     --text: #201D18;
     --muted: #6E6A62;
     --accent: #A8681B;
+    --en: #201D18;          /* English translation (white would not show on the light background) */
     --accent-dim: #E7D2AC;
     --shadow: rgba(32,29,24,0.08);
     --star: #D99A00;
@@ -127,7 +129,8 @@
   .hit-word{ font-family:'Space Grotesk',sans-serif; font-weight: 600; font-size: 15.5px; }
   .hit-pos{ font-size: 12.5px; color: var(--muted); font-style: italic; margin-left: 6px; font-weight: 400; }
   .hit-topic{ font-family:'JetBrains Mono',monospace; font-size: 12px; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 45%; }
-  .hit-tr{ font-size: 14px; color: var(--text); margin-top: 2px; }
+  .hit-en{ font-size: 14px; font-weight: 500; color: var(--en); margin-top: 2px; }
+  .hit-tr{ font-size: 14px; color: var(--accent); margin-top: 1px; }
   .hit-def{ font-size: 13px; color: var(--muted); }
   .search-hit mark{ background: var(--accent-dim); color: inherit; border-radius: 2px; }
   .search-empty{ padding: 14px 16px; color: var(--muted); font-size: 14px; }
@@ -197,7 +200,7 @@
       <button class="part-btn last-btn" id="last-word" type="button">⤓ Last word</button>
     </div>
     <div class="global-search">
-      <input id="global-search" type="search" placeholder="Search Part 1 and Part 2 words or Uzbek translations… (e.g. мама, ona)" autocomplete="off" aria-label="Search all topics" aria-controls="search-results">
+      <input id="global-search" type="search" placeholder="Search Part 1 and Part 2 words, English or Uzbek translations… (e.g. мама, mother, ona)" autocomplete="off" aria-label="Search all topics" aria-controls="search-results">
       <div class="search-results" id="search-results" hidden></div>
     </div>
   </div>
@@ -340,9 +343,10 @@
       else if(w.includes(q)) rank = 2;
       else {
         // Uzbek: a whole translation ("ona" in "ona, oyi") first, then a word that starts with q, then any match.
-        const tr = norm(e.item.tr);
-        if(tr.includes(q)){
-          if(tr.split(/[,;()]/).some(s => s.trim() === q)) rank = 3;
+        // English the same way (e.g. "mother" or "to read").
+        for(const tr of [norm(e.item.tr), norm(e.item.en)]){
+          if(rank >= 0 || !tr.includes(q)) continue;
+          if(tr.split(/[,;()]/).some(s => s.trim() === q || s.trim() === 'to ' + q)) rank = 3;
           else if(tr.split(/[^a-z'ʻʼ‘’-]+/).some(s => s.startsWith(q))) rank = 4;
           else rank = 5;
         }
@@ -367,6 +371,7 @@
             <span class="hit-topic">Part ${e.part} · ${e.key} · ${escapeHTML(e.title)}</span>
           </div>
           ${e.item.st ? `<div class="hit-def" lang="ru">${escapeHTML(e.item.st)}</div>` : ''}
+          ${e.item.en ? `<div class="hit-en" lang="en">${highlight(e.item.en, q)}</div>` : ''}
           ${e.item.tr ? `<div class="hit-tr">${highlight(e.item.tr, q)}</div>` : ''}
         </a>`).join('');
   }

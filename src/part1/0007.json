@@ -10,6 +10,7 @@
       "g": "f",
       "st": "рабо́та",
       "tr": "ish",
+      "en": "work, job",
       "a1": [
         "У меня новая работа.",
         "Mening yangi ishim bor."
@@ -45,6 +46,7 @@
       "g": "f",
       "st": "шко́ла",
       "tr": "maktab",
+      "en": "school",
       "a1": [
         "Это наша школа.",
         "Bu bizning maktabimiz."
@@ -78,6 +80,7 @@
       "g": "m",
       "st": "университе́т",
       "tr": "universitet",
+      "en": "university",
       "a1": [
         "Я учусь в университете.",
         "Men universitetda o'qiyman."
@@ -111,6 +114,7 @@
       "g": "m",
       "st": "учи́тель",
       "tr": "o'qituvchi, ustoz",
+      "en": "teacher",
       "a1": [
         "Учитель в классе.",
         "O'qituvchi sinfda."
@@ -148,6 +152,7 @@
       "g": "m",
       "st": "студе́нт",
       "tr": "talaba",
+      "en": "student",
       "a1": [
         "Я студент.",
         "Men talabaman."
@@ -181,6 +186,7 @@
       "g": "m",
       "st": "уро́к",
       "tr": "dars",
+      "en": "lesson",
       "a1": [
         "Урок начинается в девять.",
         "Dars soat to'qqizda boshlanadi."
@@ -216,6 +222,7 @@
       "g": "m",
       "st": "о́фис",
       "tr": "ofis, idora",
+      "en": "office",
       "a1": [
         "Офис на втором этаже.",
         "Ofis ikkinchi qavatda."
@@ -249,6 +256,7 @@
       "g": "m",
       "st": "экза́мен",
       "tr": "imtihon",
+      "en": "exam",
       "a1": [
         "Завтра у нас экзамен.",
         "Ertaga bizda imtihon bor."
@@ -282,6 +290,7 @@
       "g": "f",
       "st": "профе́ссия",
       "tr": "kasb",
+      "en": "profession",
       "a1": [
         "Какая у вас профессия?",
         "Kasbingiz nima?"
@@ -317,6 +326,7 @@
       "g": "n",
       "st": "зада́ние",
       "tr": "topshiriq, vazifa",
+      "en": "task, assignment",
       "a1": [
         "Это трудное задание.",
         "Bu qiyin topshiriq."
@@ -349,6 +359,7 @@
       "p": "verb",
       "st": "рабо́тать",
       "tr": "ishlamoq",
+      "en": "to work",
       "a1": [
         "Я работаю в банке.",
         "Men bankda ishlayman."
@@ -402,6 +413,7 @@
       "p": "verb",
       "st": "учи́ться",
       "tr": "o'qimoq, tahsil olmoq",
+      "en": "to study",
       "a1": [
         "Сын учится в школе.",
         "O'g'lim maktabda o'qiydi."
@@ -453,6 +465,7 @@
       "p": "verb",
       "st": "изуча́ть",
       "tr": "o'rganmoq",
+      "en": "to study, to learn",
       "a1": [
         "Я изучаю русский язык.",
         "Men rus tilini o'rganyapman."
@@ -504,6 +517,7 @@
       "p": "verb",
       "st": "писа́ть",
       "tr": "yozmoq",
+      "en": "to write",
       "a1": [
         "Я пишу письмо.",
         "Men xat yozyapman."
@@ -555,6 +569,7 @@
       "p": "verb",
       "st": "чита́ть",
       "tr": "o'qimoq",
+      "en": "to read",
       "a1": [
         "Дети читают книгу.",
         "Bolalar kitob o'qiyapti."
@@ -606,6 +621,7 @@
       "p": "verb",
       "st": "понима́ть",
       "tr": "tushunmoq",
+      "en": "to understand",
       "a1": [
         "Я понимаю вас.",
         "Men sizni tushunaman."
@@ -657,6 +673,7 @@
       "p": "adjective",
       "st": "тру́дный",
       "tr": "qiyin",
+      "en": "difficult, hard",
       "a1": [
         "Экзамен был трудный.",
         "Imtihon qiyin bo'ldi."
@@ -693,6 +710,7 @@
       "p": "adjective",
       "st": "лёгкий",
       "tr": "oson, yengil",
+      "en": "easy, light",
       "a1": [
         "Это лёгкий вопрос.",
         "Bu oson savol."
@@ -729,6 +747,7 @@
       "p": "adjective",
       "st": "интере́сный",
       "tr": "qiziqarli",
+      "en": "interesting",
       "a1": [
         "Это интересная книга.",
         "Bu qiziqarli kitob."
@@ -763,6 +782,7 @@
       "p": "adverb",
       "st": "пра́вильно",
       "tr": "to'g'ri",
+      "en": "correctly, right",
       "a1": [
         "Вы ответили правильно.",
         "Siz to'g'ri javob berdingiz."
@@ -798,6 +818,7 @@
       "g": "n",
       "st": "собра́ние",
       "tr": "majlis, yig'ilish",
+      "en": "meeting, assembly",
       "a1": [
         "Сегодня у нас собрание.",
         "Bugun bizda majlis bor."
@@ -833,6 +854,7 @@
       "g": "m",
       "st": "прое́кт",
       "tr": "loyiha",
+      "en": "project",
       "a1": [
         "Это наш новый проект.",
         "Bu bizning yangi loyihamiz."
@@ -866,6 +888,7 @@
       "g": "f",
       "st": "компа́ния",
       "tr": "kompaniya",
+      "en": "company",
       "a1": [
         "Я работаю в большой компании.",
         "Men katta kompaniyada ishlayman."
@@ -901,6 +924,7 @@
       "g": "f",
       "st": "ле́кция",
       "tr": "ma'ruza",
+      "en": "lecture",
       "a1": [
         "Лекция начинается в девять.",
         "Ma'ruza soat to'qqizda boshlanadi."
@@ -934,6 +958,7 @@
       "g": "m",
       "st": "курс",
       "tr": "kurs",
+      "en": "course, year (of study)",
       "a1": [
         "Я учусь на втором курсе.",
         "Men ikkinchi kursda o'qiyman."
@@ -967,6 +992,7 @@
       "g": "m",
       "st": "факульте́т",
       "tr": "fakultet",
+      "en": "faculty, department",
       "a1": [
         "Это наш факультет.",
         "Bu bizning fakultetimiz."
@@ -1000,6 +1026,7 @@
       "g": "f",
       "st": "гру́ппа",
       "tr": "guruh",
+      "en": "group",
       "a1": [
         "В группе десять студентов.",
         "Guruhda o'nta talaba bor."
@@ -1033,6 +1060,7 @@
       "g": "f",
       "st": "пра́ктика",
       "tr": "amaliyot",
+      "en": "practice, internship",
       "a1": [
         "Летом у нас практика.",
         "Yozda bizda amaliyot bo'ladi."
@@ -1066,6 +1094,7 @@
       "g": "f",
       "st": "учёба",
       "tr": "o'qish",
+      "en": "studies, studying",
       "a1": [
         "Как твоя учёба?",
         "O'qishing qanday?"
@@ -1099,6 +1128,7 @@
       "g": "n",
       "st": "образова́ние",
       "tr": "ta'lim, ma'lumot",
+      "en": "education",
       "a1": [
         "У него высшее образование.",
         "Uning oliy ma'lumoti bor."
@@ -1132,6 +1162,7 @@
       "g": "m",
       "st": "дипло́м",
       "tr": "diplom",
+      "en": "diploma",
       "a1": [
         "Сестра получила диплом.",
         "Opam diplom oldi."
@@ -1165,6 +1196,7 @@
       "g": "m",
       "st": "семе́стр",
       "tr": "semestr",
+      "en": "semester",
       "a1": [
         "Семестр начинается в сентябре.",
         "Semestr sentyabrda boshlanadi."
@@ -1198,6 +1230,7 @@
       "g": "m",
       "st": "семина́р",
       "tr": "seminar",
+      "en": "seminar",
       "a1": [
         "Завтра у нас семинар.",
         "Ertaga bizda seminar bor."
@@ -1231,6 +1264,7 @@
       "g": "m",
       "st": "сотру́дник",
       "tr": "xodim",
+      "en": "employee, staff member",
       "a1": [
         "В офисе десять сотрудников.",
         "Ofisda o'nta xodim bor."
@@ -1264,6 +1298,7 @@
       "g": "f",
       "st": "фи́рма",
       "tr": "firma",
+      "en": "firm",
       "a1": [
         "Это небольшая фирма.",
         "Bu kichik firma."
@@ -1299,6 +1334,7 @@
       "g": "n",
       "st": "совеща́ние",
       "tr": "yig'ilish, kengash",
+      "en": "meeting, conference",
       "a1": [
         "У директора сейчас совещание.",
         "Direktorda hozir yig'ilish."
@@ -1332,6 +1368,7 @@
       "g": "m",
       "st": "отчёт",
       "tr": "hisobot",
+      "en": "report",
       "a1": [
         "Я пишу отчёт.",
         "Men hisobot yozyapman."
@@ -1365,6 +1402,7 @@
       "g": "f",
       "st": "командиро́вка",
       "tr": "xizmat safari",
+      "en": "business trip",
       "a1": [
         "Папа сейчас в командировке.",
         "Dadam hozir xizmat safarida."
@@ -1398,6 +1436,7 @@
       "g": "f",
       "st": "карье́ра",
       "tr": "martaba, karyera",
+      "en": "career",
       "a1": [
         "Он думает о карьере.",
         "U martabasi haqida o'ylaydi."
@@ -1431,6 +1470,7 @@
       "g": "m",
       "st": "успе́х",
       "tr": "muvaffaqiyat",
+      "en": "success",
       "a1": [
         "Желаю тебе успеха!",
         "Senga muvaffaqiyat tilayman!"
@@ -1464,6 +1504,7 @@
       "g": "m",
       "st": "результа́т",
       "tr": "natija",
+      "en": "result",
       "a1": [
         "У меня хороший результат.",
         "Mening natijam yaxshi."
@@ -1496,6 +1537,7 @@
       "p": "verb",
       "st": "гото́виться",
       "tr": "tayyorlanmoq",
+      "en": "to prepare",
       "a1": [
         "Я готовлюсь к экзамену.",
         "Men imtihonga tayyorlanyapman."
@@ -1547,6 +1589,7 @@
       "p": "verb",
       "st": "стара́ться",
       "tr": "harakat qilmoq, tirishmoq",
+      "en": "to try (hard)",
       "a1": [
         "Я очень стараюсь.",
         "Men juda harakat qilyapman."
@@ -1598,6 +1641,7 @@
       "p": "verb",
       "st": "выполня́ть",
       "tr": "bajarmoq",
+      "en": "to carry out, to do",
       "a1": [
         "Студенты выполняют задание.",
         "Talabalar topshiriqni bajaryapti."
@@ -1649,6 +1693,7 @@
       "p": "verb",
       "st": "преподава́ть",
       "tr": "dars bermoq, o'qitmoq",
+      "en": "to teach",
       "a1": [
         "Мама преподаёт в университете.",
         "Onam universitetda dars beradi."
@@ -1700,6 +1745,7 @@
       "p": "verb",
       "st": "зака́нчивать",
       "tr": "tugatmoq",
+      "en": "to finish",
       "a1": [
         "Я заканчиваю работу в шесть.",
         "Men ishni soat oltida tugataman."
@@ -1751,6 +1797,7 @@
       "p": "verb",
       "st": "око́нчить",
       "tr": "(o'qishni) tamomlamoq, bitirmoq",
+      "en": "to graduate from, to finish",
       "a1": [
         "Брат окончил университет.",
         "Akam universitetni tamomladi."
@@ -1802,6 +1849,7 @@
       "p": "verb",
       "st": "увольня́ться",
       "tr": "ishdan bo'shamoq",
+      "en": "to quit (a job)",
       "a1": [
         "Почему ты увольняешься?",
         "Nega ishdan bo'shayapsan?"
@@ -1853,6 +1901,7 @@
       "p": "adjective",
       "st": "уче́бный",
       "tr": "o'quv",
+      "en": "academic, school",
       "a1": [
         "Учебный год начинается осенью.",
         "O'quv yili kuzda boshlanadi."
@@ -1885,6 +1934,7 @@
       "p": "adverb",
       "st": "внима́тельно",
       "tr": "diqqat bilan",
+      "en": "attentively, carefully",
       "a1": [
         "Слушайте очень внимательно.",
         "Juda diqqat bilan tinglang."
@@ -1918,6 +1968,7 @@
       "g": "m",
       "st": "труд",
       "tr": "mehnat",
+      "en": "labor, work",
       "a1": [
         "Это тяжёлый труд.",
         "Bu og'ir mehnat."
@@ -1954,6 +2005,7 @@
       "p": "verb",
       "st": "труди́ться",
       "tr": "mehnat qilmoq",
+      "en": "to work hard, to toil",
       "a1": [
         "Он трудится каждый день.",
         "U har kuni mehnat qiladi."
@@ -2008,6 +2060,7 @@
       "g": "n",
       "st": "заня́тие",
       "tr": "mashg'ulot, dars",
+      "en": "class, lesson",
       "a1": [
         "Занятие начинается в девять.",
         "Mashg'ulot soat to'qqizda boshlanadi."
@@ -2043,6 +2096,7 @@
       "g": "n",
       "st": "обуче́ние",
       "tr": "ta'lim, o'qitish",
+      "en": "education, training",
       "a1": [
         "Обучение здесь бесплатное.",
         "Bu yerda ta'lim bepul."
@@ -2078,6 +2132,7 @@
       "g": "m",
       "st": "на́вык",
       "tr": "ko'nikma",
+      "en": "skill",
       "a1": [
         "Это полезный навык.",
         "Bu foydali ko'nikma."
@@ -2113,6 +2168,7 @@
       "g": "n",
       "st": "уме́ние",
       "tr": "mahorat, uquv",
+      "en": "ability, know-how",
       "a1": [
         "Это умение очень важно.",
         "Bu mahorat juda muhim."
@@ -2147,6 +2203,7 @@
       "p": "verb",
       "st": "учи́ть",
       "tr": "o'rganmoq, yodlamoq; o'rgatmoq",
+      "en": "to learn, to teach",
       "a1": [
         "Я учу новые слова.",
         "Men yangi so'zlarni yodlayapman."
@@ -2200,6 +2257,7 @@
       "p": "verb",
       "st": "вы́учить",
       "tr": "yodlab olmoq, o'rganib olmoq",
+      "en": "to learn (by heart)",
       "a1": [
         "Я выучил это слово.",
         "Men bu so'zni yodlab oldim."
@@ -2251,6 +2309,7 @@
       "p": "verb",
       "st": "научи́ться",
       "tr": "o'rganib olmoq",
+      "en": "to learn (how to)",
       "a1": [
         "Я научился плавать.",
         "Men suzishni o'rganib oldim."
@@ -2302,6 +2361,7 @@
       "p": "verb",
       "st": "научи́ть",
       "tr": "o'rgatmoq",
+      "en": "to teach",
       "a1": [
         "Мама научила меня читать.",
         "Onam menga o'qishni o'rgatdi."
@@ -2353,6 +2413,7 @@
       "p": "verb",
       "st": "обуча́ть",
       "tr": "o'qitmoq, o'rgatmoq",
+      "en": "to train, to teach",
       "a1": [
         "Он обучает новых сотрудников.",
         "U yangi xodimlarni o'qitadi."
@@ -2406,6 +2467,7 @@
       "p": "verb",
       "st": "обучи́ть",
       "tr": "o'qitib chiqmoq, o'rgatmoq",
+      "en": "to train, to teach",
       "a1": [
         "Он обучил меня работе.",
         "U menga ishni o'rgatdi."
@@ -2459,6 +2521,7 @@
       "p": "verb",
       "st": "повторя́ть",
       "tr": "takrorlamoq",
+      "en": "to repeat, to review",
       "a1": [
         "Мы повторяем новые слова.",
         "Biz yangi so'zlarni takrorlayapmiz."
@@ -2510,6 +2573,7 @@
       "p": "verb",
       "st": "запо́мнить",
       "tr": "eslab qolmoq, yodda saqlamoq",
+      "en": "to remember, to memorize",
       "a1": [
         "Я запомнил его имя.",
         "Men uning ismini eslab qoldim."
@@ -2562,6 +2626,7 @@
       "g": "f",
       "st": "обя́занность",
       "tr": "vazifa, majburiyat",
+      "en": "duty, responsibility",
       "a1": [
         "Это моя обязанность.",
         "Bu mening vazifam."
@@ -2595,6 +2660,7 @@
       "g": "f",
       "st": "отве́тственность",
       "tr": "mas'uliyat",
+      "en": "responsibility",
       "a1": [
         "Это большая ответственность.",
         "Bu katta mas'uliyat."
@@ -2627,6 +2693,7 @@
       "p": "verb",
       "st": "устава́ть",
       "tr": "charchamoq",
+      "en": "to get tired",
       "a1": [
         "Я устаю на работе.",
         "Men ishda charchayman."
@@ -2678,6 +2745,7 @@
       "p": "adjective",
       "st": "приле́жный",
       "tr": "tirishqoq",
+      "en": "diligent",
       "a1": [
         "Он прилежный ученик.",
         "U tirishqoq o'quvchi."
@@ -2714,6 +2782,7 @@
       "p": "adjective",
       "st": "стара́тельный",
       "tr": "g'ayratli, tirishqoq",
+      "en": "hardworking, painstaking",
       "a1": [
         "Она старательная студентка.",
         "U g'ayratli talaba."
@@ -2750,6 +2819,7 @@
       "p": "adjective",
       "st": "спосо́бный",
       "tr": "qobiliyatli",
+      "en": "capable, talented",
       "a1": [
         "Это способный мальчик.",
         "Bu qobiliyatli bola."
@@ -2782,6 +2852,7 @@
       "p": "verb",
       "st": "практикова́ться",
       "tr": "mashq qilmoq",
+      "en": "to practice",
       "a1": [
         "Я практикуюсь каждый день.",
         "Men har kuni mashq qilaman."
@@ -2833,6 +2904,7 @@
       "p": "verb",
       "st": "исправля́ть",
       "tr": "tuzatmoq",
+      "en": "to correct",
       "a1": [
         "Учитель исправляет ошибки.",
         "O'qituvchi xatolarni tuzatyapti."
@@ -2884,6 +2956,7 @@
       "p": "verb",
       "st": "испра́вить",
       "tr": "tuzatmoq",
+      "en": "to correct",
       "a1": [
         "Я исправил ошибку.",
         "Men xatoni tuzatdim."
@@ -2935,6 +3008,7 @@
       "p": "verb",
       "st": "проверя́ть",
       "tr": "tekshirmoq",
+      "en": "to check",
       "a1": [
         "Я проверяю работу.",
         "Men ishni tekshiryapman."
@@ -2986,6 +3060,7 @@
       "p": "verb",
       "st": "прове́рить",
       "tr": "tekshirmoq, tekshirib chiqmoq",
+      "en": "to check",
       "a1": [
         "Учитель проверил задание.",
         "O'qituvchi topshiriqni tekshirdi."
@@ -3038,6 +3113,7 @@
       "g": "n",
       "st": "объясне́ние",
       "tr": "tushuntirish, izoh",
+      "en": "explanation",
       "a1": [
         "Спасибо за объяснение.",
         "Tushuntirish uchun rahmat."
@@ -3071,6 +3147,7 @@
       "g": "f",
       "st": "те́ма",
       "tr": "mavzu",
+      "en": "topic, subject",
       "a1": [
         "Какая тема урока?",
         "Darsning mavzusi qanday?"
@@ -3103,6 +3180,7 @@
       "p": "verb",
       "st": "запи́сывать",
       "tr": "yozib olmoq",
+      "en": "to write down",
       "a1": [
         "Я записываю новые слова.",
         "Men yangi so'zlarni yozib olyapman."
@@ -3154,6 +3232,7 @@
       "p": "verb",
       "st": "записа́ть",
       "tr": "yozib olmoq",
+      "en": "to write down",
       "a1": [
         "Я записал его номер.",
         "Men uning raqamini yozib oldim."
@@ -3206,6 +3285,7 @@
       "g": "f",
       "st": "сме́на",
       "tr": "smena, navbat",
+      "en": "shift",
       "a1": [
         "У меня ночная смена.",
         "Mening tungi smenam bor."
@@ -3238,6 +3318,7 @@
       "p": "adjective",
       "st": "усе́рдный",
       "tr": "g'ayratli, mehnatsevar",
+      "en": "industrious, hard-working",
       "a1": [
         "Он усердный работник.",
         "U mehnatsevar xodim."
@@ -3275,6 +3356,7 @@
       "g": "m",
       "st": "переры́в",
       "tr": "tanaffus",
+      "en": "break",
       "a1": [
         "У нас перерыв на обед.",
         "Bizda tushlik tanaffusi."
@@ -3309,6 +3391,7 @@
       "p": "verb",
       "st": "пропуска́ть",
       "tr": "qoldirmoq (darsni, ishni)",
+      "en": "to miss, to skip",
       "a1": [
         "Он часто пропускает уроки.",
         "U darslarni tez-tez qoldiradi."
@@ -3360,6 +3443,7 @@
       "p": "verb",
       "st": "пропусти́ть",
       "tr": "qoldirmoq (darsni, ishni)",
+      "en": "to miss, to skip",
       "a1": [
         "Я пропустил занятие.",
         "Men mashg'ulotni qoldirdim."
@@ -3411,6 +3495,7 @@
       "p": "verb",
       "st": "прису́тствовать",
       "tr": "qatnashmoq, hozir bo'lmoq",
+      "en": "to be present, to attend",
       "a1": [
         "Все студенты присутствуют.",
         "Barcha talabalar qatnashyapti."
@@ -3464,6 +3549,7 @@
       "p": "verb",
       "st": "отсу́тствовать",
       "tr": "yo'q bo'lmoq, qatnashmaslik",
+      "en": "to be absent",
       "a1": [
         "Сегодня Анна отсутствует.",
         "Bugun Anna yo'q."
@@ -3543,6 +3629,7 @@
       "p": "verb",
       "st": "справля́ться",
       "tr": "uddalamoq, eplamoq",
+      "en": "to cope, to manage",
       "a1": [
         "Она хорошо справляется с работой.",
         "U ishni yaxshi uddalaydi."
@@ -3594,6 +3681,7 @@
       "p": "verb",
       "st": "спра́виться",
       "tr": "uddalamoq, eplamoq",
+      "en": "to cope, to manage",
       "a1": [
         "Я справился с заданием.",
         "Men topshiriqni uddaladim."
@@ -3645,6 +3733,7 @@
       "p": "adverb",
       "st": "стара́тельно",
       "tr": "tirishib, astoydil",
+      "en": "diligently",
       "a1": [
         "Он старательно учится.",
         "U astoydil o'qiydi."
@@ -3677,6 +3766,7 @@
       "p": "verb",
       "st": "уме́ть",
       "tr": "qila olmoq, bilmoq (mahorat)",
+      "en": "to be able to, can",
       "a1": [
         "Я умею плавать.",
         "Men suza olaman."
@@ -3755,6 +3845,7 @@
       "g": "m",
       "st": "рабо́тник",
       "tr": "xodim, ishchi",
+      "en": "worker, employee",
       "a1": [
         "Он хороший работник.",
         "U yaxshi xodim."
@@ -3790,6 +3881,7 @@
       "g": "m",
       "st": "тру́женик",
       "tr": "mehnatkash",
+      "en": "hard worker",
       "a1": [
         "Мой отец — настоящий труженик.",
         "Otam haqiqiy mehnatkash."
@@ -3824,6 +3916,7 @@
       "p": "verb",
       "st": "лени́ться",
       "tr": "erinmoq, dangasalik qilmoq",
+      "en": "to be lazy",
       "a1": [
         "Он ленится утром.",
         "U ertalab erinadi."
@@ -3876,6 +3969,7 @@
       "g": "m",
       "st": "лентя́й",
       "tr": "dangasa, yalqov",
+      "en": "lazybones, idler",
       "a1": [
         "Мой брат — лентяй.",
         "Akam dangasa."
@@ -3911,6 +4005,7 @@
       "g": "f",
       "st": "подгото́вка",
       "tr": "tayyorgarlik",
+      "en": "preparation",
       "a1": [
         "Подготовка к экзамену идёт хорошо.",
         "Imtihonga tayyorgarlik yaxshi ketyapti."
@@ -3943,6 +4038,7 @@
       "p": "phrase",
       "st": "рабо́чий день",
       "tr": "ish kuni",
+      "en": "working day",
       "a1": [
         "Мой рабочий день начинается рано.",
         "Mening ish kunim erta boshlanadi."
@@ -3976,56 +4072,66 @@
       "p": "noun",
       "g": "m",
       "st": "о́тдых",
-      "tr": "dam olish"
+      "tr": "dam olish",
+      "en": "rest"
     },
     "преподаватель": {
       "p": "noun",
       "g": "m",
       "st": "преподава́тель",
-      "tr": "o'qituvchi (oliy o'quv yurtida)"
+      "tr": "o'qituvchi (oliy o'quv yurtida)",
+      "en": "teacher, lecturer"
     },
     "ученик": {
       "p": "noun",
       "g": "m",
       "st": "учени́к",
-      "tr": "o'quvchi"
+      "tr": "o'quvchi",
+      "en": "pupil, student"
     },
     "занятие": {
       "p": "noun",
       "g": "n",
       "st": "заня́тие",
-      "tr": "mashg'ulot"
+      "tr": "mashg'ulot",
+      "en": "class, lesson"
     },
     "специальность": {
       "p": "noun",
       "g": "f",
       "st": "специа́льность",
-      "tr": "mutaxassislik"
+      "tr": "mutaxassislik",
+      "en": "specialty, major"
     },
     "отдыхать": {
       "p": "verb",
       "st": "отдыха́ть",
-      "tr": "dam olmoq"
+      "tr": "dam olmoq",
+      "en": "to rest"
     },
     "сложный": {
       "p": "adjective",
       "st": "сло́жный",
-      "tr": "murakkab, qiyin"
+      "tr": "murakkab, qiyin",
+      "en": "complicated, difficult"
     },
     "простой": {
       "p": "adjective",
       "st": "просто́й",
-      "tr": "oddiy, oson"
+      "tr": "oddiy, oson",
+      "en": "simple, easy"
     },
     "скучный": {
       "p": "adjective",
       "st": "ску́чный",
-      "tr": "zerikarli"
+      "tr": "zerikarli",
+      "en": "boring"
     },
     "неправильно": {
       "p": "adverb",
       "st": "непра́вильно",
-      "tr": "noto'g'ri"
+      "tr": "noto'g'ri",
+      "en": "incorrectly, wrong"
     }
   }
 }

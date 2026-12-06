@@ -10,6 +10,7 @@
       "g": "m",
       "st": "шум",
       "tr": "shovqin",
+      "en": "noise",
       "a1": [
         "На улице большой шум.",
         "Ko'chada katta shovqin."
@@ -45,6 +46,7 @@
       "g": "m",
       "st": "го́лос",
       "tr": "ovoz",
+      "en": "voice",
       "a1": [
         "У неё красивый голос.",
         "Uning ovozi chiroyli."
@@ -78,6 +80,7 @@
       "g": "f",
       "st": "тишина́",
       "tr": "sukunat, jimjitlik",
+      "en": "silence, quiet",
       "a1": [
         "В лесу тишина.",
         "O'rmonda sukunat."
@@ -113,6 +116,7 @@
       "g": "m",
       "st": "стук",
       "tr": "taqillash, taqir-tuqur",
+      "en": "knock, knocking",
       "a1": [
         "Я слышу стук в дверь.",
         "Eshik taqillayotganini eshityapman."
@@ -146,6 +150,7 @@
       "g": "m",
       "st": "скрип",
       "tr": "g'ichirlash",
+      "en": "creak, squeak",
       "a1": [
         "Я слышу скрип двери.",
         "Eshikning g'ichirlashini eshityapman."
@@ -179,6 +184,7 @@
       "g": "m",
       "st": "треск",
       "tr": "qarsillash, chirsillash",
+      "en": "crackle, crack",
       "a1": [
         "В костре слышен треск.",
         "Gulxanda chirsillash eshitiladi."
@@ -212,6 +218,7 @@
       "g": "m",
       "st": "гро́хот",
       "tr": "gumburlash, taraq-turuq",
+      "en": "rumble, crash",
       "a1": [
         "Что это за грохот?",
         "Bu qanaqa taraq-turuq?"
@@ -245,6 +252,7 @@
       "g": "m",
       "st": "свист",
       "tr": "hushtak ovozi, vishillash",
+      "en": "whistle, whistling",
       "a1": [
         "Я слышу свист ветра.",
         "Shamolning vishillashini eshityapman."
@@ -278,6 +286,7 @@
       "g": "m",
       "st": "рёв",
       "tr": "o'kirish, gurillash",
+      "en": "roar",
       "a1": [
         "Мы услышали рёв льва.",
         "Biz sherning o'kirishini eshitdik."
@@ -311,6 +320,7 @@
       "g": "m",
       "st": "лай",
       "tr": "itning hurishi",
+      "en": "barking",
       "a1": [
         "Ночью я слышал лай.",
         "Kechasi men it hurishini eshitdim."
@@ -344,6 +354,7 @@
       "g": "m",
       "st": "писк",
       "tr": "chiyillash, ching'illash",
+      "en": "squeak",
       "a1": [
         "Это писк мыши.",
         "Bu sichqonning chiyillashi."
@@ -377,6 +388,7 @@
       "g": "m",
       "st": "шо́рох",
       "tr": "shitir-shitir, shitirlash",
+      "en": "rustle",
       "a1": [
         "Я услышал шорох в кустах.",
         "Butalar orasida shitirlashni eshitdim."
@@ -410,6 +422,7 @@
       "g": "m",
       "st": "плеск",
       "tr": "chalpillash, shaldirash",
+      "en": "splash, lapping",
       "a1": [
         "Я слышу плеск воды.",
         "Suvning shaldirashini eshityapman."
@@ -443,6 +456,7 @@
       "g": "m",
       "st": "вой",
       "tr": "uvillash",
+      "en": "howl",
       "a1": [
         "Ночью слышен вой волка.",
         "Kechasi bo'rining uvillashi eshitiladi."
@@ -476,6 +490,7 @@
       "g": "m",
       "st": "стон",
       "tr": "ingrash, ingroq",
+      "en": "groan, moan",
       "a1": [
         "Из комнаты слышен стон.",
         "Xonadan ingrash eshitilyapti."
@@ -509,6 +524,7 @@
       "g": "m",
       "st": "вздох",
       "tr": "xo'rsinish, uh tortish",
+      "en": "sigh",
       "a1": [
         "Она сказала это со вздохом.",
         "U buni xo'rsinib aytdi."
@@ -542,6 +558,7 @@
       "g": "m",
       "st": "плач",
       "tr": "yig'i",
+      "en": "crying",
       "a1": [
         "Я слышу плач ребёнка.",
         "Bolaning yig'isini eshityapman."
@@ -575,6 +592,7 @@
       "g": "m",
       "st": "храп",
       "tr": "xurrak",
+      "en": "snoring",
       "a1": [
         "Его храп мешает спать.",
         "Uning xurragi uxlashga xalaqit beradi."
@@ -608,6 +626,7 @@
       "g": "m",
       "st": "визг",
       "tr": "chinqiriq, chiyillash",
+      "en": "squeal, shriek",
       "a1": [
         "Дети бегают с визгом.",
         "Bolalar chinqirib yugurishyapti."
@@ -641,6 +660,7 @@
       "g": "m",
       "st": "вопль",
       "tr": "qichqiriq, faryod",
+      "en": "scream, wail",
       "a1": [
         "Мы услышали громкий вопль.",
         "Biz baland qichqiriqni eshitdik."
@@ -674,6 +694,7 @@
       "g": "m",
       "st": "колоко́льчик",
       "tr": "qo'ng'iroqcha",
+      "en": "little bell",
       "a1": [
         "На двери висит колокольчик.",
         "Eshikda qo'ng'iroqcha osilgan."
@@ -707,6 +728,7 @@
       "g": "f",
       "st": "гро́мкость",
       "tr": "ovoz balandligi",
+      "en": "volume",
       "a1": [
         "Убавь громкость, пожалуйста.",
         "Iltimos, ovozni pasaytir."
@@ -740,6 +762,7 @@
       "g": "m",
       "st": "дина́мик",
       "tr": "karnay, dinamik",
+      "en": "speaker",
       "a1": [
         "В телефоне сломался динамик.",
         "Telefonning dinamigi buzildi."
@@ -773,6 +796,7 @@
       "g": "m",
       "st": "тон",
       "tr": "ohang, ton",
+      "en": "tone",
       "a1": [
         "Не говори таким тоном!",
         "Bunday ohangda gapirma!"
@@ -806,6 +830,7 @@
       "g": "m",
       "st": "бас",
       "tr": "bas, yo'g'on ovoz",
+      "en": "bass (voice)",
       "a1": [
         "У папы низкий бас.",
         "Dadamning ovozi yo'g'on bas."
@@ -839,6 +864,7 @@
       "g": "n",
       "st": "молча́ние",
       "tr": "jimlik, sukut",
+      "en": "silence (not speaking)",
       "a1": [
         "В классе было молчание.",
         "Sinfda jimlik edi."
@@ -872,6 +898,7 @@
       "g": "m",
       "st": "вы́стрел",
       "tr": "o'q ovozi, otish",
+      "en": "shot, gunshot",
       "a1": [
         "Вдруг раздался выстрел.",
         "To'satdan o'q ovozi eshitildi."
@@ -905,6 +932,7 @@
       "g": "m",
       "st": "гул",
       "tr": "guvillash, g'uvillash",
+      "en": "hum, drone",
       "a1": [
         "Я слышу гул самолёта.",
         "Samolyotning guvillashini eshityapman."
@@ -938,6 +966,7 @@
       "g": "m",
       "st": "хо́хот",
       "tr": "qah-qaha",
+      "en": "loud laughter, guffaw",
       "a1": [
         "В зале был громкий хохот.",
         "Zalda baland qah-qaha bor edi."
@@ -971,6 +1000,7 @@
       "g": "m",
       "st": "ше́лест",
       "tr": "shitirlash (barg, qog'oz)",
+      "en": "rustle (of leaves, paper)",
       "a1": [
         "Я слышу шелест листьев.",
         "Barglarning shitirlashini eshityapman."
@@ -1004,6 +1034,7 @@
       "g": "m",
       "st": "громкоговори́тель",
       "tr": "karnay, ovoz kuchaytirgich",
+      "en": "loudspeaker",
       "a1": [
         "Объявление звучит в громкоговоритель.",
         "E'lon karnaydan yangrayapti."
@@ -1037,6 +1068,7 @@
       "g": "m",
       "st": "звон",
       "tr": "jiringlash, jaranglash",
+      "en": "ringing, chiming",
       "a1": [
         "Я слышу звон колоколов.",
         "Qo'ng'iroqlarning jaranglashini eshityapman."
@@ -1070,6 +1102,7 @@
       "g": "m",
       "st": "гам",
       "tr": "g'ala-g'ovur, shovqin-suron",
+      "en": "din, hubbub",
       "a1": [
         "На перемене стоит гам.",
         "Tanaffusda g'ala-g'ovur bo'ladi."
@@ -1103,6 +1136,7 @@
       "g": "m",
       "st": "то́пот",
       "tr": "oyoq dupuri, dupur-dupur",
+      "en": "stamping, tramp of feet",
       "a1": [
         "Я слышу топот ног.",
         "Oyoq dupurini eshityapman."
@@ -1136,6 +1170,7 @@
       "g": "m",
       "st": "хруст",
       "tr": "qirsillash, g'archillash",
+      "en": "crunch",
       "a1": [
         "Я слышу хруст снега.",
         "Qorning g'archillashini eshityapman."
@@ -1169,6 +1204,7 @@
       "g": "m",
       "st": "хрип",
       "tr": "xirillash",
+      "en": "wheeze",
       "a1": [
         "У него хрип в груди.",
         "Uning ko'kragida xirillash bor."
@@ -1202,6 +1238,7 @@
       "g": "m",
       "st": "скре́жет",
       "tr": "g'ijirlash, chiyillash (temir)",
+      "en": "grinding, screech (of metal)",
       "a1": [
         "Был слышен скрежет тормозов.",
         "Tormozlarning chiyillashi eshitildi."
@@ -1235,6 +1272,7 @@
       "g": "n",
       "st": "звуча́ние",
       "tr": "jaranglash, yangrash, ovoz sifati",
+      "en": "sound (quality)",
       "a1": [
         "У гитары красивое звучание.",
         "Gitaraning jarangi chiroyli."
@@ -1268,6 +1306,7 @@
       "g": "n",
       "st": "жужжа́ние",
       "tr": "g'uvillash, g'ing'illash",
+      "en": "buzzing",
       "a1": [
         "Я слышу жужжание пчелы.",
         "Asalarining g'uvillashini eshityapman."
@@ -1301,6 +1340,7 @@
       "g": "n",
       "st": "гуде́ние",
       "tr": "guvillash, g'uvillash",
+      "en": "humming, droning",
       "a1": [
         "Я слышу гудение холодильника.",
         "Muzlatgichning guvillashini eshityapman."
@@ -1333,6 +1373,7 @@
       "p": "verb",
       "st": "звя́кнуть",
       "tr": "jarang etmoq, jaranglab ketmoq",
+      "en": "to clink, to jingle",
       "a1": [
         "Ключи звякнули в кармане.",
         "Kalitlar cho'ntakda jarang etdi."
@@ -1385,6 +1426,7 @@
       "g": "n",
       "st": "ти́канье",
       "tr": "chiqillash (soat)",
+      "en": "ticking",
       "a1": [
         "Меня раздражает тиканье часов.",
         "Soatning chiqillashi meni bezovta qiladi."
@@ -1417,6 +1459,7 @@
       "p": "verb",
       "st": "сопе́ть",
       "tr": "pishillamoq, burnidan pishillab nafas olmoq",
+      "en": "to sniffle, to breathe noisily",
       "a1": [
         "Малыш сопит во сне.",
         "Chaqaloq uyquda pishillayapti."
@@ -1468,6 +1511,7 @@
       "p": "verb",
       "st": "а́хнуть",
       "tr": "voy demoq, hayratdan voy deb yubormoq",
+      "en": "to gasp",
       "a1": [
         "Мама ахнула от удивления.",
         "Onam hayratdan voy deb yubordi."
@@ -1519,6 +1563,7 @@
       "p": "verb",
       "st": "хру́стнуть",
       "tr": "qirs etmoq, qarsillab sinmoq",
+      "en": "to crunch, to snap",
       "a1": [
         "Под ногой хрустнула ветка.",
         "Oyoq ostida shox qirs etdi."
@@ -1571,6 +1616,7 @@
       "g": "n",
       "st": "хло́панье",
       "tr": "qarsillash, qarsak tovushi",
+      "en": "flapping, clapping",
       "a1": [
         "Я слышу хлопанье крыльев.",
         "Qanotlarning qarsillashini eshityapman."
@@ -1603,6 +1649,7 @@
       "p": "adjective",
       "st": "громогла́сный",
       "tr": "baland ovozli, gumburlagan",
+      "en": "loud, booming",
       "a1": [
         "У него громогласный голос.",
         "Uning ovozi juda baland."
@@ -1635,6 +1682,7 @@
       "p": "verb",
       "st": "шуме́ть",
       "tr": "shovqin qilmoq",
+      "en": "to make noise",
       "a1": [
         "Дети, не шумите!",
         "Bolalar, shovqin qilmanglar!"
@@ -1686,6 +1734,7 @@
       "p": "verb",
       "st": "звене́ть",
       "tr": "jiringlamoq, jaranglamoq",
+      "en": "to ring",
       "a1": [
         "Звенит звонок на урок.",
         "Darsga qo'ng'iroq jiringlayapti."
@@ -1737,6 +1786,7 @@
       "p": "verb",
       "st": "сту́кнуть",
       "tr": "bir urmoq, taqillatib qo'ymoq",
+      "en": "to bang, to knock",
       "a1": [
         "Он стукнул кулаком по столу.",
         "U musht bilan stolni urdi."
@@ -1788,6 +1838,7 @@
       "p": "verb",
       "st": "скрипе́ть",
       "tr": "g'ichirlamoq",
+      "en": "to creak, to squeak",
       "a1": [
         "Старая дверь скрипит.",
         "Eski eshik g'ichirlaydi."
@@ -1839,6 +1890,7 @@
       "p": "verb",
       "st": "треща́ть",
       "tr": "qarsillamoq, chirsillamoq",
+      "en": "to crackle",
       "a1": [
         "Дрова трещат в печке.",
         "O'tinlar pechkada chirsillayapti."
@@ -1890,6 +1942,7 @@
       "p": "verb",
       "st": "хло́пнуть",
       "tr": "qarsillatib yopmoq, qars etib urmoq",
+      "en": "to slam, to bang",
       "a1": [
         "Он хлопнул дверью.",
         "U eshikni qarsillatib yopdi."
@@ -1941,6 +1994,7 @@
       "p": "verb",
       "st": "гуде́ть",
       "tr": "guvillamoq, signal chalmoq",
+      "en": "to hum, to honk",
       "a1": [
         "Машина громко гудит.",
         "Mashina baland signal chalyapti."
@@ -1992,6 +2046,7 @@
       "p": "verb",
       "st": "свисте́ть",
       "tr": "hushtak chalmoq, vishillamoq",
+      "en": "to whistle",
       "a1": [
         "Мальчик свистит на улице.",
         "Bola ko'chada hushtak chalyapti."
@@ -2043,6 +2098,7 @@
       "p": "verb",
       "st": "сви́стнуть",
       "tr": "hushtak chalib yubormoq",
+      "en": "to give a whistle",
       "a1": [
         "Судья свистнул.",
         "Hakam hushtak chaldi."
@@ -2094,6 +2150,7 @@
       "p": "verb",
       "st": "реве́ть",
       "tr": "o'kirmoq, bo'kirmoq",
+      "en": "to roar",
       "a1": [
         "В зоопарке ревёт лев.",
         "Hayvonot bog'ida sher o'kiryapti."
@@ -2145,6 +2202,7 @@
       "p": "verb",
       "st": "мыча́ть",
       "tr": "mo'ramoq",
+      "en": "to moo",
       "a1": [
         "Корова мычит.",
         "Sigir mo'rayapti."
@@ -2196,6 +2254,7 @@
       "p": "verb",
       "st": "кукаре́кать",
       "tr": "qichqirmoq (xo'roz)",
+      "en": "to crow",
       "a1": [
         "Петух кукарекает утром.",
         "Xo'roz ertalab qichqiradi."
@@ -2247,6 +2306,7 @@
       "p": "verb",
       "st": "чири́кать",
       "tr": "chirqillamoq, chug'urlamoq",
+      "en": "to chirp",
       "a1": [
         "Воробьи чирикают на дереве.",
         "Chumchuqlar daraxtda chirqillayapti."
@@ -2298,6 +2358,7 @@
       "p": "verb",
       "st": "жужжа́ть",
       "tr": "g'uvillamoq, g'ing'illamoq",
+      "en": "to buzz",
       "a1": [
         "Муха жужжит над столом.",
         "Pashsha stol ustida g'ing'illayapti."
@@ -2349,6 +2410,7 @@
       "p": "verb",
       "st": "ква́кать",
       "tr": "vaqillamoq",
+      "en": "to croak",
       "a1": [
         "Лягушки квакают в пруду.",
         "Qurbaqalar hovuzda vaqillayapti."
@@ -2400,6 +2462,7 @@
       "p": "verb",
       "st": "хрю́кать",
       "tr": "xurillamoq (cho'chqa)",
+      "en": "to grunt, to oink",
       "a1": [
         "Свинья хрюкает.",
         "Cho'chqa xurillayapti."
@@ -2451,6 +2514,7 @@
       "p": "verb",
       "st": "бле́ять",
       "tr": "maramoq",
+      "en": "to bleat",
       "a1": [
         "Овцы блеют в поле.",
         "Qo'ylar dalada marayapti."
@@ -2502,6 +2566,7 @@
       "p": "verb",
       "st": "щебета́ть",
       "tr": "sayramoq, chug'urlamoq",
+      "en": "to twitter, to sing (of birds)",
       "a1": [
         "Птицы весело щебечут.",
         "Qushlar quvnoq sayrayapti."
@@ -2553,6 +2618,7 @@
       "p": "verb",
       "st": "пища́ть",
       "tr": "chiyillamoq, ching'illamoq",
+      "en": "to squeak, to cheep",
       "a1": [
         "Цыплята пищат.",
         "Jo'jalar chiyillayapti."
@@ -2604,6 +2670,7 @@
       "p": "verb",
       "st": "пи́скнуть",
       "tr": "chiyillab qo'ymoq",
+      "en": "to give a squeak",
       "a1": [
         "Мышь пискнула и убежала.",
         "Sichqon chiyillab qochib ketdi."
@@ -2655,6 +2722,7 @@
       "p": "verb",
       "st": "шурша́ть",
       "tr": "shitirlamoq",
+      "en": "to rustle",
       "a1": [
         "Листья шуршат под ногами.",
         "Barglar oyoq ostida shitirlayapti."
@@ -2706,6 +2774,7 @@
       "p": "verb",
       "st": "журча́ть",
       "tr": "shildiramoq, sharillamoq",
+      "en": "to babble, to murmur (of water)",
       "a1": [
         "Ручей тихо журчит.",
         "Soy sekin shildirayapti."
@@ -2757,6 +2826,7 @@
       "p": "verb",
       "st": "ти́кать",
       "tr": "chiqillamoq",
+      "en": "to tick",
       "a1": [
         "Часы громко тикают.",
         "Soat baland chiqillayapti."
@@ -2808,6 +2878,7 @@
       "p": "verb",
       "st": "выть",
       "tr": "uvillamoq",
+      "en": "to howl",
       "a1": [
         "Волк воет на луну.",
         "Bo'ri oyga qarab uvillayapti."
@@ -2859,6 +2930,7 @@
       "p": "verb",
       "st": "стона́ть",
       "tr": "ingramoq",
+      "en": "to groan, to moan",
       "a1": [
         "Больной тихо стонет.",
         "Bemor sekin ingrayapti."
@@ -2910,6 +2982,7 @@
       "p": "verb",
       "st": "вздыха́ть",
       "tr": "xo'rsinmoq, uh tortmoq",
+      "en": "to sigh",
       "a1": [
         "Почему ты вздыхаешь?",
         "Nega xo'rsinyapsan?"
@@ -2961,6 +3034,7 @@
       "p": "verb",
       "st": "храпе́ть",
       "tr": "xurrak otmoq",
+      "en": "to snore",
       "a1": [
         "Папа громко храпит.",
         "Dadam qattiq xurrak otyapti."
@@ -3012,6 +3086,7 @@
       "p": "verb",
       "st": "визжа́ть",
       "tr": "chinqirmoq, chiyillamoq",
+      "en": "to squeal, to shriek",
       "a1": [
         "Девочки визжат от радости.",
         "Qizlar xursandchilikdan chinqirishyapti."
@@ -3063,6 +3138,7 @@
       "p": "verb",
       "st": "бормота́ть",
       "tr": "g'o'ldiramoq, mingirlamoq",
+      "en": "to mutter, to mumble",
       "a1": [
         "Дедушка что-то бормочет.",
         "Bobom nimadir g'o'ldirayapti."
@@ -3114,6 +3190,7 @@
       "p": "verb",
       "st": "ворча́ть",
       "tr": "to'ng'illamoq, g'udranmoq",
+      "en": "to grumble",
       "a1": [
         "Бабушка всегда ворчит.",
         "Buvim doim to'ng'illaydi."
@@ -3165,6 +3242,7 @@
       "p": "verb",
       "st": "ора́ть",
       "tr": "baqirmoq, o'shqirmoq",
+      "en": "to yell, to shout",
       "a1": [
         "Не ори на меня!",
         "Menga baqirma!"
@@ -3216,6 +3294,7 @@
       "p": "verb",
       "st": "звуча́ть",
       "tr": "yangramoq, eshitilmoq",
+      "en": "to sound, to be heard",
       "a1": [
         "В зале звучит музыка.",
         "Zalda musiqa yangrayapti."
@@ -3267,6 +3346,7 @@
       "p": "verb",
       "st": "прозвуча́ть",
       "tr": "yangramoq, eshitilmoq",
+      "en": "to sound, to be heard",
       "a1": [
         "Прозвучал последний звонок.",
         "So'nggi qo'ng'iroq yangradi."
@@ -3318,6 +3398,7 @@
       "p": "verb",
       "st": "хохота́ть",
       "tr": "qah-qah urib kulmoq",
+      "en": "to roar with laughter",
       "a1": [
         "Они громко хохочут.",
         "Ular qah-qah urib kulishyapti."
@@ -3369,6 +3450,7 @@
       "p": "verb",
       "st": "греме́ть",
       "tr": "gumburlamoq, taraqlamoq",
+      "en": "to thunder, to rattle",
       "a1": [
         "За окном гремит гром.",
         "Deraza ortida momaqaldiroq gumburlayapti."
@@ -3420,6 +3502,7 @@
       "p": "verb",
       "st": "хрусте́ть",
       "tr": "qirsillamoq, g'archillamoq",
+      "en": "to crunch",
       "a1": [
         "Снег хрустит под ногами.",
         "Qor oyoq ostida g'archillayapti."
@@ -3471,6 +3554,7 @@
       "p": "verb",
       "st": "хрипе́ть",
       "tr": "xirillamoq",
+      "en": "to wheeze",
       "a1": [
         "Он болеет и хрипит.",
         "U kasal va xirillayapti."
@@ -3522,6 +3606,7 @@
       "p": "adjective",
       "st": "гро́мкий",
       "tr": "baland (ovoz), qattiq",
+      "en": "loud",
       "a1": [
         "У него громкий голос.",
         "Uning ovozi baland."
@@ -3556,6 +3641,7 @@
       "p": "adjective",
       "st": "зво́нкий",
       "tr": "jarangdor",
+      "en": "ringing, clear",
       "a1": [
         "У девочки звонкий смех.",
         "Qizchaning kulgisi jarangdor."
@@ -3588,6 +3674,7 @@
       "p": "adjective",
       "st": "хри́плый",
       "tr": "xirildoq, bo'g'iq",
+      "en": "hoarse",
       "a1": [
         "У меня хриплый голос.",
         "Ovozim xirildoq."
@@ -3620,6 +3707,7 @@
       "p": "adjective",
       "st": "оглуши́тельный",
       "tr": "quloqni qomatga keltiradigan",
+      "en": "deafening",
       "a1": [
         "Был оглушительный взрыв.",
         "Quloqni kar qiladigan portlash bo'ldi."
@@ -3652,6 +3740,7 @@
       "p": "adjective",
       "st": "бесшу́мный",
       "tr": "shovqinsiz, tovushsiz",
+      "en": "silent, noiseless",
       "a1": [
         "Это бесшумный вентилятор.",
         "Bu shovqinsiz ventilyator."
@@ -3686,6 +3775,7 @@
       "p": "adjective",
       "st": "звуково́й",
       "tr": "tovush (…i), ovozli",
+      "en": "sound, audio",
       "a1": [
         "Я получил звуковое сообщение.",
         "Men ovozli xabar oldim."
@@ -3718,6 +3808,7 @@
       "p": "adjective",
       "st": "пискля́вый",
       "tr": "chiyildoq, ingichka (ovoz)",
+      "en": "squeaky",
       "a1": [
         "У игрушки писклявый голос.",
         "O'yinchoqning ovozi chiyildoq."
@@ -3750,6 +3841,7 @@
       "p": "adverb",
       "st": "гро́мко",
       "tr": "baland ovozda, qattiq",
+      "en": "loudly",
       "a1": [
         "Говори громко, пожалуйста.",
         "Iltimos, baland ovozda gapir."
@@ -3784,6 +3876,7 @@
       "p": "adverb",
       "st": "слы́шно",
       "tr": "eshitiladi, eshitilyapti",
+      "en": "audible, can be heard",
       "a1": [
         "Тебя плохо слышно.",
         "Seni yomon eshityapman."
@@ -3816,6 +3909,7 @@
       "p": "adverb",
       "st": "неслы́шно",
       "tr": "eshitilmas holda, sezdirmay",
+      "en": "inaudibly, silently",
       "a1": [
         "Кошка неслышно вошла.",
         "Mushuk sezdirmay kirdi."
@@ -3848,6 +3942,7 @@
       "p": "adverb",
       "st": "шу́мно",
       "tr": "shovqinli",
+      "en": "noisy, noisily",
       "a1": [
         "В классе очень шумно.",
         "Sinfda juda shovqin."
@@ -3880,6 +3975,7 @@
       "p": "adverb",
       "st": "шёпотом",
       "tr": "shivirlab, pichirlab",
+      "en": "in a whisper",
       "a1": [
         "Он сказал это шёпотом.",
         "U buni shivirlab aytdi."
@@ -3914,6 +4010,7 @@
       "p": "adverb",
       "st": "тихо́нько",
       "tr": "sekingina, ohista",
+      "en": "quietly, softly",
       "a1": [
         "Она тихонько закрыла дверь.",
         "U eshikni sekingina yopdi."
@@ -3946,6 +4043,7 @@
       "p": "adverb",
       "st": "гро́мче",
       "tr": "balandroq, qattiqroq",
+      "en": "louder",
       "a1": [
         "Говорите громче, пожалуйста!",
         "Iltimos, balandroq gapiring!"
@@ -3980,6 +4078,7 @@
       "p": "adverb",
       "st": "ти́ше",
       "tr": "sekinroq, jimroq",
+      "en": "quieter, quietly",
       "a1": [
         "Тише, ребёнок спит!",
         "Jimroq, bola uxlayapti!"
@@ -4014,6 +4113,7 @@
       "p": "interjection",
       "st": "тсс",
       "tr": "tss, jim!",
+      "en": "shh",
       "a1": [
         "Тсс! Не шумите.",
         "Tss! Shovqin qilmanglar."
@@ -4046,6 +4146,7 @@
       "p": "interjection",
       "st": "бах",
       "tr": "gup, taq (zarb tovushi)",
+      "en": "bang",
       "a1": [
         "Бах! Дверь закрылась.",
         "Taq! Eshik yopildi."
@@ -4078,6 +4179,7 @@
       "p": "interjection",
       "st": "тук-тук",
       "tr": "taq-taq",
+      "en": "knock-knock",
       "a1": [
         "Тук-тук! Кто там?",
         "Taq-taq! Kim u?"
@@ -4110,6 +4212,7 @@
       "p": "interjection",
       "st": "мя́у",
       "tr": "miyov",
+      "en": "meow",
       "a1": [
         "Котёнок сказал: «Мяу!»",
         "Mushukcha: «Miyov!», dedi."
@@ -4142,6 +4245,7 @@
       "p": "interjection",
       "st": "гав",
       "tr": "vov, hov (it ovozi)",
+      "en": "woof",
       "a1": [
         "Собака сказала: «Гав!»",
         "It: «Vov!», dedi."
@@ -4174,6 +4278,7 @@
       "p": "interjection",
       "st": "кукареку́",
       "tr": "qu-qu-qu (xo'roz ovozi)",
+      "en": "cock-a-doodle-doo",
       "a1": [
         "Петух кричит: «Кукареку!»",
         "Xo'roz: «Qu-qu-qu!», deb qichqiryapti."

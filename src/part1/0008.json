@@ -10,6 +10,7 @@
       "g": "f",
       "st": "голова́",
       "tr": "bosh",
+      "en": "head",
       "a1": [
         "У меня болит голова.",
         "Boshim og'riyapti."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "рука́",
       "tr": "qo'l",
+      "en": "hand, arm",
       "a1": [
         "У него болит рука.",
         "Uning qo'li og'riyapti."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "нога́",
       "tr": "oyoq",
+      "en": "leg, foot",
       "a1": [
         "Я сломал ногу.",
         "Men oyog'imni sindirib oldim."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "глаз",
       "tr": "ko'z",
+      "en": "eye",
       "a1": [
         "У неё красивые глаза.",
         "Uning ko'zlari chiroyli."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "зуб",
       "tr": "tish",
+      "en": "tooth",
       "a1": [
         "У меня болит зуб.",
         "Tishim og'riyapti."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "живо́т",
       "tr": "qorin",
+      "en": "stomach, belly",
       "a1": [
         "У ребёнка болит живот.",
         "Bolaning qorni og'riyapti."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "врач",
       "tr": "shifokor, vrach",
+      "en": "doctor",
       "a1": [
         "Мне нужен врач.",
         "Menga shifokor kerak."
@@ -243,6 +250,7 @@
       "g": "f",
       "st": "больни́ца",
       "tr": "kasalxona, shifoxona",
+      "en": "hospital",
       "a1": [
         "Бабушка в больнице.",
         "Buvim kasalxonada."
@@ -276,6 +284,7 @@
       "g": "n",
       "st": "лека́рство",
       "tr": "dori",
+      "en": "medicine",
       "a1": [
         "Это лекарство от кашля.",
         "Bu yo'talga qarshi dori."
@@ -309,6 +318,7 @@
       "g": "n",
       "st": "здоро́вье",
       "tr": "salomatlik, sog'liq",
+      "en": "health",
       "a1": [
         "Как ваше здоровье?",
         "Sog'lig'ingiz qalay?"
@@ -343,6 +353,7 @@
       "p": "verb",
       "st": "боле́ть",
       "tr": "kasal bo'lmoq",
+      "en": "to be ill, to be sick",
       "a1": [
         "Мой сын болеет.",
         "O'g'lim kasal."
@@ -394,6 +405,7 @@
       "p": "verb",
       "st": "лечи́ть",
       "tr": "davolamoq",
+      "en": "to treat",
       "a1": [
         "Врач лечит детей.",
         "Shifokor bolalarni davolaydi."
@@ -445,6 +457,7 @@
       "p": "verb",
       "st": "чу́вствовать",
       "tr": "his qilmoq, sezmoq",
+      "en": "to feel",
       "a1": [
         "Я чувствую себя хорошо.",
         "O'zimni yaxshi his qilyapman."
@@ -496,6 +509,7 @@
       "p": "verb",
       "st": "принима́ть",
       "tr": "qabul qilmoq (dori ichmoq)",
+      "en": "to take (medicine)",
       "a1": [
         "Я принимаю лекарство.",
         "Men dori ichyapman."
@@ -547,6 +561,7 @@
       "p": "verb",
       "st": "выздора́вливать",
       "tr": "tuzalmoq, sog'aymoq",
+      "en": "to recover, to get better",
       "a1": [
         "Папа быстро выздоравливает.",
         "Dadam tez tuzalyapti."
@@ -598,6 +613,7 @@
       "p": "verb",
       "st": "ка́шлять",
       "tr": "yo'talmoq",
+      "en": "to cough",
       "a1": [
         "Ребёнок сильно кашляет.",
         "Bola qattiq yo'talyapti."
@@ -649,6 +665,7 @@
       "p": "adjective",
       "st": "здоро́вый",
       "tr": "sog'lom",
+      "en": "healthy",
       "a1": [
         "Это здоровый ребёнок.",
         "Bu sog'lom bola."
@@ -683,6 +700,7 @@
       "p": "adjective",
       "st": "больно́й",
       "tr": "kasal, bemor",
+      "en": "sick, ill",
       "a1": [
         "Больной ребёнок спит.",
         "Kasal bola uxlayapti."
@@ -717,6 +735,7 @@
       "p": "adjective",
       "st": "сла́бый",
       "tr": "kuchsiz, holsiz",
+      "en": "weak",
       "a1": [
         "Я ещё слабый.",
         "Men hali holsizman."
@@ -751,6 +770,7 @@
       "p": "adverb",
       "st": "пло́хо",
       "tr": "yomon",
+      "en": "bad, badly",
       "a1": [
         "Мне плохо.",
         "Ahvolim yomon."
@@ -786,6 +806,7 @@
       "g": "n",
       "st": "те́ло",
       "tr": "tana",
+      "en": "body",
       "a1": [
         "Всё тело болит.",
         "Butun tanam og'riyapti."
@@ -819,6 +840,7 @@
       "g": "n",
       "st": "лицо́",
       "tr": "yuz",
+      "en": "face",
       "a1": [
         "У девочки красивое лицо.",
         "Qizchaning yuzi chiroyli."
@@ -852,6 +874,7 @@
       "g": "m",
       "st": "нос",
       "tr": "burun",
+      "en": "nose",
       "a1": [
         "У ребёнка маленький нос.",
         "Bolaning burni kichkina."
@@ -885,6 +908,7 @@
       "g": "m",
       "st": "рот",
       "tr": "og'iz",
+      "en": "mouth",
       "a1": [
         "Откройте рот, пожалуйста.",
         "Iltimos, og'zingizni oching."
@@ -918,6 +942,7 @@
       "g": "n",
       "st": "у́хо",
       "tr": "quloq",
+      "en": "ear",
       "a1": [
         "У меня болит ухо.",
         "Qulog'im og'riyapti."
@@ -951,6 +976,7 @@
       "g": "f",
       "st": "ше́я",
       "tr": "bo'yin",
+      "en": "neck",
       "a1": [
         "Шея очень болит.",
         "Bo'ynim juda og'riyapti."
@@ -984,6 +1010,7 @@
       "g": "f",
       "st": "спина́",
       "tr": "bel, orqa",
+      "en": "back",
       "a1": [
         "У папы болит спина.",
         "Dadamning beli og'riyapti."
@@ -1017,6 +1044,7 @@
       "g": "n",
       "st": "се́рдце",
       "tr": "yurak",
+      "en": "heart",
       "a1": [
         "Сердце бьётся быстро.",
         "Yurak tez uryapti."
@@ -1050,6 +1078,7 @@
       "g": "m",
       "st": "па́лец",
       "tr": "barmoq",
+      "en": "finger, toe",
       "a1": [
         "Я порезал палец.",
         "Barmog'imni kesib oldim."
@@ -1083,6 +1112,7 @@
       "g": "n",
       "st": "плечо́",
       "tr": "yelka",
+      "en": "shoulder",
       "a1": [
         "Правое плечо болит.",
         "O'ng yelkam og'riyapti."
@@ -1116,6 +1146,7 @@
       "g": "n",
       "st": "коле́но",
       "tr": "tizza",
+      "en": "knee",
       "a1": [
         "У бабушки болят колени.",
         "Buvimning tizzalari og'riydi."
@@ -1149,6 +1180,7 @@
       "g": "n",
       "st": "го́рло",
       "tr": "tomoq",
+      "en": "throat",
       "a1": [
         "У меня болит горло.",
         "Tomog'im og'riyapti."
@@ -1182,6 +1214,7 @@
       "g": "f",
       "st": "кровь",
       "tr": "qon",
+      "en": "blood",
       "a1": [
         "У него идёт кровь.",
         "Undan qon ketyapti."
@@ -1215,6 +1248,7 @@
       "g": "f",
       "st": "боле́знь",
       "tr": "kasallik",
+      "en": "illness, disease",
       "a1": [
         "Это опасная болезнь.",
         "Bu xavfli kasallik."
@@ -1248,6 +1282,7 @@
       "g": "f",
       "st": "температу́ра",
       "tr": "harorat, isitma",
+      "en": "temperature, fever",
       "a1": [
         "У меня высокая температура.",
         "Isitmam baland."
@@ -1281,6 +1316,7 @@
       "g": "m",
       "st": "грипп",
       "tr": "gripp",
+      "en": "flu",
       "a1": [
         "У сестры грипп.",
         "Opam gripp bilan kasal."
@@ -1314,6 +1350,7 @@
       "g": "f",
       "st": "просту́да",
       "tr": "shamollash",
+      "en": "cold",
       "a1": [
         "Это просто простуда.",
         "Bu shunchaki shamollash."
@@ -1347,6 +1384,7 @@
       "g": "m",
       "st": "ка́шель",
       "tr": "yo'tal",
+      "en": "cough",
       "a1": [
         "У ребёнка сильный кашель.",
         "Bolada kuchli yo'tal bor."
@@ -1380,6 +1418,7 @@
       "g": "m",
       "st": "на́сморк",
       "tr": "tumov",
+      "en": "runny nose",
       "a1": [
         "У меня насморк.",
         "Menda tumov bor."
@@ -1413,6 +1452,7 @@
       "g": "f",
       "st": "боль",
       "tr": "og'riq",
+      "en": "pain, ache",
       "a1": [
         "У меня сильная боль.",
         "Menda kuchli og'riq bor."
@@ -1446,6 +1486,7 @@
       "g": "f",
       "st": "апте́ка",
       "tr": "dorixona",
+      "en": "pharmacy",
       "a1": [
         "Аптека рядом с домом.",
         "Dorixona uyning yonida."
@@ -1479,6 +1520,7 @@
       "g": "f",
       "st": "табле́тка",
       "tr": "tabletka, dori",
+      "en": "pill, tablet",
       "a1": [
         "Выпей эту таблетку.",
         "Bu tabletkani ich."
@@ -1512,6 +1554,7 @@
       "g": "m",
       "st": "уко́л",
       "tr": "ukol",
+      "en": "injection, shot",
       "a1": [
         "Медсестра делает укол.",
         "Hamshira ukol qilyapti."
@@ -1545,6 +1588,7 @@
       "g": "m",
       "st": "лоб",
       "tr": "peshona",
+      "en": "forehead",
       "a1": [
         "У ребёнка горячий лоб.",
         "Bolaning peshonasi issiq."
@@ -1577,6 +1621,7 @@
       "p": "verb",
       "st": "чиха́ть",
       "tr": "aksirmoq",
+      "en": "to sneeze",
       "a1": [
         "Почему ты чихаешь?",
         "Nega aksiryapsan?"
@@ -1628,6 +1673,7 @@
       "p": "verb",
       "st": "простуди́ться",
       "tr": "shamollamoq",
+      "en": "to catch a cold",
       "a1": [
         "Вчера я сильно простудился.",
         "Kecha qattiq shamollab qoldim."
@@ -1679,6 +1725,7 @@
       "p": "verb",
       "st": "ме́рить",
       "tr": "o'lchamoq",
+      "en": "to measure",
       "a1": [
         "Мама мерит температуру.",
         "Onam haroratni o'lchayapti."
@@ -1730,6 +1777,7 @@
       "p": "verb",
       "st": "дыша́ть",
       "tr": "nafas olmoq",
+      "en": "to breathe",
       "a1": [
         "Дышите глубоко, пожалуйста.",
         "Iltimos, chuqur nafas oling."
@@ -1781,6 +1829,7 @@
       "p": "adjective",
       "st": "си́льный",
       "tr": "kuchli",
+      "en": "strong",
       "a1": [
         "Мой папа очень сильный.",
         "Dadam juda kuchli."
@@ -1815,6 +1864,7 @@
       "p": "adverb",
       "st": "бо́льно",
       "tr": "og'riqli; og'riydi",
+      "en": "painful, it hurts",
       "a1": [
         "Мне очень больно.",
         "Juda og'riyapti."
@@ -1848,6 +1898,7 @@
       "g": "f",
       "st": "грудь",
       "tr": "ko'krak",
+      "en": "chest",
       "a1": [
         "У меня болит грудь.",
         "Ko'kragim og'riyapti."
@@ -1881,6 +1932,7 @@
       "g": "f",
       "st": "бровь",
       "tr": "qosh",
+      "en": "eyebrow",
       "a1": [
         "У неё чёрные брови.",
         "Uning qoshlari qora."
@@ -1914,6 +1966,7 @@
       "g": "f",
       "st": "ресни́ца",
       "tr": "kiprik",
+      "en": "eyelash",
       "a1": [
         "У девочки длинные ресницы.",
         "Qizchaning kipriklari uzun."
@@ -1947,6 +2000,7 @@
       "g": "f",
       "st": "губа́",
       "tr": "lab",
+      "en": "lip",
       "a1": [
         "У меня сухие губы.",
         "Lablarim quruq."
@@ -1980,6 +2034,7 @@
       "g": "f",
       "st": "щека́",
       "tr": "yonoq, lunj",
+      "en": "cheek",
       "a1": [
         "У ребёнка красные щёки.",
         "Bolaning yonoqlari qizil."
@@ -2013,6 +2068,7 @@
       "g": "m",
       "st": "подборо́док",
       "tr": "iyak",
+      "en": "chin",
       "a1": [
         "У него широкий подбородок.",
         "Uning iyagi keng."
@@ -2046,6 +2102,7 @@
       "g": "m",
       "st": "заты́лок",
       "tr": "ensa",
+      "en": "back of the head",
       "a1": [
         "У меня болит затылок.",
         "Ensam og'riyapti."
@@ -2079,6 +2136,7 @@
       "g": "f",
       "st": "ладо́нь",
       "tr": "kaft",
+      "en": "palm",
       "a1": [
         "У тебя тёплая ладонь.",
         "Kafting iliq."
@@ -2112,6 +2170,7 @@
       "g": "m",
       "st": "но́готь",
       "tr": "tirnoq",
+      "en": "nail",
       "a1": [
         "У меня сломался ноготь.",
         "Tirnog'im sinib qoldi."
@@ -2145,6 +2204,7 @@
       "g": "m",
       "st": "ло́коть",
       "tr": "tirsak",
+      "en": "elbow",
       "a1": [
         "У него болит локоть.",
         "Uning tirsagi og'riyapti."
@@ -2178,6 +2238,7 @@
       "g": "m",
       "st": "кула́к",
       "tr": "musht",
+      "en": "fist",
       "a1": [
         "Он сжал кулак.",
         "U mushtini tugdi."
@@ -2211,6 +2272,7 @@
       "g": "n",
       "st": "бедро́",
       "tr": "son",
+      "en": "thigh, hip",
       "a1": [
         "У меня болит бедро.",
         "Sonim og'riyapti."
@@ -2244,6 +2306,7 @@
       "g": "f",
       "st": "ступня́",
       "tr": "oyoq kafti",
+      "en": "foot (sole)",
       "a1": [
         "Мои ступни устали.",
         "Oyoq kaftlarim charchadi."
@@ -2277,6 +2340,7 @@
       "g": "f",
       "st": "пя́тка",
       "tr": "tovon",
+      "en": "heel",
       "a1": [
         "Я натёр пятку.",
         "Tovonimni ishqalab oldim."
@@ -2310,6 +2374,7 @@
       "g": "f",
       "st": "ко́жа",
       "tr": "teri",
+      "en": "skin",
       "a1": [
         "У неё мягкая кожа.",
         "Uning terisi yumshoq."
@@ -2343,6 +2408,7 @@
       "g": "f",
       "st": "кость",
       "tr": "suyak",
+      "en": "bone",
       "a1": [
         "Собака грызёт кость.",
         "It suyak kemiryapti."
@@ -2376,6 +2442,7 @@
       "g": "f",
       "st": "мы́шца",
       "tr": "muskul, mushak",
+      "en": "muscle",
       "a1": [
         "У него сильные мышцы.",
         "Uning muskullari kuchli."
@@ -2409,6 +2476,7 @@
       "g": "pl",
       "st": "лёгкие",
       "tr": "o'pka",
+      "en": "lungs",
       "a1": [
         "Курение вредит лёгким.",
         "Chekish o'pkaga zarar."
@@ -2442,6 +2510,7 @@
       "g": "m",
       "st": "желу́док",
       "tr": "oshqozon",
+      "en": "stomach",
       "a1": [
         "У меня болит желудок.",
         "Oshqozonim og'riyapti."
@@ -2475,6 +2544,7 @@
       "g": "f",
       "st": "пе́чень",
       "tr": "jigar",
+      "en": "liver",
       "a1": [
         "Печень очищает кровь.",
         "Jigar qonni tozalaydi."
@@ -2508,6 +2578,7 @@
       "g": "f",
       "st": "по́чка",
       "tr": "buyrak",
+      "en": "kidney",
       "a1": [
         "У человека две почки.",
         "Odamda ikkita buyrak bor."
@@ -2541,6 +2612,7 @@
       "g": "m",
       "st": "мозг",
       "tr": "miya",
+      "en": "brain",
       "a1": [
         "Мозг работает всегда.",
         "Miya doim ishlaydi."
@@ -2574,6 +2646,7 @@
       "g": "f",
       "st": "та́лия",
       "tr": "bel",
+      "en": "waist",
       "a1": [
         "У неё тонкая талия.",
         "Uning beli ingichka."
@@ -2607,6 +2680,7 @@
       "g": "m",
       "st": "суста́в",
       "tr": "bo'g'im",
+      "en": "joint",
       "a1": [
         "У бабушки болят суставы.",
         "Buvimning bo'g'imlari og'riydi."
@@ -2640,6 +2714,7 @@
       "g": "m",
       "st": "позвоно́чник",
       "tr": "umurtqa pog'onasi",
+      "en": "spine",
       "a1": [
         "Позвоночник держит тело.",
         "Umurtqa pog'onasi tanani tutib turadi."
@@ -2673,6 +2748,7 @@
       "g": "f",
       "st": "анги́на",
       "tr": "angina, tomoq shamollashi",
+      "en": "tonsillitis, sore throat",
       "a1": [
         "У сына ангина.",
         "O'g'limda angina bor."
@@ -2706,6 +2782,7 @@
       "g": "f",
       "st": "аллерги́я",
       "tr": "allergiya",
+      "en": "allergy",
       "a1": [
         "У меня аллергия на кошек.",
         "Menda mushuklarga allergiya bor."
@@ -2739,6 +2816,7 @@
       "g": "m",
       "st": "синя́к",
       "tr": "ko'karish, ko'kargan joy",
+      "en": "bruise",
       "a1": [
         "У него синяк на руке.",
         "Uning qo'lida ko'kargan joy bor."
@@ -2772,6 +2850,7 @@
       "g": "m",
       "st": "ожо́г",
       "tr": "kuyish, kuygan joy",
+      "en": "burn",
       "a1": [
         "У меня ожог на пальце.",
         "Barmog'imda kuygan joy bor."
@@ -2805,6 +2884,7 @@
       "g": "f",
       "st": "тра́вма",
       "tr": "jarohat, shikast",
+      "en": "injury",
       "a1": [
         "Спортсмен получил травму.",
         "Sportchi jarohat oldi."
@@ -2840,6 +2920,7 @@
       "g": "m",
       "st": "перело́м",
       "tr": "suyak sinishi",
+      "en": "fracture",
       "a1": [
         "У него перелом ноги.",
         "Uning oyog'i singan."
@@ -2873,6 +2954,7 @@
       "g": "f",
       "st": "тошнота́",
       "tr": "ko'ngil aynishi",
+      "en": "nausea",
       "a1": [
         "Утром у меня тошнота.",
         "Ertalab ko'nglim aynidi."
@@ -2906,6 +2988,7 @@
       "g": "n",
       "st": "головокруже́ние",
       "tr": "bosh aylanishi",
+      "en": "dizziness",
       "a1": [
         "У меня головокружение.",
         "Boshim aylanyapti."
@@ -2939,6 +3022,7 @@
       "g": "f",
       "st": "сыпь",
       "tr": "toshma",
+      "en": "rash",
       "a1": [
         "У ребёнка сыпь на лице.",
         "Bolaning yuzida toshma bor."
@@ -2972,6 +3056,7 @@
       "g": "m",
       "st": "жар",
       "tr": "isitma, qizish",
+      "en": "fever, high temperature",
       "a1": [
         "У ребёнка жар.",
         "Bolaning isitmasi bor."
@@ -3007,6 +3092,7 @@
       "g": "m",
       "st": "озно́б",
       "tr": "titroq, et junjikishi",
+      "en": "chills",
       "a1": [
         "У меня озноб.",
         "Meni titroq bosyapti."
@@ -3040,6 +3126,7 @@
       "g": "f",
       "st": "инфе́кция",
       "tr": "infeksiya",
+      "en": "infection",
       "a1": [
         "Это опасная инфекция.",
         "Bu xavfli infeksiya."
@@ -3073,6 +3160,7 @@
       "g": "m",
       "st": "ви́рус",
       "tr": "virus",
+      "en": "virus",
       "a1": [
         "Это новый вирус.",
         "Bu yangi virus."
@@ -3106,6 +3194,7 @@
       "g": "n",
       "st": "давле́ние",
       "tr": "qon bosimi, bosim",
+      "en": "blood pressure",
       "a1": [
         "У дедушки высокое давление.",
         "Bobomning qon bosimi baland."
@@ -3139,6 +3228,7 @@
       "g": "m",
       "st": "пульс",
       "tr": "puls, tomir urishi",
+      "en": "pulse",
       "a1": [
         "Врач проверяет пульс.",
         "Shifokor pulsni tekshiryapti."
@@ -3172,6 +3262,7 @@
       "g": "n",
       "st": "отравле́ние",
       "tr": "zaharlanish",
+      "en": "poisoning",
       "a1": [
         "У него отравление.",
         "U zaharlangan."
@@ -3204,6 +3295,7 @@
       "p": "adjective",
       "st": "бле́дный",
       "tr": "rangpar, oqargan",
+      "en": "pale",
       "a1": [
         "Ты сегодня бледный.",
         "Sen bugun rangparsan."
@@ -3237,6 +3329,7 @@
       "g": "m",
       "st": "реце́пт",
       "tr": "retsept (dori uchun)",
+      "en": "prescription",
       "a1": [
         "Врач выписал рецепт.",
         "Shifokor retsept yozib berdi."
@@ -3270,6 +3363,7 @@
       "g": "m",
       "st": "бинт",
       "tr": "bint",
+      "en": "bandage",
       "a1": [
         "Мне нужен бинт.",
         "Menga bint kerak."
@@ -3303,6 +3397,7 @@
       "g": "m",
       "st": "пла́стырь",
       "tr": "plastir",
+      "en": "adhesive bandage, plaster",
       "a1": [
         "Купи пластырь в аптеке.",
         "Dorixonadan plastir sotib ol."
@@ -3336,6 +3431,7 @@
       "g": "f",
       "st": "мазь",
       "tr": "surtma dori, malham",
+      "en": "ointment",
       "a1": [
         "Эта мазь хорошо помогает.",
         "Bu malham yaxshi yordam beradi."
@@ -3369,6 +3465,7 @@
       "g": "m",
       "st": "сиро́п",
       "tr": "sirop, ichiladigan dori",
+      "en": "syrup",
       "a1": [
         "Пей сироп от кашля.",
         "Yo'talga qarshi sirop ich."
@@ -3402,6 +3499,7 @@
       "g": "m",
       "st": "гра́дусник",
       "tr": "gradusnik, termometr",
+      "en": "thermometer",
       "a1": [
         "Дай мне градусник, пожалуйста.",
         "Menga gradusnikni ber, iltimos."
@@ -3437,6 +3535,7 @@
       "g": "pl",
       "st": "ка́пли",
       "tr": "tomchi dori",
+      "en": "drops",
       "a1": [
         "Я купил капли для носа.",
         "Burun uchun tomchi dori sotib oldim."
@@ -3469,6 +3568,7 @@
       "p": "verb",
       "st": "заболе́ть",
       "tr": "kasal bo'lib qolmoq",
+      "en": "to fall ill, to get sick",
       "a1": [
         "Вчера я заболел.",
         "Kecha kasal bo'lib qoldim."
@@ -3522,6 +3622,7 @@
       "p": "verb",
       "st": "кружи́ться",
       "tr": "aylanmoq",
+      "en": "to spin (dizzy)",
       "a1": [
         "У меня кружится голова.",
         "Boshim aylanyapti."
@@ -3573,6 +3674,7 @@
       "p": "verb",
       "st": "чеса́ться",
       "tr": "qichimoq, qashinmoq",
+      "en": "to itch",
       "a1": [
         "У меня чешется рука.",
         "Qo'lim qichiyapti."
@@ -3624,6 +3726,7 @@
       "p": "verb",
       "st": "вы́лечить",
       "tr": "davolab tuzatmoq",
+      "en": "to cure",
       "a1": [
         "Врач вылечил мою маму.",
         "Shifokor onamni davolab tuzatdi."
@@ -3675,6 +3778,7 @@
       "p": "verb",
       "st": "вы́здороветь",
       "tr": "sog'aymoq, tuzalmoq",
+      "en": "to recover, to get better",
       "a1": [
         "Бабушка уже выздоровела.",
         "Buvim allaqachon sog'aydi."
@@ -3728,6 +3832,7 @@
       "p": "verb",
       "st": "зарази́ться",
       "tr": "yuqtirmoq (kasallik)",
+      "en": "to catch (an illness), to get infected",
       "a1": [
         "Я заразился от брата.",
         "Men kasallikni akamdan yuqtirdim."
@@ -3779,6 +3884,7 @@
       "p": "verb",
       "st": "лечи́ться",
       "tr": "davolanmoq",
+      "en": "to be treated, to get treatment",
       "a1": [
         "Папа лечится дома.",
         "Dadam uyda davolanyapti."
@@ -3831,29 +3937,34 @@
       "p": "noun",
       "g": "m",
       "st": "до́ктор",
-      "tr": "doktor, shifokor"
+      "tr": "doktor, shifokor",
+      "en": "doctor"
     },
     "болезнь": {
       "p": "noun",
       "g": "f",
       "st": "боле́знь",
-      "tr": "kasallik"
+      "tr": "kasallik",
+      "en": "illness, disease"
     },
     "сильный": {
       "p": "adjective",
       "st": "си́льный",
-      "tr": "kuchli"
+      "tr": "kuchli",
+      "en": "strong"
     },
     "хорошо": {
       "p": "adverb",
       "st": "хорошо́",
-      "tr": "yaxshi"
+      "tr": "yaxshi",
+      "en": "well, good"
     },
     "термометр": {
       "p": "noun",
       "g": "m",
       "st": "термо́метр",
-      "tr": "termometr"
+      "tr": "termometr",
+      "en": "thermometer"
     }
   }
 }

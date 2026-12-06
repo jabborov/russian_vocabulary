@@ -10,6 +10,7 @@
       "g": "f",
       "st": "неуда́ча",
       "tr": "omadsizlik, muvaffaqiyatsizlik",
+      "en": "failure, bad luck",
       "a1": [
         "Это была просто неудача.",
         "Bu shunchaki omadsizlik edi."
@@ -48,6 +49,7 @@
       "g": "m",
       "st": "прова́л",
       "tr": "barbod bo'lish, muvaffaqiyatsizlik",
+      "en": "flop, total failure",
       "a1": [
         "Проект закончился провалом.",
         "Loyiha barbod bo'ldi."
@@ -85,6 +87,7 @@
       "g": "f",
       "st": "попы́тка",
       "tr": "urinish",
+      "en": "attempt, try",
       "a1": [
         "Это моя первая попытка.",
         "Bu mening birinchi urinishim."
@@ -118,6 +121,7 @@
       "g": "n",
       "st": "уси́лие",
       "tr": "kuch, harakat (sarflangan)",
+      "en": "effort",
       "a1": [
         "Нужно ещё одно усилие.",
         "Yana bir harakat kerak."
@@ -151,6 +155,7 @@
       "g": "n",
       "st": "достиже́ние",
       "tr": "yutuq",
+      "en": "achievement",
       "a1": [
         "Это большое достижение.",
         "Bu katta yutuq."
@@ -184,6 +189,7 @@
       "g": "f",
       "st": "тру́дность",
       "tr": "qiyinchilik",
+      "en": "difficulty",
       "a1": [
         "У нас есть трудности.",
         "Bizda qiyinchiliklar bor."
@@ -219,6 +225,7 @@
       "g": "f",
       "st": "сло́жность",
       "tr": "murakkablik, qiyinchilik",
+      "en": "complexity, difficulty",
       "a1": [
         "В чём сложность?",
         "Qiyinchilik nimada?"
@@ -254,6 +261,7 @@
       "g": "n",
       "st": "препя́тствие",
       "tr": "to'siq",
+      "en": "obstacle",
       "a1": [
         "Мы преодолели препятствие.",
         "Biz to'siqni yengib o'tdik."
@@ -289,6 +297,7 @@
       "g": "m",
       "st": "барье́р",
       "tr": "to'siq, g'ov",
+      "en": "barrier",
       "a1": [
         "Язык — это барьер.",
         "Til — bu to'siq."
@@ -324,6 +333,7 @@
       "g": "f",
       "st": "уда́ча",
       "tr": "omad",
+      "en": "luck, good luck",
       "a1": [
         "Удачи тебе!",
         "Senga omad!"
@@ -361,6 +371,7 @@
       "g": "n",
       "st": "везе́ние",
       "tr": "omad",
+      "en": "good fortune, luck",
       "a1": [
         "Это просто везение.",
         "Bu shunchaki omad."
@@ -398,6 +409,7 @@
       "g": "n",
       "st": "невезе́ние",
       "tr": "omadsizlik",
+      "en": "bad luck",
       "a1": [
         "Какое невезение!",
         "Qanday omadsizlik!"
@@ -433,6 +445,7 @@
       "g": "m",
       "st": "неуда́чник",
       "tr": "omadsiz odam, yutqazuvchi",
+      "en": "loser",
       "a1": [
         "Я не неудачник!",
         "Men omadsiz emasman!"
@@ -466,6 +479,7 @@
       "g": "m",
       "st": "шанс",
       "tr": "imkoniyat, imkon",
+      "en": "chance",
       "a1": [
         "Это мой шанс.",
         "Bu mening imkoniyatim."
@@ -501,6 +515,7 @@
       "g": "f",
       "st": "возмо́жность",
       "tr": "imkoniyat",
+      "en": "opportunity",
       "a1": [
         "У тебя есть возможность.",
         "Senda imkoniyat bor."
@@ -536,6 +551,7 @@
       "g": "n",
       "st": "стремле́ние",
       "tr": "intilish",
+      "en": "striving, aspiration",
       "a1": [
         "У него сильное стремление.",
         "Uning intilishi kuchli."
@@ -569,6 +585,7 @@
       "g": "n",
       "st": "упо́рство",
       "tr": "qat'iyat, matonat",
+      "en": "perseverance, persistence",
       "a1": [
         "Упорство помогает победить.",
         "Qat'iyat g'alaba qozonishga yordam beradi."
@@ -604,6 +621,7 @@
       "g": "f",
       "st": "насто́йчивость",
       "tr": "qat'iyatlilik, sabot",
+      "en": "persistence, insistence",
       "a1": [
         "Настойчивость даёт результат.",
         "Qat'iyatlilik natija beradi."
@@ -639,6 +657,7 @@
       "g": "m",
       "st": "спо́соб",
       "tr": "usul, yo'l",
+      "en": "way, method",
       "a1": [
         "Это хороший способ.",
         "Bu yaxshi usul."
@@ -672,6 +691,7 @@
       "g": "m",
       "st": "приорите́т",
       "tr": "ustuvorlik",
+      "en": "priority",
       "a1": [
         "Семья — мой приоритет.",
         "Oila — mening ustuvorligim."
@@ -705,6 +725,7 @@
       "g": "f",
       "st": "беда́",
       "tr": "baxtsizlik, falokat",
+      "en": "trouble, misfortune",
       "a1": [
         "Беда не приходит одна.",
         "Baxtsizlik yolg'iz kelmaydi."
@@ -740,6 +761,7 @@
       "g": "n",
       "st": "несча́стье",
       "tr": "baxtsizlik",
+      "en": "misfortune, unhappiness",
       "a1": [
         "Какое несчастье!",
         "Qanday baxtsizlik!"
@@ -775,6 +797,7 @@
       "g": "f",
       "st": "неприя́тность",
       "tr": "ko'ngilsizlik, noxushlik",
+      "en": "trouble, unpleasantness",
       "a1": [
         "У меня неприятности.",
         "Menda ko'ngilsizliklar bor."
@@ -808,6 +831,7 @@
       "g": "n",
       "st": "после́дствие",
       "tr": "oqibat",
+      "en": "consequence",
       "a1": [
         "Подумай о последствиях.",
         "Oqibatlari haqida o'ylab ko'r."
@@ -841,6 +865,7 @@
       "g": "f",
       "st": "похвала́",
       "tr": "maqtov",
+      "en": "praise",
       "a1": [
         "Спасибо за похвалу.",
         "Maqtov uchun rahmat."
@@ -874,6 +899,7 @@
       "g": "f",
       "st": "сла́ва",
       "tr": "shon-shuhrat",
+      "en": "fame, glory",
       "a1": [
         "Слава пришла поздно.",
         "Shon-shuhrat kech keldi."
@@ -907,6 +933,7 @@
       "g": "n",
       "st": "стара́ние",
       "tr": "tirishqoqlik, g'ayrat",
+      "en": "effort, diligence",
       "a1": [
         "Спасибо за старание.",
         "G'ayratingiz uchun rahmat."
@@ -942,6 +969,7 @@
       "g": "n",
       "st": "усе́рдие",
       "tr": "g'ayrat, tirishqoqlik",
+      "en": "diligence, zeal",
       "a1": [
         "Усердие всегда даёт плоды.",
         "G'ayrat doim samara beradi."
@@ -977,6 +1005,7 @@
       "g": "f",
       "st": "спосо́бность",
       "tr": "qobiliyat",
+      "en": "ability",
       "a1": [
         "У него есть способности.",
         "Uning qobiliyati bor."
@@ -1010,6 +1039,7 @@
       "g": "m",
       "st": "проигра́вший",
       "tr": "yutqazgan (odam)",
+      "en": "loser (in a game)",
       "a1": [
         "Проигравший не плакал.",
         "Yutqazgan odam yig'lamadi."
@@ -1045,6 +1075,7 @@
       "g": "n",
       "st": "трудолю́бие",
       "tr": "mehnatsevarlik",
+      "en": "hard work, industriousness",
       "a1": [
         "Трудолюбие — его сила.",
         "Mehnatsevarlik — uning kuchi."
@@ -1080,6 +1111,7 @@
       "g": "f",
       "st": "реши́мость",
       "tr": "qat'iyat, azm",
+      "en": "determination",
       "a1": [
         "У неё есть решимость.",
         "Unda qat'iyat bor."
@@ -1113,6 +1145,7 @@
       "g": "n",
       "st": "мастерство́",
       "tr": "mahorat",
+      "en": "skill, mastery",
       "a1": [
         "Мастерство приходит с опытом.",
         "Mahorat tajriba bilan keladi."
@@ -1146,6 +1179,7 @@
       "g": "f",
       "st": "ступе́нь",
       "tr": "pog'ona, bosqich",
+      "en": "step, stage",
       "a1": [
         "Это новая ступень.",
         "Bu yangi pog'ona."
@@ -1179,6 +1213,7 @@
       "g": "f",
       "st": "заслу́га",
       "tr": "xizmat, hissa",
+      "en": "merit, credit",
       "a1": [
         "Это твоя заслуга.",
         "Bu sening xizmating."
@@ -1212,6 +1247,7 @@
       "g": "f",
       "st": "самооце́нка",
       "tr": "o'ziga baho",
+      "en": "self-esteem",
       "a1": [
         "У неё низкая самооценка.",
         "Uning o'ziga bahosi past."
@@ -1245,6 +1281,7 @@
       "g": "m",
       "st": "потенциа́л",
       "tr": "salohiyat",
+      "en": "potential",
       "a1": [
         "У тебя большой потенциал.",
         "Sening salohiyating katta."
@@ -1278,6 +1315,7 @@
       "g": "m",
       "st": "вы́игрыш",
       "tr": "yutuq (o'yinda)",
+      "en": "win, winnings",
       "a1": [
         "Это большой выигрыш.",
         "Bu katta yutuq."
@@ -1313,6 +1351,7 @@
       "g": "m",
       "st": "про́игрыш",
       "tr": "yutqazish",
+      "en": "loss, defeat",
       "a1": [
         "Проигрыш — тоже опыт.",
         "Yutqazish ham tajriba."
@@ -1348,6 +1387,7 @@
       "g": "m",
       "st": "триу́мф",
       "tr": "zafar, tantana",
+      "en": "triumph",
       "a1": [
         "Это был настоящий триумф.",
         "Bu haqiqiy zafar edi."
@@ -1381,6 +1421,7 @@
       "g": "f",
       "st": "форту́на",
       "tr": "omad, taqdir",
+      "en": "fortune",
       "a1": [
         "Фортуна любит смелых.",
         "Omad jasurlarni sevadi."
@@ -1415,6 +1456,7 @@
       "p": "adjective",
       "st": "успе́шный",
       "tr": "muvaffaqiyatli",
+      "en": "successful",
       "a1": [
         "Он успешный человек.",
         "U muvaffaqiyatli odam."
@@ -1447,6 +1489,7 @@
       "p": "adjective",
       "st": "упо́рный",
       "tr": "qat'iyatli, matonatli",
+      "en": "persistent, stubborn",
       "a1": [
         "Он очень упорный.",
         "U juda qat'iyatli."
@@ -1481,6 +1524,7 @@
       "p": "adjective",
       "st": "насто́йчивый",
       "tr": "qat'iyatli, tirishqoq",
+      "en": "persistent, insistent",
       "a1": [
         "Будь настойчивым!",
         "Qat'iyatli bo'l!"
@@ -1515,6 +1559,7 @@
       "p": "adjective",
       "st": "уда́чливый",
       "tr": "omadli",
+      "en": "lucky",
       "a1": [
         "Он удачливый человек.",
         "U omadli odam."
@@ -1549,6 +1594,7 @@
       "p": "adjective",
       "st": "везу́чий",
       "tr": "omadli",
+      "en": "lucky (colloquial)",
       "a1": [
         "Ты такой везучий!",
         "Sen juda omadlisan!"
@@ -1585,6 +1631,7 @@
       "p": "adjective",
       "st": "невезу́чий",
       "tr": "omadsiz",
+      "en": "unlucky",
       "a1": [
         "Я сегодня невезучий.",
         "Bugun men omadsizman."
@@ -1619,6 +1666,7 @@
       "p": "adjective",
       "st": "целеустремлённый",
       "tr": "maqsadga intiluvchan",
+      "en": "purposeful, goal-oriented",
       "a1": [
         "Она очень целеустремлённая.",
         "U juda maqsadga intiluvchan."
@@ -1651,6 +1699,7 @@
       "p": "adjective",
       "st": "риско́ванный",
       "tr": "xavfli, tavakkalli",
+      "en": "risky",
       "a1": [
         "Это рискованный план.",
         "Bu tavakkalli reja."
@@ -1683,6 +1732,7 @@
       "p": "adjective",
       "st": "дости́жимый",
       "tr": "erishsa bo'ladigan",
+      "en": "achievable",
       "a1": [
         "Эта цель достижимая.",
         "Bu maqsadga erishsa bo'ladi."
@@ -1717,6 +1767,7 @@
       "p": "adjective",
       "st": "недости́жимый",
       "tr": "erishib bo'lmaydigan",
+      "en": "unattainable",
       "a1": [
         "Это недостижимая мечта.",
         "Bu erishib bo'lmaydigan orzu."
@@ -1751,6 +1802,7 @@
       "p": "adverb",
       "st": "уда́чно",
       "tr": "muvaffaqiyatli, omadli",
+      "en": "successfully, well",
       "a1": [
         "Всё прошло удачно.",
         "Hammasi muvaffaqiyatli o'tdi."
@@ -1785,6 +1837,7 @@
       "p": "adverb",
       "st": "неуда́чно",
       "tr": "muvaffaqiyatsiz, omadsiz",
+      "en": "unsuccessfully, badly",
       "a1": [
         "Экзамен прошёл неудачно.",
         "Imtihon muvaffaqiyatsiz o'tdi."
@@ -1819,6 +1872,7 @@
       "p": "adverb",
       "st": "успе́шно",
       "tr": "muvaffaqiyatli",
+      "en": "successfully",
       "a1": [
         "Он успешно сдал экзамен.",
         "U imtihonni muvaffaqiyatli topshirdi."
@@ -1853,6 +1907,7 @@
       "p": "adverb",
       "st": "безуспе́шно",
       "tr": "natijasiz, behuda",
+      "en": "in vain, without success",
       "a1": [
         "Я безуспешно искал ключи.",
         "Men kalitlarni behuda qidirdim."
@@ -1887,6 +1942,7 @@
       "p": "adverb",
       "st": "упо́рно",
       "tr": "qat'iyat bilan, tinmay",
+      "en": "persistently",
       "a1": [
         "Она упорно работает.",
         "U tinmay ishlaydi."
@@ -1919,6 +1975,7 @@
       "p": "phrase",
       "st": "мне повезло́",
       "tr": "omadim keldi",
+      "en": "I was lucky",
       "a1": [
         "Вчера мне повезло.",
         "Kecha omadim keldi."
@@ -1951,6 +2008,7 @@
       "p": "phrase",
       "st": "поста́вить цель",
       "tr": "maqsad qo'ymoq",
+      "en": "to set a goal",
       "a1": [
         "Я поставил цель.",
         "Men maqsad qo'ydim."
@@ -1983,6 +2041,7 @@
       "p": "phrase",
       "st": "си́ла во́ли",
       "tr": "iroda kuchi",
+      "en": "willpower",
       "a1": [
         "Нужна сила воли.",
         "Iroda kuchi kerak."
@@ -2015,6 +2074,7 @@
       "p": "phrase",
       "st": "шаг за ша́гом",
       "tr": "qadamma-qadam",
+      "en": "step by step",
       "a1": [
         "Иди к цели шаг за шагом.",
         "Maqsad sari qadamma-qadam bor."
@@ -2047,6 +2107,7 @@
       "p": "phrase",
       "st": "вы́ход из положе́ния",
       "tr": "vaziyatdan chiqish yo'li",
+      "en": "way out (of a situation)",
       "a1": [
         "Мы нашли выход из положения.",
         "Biz vaziyatdan chiqish yo'lini topdik."
@@ -2079,6 +2140,7 @@
       "p": "phrase",
       "st": "не сдава́ться",
       "tr": "taslim bo'lmaslik",
+      "en": "not to give up",
       "a1": [
         "Главное — не сдаваться.",
         "Asosiysi — taslim bo'lmaslik."
@@ -2111,6 +2173,7 @@
       "p": "phrase",
       "st": "опусти́ть ру́ки",
       "tr": "qo'l siltamoq, ruhan tushmoq",
+      "en": "to lose heart",
       "a1": [
         "Не опускай руки!",
         "Ruhingni tushirma!"
@@ -2143,6 +2206,7 @@
       "p": "phrase",
       "st": "нача́ть снача́ла",
       "tr": "boshidan boshlamoq",
+      "en": "to start over",
       "a1": [
         "Я решил начать сначала.",
         "Men boshidan boshlashga qaror qildim."
@@ -2175,6 +2239,7 @@
       "p": "phrase",
       "st": "извле́чь уро́к",
       "tr": "saboq olmoq",
+      "en": "to learn a lesson",
       "a1": [
         "Я извлёк урок.",
         "Men saboq oldim."
@@ -2207,6 +2272,7 @@
       "p": "phrase",
       "st": "мечта́ сбыла́сь",
       "tr": "orzu ushaldi",
+      "en": "the dream came true",
       "a1": [
         "Наконец мечта сбылась!",
         "Nihoyat orzu ushaldi!"
@@ -2239,6 +2305,7 @@
       "p": "phrase",
       "st": "идти́ к це́ли",
       "tr": "maqsad sari bormoq",
+      "en": "to pursue a goal",
       "a1": [
         "Надо идти к цели.",
         "Maqsad sari borish kerak."
@@ -2272,6 +2339,7 @@
       "g": "m",
       "st": "оптими́зм",
       "tr": "nikbinlik, optimizm",
+      "en": "optimism",
       "a1": [
         "Оптимизм помогает жить.",
         "Nikbinlik yashashga yordam beradi."
@@ -2307,6 +2375,7 @@
       "g": "m",
       "st": "пессими́зм",
       "tr": "tushkunlik, pessimizm",
+      "en": "pessimism",
       "a1": [
         "Пессимизм мешает успеху.",
         "Pessimizm muvaffaqiyatga xalaqit beradi."
@@ -2341,6 +2410,7 @@
       "p": "adjective",
       "st": "выполни́мый",
       "tr": "bajarsa bo'ladigan",
+      "en": "feasible, doable",
       "a1": [
         "Это выполнимая задача.",
         "Bu bajarsa bo'ladigan vazifa."
@@ -2373,6 +2443,7 @@
       "p": "adjective",
       "st": "трудоёмкий",
       "tr": "ko'p mehnat talab qiladigan",
+      "en": "labor-intensive",
       "a1": [
         "Это трудоёмкая работа.",
         "Bu ko'p mehnat talab qiladigan ish."
@@ -2405,6 +2476,7 @@
       "p": "adverb",
       "st": "насто́йчиво",
       "tr": "qat'iyat bilan",
+      "en": "persistently, insistently",
       "a1": [
         "Он настойчиво учится.",
         "U qat'iyat bilan o'qiydi."
@@ -2437,6 +2509,7 @@
       "p": "phrase",
       "st": "доби́ться своего́",
       "tr": "o'z maqsadiga erishmoq",
+      "en": "to get one's way",
       "a1": [
         "Он добился своего.",
         "U o'z maqsadiga erishdi."
@@ -2469,6 +2542,7 @@
       "p": "phrase",
       "st": "цель жи́зни",
       "tr": "hayot maqsadi",
+      "en": "purpose in life",
       "a1": [
         "Какая у тебя цель жизни?",
         "Sening hayot maqsading nima?"
@@ -2501,6 +2575,7 @@
       "p": "verb",
       "st": "намерева́ться",
       "tr": "niyat qilmoq",
+      "en": "to intend",
       "a1": [
         "Я намереваюсь стать врачом.",
         "Men shifokor bo'lishni niyat qilganman."
@@ -2552,6 +2627,7 @@
       "p": "verb",
       "st": "пыта́ться",
       "tr": "urinmoq",
+      "en": "to try",
       "a1": [
         "Я пытаюсь понять.",
         "Men tushunishga urinyapman."
@@ -2605,6 +2681,7 @@
       "p": "verb",
       "st": "попыта́ться",
       "tr": "urinib ko'rmoq",
+      "en": "to try",
       "a1": [
         "Попытайся ещё раз.",
         "Yana bir bor urinib ko'r."
@@ -2658,6 +2735,7 @@
       "p": "verb",
       "st": "постара́ться",
       "tr": "harakat qilmoq, tirishmoq",
+      "en": "to try (hard), to do one's best",
       "a1": [
         "Я постараюсь прийти.",
         "Men kelishga harakat qilaman."
@@ -2711,6 +2789,7 @@
       "p": "verb",
       "st": "достига́ть",
       "tr": "erishmoq",
+      "en": "to achieve, to reach",
       "a1": [
         "Он всегда достигает цели.",
         "U har doim maqsadiga erishadi."
@@ -2764,6 +2843,7 @@
       "p": "verb",
       "st": "дости́чь",
       "tr": "erishmoq",
+      "en": "to achieve, to reach",
       "a1": [
         "Мы достигли успеха.",
         "Biz muvaffaqiyatga erishdik."
@@ -2817,6 +2897,7 @@
       "p": "verb",
       "st": "добива́ться",
       "tr": "erishmoq, intilib erishmoq",
+      "en": "to strive for, to achieve",
       "a1": [
         "Она всегда добивается своего.",
         "U doim o'z maqsadiga erishadi."
@@ -2870,6 +2951,7 @@
       "p": "verb",
       "st": "доби́ться",
       "tr": "erishmoq",
+      "en": "to achieve, to obtain",
       "a1": [
         "Он добился успеха.",
         "U muvaffaqiyatga erishdi."
@@ -2923,6 +3005,7 @@
       "p": "verb",
       "st": "преодолева́ть",
       "tr": "yengmoq, yengib o'tmoq",
+      "en": "to overcome",
       "a1": [
         "Мы преодолеваем трудности.",
         "Biz qiyinchiliklarni yengyapmiz."
@@ -2974,6 +3057,7 @@
       "p": "verb",
       "st": "преодоле́ть",
       "tr": "yengmoq, yengib o'tmoq",
+      "en": "to overcome",
       "a1": [
         "Я преодолел страх.",
         "Men qo'rquvni yengdim."
@@ -3025,6 +3109,7 @@
       "p": "verb",
       "st": "рискова́ть",
       "tr": "tavakkal qilmoq",
+      "en": "to take risks",
       "a1": [
         "Я не люблю рисковать.",
         "Men tavakkal qilishni yoqtirmayman."
@@ -3076,6 +3161,7 @@
       "p": "verb",
       "st": "рискну́ть",
       "tr": "tavakkal qilmoq",
+      "en": "to take a risk",
       "a1": [
         "Давай рискнём!",
         "Keling, tavakkal qilamiz!"
@@ -3127,6 +3213,7 @@
       "p": "verb",
       "st": "развива́ться",
       "tr": "rivojlanmoq",
+      "en": "to develop",
       "a1": [
         "Город быстро развивается.",
         "Shahar tez rivojlanyapti."
@@ -3178,6 +3265,7 @@
       "p": "verb",
       "st": "стреми́ться",
       "tr": "intilmoq",
+      "en": "to strive",
       "a1": [
         "Я стремлюсь к успеху.",
         "Men muvaffaqiyatga intilaman."
@@ -3229,6 +3317,7 @@
       "p": "verb",
       "st": "сдава́ться",
       "tr": "taslim bo'lmoq",
+      "en": "to give up, to surrender",
       "a1": [
         "Никогда не сдавайся!",
         "Hech qachon taslim bo'lma!"
@@ -3280,6 +3369,7 @@
       "p": "verb",
       "st": "продолжа́ть",
       "tr": "davom ettirmoq",
+      "en": "to continue",
       "a1": [
         "Продолжай работать!",
         "Ishlashda davom et!"
@@ -3331,6 +3421,7 @@
       "p": "verb",
       "st": "осуществи́ть",
       "tr": "amalga oshirmoq",
+      "en": "to carry out, to realize",
       "a1": [
         "Он осуществил мечту.",
         "U orzusini amalga oshirdi."
@@ -3382,6 +3473,7 @@
       "p": "verb",
       "st": "улу́чшить",
       "tr": "yaxshilamoq",
+      "en": "to improve",
       "a1": [
         "Я улучшил результат.",
         "Men natijani yaxshiladim."
@@ -3433,6 +3525,7 @@
       "p": "verb",
       "st": "провали́ть",
       "tr": "barbod qilmoq, yiqilmoq (imtihondan)",
+      "en": "to fail",
       "a1": [
         "Я провалил экзамен.",
         "Men imtihondan yiqildim."
@@ -3484,6 +3577,7 @@
       "p": "verb",
       "st": "боро́ться",
       "tr": "kurashmoq",
+      "en": "to fight, to struggle",
       "a1": [
         "Мы боремся до конца.",
         "Biz oxirigacha kurashamiz."
@@ -3535,6 +3629,7 @@
       "p": "verb",
       "st": "вы́держать",
       "tr": "chidamoq, bardosh bermoq",
+      "en": "to endure, to withstand",
       "a1": [
         "Она всё выдержала.",
         "U hammasiga chidadi."
@@ -3586,6 +3681,7 @@
       "p": "verb",
       "st": "заверши́ть",
       "tr": "yakunlamoq",
+      "en": "to complete",
       "a1": [
         "Мы завершили проект.",
         "Biz loyihani yakunladik."

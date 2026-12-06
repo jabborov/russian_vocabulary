@@ -10,6 +10,7 @@
       "g": "f",
       "st": "аре́нда",
       "tr": "ijara",
+      "en": "rent, lease",
       "a1": [
         "Аренда стоит дорого.",
         "Ijara qimmat turadi."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "арендато́р",
       "tr": "ijarachi",
+      "en": "tenant, lessee",
       "a1": [
         "Арендатор платит каждый месяц.",
         "Ijarachi har oy to'laydi."
@@ -80,6 +82,7 @@
       "g": "m",
       "st": "арендода́тель",
       "tr": "ijaraga beruvchi, uy egasi",
+      "en": "landlord, lessor",
       "a1": [
         "Арендодатель живёт рядом.",
         "Uy egasi yaqinda yashaydi."
@@ -115,6 +118,7 @@
       "g": "m",
       "st": "квартира́нт",
       "tr": "ijarachi, kvartirant",
+      "en": "lodger",
       "a1": [
         "У нас новый квартирант.",
         "Bizda yangi ijarachi bor."
@@ -151,6 +155,7 @@
       "g": "m",
       "st": "жиле́ц",
       "tr": "yashovchi, ijarachi",
+      "en": "resident, occupant",
       "a1": [
         "Жилец живёт на третьем этаже.",
         "Ijarachi uchinchi qavatda yashaydi."
@@ -186,6 +191,7 @@
       "g": "f",
       "st": "недви́жимость",
       "tr": "ko'chmas mulk",
+      "en": "real estate",
       "a1": [
         "Недвижимость в городе дорогая.",
         "Shahardagi ko'chmas mulk qimmat."
@@ -218,6 +224,7 @@
       "p": "phrase",
       "st": "аге́нтство недви́жимости",
       "tr": "ko'chmas mulk agentligi",
+      "en": "real estate agency",
       "a1": [
         "Я позвонил в агентство недвижимости.",
         "Men ko'chmas mulk agentligiga qo'ng'iroq qildim."
@@ -251,6 +258,7 @@
       "g": "f",
       "st": "пла́та",
       "tr": "to'lov, haq",
+      "en": "payment, fee",
       "a1": [
         "Плата за квартиру высокая.",
         "Kvartira haqi baland."
@@ -284,6 +292,7 @@
       "g": "f",
       "st": "квартпла́та",
       "tr": "kvartira haqi",
+      "en": "rent (for an apartment)",
       "a1": [
         "Квартплата растёт каждый год.",
         "Kvartira haqi har yili oshyapti."
@@ -317,6 +326,7 @@
       "g": "f",
       "st": "сосе́дка",
       "tr": "qo'shni (ayol)",
+      "en": "neighbor (female)",
       "a1": [
         "Соседка дала мне соль.",
         "Qo'shni ayol menga tuz berdi."
@@ -350,6 +360,7 @@
       "g": "m",
       "st": "мусоропрово́д",
       "tr": "axlat quvuri",
+      "en": "garbage chute",
       "a1": [
         "В доме есть мусоропровод.",
         "Uyda axlat quvuri bor."
@@ -382,6 +393,7 @@
       "p": "phrase",
       "st": "коммуна́льные услу́ги",
       "tr": "kommunal xizmatlar",
+      "en": "utilities",
       "a1": [
         "Коммунальные услуги дорого стоят.",
         "Kommunal xizmatlar qimmat turadi."
@@ -414,6 +426,7 @@
       "p": "phrase",
       "st": "горя́чая вода́",
       "tr": "issiq suv",
+      "en": "hot water",
       "a1": [
         "Сегодня нет горячей воды.",
         "Bugun issiq suv yo'q."
@@ -446,6 +459,7 @@
       "p": "phrase",
       "st": "холо́дная вода́",
       "tr": "sovuq suv",
+      "en": "cold water",
       "a1": [
         "Холодная вода есть всегда.",
         "Sovuq suv doim bor."
@@ -479,6 +493,7 @@
       "g": "m",
       "st": "бо́йлер",
       "tr": "boyler, suv isitgich",
+      "en": "boiler, water heater",
       "a1": [
         "Бойлер греет воду.",
         "Boyler suvni isitadi."
@@ -514,6 +529,7 @@
       "g": "m",
       "st": "водонагрева́тель",
       "tr": "suv isitgich",
+      "en": "water heater",
       "a1": [
         "Водонагреватель сломался.",
         "Suv isitgich buzildi."
@@ -549,6 +565,7 @@
       "g": "f",
       "st": "проте́чка",
       "tr": "suv oqishi",
+      "en": "leak",
       "a1": [
         "На потолке протечка.",
         "Shiftdan suv oqyapti."
@@ -582,6 +599,7 @@
       "g": "m",
       "st": "засо́р",
       "tr": "tiqilib qolish",
+      "en": "clog, blockage",
       "a1": [
         "В раковине засор.",
         "Rakovina tiqilib qolgan."
@@ -615,6 +633,7 @@
       "g": "m",
       "st": "напо́р",
       "tr": "bosim (suv bosimi)",
+      "en": "water pressure",
       "a1": [
         "Напор воды слабый.",
         "Suv bosimi kuchsiz."
@@ -647,6 +666,7 @@
       "p": "phrase",
       "st": "управля́ющая компа́ния",
       "tr": "boshqaruv kompaniyasi",
+      "en": "property management company",
       "a1": [
         "Позвони в управляющую компанию.",
         "Boshqaruv kompaniyasiga qo'ng'iroq qil."
@@ -679,6 +699,7 @@
       "p": "verb",
       "st": "арендова́ть",
       "tr": "ijaraga olmoq",
+      "en": "to rent, to lease",
       "a1": [
         "Мы арендуем квартиру.",
         "Biz kvartirani ijaraga olamiz."
@@ -732,6 +753,7 @@
       "p": "verb",
       "st": "затопи́ть",
       "tr": "suv bostirmoq",
+      "en": "to flood",
       "a1": [
         "Соседи сверху затопили нас.",
         "Yuqoridagi qo'shnilar bizni suv bostirib yuborishdi."
@@ -783,6 +805,7 @@
       "p": "verb",
       "st": "засори́ться",
       "tr": "tiqilib qolmoq",
+      "en": "to get clogged",
       "a1": [
         "Труба засорилась.",
         "Quvur tiqilib qoldi."
@@ -834,6 +857,7 @@
       "p": "adjective",
       "st": "съёмный",
       "tr": "ijaradagi, ijara",
+      "en": "rented",
       "a1": [
         "Это съёмная квартира.",
         "Bu ijaradagi kvartira."
@@ -866,6 +890,7 @@
       "p": "adjective",
       "st": "меблиро́ванный",
       "tr": "mebelli, jihozlangan",
+      "en": "furnished",
       "a1": [
         "Квартира меблированная.",
         "Kvartira mebelli."
@@ -898,6 +923,7 @@
       "p": "adjective",
       "st": "коммуна́льный",
       "tr": "kommunal",
+      "en": "utility",
       "a1": [
         "Пришёл коммунальный счёт.",
         "Kommunal hisob keldi."
@@ -930,6 +956,7 @@
       "p": "adjective",
       "st": "недорого́й",
       "tr": "arzon, qimmat bo'lmagan",
+      "en": "inexpensive",
       "a1": [
         "Я ищу недорогую квартиру.",
         "Men arzon kvartira qidiryapman."
@@ -962,6 +989,7 @@
       "p": "adjective",
       "st": "авари́йный",
       "tr": "avariya, favqulodda",
+      "en": "emergency",
       "a1": [
         "Позвони в аварийную службу.",
         "Avariya xizmatiga qo'ng'iroq qil."
@@ -994,6 +1022,7 @@
       "p": "adjective",
       "st": "долгосро́чный",
       "tr": "uzoq muddatli",
+      "en": "long-term",
       "a1": [
         "Нам нужна долгосрочная аренда.",
         "Bizga uzoq muddatli ijara kerak."
@@ -1028,6 +1057,7 @@
       "p": "adjective",
       "st": "краткосро́чный",
       "tr": "qisqa muddatli",
+      "en": "short-term",
       "a1": [
         "Это краткосрочная аренда.",
         "Bu qisqa muddatli ijara."
@@ -1062,6 +1092,7 @@
       "p": "adverb",
       "st": "ежеме́сячно",
       "tr": "har oy",
+      "en": "monthly",
       "a1": [
         "Я плачу ежемесячно.",
         "Men har oy to'layman."
@@ -1094,6 +1125,7 @@
       "p": "adverb",
       "st": "зара́нее",
       "tr": "oldindan",
+      "en": "in advance",
       "a1": [
         "Я заплатил заранее.",
         "Men oldindan to'ladim."
@@ -1126,6 +1158,7 @@
       "p": "adverb",
       "st": "посу́точно",
       "tr": "kunbay, sutkalab",
+      "en": "by the day",
       "a1": [
         "Мы сняли квартиру посуточно.",
         "Biz kvartirani kunbay ijaraga oldik."
@@ -1158,6 +1191,7 @@
       "p": "adverb",
       "st": "нали́чными",
       "tr": "naqd pulda",
+      "en": "in cash",
       "a1": [
         "Я плачу наличными.",
         "Men naqd pulda to'layman."
@@ -1190,6 +1224,7 @@
       "p": "verb",
       "st": "выселя́ть",
       "tr": "ko'chirib chiqarmoq",
+      "en": "to evict",
       "a1": [
         "Хозяин выселяет жильцов.",
         "Uy egasi ijarachilarni ko'chirib chiqaryapti."
@@ -1243,6 +1278,7 @@
       "p": "verb",
       "st": "вы́селить",
       "tr": "ko'chirib chiqarmoq",
+      "en": "to evict",
       "a1": [
         "Нас выселили из квартиры.",
         "Bizni kvartiradan ko'chirib chiqarishdi."
@@ -1294,6 +1330,7 @@
       "p": "verb",
       "st": "проте́чь",
       "tr": "oqib chiqmoq, suv o'tkazmoq",
+      "en": "to leak",
       "a1": [
         "Вчера протекла крыша.",
         "Kecha tom suv o'tkazdi."
@@ -1345,6 +1382,7 @@
       "p": "verb",
       "st": "просро́чить",
       "tr": "kechiktirmoq, muddatini o'tkazib yubormoq",
+      "en": "to be late with, to miss a deadline",
       "a1": [
         "Я просрочил оплату.",
         "Men to'lovni kechiktirdim."
@@ -1396,6 +1434,7 @@
       "p": "verb",
       "st": "задолжа́ть",
       "tr": "qarzdor bo'lib qolmoq",
+      "en": "to owe, to fall behind",
       "a1": [
         "Он задолжал за два месяца.",
         "U ikki oy uchun qarzdor bo'lib qoldi."
@@ -1447,6 +1486,7 @@
       "p": "phrase",
       "st": "сдаётся кварти́ра",
       "tr": "kvartira ijaraga beriladi",
+      "en": "apartment for rent",
       "a1": [
         "На двери написано: «Сдаётся квартира».",
         "Eshikda «Kvartira ijaraga beriladi» deb yozilgan."
@@ -1480,6 +1520,7 @@
       "g": "f",
       "st": "коммуна́лка",
       "tr": "kommunal kvartira (umumiy kvartira)",
+      "en": "communal apartment",
       "a1": [
         "Мы жили в коммуналке.",
         "Biz kommunal kvartirada yashardik."
@@ -1513,6 +1554,7 @@
       "g": "m",
       "st": "съёмщик",
       "tr": "ijarachi",
+      "en": "renter",
       "a1": [
         "Съёмщик платит вовремя.",
         "Ijarachi o'z vaqtida to'laydi."
@@ -1547,6 +1589,7 @@
       "p": "phrase",
       "st": "жили́щные усло́вия",
       "tr": "uy-joy sharoiti",
+      "en": "living conditions",
       "a1": [
         "У нас хорошие жилищные условия.",
         "Bizning uy-joy sharoitimiz yaxshi."
@@ -1580,6 +1623,7 @@
       "g": "f",
       "st": "задо́лженность",
       "tr": "qarzdorlik",
+      "en": "debt, arrears",
       "a1": [
         "У него большая задолженность.",
         "Uning qarzdorligi katta."
@@ -1613,6 +1657,7 @@
       "g": "f",
       "st": "пе́ня",
       "tr": "penya, kechikish jarimasi",
+      "en": "late fee, penalty",
       "a1": [
         "За задержку платят пеню.",
         "Kechikish uchun penya to'lashadi."
@@ -1645,6 +1690,7 @@
       "p": "phrase",
       "st": "срок аре́нды",
       "tr": "ijara muddati",
+      "en": "lease term",
       "a1": [
         "Срок аренды — один год.",
         "Ijara muddati — bir yil."
@@ -1677,6 +1723,7 @@
       "p": "phrase",
       "st": "догово́р аре́нды",
       "tr": "ijara shartnomasi",
+      "en": "lease agreement",
       "a1": [
         "Мы подписали договор аренды.",
         "Biz ijara shartnomasini imzoladik."
@@ -1709,6 +1756,7 @@
       "p": "phrase",
       "st": "аре́ндная пла́та",
       "tr": "ijara haqi",
+      "en": "rent, rental fee",
       "a1": [
         "Арендная плата не изменилась.",
         "Ijara haqi o'zgarmadi."
@@ -1742,6 +1790,7 @@
       "g": "m",
       "st": "водопрово́дчик",
       "tr": "santexnik, suv quvuri ustasi",
+      "en": "plumber",
       "a1": [
         "Водопроводчик пришёл утром.",
         "Santexnik ertalab keldi."
@@ -1777,6 +1826,7 @@
       "g": "m",
       "st": "коммуна́льщик",
       "tr": "kommunal xizmat xodimi",
+      "en": "utility worker",
       "a1": [
         "Коммунальщики чинят трубы.",
         "Kommunal xizmat xodimlari quvurlarni tuzatyapti."
@@ -1810,6 +1860,7 @@
       "g": "m",
       "st": "радиа́тор",
       "tr": "radiator",
+      "en": "radiator",
       "a1": [
         "Радиатор холодный.",
         "Radiator sovuq."
@@ -1843,6 +1894,7 @@
       "g": "m",
       "st": "смеси́тель",
       "tr": "aralashtirgich jo'mrak",
+      "en": "mixer tap, faucet",
       "a1": [
         "Смеситель на кухне течёт.",
         "Oshxonadagi jo'mrak oqyapti."
@@ -1876,6 +1928,7 @@
       "g": "m",
       "st": "пото́п",
       "tr": "suv toshqini (uyda)",
+      "en": "flood (in the home)",
       "a1": [
         "В ванной был потоп.",
         "Vannaxonada suv toshib ketdi."
@@ -1909,6 +1962,7 @@
       "g": "f",
       "st": "пле́сень",
       "tr": "mog'or",
+      "en": "mold",
       "a1": [
         "На стене плесень.",
         "Devorda mog'or bor."
@@ -1942,6 +1996,7 @@
       "g": "f",
       "st": "сы́рость",
       "tr": "namlik, zaxlik",
+      "en": "dampness",
       "a1": [
         "В квартире сырость.",
         "Kvartirada zax bor."
@@ -1975,6 +2030,7 @@
       "g": "m",
       "st": "сквозня́к",
       "tr": "yelvizak",
+      "en": "draft",
       "a1": [
         "Закрой окно, сквозняк!",
         "Derazani yop, yelvizak!"
@@ -2008,6 +2064,7 @@
       "g": "f",
       "st": "жилпло́щадь",
       "tr": "yashash maydoni",
+      "en": "living space",
       "a1": [
         "Жилплощадь небольшая.",
         "Yashash maydoni kichik."
@@ -2040,6 +2097,7 @@
       "p": "phrase",
       "st": "квадра́тный метр",
       "tr": "kvadrat metr",
+      "en": "square meter",
       "a1": [
         "Квадратный метр стоит дорого.",
         "Bir kvadrat metr qimmat turadi."
@@ -2073,6 +2131,7 @@
       "g": "f",
       "st": "одну́шка",
       "tr": "bir xonali kvartira",
+      "en": "one-room apartment",
       "a1": [
         "Я снимаю однушку.",
         "Men bir xonali kvartirani ijaraga olaman."
@@ -2106,6 +2165,7 @@
       "g": "f",
       "st": "дву́шка",
       "tr": "ikki xonali kvartira",
+      "en": "two-room apartment",
       "a1": [
         "Они купили двушку.",
         "Ular ikki xonali kvartira sotib olishdi."
@@ -2138,6 +2198,7 @@
       "p": "phrase",
       "st": "сосе́д по кварти́ре",
       "tr": "kvartiradosh",
+      "en": "roommate",
       "a1": [
         "Мой сосед по квартире — студент.",
         "Mening kvartiradoshim — talaba."
@@ -2171,6 +2232,7 @@
       "g": "m",
       "st": "домовладе́лец",
       "tr": "uy egasi",
+      "en": "homeowner, landlord",
       "a1": [
         "Домовладелец живёт в другом городе.",
         "Uy egasi boshqa shaharda yashaydi."
@@ -2205,6 +2267,7 @@
       "p": "phrase",
       "st": "запасно́й ключ",
       "tr": "zaxira kalit",
+      "en": "spare key",
       "a1": [
         "Запасной ключ у соседа.",
         "Zaxira kalit qo'shnida."
@@ -2238,6 +2301,7 @@
       "g": "n",
       "st": "водоснабже́ние",
       "tr": "suv ta'minoti",
+      "en": "water supply",
       "a1": [
         "Водоснабжение работает хорошо.",
         "Suv ta'minoti yaxshi ishlayapti."
@@ -2271,6 +2335,7 @@
       "g": "f",
       "st": "платёжка",
       "tr": "to'lov varaqasi",
+      "en": "bill, payment slip",
       "a1": [
         "Пришла платёжка за свет.",
         "Elektr uchun to'lov varaqasi keldi."
@@ -2304,6 +2369,7 @@
       "g": "m",
       "st": "посре́дник",
       "tr": "vositachi",
+      "en": "middleman, agent",
       "a1": [
         "Мы сняли квартиру без посредника.",
         "Biz kvartirani vositachisiz ijaraga oldik."
@@ -2336,6 +2402,7 @@
       "p": "adjective",
       "st": "жили́щный",
       "tr": "uy-joy",
+      "en": "housing",
       "a1": [
         "Это жилищная проблема.",
         "Bu uy-joy muammosi."
@@ -2368,6 +2435,7 @@
       "p": "adverb",
       "st": "поме́сячно",
       "tr": "oyma-oy, har oy",
+      "en": "monthly, by the month",
       "a1": [
         "Аренду платят помесячно.",
         "Ijarani oyma-oy to'lashadi."
@@ -2402,6 +2470,7 @@
       "p": "adjective",
       "st": "кварти́рный",
       "tr": "kvartira, kvartiraga oid",
+      "en": "apartment, housing",
       "a1": [
         "Это квартирный вопрос.",
         "Bu kvartira masalasi."
@@ -2435,6 +2504,7 @@
       "g": "m",
       "st": "наём",
       "tr": "ijaraga olish, yollash",
+      "en": "renting, hiring",
       "a1": [
         "Наём квартиры стоит дорого.",
         "Kvartirani ijaraga olish qimmat."
@@ -2467,6 +2537,7 @@
       "p": "phrase",
       "st": "хозя́ин кварти́ры",
       "tr": "kvartira egasi",
+      "en": "landlord",
       "a1": [
         "Хозяин квартиры пришёл за деньгами.",
         "Kvartira egasi pul uchun keldi."
@@ -2499,6 +2570,7 @@
       "p": "phrase",
       "st": "хозя́йка кварти́ры",
       "tr": "kvartira egasi (ayol)",
+      "en": "landlady",
       "a1": [
         "Хозяйка квартиры очень строгая.",
         "Kvartira egasi juda qattiqqo'l."
@@ -2531,6 +2603,7 @@
       "p": "phrase",
       "st": "счёт за свет",
       "tr": "elektr uchun hisob",
+      "en": "electricity bill",
       "a1": [
         "Счёт за свет очень большой.",
         "Elektr uchun hisob juda katta."
@@ -2563,6 +2636,7 @@
       "p": "phrase",
       "st": "га́зовая коло́нка",
       "tr": "gaz suv isitgichi (kolonka)",
+      "en": "gas water heater",
       "a1": [
         "Газовая колонка не работает.",
         "Gaz kolonkasi ishlamayapti."
@@ -2595,6 +2669,7 @@
       "p": "phrase",
       "st": "отопи́тельный сезо́н",
       "tr": "isitish mavsumi",
+      "en": "heating season",
       "a1": [
         "Отопительный сезон начался.",
         "Isitish mavsumi boshlandi."
@@ -2627,6 +2702,7 @@
       "p": "adjective",
       "st": "сосе́дский",
       "tr": "qo'shnining, qo'shnilarga oid",
+      "en": "neighbor's, neighboring",
       "a1": [
         "Соседская собака лает ночью.",
         "Qo'shnining iti kechasi huradi."
@@ -2659,6 +2735,7 @@
       "p": "phrase",
       "st": "этажо́м вы́ше",
       "tr": "bir qavat yuqorida",
+      "en": "one floor up",
       "a1": [
         "Этажом выше живёт семья.",
         "Bir qavat yuqorida oila yashaydi."
@@ -2693,6 +2770,7 @@
       "p": "phrase",
       "st": "этажо́м ни́же",
       "tr": "bir qavat pastda",
+      "en": "one floor down",
       "a1": [
         "Этажом ниже живёт старик.",
         "Bir qavat pastda qariya yashaydi."
@@ -2727,6 +2805,7 @@
       "p": "phrase",
       "st": "пра́вила прожива́ния",
       "tr": "yashash qoidalari",
+      "en": "house rules",
       "a1": [
         "Прочитай правила проживания.",
         "Yashash qoidalarini o'qib chiq."
@@ -2759,6 +2838,7 @@
       "p": "phrase",
       "st": "дели́ть кварти́ру",
       "tr": "kvartirani bo'lishmoq, birga ijaraga olmoq",
+      "en": "to share an apartment",
       "a1": [
         "Мы делим квартиру с другом.",
         "Men do'stim bilan kvartirani bo'lishaman."
@@ -2792,6 +2872,7 @@
       "g": "f",
       "st": "неупла́та",
       "tr": "to'lamaslik",
+      "en": "nonpayment",
       "a1": [
         "За неуплату отключили свет.",
         "To'lanmagani uchun elektrni o'chirishdi."
@@ -2825,6 +2906,7 @@
       "g": "f",
       "st": "уте́чка",
       "tr": "sizib chiqish",
+      "en": "leak, leakage",
       "a1": [
         "В кухне утечка газа.",
         "Oshxonada gaz sizib chiqyapti."
@@ -2857,6 +2939,7 @@
       "p": "phrase",
       "st": "за́пах га́за",
       "tr": "gaz hidi",
+      "en": "smell of gas",
       "a1": [
         "Я чувствую запах газа.",
         "Men gaz hidini sezyapman."
@@ -2889,6 +2972,7 @@
       "p": "phrase",
       "st": "без живо́тных",
       "tr": "hayvonlarsiz",
+      "en": "no pets",
       "a1": [
         "Сдаю квартиру без животных.",
         "Kvartirani hayvonlarsiz ijaraga beraman."
@@ -2921,6 +3005,7 @@
       "p": "verb",
       "st": "выпла́чивать",
       "tr": "to'lab bormoq",
+      "en": "to pay off",
       "a1": [
         "Я выплачиваю долг частями.",
         "Men qarzni bo'lib-bo'lib to'layapman."
@@ -2972,6 +3057,7 @@
       "p": "verb",
       "st": "вы́платить",
       "tr": "to'lab bermoq, to'liq to'lamoq",
+      "en": "to pay off",
       "a1": [
         "Он выплатил весь долг.",
         "U butun qarzni to'lab berdi."
@@ -3023,6 +3109,7 @@
       "p": "verb",
       "st": "перепла́чивать",
       "tr": "ortiqcha to'lamoq",
+      "en": "to overpay",
       "a1": [
         "Мы переплачиваем за свет.",
         "Biz elektr uchun ortiqcha to'layapmiz."
@@ -3074,6 +3161,7 @@
       "p": "verb",
       "st": "вселя́ться",
       "tr": "ko'chib kirmoq",
+      "en": "to move in",
       "a1": [
         "Новые жильцы вселяются сегодня.",
         "Yangi ijarachilar bugun ko'chib kirishyapti."
@@ -3125,6 +3213,7 @@
       "p": "verb",
       "st": "всели́ться",
       "tr": "ko'chib kirmoq",
+      "en": "to move in",
       "a1": [
         "Мы вселились в мае.",
         "Biz mayda ko'chib kirdik."
@@ -3176,6 +3265,7 @@
       "p": "verb",
       "st": "засоря́ться",
       "tr": "tiqilib qolmoq",
+      "en": "to get clogged",
       "a1": [
         "Раковина часто засоряется.",
         "Rakovina tez-tez tiqilib qoladi."
@@ -3227,6 +3317,7 @@
       "p": "verb",
       "st": "затопля́ть",
       "tr": "suv bostirmoq",
+      "en": "to flood",
       "a1": [
         "Соседи часто затопляют нас.",
         "Qo'shnilar bizni tez-tez suv bostirishadi."
@@ -3278,6 +3369,7 @@
       "p": "adjective",
       "st": "ду́шный",
       "tr": "dim, havosiz",
+      "en": "stuffy",
       "a1": [
         "Летом комната очень душная.",
         "Yozda xona juda dim bo'ladi."
@@ -3310,6 +3402,7 @@
       "p": "phrase",
       "st": "сдава́ть в аре́нду",
       "tr": "ijaraga bermoq",
+      "en": "to rent out",
       "a1": [
         "Мы сдаём дом в аренду.",
         "Biz uyni ijaraga beramiz."
@@ -3342,6 +3435,7 @@
       "p": "phrase",
       "st": "снима́ть кварти́ру",
       "tr": "kvartira ijaraga olmoq",
+      "en": "to rent an apartment",
       "a1": [
         "Я снимаю квартиру в центре.",
         "Men markazda kvartira ijaraga olaman."
@@ -3374,6 +3468,7 @@
       "p": "phrase",
       "st": "пока́з кварти́ры",
       "tr": "kvartirani ko'rsatish",
+      "en": "apartment viewing",
       "a1": [
         "Показ квартиры в субботу.",
         "Kvartirani ko'rsatish shanba kuni."
@@ -3406,6 +3501,7 @@
       "p": "phrase",
       "st": "ключи́ от кварти́ры",
       "tr": "kvartira kalitlari",
+      "en": "apartment keys",
       "a1": [
         "Хозяин дал ключи от квартиры.",
         "Uy egasi kvartira kalitlarini berdi."
@@ -3438,6 +3534,7 @@
       "p": "phrase",
       "st": "пла́та за газ",
       "tr": "gaz uchun to'lov",
+      "en": "gas bill",
       "a1": [
         "Плата за газ выросла.",
         "Gaz uchun to'lov oshdi."
@@ -3470,7 +3567,8 @@
     "заселять": {
       "p": "verb",
       "st": "заселя́ть",
-      "tr": "joylashtirmoq"
+      "tr": "joylashtirmoq",
+      "en": "to move in (tenants), to accommodate"
     }
   }
 }

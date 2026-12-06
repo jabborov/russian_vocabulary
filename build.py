@@ -183,6 +183,20 @@ def fleeting_stems(x):
     return sorted({o for o in out if len(o) >= 2})
 
 
+def check_en(where, en, required=False):
+    """The English translation "en": Latin script, no Cyrillic, short (a word or a few glosses)."""
+    if en is None and not required:
+        return ''
+    en = ' '.join(en.split()) if isinstance(en, str) else ''
+    if not en:
+        err(where, 'missing English translation "en"')
+    elif re.search('[А-Яа-яЁё]', en) or not re.search('[A-Za-z]', en):
+        err(where, f'English translation "en" must be in Latin script: {en!r}')
+    elif len(en) > 80:
+        err(where, f'English translation "en" is too long ({len(en)} characters, at most 80)')
+    return en
+
+
 def check_sentence(where, label, pair, w, verb=None):
     if not (isinstance(pair, list) and len(pair) == 2 and all(isinstance(x, str) and x.strip() for x in pair)):
         return err(where, f'"{label}" must be ["Russian sentence", "Uzbek translation"]')
@@ -303,6 +317,7 @@ def build():
                 tr = (item.get('tr') or '').strip()
                 if not tr:
                     err(wh, 'missing Uzbek translation "tr"')
+                en = check_en(wh, item.get('en'), required=True)
                 vf = None
                 if p == 'verb':
                     vf = check_verb(wh, item)
@@ -317,6 +332,7 @@ def build():
                 if g:
                     entry['g'] = g
                 entry['st'] = item.get('st', w)
+                entry['en'] = en
                 entry['tr'] = tr
                 dw.append(entry)
                 ex[w] = []   # one sentence per level in LEVELS ('' if missing; trailing '' left out)
@@ -356,6 +372,8 @@ def build():
                 if xe.get('g'):
                     e['g'] = xe['g']
                 e['st'] = xe.get('st', xw)
+                if xe.get('en') is not None:
+                    e['en'] = check_en(wh, xe.get('en'))
                 e['tr'] = xe['tr'].strip()
                 extra.setdefault(xw, e)
             data[key] = {'slug': t.get('slug', ''), 'title': t.get('title', ''),

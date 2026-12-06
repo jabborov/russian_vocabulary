@@ -10,6 +10,7 @@
       "g": "m",
       "st": "предме́т",
       "tr": "fan (o'quv fani)",
+      "en": "subject",
       "a1": [
         "Мой любимый предмет — математика.",
         "Mening sevimli fanim — matematika."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "матема́тика",
       "tr": "matematika",
+      "en": "math, mathematics",
       "a1": [
         "Завтра у нас математика.",
         "Ertaga bizda matematika bor."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "фи́зика",
       "tr": "fizika",
+      "en": "physics",
       "a1": [
         "Физика — трудный предмет.",
         "Fizika — qiyin fan."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "хи́мия",
       "tr": "kimyo",
+      "en": "chemistry",
       "a1": [
         "Я люблю химию.",
         "Men kimyoni yaxshi ko'raman."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "биоло́гия",
       "tr": "biologiya",
+      "en": "biology",
       "a1": [
         "Сегодня урок биологии.",
         "Bugun biologiya darsi bor."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "исто́рия",
       "tr": "tarix",
+      "en": "history",
       "a1": [
         "История — интересный предмет.",
         "Tarix — qiziqarli fan."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "геогра́фия",
       "tr": "geografiya",
+      "en": "geography",
       "a1": [
         "Учитель географии очень добрый.",
         "Geografiya o'qituvchisi juda mehribon."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "литерату́ра",
       "tr": "adabiyot",
+      "en": "literature",
       "a1": [
         "У нас урок литературы.",
         "Bizda adabiyot darsi bor."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "физкульту́ра",
       "tr": "jismoniy tarbiya",
+      "en": "physical education, PE",
       "a1": [
         "У нас сегодня физкультура.",
         "Bugun bizda jismoniy tarbiya bor."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "информа́тика",
       "tr": "informatika",
+      "en": "computer science",
       "a1": [
         "Информатика — мой любимый предмет.",
         "Informatika — mening sevimli fanim."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "класс",
       "tr": "sinf",
+      "en": "class, classroom",
       "a1": [
         "Наш класс большой.",
         "Bizning sinfimiz katta."
@@ -373,6 +384,7 @@
       "g": "f",
       "st": "доска́",
       "tr": "doska",
+      "en": "blackboard, board",
       "a1": [
         "Учитель пишет на доске.",
         "O'qituvchi doskaga yozyapti."
@@ -406,6 +418,7 @@
       "g": "f",
       "st": "па́рта",
       "tr": "parta",
+      "en": "school desk",
       "a1": [
         "Я сижу за партой.",
         "Men partada o'tiraman."
@@ -439,6 +452,7 @@
       "g": "f",
       "st": "тетра́дь",
       "tr": "daftar",
+      "en": "notebook, exercise book",
       "a1": [
         "Это моя тетрадь.",
         "Bu mening daftarim."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "уче́бник",
       "tr": "darslik",
+      "en": "textbook",
       "a1": [
         "Откройте учебник, пожалуйста.",
         "Darslikni oching, iltimos."
@@ -505,6 +520,7 @@
       "g": "f",
       "st": "ру́чка",
       "tr": "ruchka",
+      "en": "pen",
       "a1": [
         "У тебя есть ручка?",
         "Senda ruchka bormi?"
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "каранда́ш",
       "tr": "qalam",
+      "en": "pencil",
       "a1": [
         "Мой карандаш красный.",
         "Mening qalamim qizil."
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "ла́стик",
       "tr": "o'chirg'ich",
+      "en": "eraser",
       "a1": [
         "Дай мне ластик.",
         "Menga o'chirg'ich ber."
@@ -604,6 +622,7 @@
       "g": "f",
       "st": "лине́йка",
       "tr": "chizg'ich",
+      "en": "ruler",
       "a1": [
         "Где моя линейка?",
         "Chizg'ichim qayerda?"
@@ -637,6 +656,7 @@
       "g": "m",
       "st": "портфе́ль",
       "tr": "portfel",
+      "en": "school bag, briefcase",
       "a1": [
         "Мой портфель тяжёлый.",
         "Mening portfelim og'ir."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "мел",
       "tr": "bo'r",
+      "en": "chalk",
       "a1": [
         "Учитель пишет мелом.",
         "O'qituvchi bo'r bilan yozyapti."
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "дневни́к",
       "tr": "kundalik",
+      "en": "school diary, record book",
       "a1": [
         "Покажи свой дневник.",
         "Kundaligingni ko'rsat."
@@ -736,6 +758,7 @@
       "g": "m",
       "st": "пена́л",
       "tr": "qalamdon",
+      "en": "pencil case",
       "a1": [
         "Ручки лежат в пенале.",
         "Ruchkalar qalamdonda."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "слова́рь",
       "tr": "lug'at",
+      "en": "dictionary",
       "a1": [
         "Это русский словарь.",
         "Bu rus tili lug'ati."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "учени́к",
       "tr": "o'quvchi",
+      "en": "pupil, student",
       "a1": [
         "Он хороший ученик.",
         "U yaxshi o'quvchi."
@@ -837,6 +862,7 @@
       "g": "f",
       "st": "учени́ца",
       "tr": "o'quvchi qiz",
+      "en": "pupil (female)",
       "a1": [
         "Она новая ученица.",
         "U yangi o'quvchi qiz."
@@ -872,6 +898,7 @@
       "g": "f",
       "st": "переме́на",
       "tr": "tanaffus",
+      "en": "break, recess",
       "a1": [
         "Перемена — десять минут.",
         "Tanaffus — o'n daqiqa."
@@ -905,6 +932,7 @@
       "g": "f",
       "st": "оце́нка",
       "tr": "baho",
+      "en": "grade, mark",
       "a1": [
         "Я получил хорошую оценку.",
         "Men yaxshi baho oldim."
@@ -938,6 +966,7 @@
       "g": "f",
       "st": "контро́льная",
       "tr": "nazorat ishi",
+      "en": "test",
       "a1": [
         "Завтра контрольная по математике.",
         "Ertaga matematikadan nazorat ishi."
@@ -971,6 +1000,7 @@
       "g": "pl",
       "st": "кани́кулы",
       "tr": "ta'til",
+      "en": "school vacation, holidays",
       "a1": [
         "Летом у нас каникулы.",
         "Yozda bizda ta'til."
@@ -1004,6 +1034,7 @@
       "g": "m",
       "st": "отли́чник",
       "tr": "a'lochi",
+      "en": "straight-A student",
       "a1": [
         "Мой брат — отличник.",
         "Akam — a'lochi."
@@ -1037,6 +1068,7 @@
       "g": "m",
       "st": "однокла́ссник",
       "tr": "sinfdosh",
+      "en": "classmate",
       "a1": [
         "Это мой одноклассник.",
         "Bu mening sinfdoshim."
@@ -1070,6 +1102,7 @@
       "g": "f",
       "st": "зада́ча",
       "tr": "masala",
+      "en": "problem (math)",
       "a1": [
         "Эта задача трудная.",
         "Bu masala qiyin."
@@ -1103,6 +1136,7 @@
       "g": "n",
       "st": "пра́вило",
       "tr": "qoida",
+      "en": "rule",
       "a1": [
         "Выучи это правило.",
         "Bu qoidani yod ol."
@@ -1136,6 +1170,7 @@
       "g": "f",
       "st": "пятёрка",
       "tr": "a'lo baho (besh)",
+      "en": "A, five (top grade)",
       "a1": [
         "Я получил пятёрку!",
         "Men besh oldim!"
@@ -1171,6 +1206,7 @@
       "g": "f",
       "st": "дво́йка",
       "tr": "yomon baho (ikki)",
+      "en": "two, F (failing grade)",
       "a1": [
         "У него двойка.",
         "U ikki oldi."
@@ -1206,6 +1242,7 @@
       "g": "f",
       "st": "бу́ква",
       "tr": "harf",
+      "en": "letter (of the alphabet)",
       "a1": [
         "Это буква «А».",
         "Bu «A» harfi."
@@ -1238,6 +1275,7 @@
       "p": "verb",
       "st": "спи́сывать",
       "tr": "ko'chirmoq (boshqadan)",
+      "en": "to copy, to cheat",
       "a1": [
         "Не списывай у друга!",
         "Do'stingdan ko'chirma!"
@@ -1289,6 +1327,7 @@
       "p": "adjective",
       "st": "шко́льный",
       "tr": "maktab (…i), maktabga oid",
+      "en": "school",
       "a1": [
         "Это мой школьный друг.",
         "Bu mening maktabdagi do'stim."
@@ -1321,6 +1360,7 @@
       "p": "adjective",
       "st": "пи́сьменный",
       "tr": "yozma",
+      "en": "written",
       "a1": [
         "Это письменное задание.",
         "Bu yozma topshiriq."
@@ -1355,6 +1395,7 @@
       "p": "adjective",
       "st": "у́стный",
       "tr": "og'zaki",
+      "en": "oral",
       "a1": [
         "Сегодня устный экзамен.",
         "Bugun og'zaki imtihon."
@@ -1389,6 +1430,7 @@
       "p": "adverb",
       "st": "наизу́сть",
       "tr": "yoddan",
+      "en": "by heart",
       "a1": [
         "Я знаю стих наизусть.",
         "Men she'rni yoddan bilaman."
@@ -1422,6 +1464,7 @@
       "g": "m",
       "st": "дикта́нт",
       "tr": "diktant",
+      "en": "dictation",
       "a1": [
         "Сегодня у нас диктант.",
         "Bugun bizda diktant bor."
@@ -1455,6 +1498,7 @@
       "g": "n",
       "st": "сочине́ние",
       "tr": "insho",
+      "en": "essay, composition",
       "a1": [
         "Я пишу сочинение.",
         "Men insho yozyapman."
@@ -1488,6 +1532,7 @@
       "g": "n",
       "st": "упражне́ние",
       "tr": "mashq",
+      "en": "exercise",
       "a1": [
         "Сделайте упражнение пять.",
         "Beshinchi mashqni bajaring."
@@ -1521,6 +1566,7 @@
       "g": "m",
       "st": "приме́р",
       "tr": "misol",
+      "en": "example, math problem",
       "a1": [
         "Это трудный пример.",
         "Bu qiyin misol."
@@ -1554,6 +1600,7 @@
       "g": "m",
       "st": "клей",
       "tr": "yelim",
+      "en": "glue",
       "a1": [
         "Дай мне клей.",
         "Menga yelim ber."
@@ -1587,6 +1634,7 @@
       "g": "m",
       "st": "гло́бус",
       "tr": "globus",
+      "en": "globe",
       "a1": [
         "На столе стоит глобус.",
         "Stol ustida globus turibdi."
@@ -1620,6 +1668,7 @@
       "g": "m",
       "st": "выпускни́к",
       "tr": "bitiruvchi",
+      "en": "graduate",
       "a1": [
         "Мой брат — выпускник школы.",
         "Akam — maktab bitiruvchisi."
@@ -1653,6 +1702,7 @@
       "g": "f",
       "st": "точи́лка",
       "tr": "qalamtarosh",
+      "en": "pencil sharpener",
       "a1": [
         "У тебя есть точилка?",
         "Senda qalamtarosh bormi?"
@@ -1685,6 +1735,7 @@
       "p": "verb",
       "st": "скла́дывать",
       "tr": "qo'shmoq (sonlarni)",
+      "en": "to add",
       "a1": [
         "Мы складываем числа.",
         "Biz sonlarni qo'shyapmiz."
@@ -1736,6 +1787,7 @@
       "p": "verb",
       "st": "вычита́ть",
       "tr": "ayirmoq (sonlarni)",
+      "en": "to subtract",
       "a1": [
         "Мы вычитаем числа.",
         "Biz sonlarni ayiryapmiz."
@@ -1787,6 +1839,7 @@
       "p": "verb",
       "st": "прогу́ливать",
       "tr": "dars qoldirmoq",
+      "en": "to skip class, to play truant",
       "a1": [
         "Он часто прогуливает уроки.",
         "U tez-tez darsni qoldiradi."
@@ -1838,6 +1891,7 @@
       "p": "verb",
       "st": "подчёркивать",
       "tr": "tagiga chizmoq",
+      "en": "to underline",
       "a1": [
         "Мы подчёркиваем слова.",
         "Biz so'zlarning tagiga chizyapmiz."
@@ -1890,6 +1944,7 @@
       "g": "f",
       "st": "а́лгебра",
       "tr": "algebra",
+      "en": "algebra",
       "a1": [
         "Завтра у нас алгебра.",
         "Ertaga bizda algebra bor."
@@ -1923,6 +1978,7 @@
       "g": "f",
       "st": "геоме́трия",
       "tr": "geometriya",
+      "en": "geometry",
       "a1": [
         "Я люблю геометрию.",
         "Men geometriyani yaxshi ko'raman."
@@ -1956,6 +2012,7 @@
       "g": "n",
       "st": "черче́ние",
       "tr": "chizmachilik",
+      "en": "technical drawing",
       "a1": [
         "Черчение — трудный предмет.",
         "Chizmachilik qiyin fan."
@@ -1989,6 +2046,7 @@
       "g": "n",
       "st": "рисова́ние",
       "tr": "rasm chizish (fan)",
+      "en": "drawing, art (subject)",
       "a1": [
         "Урок рисования был интересный.",
         "Rasm darsi qiziqarli edi."
@@ -2022,6 +2080,7 @@
       "g": "n",
       "st": "пе́ние",
       "tr": "ashula, musiqa (fan)",
+      "en": "singing, music (subject)",
       "a1": [
         "На пении мы поём песни.",
         "Ashula darsida qo'shiq kuylaymiz."
@@ -2055,6 +2114,7 @@
       "g": "n",
       "st": "обществозна́ние",
       "tr": "jamiyatshunoslik",
+      "en": "social studies",
       "a1": [
         "Обществознание у нас в среду.",
         "Jamiyatshunoslik bizda chorshanbada."
@@ -2088,6 +2148,7 @@
       "g": "n",
       "st": "природове́дение",
       "tr": "tabiatshunoslik",
+      "en": "natural science",
       "a1": [
         "Мы изучаем природоведение.",
         "Biz tabiatshunoslikni o'rganamiz."
@@ -2121,6 +2182,7 @@
       "g": "n",
       "st": "чте́ние",
       "tr": "o'qish (fan)",
+      "en": "reading",
       "a1": [
         "Чтение — мой любимый урок.",
         "O'qish sevimli darsim."
@@ -2154,6 +2216,7 @@
       "g": "m",
       "st": "шко́льник",
       "tr": "maktab o'quvchisi",
+      "en": "schoolboy, schoolchild",
       "a1": [
         "Мой брат — школьник.",
         "Ukam maktab o'quvchisi."
@@ -2187,6 +2250,7 @@
       "g": "f",
       "st": "шко́льница",
       "tr": "o'quvchi qiz",
+      "en": "schoolgirl",
       "a1": [
         "Эта школьница учится хорошо.",
         "Bu o'quvchi qiz yaxshi o'qiydi."
@@ -2220,6 +2284,7 @@
       "g": "m",
       "st": "первокла́ссник",
       "tr": "birinchi sinf o'quvchisi",
+      "en": "first-grader",
       "a1": [
         "Мой сын — первоклассник.",
         "O'g'lim birinchi sinf o'quvchisi."
@@ -2253,6 +2318,7 @@
       "g": "n",
       "st": "расписа́ние",
       "tr": "jadval, dars jadvali",
+      "en": "timetable, schedule",
       "a1": [
         "Посмотри расписание уроков.",
         "Dars jadvaliga qara."
@@ -2286,6 +2352,7 @@
       "g": "f",
       "st": "четвёрка",
       "tr": "to'rt (baho)",
+      "en": "B, four (grade)",
       "a1": [
         "Я получил четвёрку.",
         "Men to'rt baho oldim."
@@ -2319,6 +2386,7 @@
       "g": "f",
       "st": "тро́йка",
       "tr": "uch (baho)",
+      "en": "C, three (grade)",
       "a1": [
         "За диктант у меня тройка.",
         "Diktantdan bahom uch."
@@ -2352,6 +2420,7 @@
       "g": "f",
       "st": "отме́тка",
       "tr": "baho",
+      "en": "mark (grade)",
       "a1": [
         "У него хорошие отметки.",
         "Uning baholari yaxshi."
@@ -2387,6 +2456,7 @@
       "g": "m",
       "st": "журна́л",
       "tr": "sinf jurnali, jurnal",
+      "en": "class register, grade book",
       "a1": [
         "Учитель пишет оценки в журнал.",
         "O'qituvchi baholarni jurnalga yozadi."
@@ -2420,6 +2490,7 @@
       "g": "m",
       "st": "выпускно́й",
       "tr": "bitiruv kechasi",
+      "en": "graduation party, prom",
       "a1": [
         "Скоро наш выпускной.",
         "Tez orada bitiruv kechamiz."
@@ -2453,6 +2524,7 @@
       "g": "m",
       "st": "аттеста́т",
       "tr": "attestat",
+      "en": "school-leaving certificate, diploma",
       "a1": [
         "Я получил аттестат.",
         "Men attestat oldim."
@@ -2486,6 +2558,7 @@
       "g": "f",
       "st": "ука́зка",
       "tr": "ko'rsatkich tayoq",
+      "en": "pointer",
       "a1": [
         "Учитель взял указку.",
         "O'qituvchi ko'rsatkich tayoqni oldi."
@@ -2519,6 +2592,7 @@
       "g": "m",
       "st": "ци́ркуль",
       "tr": "sirkul",
+      "en": "compass (for drawing)",
       "a1": [
         "Нарисуй круг циркулем.",
         "Sirkul bilan doira chiz."
@@ -2552,6 +2626,7 @@
       "g": "m",
       "st": "транспорти́р",
       "tr": "transportir",
+      "en": "protractor",
       "a1": [
         "Возьми транспортир и линейку.",
         "Transportir va chizg'ichni ol."
@@ -2584,6 +2659,7 @@
       "p": "phrase",
       "st": "шко́льная фо́рма",
       "tr": "maktab formasi",
+      "en": "school uniform",
       "a1": [
         "У нас красивая школьная форма.",
         "Bizning maktab formamiz chiroyli."
@@ -2617,6 +2693,7 @@
       "g": "f",
       "st": "раздева́лка",
       "tr": "kiyim yechish xonasi",
+      "en": "cloakroom, locker room",
       "a1": [
         "Куртка висит в раздевалке.",
         "Kurtka kiyim xonasida osilgan."
@@ -2650,6 +2727,7 @@
       "g": "m",
       "st": "опро́с",
       "tr": "so'rov",
+      "en": "oral quiz, questioning",
       "a1": [
         "Сегодня на уроке был опрос.",
         "Bugun darsda so'rov bo'ldi."
@@ -2683,6 +2761,7 @@
       "g": "m",
       "st": "дежу́рный",
       "tr": "navbatchi",
+      "en": "person on duty, monitor",
       "a1": [
         "Кто сегодня дежурный?",
         "Bugun kim navbatchi?"
@@ -2715,6 +2794,7 @@
       "p": "verb",
       "st": "дежу́рить",
       "tr": "navbatchilik qilmoq",
+      "en": "to be on duty",
       "a1": [
         "Сегодня я дежурю в классе.",
         "Bugun men sinfda navbatchilik qilyapman."
@@ -2767,6 +2847,7 @@
       "g": "m",
       "st": "ста́роста",
       "tr": "sinf sardori, starosta",
+      "en": "class monitor, class representative",
       "a1": [
         "Аня — староста класса.",
         "Anya sinf sardori."
@@ -2800,6 +2881,7 @@
       "g": "f",
       "st": "отли́чница",
       "tr": "a'lochi qiz",
+      "en": "straight-A student (female)",
       "a1": [
         "Моя сестра — отличница.",
         "Singlim a'lochi."
@@ -2833,6 +2915,7 @@
       "g": "m",
       "st": "дво́ечник",
       "tr": "ikkichi, yomon o'qiydigan o'quvchi",
+      "en": "poor student, failing student",
       "a1": [
         "Двоечник не сделал уроки.",
         "Ikkichi darslarini qilmadi."
@@ -2868,6 +2951,7 @@
       "g": "n",
       "st": "замеча́ние",
       "tr": "tanbeh",
+      "en": "reprimand, remark",
       "a1": [
         "Учитель сделал мне замечание.",
         "O'qituvchi menga tanbeh berdi."
@@ -2901,6 +2985,7 @@
       "g": "n",
       "st": "поведе́ние",
       "tr": "xulq",
+      "en": "behavior",
       "a1": [
         "У него хорошее поведение.",
         "Uning xulqi yaxshi."
@@ -2933,6 +3018,7 @@
       "p": "verb",
       "st": "руга́ть",
       "tr": "urishmoq, koyimoq",
+      "en": "to scold",
       "a1": [
         "Мама ругает сына.",
         "Onam o'g'lini koyiyapti."
@@ -2986,6 +3072,7 @@
       "p": "phrase",
       "st": "дома́шнее зада́ние",
       "tr": "uy vazifasi",
+      "en": "homework",
       "a1": [
         "Я сделал домашнее задание.",
         "Men uy vazifasini bajardim."
@@ -3018,6 +3105,7 @@
       "p": "verb",
       "st": "шали́ть",
       "tr": "sho'xlik qilmoq",
+      "en": "to be naughty, to misbehave",
       "a1": [
         "Дети шалят на перемене.",
         "Bolalar tanaffusda sho'xlik qilyapti."
@@ -3070,6 +3158,7 @@
       "g": "m",
       "st": "чернови́к",
       "tr": "qoralama",
+      "en": "rough draft",
       "a1": [
         "Сначала пиши в черновик.",
         "Avval qoralamaga yoz."
@@ -3102,6 +3191,7 @@
       "p": "phrase",
       "st": "кла́ссный руководи́тель",
       "tr": "sinf rahbari",
+      "en": "homeroom teacher, class teacher",
       "a1": [
         "Это наш классный руководитель.",
         "Bu bizning sinf rahbarimiz."
@@ -3135,6 +3225,7 @@
       "g": "f",
       "st": "стро́чка",
       "tr": "qator",
+      "en": "line",
       "a1": [
         "Пропусти одну строчку.",
         "Bitta qatorni tashlab ket."
@@ -3168,6 +3259,7 @@
       "g": "m",
       "st": "пара́граф",
       "tr": "paragraf",
+      "en": "paragraph, section",
       "a1": [
         "Прочитай третий параграф.",
         "Uchinchi paragrafni o'qi."
@@ -3201,6 +3293,7 @@
       "g": "f",
       "st": "грамма́тика",
       "tr": "grammatika",
+      "en": "grammar",
       "a1": [
         "Русская грамматика трудная.",
         "Rus grammatikasi qiyin."
@@ -3234,6 +3327,7 @@
       "g": "n",
       "st": "правописа́ние",
       "tr": "imlo",
+      "en": "spelling",
       "a1": [
         "Мы учим правила правописания.",
         "Biz imlo qoidalarini o'rganyapmiz."
@@ -3267,6 +3361,7 @@
       "g": "n",
       "st": "ударе́ние",
       "tr": "urg'u",
+      "en": "stress (in a word), accent",
       "a1": [
         "Где ударение в этом слове?",
         "Bu so'zda urg'u qayerda?"
@@ -3300,6 +3395,7 @@
       "g": "m",
       "st": "переска́з",
       "tr": "qayta hikoya, bayon",
+      "en": "retelling",
       "a1": [
         "Напиши пересказ текста.",
         "Matnni qayta hikoya qilib yoz."
@@ -3332,6 +3428,7 @@
       "p": "verb",
       "st": "переска́зывать",
       "tr": "qayta hikoya qilib bermoq",
+      "en": "to retell",
       "a1": [
         "Я пересказываю текст.",
         "Men matnni qayta hikoya qilyapman."
@@ -3384,6 +3481,7 @@
       "g": "n",
       "st": "изложе́ние",
       "tr": "bayon (yozma ish)",
+      "en": "written summary, precis",
       "a1": [
         "Завтра мы пишем изложение.",
         "Ertaga biz bayon yozamiz."
@@ -3417,6 +3515,7 @@
       "g": "m",
       "st": "заву́ч",
       "tr": "direktorning o'quv ishlari bo'yicha o'rinbosari",
+      "en": "vice principal (academic affairs)",
       "a1": [
         "Завуч пришла на урок.",
         "Direktor o'rinbosari darsga keldi."
@@ -3450,6 +3549,7 @@
       "g": "m",
       "st": "прогу́л",
       "tr": "sababsiz dars qoldirish",
+      "en": "truancy, unexcused absence",
       "a1": [
         "У него много прогулов.",
         "U ko'p darsni sababsiz qoldirgan."
@@ -3483,6 +3583,7 @@
       "g": "m",
       "st": "кружо́к",
       "tr": "to'garak",
+      "en": "club, study group",
       "a1": [
         "Я хожу в кружок рисования.",
         "Men rasm to'garagiga qatnashaman."
@@ -3516,13 +3617,15 @@
       "p": "noun",
       "g": "m",
       "st": "шко́льник",
-      "tr": "maktab o'quvchisi"
+      "tr": "maktab o'quvchisi",
+      "en": "schoolboy, schoolchild"
     },
     "школьница": {
       "p": "noun",
       "g": "f",
       "st": "шко́льница",
-      "tr": "maktab o'quvchisi (qiz)"
+      "tr": "maktab o'quvchisi (qiz)",
+      "en": "schoolgirl"
     }
   }
 }

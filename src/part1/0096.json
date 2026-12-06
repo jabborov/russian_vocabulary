@@ -9,6 +9,7 @@
       "p": "phrase",
       "st": "стихи́йное бе́дствие",
       "tr": "tabiiy ofat",
+      "en": "natural disaster",
       "a1": [
         "Землетрясение — это стихийное бедствие.",
         "Zilzila — bu tabiiy ofat."
@@ -42,6 +43,7 @@
       "g": "n",
       "st": "бе́дствие",
       "tr": "ofat, falokat",
+      "en": "disaster, calamity",
       "a1": [
         "Засуха — большое бедствие.",
         "Qurg'oqchilik — katta ofat."
@@ -77,6 +79,7 @@
       "g": "f",
       "st": "катастро́фа",
       "tr": "halokat, falokat",
+      "en": "catastrophe",
       "a1": [
         "Это была настоящая катастрофа.",
         "Bu haqiqiy falokat edi."
@@ -112,6 +115,7 @@
       "g": "m",
       "st": "катакли́зм",
       "tr": "kataklizm, katta tabiiy falokat",
+      "en": "cataclysm",
       "a1": [
         "Это был природный катаклизм.",
         "Bu tabiiy kataklizm edi."
@@ -145,6 +149,7 @@
       "g": "f",
       "st": "стихи́я",
       "tr": "stixiya, tabiat kuchi",
+      "en": "the elements, forces of nature",
       "a1": [
         "Человек не может победить стихию.",
         "Inson tabiat kuchini yengolmaydi."
@@ -178,6 +183,7 @@
       "g": "f",
       "st": "бу́ря",
       "tr": "bo'ron",
+      "en": "storm",
       "a1": [
         "Ночью была сильная буря.",
         "Kechasi kuchli bo'ron bo'ldi."
@@ -213,6 +219,7 @@
       "g": "m",
       "st": "шторм",
       "tr": "shtorm, dengiz bo'roni",
+      "en": "storm (at sea)",
       "a1": [
         "На море сильный шторм.",
         "Dengizda kuchli shtorm."
@@ -250,6 +257,7 @@
       "g": "m",
       "st": "урага́н",
       "tr": "dovul, kuchli bo'ron",
+      "en": "hurricane",
       "a1": [
         "Ураган разрушил много домов.",
         "Dovul ko'p uylarni vayron qildi."
@@ -283,6 +291,7 @@
       "g": "m",
       "st": "торна́до",
       "tr": "tornado",
+      "en": "tornado",
       "a1": [
         "Торнадо идёт к городу.",
         "Tornado shahar tomon kelyapti."
@@ -318,6 +327,7 @@
       "g": "m",
       "st": "смерч",
       "tr": "quyun",
+      "en": "whirlwind, twister",
       "a1": [
         "Смерч поднял машину.",
         "Quyun mashinani ko'tarib ketdi."
@@ -353,6 +363,7 @@
       "g": "n",
       "st": "цуна́ми",
       "tr": "sunami",
+      "en": "tsunami",
       "a1": [
         "Цунами пришло после землетрясения.",
         "Sunami zilziladan keyin keldi."
@@ -386,6 +397,7 @@
       "g": "m",
       "st": "тайфу́н",
       "tr": "tayfun",
+      "en": "typhoon",
       "a1": [
         "В Японии был сильный тайфун.",
         "Yaponiyada kuchli tayfun bo'ldi."
@@ -419,6 +431,7 @@
       "g": "m",
       "st": "цикло́н",
       "tr": "siklon",
+      "en": "cyclone",
       "a1": [
         "Циклон принёс дожди.",
         "Siklon yomg'irlar olib keldi."
@@ -452,6 +465,7 @@
       "g": "m",
       "st": "муссо́н",
       "tr": "musson",
+      "en": "monsoon",
       "a1": [
         "Муссон приносит сильные дожди.",
         "Musson kuchli yomg'irlar olib keladi."
@@ -485,6 +499,7 @@
       "g": "n",
       "st": "изверже́ние",
       "tr": "otilish (vulqon)",
+      "en": "eruption",
       "a1": [
         "Извержение вулкана было ночью.",
         "Vulqon otilishi kechasi bo'ldi."
@@ -518,6 +533,7 @@
       "g": "f",
       "st": "ла́ва",
       "tr": "lava",
+      "en": "lava",
       "a1": [
         "Лава течёт с горы.",
         "Lava tog'dan oqyapti."
@@ -551,6 +567,7 @@
       "g": "m",
       "st": "о́ползень",
       "tr": "yer surilishi, ko'chki",
+      "en": "landslide",
       "a1": [
         "Дождь вызвал оползень.",
         "Yomg'ir yer ko'chkisiga sabab bo'ldi."
@@ -584,6 +601,7 @@
       "g": "m",
       "st": "сель",
       "tr": "sel",
+      "en": "mudflow",
       "a1": [
         "После дождя пришёл сель.",
         "Yomg'irdan keyin sel keldi."
@@ -617,6 +635,7 @@
       "g": "m",
       "st": "па́водок",
       "tr": "toshqin (suv ko'payishi)",
+      "en": "high water, flash flood",
       "a1": [
         "Весной на реке паводок.",
         "Bahorda daryoda toshqin bo'ladi."
@@ -652,6 +671,7 @@
       "g": "m",
       "st": "зной",
       "tr": "jazirama",
+      "en": "intense heat",
       "a1": [
         "Летом в Ташкенте зной.",
         "Yozda Toshkentda jazirama bo'ladi."
@@ -687,6 +707,7 @@
       "g": "m",
       "st": "сухове́й",
       "tr": "garmsel, issiq quruq shamol",
+      "en": "hot dry wind",
       "a1": [
         "Суховей сушит поля.",
         "Garmsel dalalarni quritadi."
@@ -719,6 +740,7 @@
       "p": "phrase",
       "st": "поры́в ве́тра",
       "tr": "shamolning kuchli esishi",
+      "en": "gust of wind",
       "a1": [
         "Порыв ветра сломал дерево.",
         "Kuchli shamol daraxtni sindirdi."
@@ -751,6 +773,7 @@
       "p": "phrase",
       "st": "пы́льная бу́ря",
       "tr": "chang bo'roni",
+      "en": "dust storm",
       "a1": [
         "В пустыне началась пыльная буря.",
         "Cho'lda chang bo'roni boshlandi."
@@ -783,6 +806,7 @@
       "p": "phrase",
       "st": "лесно́й пожа́р",
       "tr": "o'rmon yong'ini",
+      "en": "forest fire, wildfire",
       "a1": [
         "Лесной пожар горел неделю.",
         "O'rmon yong'ini bir hafta davom etdi."
@@ -816,6 +840,7 @@
       "g": "m",
       "st": "кли́мат",
       "tr": "iqlim",
+      "en": "climate",
       "a1": [
         "В Узбекистане сухой климат.",
         "O'zbekistonda iqlim quruq."
@@ -848,6 +873,7 @@
       "p": "phrase",
       "st": "измене́ние кли́мата",
       "tr": "iqlim o'zgarishi",
+      "en": "climate change",
       "a1": [
         "Изменение климата касается всех.",
         "Iqlim o'zgarishi hammaga taalluqli."
@@ -881,6 +907,7 @@
       "g": "n",
       "st": "похолода́ние",
       "tr": "sovish",
+      "en": "cold snap",
       "a1": [
         "Завтра будет похолодание.",
         "Ertaga havo soviydi."
@@ -916,6 +943,7 @@
       "g": "pl",
       "st": "оса́дки",
       "tr": "yog'ingarchilik",
+      "en": "precipitation",
       "a1": [
         "Завтра будут осадки.",
         "Ertaga yog'ingarchilik bo'ladi."
@@ -948,6 +976,7 @@
       "p": "phrase",
       "st": "атмосфе́рное давле́ние",
       "tr": "atmosfera bosimi",
+      "en": "atmospheric pressure",
       "a1": [
         "Атмосферное давление падает.",
         "Atmosfera bosimi tushyapti."
@@ -981,6 +1010,7 @@
       "g": "m",
       "st": "а́йсберг",
       "tr": "aysberg",
+      "en": "iceberg",
       "a1": [
         "Корабль увидел айсберг.",
         "Kema aysbergni ko'rdi."
@@ -1013,6 +1043,7 @@
       "p": "phrase",
       "st": "у́ровень мо́ря",
       "tr": "dengiz sathi",
+      "en": "sea level",
       "a1": [
         "Уровень моря растёт.",
         "Dengiz sathi ko'tarilyapti."
@@ -1046,6 +1077,7 @@
       "g": "m",
       "st": "метеоро́лог",
       "tr": "meteorolog",
+      "en": "meteorologist",
       "a1": [
         "Метеорологи ждут сильный ветер.",
         "Meteorologlar kuchli shamol kutishyapti."
@@ -1079,6 +1111,7 @@
       "g": "m",
       "st": "вы́живший",
       "tr": "omon qolgan odam",
+      "en": "survivor",
       "a1": [
         "Спасатели ищут выживших.",
         "Qutqaruvchilar omon qolganlarni qidiryapti."
@@ -1112,6 +1145,7 @@
       "g": "m",
       "st": "бе́женец",
       "tr": "qochqin",
+      "en": "refugee",
       "a1": [
         "Беженцы живут в палатках.",
         "Qochqinlar chodirlarda yashashyapti."
@@ -1145,6 +1179,7 @@
       "g": "n",
       "st": "разруше́ние",
       "tr": "vayronagarchilik",
+      "en": "destruction",
       "a1": [
         "После землетрясения везде разрушения.",
         "Zilziladan keyin hamma joyda vayronagarchilik."
@@ -1178,6 +1213,7 @@
       "g": "m",
       "st": "эпице́нтр",
       "tr": "epitsentr",
+      "en": "epicenter",
       "a1": [
         "Эпицентр был в горах.",
         "Epitsentr tog'larda edi."
@@ -1211,6 +1247,7 @@
       "g": "m",
       "st": "зава́л",
       "tr": "vayrona uyumi",
+      "en": "rubble, debris",
       "a1": [
         "Под завалами есть люди.",
         "Vayronalar ostida odamlar bor."
@@ -1244,6 +1281,7 @@
       "g": "n",
       "st": "убе́жище",
       "tr": "boshpana",
+      "en": "shelter",
       "a1": [
         "Люди нашли убежище в школе.",
         "Odamlar maktabda boshpana topdi."
@@ -1277,6 +1315,7 @@
       "g": "n",
       "st": "затопле́ние",
       "tr": "suv bosishi",
+      "en": "flooding",
       "a1": [
         "После ливня было затопление улиц.",
         "Jaladan keyin ko'chalarni suv bosdi."
@@ -1310,6 +1349,7 @@
       "g": "f",
       "st": "да́мба",
       "tr": "damba, to'g'on",
+      "en": "dam, dike",
       "a1": [
         "Дамба защищает город.",
         "Damba shaharni himoya qiladi."
@@ -1345,6 +1385,7 @@
       "g": "m",
       "st": "неурожа́й",
       "tr": "hosilsizlik",
+      "en": "crop failure",
       "a1": [
         "Из-за засухи был неурожай.",
         "Qurg'oqchilik tufayli hosil bo'lmadi."
@@ -1380,6 +1421,7 @@
       "g": "n",
       "st": "восстановле́ние",
       "tr": "tiklash, qayta qurish",
+      "en": "reconstruction, recovery",
       "a1": [
         "Восстановление города идёт медленно.",
         "Shaharni tiklash sekin ketyapti."
@@ -1412,6 +1454,7 @@
       "p": "phrase",
       "st": "гуманита́рная по́мощь",
       "tr": "insonparvarlik yordami",
+      "en": "humanitarian aid",
       "a1": [
         "Пострадавшие получили гуманитарную помощь.",
         "Jabrlanganlar insonparvarlik yordamini oldi."
@@ -1444,6 +1487,7 @@
       "p": "adjective",
       "st": "климати́ческий",
       "tr": "iqlimga oid, iqlim …",
+      "en": "climatic, climate",
       "a1": [
         "Это климатическая проблема.",
         "Bu iqlim muammosi."
@@ -1476,6 +1520,7 @@
       "p": "adjective",
       "st": "экстрема́льный",
       "tr": "ekstremal, haddan tashqari",
+      "en": "extreme",
       "a1": [
         "Экстремальная жара опасна.",
         "Haddan tashqari issiq xavfli."
@@ -1508,6 +1553,7 @@
       "p": "adjective",
       "st": "анома́льный",
       "tr": "g'ayrioddiy, anomal",
+      "en": "abnormal",
       "a1": [
         "Летом была аномальная жара.",
         "Yozda g'ayrioddiy issiq bo'ldi."
@@ -1540,6 +1586,7 @@
       "p": "adjective",
       "st": "зно́йный",
       "tr": "jazirama, o'ta issiq",
+      "en": "sweltering",
       "a1": [
         "Был знойный день.",
         "Jazirama kun edi."
@@ -1572,6 +1619,7 @@
       "p": "adjective",
       "st": "разруши́тельный",
       "tr": "vayronkor",
+      "en": "destructive",
       "a1": [
         "Ураган был разрушительный.",
         "Dovul vayronkor edi."
@@ -1604,6 +1652,7 @@
       "p": "adjective",
       "st": "сейсми́ческий",
       "tr": "seysmik",
+      "en": "seismic",
       "a1": [
         "Ташкент — сейсмическая зона.",
         "Toshkent — seysmik hudud."
@@ -1636,6 +1685,7 @@
       "p": "verb",
       "st": "пересо́хнуть",
       "tr": "qurib qolmoq",
+      "en": "to dry up",
       "a1": [
         "Летом река пересохла.",
         "Yozda daryo qurib qoldi."
@@ -1687,6 +1737,7 @@
       "p": "verb",
       "st": "бушева́ть",
       "tr": "avj olmoq, qutirmoq (bo'ron)",
+      "en": "to rage",
       "a1": [
         "На море бушует шторм.",
         "Dengizda shtorm avj olyapti."
@@ -1738,6 +1789,7 @@
       "p": "verb",
       "st": "трясти́сь",
       "tr": "silkinmoq, titramoq",
+      "en": "to shake",
       "a1": [
         "Весь дом трясётся.",
         "Butun uy silkinyapti."
@@ -1789,6 +1841,7 @@
       "p": "verb",
       "st": "ру́хнуть",
       "tr": "qulab tushmoq",
+      "en": "to collapse",
       "a1": [
         "Старый мост рухнул.",
         "Eski ko'prik qulab tushdi."
@@ -1840,6 +1893,7 @@
       "p": "verb",
       "st": "уничто́жить",
       "tr": "yo'q qilmoq",
+      "en": "to destroy",
       "a1": [
         "Пожар уничтожил лес.",
         "Yong'in o'rmonni yo'q qildi."
@@ -1891,6 +1945,7 @@
       "p": "verb",
       "st": "предсказа́ть",
       "tr": "oldindan aytmoq, bashorat qilmoq",
+      "en": "to predict",
       "a1": [
         "Синоптик предсказал бурю.",
         "Sinoptik bo'ronni oldindan aytdi."
@@ -1943,6 +1998,7 @@
       "g": "m",
       "st": "сейсмо́лог",
       "tr": "seysmolog",
+      "en": "seismologist",
       "a1": [
         "Сейсмолог изучает землетрясения.",
         "Seysmolog zilzilalarni o'rganadi."
@@ -1975,6 +2031,7 @@
       "p": "adjective",
       "st": "сейсмосто́йкий",
       "tr": "zilzilabardosh",
+      "en": "earthquake-proof",
       "a1": [
         "Это сейсмостойкий дом.",
         "Bu zilzilabardosh uy."
@@ -2008,6 +2065,7 @@
       "g": "f",
       "st": "магниту́да",
       "tr": "magnituda (zilzila kuchi)",
+      "en": "magnitude",
       "a1": [
         "Магнитуда землетрясения была пять.",
         "Zilzila magnitudasi besh edi."
@@ -2041,6 +2099,7 @@
       "g": "m",
       "st": "афтершо́к",
       "tr": "takroriy silkinish (zilziladan keyin)",
+      "en": "aftershock",
       "a1": [
         "Ночью был ещё один афтершок.",
         "Kechasi yana bitta takroriy silkinish bo'ldi."
@@ -2073,6 +2132,7 @@
       "p": "phrase",
       "st": "подзе́мный толчо́к",
       "tr": "yer osti silkinishi",
+      "en": "tremor",
       "a1": [
         "Ночью был подземный толчок.",
         "Kechasi yer silkindi."
@@ -2105,6 +2165,7 @@
       "p": "phrase",
       "st": "де́йствующий вулка́н",
       "tr": "faol vulqon",
+      "en": "active volcano",
       "a1": [
         "Это действующий вулкан.",
         "Bu faol vulqon."
@@ -2137,6 +2198,7 @@
       "p": "adjective",
       "st": "вулкани́ческий",
       "tr": "vulqon …, vulqonga oid",
+      "en": "volcanic",
       "a1": [
         "Это вулканический остров.",
         "Bu vulqon oroli."
@@ -2169,6 +2231,7 @@
       "p": "phrase",
       "st": "урага́нный ве́тер",
       "tr": "dovul shamoli",
+      "en": "hurricane-force wind",
       "a1": [
         "Дул ураганный ветер.",
         "Dovul shamoli esdi."
@@ -2201,6 +2264,7 @@
       "p": "phrase",
       "st": "штормово́е предупрежде́ние",
       "tr": "bo'ron haqida ogohlantirish",
+      "en": "storm warning",
       "a1": [
         "Сегодня штормовое предупреждение.",
         "Bugun bo'ron haqida ogohlantirish bor."
@@ -2233,6 +2297,7 @@
       "p": "phrase",
       "st": "сне́жная бу́ря",
       "tr": "qor bo'roni",
+      "en": "snowstorm, blizzard",
       "a1": [
         "Вчера была снежная буря.",
         "Kecha qor bo'roni bo'ldi."
@@ -2265,6 +2330,7 @@
       "p": "phrase",
       "st": "ледя́ной дождь",
       "tr": "muzli yomg'ir",
+      "en": "freezing rain",
       "a1": [
         "Ночью шёл ледяной дождь.",
         "Kechasi muzli yomg'ir yog'di."
@@ -2297,6 +2363,7 @@
       "p": "phrase",
       "st": "песча́ная бу́ря",
       "tr": "qum bo'roni",
+      "en": "sandstorm",
       "a1": [
         "В пустыне была песчаная буря.",
         "Cho'lda qum bo'roni bo'ldi."
@@ -2329,6 +2396,7 @@
       "p": "phrase",
       "st": "у́ровень воды́",
       "tr": "suv sathi",
+      "en": "water level",
       "a1": [
         "Уровень воды в реке растёт.",
         "Daryoda suv sathi ko'tarilyapti."
@@ -2361,6 +2429,7 @@
       "p": "phrase",
       "st": "вы́йти из берего́в",
       "tr": "qirg'oqdan toshmoq",
+      "en": "to overflow its banks",
       "a1": [
         "Река вышла из берегов.",
         "Daryo qirg'oqlaridan toshdi."
@@ -2394,6 +2463,7 @@
       "g": "m",
       "st": "разли́в",
       "tr": "daryo toshishi",
+      "en": "river overflow",
       "a1": [
         "Весной был большой разлив реки.",
         "Bahorda daryo qattiq toshdi."
@@ -2427,6 +2497,7 @@
       "g": "n",
       "st": "полово́дье",
       "tr": "bahorgi toshqin",
+      "en": "spring flood",
       "a1": [
         "Весной начинается половодье.",
         "Bahorda toshqin boshlanadi."
@@ -2462,6 +2533,7 @@
       "g": "n",
       "st": "подтопле́ние",
       "tr": "suv bosishi (qisman)",
+      "en": "partial flooding",
       "a1": [
         "В селе подтопление домов.",
         "Qishloqda uylarni suv bosgan."
@@ -2494,6 +2566,7 @@
       "p": "phrase",
       "st": "нехва́тка воды́",
       "tr": "suv tanqisligi",
+      "en": "water shortage",
       "a1": [
         "В регионе нехватка воды.",
         "Hududda suv tanqisligi bor."
@@ -2526,6 +2599,7 @@
       "p": "phrase",
       "st": "сре́дняя температу́ра",
       "tr": "o'rtacha harorat",
+      "en": "average temperature",
       "a1": [
         "Средняя температура растёт.",
         "O'rtacha harorat ko'tarilyapti."
@@ -2558,6 +2632,7 @@
       "p": "phrase",
       "st": "реко́рдная жара́",
       "tr": "rekord darajadagi issiq",
+      "en": "record heat",
       "a1": [
         "В июле была рекордная жара.",
         "Iyulda rekord darajadagi issiq bo'ldi."
@@ -2590,6 +2665,7 @@
       "p": "adjective",
       "st": "реко́рдный",
       "tr": "rekord, eng yuqori",
+      "en": "record",
       "a1": [
         "Это рекордный холод.",
         "Bu rekord darajadagi sovuq."
@@ -2623,6 +2699,7 @@
       "g": "f",
       "st": "анома́лия",
       "tr": "anomaliya, g'ayrioddiy hodisa",
+      "en": "anomaly",
       "a1": [
         "Такая жара — это аномалия.",
         "Bunday issiq — bu anomaliya."
@@ -2655,6 +2732,7 @@
       "p": "adjective",
       "st": "континента́льный",
       "tr": "kontinental",
+      "en": "continental",
       "a1": [
         "Здесь континентальный климат.",
         "Bu yerda kontinental iqlim."
@@ -2687,6 +2765,7 @@
       "p": "adjective",
       "st": "субтропи́ческий",
       "tr": "subtropik",
+      "en": "subtropical",
       "a1": [
         "Это субтропический климат.",
         "Bu subtropik iqlim."
@@ -2719,6 +2798,7 @@
       "p": "adjective",
       "st": "аркти́ческий",
       "tr": "arktika …, arktik",
+      "en": "arctic",
       "a1": [
         "Пришёл арктический холод.",
         "Arktika sovug'i keldi."
@@ -2751,6 +2831,7 @@
       "p": "phrase",
       "st": "мя́гкий кли́мат",
       "tr": "yumshoq iqlim",
+      "en": "mild climate",
       "a1": [
         "У моря мягкий климат.",
         "Dengiz bo'yida iqlim yumshoq."
@@ -2783,6 +2864,7 @@
       "p": "adjective",
       "st": "суро́вый",
       "tr": "qattiq, og'ir (iqlim)",
+      "en": "harsh, severe",
       "a1": [
         "В Сибири суровый климат.",
         "Sibirda iqlim qattiq."
@@ -2817,6 +2899,7 @@
       "p": "phrase",
       "st": "климати́ческий по́яс",
       "tr": "iqlim mintaqasi",
+      "en": "climate zone",
       "a1": [
         "Мы живём в умеренном климатическом поясе.",
         "Biz mo'tadil iqlim mintaqasida yashaymiz."
@@ -2850,6 +2933,7 @@
       "g": "f",
       "st": "духота́",
       "tr": "dim, bo'g'iq havo",
+      "en": "stuffiness, sultriness",
       "a1": [
         "В городе ужасная духота.",
         "Shaharda havo juda dim."
@@ -2882,6 +2966,7 @@
       "p": "phrase",
       "st": "теплово́й уда́р",
       "tr": "issiq urishi",
+      "en": "heatstroke",
       "a1": [
         "В жару легко получить тепловой удар.",
         "Jaziramada issiq urishi oson."
@@ -2915,6 +3000,7 @@
       "g": "n",
       "st": "обмороже́ние",
       "tr": "sovuq urishi (tanani)",
+      "en": "frostbite",
       "a1": [
         "У него обморожение рук.",
         "Uning qo'llarini sovuq urgan."
@@ -2947,6 +3033,7 @@
       "p": "phrase",
       "st": "ве́чная мерзлота́",
       "tr": "abadiy muzlik (yer)",
+      "en": "permafrost",
       "a1": [
         "На севере вечная мерзлота.",
         "Shimolda abadiy muzlagan yer bor."
@@ -2979,6 +3066,7 @@
       "p": "phrase",
       "st": "леднико́вый пери́од",
       "tr": "muzlik davri",
+      "en": "ice age",
       "a1": [
         "Ледниковый период был давно.",
         "Muzlik davri ancha oldin bo'lgan."
@@ -3012,6 +3100,7 @@
       "g": "n",
       "st": "та́яние",
       "tr": "erish",
+      "en": "melting",
       "a1": [
         "Таяние ледников — большая проблема.",
         "Muzliklarning erishi — katta muammo."
@@ -3044,6 +3133,7 @@
       "p": "phrase",
       "st": "спаса́тельная опера́ция",
       "tr": "qutqaruv operatsiyasi",
+      "en": "rescue operation",
       "a1": [
         "Спасательная операция идёт второй день.",
         "Qutqaruv operatsiyasi ikkinchi kun davom etyapti."
@@ -3076,6 +3166,7 @@
       "p": "phrase",
       "st": "пала́точный ла́герь",
       "tr": "chodir lageri",
+      "en": "tent camp",
       "a1": [
         "Люди живут в палаточном лагере.",
         "Odamlar chodir lagerida yashashyapti."
@@ -3109,6 +3200,7 @@
       "g": "pl",
       "st": "после́дствия",
       "tr": "oqibatlar",
+      "en": "consequences, aftermath",
       "a1": [
         "Последствия урагана очень серьёзные.",
         "Dovul oqibatlari juda jiddiy."
@@ -3141,6 +3233,7 @@
       "p": "phrase",
       "st": "трево́жный чемода́нчик",
       "tr": "favqulodda holat sumkasi",
+      "en": "emergency bag, go-bag",
       "a1": [
         "Дома у нас есть тревожный чемоданчик.",
         "Uyda bizning favqulodda holat sumkamiz bor."
@@ -3174,6 +3267,7 @@
       "g": "f",
       "st": "метеоста́нция",
       "tr": "meteostansiya, ob-havo stansiyasi",
+      "en": "weather station",
       "a1": [
         "Метеостанция стоит в горах.",
         "Meteostansiya tog'da joylashgan."
@@ -3206,6 +3300,7 @@
       "p": "adjective",
       "st": "катастрофи́ческий",
       "tr": "halokatli, falokatli",
+      "en": "catastrophic",
       "a1": [
         "Засуха была катастрофическая.",
         "Qurg'oqchilik halokatli edi."
@@ -3238,6 +3333,7 @@
       "p": "adjective",
       "st": "штормово́й",
       "tr": "shtormli, bo'ronli",
+      "en": "stormy, storm",
       "a1": [
         "Дул штормовой ветер.",
         "Bo'ronli shamol esdi."
@@ -3270,6 +3366,7 @@
       "p": "verb",
       "st": "изверга́ться",
       "tr": "otilmoq (vulqon)",
+      "en": "to erupt",
       "a1": [
         "Вулкан извергается уже неделю.",
         "Vulqon bir haftadan beri otilyapti."
@@ -3321,6 +3418,7 @@
       "p": "verb",
       "st": "повали́ть",
       "tr": "qulatmoq, yiqitmoq",
+      "en": "to knock down, to topple",
       "a1": [
         "Ветер повалил деревья.",
         "Shamol daraxtlarni qulatdi."
@@ -3372,6 +3470,7 @@
       "p": "verb",
       "st": "обру́шиться",
       "tr": "qulab tushmoq",
+      "en": "to collapse, to cave in",
       "a1": [
         "Крыша дома обрушилась.",
         "Uyning tomi qulab tushdi."
@@ -3423,6 +3522,7 @@
       "p": "verb",
       "st": "ру́шиться",
       "tr": "qulamoq, buzilmoq",
+      "en": "to crumble, to fall apart",
       "a1": [
         "Старые дома рушатся.",
         "Eski uylar qulayapti."
@@ -3474,6 +3574,7 @@
       "p": "verb",
       "st": "пересыха́ть",
       "tr": "qurib qolmoq",
+      "en": "to dry up",
       "a1": [
         "Летом озеро пересыхает.",
         "Yozda ko'l qurib qoladi."
@@ -3525,6 +3626,7 @@
       "p": "verb",
       "st": "тре́скаться",
       "tr": "yorilmoq",
+      "en": "to crack",
       "a1": [
         "От жары земля трескается.",
         "Issiqdan yer yorilyapti."
@@ -3576,6 +3678,7 @@
       "p": "verb",
       "st": "перегре́ться",
       "tr": "qizib ketmoq",
+      "en": "to overheat",
       "a1": [
         "Ребёнок перегрелся на жаре.",
         "Bola jaziramada qizib ketdi."
@@ -3627,6 +3730,7 @@
       "p": "verb",
       "st": "эвакуи́роваться",
       "tr": "evakuatsiya qilinmoq",
+      "en": "to evacuate",
       "a1": [
         "Жители быстро эвакуировались.",
         "Aholi tezda evakuatsiya qilindi."
@@ -3678,6 +3782,7 @@
       "p": "verb",
       "st": "прогнози́ровать",
       "tr": "bashorat qilmoq",
+      "en": "to forecast",
       "a1": [
         "Синоптики прогнозируют сильную жару.",
         "Sinoptiklar kuchli issiqni bashorat qilishyapti."
@@ -3729,6 +3834,7 @@
       "p": "verb",
       "st": "разбушева́ться",
       "tr": "avjiga chiqmoq (bo'ron)",
+      "en": "to break out (storm), to start raging",
       "a1": [
         "Ночью разбушевалась буря.",
         "Kechasi bo'ron avjiga chiqdi."
@@ -3780,6 +3886,7 @@
       "p": "verb",
       "st": "ути́хнуть",
       "tr": "tinchimoq, bosilmoq",
+      "en": "to die down, to subside",
       "a1": [
         "К утру буря утихла.",
         "Tongga borib bo'ron bosildi."
@@ -3831,6 +3938,7 @@
       "p": "verb",
       "st": "надвига́ться",
       "tr": "yaqinlashib kelmoq",
+      "en": "to approach, to loom",
       "a1": [
         "На город надвигается буря.",
         "Shaharga bo'ron yaqinlashib kelyapti."
@@ -3883,35 +3991,41 @@
       "p": "noun",
       "g": "m",
       "st": "штиль",
-      "tr": "shtil, dengizdagi sokinlik"
+      "tr": "shtil, dengizdagi sokinlik",
+      "en": "dead calm"
     },
     "наводнение": {
       "p": "noun",
       "g": "n",
       "st": "наводне́ние",
-      "tr": "toshqin, suv toshqini"
+      "tr": "toshqin, suv toshqini",
+      "en": "flood"
     },
     "жара": {
       "p": "noun",
       "g": "f",
       "st": "жара́",
-      "tr": "issiq, jazirama"
+      "tr": "issiq, jazirama",
+      "en": "heat, heat wave"
     },
     "сухой": {
       "p": "adjective",
       "st": "сухо́й",
-      "tr": "quruq"
+      "tr": "quruq",
+      "en": "dry"
     },
     "мягкий": {
       "p": "adjective",
       "st": "мя́гкий",
-      "tr": "yumshoq"
+      "tr": "yumshoq",
+      "en": "mild, soft"
     },
     "урожай": {
       "p": "noun",
       "g": "m",
       "st": "урожа́й",
-      "tr": "hosil"
+      "tr": "hosil",
+      "en": "harvest"
     }
   }
 }

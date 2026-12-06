@@ -10,6 +10,7 @@
       "g": "m",
       "st": "сад",
       "tr": "bog'",
+      "en": "garden, orchard",
       "a1": [
         "У нас красивый сад.",
         "Bizning chiroyli bog'imiz bor."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "садо́вник",
       "tr": "bog'bon",
+      "en": "gardener",
       "a1": [
         "Садовник поливает цветы.",
         "Bog'bon gullarni sug'oryapti."
@@ -78,6 +80,7 @@
       "g": "m",
       "st": "садо́вод",
       "tr": "bog'bon, bog'dorchi",
+      "en": "fruit grower, horticulturist",
       "a1": [
         "Мой дед — опытный садовод.",
         "Bobom tajribali bog'bon."
@@ -113,6 +116,7 @@
       "g": "n",
       "st": "садо́водство",
       "tr": "bog'dorchilik",
+      "en": "gardening, horticulture",
       "a1": [
         "Садоводство — его хобби.",
         "Bog'dorchilik — uning sevimli mashg'uloti."
@@ -146,6 +150,7 @@
       "g": "f",
       "st": "гря́дка",
       "tr": "jo'yak, pol",
+      "en": "garden bed",
       "a1": [
         "Морковь растёт на грядке.",
         "Sabzi jo'yakda o'syapti."
@@ -179,6 +184,7 @@
       "g": "f",
       "st": "клу́мба",
       "tr": "gulzor (gul ekilgan joy)",
+      "en": "flower bed",
       "a1": [
         "Перед домом большая клумба.",
         "Uy oldida katta gulzor bor."
@@ -214,6 +220,7 @@
       "g": "m",
       "st": "цветни́к",
       "tr": "gulzor",
+      "en": "flower garden",
       "a1": [
         "В саду красивый цветник.",
         "Bog'da chiroyli gulzor bor."
@@ -249,6 +256,7 @@
       "g": "f",
       "st": "оранжере́я",
       "tr": "oranjereya, gulxona",
+      "en": "conservatory, orangery",
       "a1": [
         "В оранжерее растут орхидеи.",
         "Oranjereyada orxideyalar o'sadi."
@@ -284,6 +292,7 @@
       "g": "f",
       "st": "тепли́ца",
       "tr": "issiqxona",
+      "en": "greenhouse",
       "a1": [
         "Помидоры растут в теплице.",
         "Pomidorlar issiqxonada o'sadi."
@@ -319,6 +328,7 @@
       "g": "f",
       "st": "расса́да",
       "tr": "ko'chat (sabzavot, gul)",
+      "en": "seedlings",
       "a1": [
         "Мама купила рассаду.",
         "Onam ko'chat sotib oldi."
@@ -352,6 +362,7 @@
       "g": "m",
       "st": "са́женец",
       "tr": "nihol, ko'chat (daraxt)",
+      "en": "sapling",
       "a1": [
         "Мы купили саженец яблони.",
         "Biz olma nihol sotib oldik."
@@ -385,6 +396,7 @@
       "g": "n",
       "st": "се́мя",
       "tr": "urug'",
+      "en": "seed",
       "a1": [
         "Посади семя в землю.",
         "Urug'ni yerga ek."
@@ -418,6 +430,7 @@
       "g": "m",
       "st": "росто́к",
       "tr": "maysa, nish",
+      "en": "sprout",
       "a1": [
         "Из земли появился росток.",
         "Yerdan maysa chiqdi."
@@ -451,6 +464,7 @@
       "g": "m",
       "st": "буто́н",
       "tr": "g'uncha",
+      "en": "bud",
       "a1": [
         "Бутон розы ещё закрыт.",
         "Atirgul g'unchasi hali yopiq."
@@ -484,6 +498,7 @@
       "g": "m",
       "st": "лепесто́к",
       "tr": "gulbarg",
+      "en": "petal",
       "a1": [
         "У ромашки белые лепестки.",
         "Moychechakning gulbarglari oq."
@@ -517,6 +532,7 @@
       "g": "m",
       "st": "сте́бель",
       "tr": "poya",
+      "en": "stem",
       "a1": [
         "У розы длинный стебель.",
         "Atirgulning poyasi uzun."
@@ -550,6 +566,7 @@
       "g": "m",
       "st": "ко́рень",
       "tr": "ildiz",
+      "en": "root",
       "a1": [
         "У дерева глубокие корни.",
         "Daraxtning ildizlari chuqur."
@@ -583,6 +600,7 @@
       "g": "f",
       "st": "ве́тка",
       "tr": "shox, novda",
+      "en": "branch",
       "a1": [
         "Птица сидит на ветке.",
         "Qush shoxda o'tiribdi."
@@ -616,6 +634,7 @@
       "g": "m",
       "st": "ствол",
       "tr": "tana (daraxt tanasi)",
+      "en": "trunk (of a tree)",
       "a1": [
         "У дуба толстый ствол.",
         "Emanning tanasi yo'g'on."
@@ -649,6 +668,7 @@
       "g": "f",
       "st": "кро́на",
       "tr": "shox-shabba",
+      "en": "crown (of a tree)",
       "a1": [
         "У липы густая крона.",
         "Jo'kaning shox-shabbasi qalin."
@@ -682,6 +702,7 @@
       "g": "f",
       "st": "кора́",
       "tr": "po'stloq",
+      "en": "bark",
       "a1": [
         "У берёзы белая кора.",
         "Qayinning po'stlog'i oq."
@@ -715,6 +736,7 @@
       "g": "m",
       "st": "пень",
       "tr": "to'nka",
+      "en": "stump",
       "a1": [
         "Это старый пень.",
         "Bu eski to'nka."
@@ -748,6 +770,7 @@
       "g": "f",
       "st": "ши́шка",
       "tr": "qubba (qarag'ay mevasi)",
+      "en": "cone (pine)",
       "a1": [
         "Под сосной лежат шишки.",
         "Qarag'ay tagida qubbalar yotibdi."
@@ -781,6 +804,7 @@
       "g": "m",
       "st": "жёлудь",
       "tr": "eman yong'og'i",
+      "en": "acorn",
       "a1": [
         "Белка нашла жёлудь.",
         "Olmaxon eman yong'og'ini topdi."
@@ -814,6 +838,7 @@
       "g": "f",
       "st": "хво́я",
       "tr": "igna barglar",
+      "en": "needles (conifer)",
       "a1": [
         "У ели зелёная хвоя.",
         "Qoraqarag'ayning igna barglari yashil."
@@ -847,6 +872,7 @@
       "g": "m",
       "st": "куст",
       "tr": "buta",
+      "en": "bush",
       "a1": [
         "У дома растёт куст.",
         "Uy yonida buta o'syapti."
@@ -880,6 +906,7 @@
       "g": "m",
       "st": "куста́рник",
       "tr": "butazor, butalar",
+      "en": "shrubs, shrubbery",
       "a1": [
         "Вдоль забора растёт кустарник.",
         "Devor bo'ylab butalar o'sadi."
@@ -913,6 +940,7 @@
       "g": "m",
       "st": "дуб",
       "tr": "eman",
+      "en": "oak",
       "a1": [
         "Дуб — сильное дерево.",
         "Eman — kuchli daraxt."
@@ -946,6 +974,7 @@
       "g": "f",
       "st": "берёза",
       "tr": "qayin",
+      "en": "birch",
       "a1": [
         "Берёза — символ России.",
         "Qayin — Rossiya ramzi."
@@ -979,6 +1008,7 @@
       "g": "f",
       "st": "сосна́",
       "tr": "qarag'ay",
+      "en": "pine",
       "a1": [
         "Сосна высокая и зелёная.",
         "Qarag'ay baland va yashil."
@@ -1012,6 +1042,7 @@
       "g": "f",
       "st": "ель",
       "tr": "qoraqarag'ay, archa",
+      "en": "spruce, fir",
       "a1": [
         "Ель зелёная даже зимой.",
         "Qoraqarag'ay qishda ham yashil."
@@ -1045,6 +1076,7 @@
       "g": "m",
       "st": "клён",
       "tr": "zarang",
+      "en": "maple",
       "a1": [
         "Осенью клён красный.",
         "Kuzda zarang qizil bo'ladi."
@@ -1078,6 +1110,7 @@
       "g": "m",
       "st": "то́поль",
       "tr": "terak",
+      "en": "poplar",
       "a1": [
         "У дороги растут тополя.",
         "Yo'l bo'yida teraklar o'sadi."
@@ -1111,6 +1144,7 @@
       "g": "f",
       "st": "и́ва",
       "tr": "tol",
+      "en": "willow",
       "a1": [
         "Ива растёт у реки.",
         "Tol daryo bo'yida o'sadi."
@@ -1144,6 +1178,7 @@
       "g": "f",
       "st": "ли́па",
       "tr": "jo'ka",
+      "en": "linden",
       "a1": [
         "Липа цветёт летом.",
         "Jo'ka yozda gullaydi."
@@ -1177,6 +1212,7 @@
       "g": "m",
       "st": "кашта́н",
       "tr": "kashtan",
+      "en": "chestnut tree",
       "a1": [
         "В парке растут каштаны.",
         "Bog'da kashtanlar o'sadi."
@@ -1210,6 +1246,7 @@
       "g": "f",
       "st": "чина́ра",
       "tr": "chinor",
+      "en": "plane tree",
       "a1": [
         "Старая чинара стоит у мечети.",
         "Keksa chinor masjid yonida turibdi."
@@ -1243,6 +1280,7 @@
       "g": "f",
       "st": "ака́ция",
       "tr": "akatsiya",
+      "en": "acacia",
       "a1": [
         "Акация цветёт в мае.",
         "Akatsiya mayda gullaydi."
@@ -1276,6 +1314,7 @@
       "g": "f",
       "st": "па́льма",
       "tr": "palma",
+      "en": "palm tree",
       "a1": [
         "Пальма растёт на юге.",
         "Palma janubda o'sadi."
@@ -1309,6 +1348,7 @@
       "g": "m",
       "st": "кипари́с",
       "tr": "sarv",
+      "en": "cypress",
       "a1": [
         "Кипарис высокий и стройный.",
         "Sarv baland va tik."
@@ -1342,6 +1382,7 @@
       "g": "f",
       "st": "я́блоня",
       "tr": "olma daraxti",
+      "en": "apple tree",
       "a1": [
         "Яблоня цветёт весной.",
         "Olma daraxti bahorda gullaydi."
@@ -1375,6 +1416,7 @@
       "g": "m",
       "st": "туто́вник",
       "tr": "tut daraxti",
+      "en": "mulberry tree",
       "a1": [
         "Во дворе растёт тутовник.",
         "Hovlida tut daraxti o'sadi."
@@ -1410,6 +1452,7 @@
       "g": "m",
       "st": "бамбу́к",
       "tr": "bambuk",
+      "en": "bamboo",
       "a1": [
         "Бамбук растёт очень быстро.",
         "Bambuk juda tez o'sadi."
@@ -1443,6 +1486,7 @@
       "g": "m",
       "st": "плющ",
       "tr": "pechak, chirmoviq",
+      "en": "ivy",
       "a1": [
         "Плющ растёт на стене.",
         "Pechak devorda o'sadi."
@@ -1476,6 +1520,7 @@
       "g": "m",
       "st": "мох",
       "tr": "yo'sin, mox",
+      "en": "moss",
       "a1": [
         "На камне растёт мох.",
         "Toshda yo'sin o'syapti."
@@ -1509,6 +1554,7 @@
       "g": "f",
       "st": "ро́ща",
       "tr": "daraxtzor, kichik o'rmon",
+      "en": "grove",
       "a1": [
         "За селом есть берёзовая роща.",
         "Qishloq ortida qayinzor bor."
@@ -1542,6 +1588,7 @@
       "g": "f",
       "st": "алле́я",
       "tr": "xiyobon",
+      "en": "avenue, tree-lined path",
       "a1": [
         "Мы гуляем по аллее.",
         "Biz xiyobonda sayr qilyapmiz."
@@ -1575,6 +1622,7 @@
       "g": "m",
       "st": "газо́н",
       "tr": "maysazor, gazon",
+      "en": "lawn",
       "a1": [
         "Не ходи по газону!",
         "Maysazorda yurma!"
@@ -1608,6 +1656,7 @@
       "g": "m",
       "st": "сорня́к",
       "tr": "begona o't",
+      "en": "weed",
       "a1": [
         "В огороде много сорняков.",
         "Polizda begona o'tlar ko'p."
@@ -1641,6 +1690,7 @@
       "g": "n",
       "st": "расте́ние",
       "tr": "o'simlik",
+      "en": "plant",
       "a1": [
         "Растению нужна вода.",
         "O'simlikka suv kerak."
@@ -1674,6 +1724,7 @@
       "g": "n",
       "st": "цвете́ние",
       "tr": "gullash",
+      "en": "blooming",
       "a1": [
         "Весной начинается цветение.",
         "Bahorda gullash boshlanadi."
@@ -1707,6 +1758,7 @@
       "g": "f",
       "st": "пыльца́",
       "tr": "gulchang",
+      "en": "pollen",
       "a1": [
         "Пчёлы собирают пыльцу.",
         "Asalarilar gulchang yig'adi."
@@ -1740,6 +1792,7 @@
       "g": "m",
       "st": "шип",
       "tr": "tikan",
+      "en": "thorn",
       "a1": [
         "У розы есть шипы.",
         "Atirgulning tikanlari bor."
@@ -1773,6 +1826,7 @@
       "g": "m",
       "st": "вено́к",
       "tr": "gulchambar",
+      "en": "wreath",
       "a1": [
         "Девочка сделала венок.",
         "Qizcha gulchambar yasadi."
@@ -1806,6 +1860,7 @@
       "g": "m",
       "st": "горшо́к",
       "tr": "tuvak",
+      "en": "flowerpot",
       "a1": [
         "Цветок стоит в горшке.",
         "Gul tuvakda turibdi."
@@ -1839,6 +1894,7 @@
       "g": "f",
       "st": "ле́йка",
       "tr": "leyka, suv sepgich",
+      "en": "watering can",
       "a1": [
         "Возьми лейку и полей цветы.",
         "Leykani ol va gullarni sug'or."
@@ -1872,6 +1928,7 @@
       "g": "m",
       "st": "шланг",
       "tr": "shlang",
+      "en": "hose",
       "a1": [
         "Папа поливает сад из шланга.",
         "Dadam bog'ni shlangdan sug'oryapti."
@@ -1905,6 +1962,7 @@
       "g": "pl",
       "st": "гра́бли",
       "tr": "xaskash, tirma",
+      "en": "rake",
       "a1": [
         "Собери листья граблями.",
         "Barglarni xaskash bilan yig'."
@@ -1938,6 +1996,7 @@
       "g": "f",
       "st": "лопа́та",
       "tr": "belkurak",
+      "en": "shovel, spade",
       "a1": [
         "Дед копает землю лопатой.",
         "Bobom yerni belkurak bilan qazyapti."
@@ -1971,6 +2030,7 @@
       "g": "f",
       "st": "бесе́дка",
       "tr": "shiypon",
+      "en": "gazebo",
       "a1": [
         "Мы пьём чай в беседке.",
         "Biz shiyponda choy ichamiz."
@@ -2004,6 +2064,7 @@
       "g": "f",
       "st": "ро́за",
       "tr": "atirgul",
+      "en": "rose",
       "a1": [
         "Я подарила маме розу.",
         "Men onamga atirgul sovg'a qildim."
@@ -2037,6 +2098,7 @@
       "g": "m",
       "st": "тюльпа́н",
       "tr": "lola",
+      "en": "tulip",
       "a1": [
         "Весной цветут тюльпаны.",
         "Bahorda lolalar gullaydi."
@@ -2070,6 +2132,7 @@
       "g": "f",
       "st": "рома́шка",
       "tr": "moychechak",
+      "en": "daisy, chamomile",
       "a1": [
         "Ромашка — белый цветок.",
         "Moychechak — oq gul."
@@ -2103,6 +2166,7 @@
       "g": "f",
       "st": "ли́лия",
       "tr": "savsan, liliya",
+      "en": "lily",
       "a1": [
         "Лилия очень красивая.",
         "Savsan juda chiroyli."
@@ -2136,6 +2200,7 @@
       "g": "m",
       "st": "мак",
       "tr": "ko'knori, lolaqizg'aldoq",
+      "en": "poppy",
       "a1": [
         "В поле растут красные маки.",
         "Dalada qizil lolaqizg'aldoqlar o'sadi."
@@ -2169,6 +2234,7 @@
       "g": "m",
       "st": "подсо́лнух",
       "tr": "kungaboqar",
+      "en": "sunflower",
       "a1": [
         "Подсолнух любит солнце.",
         "Kungaboqar quyoshni yaxshi ko'radi."
@@ -2202,6 +2268,7 @@
       "g": "f",
       "st": "фиа́лка",
       "tr": "binafsha",
+      "en": "violet",
       "a1": [
         "На окне стоит фиалка.",
         "Derazada binafsha turibdi."
@@ -2235,6 +2302,7 @@
       "g": "f",
       "st": "сире́нь",
       "tr": "nastarin",
+      "en": "lilac",
       "a1": [
         "Сирень цветёт в мае.",
         "Nastarin mayda gullaydi."
@@ -2268,6 +2336,7 @@
       "g": "f",
       "st": "гвозди́ка",
       "tr": "chinnigul",
+      "en": "carnation",
       "a1": [
         "Он купил красные гвоздики.",
         "U qizil chinnigullar sotib oldi."
@@ -2301,6 +2370,7 @@
       "g": "m",
       "st": "нарци́сс",
       "tr": "nargis",
+      "en": "daffodil, narcissus",
       "a1": [
         "Нарцисс — весенний цветок.",
         "Nargis — bahor guli."
@@ -2334,6 +2404,7 @@
       "g": "m",
       "st": "ла́ндыш",
       "tr": "marvaridgul",
+      "en": "lily of the valley",
       "a1": [
         "Ландыш пахнет нежно.",
         "Marvaridgulning hidi nozik."
@@ -2367,6 +2438,7 @@
       "g": "m",
       "st": "одува́нчик",
       "tr": "qoqio't",
+      "en": "dandelion",
       "a1": [
         "Одуванчик жёлтый.",
         "Qoqio't sariq."
@@ -2400,6 +2472,7 @@
       "g": "m",
       "st": "василёк",
       "tr": "bo'tako'z",
+      "en": "cornflower",
       "a1": [
         "Василёк — синий цветок.",
         "Bo'tako'z — ko'k gul."
@@ -2433,6 +2506,7 @@
       "g": "m",
       "st": "пио́н",
       "tr": "pion, saflor",
+      "en": "peony",
       "a1": [
         "Пионы цветут в июне.",
         "Pionlar iyunda gullaydi."
@@ -2466,6 +2540,7 @@
       "g": "f",
       "st": "хризанте́ма",
       "tr": "xrizantema",
+      "en": "chrysanthemum",
       "a1": [
         "Осенью цветут хризантемы.",
         "Kuzda xrizantemalar gullaydi."
@@ -2499,6 +2574,7 @@
       "g": "m",
       "st": "ка́ктус",
       "tr": "kaktus",
+      "en": "cactus",
       "a1": [
         "Кактус пьёт мало воды.",
         "Kaktus kam suv ichadi."
@@ -2532,6 +2608,7 @@
       "g": "f",
       "st": "орхиде́я",
       "tr": "orxideya",
+      "en": "orchid",
       "a1": [
         "Орхидея стоит на окне.",
         "Orxideya derazada turibdi."
@@ -2565,6 +2642,7 @@
       "g": "m",
       "st": "жасми́н",
       "tr": "yasmin",
+      "en": "jasmine",
       "a1": [
         "Жасмин пахнет сладко.",
         "Yasminning hidi shirin."
@@ -2598,6 +2676,7 @@
       "g": "f",
       "st": "лава́нда",
       "tr": "lavanda",
+      "en": "lavender",
       "a1": [
         "Лаванда — фиолетовый цветок.",
         "Lavanda — binafsharang gul."
@@ -2631,6 +2710,7 @@
       "g": "f",
       "st": "гера́нь",
       "tr": "yorongul",
+      "en": "geranium",
       "a1": [
         "Бабушка любит герань.",
         "Buvim yorongulni yaxshi ko'radi."
@@ -2663,6 +2743,7 @@
       "p": "adjective",
       "st": "садо́вый",
       "tr": "bog' (sifat), bog'ga oid",
+      "en": "garden",
       "a1": [
         "Это садовый стол.",
         "Bu bog' stoli."
@@ -2695,6 +2776,7 @@
       "p": "adjective",
       "st": "цвето́чный",
       "tr": "gul (sifat)",
+      "en": "flower",
       "a1": [
         "Здесь цветочный магазин.",
         "Bu yerda gul do'koni bor."
@@ -2727,6 +2809,7 @@
       "p": "adjective",
       "st": "плодо́вый",
       "tr": "mevali",
+      "en": "fruit (tree)",
       "a1": [
         "Это плодовое дерево.",
         "Bu mevali daraxt."
@@ -2759,6 +2842,7 @@
       "p": "adjective",
       "st": "хво́йный",
       "tr": "igna bargli",
+      "en": "coniferous",
       "a1": [
         "Сосна — хвойное дерево.",
         "Qarag'ay — igna bargli daraxt."
@@ -2793,6 +2877,7 @@
       "p": "adjective",
       "st": "ли́ственный",
       "tr": "bargli",
+      "en": "deciduous",
       "a1": [
         "Дуб — лиственное дерево.",
         "Eman — bargli daraxt."
@@ -2827,6 +2912,7 @@
       "p": "adjective",
       "st": "вечнозелёный",
       "tr": "doim yashil",
+      "en": "evergreen",
       "a1": [
         "Ель — вечнозелёное дерево.",
         "Qoraqarag'ay — doim yashil daraxt."
@@ -2859,6 +2945,7 @@
       "p": "adjective",
       "st": "колю́чий",
       "tr": "tikanli",
+      "en": "prickly, thorny",
       "a1": [
         "Кактус очень колючий.",
         "Kaktus juda tikanli."
@@ -2891,6 +2978,7 @@
       "p": "adjective",
       "st": "души́стый",
       "tr": "xushbo'y",
+      "en": "fragrant",
       "a1": [
         "Сирень очень душистая.",
         "Nastarin juda xushbo'y."
@@ -2923,6 +3011,7 @@
       "p": "adjective",
       "st": "цвету́щий",
       "tr": "gullagan, gullayotgan",
+      "en": "blooming",
       "a1": [
         "Весной сад цветущий.",
         "Bahorda bog' gullagan bo'ladi."
@@ -2955,6 +3044,7 @@
       "p": "adjective",
       "st": "увя́дший",
       "tr": "so'lgan",
+      "en": "wilted",
       "a1": [
         "Выбрось увядшие цветы.",
         "So'lgan gullarni tashla."
@@ -2987,6 +3077,7 @@
       "p": "verb",
       "st": "поло́ть",
       "tr": "o'tamoq, begona o't yulmoq",
+      "en": "to weed",
       "a1": [
         "Бабушка полет грядки.",
         "Buvim jo'yaklarni o'tayapti."
@@ -3038,6 +3129,7 @@
       "p": "verb",
       "st": "прополо́ть",
       "tr": "o'tab chiqmoq",
+      "en": "to weed",
       "a1": [
         "Мы пропололи огород.",
         "Biz polizni o'tab chiqdik."
@@ -3089,6 +3181,7 @@
       "p": "verb",
       "st": "вы́расти",
       "tr": "o'smoq, o'sib chiqmoq",
+      "en": "to grow",
       "a1": [
         "Дерево выросло большое.",
         "Daraxt katta bo'lib o'sdi."
@@ -3140,6 +3233,7 @@
       "p": "verb",
       "st": "расцвести́",
       "tr": "gullamoq, gullab ketmoq",
+      "en": "to bloom",
       "a1": [
         "Роза расцвела вчера.",
         "Atirgul kecha gulladi."
@@ -3191,6 +3285,7 @@
       "p": "verb",
       "st": "вя́нуть",
       "tr": "so'limoq",
+      "en": "to wilt",
       "a1": [
         "Цветы вянут без воды.",
         "Gullar suvsiz so'liydi."
@@ -3242,6 +3337,7 @@
       "p": "verb",
       "st": "завя́нуть",
       "tr": "so'lib qolmoq",
+      "en": "to wilt",
       "a1": [
         "Розы уже завяли.",
         "Atirgullar allaqachon so'lib qoldi."
@@ -3293,6 +3389,7 @@
       "p": "verb",
       "st": "копа́ть",
       "tr": "qazimoq, chopmoq",
+      "en": "to dig",
       "a1": [
         "Папа копает грядку.",
         "Dadam jo'yak qazyapti."
@@ -3344,6 +3441,7 @@
       "p": "verb",
       "st": "вы́копать",
       "tr": "qazib olmoq",
+      "en": "to dig (up)",
       "a1": [
         "Мы выкопали яму.",
         "Biz chuqur qazidik."
@@ -3395,6 +3493,7 @@
       "p": "verb",
       "st": "распуска́ться",
       "tr": "ochilmoq (gul, barg)",
+      "en": "to open (of buds), to come out",
       "a1": [
         "Весной распускаются листья.",
         "Bahorda barglar ochiladi."
@@ -3446,6 +3545,7 @@
       "p": "verb",
       "st": "сруби́ть",
       "tr": "kesib tashlamoq (daraxt)",
+      "en": "to cut down (a tree)",
       "a1": [
         "Отец срубил старое дерево.",
         "Dadam eski daraxtni kesib tashladi."
@@ -3497,6 +3597,7 @@
       "p": "verb",
       "st": "подстрига́ть",
       "tr": "butamoq, qirqmoq",
+      "en": "to trim, to prune",
       "a1": [
         "Садовник подстригает кусты.",
         "Bog'bon butalarni butayapti."

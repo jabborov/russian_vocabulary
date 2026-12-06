@@ -10,6 +10,7 @@
       "g": "f",
       "st": "пала́та",
       "tr": "palata",
+      "en": "ward, hospital room",
       "a1": [
         "Моя палата на втором этаже.",
         "Mening palatam ikkinchi qavatda."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "опера́ция",
       "tr": "operatsiya, jarrohlik amaliyoti",
+      "en": "operation, surgery",
       "a1": [
         "Операция прошла хорошо.",
         "Operatsiya yaxshi o'tdi."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "хиру́рг",
       "tr": "jarroh",
+      "en": "surgeon",
       "a1": [
         "Хирург делает операцию.",
         "Jarroh operatsiya qilyapti."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "медбра́т",
       "tr": "hamshira (erkak)",
+      "en": "nurse (male)",
       "a1": [
         "Медбрат сделал укол.",
         "Erkak hamshira ukol qildi."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "пацие́нт",
       "tr": "bemor, patsiyent",
+      "en": "patient",
       "a1": [
         "Пациент ждёт врача.",
         "Bemor shifokorni kutyapti."
@@ -177,6 +182,7 @@
       "g": "m",
       "st": "рентге́н",
       "tr": "rentgen",
+      "en": "X-ray",
       "a1": [
         "Мне сделали рентген.",
         "Menga rentgen qilishdi."
@@ -210,6 +216,7 @@
       "g": "m",
       "st": "диа́гноз",
       "tr": "tashxis",
+      "en": "diagnosis",
       "a1": [
         "Какой у меня диагноз?",
         "Mening tashxisim qanday?"
@@ -243,6 +250,7 @@
       "g": "n",
       "st": "лече́ние",
       "tr": "davolash, davolanish",
+      "en": "treatment",
       "a1": [
         "Лечение помогает.",
         "Davolash yordam beryapti."
@@ -276,6 +284,7 @@
       "g": "f",
       "st": "ка́пельница",
       "tr": "tomchilatgich, kapelnitsa",
+      "en": "IV drip",
       "a1": [
         "Ему поставили капельницу.",
         "Unga tomchilatgich qo'yishdi."
@@ -309,6 +318,7 @@
       "g": "m",
       "st": "шприц",
       "tr": "shprits",
+      "en": "syringe",
       "a1": [
         "Медсестра взяла шприц.",
         "Hamshira shpritsni oldi."
@@ -342,6 +352,7 @@
       "g": "f",
       "st": "повя́зка",
       "tr": "bog'lam",
+      "en": "bandage, dressing",
       "a1": [
         "У него повязка на руке.",
         "Uning qo'lida bog'lam bor."
@@ -375,6 +386,7 @@
       "g": "f",
       "st": "регистрату́ра",
       "tr": "registratura, qabul bo'limi",
+      "en": "reception desk",
       "a1": [
         "Спросите в регистратуре.",
         "Registraturada so'rang."
@@ -408,6 +420,7 @@
       "g": "f",
       "st": "поликли́ника",
       "tr": "poliklinika",
+      "en": "outpatient clinic",
       "a1": [
         "Я иду в поликлинику.",
         "Men poliklinikaga boryapman."
@@ -441,6 +454,7 @@
       "g": "m",
       "st": "терапе́вт",
       "tr": "terapevt",
+      "en": "general practitioner, GP",
       "a1": [
         "Сначала идите к терапевту.",
         "Avval terapevtga boring."
@@ -474,6 +488,7 @@
       "g": "m",
       "st": "педиа́тр",
       "tr": "pediatr, bolalar shifokori",
+      "en": "pediatrician",
       "a1": [
         "Педиатр осмотрел ребёнка.",
         "Pediatr bolani ko'rikdan o'tkazdi."
@@ -507,6 +522,7 @@
       "g": "m",
       "st": "кардио́лог",
       "tr": "kardiolog, yurak shifokori",
+      "en": "cardiologist",
       "a1": [
         "Кардиолог слушает сердце.",
         "Kardiolog yurakni eshityapti."
@@ -540,6 +556,7 @@
       "g": "m",
       "st": "невро́лог",
       "tr": "nevrolog, asab shifokori",
+      "en": "neurologist",
       "a1": [
         "Мама ходила к неврологу.",
         "Onam nevrologga bordi."
@@ -573,6 +590,7 @@
       "g": "f",
       "st": "хирурги́я",
       "tr": "jarrohlik (bo'limi)",
+      "en": "surgery (department)",
       "a1": [
         "Он лежит в хирургии.",
         "U jarrohlik bo'limida yotibdi."
@@ -606,6 +624,7 @@
       "g": "f",
       "st": "реанима́ция",
       "tr": "reanimatsiya",
+      "en": "intensive care",
       "a1": [
         "Больной в реанимации.",
         "Bemor reanimatsiyada."
@@ -639,6 +658,7 @@
       "g": "m",
       "st": "антибио́тик",
       "tr": "antibiotik",
+      "en": "antibiotic",
       "a1": [
         "Пейте антибиотик три дня.",
         "Antibiotikni uch kun iching."
@@ -672,6 +692,7 @@
       "g": "f",
       "st": "вакци́на",
       "tr": "vaksina",
+      "en": "vaccine",
       "a1": [
         "Это новая вакцина.",
         "Bu yangi vaksina."
@@ -705,6 +726,7 @@
       "g": "f",
       "st": "приви́вка",
       "tr": "emlash",
+      "en": "vaccination, shot",
       "a1": [
         "Ребёнку сделали прививку.",
         "Bolani emlashdi."
@@ -738,6 +760,7 @@
       "g": "m",
       "st": "нарко́з",
       "tr": "narkoz, umumiy og'riqsizlantirish",
+      "en": "anesthesia",
       "a1": [
         "Операция была под наркозом.",
         "Operatsiya narkoz ostida bo'ldi."
@@ -771,6 +794,7 @@
       "g": "n",
       "st": "обезбо́ливающее",
       "tr": "og'riq qoldiruvchi dori",
+      "en": "painkiller",
       "a1": [
         "Дайте мне обезболивающее.",
         "Menga og'riq qoldiruvchi dori bering."
@@ -804,6 +828,7 @@
       "g": "n",
       "st": "обсле́дование",
       "tr": "tekshiruv",
+      "en": "examination, checkup",
       "a1": [
         "Мне нужно обследование.",
         "Menga tekshiruv kerak."
@@ -837,6 +862,7 @@
       "g": "m",
       "st": "больни́чный",
       "tr": "kasallik varaqasi, kasallik ta'tili",
+      "en": "sick leave",
       "a1": [
         "Я сейчас на больничном.",
         "Men hozir kasallik ta'tilidaman."
@@ -870,6 +896,7 @@
       "g": "f",
       "st": "госпитализа́ция",
       "tr": "kasalxonaga yotqizish",
+      "en": "hospitalization",
       "a1": [
         "Нужна срочная госпитализация.",
         "Shoshilinch kasalxonaga yotqizish kerak."
@@ -903,6 +930,7 @@
       "g": "m",
       "st": "санита́р",
       "tr": "sanitar",
+      "en": "orderly, hospital attendant",
       "a1": [
         "Санитар помогает больным.",
         "Sanitar bemorlarga yordam beradi."
@@ -936,6 +964,7 @@
       "g": "f",
       "st": "сиде́лка",
       "tr": "bemorga qarovchi ayol",
+      "en": "caregiver, nurse (for the sick)",
       "a1": [
         "У деда есть сиделка.",
         "Bobomga qarovchi ayol bor."
@@ -969,6 +998,7 @@
       "g": "m",
       "st": "до́нор",
       "tr": "donor",
+      "en": "donor",
       "a1": [
         "Мой брат — донор крови.",
         "Akam qon donori."
@@ -1002,6 +1032,7 @@
       "g": "f",
       "st": "операцио́нная",
       "tr": "operatsiya xonasi",
+      "en": "operating room",
       "a1": [
         "Врачи в операционной.",
         "Shifokorlar operatsiya xonasida."
@@ -1035,6 +1066,7 @@
       "g": "m",
       "st": "стетоско́п",
       "tr": "stetoskop",
+      "en": "stethoscope",
       "a1": [
         "У врача стетоскоп.",
         "Shifokorda stetoskop bor."
@@ -1068,6 +1100,7 @@
       "g": "f",
       "st": "ва́та",
       "tr": "paxta (tibbiy)",
+      "en": "cotton wool",
       "a1": [
         "Дайте немного ваты.",
         "Ozgina paxta bering."
@@ -1101,6 +1134,7 @@
       "g": "m",
       "st": "косты́ль",
       "tr": "qo'ltiqtayoq",
+      "en": "crutch",
       "a1": [
         "Он ходит на костылях.",
         "U qo'ltiqtayoqda yuradi."
@@ -1134,6 +1168,7 @@
       "g": "f",
       "st": "до́за",
       "tr": "doza, miqdor",
+      "en": "dose",
       "a1": [
         "Не пейте большую дозу.",
         "Katta dozada ichmang."
@@ -1167,6 +1202,7 @@
       "g": "m",
       "st": "сни́мок",
       "tr": "surat (rentgen surati)",
+      "en": "X-ray image, scan",
       "a1": [
         "Врач смотрит снимок.",
         "Shifokor rentgen suratiga qarayapti."
@@ -1200,6 +1236,7 @@
       "g": "m",
       "st": "инфа́ркт",
       "tr": "infarkt",
+      "en": "heart attack",
       "a1": [
         "У него был инфаркт.",
         "U infarkt bo'lgan."
@@ -1233,6 +1270,7 @@
       "g": "m",
       "st": "инсу́льт",
       "tr": "insult",
+      "en": "stroke",
       "a1": [
         "Инсульт — опасная болезнь.",
         "Insult — xavfli kasallik."
@@ -1266,6 +1304,7 @@
       "g": "m",
       "st": "тало́н",
       "tr": "talon, navbat qog'ozi",
+      "en": "appointment slip",
       "a1": [
         "Я взял талон к врачу.",
         "Men shifokorga talon oldim."
@@ -1299,6 +1338,7 @@
       "g": "f",
       "st": "медици́на",
       "tr": "tibbiyot",
+      "en": "medicine",
       "a1": [
         "Медицина помогает людям.",
         "Tibbiyot odamlarga yordam beradi."
@@ -1332,6 +1372,7 @@
       "g": "m",
       "st": "медпу́нкт",
       "tr": "tibbiyot punkti",
+      "en": "first-aid station",
       "a1": [
         "Медпункт находится рядом.",
         "Tibbiyot punkti yaqinda."
@@ -1365,6 +1406,7 @@
       "g": "m",
       "st": "главвра́ч",
       "tr": "bosh shifokor",
+      "en": "chief physician",
       "a1": [
         "Главврач — опытный человек.",
         "Bosh shifokor — tajribali odam."
@@ -1398,6 +1440,7 @@
       "g": "m",
       "st": "специали́ст",
       "tr": "mutaxassis",
+      "en": "specialist",
       "a1": [
         "Вам нужен специалист.",
         "Sizga mutaxassis kerak."
@@ -1431,6 +1474,7 @@
       "g": "n",
       "st": "здравоохране́ние",
       "tr": "sog'liqni saqlash",
+      "en": "health care",
       "a1": [
         "Здравоохранение важно для страны.",
         "Sog'liqni saqlash mamlakat uchun muhim."
@@ -1464,6 +1508,7 @@
       "g": "m",
       "st": "травмпу́нкт",
       "tr": "travmpunkt, jarohatlar punkti",
+      "en": "emergency trauma center",
       "a1": [
         "Мы поехали в травмпункт.",
         "Biz travmpunktga bordik."
@@ -1497,6 +1542,7 @@
       "g": "m",
       "st": "ме́дик",
       "tr": "tibbiyot xodimi, medik",
+      "en": "medic, health worker",
       "a1": [
         "Медики работают и ночью.",
         "Tibbiyot xodimlari kechasi ham ishlaydi."
@@ -1529,6 +1575,7 @@
       "p": "phrase",
       "st": "инвали́дная коля́ска",
       "tr": "nogironlar aravachasi",
+      "en": "wheelchair",
       "a1": [
         "Ему нужна инвалидная коляска.",
         "Unga nogironlar aravachasi kerak."
@@ -1561,6 +1608,7 @@
       "p": "phrase",
       "st": "медици́нская ка́рта",
       "tr": "tibbiy karta",
+      "en": "medical record",
       "a1": [
         "Возьмите медицинскую карту.",
         "Tibbiy kartani oling."
@@ -1593,6 +1641,7 @@
       "p": "phrase",
       "st": "лечь в больни́цу",
       "tr": "kasalxonaga yotmoq",
+      "en": "to go into the hospital",
       "a1": [
         "Дедушка лёг в больницу.",
         "Bobom kasalxonaga yotdi."
@@ -1625,6 +1674,7 @@
       "p": "phrase",
       "st": "сдать ана́лизы",
       "tr": "tahlil topshirmoq",
+      "en": "to have tests done",
       "a1": [
         "Утром надо сдать анализы.",
         "Ertalab tahlil topshirish kerak."
@@ -1657,6 +1707,7 @@
       "p": "phrase",
       "st": "поста́вить диа́гноз",
       "tr": "tashxis qo'ymoq",
+      "en": "to diagnose",
       "a1": [
         "Врач поставил диагноз.",
         "Shifokor tashxis qo'ydi."
@@ -1689,6 +1740,7 @@
       "p": "phrase",
       "st": "ана́лиз кро́ви",
       "tr": "qon tahlili",
+      "en": "blood test",
       "a1": [
         "Анализ крови готов.",
         "Qon tahlili tayyor."
@@ -1722,6 +1774,7 @@
       "g": "m",
       "st": "гинеко́лог",
       "tr": "ginekolog",
+      "en": "gynecologist",
       "a1": [
         "Она пошла к гинекологу.",
         "U ginekologga bordi."
@@ -1755,6 +1808,7 @@
       "g": "m",
       "st": "дермато́лог",
       "tr": "dermatolog, teri shifokori",
+      "en": "dermatologist",
       "a1": [
         "Дерматолог лечит кожу.",
         "Dermatolog terini davolaydi."
@@ -1788,6 +1842,7 @@
       "g": "m",
       "st": "психиа́тр",
       "tr": "psixiatr",
+      "en": "psychiatrist",
       "a1": [
         "Психиатр говорил с пациентом.",
         "Psixiatr bemor bilan gaplashdi."
@@ -1821,6 +1876,7 @@
       "g": "m",
       "st": "лор",
       "tr": "LOR shifokori (quloq, burun, tomoq)",
+      "en": "ENT doctor",
       "a1": [
         "Лор проверил мне горло.",
         "LOR shifokori tomog'imni tekshirdi."
@@ -1854,6 +1910,7 @@
       "g": "m",
       "st": "травмато́лог",
       "tr": "travmatolog",
+      "en": "orthopedic trauma surgeon",
       "a1": [
         "Травматолог смотрит ногу.",
         "Travmatolog oyoqqa qarayapti."
@@ -1887,6 +1944,7 @@
       "g": "m",
       "st": "анестезио́лог",
       "tr": "anesteziolog",
+      "en": "anesthesiologist",
       "a1": [
         "Анестезиолог готовит наркоз.",
         "Anesteziolog narkozni tayyorlayapti."
@@ -1920,6 +1978,7 @@
       "g": "m",
       "st": "медперсона́л",
       "tr": "tibbiyot xodimlari",
+      "en": "medical staff",
       "a1": [
         "Медперсонал работает хорошо.",
         "Tibbiyot xodimlari yaxshi ishlaydi."
@@ -1952,6 +2011,7 @@
       "p": "phrase",
       "st": "леча́щий врач",
       "tr": "davolovchi shifokor",
+      "en": "attending physician",
       "a1": [
         "Мой лечащий врач очень добрый.",
         "Mening davolovchi shifokorim juda mehribon."
@@ -1984,6 +2044,7 @@
       "p": "phrase",
       "st": "дежу́рный врач",
       "tr": "navbatchi shifokor",
+      "en": "doctor on duty",
       "a1": [
         "Ночью работает дежурный врач.",
         "Kechasi navbatchi shifokor ishlaydi."
@@ -2017,6 +2078,7 @@
       "g": "m",
       "st": "обхо́д",
       "tr": "vrachlar aylanishi, obxod",
+      "en": "ward round, rounds",
       "a1": [
         "Обход начинается в девять.",
         "Obxod soat to'qqizda boshlanadi."
@@ -2049,6 +2111,7 @@
       "p": "phrase",
       "st": "часы́ посеще́ния",
       "tr": "ko'rish soatlari",
+      "en": "visiting hours",
       "a1": [
         "Часы посещения с пяти до семи.",
         "Ko'rish soatlari beshdan yettigacha."
@@ -2081,6 +2144,7 @@
       "p": "phrase",
       "st": "приёмное отделе́ние",
       "tr": "qabul bo'limi",
+      "en": "admissions department, ER",
       "a1": [
         "Больного привезли в приёмное отделение.",
         "Bemorni qabul bo'limiga olib kelishdi."
@@ -2114,6 +2178,7 @@
       "g": "m",
       "st": "стациона́р",
       "tr": "statsionar",
+      "en": "inpatient department",
       "a1": [
         "Он лечится в стационаре.",
         "U statsionarda davolanyapti."
@@ -2147,6 +2212,7 @@
       "g": "f",
       "st": "ко́йка",
       "tr": "kasalxona karavoti, koyka",
+      "en": "hospital bed",
       "a1": [
         "В палате четыре койки.",
         "Palatada to'rtta karavot bor."
@@ -2180,6 +2246,7 @@
       "g": "pl",
       "st": "бахи́лы",
       "tr": "baxila (oyoq kiyim g'ilofi)",
+      "en": "shoe covers",
       "a1": [
         "Наденьте бахилы, пожалуйста.",
         "Iltimos, baxila kiying."
@@ -2213,6 +2280,7 @@
       "g": "m",
       "st": "ска́льпель",
       "tr": "skalpel",
+      "en": "scalpel",
       "a1": [
         "Хирург взял скальпель.",
         "Jarroh skalpelni oldi."
@@ -2246,6 +2314,7 @@
       "g": "f",
       "st": "кардиогра́мма",
       "tr": "kardiogramma",
+      "en": "cardiogram, ECG",
       "a1": [
         "Мне сделали кардиограмму.",
         "Menga kardiogramma qilishdi."
@@ -2279,6 +2348,7 @@
       "g": "f",
       "st": "кли́ника",
       "tr": "klinika",
+      "en": "clinic",
       "a1": [
         "Это хорошая клиника.",
         "Bu yaxshi klinika."
@@ -2311,6 +2381,7 @@
       "p": "phrase",
       "st": "медици́нский центр",
       "tr": "tibbiyot markazi",
+      "en": "medical center",
       "a1": [
         "Медицинский центр работает круглосуточно.",
         "Tibbiyot markazi kecha-kunduz ishlaydi."
@@ -2344,6 +2415,7 @@
       "g": "n",
       "st": "состоя́ние",
       "tr": "holat, ahvol",
+      "en": "condition",
       "a1": [
         "Состояние больного хорошее.",
         "Bemorning ahvoli yaxshi."
@@ -2377,6 +2449,7 @@
       "g": "n",
       "st": "выздоровле́ние",
       "tr": "tuzalish, sog'ayish",
+      "en": "recovery",
       "a1": [
         "Желаю скорого выздоровления!",
         "Tezroq tuzalishingizni tilayman!"
@@ -2410,6 +2483,7 @@
       "g": "n",
       "st": "осложне́ние",
       "tr": "asorat",
+      "en": "complication",
       "a1": [
         "После гриппа было осложнение.",
         "Grippdan keyin asorat bo'ldi."
@@ -2443,6 +2517,7 @@
       "g": "n",
       "st": "улучше́ние",
       "tr": "yaxshilanish",
+      "en": "improvement",
       "a1": [
         "Есть небольшое улучшение.",
         "Biroz yaxshilanish bor."
@@ -2478,6 +2553,7 @@
       "g": "n",
       "st": "ухудше́ние",
       "tr": "yomonlashish",
+      "en": "deterioration, worsening",
       "a1": [
         "Утром было ухудшение.",
         "Ertalab ahvol yomonlashdi."
@@ -2513,6 +2589,7 @@
       "g": "f",
       "st": "инъе́кция",
       "tr": "in'eksiya, ukol",
+      "en": "injection",
       "a1": [
         "Врач сделал инъекцию.",
         "Shifokor in'eksiya qildi."
@@ -2547,6 +2624,7 @@
       "p": "adjective",
       "st": "лека́рственный",
       "tr": "dorivor, dori (oid)",
+      "en": "medicinal",
       "a1": [
         "Это лекарственное растение.",
         "Bu dorivor o'simlik."
@@ -2579,6 +2657,7 @@
       "p": "phrase",
       "st": "сде́лать опера́цию",
       "tr": "operatsiya qilmoq",
+      "en": "to perform surgery",
       "a1": [
         "Врач сделал операцию.",
         "Shifokor operatsiya qildi."
@@ -2611,6 +2690,7 @@
       "p": "phrase",
       "st": "сде́лать приви́вку",
       "tr": "emlamoq, emlanmoq",
+      "en": "to vaccinate, to get vaccinated",
       "a1": [
         "Надо сделать прививку.",
         "Emlanish kerak."
@@ -2643,6 +2723,7 @@
       "p": "phrase",
       "st": "вы́звать врача́",
       "tr": "shifokor chaqirmoq",
+      "en": "to call a doctor",
       "a1": [
         "Мы вызвали врача домой.",
         "Biz uyga shifokor chaqirdik."
@@ -2676,6 +2757,7 @@
       "g": "f",
       "st": "вакцина́ция",
       "tr": "emlash, vaksinatsiya",
+      "en": "vaccination",
       "a1": [
         "Вакцинация защищает детей.",
         "Emlash bolalarni himoya qiladi."
@@ -2711,6 +2793,7 @@
       "g": "f",
       "st": "реабилита́ция",
       "tr": "reabilitatsiya, tiklanish",
+      "en": "rehabilitation",
       "a1": [
         "После операции нужна реабилитация.",
         "Operatsiyadan keyin reabilitatsiya kerak."
@@ -2744,6 +2827,7 @@
       "g": "f",
       "st": "терапи́я",
       "tr": "terapiya, davolash usuli",
+      "en": "therapy",
       "a1": [
         "Терапия длится месяц.",
         "Terapiya bir oy davom etadi."
@@ -2776,6 +2860,7 @@
       "p": "phrase",
       "st": "вы́звать ско́рую",
       "tr": "tez yordam chaqirmoq",
+      "en": "to call an ambulance",
       "a1": [
         "Быстро вызови скорую!",
         "Tez yordam chaqir, tezroq!"
@@ -2808,6 +2893,7 @@
       "p": "adjective",
       "st": "медици́нский",
       "tr": "tibbiy, tibbiyot",
+      "en": "medical",
       "a1": [
         "Это медицинский халат.",
         "Bu tibbiy xalat."
@@ -2840,6 +2926,7 @@
       "p": "adjective",
       "st": "хирурги́ческий",
       "tr": "jarrohlik (oid)",
+      "en": "surgical",
       "a1": [
         "Это хирургическое отделение.",
         "Bu jarrohlik bo'limi."
@@ -2872,6 +2959,7 @@
       "p": "adjective",
       "st": "зубно́й",
       "tr": "tish (oid)",
+      "en": "dental",
       "a1": [
         "Зубной врач принимает утром.",
         "Tish shifokori ertalab qabul qiladi."
@@ -2904,6 +2992,7 @@
       "p": "adjective",
       "st": "лече́бный",
       "tr": "shifobaxsh, davolovchi",
+      "en": "healing, therapeutic",
       "a1": [
         "Это лечебный чай.",
         "Bu shifobaxsh choy."
@@ -2936,6 +3025,7 @@
       "p": "adjective",
       "st": "зара́зный",
       "tr": "yuqumli",
+      "en": "contagious",
       "a1": [
         "Эта болезнь заразная.",
         "Bu kasallik yuqumli."
@@ -2968,6 +3058,7 @@
       "p": "adjective",
       "st": "хрони́ческий",
       "tr": "surunkali",
+      "en": "chronic",
       "a1": [
         "У него хроническая болезнь.",
         "Unda surunkali kasallik bor."
@@ -3000,6 +3091,7 @@
       "p": "adjective",
       "st": "стери́льный",
       "tr": "steril",
+      "en": "sterile",
       "a1": [
         "Бинт должен быть стерильным.",
         "Bint steril bo'lishi kerak."
@@ -3032,6 +3124,7 @@
       "p": "adjective",
       "st": "глазно́й",
       "tr": "ko'z (oid)",
+      "en": "eye",
       "a1": [
         "Глазные капли в сумке.",
         "Ko'z tomchisi sumkada."
@@ -3064,6 +3157,7 @@
       "p": "verb",
       "st": "опери́ровать",
       "tr": "operatsiya qilmoq",
+      "en": "to operate (on)",
       "a1": [
         "Хирург оперирует сегодня.",
         "Jarroh bugun operatsiya qiladi."
@@ -3115,6 +3209,7 @@
       "p": "verb",
       "st": "проопери́ровать",
       "tr": "operatsiya qilmoq",
+      "en": "to operate (on)",
       "a1": [
         "Его прооперировали вчера.",
         "Uni kecha operatsiya qilishdi."
@@ -3166,6 +3261,7 @@
       "p": "verb",
       "st": "перевя́зывать",
       "tr": "bog'lamoq (yarani)",
+      "en": "to bandage, to dress (a wound)",
       "a1": [
         "Медсестра перевязывает рану.",
         "Hamshira yarani bog'layapti."
@@ -3217,6 +3313,7 @@
       "p": "verb",
       "st": "перевяза́ть",
       "tr": "bog'lamoq (yarani)",
+      "en": "to bandage, to dress (a wound)",
       "a1": [
         "Врач перевязал мне руку.",
         "Shifokor qo'limni bog'ladi."
@@ -3268,6 +3365,7 @@
       "p": "verb",
       "st": "выпи́сывать",
       "tr": "yozib bermoq; kasalxonadan chiqarmoq",
+      "en": "to prescribe; to discharge",
       "a1": [
         "Врач выписывает рецепт.",
         "Shifokor retsept yozib beryapti."
@@ -3319,6 +3417,7 @@
       "p": "verb",
       "st": "вы́писать",
       "tr": "yozib bermoq; kasalxonadan chiqarmoq",
+      "en": "to prescribe; to discharge",
       "a1": [
         "Меня выписали из больницы.",
         "Meni kasalxonadan chiqarishdi."
@@ -3370,6 +3469,7 @@
       "p": "verb",
       "st": "вы́лечиться",
       "tr": "davolanib tuzalmoq",
+      "en": "to be cured, to recover",
       "a1": [
         "Я быстро вылечился.",
         "Men tez tuzaldim."
@@ -3421,6 +3521,7 @@
       "p": "verb",
       "st": "госпитализи́ровать",
       "tr": "kasalxonaga yotqizmoq",
+      "en": "to hospitalize",
       "a1": [
         "Больного госпитализировали ночью.",
         "Bemorni kechasi kasalxonaga yotqizishdi."
@@ -3472,6 +3573,7 @@
       "p": "verb",
       "st": "обсле́довать",
       "tr": "tekshirmoq (tibbiy)",
+      "en": "to examine",
       "a1": [
         "Врачи обследуют пациента.",
         "Shifokorlar bemorni tekshiryapti."
@@ -3523,6 +3625,7 @@
       "p": "verb",
       "st": "вы́писаться",
       "tr": "kasalxonadan chiqmoq",
+      "en": "to be discharged",
       "a1": [
         "Завтра я выпишусь из больницы.",
         "Ertaga kasalxonadan chiqaman."
@@ -3574,6 +3677,7 @@
       "p": "verb",
       "st": "наложи́ть",
       "tr": "qo'ymoq (gips, chok, bog'lam)",
+      "en": "to apply (a cast, stitches)",
       "a1": [
         "Врач наложил гипс.",
         "Shifokor gips qo'ydi."
@@ -3625,6 +3729,7 @@
       "p": "verb",
       "st": "обсле́доваться",
       "tr": "tekshiruvdan o'tmoq",
+      "en": "to have a checkup",
       "a1": [
         "Я обследуюсь каждый год.",
         "Men har yili tekshiruvdan o'taman."

@@ -10,6 +10,7 @@
       "g": "f",
       "st": "кни́жка",
       "tr": "kitobcha",
+      "en": "little book, book",
       "a1": [
         "У меня новая книжка.",
         "Menda yangi kitobcha bor."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "чита́тель",
       "tr": "kitobxon, o'quvchi",
+      "en": "reader",
       "a1": [
         "Он активный читатель.",
         "U faol kitobxon."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "писа́тель",
       "tr": "yozuvchi",
+      "en": "writer",
       "a1": [
         "Мой папа — писатель.",
         "Mening dadam yozuvchi."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "писа́тельница",
       "tr": "yozuvchi (ayol)",
+      "en": "writer (female)",
       "a1": [
         "Она известная писательница.",
         "U taniqli yozuvchi ayol."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "поэ́т",
       "tr": "shoir",
+      "en": "poet",
       "a1": [
         "Навои — великий поэт.",
         "Navoiy — buyuk shoir."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "поэте́сса",
       "tr": "shoira",
+      "en": "poet (female)",
       "a1": [
         "Зульфия — узбекская поэтесса.",
         "Zulfiya — o'zbek shoirasi."
@@ -208,6 +214,7 @@
       "g": "n",
       "st": "стихотворе́ние",
       "tr": "she'r",
+      "en": "poem",
       "a1": [
         "Я учу стихотворение.",
         "Men she'r yodlayapman."
@@ -243,6 +250,7 @@
       "g": "m",
       "st": "стих",
       "tr": "she'r, misra",
+      "en": "verse, poem",
       "a1": [
         "Он пишет стихи.",
         "U she'rlar yozadi."
@@ -278,6 +286,7 @@
       "g": "f",
       "st": "поэ́ма",
       "tr": "doston, poema",
+      "en": "long poem",
       "a1": [
         "Это очень длинная поэма.",
         "Bu juda uzun doston."
@@ -311,6 +320,7 @@
       "g": "f",
       "st": "по́весть",
       "tr": "qissa",
+      "en": "novella",
       "a1": [
         "Я прочитал эту повесть.",
         "Men bu qissani o'qib chiqdim."
@@ -344,6 +354,7 @@
       "g": "f",
       "st": "ба́сня",
       "tr": "masal",
+      "en": "fable",
       "a1": [
         "Дети читают басню.",
         "Bolalar masal o'qishyapti."
@@ -377,6 +388,7 @@
       "g": "f",
       "st": "пье́са",
       "tr": "pyesa",
+      "en": "play (drama)",
       "a1": [
         "Он написал новую пьесу.",
         "U yangi pyesa yozdi."
@@ -410,6 +422,7 @@
       "g": "m",
       "st": "детекти́в",
       "tr": "detektiv (asar)",
+      "en": "detective story",
       "a1": [
         "Я люблю читать детективы.",
         "Men detektiv o'qishni yaxshi ko'raman."
@@ -443,6 +456,7 @@
       "g": "f",
       "st": "фанта́стика",
       "tr": "fantastika",
+      "en": "science fiction, fantasy",
       "a1": [
         "Сын любит фантастику.",
         "O'g'lim fantastikani yaxshi ko'radi."
@@ -476,6 +490,7 @@
       "g": "n",
       "st": "приключе́ние",
       "tr": "sarguzasht",
+      "en": "adventure",
       "a1": [
         "Это книга о приключениях.",
         "Bu sarguzashtlar haqidagi kitob."
@@ -509,6 +524,7 @@
       "g": "m",
       "st": "жанр",
       "tr": "janr",
+      "en": "genre",
       "a1": [
         "Какой твой любимый жанр?",
         "Sening sevimli janring qaysi?"
@@ -542,6 +558,7 @@
       "g": "m",
       "st": "сюже́т",
       "tr": "syujet, voqealar rivoji",
+      "en": "plot",
       "a1": [
         "У книги интересный сюжет.",
         "Kitobning syujeti qiziq."
@@ -575,6 +592,7 @@
       "g": "f",
       "st": "герои́ня",
       "tr": "qahramon (ayol)",
+      "en": "heroine",
       "a1": [
         "Героиня книги очень смелая.",
         "Kitob qahramoni juda jasur."
@@ -608,6 +626,7 @@
       "g": "m",
       "st": "персона́ж",
       "tr": "personaj, qahramon",
+      "en": "character",
       "a1": [
         "Это мой любимый персонаж.",
         "Bu mening sevimli personajim."
@@ -641,6 +660,7 @@
       "g": "m",
       "st": "о́браз",
       "tr": "obraz, timsol",
+      "en": "image, character (in literature)",
       "a1": [
         "Это яркий образ.",
         "Bu yorqin obraz."
@@ -674,6 +694,7 @@
       "g": "f",
       "st": "мора́ль",
       "tr": "ibrat, xulosa",
+      "en": "moral",
       "a1": [
         "У басни есть мораль.",
         "Masalda ibrat bor."
@@ -707,6 +728,7 @@
       "g": "m",
       "st": "эпизо́д",
       "tr": "epizod, lavha",
+      "en": "episode",
       "a1": [
         "Это смешной эпизод.",
         "Bu kulgili lavha."
@@ -740,6 +762,7 @@
       "g": "n",
       "st": "продолже́ние",
       "tr": "davomi",
+      "en": "sequel, continuation",
       "a1": [
         "Я жду продолжение книги.",
         "Men kitobning davomini kutyapman."
@@ -773,6 +796,7 @@
       "g": "f",
       "st": "се́рия",
       "tr": "turkum, seriya",
+      "en": "series",
       "a1": [
         "Это новая серия книг.",
         "Bu yangi kitoblar turkumi."
@@ -806,6 +830,7 @@
       "g": "f",
       "st": "глава́",
       "tr": "bob",
+      "en": "chapter",
       "a1": [
         "Я читаю третью главу.",
         "Men uchinchi bobni o'qiyapman."
@@ -839,6 +864,7 @@
       "g": "m",
       "st": "абза́ц",
       "tr": "xatboshi",
+      "en": "paragraph",
       "a1": [
         "Прочитай первый абзац.",
         "Birinchi xatboshini o'qi."
@@ -872,6 +898,7 @@
       "g": "f",
       "st": "строка́",
       "tr": "satr, qator",
+      "en": "line (of text)",
       "a1": [
         "Прочитай эту строку.",
         "Bu satrni o'qi."
@@ -907,6 +934,7 @@
       "g": "m",
       "st": "текст",
       "tr": "matn",
+      "en": "text",
       "a1": [
         "Это короткий текст.",
         "Bu qisqa matn."
@@ -940,6 +968,7 @@
       "g": "f",
       "st": "обло́жка",
       "tr": "muqova",
+      "en": "cover",
       "a1": [
         "У книги красная обложка.",
         "Kitobning muqovasi qizil."
@@ -973,6 +1002,7 @@
       "g": "m",
       "st": "переплёт",
       "tr": "jild, qattiq muqova",
+      "en": "binding",
       "a1": [
         "Книга в твёрдом переплёте.",
         "Kitob qattiq jildda."
@@ -1006,6 +1036,7 @@
       "g": "m",
       "st": "том",
       "tr": "jild, tom (kitob qismi)",
+      "en": "volume",
       "a1": [
         "Это первый том романа.",
         "Bu romanning birinchi jildi."
@@ -1039,6 +1070,7 @@
       "g": "n",
       "st": "предисло́вие",
       "tr": "so'zboshi",
+      "en": "preface",
       "a1": [
         "Я прочитал предисловие.",
         "Men so'zboshini o'qidim."
@@ -1072,6 +1104,7 @@
       "g": "n",
       "st": "оглавле́ние",
       "tr": "mundarija",
+      "en": "table of contents",
       "a1": [
         "Оглавление в конце книги.",
         "Mundarija kitobning oxirida."
@@ -1105,6 +1138,7 @@
       "g": "n",
       "st": "содержа́ние",
       "tr": "mazmun",
+      "en": "content, summary",
       "a1": [
         "Расскажи содержание книги.",
         "Kitob mazmunini aytib ber."
@@ -1138,6 +1172,7 @@
       "g": "f",
       "st": "закла́дка",
       "tr": "xatcho'p",
+      "en": "bookmark",
       "a1": [
         "Где моя закладка?",
         "Mening xatcho'pim qayerda?"
@@ -1171,6 +1206,7 @@
       "g": "f",
       "st": "цита́та",
       "tr": "iqtibos, sitata",
+      "en": "quote, quotation",
       "a1": [
         "Это цитата из книги.",
         "Bu kitobdan iqtibos."
@@ -1204,6 +1240,7 @@
       "g": "f",
       "st": "ру́копись",
       "tr": "qo'lyozma",
+      "en": "manuscript",
       "a1": [
         "Это старая рукопись.",
         "Bu eski qo'lyozma."
@@ -1237,6 +1274,7 @@
       "g": "m",
       "st": "сбо́рник",
       "tr": "to'plam",
+      "en": "collection, anthology",
       "a1": [
         "Я купил сборник стихов.",
         "Men she'rlar to'plamini sotib oldim."
@@ -1270,6 +1308,7 @@
       "g": "f",
       "st": "кла́ссика",
       "tr": "klassika, mumtoz adabiyot",
+      "en": "classics",
       "a1": [
         "Я люблю читать классику.",
         "Men klassikani o'qishni yaxshi ko'raman."
@@ -1303,6 +1342,7 @@
       "g": "f",
       "st": "про́за",
       "tr": "nasr",
+      "en": "prose",
       "a1": [
         "Он пишет прозу.",
         "U nasr yozadi."
@@ -1338,6 +1378,7 @@
       "g": "f",
       "st": "поэ́зия",
       "tr": "she'riyat",
+      "en": "poetry",
       "a1": [
         "Я люблю поэзию.",
         "Men she'riyatni yaxshi ko'raman."
@@ -1373,6 +1414,7 @@
       "g": "f",
       "st": "ри́фма",
       "tr": "qofiya",
+      "en": "rhyme",
       "a1": [
         "Здесь нет рифмы.",
         "Bu yerda qofiya yo'q."
@@ -1406,6 +1448,7 @@
       "g": "f",
       "st": "биогра́фия",
       "tr": "tarjimai hol, biografiya",
+      "en": "biography",
       "a1": [
         "Я читаю биографию поэта.",
         "Men shoirning tarjimai holini o'qiyapman."
@@ -1439,6 +1482,7 @@
       "g": "f",
       "st": "автобиогра́фия",
       "tr": "avtobiografiya",
+      "en": "autobiography",
       "a1": [
         "Он написал автобиографию.",
         "U avtobiografiya yozdi."
@@ -1472,6 +1516,7 @@
       "g": "pl",
       "st": "мемуа́ры",
       "tr": "xotiralar, memuarlar",
+      "en": "memoirs",
       "a1": [
         "Дедушка пишет мемуары.",
         "Bobom xotiralar yozyapti."
@@ -1505,6 +1550,7 @@
       "g": "f",
       "st": "леге́нда",
       "tr": "afsona, rivoyat",
+      "en": "legend",
       "a1": [
         "Это старая легенда.",
         "Bu qadimiy afsona."
@@ -1540,6 +1586,7 @@
       "g": "m",
       "st": "миф",
       "tr": "afsona, mif",
+      "en": "myth",
       "a1": [
         "Это древнегреческий миф.",
         "Bu qadimgi yunon afsonasi."
@@ -1575,6 +1622,7 @@
       "g": "m",
       "st": "э́пос",
       "tr": "epos, xalq dostoni",
+      "en": "epic",
       "a1": [
         "«Алпамыш» — узбекский эпос.",
         "«Alpomish» — o'zbek xalq dostoni."
@@ -1608,6 +1656,7 @@
       "g": "f",
       "st": "зага́дка",
       "tr": "topishmoq",
+      "en": "riddle",
       "a1": [
         "Отгадай загадку!",
         "Topishmoqni top!"
@@ -1641,6 +1690,7 @@
       "g": "f",
       "st": "посло́вица",
       "tr": "maqol",
+      "en": "proverb",
       "a1": [
         "Это узбекская пословица.",
         "Bu o'zbek maqoli."
@@ -1674,6 +1724,7 @@
       "g": "f",
       "st": "погово́рка",
       "tr": "matal",
+      "en": "saying",
       "a1": [
         "Я знаю эту поговорку.",
         "Men bu matalni bilaman."
@@ -1707,6 +1758,7 @@
       "g": "m",
       "st": "кри́тик",
       "tr": "tanqidchi",
+      "en": "critic",
       "a1": [
         "Критик похвалил роман.",
         "Tanqidchi romanni maqtadi."
@@ -1740,6 +1792,7 @@
       "g": "f",
       "st": "кри́тика",
       "tr": "tanqid",
+      "en": "criticism, reviews",
       "a1": [
         "Критика была хорошая.",
         "Tanqid yaxshi bo'ldi."
@@ -1773,6 +1826,7 @@
       "g": "f",
       "st": "реце́нзия",
       "tr": "taqriz",
+      "en": "review",
       "a1": [
         "Я написал рецензию на книгу.",
         "Men kitobga taqriz yozdim."
@@ -1806,6 +1860,7 @@
       "g": "m",
       "st": "бестсе́ллер",
       "tr": "bestseller, eng ko'p sotilgan kitob",
+      "en": "bestseller",
       "a1": [
         "Эта книга — бестселлер.",
         "Bu kitob — bestseller."
@@ -1839,6 +1894,7 @@
       "g": "f",
       "st": "энциклопе́дия",
       "tr": "ensiklopediya, qomus",
+      "en": "encyclopedia",
       "a1": [
         "У нас есть энциклопедия.",
         "Bizda ensiklopediya bor."
@@ -1872,6 +1928,7 @@
       "g": "m",
       "st": "спра́вочник",
       "tr": "ma'lumotnoma",
+      "en": "reference book, handbook",
       "a1": [
         "Возьми этот справочник.",
         "Bu ma'lumotnomani ol."
@@ -1905,6 +1962,7 @@
       "g": "m",
       "st": "ко́микс",
       "tr": "komiks",
+      "en": "comic book",
       "a1": [
         "Брат читает комиксы.",
         "Akam komikslar o'qiydi."
@@ -1938,6 +1996,7 @@
       "g": "f",
       "st": "аудиокни́га",
       "tr": "audiokitob",
+      "en": "audiobook",
       "a1": [
         "Я слушаю аудиокнигу.",
         "Men audiokitob tinglayapman."
@@ -1971,6 +2030,7 @@
       "g": "f",
       "st": "иллюстра́ция",
       "tr": "rasm, illyustratsiya",
+      "en": "illustration",
       "a1": [
         "В книге красивые иллюстрации.",
         "Kitobda chiroyli rasmlar bor."
@@ -2004,6 +2064,7 @@
       "g": "m",
       "st": "иллюстра́тор",
       "tr": "illyustrator, kitob rassomi",
+      "en": "illustrator",
       "a1": [
         "Иллюстратор нарисовал обложку.",
         "Illyustrator muqovani chizdi."
@@ -2037,6 +2098,7 @@
       "g": "m",
       "st": "псевдони́м",
       "tr": "taxallus",
+      "en": "pen name, pseudonym",
       "a1": [
         "У поэта есть псевдоним.",
         "Shoirning taxallusi bor."
@@ -2070,6 +2132,7 @@
       "g": "m",
       "st": "книголю́б",
       "tr": "kitobsevar",
+      "en": "book lover",
       "a1": [
         "Мой друг — книголюб.",
         "Do'stim — kitobsevar."
@@ -2103,6 +2166,7 @@
       "g": "m",
       "st": "ска́зочник",
       "tr": "ertakchi",
+      "en": "fairy-tale writer",
       "a1": [
         "Андерсен — известный сказочник.",
         "Andersen — mashhur ertakchi."
@@ -2136,6 +2200,7 @@
       "g": "m",
       "st": "расска́зчик",
       "tr": "hikoyachi",
+      "en": "storyteller, narrator",
       "a1": [
         "Дедушка — хороший рассказчик.",
         "Bobom — yaxshi hikoyachi."
@@ -2169,6 +2234,7 @@
       "g": "m",
       "st": "библиоте́карь",
       "tr": "kutubxonachi",
+      "en": "librarian",
       "a1": [
         "Библиотекарь дал мне книгу.",
         "Kutubxonachi menga kitob berdi."
@@ -2202,6 +2268,7 @@
       "g": "m",
       "st": "катало́г",
       "tr": "katalog",
+      "en": "catalog",
       "a1": [
         "Найди книгу в каталоге.",
         "Kitobni katalogdan top."
@@ -2235,6 +2302,7 @@
       "g": "n",
       "st": "изда́тельство",
       "tr": "nashriyot",
+      "en": "publishing house",
       "a1": [
         "Он работает в издательстве.",
         "U nashriyotda ishlaydi."
@@ -2268,6 +2336,7 @@
       "g": "m",
       "st": "изда́тель",
       "tr": "noshir",
+      "en": "publisher",
       "a1": [
         "Издатель купил рукопись.",
         "Noshir qo'lyozmani sotib oldi."
@@ -2301,6 +2370,7 @@
       "g": "m",
       "st": "тира́ж",
       "tr": "adad, tiraj",
+      "en": "print run",
       "a1": [
         "У книги большой тираж.",
         "Kitobning adadi katta."
@@ -2333,6 +2403,7 @@
       "p": "phrase",
       "st": "чита́тельский биле́т",
       "tr": "kutubxona guvohnomasi",
+      "en": "library card",
       "a1": [
         "Вот мой читательский билет.",
         "Mana mening kutubxona guvohnomam."
@@ -2365,6 +2436,7 @@
       "p": "phrase",
       "st": "чита́льный зал",
       "tr": "o'quv zali",
+      "en": "reading room",
       "a1": [
         "Я сижу в читальном зале.",
         "Men o'quv zalida o'tiribman."
@@ -2397,6 +2469,7 @@
       "p": "phrase",
       "st": "кни́жный магази́н",
       "tr": "kitob do'koni",
+      "en": "bookstore",
       "a1": [
         "Рядом есть книжный магазин.",
         "Yaqinda kitob do'koni bor."
@@ -2429,6 +2502,7 @@
       "p": "adjective",
       "st": "литерату́рный",
       "tr": "adabiy",
+      "en": "literary",
       "a1": [
         "Это литературный журнал.",
         "Bu adabiy jurnal."
@@ -2461,6 +2535,7 @@
       "p": "adjective",
       "st": "поэти́ческий",
       "tr": "she'riy",
+      "en": "poetic",
       "a1": [
         "У него поэтический талант.",
         "Unda she'riy iste'dod bor."
@@ -2493,6 +2568,7 @@
       "p": "adjective",
       "st": "кни́жный",
       "tr": "kitob (sifat), kitobga oid",
+      "en": "book",
       "a1": [
         "Это книжный шкаф.",
         "Bu kitob javoni."
@@ -2525,6 +2601,7 @@
       "p": "adjective",
       "st": "увлека́тельный",
       "tr": "maroqli, qiziqarli",
+      "en": "fascinating, gripping",
       "a1": [
         "Это увлекательная книга.",
         "Bu maroqli kitob."
@@ -2557,6 +2634,7 @@
       "p": "adjective",
       "st": "любо́вный",
       "tr": "ishqiy, sevgi haqidagi",
+      "en": "love, romance",
       "a1": [
         "Она читает любовный роман.",
         "U ishqiy roman o'qiyapti."
@@ -2589,6 +2667,7 @@
       "p": "adjective",
       "st": "истори́ческий",
       "tr": "tarixiy",
+      "en": "historical",
       "a1": [
         "Это исторический роман.",
         "Bu tarixiy roman."
@@ -2621,6 +2700,7 @@
       "p": "adjective",
       "st": "фантасти́ческий",
       "tr": "fantastik",
+      "en": "fantastic, science-fiction",
       "a1": [
         "Мне нравится фантастический рассказ.",
         "Menga fantastik hikoya yoqadi."
@@ -2653,6 +2733,7 @@
       "p": "phrase",
       "st": "про себя́",
       "tr": "ichida (ovoz chiqarmay)",
+      "en": "silently, to oneself",
       "a1": [
         "Читай про себя.",
         "Ichingda o'qi."
@@ -2687,6 +2768,7 @@
       "p": "verb",
       "st": "прочита́ть",
       "tr": "o'qib chiqmoq",
+      "en": "to read",
       "a1": [
         "Я прочитал эту книгу.",
         "Men bu kitobni o'qib chiqdim."
@@ -2738,6 +2820,7 @@
       "p": "verb",
       "st": "дочита́ть",
       "tr": "o'qib tugatmoq",
+      "en": "to finish reading",
       "a1": [
         "Я дочитал роман.",
         "Men romanni o'qib tugatdim."
@@ -2789,6 +2872,7 @@
       "p": "verb",
       "st": "перечи́тывать",
       "tr": "qayta o'qimoq",
+      "en": "to reread",
       "a1": [
         "Я часто перечитываю эту книгу.",
         "Men bu kitobni tez-tez qayta o'qiyman."
@@ -2840,6 +2924,7 @@
       "p": "verb",
       "st": "перечита́ть",
       "tr": "qayta o'qib chiqmoq",
+      "en": "to reread",
       "a1": [
         "Я перечитал письмо.",
         "Men xatni qayta o'qib chiqdim."
@@ -2891,6 +2976,7 @@
       "p": "verb",
       "st": "написа́ть",
       "tr": "yozmoq, yozib bermoq",
+      "en": "to write",
       "a1": [
         "Он написал роман.",
         "U roman yozdi."
@@ -2942,6 +3028,7 @@
       "p": "verb",
       "st": "сочиня́ть",
       "tr": "to'qimoq, ijod qilmoq",
+      "en": "to compose, to make up",
       "a1": [
         "Он сочиняет стихи.",
         "U she'rlar to'qiydi."
@@ -2993,6 +3080,7 @@
       "p": "verb",
       "st": "сочини́ть",
       "tr": "to'qib chiqmoq",
+      "en": "to compose, to make up",
       "a1": [
         "Она сочинила сказку.",
         "U ertak to'qib chiqdi."
@@ -3044,6 +3132,7 @@
       "p": "verb",
       "st": "листа́ть",
       "tr": "varaqlamoq",
+      "en": "to leaf through",
       "a1": [
         "Я листаю журнал.",
         "Men jurnalni varaqlayapman."
@@ -3095,6 +3184,7 @@
       "p": "verb",
       "st": "издава́ть",
       "tr": "nashr etmoq",
+      "en": "to publish",
       "a1": [
         "Они издают детские книги.",
         "Ular bolalar kitoblarini nashr etadi."
@@ -3146,6 +3236,7 @@
       "p": "verb",
       "st": "изда́ть",
       "tr": "nashr etmoq, chop etmoq",
+      "en": "to publish",
       "a1": [
         "Он издал новую книгу.",
         "U yangi kitob nashr etdi."
@@ -3197,6 +3288,7 @@
       "p": "verb",
       "st": "цити́ровать",
       "tr": "iqtibos keltirmoq",
+      "en": "to quote",
       "a1": [
         "Учитель цитирует поэта.",
         "O'qituvchi shoirdan iqtibos keltiryapti."
@@ -3248,6 +3340,7 @@
       "p": "verb",
       "st": "процити́ровать",
       "tr": "iqtibos keltirib o'tmoq",
+      "en": "to quote",
       "a1": [
         "Он процитировал Навои.",
         "U Navoiydan iqtibos keltirdi."
@@ -3299,6 +3392,7 @@
       "p": "verb",
       "st": "выдава́ть",
       "tr": "bermoq (foydalanishga)",
+      "en": "to lend, to issue",
       "a1": [
         "Библиотека выдаёт книги.",
         "Kutubxona kitoblar beradi."
@@ -3351,7 +3445,8 @@
       "p": "noun",
       "g": "f",
       "st": "стро́чка",
-      "tr": "satr, qator"
+      "tr": "satr, qator",
+      "en": "line (of text)"
     }
   }
 }

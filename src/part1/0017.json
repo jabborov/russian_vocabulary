@@ -10,6 +10,7 @@
       "g": "n",
       "st": "путеше́ствие",
       "tr": "sayohat",
+      "en": "journey, travel",
       "a1": [
         "Это интересное путешествие.",
         "Bu qiziqarli sayohat."
@@ -45,6 +46,7 @@
       "g": "f",
       "st": "пое́здка",
       "tr": "safar, sayohat",
+      "en": "trip",
       "a1": [
         "Поездка была очень хорошая.",
         "Safar juda yaxshi o'tdi."
@@ -80,6 +82,7 @@
       "g": "m",
       "st": "тури́ст",
       "tr": "sayyoh",
+      "en": "tourist",
       "a1": [
         "Турист смотрит на карту.",
         "Sayyoh xaritaga qarayapti."
@@ -113,6 +116,7 @@
       "g": "m",
       "st": "о́тпуск",
       "tr": "ta'til",
+      "en": "vacation, leave",
       "a1": [
         "Летом у меня отпуск.",
         "Yozda mening ta'tilim bor."
@@ -146,6 +150,7 @@
       "g": "m",
       "st": "аэропо́рт",
       "tr": "aeroport",
+      "en": "airport",
       "a1": [
         "Мы едем в аэропорт.",
         "Biz aeroportga ketyapmiz."
@@ -179,6 +184,7 @@
       "g": "m",
       "st": "самолёт",
       "tr": "samolyot",
+      "en": "airplane, plane",
       "a1": [
         "Самолёт летит в Ташкент.",
         "Samolyot Toshkentga uchyapti."
@@ -212,6 +218,7 @@
       "g": "m",
       "st": "рейс",
       "tr": "reys",
+      "en": "flight (number)",
       "a1": [
         "Наш рейс в восемь часов.",
         "Bizning reysimiz soat sakkizda."
@@ -245,6 +252,7 @@
       "g": "m",
       "st": "полёт",
       "tr": "parvoz",
+      "en": "flight",
       "a1": [
         "Полёт был очень долгий.",
         "Parvoz juda uzoq davom etdi."
@@ -278,6 +286,7 @@
       "g": "f",
       "st": "поса́дка",
       "tr": "samolyotga chiqish; qo'nish",
+      "en": "boarding, landing",
       "a1": [
         "Посадка уже началась.",
         "Samolyotga chiqish allaqachon boshlandi."
@@ -311,6 +320,7 @@
       "g": "m",
       "st": "бага́ж",
       "tr": "yuk, bagaj",
+      "en": "baggage, luggage",
       "a1": [
         "Где мой багаж?",
         "Mening yukim qayerda?"
@@ -344,6 +354,7 @@
       "g": "m",
       "st": "чемода́н",
       "tr": "chamadon",
+      "en": "suitcase",
       "a1": [
         "Мой чемодан очень тяжёлый.",
         "Mening chamadonim juda og'ir."
@@ -377,6 +388,7 @@
       "g": "m",
       "st": "рюкза́к",
       "tr": "ryukzak",
+      "en": "backpack",
       "a1": [
         "У меня большой рюкзак.",
         "Mening katta ryukzagim bor."
@@ -410,6 +422,7 @@
       "g": "f",
       "st": "гости́ница",
       "tr": "mehmonxona",
+      "en": "hotel",
       "a1": [
         "Гостиница в центре города.",
         "Mehmonxona shahar markazida."
@@ -445,6 +458,7 @@
       "g": "m",
       "st": "оте́ль",
       "tr": "otel, mehmonxona",
+      "en": "hotel",
       "a1": [
         "Это хороший отель.",
         "Bu yaxshi otel."
@@ -480,6 +494,7 @@
       "g": "f",
       "st": "достопримеча́тельность",
       "tr": "diqqatga sazovor joy",
+      "en": "sight, place of interest",
       "a1": [
         "Это главная достопримечательность города.",
         "Bu shaharning asosiy diqqatga sazovor joyi."
@@ -513,6 +528,7 @@
       "g": "f",
       "st": "экску́рсия",
       "tr": "ekskursiya",
+      "en": "excursion, tour",
       "a1": [
         "Завтра у нас экскурсия.",
         "Ertaga bizda ekskursiya bor."
@@ -546,6 +562,7 @@
       "g": "m",
       "st": "гид",
       "tr": "gid, yo'lboshlovchi",
+      "en": "guide",
       "a1": [
         "Гид говорит по-русски.",
         "Gid ruscha gapiradi."
@@ -579,6 +596,7 @@
       "g": "f",
       "st": "ка́рта",
       "tr": "xarita",
+      "en": "map",
       "a1": [
         "У тебя есть карта?",
         "Senda xarita bormi?"
@@ -612,6 +630,7 @@
       "g": "m",
       "st": "путеводи́тель",
       "tr": "yo'lko'rsatkich kitob",
+      "en": "guidebook",
       "a1": [
         "Я читаю путеводитель.",
         "Men yo'lko'rsatkich kitobni o'qiyapman."
@@ -645,6 +664,7 @@
       "g": "m",
       "st": "сувени́р",
       "tr": "esdalik sovg'a, suvenir",
+      "en": "souvenir",
       "a1": [
         "Я купил сувенир.",
         "Men esdalik sovg'a sotib oldim."
@@ -678,6 +698,7 @@
       "g": "f",
       "st": "грани́ца",
       "tr": "chegara",
+      "en": "border",
       "a1": [
         "Мы уже на границе.",
         "Biz allaqachon chegaradamiz."
@@ -711,6 +732,7 @@
       "g": "f",
       "st": "тамо́жня",
       "tr": "bojxona",
+      "en": "customs",
       "a1": [
         "Таможня находится в аэропорту.",
         "Bojxona aeroportda joylashgan."
@@ -744,6 +766,7 @@
       "g": "m",
       "st": "пляж",
       "tr": "plyaj, sohil",
+      "en": "beach",
       "a1": [
         "Мы идём на пляж.",
         "Biz plyajga ketyapmiz."
@@ -777,6 +800,7 @@
       "g": "m",
       "st": "маршру́т",
       "tr": "yo'nalish, marshrut",
+      "en": "route",
       "a1": [
         "Это хороший маршрут.",
         "Bu yaxshi yo'nalish."
@@ -810,6 +834,7 @@
       "g": "m",
       "st": "вид",
       "tr": "manzara, ko'rinish",
+      "en": "view",
       "a1": [
         "Из окна красивый вид.",
         "Derazadan chiroyli manzara ko'rinadi."
@@ -843,6 +868,7 @@
       "g": "n",
       "st": "впечатле́ние",
       "tr": "taassurot",
+      "en": "impression",
       "a1": [
         "У меня много впечатлений.",
         "Menda taassurotlar ko'p."
@@ -876,6 +902,7 @@
       "g": "m",
       "st": "вы́лет",
       "tr": "uchib ketish",
+      "en": "departure (by plane)",
       "a1": [
         "Вылет в десять часов.",
         "Uchib ketish soat o'nda."
@@ -911,6 +938,7 @@
       "g": "m",
       "st": "прилёт",
       "tr": "uchib kelish",
+      "en": "arrival (by plane)",
       "a1": [
         "Прилёт в пять часов.",
         "Uchib kelish soat beshda."
@@ -946,6 +974,7 @@
       "g": "f",
       "st": "путёвка",
       "tr": "yo'llanma",
+      "en": "vacation package, travel voucher",
       "a1": [
         "Мы купили путёвку на море.",
         "Biz dengizga yo'llanma sotib oldik."
@@ -979,6 +1008,7 @@
       "g": "f",
       "st": "пала́тка",
       "tr": "chodir",
+      "en": "tent",
       "a1": [
         "Мы спим в палатке.",
         "Biz chodirda uxlaymiz."
@@ -1012,6 +1042,7 @@
       "g": "f",
       "st": "регистра́ция",
       "tr": "ro'yxatdan o'tish",
+      "en": "check-in, registration",
       "a1": [
         "Регистрация уже открыта.",
         "Ro'yxatdan o'tish allaqachon ochiq."
@@ -1044,6 +1075,7 @@
       "p": "verb",
       "st": "путеше́ствовать",
       "tr": "sayohat qilmoq",
+      "en": "to travel",
       "a1": [
         "Я люблю путешествовать.",
         "Men sayohat qilishni yaxshi ko'raman."
@@ -1095,6 +1127,7 @@
       "p": "verb",
       "st": "лете́ть",
       "tr": "uchmoq (samolyotda)",
+      "en": "to fly",
       "a1": [
         "Мы летим в Москву.",
         "Biz Moskvaga uchyapmiz."
@@ -1146,6 +1179,7 @@
       "p": "verb",
       "st": "прилета́ть",
       "tr": "uchib kelmoq",
+      "en": "to arrive (by plane)",
       "a1": [
         "Самолёт прилетает утром.",
         "Samolyot ertalab uchib keladi."
@@ -1199,6 +1233,7 @@
       "p": "verb",
       "st": "улета́ть",
       "tr": "uchib ketmoq",
+      "en": "to fly away, to leave (by plane)",
       "a1": [
         "Завтра я улетаю домой.",
         "Ertaga men uyga uchib ketaman."
@@ -1252,6 +1287,7 @@
       "p": "verb",
       "st": "приезжа́ть",
       "tr": "kelmoq (transportda)",
+      "en": "to arrive, to come",
       "a1": [
         "Туристы приезжают летом.",
         "Sayyohlar yozda kelishadi."
@@ -1305,6 +1341,7 @@
       "p": "verb",
       "st": "уезжа́ть",
       "tr": "ketmoq (transportda)",
+      "en": "to leave, to go away",
       "a1": [
         "Я уезжаю в Самарканд.",
         "Men Samarqandga ketyapman."
@@ -1358,6 +1395,7 @@
       "p": "verb",
       "st": "возвраща́ться",
       "tr": "qaytmoq",
+      "en": "to return, to come back",
       "a1": [
         "Мы возвращаемся домой.",
         "Biz uyga qaytyapmiz."
@@ -1409,6 +1447,7 @@
       "p": "verb",
       "st": "брони́ровать",
       "tr": "band qilmoq, bron qilmoq",
+      "en": "to book, to reserve",
       "a1": [
         "Я бронирую номер.",
         "Men xona band qilyapman."
@@ -1460,6 +1499,7 @@
       "p": "verb",
       "st": "посеща́ть",
       "tr": "borib ko'rmoq, tashrif buyurmoq",
+      "en": "to visit",
       "a1": [
         "Мы посещаем старый город.",
         "Biz eski shaharni borib ko'ryapmiz."
@@ -1511,6 +1551,7 @@
       "p": "verb",
       "st": "фотографи́ровать",
       "tr": "suratga olmoq",
+      "en": "to take pictures, to photograph",
       "a1": [
         "Я фотографирую город.",
         "Men shaharni suratga olyapman."
@@ -1562,6 +1603,7 @@
       "p": "verb",
       "st": "загора́ть",
       "tr": "quyoshda toblanmoq",
+      "en": "to sunbathe",
       "a1": [
         "Мы загораем на пляже.",
         "Biz plyajda quyoshda toblanyapmiz."
@@ -1614,6 +1656,7 @@
       "g": "m",
       "st": "куро́рт",
       "tr": "kurort, dam olish maskani",
+      "en": "resort",
       "a1": [
         "Летом мы едем на курорт.",
         "Yozda biz kurortga boramiz."
@@ -1646,6 +1689,7 @@
       "p": "verb",
       "st": "провожа́ть",
       "tr": "kuzatib qo'ymoq",
+      "en": "to see off",
       "a1": [
         "Я провожаю друга в аэропорт.",
         "Men do'stimni aeroportga kuzatib qo'yyapman."
@@ -1699,6 +1743,7 @@
       "p": "verb",
       "st": "осма́тривать",
       "tr": "tomosha qilmoq, ko'zdan kechirmoq",
+      "en": "to look around, to see the sights",
       "a1": [
         "Мы осматриваем город.",
         "Biz shaharni tomosha qilyapmiz."
@@ -1750,6 +1795,7 @@
       "p": "adjective",
       "st": "туристи́ческий",
       "tr": "turistik, sayyohlik",
+      "en": "tourist",
       "a1": [
         "Это туристический город.",
         "Bu sayyohlik shahri."
@@ -1782,6 +1828,7 @@
       "p": "adjective",
       "st": "междунаро́дный",
       "tr": "xalqaro",
+      "en": "international",
       "a1": [
         "Это международный аэропорт.",
         "Bu xalqaro aeroport."
@@ -1814,6 +1861,7 @@
       "p": "adjective",
       "st": "двухме́стный",
       "tr": "ikki kishilik",
+      "en": "double (room)",
       "a1": [
         "Нам нужен двухместный номер.",
         "Bizga ikki kishilik xona kerak."
@@ -1847,6 +1895,7 @@
       "g": "pl",
       "st": "ве́щи",
       "tr": "narsalar, buyumlar",
+      "en": "things, belongings",
       "a1": [
         "Я уже собрал вещи.",
         "Men narsalarimni allaqachon yig'dim."
@@ -1879,6 +1928,7 @@
       "p": "adjective",
       "st": "одноме́стный",
       "tr": "bir kishilik",
+      "en": "single (room)",
       "a1": [
         "Мне нужен одноместный номер.",
         "Menga bir kishilik xona kerak."
@@ -1911,6 +1961,7 @@
       "p": "adverb",
       "st": "обра́тно",
       "tr": "qaytib, orqaga",
+      "en": "back",
       "a1": [
         "Завтра мы летим обратно.",
         "Ertaga biz qaytib uchamiz."
@@ -1943,6 +1994,7 @@
       "p": "phrase",
       "st": "за грани́цей",
       "tr": "chet elda",
+      "en": "abroad",
       "a1": [
         "Летом я отдыхаю за границей.",
         "Yozda men chet elda dam olaman."
@@ -1975,6 +2027,7 @@
       "p": "phrase",
       "st": "счастли́вого пути́",
       "tr": "Oq yo'l!",
+      "en": "have a good trip, bon voyage",
       "a1": [
         "Счастливого пути, мама!",
         "Oq yo'l, ona!"
@@ -2008,6 +2061,7 @@
       "g": "m",
       "st": "тури́зм",
       "tr": "turizm",
+      "en": "tourism",
       "a1": [
         "Туризм в Узбекистане развивается.",
         "O'zbekistonda turizm rivojlanyapti."
@@ -2041,6 +2095,7 @@
       "g": "m",
       "st": "путеше́ственник",
       "tr": "sayyoh",
+      "en": "traveler",
       "a1": [
         "Путешественник видел много стран.",
         "Sayyoh ko'p mamlakatlarni ko'rgan."
@@ -2074,6 +2129,7 @@
       "g": "f",
       "st": "путеше́ственница",
       "tr": "sayyoh (ayol)",
+      "en": "traveler (female)",
       "a1": [
         "Она опытная путешественница.",
         "U tajribali sayyoh ayol."
@@ -2107,6 +2163,7 @@
       "g": "f",
       "st": "тури́стка",
       "tr": "turist ayol, sayyoh ayol",
+      "en": "tourist (female)",
       "a1": [
         "Туристка купила сувенир.",
         "Turist ayol suvenir sotib oldi."
@@ -2140,6 +2197,7 @@
       "g": "n",
       "st": "тураге́нтство",
       "tr": "turistik agentlik",
+      "en": "travel agency",
       "a1": [
         "Мы купили путёвку в турагентстве.",
         "Biz yo'llanmani turistik agentlikdan oldik."
@@ -2173,6 +2231,7 @@
       "g": "f",
       "st": "ви́за",
       "tr": "viza",
+      "en": "visa",
       "a1": [
         "Мне нужна виза.",
         "Menga viza kerak."
@@ -2206,6 +2265,7 @@
       "g": "m",
       "st": "загранпа́спорт",
       "tr": "xorijga chiqish pasporti",
+      "en": "passport (for foreign travel)",
       "a1": [
         "У тебя есть загранпаспорт?",
         "Senda xorijga chiqish pasporti bormi?"
@@ -2239,6 +2299,7 @@
       "g": "f",
       "st": "турфи́рма",
       "tr": "turistik firma",
+      "en": "tour company",
       "a1": [
         "Я работаю в турфирме.",
         "Men turistik firmada ishlayman."
@@ -2274,6 +2335,7 @@
       "g": "m",
       "st": "прие́зжий",
       "tr": "boshqa joydan kelgan odam",
+      "en": "newcomer, visitor",
       "a1": [
         "Приезжий спросил дорогу к вокзалу.",
         "Boshqa joydan kelgan odam vokzalga yo'lni so'radi."
@@ -2309,6 +2371,7 @@
       "g": "m",
       "st": "разгово́рник",
       "tr": "so'zlashgich",
+      "en": "phrase book",
       "a1": [
         "Я взял русский разговорник.",
         "Men rus tili so'zlashgichini oldim."
@@ -2342,6 +2405,7 @@
       "g": "f",
       "st": "страхо́вка",
       "tr": "sug'urta",
+      "en": "insurance",
       "a1": [
         "Для визы нужна страховка.",
         "Viza uchun sug'urta kerak."
@@ -2375,6 +2439,7 @@
       "g": "m",
       "st": "вы́езд",
       "tr": "chiqish, jo'nash",
+      "en": "departure, exit",
       "a1": [
         "Выезд рано утром.",
         "Jo'nash erta tongda."
@@ -2410,6 +2475,7 @@
       "g": "m",
       "st": "въезд",
       "tr": "kirish",
+      "en": "entry",
       "a1": [
         "Въезд в город закрыт.",
         "Shaharga kirish yopiq."
@@ -2445,6 +2511,7 @@
       "g": "m",
       "st": "отъе́зд",
       "tr": "jo'nab ketish",
+      "en": "departure",
       "a1": [
         "Перед отъездом мы купили подарки.",
         "Jo'nab ketishdan oldin sovg'alar oldik."
@@ -2480,6 +2547,7 @@
       "g": "m",
       "st": "прие́зд",
       "tr": "kelish",
+      "en": "arrival",
       "a1": [
         "Мы рады вашему приезду.",
         "Kelganingizdan xursandmiz."
@@ -2515,6 +2583,7 @@
       "g": "n",
       "st": "прибы́тие",
       "tr": "yetib kelish",
+      "en": "arrival (at a destination)",
       "a1": [
         "Время прибытия — десять часов.",
         "Yetib kelish vaqti — soat o'n."
@@ -2548,6 +2617,7 @@
       "g": "m",
       "st": "автосто́п",
       "tr": "avtostop (yo'lovchi mashinada tekin sayohat)",
+      "en": "hitchhiking",
       "a1": [
         "Они путешествуют автостопом.",
         "Ular avtostop bilan sayohat qilishadi."
@@ -2581,6 +2651,7 @@
       "g": "m",
       "st": "попу́тчик",
       "tr": "yo'ldosh, hamroh",
+      "en": "fellow traveler",
       "a1": [
         "Мой попутчик был очень весёлым.",
         "Yo'ldoshim juda quvnoq edi."
@@ -2614,6 +2685,7 @@
       "g": "f",
       "st": "панора́ма",
       "tr": "panorama, manzara",
+      "en": "panorama",
       "a1": [
         "Отсюда видна панорама города.",
         "Bu yerdan shahar manzarasi ko'rinadi."
@@ -2647,6 +2719,7 @@
       "g": "n",
       "st": "посеще́ние",
       "tr": "tashrif, borish",
+      "en": "visit",
       "a1": [
         "Посещение музея бесплатное.",
         "Muzeyga kirish bepul."
@@ -2680,6 +2753,7 @@
       "g": "m",
       "st": "осмо́тр",
       "tr": "ko'zdan kechirish, tomosha",
+      "en": "sightseeing, inspection",
       "a1": [
         "Осмотр города занял весь день.",
         "Shaharni tomosha qilish butun kunni oldi."
@@ -2713,6 +2787,7 @@
       "g": "m",
       "st": "навига́тор",
       "tr": "navigator",
+      "en": "GPS navigator",
       "a1": [
         "Навигатор показывает дорогу.",
         "Navigator yo'lni ko'rsatyapti."
@@ -2746,6 +2821,7 @@
       "g": "f",
       "st": "смотрова́я площа́дка",
       "tr": "kuzatuv maydonchasi",
+      "en": "observation deck, viewpoint",
       "a1": [
         "Мы поднялись на смотровую площадку.",
         "Biz kuzatuv maydonchasiga chiqdik."
@@ -2779,6 +2855,7 @@
       "g": "m",
       "st": "ме́стный жи́тель",
       "tr": "mahalliy aholi vakili",
+      "en": "local resident, local",
       "a1": [
         "Местный житель показал нам дорогу.",
         "Mahalliy odam bizga yo'l ko'rsatdi."
@@ -2812,6 +2889,7 @@
       "g": "m",
       "st": "туристи́ческий сезо́н",
       "tr": "turistik mavsum",
+      "en": "tourist season",
       "a1": [
         "Летом начинается туристический сезон.",
         "Yozda turistik mavsum boshlanadi."
@@ -2845,6 +2923,7 @@
       "g": "f",
       "st": "туристи́ческая гру́ппа",
       "tr": "turistlar guruhi",
+      "en": "tourist group",
       "a1": [
         "Туристическая группа идёт в музей.",
         "Turistlar guruhi muzeyga ketyapti."
@@ -2878,6 +2957,7 @@
       "g": "m",
       "st": "дом о́тдыха",
       "tr": "dam olish uyi",
+      "en": "holiday home, rest house",
       "a1": [
         "Летом мы жили в доме отдыха.",
         "Yozda biz dam olish uyida yashadik."
@@ -2910,6 +2990,7 @@
       "p": "adjective",
       "st": "изве́стный",
       "tr": "mashhur, taniqli",
+      "en": "famous, well-known",
       "a1": [
         "Это известное место.",
         "Bu mashhur joy."
@@ -2944,6 +3025,7 @@
       "p": "adjective",
       "st": "незабыва́емый",
       "tr": "unutilmas",
+      "en": "unforgettable",
       "a1": [
         "Это была незабываемая поездка.",
         "Bu unutilmas sayohat edi."
@@ -2976,6 +3058,7 @@
       "p": "adjective",
       "st": "экзоти́ческий",
       "tr": "ekzotik, g'aroyib",
+      "en": "exotic",
       "a1": [
         "Мы были в экзотической стране.",
         "Biz ekzotik mamlakatda bo'ldik."
@@ -3008,6 +3091,7 @@
       "p": "adjective",
       "st": "заграни́чный",
       "tr": "xorijiy, chet el (sifat)",
+      "en": "foreign",
       "a1": [
         "Это моя первая заграничная поездка.",
         "Bu mening birinchi xorijiy sayohatim."
@@ -3040,6 +3124,7 @@
       "p": "adjective",
       "st": "кругосве́тный",
       "tr": "dunyo bo'ylab",
+      "en": "round-the-world",
       "a1": [
         "Он мечтает о кругосветном путешествии.",
         "U dunyo bo'ylab sayohatni orzu qiladi."
@@ -3072,6 +3157,7 @@
       "p": "adjective",
       "st": "доро́жный",
       "tr": "yo'l (sifat), safar",
+      "en": "travel, road",
       "a1": [
         "Где моя дорожная сумка?",
         "Mening safar sumkam qayerda?"
@@ -3104,6 +3190,7 @@
       "p": "adjective",
       "st": "обзо́рный",
       "tr": "umumiy tanishtiruvchi, obzor",
+      "en": "sightseeing, overview",
       "a1": [
         "Мы были на обзорной экскурсии.",
         "Biz shahar bo'ylab umumiy ekskursiyada bo'ldik."
@@ -3136,6 +3223,7 @@
       "p": "adjective",
       "st": "экскурсио́нный",
       "tr": "ekskursiya (sifat)",
+      "en": "excursion, sightseeing",
       "a1": [
         "Экскурсионный автобус стоит у отеля.",
         "Ekskursiya avtobusi mehmonxona oldida turibdi."
@@ -3168,6 +3256,7 @@
       "p": "adjective",
       "st": "сувени́рный",
       "tr": "suvenir (sifat)",
+      "en": "souvenir",
       "a1": [
         "Рядом есть сувенирный магазин.",
         "Yaqinda suvenir do'koni bor."
@@ -3200,6 +3289,7 @@
       "p": "verb",
       "st": "прие́хать",
       "tr": "kelmoq (transportda)",
+      "en": "to arrive, to come",
       "a1": [
         "Мы приехали в Ташкент.",
         "Biz Toshkentga keldik."
@@ -3253,6 +3343,7 @@
       "p": "verb",
       "st": "уе́хать",
       "tr": "jo'nab ketmoq",
+      "en": "to leave, to go away",
       "a1": [
         "Он уехал в отпуск.",
         "U ta'tilga jo'nab ketdi."
@@ -3306,6 +3397,7 @@
       "p": "verb",
       "st": "прибы́ть",
       "tr": "yetib kelmoq",
+      "en": "to arrive (at a destination)",
       "a1": [
         "Мы прибыли в Ташкент утром.",
         "Biz Toshkentga ertalab yetib keldik."
@@ -3357,6 +3449,7 @@
       "p": "verb",
       "st": "отпра́виться",
       "tr": "yo'lga chiqmoq",
+      "en": "to set off",
       "a1": [
         "Мы отправились в путешествие.",
         "Biz sayohatga yo'lga chiqdik."
@@ -3408,6 +3501,7 @@
       "p": "verb",
       "st": "отправля́ться",
       "tr": "yo'lga chiqmoq",
+      "en": "to set off",
       "a1": [
         "Мы отправляемся в горы.",
         "Biz tog'larga yo'lga chiqyapmiz."
@@ -3459,6 +3553,7 @@
       "p": "verb",
       "st": "посети́ть",
       "tr": "tashrif buyurmoq, borib ko'rmoq",
+      "en": "to visit",
       "a1": [
         "Мы посетили Бухару.",
         "Biz Buxoroga tashrif buyurdik."
@@ -3510,6 +3605,7 @@
       "p": "verb",
       "st": "побы́вать",
       "tr": "borib kelmoq, bo'lib qaytmoq",
+      "en": "to have been, to visit",
       "a1": [
         "Я побывал в Хиве.",
         "Men Xivada bo'lib qaytdim."
@@ -3561,6 +3657,7 @@
       "p": "verb",
       "st": "съе́здить",
       "tr": "borib kelmoq",
+      "en": "to go (and come back), to make a trip",
       "a1": [
         "Летом мы съездили в Самарканд.",
         "Yozda biz Samarqandga borib keldik."
@@ -3612,6 +3709,7 @@
       "p": "verb",
       "st": "объе́хать",
       "tr": "aylanib chiqmoq",
+      "en": "to travel around, to tour",
       "a1": [
         "Мы объехали всю страну.",
         "Biz butun mamlakatni aylanib chiqdik."
@@ -3663,6 +3761,7 @@
       "p": "verb",
       "st": "заброни́ровать",
       "tr": "bron qilmoq",
+      "en": "to book, to reserve",
       "a1": [
         "Я забронировал номер.",
         "Men xona bron qildim."
@@ -3714,6 +3813,7 @@
       "p": "verb",
       "st": "заплани́ровать",
       "tr": "rejalashtirmoq",
+      "en": "to plan",
       "a1": [
         "Мы запланировали поездку.",
         "Biz sayohatni rejalashtirdik."
@@ -3765,6 +3865,7 @@
       "p": "verb",
       "st": "любова́ться",
       "tr": "zavqlanib tomosha qilmoq",
+      "en": "to admire",
       "a1": [
         "Мы любуемся видом гор.",
         "Biz tog' manzarasidan zavqlanyapmiz."
@@ -3816,12 +3917,14 @@
     "встречать": {
       "p": "verb",
       "st": "встреча́ть",
-      "tr": "kutib olmoq"
+      "tr": "kutib olmoq",
+      "en": "to meet"
     },
     "занятый": {
       "p": "adjective",
       "st": "за́нятый",
-      "tr": "band"
+      "tr": "band",
+      "en": "occupied, busy"
     }
   }
 }

@@ -10,6 +10,7 @@
       "g": "m",
       "st": "цвет",
       "tr": "rang",
+      "en": "color",
       "a1": [
         "Какой твой любимый цвет?",
         "Sening sevimli rangin qaysi?"
@@ -42,6 +43,7 @@
       "p": "adjective",
       "st": "кра́сный",
       "tr": "qizil",
+      "en": "red",
       "a1": [
         "У меня красная машина.",
         "Mening qizil mashinam bor."
@@ -74,6 +76,7 @@
       "p": "adjective",
       "st": "си́ний",
       "tr": "ko'k (to'q ko'k)",
+      "en": "blue, dark blue",
       "a1": [
         "Небо сегодня синее.",
         "Bugun osmon ko'm-ko'k."
@@ -106,6 +109,7 @@
       "p": "adjective",
       "st": "голубо́й",
       "tr": "havorang, och ko'k",
+      "en": "light blue, sky blue",
       "a1": [
         "Мне нравится голубой цвет.",
         "Menga havorang yoqadi."
@@ -138,6 +142,7 @@
       "p": "adjective",
       "st": "зелёный",
       "tr": "yashil",
+      "en": "green",
       "a1": [
         "Летом трава зелёная.",
         "Yozda o't yashil bo'ladi."
@@ -170,6 +175,7 @@
       "p": "adjective",
       "st": "жёлтый",
       "tr": "sariq",
+      "en": "yellow",
       "a1": [
         "Мой карандаш жёлтый.",
         "Mening qalamim sariq."
@@ -202,6 +208,7 @@
       "p": "adjective",
       "st": "бе́лый",
       "tr": "oq",
+      "en": "white",
       "a1": [
         "Зимой снег белый.",
         "Qishda qor oq bo'ladi."
@@ -236,6 +243,7 @@
       "p": "adjective",
       "st": "чёрный",
       "tr": "qora",
+      "en": "black",
       "a1": [
         "У него чёрная кошка.",
         "Uning qora mushugi bor."
@@ -270,6 +278,7 @@
       "p": "adjective",
       "st": "се́рый",
       "tr": "kulrang",
+      "en": "gray",
       "a1": [
         "Сегодня серое небо.",
         "Bugun osmon kulrang."
@@ -302,6 +311,7 @@
       "p": "adjective",
       "st": "кори́чневый",
       "tr": "jigarrang",
+      "en": "brown",
       "a1": [
         "Мой стол коричневый.",
         "Mening stolim jigarrang."
@@ -334,6 +344,7 @@
       "p": "adjective",
       "st": "ора́нжевый",
       "tr": "to'q sariq, apelsinrang",
+      "en": "orange",
       "a1": [
         "Апельсин оранжевого цвета.",
         "Apelsin to'q sariq rangda."
@@ -366,6 +377,7 @@
       "p": "adjective",
       "st": "ро́зовый",
       "tr": "pushti",
+      "en": "pink",
       "a1": [
         "Девочка любит розовый цвет.",
         "Qizcha pushti rangni yaxshi ko'radi."
@@ -398,6 +410,7 @@
       "p": "adjective",
       "st": "фиоле́товый",
       "tr": "binafsharang",
+      "en": "purple, violet",
       "a1": [
         "У неё фиолетовое платье.",
         "Uning binafsharang ko'ylagi bor."
@@ -430,6 +443,7 @@
       "p": "adjective",
       "st": "све́тлый",
       "tr": "och (rang), yorug'",
+      "en": "light, bright",
       "a1": [
         "Я люблю светлые цвета.",
         "Men och ranglarni yaxshi ko'raman."
@@ -464,6 +478,7 @@
       "p": "adjective",
       "st": "тёмный",
       "tr": "to'q (rang), qorong'i",
+      "en": "dark",
       "a1": [
         "Эта комната тёмная.",
         "Bu xona qorong'i."
@@ -498,6 +513,7 @@
       "p": "adjective",
       "st": "я́ркий",
       "tr": "yorqin",
+      "en": "bright",
       "a1": [
         "Это очень яркий цвет.",
         "Bu juda yorqin rang."
@@ -530,6 +546,7 @@
       "p": "adjective",
       "st": "цветно́й",
       "tr": "rangli",
+      "en": "colored",
       "a1": [
         "У меня цветные карандаши.",
         "Mening rangli qalamlarim bor."
@@ -563,6 +580,7 @@
       "g": "f",
       "st": "кра́ска",
       "tr": "bo'yoq",
+      "en": "paint",
       "a1": [
         "Мне нужна белая краска.",
         "Menga oq bo'yoq kerak."
@@ -596,6 +614,7 @@
       "g": "f",
       "st": "фо́рма",
       "tr": "shakl",
+      "en": "shape, form",
       "a1": [
         "Какой формы этот стол?",
         "Bu stol qanday shaklda?"
@@ -629,6 +648,7 @@
       "g": "m",
       "st": "круг",
       "tr": "doira",
+      "en": "circle",
       "a1": [
         "Нарисуй большой круг.",
         "Katta doira chiz."
@@ -662,6 +682,7 @@
       "g": "m",
       "st": "квадра́т",
       "tr": "kvadrat",
+      "en": "square",
       "a1": [
         "Это красный квадрат.",
         "Bu qizil kvadrat."
@@ -695,6 +716,7 @@
       "g": "m",
       "st": "треуго́льник",
       "tr": "uchburchak",
+      "en": "triangle",
       "a1": [
         "У треугольника три угла.",
         "Uchburchakning uchta burchagi bor."
@@ -728,6 +750,7 @@
       "g": "m",
       "st": "прямоуго́льник",
       "tr": "to'g'ri to'rtburchak",
+      "en": "rectangle",
       "a1": [
         "Дверь — это прямоугольник.",
         "Eshik to'g'ri to'rtburchak shaklida."
@@ -761,6 +784,7 @@
       "g": "f",
       "st": "ли́ния",
       "tr": "chiziq",
+      "en": "line",
       "a1": [
         "Это прямая линия.",
         "Bu to'g'ri chiziq."
@@ -794,6 +818,7 @@
       "g": "f",
       "st": "то́чка",
       "tr": "nuqta",
+      "en": "dot, point",
       "a1": [
         "На бумаге чёрная точка.",
         "Qog'ozda qora nuqta bor."
@@ -827,6 +852,7 @@
       "g": "m",
       "st": "у́гол",
       "tr": "burchak",
+      "en": "corner, angle",
       "a1": [
         "Этот угол очень острый.",
         "Bu burchak juda o'tkir."
@@ -859,6 +885,7 @@
       "p": "adjective",
       "st": "кру́глый",
       "tr": "dumaloq",
+      "en": "round",
       "a1": [
         "У нас круглый стол.",
         "Bizning stolimiz dumaloq."
@@ -891,6 +918,7 @@
       "p": "adjective",
       "st": "квадра́тный",
       "tr": "kvadrat (shaklli)",
+      "en": "square",
       "a1": [
         "Это квадратная коробка.",
         "Bu kvadrat quti."
@@ -923,6 +951,7 @@
       "p": "adjective",
       "st": "прямо́й",
       "tr": "to'g'ri",
+      "en": "straight",
       "a1": [
         "Это прямая дорога.",
         "Bu to'g'ri yo'l."
@@ -958,6 +987,7 @@
       "g": "m",
       "st": "разме́р",
       "tr": "o'lcham",
+      "en": "size",
       "a1": [
         "Какого размера коробка?",
         "Quti qanday o'lchamda?"
@@ -990,6 +1020,7 @@
       "p": "adjective",
       "st": "огро́мный",
       "tr": "ulkan, juda katta",
+      "en": "huge",
       "a1": [
         "Это огромный дом.",
         "Bu ulkan uy."
@@ -1026,6 +1057,7 @@
       "p": "adjective",
       "st": "дли́нный",
       "tr": "uzun",
+      "en": "long",
       "a1": [
         "Это очень длинная улица.",
         "Bu juda uzun ko'cha."
@@ -1060,6 +1092,7 @@
       "p": "adjective",
       "st": "коро́ткий",
       "tr": "qisqa, kalta",
+      "en": "short",
       "a1": [
         "Это короткий карандаш.",
         "Bu kalta qalam."
@@ -1094,6 +1127,7 @@
       "p": "adjective",
       "st": "то́нкий",
       "tr": "yupqa, ingichka",
+      "en": "thin",
       "a1": [
         "Это тонкая книга.",
         "Bu yupqa kitob."
@@ -1128,6 +1162,7 @@
       "p": "adjective",
       "st": "тяжёлый",
       "tr": "og'ir",
+      "en": "heavy",
       "a1": [
         "Эта сумка очень тяжёлая.",
         "Bu sumka juda og'ir."
@@ -1162,6 +1197,7 @@
       "p": "adjective",
       "st": "сре́дний",
       "tr": "o'rtacha",
+      "en": "medium, average",
       "a1": [
         "Мне нужен средний размер.",
         "Menga o'rtacha o'lcham kerak."
@@ -1195,6 +1231,7 @@
       "g": "m",
       "st": "материа́л",
       "tr": "material, ashyo",
+      "en": "material",
       "a1": [
         "Из какого материала стол?",
         "Stol qanday materialdan?"
@@ -1228,6 +1265,7 @@
       "g": "m",
       "st": "мета́лл",
       "tr": "metall",
+      "en": "metal",
       "a1": [
         "Этот стул из металла.",
         "Bu stul metalldan."
@@ -1260,6 +1298,7 @@
       "p": "adjective",
       "st": "металли́ческий",
       "tr": "metall (sifat), temir",
+      "en": "metal, metallic",
       "a1": [
         "Это металлическая дверь.",
         "Bu temir eshik."
@@ -1293,6 +1332,7 @@
       "g": "n",
       "st": "стекло́",
       "tr": "shisha, oyna",
+      "en": "glass",
       "a1": [
         "Окно сделано из стекла.",
         "Deraza oynadan qilingan."
@@ -1325,6 +1365,7 @@
       "p": "adjective",
       "st": "стекля́нный",
       "tr": "shisha (sifat), shishadan",
+      "en": "glass",
       "a1": [
         "Это стеклянный стакан.",
         "Bu shisha stakan."
@@ -1358,6 +1399,7 @@
       "g": "m",
       "st": "пла́стик",
       "tr": "plastik, plastmassa",
+      "en": "plastic",
       "a1": [
         "Эта игрушка из пластика.",
         "Bu o'yinchoq plastmassadan."
@@ -1390,6 +1432,7 @@
       "p": "adjective",
       "st": "пласти́ковый",
       "tr": "plastik (sifat), plastmassadan",
+      "en": "plastic",
       "a1": [
         "Это пластиковый стакан.",
         "Bu plastik stakan."
@@ -1422,6 +1465,7 @@
       "p": "adjective",
       "st": "деревя́нный",
       "tr": "yog'och (sifat), yog'ochdan",
+      "en": "wooden",
       "a1": [
         "У нас деревянный стол.",
         "Bizda yog'och stol bor."
@@ -1454,6 +1498,7 @@
       "p": "adjective",
       "st": "бума́жный",
       "tr": "qog'oz (sifat), qog'ozdan",
+      "en": "paper",
       "a1": [
         "Это бумажный пакет.",
         "Bu qog'oz paket."
@@ -1487,6 +1532,7 @@
       "g": "m",
       "st": "ка́мень",
       "tr": "tosh",
+      "en": "stone",
       "a1": [
         "Это большой камень.",
         "Bu katta tosh."
@@ -1519,6 +1565,7 @@
       "p": "adjective",
       "st": "ка́менный",
       "tr": "tosh (sifat), toshdan",
+      "en": "stone",
       "a1": [
         "Это старый каменный дом.",
         "Bu eski tosh uy."
@@ -1551,6 +1598,7 @@
       "p": "adjective",
       "st": "ко́жаный",
       "tr": "charm (sifat), charmdan",
+      "en": "leather",
       "a1": [
         "У меня кожаная сумка.",
         "Mening charm sumkam bor."
@@ -1583,6 +1631,7 @@
       "p": "adjective",
       "st": "золото́й",
       "tr": "oltin, tilla",
+      "en": "gold",
       "a1": [
         "У мамы золотое кольцо.",
         "Onamning tilla uzugi bor."
@@ -1615,6 +1664,7 @@
       "p": "adjective",
       "st": "сере́бряный",
       "tr": "kumush (sifat)",
+      "en": "silver",
       "a1": [
         "Это серебряная ложка.",
         "Bu kumush qoshiq."
@@ -1648,6 +1698,7 @@
       "g": "f",
       "st": "ткань",
       "tr": "mato",
+      "en": "fabric, cloth",
       "a1": [
         "Это мягкая ткань.",
         "Bu yumshoq mato."
@@ -1680,6 +1731,7 @@
       "p": "verb",
       "st": "кра́сить",
       "tr": "bo'yamoq",
+      "en": "to paint",
       "a1": [
         "Папа красит стену.",
         "Dadam devorni bo'yayapti."
@@ -1731,6 +1783,7 @@
       "p": "verb",
       "st": "раскра́шивать",
       "tr": "rang berib bo'yamoq (rasmni)",
+      "en": "to color (in)",
       "a1": [
         "Дети раскрашивают картинку.",
         "Bolalar rasmni bo'yashyapti."
@@ -1782,6 +1835,7 @@
       "p": "adjective",
       "st": "бе́жевый",
       "tr": "bej rang, och jigarrang",
+      "en": "beige",
       "a1": [
         "У неё бежевое пальто.",
         "Uning bej rangli paltosi bor."
@@ -1814,6 +1868,7 @@
       "p": "adjective",
       "st": "бирюзо́вый",
       "tr": "feruza rang",
+      "en": "turquoise",
       "a1": [
         "Море бирюзового цвета.",
         "Dengiz feruza rangda."
@@ -1846,6 +1901,7 @@
       "p": "adjective",
       "st": "бордо́вый",
       "tr": "bordo, to'q qizil",
+      "en": "burgundy, maroon",
       "a1": [
         "Я купил бордовый свитер.",
         "Men bordo rangli sviter sotib oldim."
@@ -1878,6 +1934,7 @@
       "p": "adjective",
       "st": "мали́новый",
       "tr": "malina rang, to'q pushti",
+      "en": "crimson, raspberry",
       "a1": [
         "У неё малиновая шапка.",
         "Uning malina rangli shapkasi bor."
@@ -1910,6 +1967,7 @@
       "p": "adjective",
       "st": "сире́невый",
       "tr": "och binafsha, siren rang",
+      "en": "lilac",
       "a1": [
         "Это сиреневое платье.",
         "Bu och binafsha rangli ko'ylak."
@@ -1942,6 +2000,7 @@
       "p": "adjective",
       "st": "сала́товый",
       "tr": "och yashil",
+      "en": "light green, lime green",
       "a1": [
         "Стены салатового цвета.",
         "Devorlar och yashil rangda."
@@ -1974,6 +2033,7 @@
       "p": "adjective",
       "st": "золоти́стый",
       "tr": "tilla rang, oltinrang",
+      "en": "golden",
       "a1": [
         "У неё золотистые волосы.",
         "Uning sochlari tilla rang."
@@ -2006,6 +2066,7 @@
       "p": "adjective",
       "st": "серебри́стый",
       "tr": "kumushrang",
+      "en": "silvery",
       "a1": [
         "У него серебристая машина.",
         "Uning kumushrang mashinasi bor."
@@ -2038,6 +2099,7 @@
       "p": "adjective",
       "st": "кре́мовый",
       "tr": "krem rang",
+      "en": "cream",
       "a1": [
         "Я люблю кремовый цвет.",
         "Men krem rangni yaxshi ko'raman."
@@ -2070,6 +2132,7 @@
       "p": "adjective",
       "st": "тёмно-си́ний",
       "tr": "to'q ko'k",
+      "en": "navy blue",
       "a1": [
         "Он в тёмно-синем костюме.",
         "U to'q ko'k kostyumda."
@@ -2102,6 +2165,7 @@
       "p": "adjective",
       "st": "разноцве́тный",
       "tr": "rang-barang",
+      "en": "multicolored",
       "a1": [
         "У ребёнка разноцветные шары.",
         "Bolaning rang-barang sharlari bor."
@@ -2138,6 +2202,7 @@
       "p": "adjective",
       "st": "пёстрый",
       "tr": "ola-bula, rang-barang",
+      "en": "motley, brightly colored",
       "a1": [
         "Она носит пёстрое платье.",
         "U ola-bula ko'ylak kiyadi."
@@ -2174,6 +2239,7 @@
       "p": "adjective",
       "st": "кле́тчатый",
       "tr": "katakli",
+      "en": "checked, plaid",
       "a1": [
         "Он носит клетчатый шарф.",
         "U katakli sharf taqadi."
@@ -2206,6 +2272,7 @@
       "p": "adjective",
       "st": "одното́нный",
       "tr": "bir rangli",
+      "en": "plain, solid-colored",
       "a1": [
         "Я люблю однотонные рубашки.",
         "Men bir rangli ko'ylaklarni yaxshi ko'raman."
@@ -2241,6 +2308,7 @@
       "p": "adjective",
       "st": "зеленова́тый",
       "tr": "yashilroq, yashilsimon",
+      "en": "greenish",
       "a1": [
         "Вода в реке зеленоватая.",
         "Daryodagi suv yashilroq."
@@ -2273,6 +2341,7 @@
       "p": "adjective",
       "st": "блестя́щий",
       "tr": "yaltiroq, yaltiroqli",
+      "en": "shiny",
       "a1": [
         "У неё блестящие туфли.",
         "Uning tuflisi yaltiroq."
@@ -2306,6 +2375,7 @@
       "g": "m",
       "st": "отте́нок",
       "tr": "tus, rang tusi",
+      "en": "shade, tint",
       "a1": [
         "Мне нравится этот оттенок.",
         "Menga bu tus yoqadi."
@@ -2339,6 +2409,7 @@
       "g": "n",
       "st": "пятно́",
       "tr": "dog'",
+      "en": "stain, spot",
       "a1": [
         "На рубашке пятно.",
         "Ko'ylakda dog' bor."
@@ -2372,6 +2443,7 @@
       "g": "f",
       "st": "поло́ска",
       "tr": "chiziq, yo'l",
+      "en": "stripe",
       "a1": [
         "На флаге три полоски.",
         "Bayroqda uchta chiziq bor."
@@ -2405,6 +2477,7 @@
       "g": "f",
       "st": "кле́тка",
       "tr": "katak",
+      "en": "check, square (pattern)",
       "a1": [
         "Я купил тетрадь в клетку.",
         "Men katakli daftar sotib oldim."
@@ -2438,6 +2511,7 @@
       "g": "m",
       "st": "узо́р",
       "tr": "naqsh",
+      "en": "pattern",
       "a1": [
         "На ковре красивый узор.",
         "Gilamda chiroyli naqsh bor."
@@ -2471,6 +2545,7 @@
       "g": "m",
       "st": "ова́л",
       "tr": "oval",
+      "en": "oval",
       "a1": [
         "Нарисуй овал.",
         "Oval chiz."
@@ -2503,6 +2578,7 @@
       "p": "adjective",
       "st": "ова́льный",
       "tr": "oval, tuxumsimon",
+      "en": "oval",
       "a1": [
         "У нас овальный стол.",
         "Bizda oval stol bor."
@@ -2536,6 +2612,7 @@
       "g": "m",
       "st": "ромб",
       "tr": "romb",
+      "en": "rhombus, diamond",
       "a1": [
         "Ромб похож на квадрат.",
         "Romb kvadratga o'xshaydi."
@@ -2569,6 +2646,7 @@
       "g": "m",
       "st": "шар",
       "tr": "shar",
+      "en": "ball, sphere",
       "a1": [
         "Дети купили воздушный шар.",
         "Bolalar havo shari sotib olishdi."
@@ -2602,6 +2680,7 @@
       "g": "m",
       "st": "куб",
       "tr": "kub",
+      "en": "cube",
       "a1": [
         "У куба шесть сторон.",
         "Kubning oltita tomoni bor."
@@ -2635,6 +2714,7 @@
       "g": "f",
       "st": "пирами́да",
       "tr": "piramida",
+      "en": "pyramid",
       "a1": [
         "Дети строят пирамиду из кубиков.",
         "Bolalar kubiklardan piramida qurishyapti."
@@ -2667,6 +2747,7 @@
       "p": "adjective",
       "st": "треуго́льный",
       "tr": "uchburchak shaklidagi",
+      "en": "triangular",
       "a1": [
         "Это треугольный знак.",
         "Bu uchburchak belgi."
@@ -2699,6 +2780,7 @@
       "p": "adjective",
       "st": "прямоуго́льный",
       "tr": "to'rtburchak shaklidagi",
+      "en": "rectangular",
       "a1": [
         "Это прямоугольная коробка.",
         "Bu to'rtburchak quti."
@@ -2732,6 +2814,7 @@
       "g": "f",
       "st": "спира́ль",
       "tr": "spiral",
+      "en": "spiral",
       "a1": [
         "Нарисуй спираль на бумаге.",
         "Qog'ozga spiral chiz."
@@ -2765,6 +2848,7 @@
       "g": "m",
       "st": "крест",
       "tr": "xoch, kesishgan chiziq belgisi",
+      "en": "cross",
       "a1": [
         "Поставь крест в квадрате.",
         "Kvadratga xoch belgisini qo'y."
@@ -2797,6 +2881,7 @@
       "p": "adjective",
       "st": "кро́шечный",
       "tr": "juda kichkina, mitti",
+      "en": "tiny",
       "a1": [
         "У котёнка крошечные лапки.",
         "Mushukchaning panjalari mitti."
@@ -2831,6 +2916,7 @@
       "p": "adjective",
       "st": "гига́нтский",
       "tr": "ulkan, bahaybat",
+      "en": "gigantic, giant",
       "a1": [
         "Это гигантский дом.",
         "Bu ulkan uy."
@@ -2867,6 +2953,7 @@
       "p": "adjective",
       "st": "пло́ский",
       "tr": "yassi, tekis",
+      "en": "flat",
       "a1": [
         "Это плоская коробка.",
         "Bu yassi quti."
@@ -2899,6 +2986,7 @@
       "p": "adjective",
       "st": "криво́й",
       "tr": "egri, qiyshiq",
+      "en": "crooked, curved",
       "a1": [
         "Это кривая линия.",
         "Bu egri chiziq."
@@ -2934,6 +3022,7 @@
       "p": "adjective",
       "st": "ро́вный",
       "tr": "tekis, to'g'ri",
+      "en": "even, straight",
       "a1": [
         "Нарисуй ровную линию.",
         "To'g'ri chiziq chiz."
@@ -2968,6 +3057,7 @@
       "p": "adjective",
       "st": "кру́пный",
       "tr": "yirik",
+      "en": "large",
       "a1": [
         "Это крупные яблоки.",
         "Bu yirik olmalar."
@@ -3003,6 +3093,7 @@
       "g": "f",
       "st": "величина́",
       "tr": "kattalik, hajm",
+      "en": "size, magnitude",
       "a1": [
         "Здесь камни разной величины.",
         "Bu yerda turli kattalikdagi toshlar bor."
@@ -3038,6 +3129,7 @@
       "g": "f",
       "st": "ширина́",
       "tr": "en, kenglik",
+      "en": "width",
       "a1": [
         "Ширина стола — один метр.",
         "Stolning eni — bir metr."
@@ -3071,6 +3163,7 @@
       "g": "f",
       "st": "длина́",
       "tr": "uzunlik",
+      "en": "length",
       "a1": [
         "Какая длина у реки?",
         "Daryoning uzunligi qancha?"
@@ -3104,6 +3197,7 @@
       "g": "f",
       "st": "толщина́",
       "tr": "qalinlik",
+      "en": "thickness",
       "a1": [
         "Толщина книги — два сантиметра.",
         "Kitobning qalinligi — ikki santimetr."
@@ -3136,6 +3230,7 @@
       "p": "verb",
       "st": "покрасне́ть",
       "tr": "qizarmoq",
+      "en": "to turn red, to blush",
       "a1": [
         "Девочка покраснела.",
         "Qizcha qizarib ketdi."
@@ -3187,6 +3282,7 @@
       "p": "adjective",
       "st": "краснова́тый",
       "tr": "qizg'ish, qizilroq",
+      "en": "reddish",
       "a1": [
         "Небо вечером красноватое.",
         "Kechqurun osmon qizg'ish."
@@ -3219,6 +3315,7 @@
       "p": "verb",
       "st": "светле́ть",
       "tr": "yorishmoq, oqarmoq",
+      "en": "to brighten, to grow light",
       "a1": [
         "Утром небо светлеет.",
         "Ertalab osmon yorishadi."
@@ -3272,12 +3369,14 @@
     "кривой": {
       "p": "adjective",
       "st": "криво́й",
-      "tr": "egri"
+      "tr": "egri",
+      "en": "crooked, curved"
     },
     "толстый": {
       "p": "adjective",
       "st": "то́лстый",
-      "tr": "qalin, yo'g'on"
+      "tr": "qalin, yo'g'on",
+      "en": "thick, fat"
     }
   }
 }

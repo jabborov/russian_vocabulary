@@ -10,6 +10,7 @@
       "g": "f",
       "st": "говя́дина",
       "tr": "mol go'shti",
+      "en": "beef",
       "a1": [
         "Я купил килограмм говядины.",
         "Men bir kilo mol go'shti sotib oldim."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "бара́нина",
       "tr": "qo'y go'shti",
+      "en": "mutton, lamb",
       "a1": [
         "Плов готовят из баранины.",
         "Palov qo'y go'shtidan tayyorlanadi."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "свини́на",
       "tr": "cho'chqa go'shti",
+      "en": "pork",
       "a1": [
         "Мы не едим свинину.",
         "Biz cho'chqa go'shtini yemaymiz."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "теля́тина",
       "tr": "buzoq go'shti",
+      "en": "veal",
       "a1": [
         "Телятина очень мягкая.",
         "Buzoq go'shti juda yumshoq."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "кони́на",
       "tr": "ot go'shti",
+      "en": "horse meat",
       "a1": [
         "Казы делают из конины.",
         "Qazi ot go'shtidan qilinadi."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "куря́тина",
       "tr": "tovuq go'shti",
+      "en": "chicken (meat)",
       "a1": [
         "Дети любят курятину.",
         "Bolalar tovuq go'shtini yaxshi ko'radi."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "инде́йка",
       "tr": "kurka go'shti",
+      "en": "turkey (meat)",
       "a1": [
         "Индейка — полезное мясо.",
         "Kurka go'shti — foydali go'sht."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "фарш",
       "tr": "qiyma",
+      "en": "ground meat",
       "a1": [
         "Мама купила свежий фарш.",
         "Onam yangi qiyma sotib oldi."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "ветчина́",
       "tr": "vetchina, dudlangan go'sht",
+      "en": "ham",
       "a1": [
         "Я ем хлеб с ветчиной.",
         "Men vetchina bilan non yeyman."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "бе́кон",
       "tr": "bekon",
+      "en": "bacon",
       "a1": [
         "Он жарит яйца с беконом.",
         "U tuxumni bekon bilan qovuryapti."
@@ -340,6 +350,7 @@
       "g": "n",
       "st": "са́ло",
       "tr": "cho'chqa yog'i, salo",
+      "en": "salo (pork fat)",
       "a1": [
         "Сало очень жирное.",
         "Salo juda yog'li."
@@ -373,6 +384,7 @@
       "g": "n",
       "st": "филе́",
       "tr": "file, suyaksiz go'sht",
+      "en": "fillet",
       "a1": [
         "Это куриное филе.",
         "Bu tovuq filesi."
@@ -406,6 +418,7 @@
       "g": "f",
       "st": "гру́дка",
       "tr": "to'sh go'shti",
+      "en": "breast (meat)",
       "a1": [
         "Куриная грудка стоит дорого.",
         "Tovuq to'sh go'shti qimmat turadi."
@@ -439,6 +452,7 @@
       "g": "n",
       "st": "кры́лышко",
       "tr": "qanotcha (tovuq qanoti)",
+      "en": "wing (chicken)",
       "a1": [
         "Я люблю куриные крылышки.",
         "Men tovuq qanotchalarini yaxshi ko'raman."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "окорочо́к",
       "tr": "tovuq soni",
+      "en": "chicken leg",
       "a1": [
         "Мы купили два окорочка.",
         "Biz ikkita tovuq soni sotib oldik."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "о́корок",
       "tr": "son go'shti (dudlangan)",
+      "en": "ham (leg), gammon",
       "a1": [
         "Окорок висит на кухне.",
         "Son go'shti oshxonada osilib turibdi."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "сарде́лька",
       "tr": "sardelka",
+      "en": "wiener (thick sausage)",
       "a1": [
         "Дети едят сардельки.",
         "Bolalar sardelka yeyishyapti."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "фрикаде́лька",
       "tr": "frikadelka (go'sht yumaloqchasi)",
+      "en": "meatball",
       "a1": [
         "В супе есть фрикадельки.",
         "Sho'rvada frikadelkalar bor."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "паште́т",
       "tr": "pashtet",
+      "en": "pate",
       "a1": [
         "Я ем бутерброд с паштетом.",
         "Men pashtetli buterbrod yeyman."
@@ -636,6 +655,7 @@
       "p": "adjective",
       "st": "мясно́й",
       "tr": "go'shtli, go'sht",
+      "en": "meat",
       "a1": [
         "Это мясной отдел.",
         "Bu go'sht bo'limi."
@@ -668,6 +688,7 @@
       "p": "adjective",
       "st": "кури́ный",
       "tr": "tovuq",
+      "en": "chicken",
       "a1": [
         "Я варю куриный суп.",
         "Men tovuq sho'rva pishiryapman."
@@ -700,6 +721,7 @@
       "p": "adjective",
       "st": "говя́жий",
       "tr": "mol go'shtidan qilingan",
+      "en": "beef",
       "a1": [
         "Мне нравится говяжий фарш.",
         "Menga mol go'shti qiymasi yoqadi."
@@ -732,6 +754,7 @@
       "p": "adjective",
       "st": "бара́ний",
       "tr": "qo'y go'shtidan qilingan",
+      "en": "mutton, lamb",
       "a1": [
         "Это бараний шашлык.",
         "Bu qo'y go'shtidan qilingan kabob."
@@ -764,6 +787,7 @@
       "p": "adjective",
       "st": "свино́й",
       "tr": "cho'chqa go'shtidan qilingan",
+      "en": "pork",
       "a1": [
         "Свиной фарш здесь дешёвый.",
         "Bu yerda cho'chqa qiymasi arzon."
@@ -796,6 +820,7 @@
       "p": "adjective",
       "st": "нежи́рный",
       "tr": "yog'siz, kam yog'li",
+      "en": "low-fat, lean",
       "a1": [
         "Я покупаю нежирный творог.",
         "Men kam yog'li tvorog sotib olaman."
@@ -830,6 +855,7 @@
       "p": "adjective",
       "st": "копчёный",
       "tr": "dudlangan",
+      "en": "smoked",
       "a1": [
         "Я люблю копчёную рыбу.",
         "Men dudlangan baliqni yaxshi ko'raman."
@@ -862,6 +888,7 @@
       "p": "adjective",
       "st": "вя́леный",
       "tr": "quritilgan (quyoshda, havoda)",
+      "en": "dried, cured",
       "a1": [
         "Папа любит вяленую рыбу.",
         "Dadam quritilgan baliqni yaxshi ko'radi."
@@ -894,6 +921,7 @@
       "p": "adjective",
       "st": "ры́бный",
       "tr": "baliq, baliqli",
+      "en": "fish",
       "a1": [
         "Где рыбный отдел?",
         "Baliq bo'limi qayerda?"
@@ -927,6 +955,7 @@
       "g": "m",
       "st": "ло́сось",
       "tr": "losos (qizil baliq)",
+      "en": "salmon",
       "a1": [
         "Лосось — красная рыба.",
         "Losos — qizil baliq."
@@ -960,6 +989,7 @@
       "g": "f",
       "st": "сёмга",
       "tr": "syomga (qizil baliq)",
+      "en": "Atlantic salmon",
       "a1": [
         "Сёмга сегодня свежая.",
         "Syomga bugun yangi."
@@ -993,6 +1023,7 @@
       "g": "f",
       "st": "селёдка",
       "tr": "seld (tuzlangan baliq)",
+      "en": "herring",
       "a1": [
         "Бабушка купила селёдку.",
         "Buvim seld sotib oldi."
@@ -1026,6 +1057,7 @@
       "g": "f",
       "st": "икра́",
       "tr": "ikra, baliq uvildirig'i",
+      "en": "caviar, roe",
       "a1": [
         "Красная икра очень дорогая.",
         "Qizil ikra juda qimmat."
@@ -1059,6 +1091,7 @@
       "g": "f",
       "st": "креве́тка",
       "tr": "krevetka",
+      "en": "shrimp",
       "a1": [
         "Мы ели креветки на ужин.",
         "Kechki ovqatga krevetka yedik."
@@ -1092,6 +1125,7 @@
       "g": "m",
       "st": "туне́ц",
       "tr": "tunets (baliq)",
+      "en": "tuna",
       "a1": [
         "В салате есть тунец.",
         "Salatda tunets bor."
@@ -1125,6 +1159,7 @@
       "g": "m",
       "st": "краб",
       "tr": "krab, qisqichbaqa",
+      "en": "crab",
       "a1": [
         "Краб живёт в море.",
         "Krab dengizda yashaydi."
@@ -1158,6 +1193,7 @@
       "g": "m",
       "st": "кальма́р",
       "tr": "kalmar",
+      "en": "squid",
       "a1": [
         "Я никогда не ел кальмара.",
         "Men hech qachon kalmar yemaganman."
@@ -1191,6 +1227,7 @@
       "g": "f",
       "st": "ми́дия",
       "tr": "midiya",
+      "en": "mussel",
       "a1": [
         "Мидии продают в ракушках.",
         "Midiyalar chig'anog'i bilan sotiladi."
@@ -1224,6 +1261,7 @@
       "g": "f",
       "st": "треска́",
       "tr": "treska (baliq)",
+      "en": "cod",
       "a1": [
         "Треска — белая рыба.",
         "Treska — oq baliq."
@@ -1257,6 +1295,7 @@
       "g": "f",
       "st": "ску́мбрия",
       "tr": "skumbriya (baliq)",
+      "en": "mackerel",
       "a1": [
         "Я купил копчёную скумбрию.",
         "Men dudlangan skumbriya sotib oldim."
@@ -1290,6 +1329,7 @@
       "g": "f",
       "st": "форе́ль",
       "tr": "gulmohi, forel",
+      "en": "trout",
       "a1": [
         "Форель живёт в реке.",
         "Gulmohi daryoda yashaydi."
@@ -1323,6 +1363,7 @@
       "g": "pl",
       "st": "морепроду́кты",
       "tr": "dengiz mahsulotlari",
+      "en": "seafood",
       "a1": [
         "Он не ест морепродукты.",
         "U dengiz mahsulotlarini yemaydi."
@@ -1356,6 +1397,7 @@
       "g": "pl",
       "st": "шпро́ты",
       "tr": "shprot (baliq konservasi)",
+      "en": "sprats",
       "a1": [
         "Открой банку шпрот.",
         "Shprot bankasini och."
@@ -1388,6 +1430,7 @@
       "p": "adjective",
       "st": "моло́чный",
       "tr": "sut, sutli",
+      "en": "dairy, milk",
       "a1": [
         "Молочный отдел справа.",
         "Sut bo'limi o'ng tomonda."
@@ -1420,6 +1463,7 @@
       "p": "adjective",
       "st": "кисломоло́чный",
       "tr": "achitilgan sutdan qilingan",
+      "en": "fermented milk",
       "a1": [
         "Кефир — кисломолочный продукт.",
         "Kefir — achitilgan sut mahsuloti."
@@ -1453,6 +1497,7 @@
       "g": "f",
       "st": "смета́на",
       "tr": "smetana",
+      "en": "sour cream",
       "a1": [
         "Блины едят со сметаной.",
         "Quymoqni smetana bilan yeyishadi."
@@ -1486,6 +1531,7 @@
       "g": "m",
       "st": "творо́г",
       "tr": "tvorog",
+      "en": "cottage cheese",
       "a1": [
         "Творог полезен для детей.",
         "Tvorog bolalar uchun foydali."
@@ -1519,6 +1565,7 @@
       "g": "m",
       "st": "йо́гурт",
       "tr": "yogurt",
+      "en": "yogurt",
       "a1": [
         "Я ем йогурт утром.",
         "Men ertalab yogurt yeyman."
@@ -1552,6 +1599,7 @@
       "g": "pl",
       "st": "сли́вки",
       "tr": "qaymoq, slivka",
+      "en": "cream",
       "a1": [
         "Я пью кофе со сливками.",
         "Men qahvani qaymoq bilan ichaman."
@@ -1585,6 +1633,7 @@
       "g": "f",
       "st": "ря́женка",
       "tr": "ryajenka (pishirilgan sutdan qatiq)",
+      "en": "ryazhenka (baked fermented milk)",
       "a1": [
         "Дедушка любит ряженку.",
         "Bobom ryajenkani yaxshi ko'radi."
@@ -1618,6 +1667,7 @@
       "g": "f",
       "st": "простоква́ша",
       "tr": "ivitilgan sut",
+      "en": "soured milk, clabber",
       "a1": [
         "Простокваша стоит в холодильнике.",
         "Ivitilgan sut muzlatkichda turibdi."
@@ -1651,6 +1701,7 @@
       "g": "m",
       "st": "каты́к",
       "tr": "qatiq",
+      "en": "katyk (yogurt-like fermented milk)",
       "a1": [
         "Мама сама делает катык.",
         "Onam qatiqni o'zi qiladi."
@@ -1684,6 +1735,7 @@
       "g": "m",
       "st": "айра́н",
       "tr": "ayron",
+      "en": "ayran",
       "a1": [
         "Летом мы пьём айран.",
         "Yozda biz ayron ichamiz."
@@ -1717,6 +1769,7 @@
       "g": "m",
       "st": "кумы́с",
       "tr": "qimiz",
+      "en": "kumis (fermented mare's milk)",
       "a1": [
         "Кумыс делают из молока кобылы.",
         "Qimiz biya sutidan qilinadi."
@@ -1750,6 +1803,7 @@
       "g": "f",
       "st": "бры́нза",
       "tr": "brinza (tuzlangan oq pishloq)",
+      "en": "brynza, feta-like cheese",
       "a1": [
         "В салате есть брынза.",
         "Salatda brinza bor."
@@ -1783,6 +1837,7 @@
       "g": "f",
       "st": "сы́воротка",
       "tr": "zardob",
+      "en": "whey",
       "a1": [
         "Сыворотка остаётся после творога.",
         "Tvorogdan keyin zardob qoladi."
@@ -1815,6 +1870,7 @@
       "p": "adjective",
       "st": "сли́вочный",
       "tr": "qaymoqli, qaymoqdan qilingan",
+      "en": "cream, creamy",
       "a1": [
         "Купи сливочное масло.",
         "Sariyog' sotib ol."
@@ -1847,6 +1903,7 @@
       "p": "adjective",
       "st": "пла́вленый",
       "tr": "eritilgan (pishloq)",
+      "en": "processed (cheese)",
       "a1": [
         "Я люблю плавленый сыр.",
         "Men eritilgan pishloqni yaxshi ko'raman."
@@ -1880,6 +1937,7 @@
       "g": "m",
       "st": "желто́к",
       "tr": "tuxum sarig'i",
+      "en": "yolk",
       "a1": [
         "Желток жёлтого цвета.",
         "Tuxum sarig'i sariq rangda."
@@ -1913,6 +1971,7 @@
       "g": "m",
       "st": "бело́к",
       "tr": "tuxum oqi; oqsil",
+      "en": "egg white, protein",
       "a1": [
         "Отдели белок от желтка.",
         "Tuxum oqini sarig'idan ajrat."
@@ -1946,6 +2005,7 @@
       "g": "f",
       "st": "скорлупа́",
       "tr": "po'choq",
+      "en": "shell",
       "a1": [
         "Скорлупа у яйца тонкая.",
         "Tuxumning po'chog'i yupqa."
@@ -1978,6 +2038,7 @@
       "p": "adjective",
       "st": "яи́чный",
       "tr": "tuxum, tuxumli",
+      "en": "egg",
       "a1": [
         "Я ем яичный салат.",
         "Men tuxumli salat yeyman."
@@ -2011,6 +2072,7 @@
       "g": "f",
       "st": "крупа́",
       "tr": "yorma",
+      "en": "grain, groats",
       "a1": [
         "Крупа стоит на полке.",
         "Yorma tokchada turibdi."
@@ -2044,6 +2106,7 @@
       "g": "f",
       "st": "гре́чка",
       "tr": "grechka",
+      "en": "buckwheat",
       "a1": [
         "На обед у нас гречка.",
         "Tushlikka bizda grechka."
@@ -2077,6 +2140,7 @@
       "g": "f",
       "st": "овся́нка",
       "tr": "suli bo'tqasi",
+      "en": "oatmeal",
       "a1": [
         "Утром я ем овсянку.",
         "Ertalab men suli bo'tqasi yeyman."
@@ -2110,6 +2174,7 @@
       "g": "n",
       "st": "пшено́",
       "tr": "tariq",
+      "en": "millet",
       "a1": [
         "Каша из пшена жёлтая.",
         "Tariq bo'tqasi sariq."
@@ -2143,6 +2208,7 @@
       "g": "f",
       "st": "ма́нка",
       "tr": "manka (mayda bug'doy yormasi)",
+      "en": "semolina",
       "a1": [
         "Ребёнок ест кашу из манки.",
         "Bola manka bo'tqasi yeyapti."
@@ -2176,6 +2242,7 @@
       "g": "f",
       "st": "перло́вка",
       "tr": "arpa yormasi",
+      "en": "pearl barley",
       "a1": [
         "Перловку варят долго.",
         "Arpa yormasi uzoq pishiriladi."
@@ -2209,6 +2276,7 @@
       "g": "pl",
       "st": "макаро́ны",
       "tr": "makaron",
+      "en": "pasta, macaroni",
       "a1": [
         "Дети любят макароны с сыром.",
         "Bolalar pishloqli makaronni yaxshi ko'radi."
@@ -2242,6 +2310,7 @@
       "g": "f",
       "st": "вермише́ль",
       "tr": "vermishel",
+      "en": "vermicelli",
       "a1": [
         "Я варю суп с вермишелью.",
         "Men vermishelli sho'rva pishiryapman."
@@ -2275,6 +2344,7 @@
       "g": "f",
       "st": "мука́",
       "tr": "un",
+      "en": "flour",
       "a1": [
         "Хлеб пекут из муки.",
         "Non undan yopiladi."
@@ -2308,6 +2378,7 @@
       "g": "pl",
       "st": "хло́пья",
       "tr": "yorma parchalari, xlopya",
+      "en": "cereal flakes",
       "a1": [
         "Я ем хлопья с молоком.",
         "Men xlopyani sut bilan yeyman."
@@ -2341,6 +2412,7 @@
       "g": "pl",
       "st": "мю́сли",
       "tr": "myusli",
+      "en": "muesli",
       "a1": [
         "На завтрак я ем мюсли.",
         "Nonushtaga men myusli yeyman."
@@ -2373,6 +2445,7 @@
       "p": "adjective",
       "st": "ржано́й",
       "tr": "javdar, javdardan qilingan",
+      "en": "rye",
       "a1": [
         "Я купил ржаной хлеб.",
         "Men javdar noni sotib oldim."
@@ -2405,6 +2478,7 @@
       "p": "adjective",
       "st": "гре́чневый",
       "tr": "grechka, grechkadan qilingan",
+      "en": "buckwheat",
       "a1": [
         "Я люблю гречневую кашу.",
         "Men grechka bo'tqasini yaxshi ko'raman."
@@ -2437,6 +2511,7 @@
       "p": "adjective",
       "st": "овся́ный",
       "tr": "suli, sulidan qilingan",
+      "en": "oat, oatmeal",
       "a1": [
         "Это овсяное печенье.",
         "Bu suli pechenyesi."
@@ -2469,6 +2544,7 @@
       "p": "adjective",
       "st": "ри́совый",
       "tr": "guruch, guruchdan qilingan",
+      "en": "rice",
       "a1": [
         "Бабушка варит рисовую кашу.",
         "Buvim guruch bo'tqasi pishiryapti."
@@ -2501,6 +2577,7 @@
       "p": "adjective",
       "st": "расти́тельный",
       "tr": "o'simlik",
+      "en": "vegetable",
       "a1": [
         "Налей растительное масло.",
         "O'simlik yog'i quy."
@@ -2533,6 +2610,7 @@
       "p": "adjective",
       "st": "подсо́лнечный",
       "tr": "kungaboqar",
+      "en": "sunflower",
       "a1": [
         "Это подсолнечное масло.",
         "Bu kungaboqar yog'i."
@@ -2565,6 +2643,7 @@
       "p": "adjective",
       "st": "оли́вковый",
       "tr": "zaytun",
+      "en": "olive",
       "a1": [
         "Оливковое масло очень полезное.",
         "Zaytun yog'i juda foydali."
@@ -2598,6 +2677,7 @@
       "g": "m",
       "st": "маргари́н",
       "tr": "margarin",
+      "en": "margarine",
       "a1": [
         "Маргарин дешевле масла.",
         "Margarin sariyog'dan arzonroq."
@@ -2631,6 +2711,7 @@
       "g": "m",
       "st": "крахма́л",
       "tr": "kraxmal",
+      "en": "starch",
       "a1": [
         "Добавь ложку крахмала.",
         "Bir qoshiq kraxmal qo'sh."
@@ -2664,6 +2745,7 @@
       "g": "m",
       "st": "полуфабрика́т",
       "tr": "yarim tayyor mahsulot",
+      "en": "convenience food, semi-prepared food",
       "a1": [
         "Он часто покупает полуфабрикаты.",
         "U ko'pincha yarim tayyor mahsulot sotib oladi."
@@ -2697,6 +2779,7 @@
       "g": "f",
       "st": "морози́лка",
       "tr": "muzlatgich (bo'lmasi)",
+      "en": "freezer",
       "a1": [
         "Мясо лежит в морозилке.",
         "Go'sht muzlatgichda turibdi."
@@ -2729,6 +2812,7 @@
       "p": "verb",
       "st": "по́ртиться",
       "tr": "buzilmoq, aynimoq",
+      "en": "to go bad, to spoil",
       "a1": [
         "Летом мясо быстро портится.",
         "Yozda go'sht tez buziladi."
@@ -2780,6 +2864,7 @@
       "p": "verb",
       "st": "испо́ртиться",
       "tr": "buzilmoq, aynib qolmoq",
+      "en": "to go bad, to spoil",
       "a1": [
         "Рыба испортилась.",
         "Baliq buzilib qoldi."
@@ -2831,6 +2916,7 @@
       "p": "verb",
       "st": "ски́снуть",
       "tr": "achib qolmoq (sut)",
+      "en": "to turn sour",
       "a1": [
         "Молоко скисло.",
         "Sut achib qoldi."
@@ -2882,6 +2968,7 @@
       "p": "verb",
       "st": "замора́живать",
       "tr": "muzlatmoq",
+      "en": "to freeze",
       "a1": [
         "Я замораживаю мясо.",
         "Men go'shtni muzlataman."
@@ -2933,6 +3020,7 @@
       "p": "verb",
       "st": "заморо́зить",
       "tr": "muzlatib qo'ymoq",
+      "en": "to freeze",
       "a1": [
         "Мама заморозила фарш.",
         "Onam qiymani muzlatib qo'ydi."
@@ -2984,6 +3072,7 @@
       "p": "verb",
       "st": "разморо́зить",
       "tr": "muzdan tushirmoq",
+      "en": "to defrost, to thaw",
       "a1": [
         "Разморозь курицу к обеду.",
         "Tushlikka tovuqni muzdan tushir."
@@ -3035,6 +3124,7 @@
       "p": "verb",
       "st": "моло́ть",
       "tr": "tuymoq, maydalamoq",
+      "en": "to grind, to mill",
       "a1": [
         "Мельница мелет зерно.",
         "Tegirmon don tuyadi."
@@ -3086,6 +3176,7 @@
       "p": "verb",
       "st": "копти́ть",
       "tr": "dudlamoq",
+      "en": "to smoke (food)",
       "a1": [
         "Дедушка коптит рыбу.",
         "Bobom baliq dudlayapti."

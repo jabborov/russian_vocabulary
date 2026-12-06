@@ -10,6 +10,7 @@
       "g": "n",
       "st": "программи́рование",
       "tr": "dasturlash",
+      "en": "programming",
       "a1": [
         "Я изучаю программирование.",
         "Men dasturlashni o'rganyapman."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "код",
       "tr": "kod",
+      "en": "code",
       "a1": [
         "Он пишет код.",
         "U kod yozyapti."
@@ -75,6 +77,7 @@
       "p": "phrase",
       "st": "исхо́дный код",
       "tr": "manba kodi",
+      "en": "source code",
       "a1": [
         "Покажи мне исходный код.",
         "Menga manba kodini ko'rsat."
@@ -108,6 +111,7 @@
       "g": "pl",
       "st": "да́нные",
       "tr": "ma'lumotlar",
+      "en": "data",
       "a1": [
         "Где хранятся данные?",
         "Ma'lumotlar qayerda saqlanadi?"
@@ -140,6 +144,7 @@
       "p": "phrase",
       "st": "ба́за да́нных",
       "tr": "ma'lumotlar bazasi",
+      "en": "database",
       "a1": [
         "База данных очень большая.",
         "Ma'lumotlar bazasi juda katta."
@@ -173,6 +178,7 @@
       "g": "m",
       "st": "се́рвер",
       "tr": "server",
+      "en": "server",
       "a1": [
         "Сервер не работает.",
         "Server ishlamayapti."
@@ -205,6 +211,7 @@
       "p": "phrase",
       "st": "иску́сственный интелле́кт",
       "tr": "sun'iy intellekt",
+      "en": "artificial intelligence",
       "a1": [
         "Искусственный интеллект помогает людям.",
         "Sun'iy intellekt odamlarga yordam beradi."
@@ -238,6 +245,7 @@
       "g": "f",
       "st": "нейросе́ть",
       "tr": "neyron tarmoq",
+      "en": "neural network",
       "a1": [
         "Нейросеть нарисовала картинку.",
         "Neyron tarmoq rasm chizdi."
@@ -270,6 +278,7 @@
       "p": "phrase",
       "st": "маши́нное обуче́ние",
       "tr": "mashinali o'qitish",
+      "en": "machine learning",
       "a1": [
         "Машинное обучение — интересная тема.",
         "Mashinali o'qitish — qiziq mavzu."
@@ -303,6 +312,7 @@
       "g": "m",
       "st": "чат-бо́т",
       "tr": "chat-bot",
+      "en": "chatbot",
       "a1": [
         "Чат-бот ответил быстро.",
         "Chat-bot tez javob berdi."
@@ -338,6 +348,7 @@
       "g": "m",
       "st": "бот",
       "tr": "bot",
+      "en": "bot",
       "a1": [
         "Этот бот отвечает на вопросы.",
         "Bu bot savollarga javob beradi."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "разрабо́тчик",
       "tr": "dasturchi, ishlab chiquvchi",
+      "en": "developer",
       "a1": [
         "Мой брат — разработчик.",
         "Akam — dasturchi."
@@ -408,6 +420,7 @@
       "g": "f",
       "st": "разрабо́тка",
       "tr": "ishlab chiqish",
+      "en": "development",
       "a1": [
         "Разработка идёт быстро.",
         "Ishlab chiqish tez ketyapti."
@@ -441,6 +454,7 @@
       "g": "m",
       "st": "тестиро́вщик",
       "tr": "testlovchi",
+      "en": "tester",
       "a1": [
         "Тестировщик нашёл баг.",
         "Testlovchi xato topdi."
@@ -474,6 +488,7 @@
       "g": "n",
       "st": "тести́рование",
       "tr": "testlash, sinov",
+      "en": "testing",
       "a1": [
         "Тестирование заняло неделю.",
         "Testlash bir hafta oldi."
@@ -507,6 +522,7 @@
       "g": "f",
       "st": "анали́тика",
       "tr": "tahlil, analitika",
+      "en": "analytics",
       "a1": [
         "Нам нужна хорошая аналитика.",
         "Bizga yaxshi tahlil kerak."
@@ -540,6 +556,7 @@
       "g": "m",
       "st": "администра́тор",
       "tr": "administrator",
+      "en": "administrator",
       "a1": [
         "Позвони администратору сети.",
         "Tarmoq administratoriga qo'ng'iroq qil."
@@ -573,6 +590,7 @@
       "g": "m",
       "st": "тимли́д",
       "tr": "jamoa rahbari",
+      "en": "team lead",
       "a1": [
         "Наш тимлид очень умный.",
         "Bizning jamoa rahbarimiz juda aqlli."
@@ -606,6 +624,7 @@
       "g": "m",
       "st": "айти́шник",
       "tr": "IT mutaxassisi",
+      "en": "IT specialist, techie",
       "a1": [
         "Мой друг — айтишник.",
         "Do'stim — IT mutaxassisi."
@@ -639,6 +658,7 @@
       "g": "m",
       "st": "ха́кер",
       "tr": "xaker",
+      "en": "hacker",
       "a1": [
         "Хакер взломал сайт.",
         "Xaker saytni buzib kirdi."
@@ -672,6 +692,7 @@
       "g": "m",
       "st": "алгори́тм",
       "tr": "algoritm",
+      "en": "algorithm",
       "a1": [
         "Это простой алгоритм.",
         "Bu oddiy algoritm."
@@ -705,6 +726,7 @@
       "g": "m",
       "st": "баг",
       "tr": "bag, dasturdagi xato",
+      "en": "bug",
       "a1": [
         "В программе есть баг.",
         "Dasturda xato bor."
@@ -738,6 +760,7 @@
       "g": "m",
       "st": "сбой",
       "tr": "nosozlik, uzilish",
+      "en": "failure, crash",
       "a1": [
         "Вчера был сбой системы.",
         "Kecha tizimda nosozlik bo'ldi."
@@ -771,6 +794,7 @@
       "g": "f",
       "st": "отла́дка",
       "tr": "xatolarni tuzatish",
+      "en": "debugging",
       "a1": [
         "Отладка заняла весь день.",
         "Xatolarni tuzatish butun kunni oldi."
@@ -804,6 +828,7 @@
       "g": "f",
       "st": "фу́нкция",
       "tr": "funksiya",
+      "en": "function",
       "a1": [
         "Напиши новую функцию.",
         "Yangi funksiya yoz."
@@ -837,6 +862,7 @@
       "g": "f",
       "st": "переме́нная",
       "tr": "o'zgaruvchi",
+      "en": "variable",
       "a1": [
         "Эта переменная — число.",
         "Bu o'zgaruvchi — son."
@@ -870,6 +896,7 @@
       "g": "m",
       "st": "цикл",
       "tr": "sikl",
+      "en": "loop",
       "a1": [
         "Цикл работает десять раз.",
         "Sikl o'n marta ishlaydi."
@@ -903,6 +930,7 @@
       "g": "m",
       "st": "масси́в",
       "tr": "massiv",
+      "en": "array",
       "a1": [
         "Массив пустой.",
         "Massiv bo'sh."
@@ -936,6 +964,7 @@
       "g": "m",
       "st": "скрипт",
       "tr": "skript",
+      "en": "script",
       "a1": [
         "Я написал короткий скрипт.",
         "Men qisqa skript yozdim."
@@ -969,6 +998,7 @@
       "g": "m",
       "st": "компиля́тор",
       "tr": "kompilyator",
+      "en": "compiler",
       "a1": [
         "Компилятор нашёл ошибку.",
         "Kompilyator xato topdi."
@@ -1002,6 +1032,7 @@
       "g": "m",
       "st": "фре́ймворк",
       "tr": "freymvork",
+      "en": "framework",
       "a1": [
         "Какой фреймворк ты используешь?",
         "Qaysi freymvorkdan foydalanasan?"
@@ -1035,6 +1066,7 @@
       "g": "m",
       "st": "мо́дуль",
       "tr": "modul",
+      "en": "module",
       "a1": [
         "Добавь новый модуль.",
         "Yangi modul qo'sh."
@@ -1068,6 +1100,7 @@
       "g": "m",
       "st": "репозито́рий",
       "tr": "repozitoriy",
+      "en": "repository",
       "a1": [
         "Код лежит в репозитории.",
         "Kod repozitoriyda turibdi."
@@ -1101,6 +1134,7 @@
       "g": "m",
       "st": "рели́з",
       "tr": "reliz, chiqarilish",
+      "en": "release",
       "a1": [
         "Релиз будет в пятницу.",
         "Reliz juma kuni bo'ladi."
@@ -1134,6 +1168,7 @@
       "g": "f",
       "st": "документа́ция",
       "tr": "hujjatlar, dokumentatsiya",
+      "en": "documentation",
       "a1": [
         "Прочитай документацию.",
         "Hujjatlarni o'qi."
@@ -1167,6 +1202,7 @@
       "g": "m",
       "st": "интерфе́йс",
       "tr": "interfeys",
+      "en": "interface",
       "a1": [
         "Интерфейс очень простой.",
         "Interfeys juda oddiy."
@@ -1200,6 +1236,7 @@
       "g": "m",
       "st": "ло́гин",
       "tr": "login",
+      "en": "login, username",
       "a1": [
         "Введи логин и пароль.",
         "Login va parolni kirit."
@@ -1233,6 +1270,7 @@
       "g": "m",
       "st": "доме́н",
       "tr": "domen",
+      "en": "domain",
       "a1": [
         "Мы купили домен.",
         "Biz domen sotib oldik."
@@ -1266,6 +1304,7 @@
       "g": "m",
       "st": "хо́стинг",
       "tr": "xosting",
+      "en": "hosting",
       "a1": [
         "Хостинг стоит недорого.",
         "Xosting arzon turadi."
@@ -1299,6 +1338,7 @@
       "g": "n",
       "st": "храни́лище",
       "tr": "saqlash joyi, ombor",
+      "en": "storage",
       "a1": [
         "Файлы лежат в хранилище.",
         "Fayllar omborda turibdi."
@@ -1332,6 +1372,7 @@
       "g": "f",
       "st": "платфо́рма",
       "tr": "platforma",
+      "en": "platform",
       "a1": [
         "Это удобная платформа.",
         "Bu qulay platforma."
@@ -1365,6 +1406,7 @@
       "g": "f",
       "st": "систе́ма",
       "tr": "tizim",
+      "en": "system",
       "a1": [
         "Система работает хорошо.",
         "Tizim yaxshi ishlayapti."
@@ -1397,6 +1439,7 @@
       "p": "phrase",
       "st": "операцио́нная систе́ма",
       "tr": "operatsion tizim",
+      "en": "operating system",
       "a1": [
         "Какая у тебя операционная система?",
         "Senda qanday operatsion tizim bor?"
@@ -1430,6 +1473,7 @@
       "g": "f",
       "st": "видеока́рта",
       "tr": "videokarta",
+      "en": "graphics card",
       "a1": [
         "Мне нужна новая видеокарта.",
         "Menga yangi videokarta kerak."
@@ -1463,6 +1507,7 @@
       "g": "m",
       "st": "чип",
       "tr": "chip",
+      "en": "chip",
       "a1": [
         "Это маленький чип.",
         "Bu kichkina chip."
@@ -1496,6 +1541,7 @@
       "g": "m",
       "st": "пи́ксель",
       "tr": "piksel",
+      "en": "pixel",
       "a1": [
         "Каждый пиксель важен.",
         "Har bir piksel muhim."
@@ -1529,6 +1575,7 @@
       "g": "f",
       "st": "гра́фика",
       "tr": "grafika",
+      "en": "graphics",
       "a1": [
         "В игре хорошая графика.",
         "O'yinda grafika yaxshi."
@@ -1562,6 +1609,7 @@
       "g": "m",
       "st": "мегаба́йт",
       "tr": "megabayt",
+      "en": "megabyte",
       "a1": [
         "Файл весит десять мегабайт.",
         "Fayl o'n megabayt."
@@ -1595,6 +1643,7 @@
       "g": "m",
       "st": "гигаба́йт",
       "tr": "gigabayt",
+      "en": "gigabyte",
       "a1": [
         "У меня сто гигабайт.",
         "Menda yuz gigabayt bor."
@@ -1628,6 +1677,7 @@
       "g": "m",
       "st": "взлом",
       "tr": "buzib kirish",
+      "en": "hacking, break-in",
       "a1": [
         "Вчера был взлом сайта.",
         "Kecha saytga buzib kirishdi."
@@ -1661,6 +1711,7 @@
       "g": "n",
       "st": "шифрова́ние",
       "tr": "shifrlash",
+      "en": "encryption",
       "a1": [
         "Шифрование защищает данные.",
         "Shifrlash ma'lumotlarni himoya qiladi."
@@ -1694,6 +1745,7 @@
       "g": "f",
       "st": "кибербезопа́сность",
       "tr": "kiberxavfsizlik",
+      "en": "cybersecurity",
       "a1": [
         "Кибербезопасность очень важна.",
         "Kiberxavfsizlik juda muhim."
@@ -1726,6 +1778,7 @@
       "p": "phrase",
       "st": "резе́рвная ко́пия",
       "tr": "zaxira nusxa",
+      "en": "backup copy",
       "a1": [
         "Сделай резервную копию.",
         "Zaxira nusxa qil."
@@ -1761,6 +1814,7 @@
       "g": "m",
       "st": "бэка́п",
       "tr": "zaxira nusxa, bekap",
+      "en": "backup",
       "a1": [
         "Бэкап делаем каждый день.",
         "Bekapni har kuni qilamiz."
@@ -1796,6 +1850,7 @@
       "g": "f",
       "st": "синхрониза́ция",
       "tr": "sinxronlash",
+      "en": "synchronization, sync",
       "a1": [
         "Синхронизация уже закончилась.",
         "Sinxronlash allaqachon tugadi."
@@ -1829,6 +1884,7 @@
       "g": "f",
       "st": "перезагру́зка",
       "tr": "qayta yuklash",
+      "en": "restart, reboot",
       "a1": [
         "Нужна перезагрузка.",
         "Qayta yuklash kerak."
@@ -1862,6 +1918,7 @@
       "g": "n",
       "st": "расшире́ние",
       "tr": "kengaytma",
+      "en": "extension",
       "a1": [
         "Установи расширение для браузера.",
         "Brauzer uchun kengaytma o'rnat."
@@ -1895,6 +1952,7 @@
       "g": "m",
       "st": "запро́с",
       "tr": "so'rov",
+      "en": "request, query",
       "a1": [
         "Сервер получил запрос.",
         "Server so'rov oldi."
@@ -1928,6 +1986,7 @@
       "g": "f",
       "st": "оптимиза́ция",
       "tr": "optimallashtirish",
+      "en": "optimization",
       "a1": [
         "Коду нужна оптимизация.",
         "Kodga optimallashtirish kerak."
@@ -1961,6 +2020,7 @@
       "g": "m",
       "st": "софт",
       "tr": "dasturiy ta'minot",
+      "en": "software",
       "a1": [
         "Это бесплатный софт.",
         "Bu bepul dasturiy ta'minot."
@@ -1993,6 +2053,7 @@
       "p": "adjective",
       "st": "програ́ммный",
       "tr": "dasturiy",
+      "en": "software",
       "a1": [
         "Это программный продукт.",
         "Bu dasturiy mahsulot."
@@ -2025,6 +2086,7 @@
       "p": "adjective",
       "st": "сетево́й",
       "tr": "tarmoq (sifat)",
+      "en": "network",
       "a1": [
         "Это сетевая ошибка.",
         "Bu tarmoq xatosi."
@@ -2057,6 +2119,7 @@
       "p": "adjective",
       "st": "лока́льный",
       "tr": "lokal, mahalliy",
+      "en": "local",
       "a1": [
         "Это локальная сеть.",
         "Bu lokal tarmoq."
@@ -2091,6 +2154,7 @@
       "p": "verb",
       "st": "программи́ровать",
       "tr": "dasturlamoq",
+      "en": "to program",
       "a1": [
         "Я программирую каждый день.",
         "Men har kuni dastur yozaman."
@@ -2142,6 +2206,7 @@
       "p": "verb",
       "st": "запрограмми́ровать",
       "tr": "dasturlab qo'ymoq",
+      "en": "to program",
       "a1": [
         "Он запрограммировал робота.",
         "U robotni dasturlab qo'ydi."
@@ -2193,6 +2258,7 @@
       "p": "verb",
       "st": "разраба́тывать",
       "tr": "ishlab chiqmoq",
+      "en": "to develop",
       "a1": [
         "Мы разрабатываем новое приложение.",
         "Biz yangi ilova ishlab chiqyapmiz."
@@ -2244,6 +2310,7 @@
       "p": "verb",
       "st": "разрабо́тать",
       "tr": "ishlab chiqmoq",
+      "en": "to develop",
       "a1": [
         "Они разработали игру.",
         "Ular o'yin ishlab chiqdilar."
@@ -2295,6 +2362,7 @@
       "p": "verb",
       "st": "тести́ровать",
       "tr": "test qilmoq, sinamoq",
+      "en": "to test",
       "a1": [
         "Она тестирует программу.",
         "U dasturni test qilyapti."
@@ -2346,6 +2414,7 @@
       "p": "verb",
       "st": "протести́ровать",
       "tr": "test qilib ko'rmoq",
+      "en": "to test",
       "a1": [
         "Протестируй сайт, пожалуйста.",
         "Iltimos, saytni test qilib ko'r."
@@ -2397,6 +2466,7 @@
       "p": "verb",
       "st": "отла́дить",
       "tr": "xatolarini tuzatmoq",
+      "en": "to debug",
       "a1": [
         "Я отладил код.",
         "Men kodning xatolarini tuzatdim."
@@ -2448,6 +2518,7 @@
       "p": "verb",
       "st": "скопи́ровать",
       "tr": "nusxa olmoq",
+      "en": "to copy",
       "a1": [
         "Скопируй этот текст.",
         "Bu matndan nusxa ol."
@@ -2499,6 +2570,7 @@
       "p": "verb",
       "st": "взлома́ть",
       "tr": "buzib kirmoq",
+      "en": "to hack",
       "a1": [
         "Кто-то взломал мой аккаунт.",
         "Kimdir akkauntimga buzib kirdi."
@@ -2550,6 +2622,7 @@
       "p": "verb",
       "st": "зашифрова́ть",
       "tr": "shifrlamoq",
+      "en": "to encrypt",
       "a1": [
         "Зашифруй эти файлы.",
         "Bu fayllarni shifrla."
@@ -2601,6 +2674,7 @@
       "p": "verb",
       "st": "оптимизи́ровать",
       "tr": "optimallashtirmoq",
+      "en": "to optimize",
       "a1": [
         "Мы оптимизируем код.",
         "Biz kodni optimallashtiryapmiz."

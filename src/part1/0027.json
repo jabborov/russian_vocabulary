@@ -10,6 +10,7 @@
       "g": "m",
       "st": "пра́здник",
       "tr": "bayram",
+      "en": "holiday, celebration",
       "a1": [
         "Сегодня большой праздник.",
         "Bugun katta bayram."
@@ -45,6 +46,7 @@
       "g": "m",
       "st": "пода́рок",
       "tr": "sovg'a",
+      "en": "gift, present",
       "a1": [
         "Это подарок для тебя.",
         "Bu sen uchun sovg'a."
@@ -78,6 +80,7 @@
       "g": "f",
       "st": "сва́дьба",
       "tr": "to'y",
+      "en": "wedding",
       "a1": [
         "Завтра свадьба моего брата.",
         "Ertaga akamning to'yi."
@@ -111,6 +114,7 @@
       "g": "m",
       "st": "день рожде́ния",
       "tr": "tug'ilgan kun",
+      "en": "birthday",
       "a1": [
         "Когда у тебя день рождения?",
         "Tug'ilgan kuning qachon?"
@@ -144,6 +148,7 @@
       "g": "m",
       "st": "Но́вый год",
       "tr": "Yangi yil",
+      "en": "New Year",
       "a1": [
         "Мы ждём Новый год.",
         "Biz Yangi yilni kutyapmiz."
@@ -177,6 +182,7 @@
       "g": "n",
       "st": "поздравле́ние",
       "tr": "tabrik",
+      "en": "congratulations, greeting",
       "a1": [
         "Спасибо за поздравление!",
         "Tabrik uchun rahmat!"
@@ -210,6 +216,7 @@
       "g": "n",
       "st": "приглаше́ние",
       "tr": "taklif, taklifnoma",
+      "en": "invitation",
       "a1": [
         "Я получил приглашение на свадьбу.",
         "Men to'yga taklifnoma oldim."
@@ -243,6 +250,7 @@
       "g": "f",
       "st": "тради́ция",
       "tr": "an'ana",
+      "en": "tradition",
       "a1": [
         "Это старая семейная традиция.",
         "Bu eski oilaviy an'ana."
@@ -278,6 +286,7 @@
       "g": "m",
       "st": "обы́чай",
       "tr": "odat, urf-odat",
+      "en": "custom",
       "a1": [
         "У нас такой обычай.",
         "Bizda shunday odat bor."
@@ -313,6 +322,7 @@
       "g": "f",
       "st": "ёлка",
       "tr": "archa (Yangi yil archasi)",
+      "en": "Christmas tree, New Year tree",
       "a1": [
         "У нас дома ёлка.",
         "Uyimizda archa bor."
@@ -346,6 +356,7 @@
       "g": "f",
       "st": "свеча́",
       "tr": "sham",
+      "en": "candle",
       "a1": [
         "На торте пять свечей.",
         "Tortda beshta sham bor."
@@ -379,6 +390,7 @@
       "g": "m",
       "st": "ша́рик",
       "tr": "shar (havo shari)",
+      "en": "balloon",
       "a1": [
         "У девочки красный шарик.",
         "Qizchaning qizil shari bor."
@@ -412,6 +424,7 @@
       "g": "m",
       "st": "салю́т",
       "tr": "salyut, mushak",
+      "en": "fireworks",
       "a1": [
         "Вечером будет салют.",
         "Kechqurun salyut bo'ladi."
@@ -447,6 +460,7 @@
       "g": "m",
       "st": "фейерве́рк",
       "tr": "mushakbozlik, feyerverk",
+      "en": "fireworks display",
       "a1": [
         "Мы смотрим фейерверк.",
         "Biz mushakbozlikni tomosha qilyapmiz."
@@ -482,6 +496,7 @@
       "g": "n",
       "st": "украше́ние",
       "tr": "bezak",
+      "en": "decoration",
       "a1": [
         "Мы делаем украшения для праздника.",
         "Biz bayram uchun bezaklar yasayapmiz."
@@ -515,6 +530,7 @@
       "g": "n",
       "st": "жела́ние",
       "tr": "tilak, istak",
+      "en": "wish, desire",
       "a1": [
         "У меня есть одно желание.",
         "Mening bitta tilagim bor."
@@ -548,6 +564,7 @@
       "g": "m",
       "st": "сюрпри́з",
       "tr": "syurpriz, kutilmagan sovg'a",
+      "en": "surprise",
       "a1": [
         "У меня для тебя сюрприз.",
         "Senga bir syurprizim bor."
@@ -581,6 +598,7 @@
       "g": "f",
       "st": "вечери́нка",
       "tr": "ziyofat, bazm",
+      "en": "party",
       "a1": [
         "В субботу у нас вечеринка.",
         "Shanba kuni bizda ziyofat bor."
@@ -614,6 +632,7 @@
       "g": "n",
       "st": "весе́лье",
       "tr": "xursandchilik, shodlik",
+      "en": "fun, merriment",
       "a1": [
         "Везде музыка и веселье.",
         "Hamma joyda musiqa va xursandchilik."
@@ -647,6 +666,7 @@
       "g": "m",
       "st": "жени́х",
       "tr": "kuyov",
+      "en": "groom, fiance",
       "a1": [
         "Жених очень красивый.",
         "Kuyov juda chiroyli."
@@ -680,6 +700,7 @@
       "g": "f",
       "st": "неве́ста",
       "tr": "kelin",
+      "en": "bride, fiancee",
       "a1": [
         "Невеста в белом платье.",
         "Kelin oq ko'ylakda."
@@ -713,6 +734,7 @@
       "g": "n",
       "st": "кольцо́",
       "tr": "uzuk",
+      "en": "ring",
       "a1": [
         "Это обручальное кольцо.",
         "Bu nikoh uzugi."
@@ -746,6 +768,7 @@
       "g": "m",
       "st": "юбиле́й",
       "tr": "yubiley",
+      "en": "jubilee, anniversary",
       "a1": [
         "У дедушки юбилей.",
         "Bobomning yubileyi bor."
@@ -779,6 +802,7 @@
       "g": "f",
       "st": "годовщи́на",
       "tr": "yillik (bir yillik sana)",
+      "en": "anniversary",
       "a1": [
         "Сегодня годовщина нашей свадьбы.",
         "Bugun to'yimizning yilligi."
@@ -812,6 +836,7 @@
       "g": "m",
       "st": "тост",
       "tr": "qadah so'zi, tost",
+      "en": "toast",
       "a1": [
         "Папа говорит тост.",
         "Dadam qadah so'zi aytyapti."
@@ -845,6 +870,7 @@
       "g": "m",
       "st": "буке́т",
       "tr": "guldasta",
+      "en": "bouquet",
       "a1": [
         "Я купил букет цветов.",
         "Men guldasta sotib oldim."
@@ -878,6 +904,7 @@
       "g": "n",
       "st": "угоще́ние",
       "tr": "mehmondorchilik, siylov",
+      "en": "treat, refreshments",
       "a1": [
         "Спасибо за угощение!",
         "Mehmondorchilik uchun rahmat!"
@@ -911,6 +938,7 @@
       "g": "m",
       "st": "хозя́ин",
       "tr": "mezbon, uy egasi",
+      "en": "host",
       "a1": [
         "Хозяин встречает гостей.",
         "Mezbon mehmonlarni kutib olyapti."
@@ -946,6 +974,7 @@
       "g": "m",
       "st": "День незави́симости",
       "tr": "Mustaqillik kuni",
+      "en": "Independence Day",
       "a1": [
         "Сегодня День независимости.",
         "Bugun Mustaqillik kuni."
@@ -978,6 +1007,7 @@
       "p": "verb",
       "st": "пра́здновать",
       "tr": "bayram qilmoq, nishonlamoq",
+      "en": "to celebrate",
       "a1": [
         "Как вы празднуете Навруз?",
         "Navro'zni qanday nishonlaysiz?"
@@ -1031,6 +1061,7 @@
       "p": "verb",
       "st": "отпра́здновать",
       "tr": "nishonlamoq",
+      "en": "to celebrate",
       "a1": [
         "Мы отпразднуем свадьбу летом.",
         "Biz to'yni yozda o'tkazamiz."
@@ -1084,6 +1115,7 @@
       "p": "verb",
       "st": "отмеча́ть",
       "tr": "nishonlamoq",
+      "en": "to celebrate, to mark",
       "a1": [
         "Мы отмечаем день рождения.",
         "Biz tug'ilgan kunni nishonlayapmiz."
@@ -1137,6 +1169,7 @@
       "p": "verb",
       "st": "поздравля́ть",
       "tr": "tabriklamoq",
+      "en": "to congratulate",
       "a1": [
         "Я поздравляю тебя!",
         "Seni tabriklayman!"
@@ -1188,6 +1221,7 @@
       "p": "verb",
       "st": "поздра́вить",
       "tr": "tabriklamoq",
+      "en": "to congratulate",
       "a1": [
         "Надо поздравить бабушку.",
         "Buvimni tabriklash kerak."
@@ -1239,6 +1273,7 @@
       "p": "verb",
       "st": "дари́ть",
       "tr": "sovg'a qilmoq",
+      "en": "to give (as a gift)",
       "a1": [
         "Мы дарим маме цветы.",
         "Biz onamga gul sovg'a qilyapmiz."
@@ -1290,6 +1325,7 @@
       "p": "verb",
       "st": "подари́ть",
       "tr": "sovg'a qilmoq",
+      "en": "to give (as a gift)",
       "a1": [
         "Что тебе подарить?",
         "Senga nima sovg'a qilay?"
@@ -1341,6 +1377,7 @@
       "p": "verb",
       "st": "пригласи́ть",
       "tr": "taklif qilmoq",
+      "en": "to invite",
       "a1": [
         "Он пригласил нас на свадьбу.",
         "U bizni to'yga taklif qildi."
@@ -1392,6 +1429,7 @@
       "p": "verb",
       "st": "пожела́ть",
       "tr": "tilamoq",
+      "en": "to wish",
       "a1": [
         "Хочу пожелать вам здоровья.",
         "Sizga sog'lik tilamoqchiman."
@@ -1443,6 +1481,7 @@
       "p": "verb",
       "st": "украша́ть",
       "tr": "bezamoq",
+      "en": "to decorate",
       "a1": [
         "Мы украшаем ёлку.",
         "Biz archani bezayapmiz."
@@ -1494,6 +1533,7 @@
       "p": "verb",
       "st": "укра́сить",
       "tr": "bezamoq",
+      "en": "to decorate",
       "a1": [
         "Мама украсила комнату.",
         "Onam xonani bezadi."
@@ -1545,6 +1585,7 @@
       "p": "verb",
       "st": "весели́ться",
       "tr": "xursandchilik qilmoq, maza qilmoq",
+      "en": "to have fun",
       "a1": [
         "Дети веселятся на празднике.",
         "Bolalar bayramda xursandchilik qilyapti."
@@ -1596,6 +1637,7 @@
       "p": "adjective",
       "st": "пра́здничный",
       "tr": "bayram, bayramona",
+      "en": "festive, holiday",
       "a1": [
         "Это праздничный ужин.",
         "Bu bayramona kechki ovqat."
@@ -1630,6 +1672,7 @@
       "p": "adjective",
       "st": "сва́дебный",
       "tr": "to'y (to'yga oid)",
+      "en": "wedding",
       "a1": [
         "Это свадебное платье.",
         "Bu to'y ko'ylagi."
@@ -1662,6 +1705,7 @@
       "p": "adjective",
       "st": "торже́ственный",
       "tr": "tantanali",
+      "en": "solemn, ceremonial",
       "a1": [
         "Это торжественный день.",
         "Bu tantanali kun."
@@ -1694,6 +1738,7 @@
       "p": "adjective",
       "st": "наро́дный",
       "tr": "xalq (xalqqa oid)",
+      "en": "folk, national",
       "a1": [
         "Мы поём народные песни.",
         "Biz xalq qo'shiqlarini kuylaymiz."
@@ -1726,6 +1771,7 @@
       "p": "adjective",
       "st": "традицио́нный",
       "tr": "an'anaviy",
+      "en": "traditional",
       "a1": [
         "Плов — традиционное блюдо.",
         "Palov — an'anaviy taom."
@@ -1760,6 +1806,7 @@
       "p": "adjective",
       "st": "гостеприи́мный",
       "tr": "mehmondo'st",
+      "en": "hospitable",
       "a1": [
         "Узбеки очень гостеприимные.",
         "O'zbeklar juda mehmondo'st."
@@ -1792,6 +1839,7 @@
       "p": "adjective",
       "st": "наря́дный",
       "tr": "yasangan, bayramona kiyingan",
+      "en": "dressed up, smart",
       "a1": [
         "Дети сегодня нарядные.",
         "Bolalar bugun chiroyli kiyingan."
@@ -1824,6 +1872,7 @@
       "p": "phrase",
       "st": "с пра́здником",
       "tr": "bayramingiz bilan!",
+      "en": "happy holiday!",
       "a1": [
         "С праздником, друзья!",
         "Bayramingiz bilan, do'stlar!"
@@ -1856,6 +1905,7 @@
       "p": "phrase",
       "st": "с днём рожде́ния",
       "tr": "tug'ilgan kuningiz bilan!",
+      "en": "happy birthday!",
       "a1": [
         "С днём рождения, мама!",
         "Tug'ilgan kuning bilan, onajon!"
@@ -1888,6 +1938,7 @@
       "p": "phrase",
       "st": "в го́сти",
       "tr": "mehmonga",
+      "en": "to visit (as a guest)",
       "a1": [
         "Приходите к нам в гости!",
         "Bizga mehmonga keling!"
@@ -1921,6 +1972,7 @@
       "g": "n",
       "st": "Рождество́",
       "tr": "Rojdestvo (Isoning tug'ilgan kuni bayrami)",
+      "en": "Christmas",
       "a1": [
         "Рождество бывает в январе.",
         "Rojdestvo yanvarda bo'ladi."
@@ -1954,6 +2006,7 @@
       "g": "f",
       "st": "Па́сха",
       "tr": "Pasxa (xristianlar bayrami)",
+      "en": "Easter",
       "a1": [
         "Пасха — весенний праздник.",
         "Pasxa — bahor bayrami."
@@ -1987,6 +2040,7 @@
       "g": "m",
       "st": "Навру́з",
       "tr": "Navro'z",
+      "en": "Navruz (Persian New Year)",
       "a1": [
         "Навруз празднуют двадцать первого марта.",
         "Navro'z yigirma birinchi martda nishonlanadi."
@@ -2020,6 +2074,7 @@
       "g": "m",
       "st": "День Побе́ды",
       "tr": "G'alaba kuni",
+      "en": "Victory Day",
       "a1": [
         "Девятого мая — День Победы.",
         "To'qqizinchi may — G'alaba kuni."
@@ -2053,6 +2108,7 @@
       "g": "m",
       "st": "Междунаро́дный же́нский день",
       "tr": "Xalqaro xotin-qizlar kuni",
+      "en": "International Women's Day",
       "a1": [
         "Восьмого марта — Международный женский день.",
         "Sakkizinchi mart — Xalqaro xotin-qizlar kuni."
@@ -2086,6 +2142,7 @@
       "g": "m",
       "st": "День учи́теля",
       "tr": "O'qituvchilar kuni",
+      "en": "Teachers' Day",
       "a1": [
         "В День учителя дети дарят цветы.",
         "O'qituvchilar kunida bolalar gul sovg'a qilishadi."
@@ -2119,6 +2176,7 @@
       "g": "m",
       "st": "День Конститу́ции",
       "tr": "Konstitutsiya kuni",
+      "en": "Constitution Day",
       "a1": [
         "Сегодня День Конституции.",
         "Bugun Konstitutsiya kuni."
@@ -2152,6 +2210,7 @@
       "g": "m",
       "st": "госуда́рственный пра́здник",
       "tr": "davlat bayrami",
+      "en": "public holiday",
       "a1": [
         "Навруз — государственный праздник.",
         "Navro'z — davlat bayrami."
@@ -2185,6 +2244,7 @@
       "g": "f",
       "st": "гирля́нда",
       "tr": "girlyanda, chiroqlar shodasi",
+      "en": "string of lights, garland",
       "a1": [
         "На ёлке горит гирлянда.",
         "Archada girlyanda yonib turibdi."
@@ -2218,6 +2278,7 @@
       "g": "f",
       "st": "ёлочная игру́шка",
       "tr": "archa o'yinchog'i",
+      "en": "Christmas tree ornament",
       "a1": [
         "Дочь повесила ёлочную игрушку.",
         "Qizim archa o'yinchog'ini osdi."
@@ -2251,6 +2312,7 @@
       "g": "f",
       "st": "ма́ска",
       "tr": "niqob",
+      "en": "mask",
       "a1": [
         "Мальчик надел маску.",
         "Bola niqob taqdi."
@@ -2284,6 +2346,7 @@
       "g": "m",
       "st": "карнава́л",
       "tr": "karnaval",
+      "en": "carnival",
       "a1": [
         "В школе был карнавал.",
         "Maktabda karnaval bo'ldi."
@@ -2319,6 +2382,7 @@
       "g": "m",
       "st": "маскара́д",
       "tr": "maskarad, niqoblar bazmi",
+      "en": "masquerade",
       "a1": [
         "Мы идём на маскарад.",
         "Biz maskaradga boryapmiz."
@@ -2354,6 +2418,7 @@
       "g": "m",
       "st": "пара́д",
       "tr": "parad",
+      "en": "parade",
       "a1": [
         "Мы смотрели праздничный парад.",
         "Biz bayram paradini tomosha qildik."
@@ -2387,6 +2452,7 @@
       "g": "m",
       "st": "фестива́ль",
       "tr": "festival",
+      "en": "festival",
       "a1": [
         "Летом в городе фестиваль.",
         "Yozda shaharda festival bo'ladi."
@@ -2420,6 +2486,7 @@
       "g": "f",
       "st": "упако́вка",
       "tr": "qadoq, o'ram",
+      "en": "packaging, wrapping",
       "a1": [
         "Какая красивая упаковка!",
         "Qanday chiroyli qadoq!"
@@ -2453,6 +2520,7 @@
       "g": "m",
       "st": "бант",
       "tr": "bant, lenta tugun",
+      "en": "bow",
       "a1": [
         "На подарке красный бант.",
         "Sovg'ada qizil bant bor."
@@ -2486,6 +2554,7 @@
       "g": "f",
       "st": "ле́нта",
       "tr": "lenta",
+      "en": "ribbon",
       "a1": [
         "Подарок завязали лентой.",
         "Sovg'a lenta bilan bog'landi."
@@ -2519,6 +2588,7 @@
       "g": "n",
       "st": "конфетти́",
       "tr": "konfetti",
+      "en": "confetti",
       "a1": [
         "На полу много конфетти.",
         "Polda konfetti ko'p."
@@ -2552,6 +2622,7 @@
       "g": "f",
       "st": "хлопу́шка",
       "tr": "xlopushka (bayram mushagi)",
+      "en": "party popper",
       "a1": [
         "Дети взорвали хлопушку.",
         "Bolalar xlopushkani portlatishdi."
@@ -2585,6 +2656,7 @@
       "g": "m",
       "st": "бенга́льский ого́нь",
       "tr": "bengal olovi",
+      "en": "sparkler",
       "a1": [
         "Дети зажгли бенгальские огни.",
         "Bolalar bengal olovlarini yoqishdi."
@@ -2618,6 +2690,7 @@
       "g": "n",
       "st": "торжество́",
       "tr": "tantana",
+      "en": "celebration, festivity",
       "a1": [
         "Торжество началось в шесть часов.",
         "Tantana soat oltida boshlandi."
@@ -2651,6 +2724,7 @@
       "g": "f",
       "st": "церемо́ния",
       "tr": "marosim",
+      "en": "ceremony",
       "a1": [
         "Свадебная церемония была красивой.",
         "To'y marosimi chiroyli bo'ldi."
@@ -2684,6 +2758,7 @@
       "g": "m",
       "st": "сва́дебный торт",
       "tr": "to'y torti",
+      "en": "wedding cake",
       "a1": [
         "Свадебный торт был очень большой.",
         "To'y torti juda katta edi."
@@ -2717,6 +2792,7 @@
       "g": "f",
       "st": "фата́",
       "tr": "fata (kelin pardasi)",
+      "en": "bridal veil",
       "a1": [
         "У невесты длинная фата.",
         "Kelinning fatasi uzun."
@@ -2750,6 +2826,7 @@
       "g": "pl",
       "st": "сва́ты",
       "tr": "sovchilar",
+      "en": "matchmakers",
       "a1": [
         "Вчера к нам пришли сваты.",
         "Kecha bizga sovchilar keldi."
@@ -2783,6 +2860,7 @@
       "g": "n",
       "st": "сватовство́",
       "tr": "sovchilik",
+      "en": "matchmaking",
       "a1": [
         "Сватовство — старый обычай.",
         "Sovchilik — qadimiy odat."
@@ -2816,6 +2894,7 @@
       "g": "f",
       "st": "помо́лвка",
       "tr": "unashtiruv, fotiha",
+      "en": "engagement",
       "a1": [
         "Их помолвка была весной.",
         "Ularning fotihasi bahorda bo'ldi."
@@ -2849,6 +2928,7 @@
       "g": "n",
       "st": "обруча́льное кольцо́",
       "tr": "nikoh uzugi",
+      "en": "wedding ring",
       "a1": [
         "Он купил обручальное кольцо.",
         "U nikoh uzugini sotib oldi."
@@ -2882,6 +2962,7 @@
       "g": "m",
       "st": "медо́вый ме́сяц",
       "tr": "asal oyi",
+      "en": "honeymoon",
       "a1": [
         "Медовый месяц они провели в Париже.",
         "Ular asal oyini Parijda o'tkazishdi."
@@ -2915,6 +2996,7 @@
       "g": "n",
       "st": "сва́дебное пла́тье",
       "tr": "kelinlik ko'ylagi",
+      "en": "wedding dress",
       "a1": [
         "Невеста в белом свадебном платье.",
         "Kelin oq kelinlik ko'ylagida."
@@ -2948,6 +3030,7 @@
       "g": "pl",
       "st": "молодожёны",
       "tr": "yangi turmush qurganlar, kelin-kuyov",
+      "en": "newlyweds",
       "a1": [
         "Молодожёны танцуют первый танец.",
         "Kelin-kuyov birinchi raqsga tushyapti."
@@ -2981,6 +3064,7 @@
       "g": "m",
       "st": "тамада́",
       "tr": "tamada, davra boshqaruvchisi",
+      "en": "toastmaster, master of ceremonies",
       "a1": [
         "Тамада говорит красивые тосты.",
         "Tamada chiroyli qadah so'zlari aytyapti."
@@ -3014,6 +3098,7 @@
       "g": "m",
       "st": "веду́щий",
       "tr": "boshlovchi",
+      "en": "host, presenter",
       "a1": [
         "Ведущий открыл праздник.",
         "Boshlovchi bayramni ochdi."
@@ -3047,6 +3132,7 @@
       "g": "n",
       "st": "пра́зднование",
       "tr": "nishonlash, bayram qilish",
+      "en": "celebration",
       "a1": [
         "Празднование продолжалось до утра.",
         "Bayram tonggacha davom etdi."
@@ -3080,6 +3166,7 @@
       "g": "m",
       "st": "юбиля́р",
       "tr": "yubilyar",
+      "en": "person celebrating an anniversary",
       "a1": [
         "Все поздравили юбиляра.",
         "Hamma yubilyarni tabrikladi."
@@ -3113,6 +3200,7 @@
       "g": "m",
       "st": "имени́нник",
       "tr": "tug'ilgan kun egasi",
+      "en": "birthday boy",
       "a1": [
         "Именинник задул свечи.",
         "Tug'ilgan kun egasi shamlarni puflab o'chirdi."
@@ -3146,6 +3234,7 @@
       "g": "f",
       "st": "имени́нница",
       "tr": "tug'ilgan kun egasi (qiz, ayol)",
+      "en": "birthday girl",
       "a1": [
         "Именинница получила много подарков.",
         "Tug'ilgan kun egasi ko'p sovg'a oldi."
@@ -3179,6 +3268,7 @@
       "g": "n",
       "st": "пожела́ние",
       "tr": "tilak",
+      "en": "wish",
       "a1": [
         "Спасибо за добрые пожелания!",
         "Yaxshi tilaklar uchun rahmat!"
@@ -3212,6 +3302,7 @@
       "g": "m",
       "st": "ритуа́л",
       "tr": "ritual, marosim",
+      "en": "ritual",
       "a1": [
         "У каждого народа свои ритуалы.",
         "Har bir xalqning o'z marosimlari bor."
@@ -3245,6 +3336,7 @@
       "g": "pl",
       "st": "кура́нты",
       "tr": "kurant (minora soati)",
+      "en": "chiming clock",
       "a1": [
         "В полночь бьют куранты.",
         "Yarim tunda kurantlar bong uradi."
@@ -3278,6 +3370,7 @@
       "g": "f",
       "st": "дискоте́ка",
       "tr": "diskoteka",
+      "en": "disco",
       "a1": [
         "Молодёжь пошла на дискотеку.",
         "Yoshlar diskotekaga ketishdi."
@@ -3310,6 +3403,7 @@
       "p": "adjective",
       "st": "поздрави́тельный",
       "tr": "tabrik (sifat)",
+      "en": "congratulatory, greeting",
       "a1": [
         "Я написал поздравительную открытку.",
         "Men tabriknoma yozdim."
@@ -3342,6 +3436,7 @@
       "p": "adjective",
       "st": "па́мятный",
       "tr": "esdalik, esda qolarli",
+      "en": "memorable",
       "a1": [
         "Это памятный день для нас.",
         "Bu biz uchun esda qolarli kun."
@@ -3374,6 +3469,7 @@
       "p": "adjective",
       "st": "нового́дний",
       "tr": "yangi yil (sifat)",
+      "en": "New Year's",
       "a1": [
         "Мы купили новогоднюю ёлку.",
         "Biz yangi yil archasini sotib oldik."
@@ -3406,6 +3502,7 @@
       "p": "adjective",
       "st": "рожде́ственский",
       "tr": "Rojdestvo (sifat)",
+      "en": "Christmas",
       "a1": [
         "В городе рождественская ярмарка.",
         "Shaharda Rojdestvo yarmarkasi bo'lyapti."
@@ -3438,6 +3535,7 @@
       "p": "verb",
       "st": "отме́тить",
       "tr": "nishonlamoq",
+      "en": "to celebrate, to mark",
       "a1": [
         "Мы отметили юбилей дедушки.",
         "Biz bobomning yubileyini nishonladik."
@@ -3491,6 +3589,7 @@
       "p": "verb",
       "st": "заду́ть",
       "tr": "puflab o'chirmoq",
+      "en": "to blow out",
       "a1": [
         "Мальчик задул все свечи.",
         "Bola hamma shamlarni puflab o'chirdi."
@@ -3542,6 +3641,7 @@
       "p": "verb",
       "st": "вруча́ть",
       "tr": "topshirmoq (tantanali)",
+      "en": "to present, to hand over",
       "a1": [
         "Директор вручает дипломы.",
         "Direktor diplomlarni topshiryapti."
@@ -3593,6 +3693,7 @@
       "p": "verb",
       "st": "заверну́ть",
       "tr": "o'ramoq",
+      "en": "to wrap",
       "a1": [
         "Я завернул подарок в бумагу.",
         "Men sovg'ani qog'ozga o'radim."
@@ -3644,6 +3745,7 @@
       "p": "verb",
       "st": "наряжа́ть",
       "tr": "bezamoq (archani), yasantirmoq",
+      "en": "to decorate, to dress up",
       "a1": [
         "Дети наряжают ёлку.",
         "Bolalar archani bezashyapti."
@@ -3697,6 +3799,7 @@
       "p": "verb",
       "st": "наряди́ть",
       "tr": "bezamoq (archani), yasantirmoq",
+      "en": "to decorate, to dress up",
       "a1": [
         "Мы нарядили ёлку вместе.",
         "Biz archani birga bezadik."
@@ -3750,28 +3853,33 @@
     "отметить": {
       "p": "verb",
       "st": "отме́тить",
-      "tr": "nishonlamoq"
+      "tr": "nishonlamoq",
+      "en": "to celebrate, to mark"
     },
     "будничный": {
       "p": "adjective",
       "st": "бу́дничный",
-      "tr": "kundalik, oddiy (kun)"
+      "tr": "kundalik, oddiy (kun)",
+      "en": "everyday, ordinary"
     },
     "будни": {
       "p": "noun",
       "st": "бу́дни",
       "tr": "ish kunlari",
+      "en": "weekdays, working days",
       "g": "pl"
     },
     "современный": {
       "p": "adjective",
       "st": "совреме́нный",
-      "tr": "zamonaviy"
+      "tr": "zamonaviy",
+      "en": "modern"
     },
     "гость": {
       "p": "noun",
       "st": "гость",
       "tr": "mehmon",
+      "en": "guest",
       "g": "m"
     }
   }

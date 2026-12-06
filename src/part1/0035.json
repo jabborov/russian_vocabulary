@@ -9,6 +9,7 @@
       "p": "verb",
       "st": "ду́мать",
       "tr": "o'ylamoq",
+      "en": "to think",
       "a1": [
         "Я думаю о маме.",
         "Men oyim haqida o'ylayapman."
@@ -60,6 +61,7 @@
       "p": "verb",
       "st": "поду́мать",
       "tr": "o'ylab ko'rmoq",
+      "en": "to think (about), to think over",
       "a1": [
         "Я подумаю об этом.",
         "Men bu haqda o'ylab ko'raman."
@@ -111,6 +113,7 @@
       "p": "verb",
       "st": "знать",
       "tr": "bilmoq",
+      "en": "to know",
       "a1": [
         "Я знаю этот город.",
         "Men bu shaharni bilaman."
@@ -172,6 +175,7 @@
       "p": "verb",
       "st": "реша́ть",
       "tr": "hal qilmoq, yechmoq; qaror qilmoq",
+      "en": "to solve, to decide",
       "a1": [
         "Мы решаем проблему.",
         "Biz muammoni hal qilyapmiz."
@@ -223,6 +227,7 @@
       "p": "verb",
       "st": "реши́ть",
       "tr": "qaror qilmoq; hal qilmoq",
+      "en": "to decide, to solve",
       "a1": [
         "Я решил учить русский.",
         "Men rus tilini o'rganishga qaror qildim."
@@ -274,6 +279,7 @@
       "p": "verb",
       "st": "по́мнить",
       "tr": "eslamoq, esda tutmoq",
+      "en": "to remember",
       "a1": [
         "Я помню твоё имя.",
         "Men sening ismingni eslayman."
@@ -345,6 +351,7 @@
       "p": "verb",
       "st": "вспомина́ть",
       "tr": "eslamoq, xotirlamoq",
+      "en": "to recall, to remember",
       "a1": [
         "Бабушка часто вспоминает детство.",
         "Buvim bolaligini tez-tez eslaydi."
@@ -398,6 +405,7 @@
       "p": "verb",
       "st": "вспо́мнить",
       "tr": "esga olmoq, eslamoq",
+      "en": "to recall, to remember",
       "a1": [
         "Я вспомнил его имя.",
         "Men uning ismini esladim."
@@ -451,6 +459,7 @@
       "p": "verb",
       "st": "забыва́ть",
       "tr": "unutmoq",
+      "en": "to forget",
       "a1": [
         "Я часто забываю слова.",
         "Men so'zlarni tez-tez unutaman."
@@ -504,6 +513,7 @@
       "p": "verb",
       "st": "забы́ть",
       "tr": "unutmoq",
+      "en": "to forget",
       "a1": [
         "Я забыл ключи дома.",
         "Men kalitlarni uyda unutib qoldim."
@@ -557,6 +567,7 @@
       "p": "verb",
       "st": "ве́рить",
       "tr": "ishonmoq",
+      "en": "to believe",
       "a1": [
         "Я тебе верю.",
         "Men senga ishonaman."
@@ -620,6 +631,7 @@
       "p": "verb",
       "st": "сомнева́ться",
       "tr": "shubhalanmoq, shubha qilmoq",
+      "en": "to doubt",
       "a1": [
         "Я сомневаюсь в этом.",
         "Men bunga shubha qilaman."
@@ -683,6 +695,7 @@
       "p": "verb",
       "st": "соглаша́ться",
       "tr": "rozi bo'lmoq, qo'shilmoq",
+      "en": "to agree",
       "a1": [
         "Я соглашаюсь с вами.",
         "Men siz bilan roziman."
@@ -746,6 +759,7 @@
       "p": "verb",
       "st": "мечта́ть",
       "tr": "orzu qilmoq",
+      "en": "to dream",
       "a1": [
         "Я мечтаю о море.",
         "Men dengizni orzu qilaman."
@@ -807,6 +821,7 @@
       "p": "verb",
       "st": "представля́ть",
       "tr": "tasavvur qilmoq",
+      "en": "to imagine",
       "a1": [
         "Я представляю красивый дом.",
         "Men chiroyli uyni tasavvur qilyapman."
@@ -858,6 +873,7 @@
       "p": "verb",
       "st": "узнава́ть",
       "tr": "bilib olmoq; tanimoq",
+      "en": "to find out, to recognize",
       "a1": [
         "Я узнаю новости в интернете.",
         "Men yangiliklarni internetdan bilib olaman."
@@ -909,6 +925,7 @@
       "p": "verb",
       "st": "ошиба́ться",
       "tr": "xato qilmoq, adashmoq",
+      "en": "to be wrong, to make a mistake",
       "a1": [
         "Мне кажется, ты ошибаешься.",
         "Menimcha, sen xato qilyapsan."
@@ -960,6 +977,7 @@
       "p": "verb",
       "st": "каза́ться",
       "tr": "tuyulmoq, ko'rinmoq",
+      "en": "to seem",
       "a1": [
         "Мне кажется, он прав.",
         "Menimcha, u haq."
@@ -1021,6 +1039,7 @@
       "p": "verb",
       "st": "выбира́ть",
       "tr": "tanlamoq",
+      "en": "to choose",
       "a1": [
         "Я выбираю подарок.",
         "Men sovg'a tanlayapman."
@@ -1072,6 +1091,7 @@
       "p": "verb",
       "st": "запомина́ть",
       "tr": "eslab qolmoq",
+      "en": "to memorize",
       "a1": [
         "Я запоминаю новые слова.",
         "Men yangi so'zlarni eslab qolyapman."
@@ -1123,6 +1143,7 @@
       "p": "verb",
       "st": "плани́ровать",
       "tr": "rejalashtirmoq",
+      "en": "to plan",
       "a1": [
         "Мы планируем отпуск.",
         "Biz ta'tilni rejalashtiryapmiz."
@@ -1174,6 +1195,7 @@
       "p": "verb",
       "st": "сра́внивать",
       "tr": "solishtirmoq, taqqoslamoq",
+      "en": "to compare",
       "a1": [
         "Я сравниваю цены.",
         "Men narxlarni solishtiryapman."
@@ -1226,6 +1248,7 @@
       "g": "f",
       "st": "мысль",
       "tr": "fikr",
+      "en": "thought",
       "a1": [
         "Это хорошая мысль.",
         "Bu yaxshi fikr."
@@ -1261,6 +1284,7 @@
       "g": "n",
       "st": "мне́ние",
       "tr": "fikr, qarash",
+      "en": "opinion",
       "a1": [
         "Это моё мнение.",
         "Bu mening fikrim."
@@ -1294,6 +1318,7 @@
       "g": "f",
       "st": "иде́я",
       "tr": "g'oya, fikr",
+      "en": "idea",
       "a1": [
         "У меня есть идея.",
         "Mening bir g'oyam bor."
@@ -1329,6 +1354,7 @@
       "g": "n",
       "st": "реше́ние",
       "tr": "qaror; yechim",
+      "en": "decision, solution",
       "a1": [
         "Это трудное решение.",
         "Bu qiyin qaror."
@@ -1362,6 +1388,7 @@
       "g": "f",
       "st": "па́мять",
       "tr": "xotira",
+      "en": "memory",
       "a1": [
         "У него хорошая память.",
         "Uning xotirasi yaxshi."
@@ -1395,6 +1422,7 @@
       "g": "n",
       "st": "зна́ние",
       "tr": "bilim",
+      "en": "knowledge",
       "a1": [
         "Знание — это сила.",
         "Bilim — bu kuch."
@@ -1428,6 +1456,7 @@
       "g": "m",
       "st": "ум",
       "tr": "aql",
+      "en": "mind, intelligence",
       "a1": [
         "У неё острый ум.",
         "Uning aqli o'tkir."
@@ -1461,6 +1490,7 @@
       "g": "f",
       "st": "мечта́",
       "tr": "orzu",
+      "en": "dream",
       "a1": [
         "Это моя мечта.",
         "Bu mening orzuim."
@@ -1494,6 +1524,7 @@
       "g": "m",
       "st": "план",
       "tr": "reja",
+      "en": "plan",
       "a1": [
         "У нас есть план.",
         "Bizning rejamiz bor."
@@ -1527,6 +1558,7 @@
       "g": "f",
       "st": "причи́на",
       "tr": "sabab",
+      "en": "reason, cause",
       "a1": [
         "Какая причина опоздания?",
         "Kechikish sababi nima?"
@@ -1560,6 +1592,7 @@
       "g": "f",
       "st": "пробле́ма",
       "tr": "muammo",
+      "en": "problem",
       "a1": [
         "У меня проблема.",
         "Menda muammo bor."
@@ -1593,6 +1626,7 @@
       "g": "f",
       "st": "оши́бка",
       "tr": "xato",
+      "en": "mistake, error",
       "a1": [
         "В тексте есть ошибка.",
         "Matnda xato bor."
@@ -1626,6 +1660,7 @@
       "g": "m",
       "st": "вы́бор",
       "tr": "tanlov",
+      "en": "choice",
       "a1": [
         "Это твой выбор.",
         "Bu sening tanloving."
@@ -1659,6 +1694,7 @@
       "g": "f",
       "st": "пра́вда",
       "tr": "haqiqat, rost",
+      "en": "truth",
       "a1": [
         "Он всегда говорит правду.",
         "U doim rost gapiradi."
@@ -1694,6 +1730,7 @@
       "g": "f",
       "st": "ложь",
       "tr": "yolg'on",
+      "en": "lie",
       "a1": [
         "Это большая ложь.",
         "Bu katta yolg'on."
@@ -1729,6 +1766,7 @@
       "g": "m",
       "st": "смысл",
       "tr": "ma'no",
+      "en": "meaning, sense",
       "a1": [
         "В чём смысл этого слова?",
         "Bu so'zning ma'nosi nima?"
@@ -1762,6 +1800,7 @@
       "g": "m",
       "st": "факт",
       "tr": "fakt, dalil",
+      "en": "fact",
       "a1": [
         "Это интересный факт.",
         "Bu qiziqarli fakt."
@@ -1795,6 +1834,7 @@
       "g": "n",
       "st": "сомне́ние",
       "tr": "shubha",
+      "en": "doubt",
       "a1": [
         "У меня есть сомнения.",
         "Menda shubhalar bor."
@@ -1828,6 +1868,7 @@
       "g": "n",
       "st": "внима́ние",
       "tr": "diqqat, e'tibor",
+      "en": "attention",
       "a1": [
         "Спасибо за внимание!",
         "E'tiboringiz uchun rahmat!"
@@ -1861,6 +1902,7 @@
       "g": "f",
       "st": "цель",
       "tr": "maqsad",
+      "en": "goal, aim",
       "a1": [
         "Какая у тебя цель?",
         "Sening maqsading nima?"
@@ -1894,6 +1936,7 @@
       "g": "f",
       "st": "ра́зница",
       "tr": "farq",
+      "en": "difference",
       "a1": [
         "Какая между ними разница?",
         "Ular orasida qanday farq bor?"
@@ -1926,6 +1969,7 @@
       "p": "adjective",
       "st": "уве́ренный",
       "tr": "ishonchi komil, amin",
+      "en": "sure, confident",
       "a1": [
         "Я уверен в этом.",
         "Men bunga aminman."
@@ -1958,6 +2002,7 @@
       "p": "adjective",
       "st": "возмо́жный",
       "tr": "mumkin bo'lgan",
+      "en": "possible",
       "a1": [
         "Это возможный вариант.",
         "Bu mumkin bo'lgan variant."
@@ -1992,6 +2037,7 @@
       "p": "adjective",
       "st": "невозмо́жный",
       "tr": "imkonsiz",
+      "en": "impossible",
       "a1": [
         "Это невозможная задача.",
         "Bu imkonsiz vazifa."
@@ -2026,6 +2072,7 @@
       "p": "adjective",
       "st": "поня́тный",
       "tr": "tushunarli",
+      "en": "clear, understandable",
       "a1": [
         "Это понятный текст.",
         "Bu tushunarli matn."
@@ -2060,6 +2107,7 @@
       "p": "adjective",
       "st": "непоня́тный",
       "tr": "tushunarsiz",
+      "en": "unclear, incomprehensible",
       "a1": [
         "Это слово непонятное.",
         "Bu so'z tushunarsiz."
@@ -2094,6 +2142,7 @@
       "p": "adverb",
       "st": "наве́рное",
       "tr": "ehtimol, balki",
+      "en": "probably",
       "a1": [
         "Он, наверное, дома.",
         "U, ehtimol, uyda."
@@ -2129,6 +2178,7 @@
       "p": "adverb",
       "st": "возмо́жно",
       "tr": "ehtimol, mumkin",
+      "en": "possibly, perhaps",
       "a1": [
         "Возможно, завтра будет дождь.",
         "Ehtimol, ertaga yomg'ir yog'adi."
@@ -2164,6 +2214,7 @@
       "p": "adverb",
       "st": "коне́чно",
       "tr": "albatta",
+      "en": "of course",
       "a1": [
         "Конечно, я помогу.",
         "Albatta, men yordam beraman."
@@ -2196,6 +2247,7 @@
       "p": "phrase",
       "st": "мо́жет быть",
       "tr": "balki, ehtimol",
+      "en": "maybe",
       "a1": [
         "Может быть, он прав.",
         "Balki u haqdir."
@@ -2231,6 +2283,7 @@
       "p": "adverb",
       "st": "по-мо́ему",
       "tr": "menimcha",
+      "en": "in my opinion",
       "a1": [
         "По-моему, это хорошо.",
         "Menimcha, bu yaxshi."
@@ -2263,6 +2316,7 @@
       "p": "adverb",
       "st": "то́чно",
       "tr": "aniq, albatta",
+      "en": "exactly, for sure",
       "a1": [
         "Ты точно придёшь?",
         "Sen aniq kelasanmi?"
@@ -2295,6 +2349,7 @@
       "p": "adverb",
       "st": "действи́тельно",
       "tr": "haqiqatan, rostdan ham",
+      "en": "really, indeed",
       "a1": [
         "Это действительно интересно.",
         "Bu haqiqatan qiziq."
@@ -2327,6 +2382,7 @@
       "p": "verb",
       "st": "поня́ть",
       "tr": "tushunmoq",
+      "en": "to understand",
       "a1": [
         "Я понял задание.",
         "Men topshiriqni tushundim."
@@ -2378,6 +2434,7 @@
       "p": "verb",
       "st": "полага́ть",
       "tr": "deb hisoblamoq, o'ylamoq",
+      "en": "to suppose, to believe",
       "a1": [
         "Я полагаю, он прав.",
         "Menimcha, u haq."
@@ -2431,6 +2488,7 @@
       "p": "verb",
       "st": "предполага́ть",
       "tr": "taxmin qilmoq",
+      "en": "to assume, to suppose",
       "a1": [
         "Я предполагаю, что он дома.",
         "Men u uyda deb taxmin qilyapman."
@@ -2482,6 +2540,7 @@
       "p": "verb",
       "st": "предположи́ть",
       "tr": "taxmin qilmoq, faraz qilmoq",
+      "en": "to assume, to suppose",
       "a1": [
         "Предположим, ты прав.",
         "Faraz qilaylik, sen haqsan."
@@ -2533,6 +2592,7 @@
       "p": "verb",
       "st": "дога́дываться",
       "tr": "fahmlamoq, sezmoq",
+      "en": "to guess, to suspect",
       "a1": [
         "Я догадываюсь, кто это.",
         "Bu kimligini fahmlayapman."
@@ -2584,6 +2644,7 @@
       "p": "verb",
       "st": "догада́ться",
       "tr": "fahmlab qolmoq, topmoq",
+      "en": "to guess, to figure out",
       "a1": [
         "Я сразу догадался.",
         "Men darhol fahmlab qoldim."
@@ -2635,6 +2696,7 @@
       "p": "verb",
       "st": "переду́мать",
       "tr": "fikridan qaytmoq",
+      "en": "to change one's mind",
       "a1": [
         "Я передумал ехать в город.",
         "Men shaharga borish fikrimdan qaytdim."
@@ -2712,6 +2774,7 @@
       "p": "verb",
       "st": "заду́маться",
       "tr": "o'yga tolmoq",
+      "en": "to become lost in thought",
       "a1": [
         "Он задумался и замолчал.",
         "U o'yga toldi va jim qoldi."
@@ -2763,6 +2826,7 @@
       "p": "verb",
       "st": "размышля́ть",
       "tr": "mulohaza qilmoq, fikr yuritmoq",
+      "en": "to reflect, to ponder",
       "a1": [
         "Я люблю размышлять о жизни.",
         "Men hayot haqida fikr yuritishni yaxshi ko'raman."
@@ -2814,6 +2878,7 @@
       "p": "verb",
       "st": "обду́мать",
       "tr": "puxta o'ylab chiqmoq",
+      "en": "to think over",
       "a1": [
         "Мне нужно обдумать это.",
         "Buni puxta o'ylab chiqishim kerak."
@@ -2865,6 +2930,7 @@
       "p": "verb",
       "st": "оцени́ть",
       "tr": "baholamoq, qadrlamoq",
+      "en": "to evaluate, to appreciate",
       "a1": [
         "Учитель оценил мою работу.",
         "O'qituvchi ishimni baholadi."
@@ -2916,6 +2982,7 @@
       "p": "verb",
       "st": "вы́брать",
       "tr": "tanlamoq",
+      "en": "to choose",
       "a1": [
         "Я выбрал красную рубашку.",
         "Men qizil ko'ylakni tanladim."
@@ -2967,6 +3034,7 @@
       "p": "verb",
       "st": "ошиби́ться",
       "tr": "xato qilmoq, adashmoq",
+      "en": "to be wrong, to make a mistake",
       "a1": [
         "Извините, я ошибся.",
         "Kechirasiz, men adashdim."
@@ -3018,6 +3086,7 @@
       "p": "verb",
       "st": "пове́рить",
       "tr": "ishonmoq",
+      "en": "to believe",
       "a1": [
         "Я не поверил ему.",
         "Men unga ishonmadim."
@@ -3069,6 +3138,7 @@
       "p": "verb",
       "st": "предста́вить",
       "tr": "tasavvur qilmoq",
+      "en": "to imagine",
       "a1": [
         "Представь себе море.",
         "Dengizni tasavvur qil."
@@ -3120,6 +3190,7 @@
       "p": "verb",
       "st": "узна́ть",
       "tr": "bilib olmoq, tanimoq",
+      "en": "to find out, to recognize",
       "a1": [
         "Я узнал его адрес.",
         "Men uning manzilini bilib oldim."
@@ -3171,6 +3242,7 @@
       "p": "verb",
       "st": "согласи́ться",
       "tr": "rozi bo'lmoq",
+      "en": "to agree",
       "a1": [
         "Папа согласился с нами.",
         "Dadam biz bilan rozi bo'ldi."
@@ -3222,6 +3294,7 @@
       "p": "verb",
       "st": "реши́ться",
       "tr": "jur'at qilmoq, qaror qilmoq",
+      "en": "to make up one's mind, to dare",
       "a1": [
         "Наконец он решился.",
         "Nihoyat u jur'at qildi."
@@ -3273,6 +3346,7 @@
       "p": "verb",
       "st": "разобра́ться",
       "tr": "tushunib olmoq",
+      "en": "to figure out",
       "a1": [
         "Я разобрался в задаче.",
         "Men masalani tushunib oldim."
@@ -3324,6 +3398,7 @@
       "p": "verb",
       "st": "учи́тывать",
       "tr": "hisobga olmoq",
+      "en": "to take into account",
       "a1": [
         "Надо учитывать погоду.",
         "Ob-havoni hisobga olish kerak."
@@ -3376,6 +3451,7 @@
       "g": "m",
       "st": "вы́вод",
       "tr": "xulosa",
+      "en": "conclusion",
       "a1": [
         "Какой твой вывод?",
         "Sening xulosang qanday?"
@@ -3409,6 +3485,7 @@
       "g": "f",
       "st": "дога́дка",
       "tr": "taxmin, faraz",
+      "en": "guess",
       "a1": [
         "Твоя догадка верна.",
         "Sening taxmining to'g'ri."
@@ -3444,6 +3521,7 @@
       "g": "n",
       "st": "предположе́ние",
       "tr": "taxmin, faraz",
+      "en": "assumption",
       "a1": [
         "Это только предположение.",
         "Bu faqat taxmin."
@@ -3479,6 +3557,7 @@
       "g": "f",
       "st": "ло́гика",
       "tr": "mantiq",
+      "en": "logic",
       "a1": [
         "Здесь нет логики.",
         "Bu yerda mantiq yo'q."
@@ -3512,6 +3591,7 @@
       "g": "f",
       "st": "со́весть",
       "tr": "vijdon",
+      "en": "conscience",
       "a1": [
         "У него чистая совесть.",
         "Uning vijdoni toza."
@@ -3545,6 +3625,7 @@
       "g": "m",
       "st": "взгляд",
       "tr": "qarash, nuqtai nazar",
+      "en": "view, point of view",
       "a1": [
         "У нас разные взгляды.",
         "Bizning qarashlarimiz har xil."
@@ -3578,6 +3659,7 @@
       "g": "m",
       "st": "ра́зум",
       "tr": "aql, idrok",
+      "en": "reason, intellect",
       "a1": [
         "Человек имеет разум.",
         "Insonda aql bor."
@@ -3613,6 +3695,7 @@
       "g": "f",
       "st": "фанта́зия",
       "tr": "xayol, fantaziya",
+      "en": "fantasy, imagination",
       "a1": [
         "У ребёнка богатая фантазия.",
         "Bolaning xayoli boy."
@@ -3648,6 +3731,7 @@
       "g": "n",
       "st": "воображе́ние",
       "tr": "tasavvur, xayol",
+      "en": "imagination",
       "a1": [
         "Используй своё воображение.",
         "Tasavvuringni ishlat."
@@ -3683,6 +3767,7 @@
       "g": "n",
       "st": "воспомина́ние",
       "tr": "xotira, esdalik",
+      "en": "memory, recollection",
       "a1": [
         "Это хорошее воспоминание.",
         "Bu yaxshi xotira."
@@ -3716,6 +3801,7 @@
       "g": "n",
       "st": "понима́ние",
       "tr": "tushunish",
+      "en": "understanding",
       "a1": [
         "Спасибо за понимание.",
         "Tushunganingiz uchun rahmat."
@@ -3749,6 +3835,7 @@
       "g": "m",
       "st": "вариа́нт",
       "tr": "variant",
+      "en": "option",
       "a1": [
         "Есть другой вариант?",
         "Boshqa variant bormi?"
@@ -3782,6 +3869,7 @@
       "g": "m",
       "st": "при́нцип",
       "tr": "tamoyil, prinsip",
+      "en": "principle",
       "a1": [
         "У него твёрдые принципы.",
         "Uning qat'iy tamoyillari bor."
@@ -3815,6 +3903,7 @@
       "g": "m",
       "st": "до́вод",
       "tr": "dalil",
+      "en": "argument, reason",
       "a1": [
         "Это сильный довод.",
         "Bu kuchli dalil."
@@ -3850,6 +3939,7 @@
       "g": "f",
       "st": "му́дрость",
       "tr": "donolik",
+      "en": "wisdom",
       "a1": [
         "Мудрость приходит с годами.",
         "Donolik yillar bilan keladi."
@@ -3885,6 +3975,7 @@
       "g": "f",
       "st": "глу́пость",
       "tr": "ahmoqlik, bema'nilik",
+      "en": "foolishness, nonsense",
       "a1": [
         "Не говори глупости.",
         "Bema'ni gapirma."
@@ -3920,6 +4011,7 @@
       "g": "f",
       "st": "уве́ренность",
       "tr": "ishonch, aminlik",
+      "en": "confidence, certainty",
       "a1": [
         "У неё есть уверенность.",
         "Unda ishonch bor."
@@ -3955,6 +4047,7 @@
       "g": "n",
       "st": "наме́рение",
       "tr": "niyat",
+      "en": "intention",
       "a1": [
         "У меня хорошие намерения.",
         "Mening niyatlarim yaxshi."
@@ -3988,6 +4081,7 @@
       "g": "f",
       "st": "и́стина",
       "tr": "haqiqat",
+      "en": "truth (absolute)",
       "a1": [
         "Это простая истина.",
         "Bu oddiy haqiqat."
@@ -4024,6 +4118,7 @@
       "p": "adjective",
       "st": "очеви́дный",
       "tr": "ravshan, ochiq-oydin",
+      "en": "obvious",
       "a1": [
         "Это очевидный ответ.",
         "Bu ravshan javob."
@@ -4056,6 +4151,7 @@
       "p": "adjective",
       "st": "логи́чный",
       "tr": "mantiqiy",
+      "en": "logical",
       "a1": [
         "Это логичное решение.",
         "Bu mantiqiy qaror."
@@ -4088,6 +4184,7 @@
       "p": "adjective",
       "st": "разу́мный",
       "tr": "oqilona, aqlli",
+      "en": "reasonable, sensible",
       "a1": [
         "Это разумный совет.",
         "Bu oqilona maslahat."
@@ -4120,6 +4217,7 @@
       "p": "adjective",
       "st": "неве́рный",
       "tr": "noto'g'ri, xato",
+      "en": "wrong, incorrect",
       "a1": [
         "Это неверный ответ.",
         "Bu noto'g'ri javob."
@@ -4156,6 +4254,7 @@
       "p": "adjective",
       "st": "забы́вчивый",
       "tr": "unutuvchan",
+      "en": "forgetful",
       "a1": [
         "Дедушка стал забывчивым.",
         "Bobom unutuvchan bo'lib qoldi."
@@ -4188,6 +4287,7 @@
       "p": "adverb",
       "st": "вероя́тно",
       "tr": "ehtimol",
+      "en": "probably, likely",
       "a1": [
         "Он, вероятно, дома.",
         "U, ehtimol, uyda."
@@ -4222,6 +4322,7 @@
       "p": "adverb",
       "st": "ви́димо",
       "tr": "shekilli, chamasi",
+      "en": "apparently",
       "a1": [
         "Видимо, будет дождь.",
         "Shekilli, yomg'ir yog'adi."
@@ -4254,6 +4355,7 @@
       "p": "adverb",
       "st": "очеви́дно",
       "tr": "aniqki, ravshanki",
+      "en": "obviously",
       "a1": [
         "Очевидно, он устал.",
         "Aniqki, u charchagan."
@@ -4286,6 +4388,7 @@
       "p": "adverb",
       "st": "по-тво́ему",
       "tr": "sening fikringcha",
+      "en": "in your opinion",
       "a1": [
         "По-твоему, это правильно?",
         "Sening fikringcha, bu to'g'rimi?"
@@ -4318,6 +4421,7 @@
       "p": "adverb",
       "st": "во-пе́рвых",
       "tr": "birinchidan",
+      "en": "first, firstly",
       "a1": [
         "Во-первых, это дорого.",
         "Birinchidan, bu qimmat."
@@ -4350,6 +4454,7 @@
       "p": "conjunction",
       "st": "зна́чит",
       "tr": "demak",
+      "en": "so, that means",
       "a1": [
         "Ты здесь, значит, всё хорошо.",
         "Sen shu yerdasan, demak, hammasi yaxshi."
@@ -4382,6 +4487,7 @@
       "p": "adverb",
       "st": "наоборо́т",
       "tr": "aksincha",
+      "en": "on the contrary",
       "a1": [
         "Нет, наоборот, я рад.",
         "Yo'q, aksincha, men xursandman."
@@ -4414,7 +4520,8 @@
     "спорить": {
       "p": "verb",
       "st": "спо́рить",
-      "tr": "bahslashmoq"
+      "tr": "bahslashmoq",
+      "en": "to argue"
     }
   }
 }

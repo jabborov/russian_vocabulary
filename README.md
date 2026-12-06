@@ -5,7 +5,7 @@ A free website for learning Russian vocabulary for Uzbek speakers. About 10,000 
 For each word you get:
 - the Russian word with its stress mark (e.g. *молоко́*)
 - part of speech and grammar: gender of nouns, aspect and aspect pair of verbs
-- an Uzbek translation
+- an English translation (in white) with the Uzbek translation directly below it
 - six example sentences (**A1, A2, B1, B2, C1, C2**), each with its Uzbek translation (the A, B and C buttons choose which are shown)
 - synonyms and opposites, where they exist
 - for verbs: **present, past and future** forms, each with its Uzbek translation
@@ -13,7 +13,7 @@ For each word you get:
 ## Features
 
 - 🗂️ **Two parts:** topics are split into Part 1 and Part 2 (Part 2 is empty for now).
-- 🔍 **Search:** the search box on the main page finds any Russian word or Uzbek translation in **both Part 1 and Part 2**. Each result shows its part and topic (e.g. `Part 1 · 0002 · Семья`) and opens that topic. Search ignores stress marks and upper/lower case, and treats **ё** as **е** (*дешевый* finds *дешёвый*). Press **/** to jump to the search box, **Enter** to open the first result and **Esc** to clear.
+- 🔍 **Search:** the search box on the main page finds any Russian word, English translation or Uzbek translation in **both Part 1 and Part 2**. Each result shows its part and topic (e.g. `Part 1 · 0002 · Семья`) and opens that topic. Search ignores stress marks and upper/lower case, and treats **ё** as **е** (*дешевый* finds *дешёвый*). Press **/** to jump to the search box, **Enter** to open the first result and **Esc** to clear.
 - 🔤 **Stress:** every word is shown with its stress mark; ё is always stressed.
 - 🔁 **Verb forms:** every verb has a table of its present, past and future forms for every person (я … они), each with its Uzbek translation (*я читаю — men o'qiyapman*, *я читал — men o'qidim*, *я буду читать — men o'qiyman*), plus its aspect (imperfective / perfective) and its aspect pair (e.g. *читать → прочитать*). On a phone the three tenses are shown one under the other.
 - 🔄 **Synonyms and opposites:** e.g. *дорогой → дешёвый*, *покупать → продавать*. Turn them on or off with the **⇄ Synonyms** button.
@@ -157,7 +157,7 @@ After editing, run:
 python3 build.py
 ```
 
-`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, translations, the six example sentences A1–C2, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and rewrites the data files listed under *Project structure*. Do not edit those files (or the data blocks of `verbs.js` and `synonyms.js`) by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
+`python3 build.py --check FILE` checks only the given source files and writes nothing. `build.py` checks every topic (at least 20 words, no repeated words, stress marks, Uzbek and English translations, the six example sentences A1–C2, verb forms and their Uzbek translations, that every synonym/opposite has an entry) and rewrites the data files listed under *Project structure*. Do not edit those files (or the data blocks of `verbs.js` and `synonyms.js`) by hand. A Part 2 topic goes in `src/part2/NNNN.json`.
 
 ## Project structure
 

@@ -28,6 +28,7 @@ A word may appear in one topic only; `src/TOPICS.md` says which words belong whe
 | `g`   | nouns | gender: `m`, `f`, `n`, or `pl` (plural-only nouns) |
 | `st`  | yes | the same word with the stress mark: combining acute U+0301 written right AFTER the stressed vowel (`молоко́`, `ма́ма`). `ё` is always stressed and gets no mark. One-syllable words get no mark. Every word of 2+ syllables (also in phrases) needs exactly one mark; the unstressed parts -нибудь, -либо, кое- get none (`како́й-нибудь`). |
 | `tr`  | yes | Uzbek translation (Latin script, apostrophe `'` as in o'qimoq, g'isht, ma'no) |
+| `en`  | yes | English translation in the topic's meaning, dictionary style and short (at most 80 characters): `"book"`, `"to read"`, `"rude, coarse"`, `"hello (formal)"`; lower case except proper nouns; no Cyrillic. Shown in white above the Uzbek translation |
 | `a2`  | yes | `["Russian A2 sentence.", "Uzbek translation."]` — ONE natural A2 sentence (about 6–12 words) that uses the word |
 | `a1`  | yes | `["Russian A1 sentence.", "Uzbek translation."]` — a very short A1 sentence (3–7 words) that uses the word |
 | `b1`, `b2`, `c1`, `c2` | yes | the same shape: one B1 (~8–14 words), B2 (~12–18), C1 (~15–22) and C2 (~18–28 words) sentence, each a different situation; shown by the B and C buttons |
@@ -74,6 +75,6 @@ Perfective verb (no present tense):
 Every word that appears in any `syn` or `ant` list but is NOT a topic word anywhere
 needs an entry here, so the site can show its translation when it is clicked:
 ```json
-"extra": { "привет": { "p": "interjection", "st": "приве́т", "tr": "salom" } }
+"extra": { "привет": { "p": "interjection", "st": "приве́т", "tr": "salom", "en": "hi, hello" } }
 ```
-(`g` for nouns too.) Adding an extra entry for a word that is a topic word somewhere is harmless.
+(`g` for nouns too; `en` is optional here but recommended.) Adding an extra entry for a word that is a topic word somewhere is harmless.

@@ -10,6 +10,7 @@
       "g": "n",
       "st": "село́",
       "tr": "qishloq",
+      "en": "village",
       "a1": [
         "Мы живём в селе.",
         "Biz qishloqda yashaymiz."
@@ -45,6 +46,7 @@
       "g": "m",
       "st": "кишла́к",
       "tr": "qishloq (O'rta Osiyoda)",
+      "en": "kishlak (Central Asian village)",
       "a1": [
         "Бабушка живёт в кишлаке.",
         "Buvim qishloqda yashaydi."
@@ -78,6 +80,7 @@
       "g": "m",
       "st": "крестья́нин",
       "tr": "dehqon",
+      "en": "peasant",
       "a1": [
         "Крестьянин работает в поле.",
         "Dehqon dalada ishlaydi."
@@ -113,6 +116,7 @@
       "g": "f",
       "st": "крестья́нка",
       "tr": "dehqon ayol",
+      "en": "peasant (female)",
       "a1": [
         "Крестьянка доит корову.",
         "Dehqon ayol sigir sog'yapti."
@@ -146,6 +150,7 @@
       "g": "m",
       "st": "дехка́нин",
       "tr": "dehqon",
+      "en": "dehqan (farmer)",
       "a1": [
         "Дехканин выращивает хлопок.",
         "Dehqon paxta yetishtiradi."
@@ -180,6 +185,7 @@
       "p": "phrase",
       "st": "се́льское хозя́йство",
       "tr": "qishloq xo'jaligi",
+      "en": "agriculture",
       "a1": [
         "Отец работает в сельском хозяйстве.",
         "Otam qishloq xo'jaligida ishlaydi."
@@ -213,6 +219,7 @@
       "g": "n",
       "st": "хозя́йство",
       "tr": "xo'jalik",
+      "en": "farm, household",
       "a1": [
         "У дедушки большое хозяйство.",
         "Bobomning katta xo'jaligi bor."
@@ -245,6 +252,7 @@
       "p": "phrase",
       "st": "се́льский жи́тель",
       "tr": "qishloq aholisi, qishloqlik",
+      "en": "villager",
       "a1": [
         "Мой дядя — сельский житель.",
         "Amakim qishloqda yashaydi."
@@ -277,6 +285,7 @@
       "p": "phrase",
       "st": "се́льская ме́стность",
       "tr": "qishloq joy",
+      "en": "countryside",
       "a1": [
         "Я люблю сельскую местность.",
         "Men qishloq joylarini yaxshi ko'raman."
@@ -310,6 +319,7 @@
       "g": "m",
       "st": "тра́ктор",
       "tr": "traktor",
+      "en": "tractor",
       "a1": [
         "Трактор едет по полю.",
         "Traktor dala bo'ylab ketyapti."
@@ -343,6 +353,7 @@
       "g": "m",
       "st": "трактори́ст",
       "tr": "traktorchi",
+      "en": "tractor driver",
       "a1": [
         "Мой брат — тракторист.",
         "Akam traktorchi."
@@ -376,6 +387,7 @@
       "g": "m",
       "st": "комба́йн",
       "tr": "kombayn",
+      "en": "combine harvester",
       "a1": [
         "Комбайн убирает пшеницу.",
         "Kombayn bug'doyni o'ryapti."
@@ -409,6 +421,7 @@
       "g": "m",
       "st": "комбайнёр",
       "tr": "kombaynchi",
+      "en": "combine operator",
       "a1": [
         "Комбайнёр работает до вечера.",
         "Kombaynchi kechgacha ishlaydi."
@@ -442,6 +455,7 @@
       "g": "m",
       "st": "плуг",
       "tr": "omoch, plug",
+      "en": "plow",
       "a1": [
         "Старый плуг стоит в сарае.",
         "Eski omoch omborxonada turibdi."
@@ -475,6 +489,7 @@
       "g": "f",
       "st": "борона́",
       "tr": "borona, mola",
+      "en": "harrow",
       "a1": [
         "Трактор тянет борону.",
         "Traktor boronani tortyapti."
@@ -508,6 +523,7 @@
       "g": "f",
       "st": "се́ялка",
       "tr": "seyalka, urug' sepgich",
+      "en": "seeder",
       "a1": [
         "Сеялка сеет пшеницу.",
         "Seyalka bug'doy ekyapti."
@@ -541,6 +557,7 @@
       "g": "m",
       "st": "па́харь",
       "tr": "shudgorchi, yer haydovchi",
+      "en": "plowman",
       "a1": [
         "Пахарь пашет землю.",
         "Shudgorchi yer haydayapti."
@@ -574,6 +591,7 @@
       "g": "f",
       "st": "па́шня",
       "tr": "shudgor, haydalgan yer",
+      "en": "plowed field",
       "a1": [
         "Пашня готова к посеву.",
         "Shudgor ekishga tayyor."
@@ -607,6 +625,7 @@
       "g": "f",
       "st": "борозда́",
       "tr": "egat",
+      "en": "furrow",
       "a1": [
         "Трактор делает борозду.",
         "Traktor egat ochyapti."
@@ -640,6 +659,7 @@
       "g": "n",
       "st": "зерно́",
       "tr": "don",
+      "en": "grain",
       "a1": [
         "Мы храним зерно в амбаре.",
         "Biz donni omborda saqlaymiz."
@@ -673,6 +693,7 @@
       "g": "f",
       "st": "пшени́ца",
       "tr": "bug'doy",
+      "en": "wheat",
       "a1": [
         "Пшеница растёт в поле.",
         "Bug'doy dalada o'syapti."
@@ -706,6 +727,7 @@
       "g": "f",
       "st": "рожь",
       "tr": "javdar",
+      "en": "rye",
       "a1": [
         "Здесь растёт рожь.",
         "Bu yerda javdar o'sadi."
@@ -739,6 +761,7 @@
       "g": "m",
       "st": "ячме́нь",
       "tr": "arpa",
+      "en": "barley",
       "a1": [
         "Ячмень уже созрел.",
         "Arpa allaqachon pishdi."
@@ -772,6 +795,7 @@
       "g": "m",
       "st": "овёс",
       "tr": "suli",
+      "en": "oats",
       "a1": [
         "Лошадь ест овёс.",
         "Ot suli yeyapti."
@@ -805,6 +829,7 @@
       "g": "m",
       "st": "хло́пок",
       "tr": "paxta",
+      "en": "cotton",
       "a1": [
         "Узбекистан выращивает хлопок.",
         "O'zbekiston paxta yetishtiradi."
@@ -838,6 +863,7 @@
       "g": "m",
       "st": "хлопкоро́б",
       "tr": "paxtakor",
+      "en": "cotton grower",
       "a1": [
         "Хлопкороб работает в поле.",
         "Paxtakor dalada ishlaydi."
@@ -871,6 +897,7 @@
       "g": "f",
       "st": "люце́рна",
       "tr": "beda",
+      "en": "alfalfa",
       "a1": [
         "Корова ест люцерну.",
         "Sigir beda yeyapti."
@@ -904,6 +931,7 @@
       "g": "n",
       "st": "се́но",
       "tr": "pichan",
+      "en": "hay",
       "a1": [
         "Коровы едят сено.",
         "Sigirlar pichan yeyapti."
@@ -937,6 +965,7 @@
       "g": "f",
       "st": "соло́ма",
       "tr": "somon",
+      "en": "straw",
       "a1": [
         "В сарае лежит солома.",
         "Omborxonada somon yotibdi."
@@ -970,6 +999,7 @@
       "g": "m",
       "st": "стог",
       "tr": "g'aram",
+      "en": "haystack",
       "a1": [
         "Это большой стог сена.",
         "Bu katta pichan g'arami."
@@ -1003,6 +1033,7 @@
       "g": "m",
       "st": "сноп",
       "tr": "bog' (boshoq bog'lami)",
+      "en": "sheaf",
       "a1": [
         "Он несёт сноп пшеницы.",
         "U bir bog' bug'doy ko'taryapti."
@@ -1036,6 +1067,7 @@
       "g": "m",
       "st": "ко́лос",
       "tr": "boshoq",
+      "en": "ear (of grain)",
       "a1": [
         "Колос пшеницы золотой.",
         "Bug'doy boshog'i oltinrang."
@@ -1069,6 +1101,7 @@
       "g": "m",
       "st": "сара́й",
       "tr": "omborxona, xo'jalik binosi",
+      "en": "shed",
       "a1": [
         "Дрова лежат в сарае.",
         "O'tinlar omborxonada yotibdi."
@@ -1102,6 +1135,7 @@
       "g": "m",
       "st": "амба́р",
       "tr": "ombor, don ombori",
+      "en": "barn, granary",
       "a1": [
         "Амбар полон зерна.",
         "Ombor donga to'la."
@@ -1135,6 +1169,7 @@
       "g": "m",
       "st": "хлев",
       "tr": "molxona, og'il",
+      "en": "livestock shed",
       "a1": [
         "Корова стоит в хлеву.",
         "Sigir molxonada turibdi."
@@ -1168,6 +1203,7 @@
       "g": "m",
       "st": "коро́вник",
       "tr": "sigirxona",
+      "en": "cowshed",
       "a1": [
         "Коровник очень большой.",
         "Sigirxona juda katta."
@@ -1201,6 +1237,7 @@
       "g": "f",
       "st": "коню́шня",
       "tr": "otxona",
+      "en": "stable",
       "a1": [
         "Лошади стоят в конюшне.",
         "Otlar otxonada turibdi."
@@ -1234,6 +1271,7 @@
       "g": "m",
       "st": "куря́тник",
       "tr": "tovuqxona",
+      "en": "henhouse",
       "a1": [
         "Куры спят в курятнике.",
         "Tovuqlar tovuqxonada uxlaydi."
@@ -1267,6 +1305,7 @@
       "g": "m",
       "st": "заго́н",
       "tr": "qo'ra",
+      "en": "pen, corral",
       "a1": [
         "Овцы стоят в загоне.",
         "Qo'ylar qo'rada turibdi."
@@ -1300,6 +1339,7 @@
       "g": "m",
       "st": "пти́чник",
       "tr": "parrandaxona",
+      "en": "poultry house",
       "a1": [
         "Утки живут в птичнике.",
         "O'rdaklar parrandaxonada yashaydi."
@@ -1333,6 +1373,7 @@
       "g": "m",
       "st": "коло́дец",
       "tr": "quduq",
+      "en": "well (water)",
       "a1": [
         "Мы берём воду из колодца.",
         "Biz quduqdan suv olamiz."
@@ -1366,6 +1407,7 @@
       "g": "f",
       "st": "ме́льница",
       "tr": "tegirmon",
+      "en": "mill",
       "a1": [
         "Мельница стоит у реки.",
         "Tegirmon daryo yonida turibdi."
@@ -1399,6 +1441,7 @@
       "g": "m",
       "st": "ме́льник",
       "tr": "tegirmonchi",
+      "en": "miller",
       "a1": [
         "Мельник делает муку.",
         "Tegirmonchi un tayyorlaydi."
@@ -1432,6 +1475,7 @@
       "g": "m",
       "st": "по́греб",
       "tr": "yerto'la",
+      "en": "cellar",
       "a1": [
         "Картошка лежит в погребе.",
         "Kartoshka yerto'lada yotibdi."
@@ -1465,6 +1509,7 @@
       "g": "m",
       "st": "пасту́х",
       "tr": "cho'pon, podachi",
+      "en": "shepherd, herdsman",
       "a1": [
         "Пастух пасёт овец.",
         "Cho'pon qo'ylarni boqyapti."
@@ -1498,6 +1543,7 @@
       "g": "f",
       "st": "доя́рка",
       "tr": "sog'uvchi",
+      "en": "milkmaid",
       "a1": [
         "Доярка доит коров утром.",
         "Sog'uvchi ertalab sigirlarni sog'adi."
@@ -1531,6 +1577,7 @@
       "g": "m",
       "st": "скот",
       "tr": "chorva, mol",
+      "en": "livestock, cattle",
       "a1": [
         "В деревне много скота.",
         "Qishloqda chorva ko'p."
@@ -1564,6 +1611,7 @@
       "g": "m",
       "st": "корм",
       "tr": "yem, ozuqa",
+      "en": "feed, fodder",
       "a1": [
         "Купи корм для кур.",
         "Tovuqlar uchun yem sotib ol."
@@ -1597,6 +1645,7 @@
       "g": "f",
       "st": "корму́шка",
       "tr": "oxur, yemlik",
+      "en": "feeder, trough",
       "a1": [
         "Кормушка пустая.",
         "Oxur bo'sh."
@@ -1630,6 +1679,7 @@
       "g": "n",
       "st": "па́стбище",
       "tr": "yaylov",
+      "en": "pasture",
       "a1": [
         "Коровы на пастбище.",
         "Sigirlar yaylovda."
@@ -1663,6 +1713,7 @@
       "g": "n",
       "st": "удобре́ние",
       "tr": "o'g'it",
+      "en": "fertilizer",
       "a1": [
         "Фермер купил удобрение.",
         "Fermer o'g'it sotib oldi."
@@ -1696,6 +1747,7 @@
       "g": "m",
       "st": "наво́з",
       "tr": "go'ng",
+      "en": "manure",
       "a1": [
         "Навоз — хорошее удобрение.",
         "Go'ng — yaxshi o'g'it."
@@ -1729,6 +1781,7 @@
       "g": "n",
       "st": "ороше́ние",
       "tr": "sug'orish, irrigatsiya",
+      "en": "irrigation",
       "a1": [
         "Полям нужно орошение.",
         "Dalalarga sug'orish kerak."
@@ -1762,6 +1815,7 @@
       "g": "m",
       "st": "ары́к",
       "tr": "ariq",
+      "en": "irrigation ditch",
       "a1": [
         "Вода течёт по арыку.",
         "Suv ariqdan oqyapti."
@@ -1795,6 +1849,7 @@
       "g": "f",
       "st": "па́сека",
       "tr": "asalarixona",
+      "en": "apiary",
       "a1": [
         "У деда есть пасека.",
         "Bobomning asalarixonasi bor."
@@ -1828,6 +1883,7 @@
       "g": "m",
       "st": "пчелово́д",
       "tr": "asalarichi",
+      "en": "beekeeper",
       "a1": [
         "Пчеловод продаёт мёд.",
         "Asalarichi asal sotadi."
@@ -1861,6 +1917,7 @@
       "g": "m",
       "st": "агроно́м",
       "tr": "agronom",
+      "en": "agronomist",
       "a1": [
         "Агроном изучает почву.",
         "Agronom tuproqni o'rganadi."
@@ -1894,6 +1951,7 @@
       "g": "m",
       "st": "ветерина́р",
       "tr": "veterinar, mol doktori",
+      "en": "veterinarian",
       "a1": [
         "Ветеринар лечит корову.",
         "Veterinar sigirni davolayapti."
@@ -1927,6 +1985,7 @@
       "g": "f",
       "st": "коса́",
       "tr": "chalg'i",
+      "en": "scythe",
       "a1": [
         "Дед косит траву косой.",
         "Bobom o'tni chalg'i bilan o'ryapti."
@@ -1960,6 +2019,7 @@
       "g": "m",
       "st": "серп",
       "tr": "o'roq",
+      "en": "sickle",
       "a1": [
         "Серп очень острый.",
         "O'roq juda o'tkir."
@@ -1993,6 +2053,7 @@
       "g": "pl",
       "st": "ви́лы",
       "tr": "ayri, panshaxa",
+      "en": "pitchfork",
       "a1": [
         "Он берёт сено вилами.",
         "U pichanni ayri bilan oladi."
@@ -2026,6 +2087,7 @@
       "g": "f",
       "st": "теле́га",
       "tr": "arava",
+      "en": "cart",
       "a1": [
         "Лошадь везёт телегу.",
         "Ot aravani tortyapti."
@@ -2059,6 +2121,7 @@
       "g": "f",
       "st": "изба́",
       "tr": "yog'och uy, kulba",
+      "en": "log hut",
       "a1": [
         "В деревне стоит старая изба.",
         "Qishloqda eski yog'och uy turibdi."
@@ -2092,6 +2155,7 @@
       "g": "pl",
       "st": "дрова́",
       "tr": "o'tin",
+      "en": "firewood",
       "a1": [
         "Папа рубит дрова.",
         "Dadam o'tin yoryapti."
@@ -2125,6 +2189,7 @@
       "g": "m",
       "st": "колхо́з",
       "tr": "kolxoz, jamoa xo'jaligi",
+      "en": "collective farm",
       "a1": [
         "Дедушка работал в колхозе.",
         "Bobom kolxozda ishlagan."
@@ -2158,6 +2223,7 @@
       "g": "m",
       "st": "колхо́зник",
       "tr": "kolxozchi",
+      "en": "collective farmer",
       "a1": [
         "Бабушка была колхозницей.",
         "Buvim kolxozchi bo'lgan."
@@ -2191,6 +2257,7 @@
       "g": "f",
       "st": "за́суха",
       "tr": "qurg'oqchilik",
+      "en": "drought",
       "a1": [
         "Летом была засуха.",
         "Yozda qurg'oqchilik bo'ldi."
@@ -2224,6 +2291,7 @@
       "g": "f",
       "st": "по́чва",
       "tr": "tuproq",
+      "en": "soil",
       "a1": [
         "Здесь хорошая почва.",
         "Bu yerda tuproq yaxshi."
@@ -2257,6 +2325,7 @@
       "g": "m",
       "st": "гекта́р",
       "tr": "gektar",
+      "en": "hectare",
       "a1": [
         "Поле — десять гектаров.",
         "Dala o'n gektar."
@@ -2290,6 +2359,7 @@
       "g": "f",
       "st": "жа́тва",
       "tr": "o'rim-yig'im",
+      "en": "reaping, harvest",
       "a1": [
         "Жатва начинается в июле.",
         "O'rim-yig'im iyulda boshlanadi."
@@ -2322,6 +2392,7 @@
       "p": "phrase",
       "st": "убо́рка урожа́я",
       "tr": "hosil yig'imi",
+      "en": "harvesting",
       "a1": [
         "Уборка урожая идёт в сентябре.",
         "Hosil yig'imi sentyabrda bo'ladi."
@@ -2354,6 +2425,7 @@
       "p": "phrase",
       "st": "собира́ть урожа́й",
       "tr": "hosil yig'moq",
+      "en": "to harvest",
       "a1": [
         "Осенью мы собираем урожай.",
         "Kuzda biz hosil yig'amiz."
@@ -2387,6 +2459,7 @@
       "g": "m",
       "st": "посе́в",
       "tr": "ekish, ekin",
+      "en": "sowing",
       "a1": [
         "Весной начинается посев.",
         "Bahorda ekish boshlanadi."
@@ -2420,6 +2493,7 @@
       "g": "f",
       "st": "бахча́",
       "tr": "poliz",
+      "en": "melon field",
       "a1": [
         "На бахче растут арбузы.",
         "Polizda tarvuzlar o'sadi."
@@ -2453,6 +2527,7 @@
       "g": "m",
       "st": "виногра́дник",
       "tr": "uzumzor",
+      "en": "vineyard",
       "a1": [
         "За домом есть виноградник.",
         "Uyning orqasida uzumzor bor."
@@ -2486,6 +2561,7 @@
       "g": "n",
       "st": "пу́гало",
       "tr": "qo'rqinchoq",
+      "en": "scarecrow",
       "a1": [
         "Пугало стоит в огороде.",
         "Qo'rqinchoq polizda turibdi."
@@ -2519,6 +2595,7 @@
       "g": "f",
       "st": "тя́пка",
       "tr": "chopqi, ketmoncha",
+      "en": "hoe",
       "a1": [
         "Бабушка работает тяпкой.",
         "Buvim chopqi bilan ishlayapti."
@@ -2551,6 +2628,7 @@
       "p": "adjective",
       "st": "се́льский",
       "tr": "qishloq (sifat), qishloqqa oid",
+      "en": "rural",
       "a1": [
         "Это сельская школа.",
         "Bu qishloq maktabi."
@@ -2587,6 +2665,7 @@
       "p": "adjective",
       "st": "дереве́нский",
       "tr": "qishloqqa oid, qishloq (sifat)",
+      "en": "village, country",
       "a1": [
         "Я люблю деревенское молоко.",
         "Men qishloq sutini yaxshi ko'raman."
@@ -2623,6 +2702,7 @@
       "p": "adjective",
       "st": "сельскохозя́йственный",
       "tr": "qishloq xo'jaligiga oid",
+      "en": "agricultural",
       "a1": [
         "Это сельскохозяйственная техника.",
         "Bu qishloq xo'jalik texnikasi."
@@ -2655,6 +2735,7 @@
       "p": "adjective",
       "st": "плодоро́дный",
       "tr": "unumdor",
+      "en": "fertile",
       "a1": [
         "Здесь плодородная земля.",
         "Bu yerda yer unumdor."
@@ -2687,6 +2768,7 @@
       "p": "adjective",
       "st": "урожа́йный",
       "tr": "hosildor, serhosil",
+      "en": "high-yield, bountiful",
       "a1": [
         "Это был урожайный год.",
         "Bu hosildor yil bo'ldi."
@@ -2719,6 +2801,7 @@
       "p": "adjective",
       "st": "засушли́вый",
       "tr": "qurg'oqchil",
+      "en": "dry, arid",
       "a1": [
         "Лето было засушливое.",
         "Yoz qurg'oqchil bo'ldi."
@@ -2751,6 +2834,7 @@
       "p": "adjective",
       "st": "фе́рмерский",
       "tr": "fermer (sifat), fermerga oid",
+      "en": "farm, farmer's",
       "a1": [
         "Это фермерский сыр.",
         "Bu fermer pishlog'i."
@@ -2783,6 +2867,7 @@
       "p": "adjective",
       "st": "хло́пковый",
       "tr": "paxta (sifat)",
+      "en": "cotton",
       "a1": [
         "Это хлопковое поле.",
         "Bu paxta dalasi."
@@ -2815,6 +2900,7 @@
       "p": "adjective",
       "st": "пшени́чный",
       "tr": "bug'doy (sifat)",
+      "en": "wheat",
       "a1": [
         "Это пшеничный хлеб.",
         "Bu bug'doy noni."
@@ -2847,6 +2933,7 @@
       "p": "adjective",
       "st": "зерново́й",
       "tr": "donli",
+      "en": "grain, cereal",
       "a1": [
         "Пшеница — зерновая культура.",
         "Bug'doy — donli ekin."
@@ -2879,6 +2966,7 @@
       "p": "adjective",
       "st": "полево́й",
       "tr": "dala (sifat)",
+      "en": "field",
       "a1": [
         "Это полевая дорога.",
         "Bu dala yo'li."
@@ -2911,6 +2999,7 @@
       "p": "verb",
       "st": "паха́ть",
       "tr": "yer haydamoq, shudgorlamoq",
+      "en": "to plow",
       "a1": [
         "Трактор пашет поле.",
         "Traktor dalani haydayapti."
@@ -2962,6 +3051,7 @@
       "p": "verb",
       "st": "вспаха́ть",
       "tr": "haydab chiqmoq",
+      "en": "to plow",
       "a1": [
         "Отец вспахал поле.",
         "Otam dalani haydab chiqdi."
@@ -3013,6 +3103,7 @@
       "p": "verb",
       "st": "се́ять",
       "tr": "ekmoq, urug' sepmoq",
+      "en": "to sow",
       "a1": [
         "Весной мы сеем пшеницу.",
         "Bahorda biz bug'doy ekamiz."
@@ -3064,6 +3155,7 @@
       "p": "verb",
       "st": "посе́ять",
       "tr": "ekib qo'ymoq",
+      "en": "to sow",
       "a1": [
         "Дед посеял ячмень.",
         "Bobom arpa ekdi."
@@ -3115,6 +3207,7 @@
       "p": "verb",
       "st": "дои́ть",
       "tr": "sog'moq",
+      "en": "to milk",
       "a1": [
         "Мама доит корову.",
         "Onam sigir sog'yapti."
@@ -3166,6 +3259,7 @@
       "p": "verb",
       "st": "подои́ть",
       "tr": "sog'ib olmoq",
+      "en": "to milk",
       "a1": [
         "Я подоил козу.",
         "Men echkini sog'dim."
@@ -3217,6 +3311,7 @@
       "p": "verb",
       "st": "пасти́",
       "tr": "boqmoq (yaylovda)",
+      "en": "to graze, to herd",
       "a1": [
         "Мальчик пасёт коров.",
         "Bola sigirlarni boqyapti."
@@ -3268,6 +3363,7 @@
       "p": "verb",
       "st": "коси́ть",
       "tr": "o'rmoq (o't)",
+      "en": "to mow",
       "a1": [
         "Дед косит траву.",
         "Bobom o't o'ryapti."
@@ -3319,6 +3415,7 @@
       "p": "verb",
       "st": "скоси́ть",
       "tr": "o'rib olmoq",
+      "en": "to mow",
       "a1": [
         "Мы скосили всё сено.",
         "Biz hamma pichanni o'rib oldik."
@@ -3370,6 +3467,7 @@
       "p": "verb",
       "st": "покорми́ть",
       "tr": "ovqat bermoq, yem bermoq",
+      "en": "to feed",
       "a1": [
         "Я покормил кур.",
         "Men tovuqlarga yem berdim."
@@ -3421,6 +3519,7 @@
       "p": "verb",
       "st": "разводи́ть",
       "tr": "boqmoq, ko'paytirmoq (hayvon)",
+      "en": "to breed, to raise",
       "a1": [
         "Дед разводит овец.",
         "Bobom qo'y boqadi."
@@ -3472,6 +3571,7 @@
       "p": "verb",
       "st": "молоти́ть",
       "tr": "yanchmoq (don)",
+      "en": "to thresh",
       "a1": [
         "Крестьяне молотят пшеницу.",
         "Dehqonlar bug'doy yanchyapti."
@@ -3523,6 +3623,7 @@
       "p": "verb",
       "st": "ороша́ть",
       "tr": "sug'ormoq",
+      "en": "to irrigate",
       "a1": [
         "Канал орошает поля.",
         "Kanal dalalarni sug'oradi."
@@ -3574,6 +3675,7 @@
       "p": "verb",
       "st": "ороси́ть",
       "tr": "sug'orib chiqmoq",
+      "en": "to irrigate",
       "a1": [
         "Вода оросила поле.",
         "Suv dalani sug'ordi."
@@ -3625,6 +3727,7 @@
       "p": "verb",
       "st": "удобря́ть",
       "tr": "o'g'itlamoq",
+      "en": "to fertilize",
       "a1": [
         "Фермер удобряет землю.",
         "Fermer yerni o'g'itlayapti."
@@ -3676,7 +3779,8 @@
     "городской": {
       "p": "adjective",
       "st": "городско́й",
-      "tr": "shahar (sifat)"
+      "tr": "shahar (sifat)",
+      "en": "city, urban"
     }
   }
 }

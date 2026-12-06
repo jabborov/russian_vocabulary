@@ -10,6 +10,7 @@
       "g": "f",
       "st": "канцеля́рия",
       "tr": "kanselyariya, devonxona",
+      "en": "office, chancellery",
       "a1": [
         "Документы в канцелярии.",
         "Hujjatlar kanselyariyada."
@@ -43,6 +44,7 @@
       "g": "pl",
       "st": "канцтова́ры",
       "tr": "kanselyariya mollari",
+      "en": "stationery",
       "a1": [
         "Мы купили канцтовары.",
         "Biz kanselyariya mollari sotib oldik."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "сте́плер",
       "tr": "stepler",
+      "en": "stapler",
       "a1": [
         "Дай мне степлер, пожалуйста.",
         "Menga steplerni bering, iltimos."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "скре́пка",
       "tr": "qisqich (qog'oz uchun)",
+      "en": "paper clip",
       "a1": [
         "Мне нужна одна скрепка.",
         "Menga bitta qisqich kerak."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "скоба́",
       "tr": "skoba (stepler o'qi)",
+      "en": "staple",
       "a1": [
         "В степлере нет скоб.",
         "Steplerda skoba yo'q."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "блокно́т",
       "tr": "bloknot",
+      "en": "notepad",
       "a1": [
         "Я пишу в блокноте.",
         "Men bloknotga yozyapman."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "ежедне́вник",
       "tr": "kundalik daftar, ish daftari",
+      "en": "planner, diary",
       "a1": [
         "Запиши встречу в ежедневник.",
         "Uchrashuvni kundalik daftarga yoz."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "ма́ркер",
       "tr": "marker",
+      "en": "marker",
       "a1": [
         "Возьми красный маркер.",
         "Qizil markerni ol."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "текстовыдели́тель",
       "tr": "matn belgilagich",
+      "en": "highlighter",
       "a1": [
         "Выдели слова текстовыделителем.",
         "So'zlarni belgilagich bilan ajratib qo'y."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "ксе́рокс",
       "tr": "kseroks, nusxa ko'chirish mashinasi",
+      "en": "photocopier",
       "a1": [
         "Ксерокс опять сломался.",
         "Kseroks yana buzildi."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "дыроко́л",
       "tr": "teshgich",
+      "en": "hole punch",
       "a1": [
         "Где наш дырокол?",
         "Teshgichimiz qayerda?"
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "шре́дер",
       "tr": "qog'oz maydalagich",
+      "en": "paper shredder",
       "a1": [
         "Брось старые бумаги в шредер.",
         "Eski qog'ozlarni maydalagichga tashla."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "скоросшива́тель",
       "tr": "tikgichli papka",
+      "en": "binder, folder with fastener",
       "a1": [
         "Положи документы в скоросшиватель.",
         "Hujjatlarni tikgichli papkaga sol."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "лото́к",
       "tr": "lotok (qog'oz uchun)",
+      "en": "paper tray",
       "a1": [
         "Письма лежат в лотке.",
         "Xatlar lotokda yotibdi."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "органа́йзер",
       "tr": "organayzer",
+      "en": "desk organizer",
       "a1": [
         "На столе стоит органайзер.",
         "Stolda organayzer turibdi."
@@ -505,6 +520,7 @@
       "g": "f",
       "st": "каранда́шница",
       "tr": "qalamdon",
+      "en": "pencil holder",
       "a1": [
         "Ручки стоят в карандашнице.",
         "Ruchkalar qalamdonda turibdi."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "па́чка",
       "tr": "pachka, taxlam",
+      "en": "pack, ream",
       "a1": [
         "Принеси пачку бумаги.",
         "Bir pachka qog'oz olib kel."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "сто́пка",
       "tr": "dasta, taxlam",
+      "en": "stack, pile",
       "a1": [
         "На столе стопка документов.",
         "Stolda bir dasta hujjat bor."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "шабло́н",
       "tr": "shablon, namuna",
+      "en": "template",
       "a1": [
         "Используй этот шаблон.",
         "Bu shablondan foydalan."
@@ -637,6 +656,7 @@
       "g": "f",
       "st": "диагра́мма",
       "tr": "diagramma",
+      "en": "chart, diagram",
       "a1": [
         "Посмотрите на диаграмму.",
         "Diagrammaga qarang."
@@ -670,6 +690,7 @@
       "g": "f",
       "st": "сотру́дница",
       "tr": "xodima",
+      "en": "employee (female)",
       "a1": [
         "Новая сотрудница очень вежливая.",
         "Yangi xodima juda xushmuomala."
@@ -703,6 +724,7 @@
       "g": "f",
       "st": "нача́льница",
       "tr": "boshliq (ayol)",
+      "en": "boss (female)",
       "a1": [
         "Начальница сегодня в хорошем настроении.",
         "Boshliq bugun yaxshi kayfiyatda."
@@ -736,6 +758,7 @@
       "g": "m",
       "st": "департа́мент",
       "tr": "departament",
+      "en": "department",
       "a1": [
         "Он директор департамента.",
         "U departament direktori."
@@ -769,6 +792,7 @@
       "g": "f",
       "st": "приёмная",
       "tr": "qabulxona",
+      "en": "reception room",
       "a1": [
         "Подождите в приёмной.",
         "Qabulxonada kuting."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "ку́лер",
       "tr": "kuler (suv apparati)",
+      "en": "water cooler",
       "a1": [
         "Кулер стоит в коридоре.",
         "Kuler yo'lakda turibdi."
@@ -835,6 +860,7 @@
       "g": "f",
       "st": "кофемаши́на",
       "tr": "qahva mashinasi",
+      "en": "coffee machine",
       "a1": [
         "Кофемашина опять не работает.",
         "Qahva mashinasi yana ishlamayapti."
@@ -868,6 +894,7 @@
       "g": "m",
       "st": "дедла́йн",
       "tr": "muddat, dedlayn",
+      "en": "deadline",
       "a1": [
         "Дедлайн — в пятницу.",
         "Muddat — juma kuni."
@@ -901,6 +928,7 @@
       "g": "f",
       "st": "презента́ция",
       "tr": "taqdimot",
+      "en": "presentation",
       "a1": [
         "Я готовлю презентацию.",
         "Men taqdimot tayyorlayapman."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "слайд",
       "tr": "slayd",
+      "en": "slide",
       "a1": [
         "Покажите следующий слайд.",
         "Keyingi slaydni ko'rsating."
@@ -967,6 +996,7 @@
       "g": "m",
       "st": "протоко́л",
       "tr": "bayonnoma",
+      "en": "minutes (of a meeting)",
       "a1": [
         "Секретарь пишет протокол.",
         "Kotib bayonnoma yozyapti."
@@ -1000,6 +1030,7 @@
       "g": "f",
       "st": "заме́тка",
       "tr": "qayd, eslatma",
+      "en": "note",
       "a1": [
         "Я сделал заметку.",
         "Men qayd yozib qo'ydim."
@@ -1033,6 +1064,7 @@
       "g": "f",
       "st": "запи́ска",
       "tr": "xat, yozuv",
+      "en": "note, message",
       "a1": [
         "Он оставил записку на столе.",
         "U stolda xat qoldirdi."
@@ -1066,6 +1098,7 @@
       "g": "m",
       "st": "бейдж",
       "tr": "beyj, ism nishoni",
+      "en": "name badge",
       "a1": [
         "Наденьте ваш бейдж.",
         "Beyjingizni taqing."
@@ -1099,6 +1132,7 @@
       "g": "m",
       "st": "про́пуск",
       "tr": "ruxsatnoma, propusk",
+      "en": "pass, access card",
       "a1": [
         "Покажите пропуск охране.",
         "Qo'riqchiga ruxsatnomani ko'rsating."
@@ -1132,6 +1166,7 @@
       "g": "m",
       "st": "корпорати́в",
       "tr": "korporativ bazm",
+      "en": "office party",
       "a1": [
         "В пятницу у нас корпоратив.",
         "Juma kuni bizda korporativ bazm."
@@ -1165,6 +1200,7 @@
       "g": "f",
       "st": "проходна́я",
       "tr": "nazorat-o'tkazish joyi",
+      "en": "checkpoint, entrance gate",
       "a1": [
         "Встретимся на проходной.",
         "Nazorat-o'tkazish joyida uchrashamiz."
@@ -1198,6 +1234,7 @@
       "g": "n",
       "st": "бюро́",
       "tr": "byuro, idora",
+      "en": "bureau, office",
       "a1": [
         "Он работает в бюро переводов.",
         "U tarjima byurosida ishlaydi."
@@ -1231,6 +1268,7 @@
       "g": "n",
       "st": "распоряже́ние",
       "tr": "farmoyish",
+      "en": "order, directive",
       "a1": [
         "Это распоряжение директора.",
         "Bu direktorning farmoyishi."
@@ -1264,6 +1302,7 @@
       "g": "n",
       "st": "указа́ние",
       "tr": "ko'rsatma",
+      "en": "instruction",
       "a1": [
         "Я жду ваших указаний.",
         "Men ko'rsatmalaringizni kutyapman."
@@ -1297,6 +1336,7 @@
       "g": "f",
       "st": "планёрка",
       "tr": "ish rejasi yig'ilishi",
+      "en": "planning meeting",
       "a1": [
         "Планёрка начинается в девять.",
         "Reja yig'ilishi soat to'qqizda boshlanadi."
@@ -1330,6 +1370,7 @@
       "g": "m",
       "st": "конфере́нц-зал",
       "tr": "konferens-zal, majlislar zali",
+      "en": "conference hall",
       "a1": [
         "Совещание в конференц-зале.",
         "Kengash konferens-zalda."
@@ -1363,6 +1404,7 @@
       "g": "f",
       "st": "перегово́рная",
       "tr": "muzokaralar xonasi",
+      "en": "meeting room",
       "a1": [
         "Переговорная сейчас свободна.",
         "Muzokaralar xonasi hozir bo'sh."
@@ -1396,6 +1438,7 @@
       "g": "f",
       "st": "видеоконфере́нция",
       "tr": "videokonferensiya",
+      "en": "videoconference",
       "a1": [
         "У нас видеоконференция в два.",
         "Soat ikkida bizda videokonferensiya bor."
@@ -1429,6 +1472,7 @@
       "g": "m",
       "st": "созво́н",
       "tr": "qo'ng'iroq orqali uchrashuv",
+      "en": "call (meeting)",
       "a1": [
         "У меня созвон с клиентом.",
         "Mening mijoz bilan qo'ng'iroqli uchrashuvim bor."
@@ -1462,6 +1506,7 @@
       "g": "m",
       "st": "докла́дчик",
       "tr": "ma'ruzachi",
+      "en": "speaker, presenter",
       "a1": [
         "Докладчик показывает слайды.",
         "Ma'ruzachi slaydlarni ko'rsatyapti."
@@ -1495,6 +1540,7 @@
       "g": "m",
       "st": "подчинённый",
       "tr": "qo'l ostidagi xodim",
+      "en": "subordinate",
       "a1": [
         "У него пять подчинённых.",
         "Uning qo'l ostida besh xodim bor."
@@ -1528,6 +1574,7 @@
       "g": "m",
       "st": "замести́тель",
       "tr": "o'rinbosar",
+      "en": "deputy",
       "a1": [
         "Заместитель директора сейчас занят.",
         "Direktor o'rinbosari hozir band."
@@ -1561,6 +1608,7 @@
       "g": "f",
       "st": "отчётность",
       "tr": "hisobot (tizimi)",
+      "en": "reporting",
       "a1": [
         "Бухгалтер готовит отчётность.",
         "Buxgalter hisobotlarni tayyorlayapti."
@@ -1593,6 +1641,7 @@
       "p": "phrase",
       "st": "отде́л ка́дров",
       "tr": "kadrlar bo'limi",
+      "en": "HR department, personnel department",
       "a1": [
         "Отдел кадров на втором этаже.",
         "Kadrlar bo'limi ikkinchi qavatda."
@@ -1625,6 +1674,7 @@
       "p": "phrase",
       "st": "пове́стка дня",
       "tr": "kun tartibi",
+      "en": "agenda",
       "a1": [
         "Какая сегодня повестка дня?",
         "Bugungi kun tartibi qanday?"
@@ -1657,6 +1707,7 @@
       "p": "phrase",
       "st": "ма́ркерная доска́",
       "tr": "markerli doska",
+      "en": "whiteboard",
       "a1": [
         "Напиши план на маркерной доске.",
         "Rejani markerli doskaga yoz."
@@ -1689,6 +1740,7 @@
       "p": "adjective",
       "st": "о́фисный",
       "tr": "ofisga oid, ofis",
+      "en": "office",
       "a1": [
         "Это офисное здание.",
         "Bu ofis binosi."
@@ -1721,6 +1773,7 @@
       "p": "adjective",
       "st": "канцеля́рский",
       "tr": "kanselyariyaga oid",
+      "en": "stationery",
       "a1": [
         "Это канцелярский магазин.",
         "Bu kanselyariya do'koni."
@@ -1753,6 +1806,7 @@
       "p": "adjective",
       "st": "служе́бный",
       "tr": "xizmatga oid, xizmat",
+      "en": "staff, official",
       "a1": [
         "Это служебный вход.",
         "Bu xizmat kirish joyi."
@@ -1785,6 +1839,7 @@
       "p": "adjective",
       "st": "занято́й",
       "tr": "band, ishi ko'p",
+      "en": "busy",
       "a1": [
         "Директор — занятой человек.",
         "Direktor — ishi ko'p odam."
@@ -1817,6 +1872,7 @@
       "p": "adjective",
       "st": "пунктуа́льный",
       "tr": "o'z vaqtida keladigan, aniq",
+      "en": "punctual",
       "a1": [
         "Он очень пунктуальный.",
         "U juda aniq va o'z vaqtida keladi."
@@ -1849,6 +1905,7 @@
       "p": "adjective",
       "st": "удалённый",
       "tr": "masofaviy",
+      "en": "remote",
       "a1": [
         "У меня удалённая работа.",
         "Mening ishim masofaviy."
@@ -1881,6 +1938,7 @@
       "p": "adjective",
       "st": "сверхуро́чный",
       "tr": "ish vaqtidan tashqari",
+      "en": "overtime",
       "a1": [
         "Это сверхурочная работа.",
         "Bu ish vaqtidan tashqari ish."
@@ -1913,6 +1971,7 @@
       "p": "adverb",
       "st": "удалённо",
       "tr": "masofadan",
+      "en": "remotely",
       "a1": [
         "Я работаю удалённо.",
         "Men masofadan ishlayman."
@@ -1945,6 +2004,7 @@
       "p": "verb",
       "st": "распеча́тывать",
       "tr": "chop etmoq (printerda)",
+      "en": "to print",
       "a1": [
         "Секретарь распечатывает документы.",
         "Kotib hujjatlarni chop etyapti."
@@ -1996,6 +2056,7 @@
       "p": "verb",
       "st": "скрепи́ть",
       "tr": "biriktirmoq, mahkamlamoq",
+      "en": "to fasten, to staple",
       "a1": [
         "Я скрепил листы степлером.",
         "Men varaqlarni stepler bilan biriktirdim."
@@ -2047,6 +2108,7 @@
       "p": "verb",
       "st": "утверди́ть",
       "tr": "tasdiqlamoq",
+      "en": "to approve",
       "a1": [
         "Директор утвердил план.",
         "Direktor rejani tasdiqladi."
@@ -2098,6 +2160,7 @@
       "p": "verb",
       "st": "согласова́ть",
       "tr": "kelishib olmoq, muvofiqlashtirmoq",
+      "en": "to agree on, to coordinate",
       "a1": [
         "Мы согласовали дату встречи.",
         "Biz uchrashuv sanasini kelishib oldik."
@@ -2149,6 +2212,7 @@
       "p": "verb",
       "st": "отчита́ться",
       "tr": "hisobot bermoq",
+      "en": "to report",
       "a1": [
         "Я отчитался перед начальником.",
         "Men boshliqqa hisobot berdim."
@@ -2200,6 +2264,7 @@
       "p": "verb",
       "st": "организова́ть",
       "tr": "tashkil qilmoq",
+      "en": "to organize",
       "a1": [
         "Мы организовали встречу.",
         "Biz uchrashuvni tashkil qildik."
@@ -2251,6 +2316,7 @@
       "p": "verb",
       "st": "соста́вить",
       "tr": "tuzmoq (reja, ro'yxat)",
+      "en": "to draw up, to compile",
       "a1": [
         "Я составил план работы.",
         "Men ish rejasini tuzdim."
@@ -2302,6 +2368,7 @@
       "p": "verb",
       "st": "составля́ть",
       "tr": "tuzmoq (reja, ro'yxat)",
+      "en": "to draw up, to compile",
       "a1": [
         "Секретарь составляет список.",
         "Kotib ro'yxat tuzyapti."
@@ -2353,6 +2420,7 @@
       "p": "verb",
       "st": "вы́полнить",
       "tr": "bajarmoq",
+      "en": "to carry out, to complete",
       "a1": [
         "Я выполнил задание.",
         "Men topshiriqni bajardim."
@@ -2404,6 +2472,7 @@
       "p": "verb",
       "st": "докла́дывать",
       "tr": "ma'lum qilmoq, axborot bermoq",
+      "en": "to report, to brief",
       "a1": [
         "Он докладывает директору.",
         "U direktorga axborot beryapti."
@@ -2456,6 +2525,7 @@
       "g": "m",
       "st": "корре́ктор",
       "tr": "korrektor (bo'yoq)",
+      "en": "correction fluid",
       "a1": [
         "Исправь ошибку корректором.",
         "Xatoni korrektor bilan tuzat."
@@ -2489,6 +2559,7 @@
       "g": "f",
       "st": "па́пка-регистра́тор",
       "tr": "registrator papka",
+      "en": "lever arch file",
       "a1": [
         "Поставь папку-регистратор на полку.",
         "Registrator papkani javonga qo'y."
@@ -2522,6 +2593,7 @@
       "g": "m",
       "st": "о́фис-ме́неджер",
       "tr": "ofis-menejer",
+      "en": "office manager",
       "a1": [
         "Офис-менеджер заказал воду.",
         "Ofis-menejer suv buyurtma qildi."
@@ -2555,6 +2627,7 @@
       "g": "m",
       "st": "кадрови́к",
       "tr": "kadrlar bo'limi xodimi",
+      "en": "HR officer",
       "a1": [
         "Кадровик проверил мои документы.",
         "Kadrlar xodimi hujjatlarimni tekshirdi."
@@ -2588,6 +2661,7 @@
       "g": "m",
       "st": "отгу́л",
       "tr": "javob (bir kunlik dam)",
+      "en": "day off (in lieu)",
       "a1": [
         "Завтра я беру отгул.",
         "Ertaga men bir kunga javob olaman."
@@ -2621,6 +2695,7 @@
       "g": "f",
       "st": "пятимину́тка",
       "tr": "qisqa yig'ilish",
+      "en": "short meeting, stand-up",
       "a1": [
         "Утром у нас пятиминутка.",
         "Ertalab bizda qisqa yig'ilish bo'ladi."
@@ -2654,6 +2729,7 @@
       "g": "m",
       "st": "бри́финг",
       "tr": "brifing",
+      "en": "briefing",
       "a1": [
         "Брифинг начнётся в десять.",
         "Brifing soat o'nda boshlanadi."
@@ -2687,6 +2763,7 @@
       "g": "f",
       "st": "оргте́хника",
       "tr": "ofis texnikasi",
+      "en": "office equipment",
       "a1": [
         "Оргтехника стоит в коридоре.",
         "Ofis texnikasi yo'lakda turibdi."
@@ -2720,6 +2797,7 @@
       "g": "m",
       "st": "факс",
       "tr": "faks",
+      "en": "fax",
       "a1": [
         "Отправьте документ по факсу.",
         "Hujjatni faks orqali yuboring."
@@ -2753,6 +2831,7 @@
       "g": "m",
       "st": "ламина́тор",
       "tr": "laminator",
+      "en": "laminator",
       "a1": [
         "Ламинатор быстро нагревается.",
         "Laminator tez qiziydi."
@@ -2785,6 +2864,7 @@
       "p": "phrase",
       "st": "канцеля́рская кно́пка",
       "tr": "chizg'ich mixcha, knopka",
+      "en": "thumbtack",
       "a1": [
         "Прикрепи лист канцелярской кнопкой.",
         "Varaqni knopka bilan mahkamla."
@@ -2817,6 +2897,7 @@
       "p": "phrase",
       "st": "бума́га для при́нтера",
       "tr": "printer qog'ozi",
+      "en": "printer paper",
       "a1": [
         "Купи бумагу для принтера.",
         "Printer uchun qog'oz sotib ol."
@@ -2849,6 +2930,7 @@
       "p": "phrase",
       "st": "о́фисное кре́сло",
       "tr": "ofis kreslosi",
+      "en": "office chair",
       "a1": [
         "Это удобное офисное кресло.",
         "Bu qulay ofis kreslosi."
@@ -2881,6 +2963,7 @@
       "p": "phrase",
       "st": "я́щик стола́",
       "tr": "stol tortmasi",
+      "en": "desk drawer",
       "a1": [
         "Ключи в ящике стола.",
         "Kalitlar stol tortmasida."
@@ -2913,6 +2996,7 @@
       "p": "phrase",
       "st": "назна́чить встре́чу",
       "tr": "uchrashuv belgilamoq",
+      "en": "to schedule a meeting",
       "a1": [
         "Давай назначим встречу.",
         "Keling, uchrashuv belgilaymiz."
@@ -2945,6 +3029,7 @@
       "p": "phrase",
       "st": "перенести́ встре́чу",
       "tr": "uchrashuvni ko'chirmoq",
+      "en": "to reschedule a meeting",
       "a1": [
         "Мы перенесли встречу.",
         "Biz uchrashuvni boshqa vaqtga ko'chirdik."
@@ -2977,6 +3062,7 @@
       "p": "phrase",
       "st": "служе́бная запи́ска",
       "tr": "xizmat xati",
+      "en": "memo",
       "a1": [
         "Напишите служебную записку.",
         "Xizmat xatini yozing."
@@ -3009,6 +3095,7 @@
       "p": "phrase",
       "st": "рабо́чее вре́мя",
       "tr": "ish vaqti",
+      "en": "working hours",
       "a1": [
         "Рабочее время — с девяти до шести.",
         "Ish vaqti — to'qqizdan oltigacha."
@@ -3041,6 +3128,7 @@
       "p": "phrase",
       "st": "мозгово́й штурм",
       "tr": "aqliy hujum",
+      "en": "brainstorming",
       "a1": [
         "Давайте устроим мозговой штурм.",
         "Keling, aqliy hujum o'tkazamiz."
@@ -3073,6 +3161,7 @@
       "p": "phrase",
       "st": "годово́й отчёт",
       "tr": "yillik hisobot",
+      "en": "annual report",
       "a1": [
         "Годовой отчёт готов.",
         "Yillik hisobot tayyor."
@@ -3105,6 +3194,7 @@
       "p": "phrase",
       "st": "насто́льная ла́мпа",
       "tr": "stol chirog'i",
+      "en": "desk lamp",
       "a1": [
         "Включи настольную лампу.",
         "Stol chirog'ini yoq."
@@ -3137,6 +3227,7 @@
       "p": "phrase",
       "st": "канцеля́рский нож",
       "tr": "kanselyariya pichog'i",
+      "en": "utility knife, box cutter",
       "a1": [
         "Открой коробку канцелярским ножом.",
         "Qutini kanselyariya pichog'i bilan och."
@@ -3169,6 +3260,7 @@
       "p": "adjective",
       "st": "отчётный",
       "tr": "hisobot(ga oid)",
+      "en": "reporting",
       "a1": [
         "Это отчётный период.",
         "Bu hisobot davri."
@@ -3201,6 +3293,7 @@
       "p": "verb",
       "st": "совеща́ться",
       "tr": "maslahatlashmoq, kengashmoq",
+      "en": "to confer, to consult",
       "a1": [
         "Начальники совещаются в кабинете.",
         "Boshliqlar kabinetda maslahatlashyapti."
@@ -3252,6 +3345,7 @@
       "p": "verb",
       "st": "согласо́вывать",
       "tr": "kelishib olmoq, muvofiqlashtirmoq",
+      "en": "to agree on, to coordinate",
       "a1": [
         "Мы согласовываем план с директором.",
         "Biz rejani direktor bilan kelishyapmiz."
@@ -3303,6 +3397,7 @@
       "p": "verb",
       "st": "организо́вывать",
       "tr": "tashkil qilmoq",
+      "en": "to organize",
       "a1": [
         "Она организовывает совещания.",
         "U kengashlarni tashkil qiladi."
@@ -3354,6 +3449,7 @@
       "p": "verb",
       "st": "отчи́тываться",
       "tr": "hisobot bermoq",
+      "en": "to report",
       "a1": [
         "Каждый месяц я отчитываюсь.",
         "Har oy men hisobot beraman."
@@ -3405,6 +3501,7 @@
       "p": "verb",
       "st": "доложи́ть",
       "tr": "ma'lum qilmoq, axborot bermoq",
+      "en": "to report, to brief",
       "a1": [
         "Я доложил начальнику о проблеме.",
         "Men boshliqqa muammo haqida ma'lum qildim."
@@ -3457,6 +3554,7 @@
       "g": "f",
       "st": "подчинённая",
       "tr": "qo'l ostidagi xodima",
+      "en": "subordinate (female)",
       "a1": [
         "Она моя подчинённая.",
         "U mening qo'l ostimdagi xodima."
@@ -3490,6 +3588,7 @@
       "g": "m",
       "st": "рефере́нт",
       "tr": "referent, yordamchi mutaxassis",
+      "en": "assistant, aide",
       "a1": [
         "Референт готовит документы.",
         "Referent hujjatlarni tayyorlayapti."
@@ -3523,6 +3622,7 @@
       "g": "m",
       "st": "клерк",
       "tr": "klerk, idora xizmatchisi",
+      "en": "clerk",
       "a1": [
         "Он простой клерк в банке.",
         "U bankdagi oddiy klerk."
@@ -3556,6 +3656,7 @@
       "g": "m",
       "st": "регла́мент",
       "tr": "reglament, tartib qoidalari",
+      "en": "regulations, rules of procedure",
       "a1": [
         "Соблюдайте регламент совещания.",
         "Kengash reglamentiga rioya qiling."
@@ -3589,6 +3690,7 @@
       "g": "m",
       "st": "та́бель",
       "tr": "tabel (ish vaqti hisobi)",
+      "en": "timesheet",
       "a1": [
         "Бухгалтер заполняет табель.",
         "Buxgalter tabelni to'ldiryapti."
@@ -3621,6 +3723,7 @@
       "p": "phrase",
       "st": "ша́риковая ру́чка",
       "tr": "sharikli ruchka",
+      "en": "ballpoint pen",
       "a1": [
         "У меня синяя шариковая ручка.",
         "Menda ko'k sharikli ruchka bor."
@@ -3653,6 +3756,7 @@
       "p": "phrase",
       "st": "отде́л прода́ж",
       "tr": "savdo bo'limi",
+      "en": "sales department",
       "a1": [
         "Отдел продаж на первом этаже.",
         "Savdo bo'limi birinchi qavatda."
@@ -3685,6 +3789,7 @@
       "p": "phrase",
       "st": "рабо́чая неде́ля",
       "tr": "ish haftasi",
+      "en": "workweek",
       "a1": [
         "Рабочая неделя закончилась.",
         "Ish haftasi tugadi."
@@ -3717,6 +3822,7 @@
       "p": "phrase",
       "st": "о́фисный рабо́тник",
       "tr": "ofis xodimi",
+      "en": "office worker",
       "a1": [
         "Я офисный работник.",
         "Men ofis xodimiman."

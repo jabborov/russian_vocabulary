@@ -60,6 +60,7 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
       assert.ok(/^[а-яё][а-яё \-]*$/i.test(x.w), id);
       assert.strictEqual(x.st.replace(/́/g, ''), x.w, id);
       assert.ok(x.tr && /[a-z]/i.test(x.tr.replace(/\([^)]*\)/g, '')), id + ': Uzbek translation');
+      assert.ok(x.en && /[a-z]/i.test(x.en) && !/[а-яё]/i.test(x.en) && x.en.length <= 80, id + ': English translation');
       const set = EX[k][x.w];
       assert.ok(set.length === 6 && set.every(Boolean), id + ': A1–C2 sentences');
       assert.strictEqual(new Set(set.filter(Boolean)).size, set.filter(Boolean).length, id + ': the sentences differ');
@@ -112,7 +113,7 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
   star.click();
   assert.deepStrictEqual(JSON.parse(store['ru-vocab-done']), []);
 
-  // ----- Search: Russian words (ё = е, stress ignored) and Uzbek translations -----
+  // ----- Search: Russian words (ё = е, stress ignored), English and Uzbek translations -----
   const hitWords = q => {
     const i = w.document.getElementById('global-search');
     i.value = q; i.dispatchEvent(new w.Event('input'));
@@ -123,6 +124,8 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
   assert.ok(hitWords('ДЕШЁВЫЙ').includes('дешёвый'), 'case');
   assert.ok(hitWords('ма' + STRESS + 'ма').includes('мама'), 'stress mark ignored');
   assert.ok(hitWords('ona').includes('мама'), 'Uzbek translation');
+  { const mama = D['0002'].words.find(x => x.w === 'мама');
+    assert.ok(hitWords(mama.en.split(/[,(]/)[0].trim()).includes('мама'), 'English translation'); }
   { const a = w.document.querySelector('.search-hit');
     assert.ok(/^topic\.html\?topic=\d{4}&part=1&q=/.test(a.getAttribute('href')));
     assert.ok(/^Part 1 · \d{4} · /.test(a.querySelector('.hit-topic').textContent)); }
@@ -152,6 +155,9 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
       assert.strictEqual(c.querySelector('.entry-word').textContent, x.st, id);
       assert.strictEqual(c.querySelector('.entry-pos').textContent, x.p, id);
       assert.strictEqual(c.querySelector('.entry-tr').textContent, x.tr, id);
+      // the English translation, with the Uzbek translation directly below it
+      assert.strictEqual(c.querySelector('.entry-en').textContent, x.en, id);
+      assert.strictEqual(c.querySelector('.entry-en').nextElementSibling, c.querySelector('.entry-tr'), id);
       assert.strictEqual(c.querySelectorAll('.status-btn').length, 3);
       assert.strictEqual(c.querySelector('.dict-link').getAttribute('href'), 'https://ru.wiktionary.org/wiki/' + encodeURIComponent(x.w));
       // group A (default): the A1 and A2 sentences, each followed by its Uzbek translation
@@ -240,11 +246,12 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
   }
   store['ru-vocab-level'] = JSON.stringify(['A']);
 
-  // ----- Topic search: Russian and Uzbek, stress / ё ignored -----
+  // ----- Topic search: Russian, English and Uzbek, stress / ё ignored -----
   { const s = w.document.getElementById('search');
     const words = q => { s.value = q; s.dispatchEvent(new w.Event('input')); return [...w.document.querySelectorAll('.entry-word')].map(e => e.title); };
     assert.deepStrictEqual(words('суп'), ['суп']);
     assert.ok(words('sho\'rva').includes('суп'));
+    assert.ok(words(D['0003'].words.find(x => x.w === 'суп').en.split(/[,(]/)[0].trim()).includes('суп'), 'English');
     assert.deepStrictEqual(words('СУ' + STRESS + 'П'), ['суп']);
     words('qqqq');
     assert.strictEqual(w.document.getElementById('no-results').style.display, 'block');
@@ -296,6 +303,8 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
     assert.strictEqual(item.dataset.id, 'p1:0003|есть');
     assert.strictEqual(item.querySelector('.td-word').textContent, 'есть');
     assert.strictEqual(item.querySelector('.td-uz').textContent, 'yemoq');
+    assert.strictEqual(item.querySelector('.td-en').textContent, D['0003'].words.find(x => x.w === 'есть').en);
+    assert.strictEqual(item.querySelector('.td-en').nextElementSibling, item.querySelector('.td-uz'));
     assert.ok(item.querySelector('.vf .vf-uz'), 'verb forms with Uzbek in Today');
     assert.deepStrictEqual([...item.querySelectorAll('.td-ex .lv')].map(e => e.textContent), ['A1', 'A2']);
     assert.strictEqual(item.querySelectorAll('.td-uzex').length, 2);
@@ -338,6 +347,7 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
     const it = D[m[1]].words.find(x => x.st === d.getElementById('rw-word').textContent);
     assert.ok(it, 'random word exists');
     assert.strictEqual(d.getElementById('rw-uz').textContent, it.tr);
+    assert.strictEqual(d.getElementById('rw-en').textContent, it.en);
     assert.strictEqual(d.getElementById('rw-verb-row').hidden, it.p !== 'verb');
     if(it.p === 'verb') assert.strictEqual(d.querySelectorAll('#rw-verb .vf-tense').length, 3);
     const gs = savedGroups();
@@ -362,6 +372,7 @@ const savedGroups = () => JSON.parse(store['ru-vocab-level']);
     const cur = pop.querySelector('.wi-current');
     assert.strictEqual(cur.dataset.w, 'дешёвый');
     assert.strictEqual(cur.querySelector('.wi-tr').textContent, 'arzon');
+    assert.strictEqual(cur.querySelector('.wi-en').textContent, D['0010'].words.find(x => x.w === 'дешёвый').en);
     const setD = EX['0010']['дешёвый'];
     assert.deepStrictEqual([...cur.querySelectorAll('.wi-ex .t')].map(e => e.textContent), sentencesOf(setD, savedGroups()));
     assert.strictEqual(cur.querySelectorAll('.wi-exuz').length, levelsOf(setD, savedGroups()).length);

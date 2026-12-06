@@ -10,6 +10,7 @@
       "g": "f",
       "st": "стри́жка",
       "tr": "soch kesish, soch turmagi",
+      "en": "haircut",
       "a1": [
         "У тебя новая стрижка!",
         "Sening soching yangi kesilgan!"
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "маникю́р",
       "tr": "manikyur",
+      "en": "manicure",
       "a1": [
         "Она делает маникюр.",
         "U manikyur qildiryapti."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "педикю́р",
       "tr": "pedikyur",
+      "en": "pedicure",
       "a1": [
         "Летом я делаю педикюр.",
         "Yozda men pedikyur qildiraman."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "макия́ж",
       "tr": "pardoz, makiyaj",
+      "en": "makeup",
       "a1": [
         "У неё красивый макияж.",
         "Uning pardozi chiroyli."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "тушь",
       "tr": "kiprik bo'yog'i, tush",
+      "en": "mascara",
       "a1": [
         "Тушь для ресниц чёрная.",
         "Kiprik bo'yog'i qora."
@@ -175,6 +180,7 @@
       "g": "pl",
       "st": "те́ни",
       "tr": "qovoq bo'yog'i (tenlar)",
+      "en": "eye shadow",
       "a1": [
         "Мне нравятся синие тени.",
         "Menga ko'k qovoq bo'yog'i yoqadi."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "пу́дра",
       "tr": "upa",
+      "en": "face powder",
       "a1": [
         "Пудра лежит в сумке.",
         "Upa sumkada turibdi."
@@ -241,6 +248,7 @@
       "g": "pl",
       "st": "румя́на",
       "tr": "qizil upa, ruyana",
+      "en": "blush",
       "a1": [
         "Румяна розового цвета.",
         "Qizil upa pushti rangda."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "лак для ногте́й",
       "tr": "tirnoq loki",
+      "en": "nail polish",
       "a1": [
         "Это красный лак для ногтей.",
         "Bu qizil tirnoq loki."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "ма́ска для лица́",
       "tr": "yuz maskasi",
+      "en": "face mask",
       "a1": [
         "Я делаю маску для лица.",
         "Men yuz uchun maska qilyapman."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "масса́ж",
       "tr": "massaj, uqalash",
+      "en": "massage",
       "a1": [
         "Массаж очень приятный.",
         "Massaj juda yoqimli."
@@ -373,6 +384,7 @@
       "g": "pl",
       "st": "бигуди́",
       "tr": "bigudi, soch o'ragich",
+      "en": "hair curlers, rollers",
       "a1": [
         "Мама спит в бигуди.",
         "Onam bigudi bilan uxlayapti."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "ло́кон",
       "tr": "kokil, jingalak soch tolasi",
+      "en": "curl, lock (of hair)",
       "a1": [
         "У девочки светлый локон.",
         "Qizchaning och rangli kokili bor."
@@ -439,6 +452,7 @@
       "g": "f",
       "st": "чёлка",
       "tr": "peshona sochi, chyolka",
+      "en": "bangs",
       "a1": [
         "У неё короткая чёлка.",
         "Uning peshona sochi kalta."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "космето́лог",
       "tr": "kosmetolog",
+      "en": "cosmetologist, beautician",
       "a1": [
         "Косметолог смотрит на кожу.",
         "Kosmetolog teriga qarayapti."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "визажи́ст",
       "tr": "vizajist, pardozchi usta",
+      "en": "makeup artist",
       "a1": [
         "Визажист делает макияж.",
         "Vizajist pardoz qilyapti."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "зага́р",
       "tr": "oftobda qorayish, qoraygan teri",
+      "en": "tan, suntan",
       "a1": [
         "У тебя хороший загар.",
         "Sen oftobda yaxshi qorayibsan."
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "пи́рсинг",
       "tr": "pirsing",
+      "en": "piercing",
       "a1": [
         "У него пирсинг в ухе.",
         "Uning qulog'ida pirsing bor."
@@ -604,6 +622,7 @@
       "g": "f",
       "st": "татуиро́вка",
       "tr": "tatuirovka, badanga naqsh",
+      "en": "tattoo",
       "a1": [
         "На руке татуировка.",
         "Qo'lda tatuirovka bor."
@@ -637,6 +656,7 @@
       "g": "f",
       "st": "за́пись",
       "tr": "navbatga yozilish, yozuv",
+      "en": "appointment, booking",
       "a1": [
         "Запись на пятницу есть.",
         "Juma kuniga navbat bor."
@@ -670,6 +690,7 @@
       "g": "f",
       "st": "процеду́ра",
       "tr": "muolaja, protsedura",
+      "en": "treatment, procedure",
       "a1": [
         "Процедура идёт час.",
         "Muolaja bir soat davom etadi."
@@ -703,6 +724,7 @@
       "g": "f",
       "st": "брюне́тка",
       "tr": "qora sochli ayol",
+      "en": "brunette",
       "a1": [
         "Анна — красивая брюнетка.",
         "Anna qora sochli go'zal ayol."
@@ -738,6 +760,7 @@
       "g": "m",
       "st": "пари́к",
       "tr": "parik, soxta soch",
+      "en": "wig",
       "a1": [
         "Актриса носит парик.",
         "Aktrisa parik kiyadi."
@@ -771,6 +794,7 @@
       "g": "m",
       "st": "бальза́м",
       "tr": "balzam (soch uchun)",
+      "en": "hair balm, conditioner",
       "a1": [
         "Бальзам делает волосы мягкими.",
         "Balzam sochni yumshoq qiladi."
@@ -804,6 +828,7 @@
       "g": "m",
       "st": "гель",
       "tr": "gel",
+      "en": "gel",
       "a1": [
         "Он кладёт гель на волосы.",
         "U sochiga gel suradi."
@@ -837,6 +862,7 @@
       "g": "f",
       "st": "пи́лка",
       "tr": "tirnoq egovi",
+      "en": "nail file",
       "a1": [
         "Где моя пилка?",
         "Tirnoq egovim qayerda?"
@@ -870,6 +896,7 @@
       "g": "f",
       "st": "укла́дка",
       "tr": "soch turmagi, sochni yotqizish",
+      "en": "hairstyling, blow-dry",
       "a1": [
         "Укладка стоит недорого.",
         "Soch turmagi arzon turadi."
@@ -903,6 +930,7 @@
       "g": "f",
       "st": "зави́вка",
       "tr": "soch jingalaklash",
+      "en": "perm, curling",
       "a1": [
         "Ей идёт завивка.",
         "Unga jingalak soch yarashadi."
@@ -936,6 +964,7 @@
       "g": "n",
       "st": "окра́шивание",
       "tr": "bo'yash (soch)",
+      "en": "hair coloring, dyeing",
       "a1": [
         "Окрашивание волос стоит дорого.",
         "Soch bo'yatish qimmat turadi."
@@ -969,6 +998,7 @@
       "g": "f",
       "st": "пло́йка",
       "tr": "soch jingalaklagich",
+      "en": "curling iron",
       "a1": [
         "Плойка очень горячая.",
         "Jingalaklagich juda issiq."
@@ -1002,6 +1032,7 @@
       "g": "f",
       "st": "эпиля́ция",
       "tr": "epilyatsiya, tuk olish",
+      "en": "hair removal, epilation",
       "a1": [
         "Она записалась на эпиляцию.",
         "U epilyatsiyaga yozildi."
@@ -1035,6 +1066,7 @@
       "g": "f",
       "st": "са́уна",
       "tr": "sauna",
+      "en": "sauna",
       "a1": [
         "В субботу мы ходим в сауну.",
         "Shanba kuni biz saunaga boramiz."
@@ -1068,6 +1100,7 @@
       "g": "m",
       "st": "соля́рий",
       "tr": "solyariy",
+      "en": "tanning salon, solarium",
       "a1": [
         "Солярий вреден для кожи.",
         "Solyariy teri uchun zararli."
@@ -1101,6 +1134,7 @@
       "g": "f",
       "st": "космети́чка",
       "tr": "pardoz sumkachasi, kosmetichka",
+      "en": "makeup bag",
       "a1": [
         "Косметичка лежит в сумке.",
         "Pardoz sumkachasi sumkada turibdi."
@@ -1134,6 +1168,7 @@
       "g": "m",
       "st": "флако́н",
       "tr": "flakon, shisha idishcha",
+      "en": "bottle (small), vial",
       "a1": [
         "Это маленький флакон духов.",
         "Bu kichkina atir flakoni."
@@ -1167,6 +1202,7 @@
       "g": "n",
       "st": "нара́щивание",
       "tr": "uzaytirish (kiprik, tirnoq)",
+      "en": "extensions (lashes, nails)",
       "a1": [
         "Наращивание ресниц занимает час.",
         "Kiprik uzaytirish bir soat oladi."
@@ -1200,6 +1236,7 @@
       "g": "f",
       "st": "клие́нтка",
       "tr": "mijoz (ayol)",
+      "en": "client (female)",
       "a1": [
         "Клиентка ждёт мастера.",
         "Mijoz ayol ustani kutyapti."
@@ -1233,6 +1270,7 @@
       "g": "m",
       "st": "блеск",
       "tr": "yaltiroqlik; lab yaltirog'i",
+      "en": "shine; lip gloss",
       "a1": [
         "Это блеск для губ.",
         "Bu lab yaltirog'i."
@@ -1266,6 +1304,7 @@
       "g": "m",
       "st": "прыщ",
       "tr": "husnbuzar",
+      "en": "pimple",
       "a1": [
         "У меня на лбу прыщ.",
         "Peshonamda husnbuzar bor."
@@ -1299,6 +1338,7 @@
       "g": "f",
       "st": "весну́шка",
       "tr": "sepkil",
+      "en": "freckle",
       "a1": [
         "У девочки веснушки.",
         "Qizchaning sepkillari bor."
@@ -1332,6 +1372,7 @@
       "g": "m",
       "st": "парфю́м",
       "tr": "parfyum, atir",
+      "en": "perfume, fragrance",
       "a1": [
         "Это дорогой парфюм.",
         "Bu qimmat atir."
@@ -1367,6 +1408,7 @@
       "g": "m",
       "st": "скраб",
       "tr": "skrab",
+      "en": "scrub",
       "a1": [
         "Скраб очищает кожу.",
         "Skrab terini tozalaydi."
@@ -1400,6 +1442,7 @@
       "g": "f",
       "st": "пе́нка",
       "tr": "yuvish ko'pigi",
+      "en": "cleansing foam",
       "a1": [
         "Я умываюсь пенкой.",
         "Men ko'pik bilan yuvinaman."
@@ -1433,6 +1476,7 @@
       "g": "m",
       "st": "то́ник",
       "tr": "tonik",
+      "en": "toner",
       "a1": [
         "Тоник для лица стоит здесь.",
         "Yuz uchun tonik shu yerda turibdi."
@@ -1466,6 +1510,7 @@
       "g": "f",
       "st": "ки́сточка",
       "tr": "cho'tkacha, mo'yqalam",
+      "en": "brush (makeup)",
       "a1": [
         "Возьми кисточку для пудры.",
         "Upa uchun cho'tkachani ol."
@@ -1499,6 +1544,7 @@
       "g": "m",
       "st": "ба́рбершоп",
       "tr": "barbershop, erkaklar sartaroshxonasi",
+      "en": "barbershop",
       "a1": [
         "Он ходит в барбершоп.",
         "U barbershopga boradi."
@@ -1532,6 +1578,7 @@
       "g": "m",
       "st": "ба́рбер",
       "tr": "barber, erkaklar sartaroshi",
+      "en": "barber",
       "a1": [
         "Барбер подстриг мне бороду.",
         "Barber soqolimni qisqartirdi."
@@ -1565,6 +1612,7 @@
       "g": "m",
       "st": "пучо́к",
       "tr": "tugun soch, turmak",
+      "en": "bun (hair)",
       "a1": [
         "Она собрала волосы в пучок.",
         "U sochini tugun qilib yig'di."
@@ -1598,6 +1646,7 @@
       "g": "f",
       "st": "зако́лка",
       "tr": "soch to'g'nag'ichi, zakolka",
+      "en": "hair clip, hairpin",
       "a1": [
         "У девочки красивая заколка.",
         "Qizchaning chiroyli zakolkasi bor."
@@ -1631,6 +1680,7 @@
       "g": "f",
       "st": "рези́нка",
       "tr": "soch rezinkasi",
+      "en": "hair tie, elastic",
       "a1": [
         "Дай мне резинку для волос.",
         "Menga soch rezinkasini ber."
@@ -1664,6 +1714,7 @@
       "g": "m",
       "st": "ободо́к",
       "tr": "soch gardishi, obodok",
+      "en": "headband",
       "a1": [
         "Ободок держит волосы.",
         "Gardish sochni ushlab turadi."
@@ -1697,6 +1748,7 @@
       "g": "m",
       "st": "пробо́р",
       "tr": "soch ayirmasi, fark",
+      "en": "part (in hair)",
       "a1": [
         "У него пробор слева.",
         "Uning sochi chap tomondan ayrilgan."
@@ -1730,6 +1782,7 @@
       "g": "m",
       "st": "выпрями́тель",
       "tr": "soch to'g'rilagich",
+      "en": "hair straightener",
       "a1": [
         "Выпрямитель для волос горячий.",
         "Soch to'g'rilagich issiq."
@@ -1763,6 +1816,7 @@
       "g": "m",
       "st": "сало́н красо́ты",
       "tr": "go'zallik saloni",
+      "en": "beauty salon",
       "a1": [
         "Салон красоты открыт до девяти.",
         "Go'zallik saloni soat to'qqizgacha ochiq."
@@ -1796,6 +1850,7 @@
       "g": "m",
       "st": "кондиционе́р для воло́с",
       "tr": "soch konditsioneri",
+      "en": "hair conditioner",
       "a1": [
         "Кондиционер для волос стоит в ванной.",
         "Soch konditsioneri vannaxonada turibdi."
@@ -1829,6 +1884,7 @@
       "g": "f",
       "st": "кра́ска для воло́с",
       "tr": "soch bo'yog'i",
+      "en": "hair dye",
       "a1": [
         "Я купила краску для волос.",
         "Men soch bo'yog'i sotib oldim."
@@ -1862,6 +1918,7 @@
       "g": "m",
       "st": "крем для лица́",
       "tr": "yuz kremi",
+      "en": "face cream",
       "a1": [
         "Крем для лица в банке.",
         "Yuz kremi bankada."
@@ -1895,6 +1952,7 @@
       "g": "m",
       "st": "тона́льный крем",
       "tr": "tonal krem",
+      "en": "foundation",
       "a1": [
         "Этот тональный крем светлый.",
         "Bu tonal krem och rangda."
@@ -1928,6 +1986,7 @@
       "g": "m",
       "st": "каранда́ш для глаз",
       "tr": "ko'z qalami",
+      "en": "eye pencil",
       "a1": [
         "Где мой карандаш для глаз?",
         "Ko'z qalamim qayerda?"
@@ -1961,6 +2020,7 @@
       "g": "f",
       "st": "подво́дка",
       "tr": "ko'z chizgich (layner)",
+      "en": "eyeliner",
       "a1": [
         "Она рисует стрелки подводкой.",
         "U chizgich bilan ko'z chizig'ini tortadi."
@@ -1994,6 +2054,7 @@
       "g": "pl",
       "st": "накладны́е ресни́цы",
       "tr": "sun'iy kipriklar",
+      "en": "false eyelashes",
       "a1": [
         "У неё накладные ресницы.",
         "Uning sun'iy kipriklari bor."
@@ -2027,6 +2088,7 @@
       "g": "m",
       "st": "ма́стер маникю́ра",
       "tr": "manikyur ustasi",
+      "en": "manicurist",
       "a1": [
         "Мастер маникюра очень опытный.",
         "Manikyur ustasi juda tajribali."
@@ -2060,6 +2122,7 @@
       "g": "m",
       "st": "сеа́нс",
       "tr": "seans, muolaja vaqti",
+      "en": "session",
       "a1": [
         "Сеанс массажа идёт час.",
         "Massaj seansi bir soat davom etadi."
@@ -2093,6 +2156,7 @@
       "g": "pl",
       "st": "щипцы́",
       "tr": "qisqich (soch jingalaklash uchun)",
+      "en": "curling tongs",
       "a1": [
         "Щипцы для волос горячие.",
         "Soch qisqichi issiq."
@@ -2126,6 +2190,7 @@
       "g": "m",
       "st": "спонж",
       "tr": "spunj, pardoz shimgichi",
+      "en": "makeup sponge",
       "a1": [
         "Нанеси крем спонжем.",
         "Kremni spunj bilan surt."
@@ -2159,6 +2224,7 @@
       "g": "f",
       "st": "пу́дреница",
       "tr": "upa qutichasi",
+      "en": "compact (powder case)",
       "a1": [
         "Пудреница лежит в сумке.",
         "Upa qutichasi sumkada turibdi."
@@ -2192,6 +2258,7 @@
       "g": "m",
       "st": "тату́-сало́н",
       "tr": "tatu saloni",
+      "en": "tattoo parlor",
       "a1": [
         "Он работает в тату-салоне.",
         "U tatu salonida ishlaydi."
@@ -2225,6 +2292,7 @@
       "g": "f",
       "st": "седина́",
       "tr": "oqargan soch, oq soch",
+      "en": "gray hair",
       "a1": [
         "Краска закрывает седину.",
         "Bo'yoq oq sochni yashiradi."
@@ -2257,6 +2325,7 @@
       "p": "verb",
       "st": "выщи́пывать",
       "tr": "termoq (qosh)",
+      "en": "to pluck (eyebrows)",
       "a1": [
         "Она выщипывает брови.",
         "U qoshini teryapti."
@@ -2308,6 +2377,7 @@
       "p": "verb",
       "st": "вы́щипать",
       "tr": "terib olmoq (qosh)",
+      "en": "to pluck (eyebrows)",
       "a1": [
         "Мастер выщипала мне брови.",
         "Usta qoshimni terib berdi."
@@ -2359,6 +2429,7 @@
       "p": "verb",
       "st": "перекра́сить",
       "tr": "qayta bo'yamoq",
+      "en": "to dye a different color, to recolor",
       "a1": [
         "Я перекрасила волосы в рыжий.",
         "Men sochimni mallaga qayta bo'yadim."
@@ -2410,6 +2481,7 @@
       "p": "verb",
       "st": "перекра́ситься",
       "tr": "soch rangini o'zgartirmoq",
+      "en": "to change one's hair color",
       "a1": [
         "Она перекрасилась в блондинку.",
         "U sochini sariqqa bo'yatdi."
@@ -2461,6 +2533,7 @@
       "p": "verb",
       "st": "подкра́сить",
       "tr": "biroz bo'yab olmoq",
+      "en": "to touch up (makeup)",
       "a1": [
         "Я подкрашу глаза.",
         "Men ko'zimni biroz bo'yab olaman."
@@ -2512,6 +2585,7 @@
       "p": "verb",
       "st": "нарасти́ть",
       "tr": "uzaytirmoq (kiprik, tirnoq)",
+      "en": "to get extensions (lashes, nails)",
       "a1": [
         "Она нарастила ногти.",
         "U tirnoqlarini uzaytirdi."
@@ -2563,6 +2637,7 @@
       "p": "verb",
       "st": "вы́прямить",
       "tr": "to'g'rilamoq (soch)",
+      "en": "to straighten (hair)",
       "a1": [
         "Мастер выпрямил мне волосы.",
         "Usta sochimni to'g'riladi."
@@ -2614,6 +2689,7 @@
       "p": "verb",
       "st": "зави́ть",
       "tr": "jingalaklamoq",
+      "en": "to curl",
       "a1": [
         "Мне завили волосы.",
         "Sochimni jingalak qilishdi."
@@ -2665,6 +2741,7 @@
       "p": "verb",
       "st": "увлажни́ть",
       "tr": "namlamoq",
+      "en": "to moisturize",
       "a1": [
         "Маска увлажнит кожу.",
         "Maska terini namlaydi."
@@ -2716,6 +2793,7 @@
       "p": "verb",
       "st": "отрасти́ть",
       "tr": "o'stirmoq (soch, soqol)",
+      "en": "to grow (hair, a beard)",
       "a1": [
         "Я хочу отрастить волосы.",
         "Men sochimni o'stirmoqchiman."
@@ -2767,6 +2845,7 @@
       "p": "verb",
       "st": "причёсывать",
       "tr": "taramoq (birovning sochini)",
+      "en": "to comb (someone's hair), to do hair",
       "a1": [
         "Мама причёсывает дочку.",
         "Onam qizining sochini tarayapti."
@@ -2818,6 +2897,7 @@
       "p": "verb",
       "st": "причеса́ть",
       "tr": "tarab qo'ymoq",
+      "en": "to comb, to do (someone's) hair",
       "a1": [
         "Мастер причесал невесту.",
         "Usta kelinning sochini tarab qo'ydi."
@@ -2869,6 +2949,7 @@
       "p": "verb",
       "st": "сбрить",
       "tr": "qirib tashlamoq",
+      "en": "to shave off",
       "a1": [
         "Папа сбрил усы.",
         "Dadam mo'ylovini qirib tashladi."
@@ -2920,6 +3001,7 @@
       "p": "adjective",
       "st": "кра́шеный",
       "tr": "bo'yalgan (soch)",
+      "en": "dyed",
       "a1": [
         "У неё крашеные волосы.",
         "Uning sochi bo'yalgan."
@@ -2952,6 +3034,7 @@
       "p": "adjective",
       "st": "накра́шенный",
       "tr": "pardozli, bo'yangan",
+      "en": "made-up, wearing makeup",
       "a1": [
         "Она всегда накрашенная.",
         "U doim pardozli."
@@ -2984,6 +3067,7 @@
       "p": "adjective",
       "st": "морщи́нистый",
       "tr": "ajinli",
+      "en": "wrinkled",
       "a1": [
         "У дедушки морщинистое лицо.",
         "Bobomning yuzi ajinli."
@@ -3016,6 +3100,7 @@
       "p": "verb",
       "st": "подстри́чь",
       "tr": "kesmoq, qisqartirmoq (soch)",
+      "en": "to cut (hair), to trim",
       "a1": [
         "Мастер подстриг меня коротко.",
         "Usta sochimni kalta qilib kesdi."
@@ -3067,6 +3152,7 @@
       "p": "verb",
       "st": "покра́ситься",
       "tr": "soch bo'yatmoq",
+      "en": "to dye one's hair",
       "a1": [
         "Я хочу покраситься.",
         "Men soch bo'yatmoqchiman."
@@ -3118,6 +3204,7 @@
       "p": "verb",
       "st": "накра́ситься",
       "tr": "pardoz qilmoq",
+      "en": "to put on makeup",
       "a1": [
         "Она быстро накрасилась.",
         "U tezda pardoz qildi."
@@ -3169,6 +3256,7 @@
       "p": "verb",
       "st": "накра́сить",
       "tr": "bo'yamoq (lab, kiprik)",
+      "en": "to paint (lips, lashes), to make up",
       "a1": [
         "Она накрасила губы.",
         "U labini bo'yadi."
@@ -3220,6 +3308,7 @@
       "p": "verb",
       "st": "записа́ться",
       "tr": "yozilmoq (navbatga)",
+      "en": "to make an appointment, to sign up",
       "a1": [
         "Я записалась к мастеру.",
         "Men ustaga yozildim."
@@ -3271,6 +3360,7 @@
       "p": "verb",
       "st": "запи́сываться",
       "tr": "yozilmoq (navbatga)",
+      "en": "to make an appointment, to sign up",
       "a1": [
         "Здесь записываются на маникюр.",
         "Bu yerda manikyurga yoziladi."
@@ -3322,6 +3412,7 @@
       "p": "verb",
       "st": "нама́зать",
       "tr": "surtmoq",
+      "en": "to spread, to smear on",
       "a1": [
         "Я намазала крем на руки.",
         "Men qo'limga krem surtdim."
@@ -3373,6 +3464,7 @@
       "p": "verb",
       "st": "ма́зать",
       "tr": "surtmoq",
+      "en": "to spread, to smear on",
       "a1": [
         "Она мажет лицо кремом.",
         "U yuziga krem surtyapti."
@@ -3424,6 +3516,7 @@
       "p": "verb",
       "st": "нанести́",
       "tr": "surtib qo'ymoq",
+      "en": "to apply",
       "a1": [
         "Нанесите маску на лицо.",
         "Maskani yuzga surting."
@@ -3475,6 +3568,7 @@
       "p": "verb",
       "st": "наноси́ть",
       "tr": "surtmoq (yupqa qilib)",
+      "en": "to apply",
       "a1": [
         "Она наносит тени кисточкой.",
         "U qovoq bo'yog'ini cho'tkacha bilan surtadi."
@@ -3526,6 +3620,7 @@
       "p": "verb",
       "st": "увлажня́ть",
       "tr": "namlamoq",
+      "en": "to moisturize",
       "a1": [
         "Крем увлажняет кожу.",
         "Krem terini namlaydi."
@@ -3577,6 +3672,7 @@
       "p": "verb",
       "st": "выпрямля́ть",
       "tr": "to'g'rilamoq (soch)",
+      "en": "to straighten (hair)",
       "a1": [
         "Она выпрямляет волосы.",
         "U sochini to'g'rilaydi."
@@ -3628,6 +3724,7 @@
       "p": "verb",
       "st": "завива́ть",
       "tr": "jingalaklamoq",
+      "en": "to curl",
       "a1": [
         "Сестра завивает волосы.",
         "Opam sochini jingalaklayapti."
@@ -3679,6 +3776,7 @@
       "p": "adjective",
       "st": "ухо́женный",
       "tr": "ozoda, parvarishlangan",
+      "en": "well-groomed",
       "a1": [
         "У неё ухоженные руки.",
         "Uning qo'llari parvarishlangan."
@@ -3711,6 +3809,7 @@
       "p": "adjective",
       "st": "космети́ческий",
       "tr": "kosmetik, pardoz",
+      "en": "cosmetic",
       "a1": [
         "Это хороший косметический крем.",
         "Bu yaxshi kosmetik krem."
@@ -3743,6 +3842,7 @@
       "p": "adjective",
       "st": "пы́шный",
       "tr": "hurpaygan, hajmdor",
+      "en": "thick, voluminous",
       "a1": [
         "У девушки пышные волосы.",
         "Qizning sochlari hajmdor."
@@ -3775,6 +3875,7 @@
       "p": "adjective",
       "st": "лохма́тый",
       "tr": "to'zg'igan sochli",
+      "en": "disheveled, shaggy",
       "a1": [
         "Утром я лохматый.",
         "Ertalab sochim to'zg'igan bo'ladi."
@@ -3808,7 +3909,8 @@
       "p": "noun",
       "g": "f",
       "st": "блонди́нка",
-      "tr": "sariq sochli ayol"
+      "tr": "sariq sochli ayol",
+      "en": "blonde"
     }
   }
 }

@@ -10,6 +10,7 @@
       "g": "m",
       "st": "карп",
       "tr": "karp, zog'ora baliq",
+      "en": "carp",
       "a1": [
         "Папа поймал большого карпа.",
         "Dadam katta karp tutdi."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "сом",
       "tr": "laqqa baliq",
+      "en": "catfish",
       "a1": [
         "Сом живёт на дне реки.",
         "Laqqa baliq daryo tubida yashaydi."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "щу́ка",
       "tr": "cho'rtan baliq",
+      "en": "pike",
       "a1": [
         "У щуки острые зубы.",
         "Cho'rtan baliqning tishlari o'tkir."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "о́кунь",
       "tr": "olabug'a",
+      "en": "perch",
       "a1": [
         "Окунь клюёт утром.",
         "Olabug'a ertalab qarmoqqa ilinadi."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "аку́ла",
       "tr": "akula",
+      "en": "shark",
       "a1": [
         "Акула плывёт очень быстро.",
         "Akula juda tez suzadi."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "сарди́на",
       "tr": "sardina",
+      "en": "sardine",
       "a1": [
         "Я люблю сардины в банке.",
         "Men bankadagi sardinani yaxshi ko'raman."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "осётр",
       "tr": "osyotr, baqra baliq",
+      "en": "sturgeon",
       "a1": [
         "Осётр — очень дорогая рыба.",
         "Osyotr — juda qimmat baliq."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "скат",
       "tr": "skat (baliq)",
+      "en": "stingray, ray",
       "a1": [
         "Скат лежит на дне моря.",
         "Skat dengiz tubida yotibdi."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "у́горь",
       "tr": "ilonbaliq",
+      "en": "eel",
       "a1": [
         "Угорь похож на змею.",
         "Ilonbaliq ilonga o'xshaydi."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "ка́мбала",
       "tr": "kambala",
+      "en": "flounder",
       "a1": [
         "Камбала плоская рыба.",
         "Kambala yassi baliq."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "суда́к",
       "tr": "sudak (baliq)",
+      "en": "zander, pike perch",
       "a1": [
         "Судак водится в реке.",
         "Daryoda sudak uchraydi."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "малёк",
       "tr": "baliq chavog'i, mayda baliqcha",
+      "en": "fry, small fish",
       "a1": [
         "В воде плавают мальки.",
         "Suvda baliq chavoqlari suzyapti."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "лещ",
       "tr": "leshch (baliq)",
+      "en": "bream",
       "a1": [
         "Дед поймал леща.",
         "Bobom leshch tutdi."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "кара́сь",
       "tr": "tovonbaliq",
+      "en": "crucian carp",
       "a1": [
         "Карась живёт в пруду.",
         "Tovonbaliq hovuzda yashaydi."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "саза́н",
       "tr": "sazan",
+      "en": "wild carp",
       "a1": [
         "Мы ловили сазана в реке.",
         "Biz daryoda sazan tutdik."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "толстоло́бик",
       "tr": "do'ngpeshona (baliq)",
+      "en": "silver carp",
       "a1": [
         "Толстолобик — большая рыба.",
         "Do'ngpeshona — katta baliq."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "ки́лька",
       "tr": "kilka (mayda baliq)",
+      "en": "sprat",
       "a1": [
         "Килька — маленькая рыба.",
         "Kilka — kichkina baliq."
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "кит",
       "tr": "kit",
+      "en": "whale",
       "a1": [
         "Кит — самое большое животное.",
         "Kit — eng katta hayvon."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "дельфи́н",
       "tr": "delfin",
+      "en": "dolphin",
       "a1": [
         "Дельфин прыгает из воды.",
         "Delfin suvdan sakrayapti."
@@ -637,6 +656,7 @@
       "g": "m",
       "st": "тюле́нь",
       "tr": "tyulen",
+      "en": "seal",
       "a1": [
         "Тюлень лежит на льду.",
         "Tyulen muz ustida yotibdi."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "морж",
       "tr": "morj",
+      "en": "walrus",
       "a1": [
         "У моржа длинные клыки.",
         "Morjning qoziq tishlari uzun."
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "осьмино́г",
       "tr": "sakkizoyoq",
+      "en": "octopus",
       "a1": [
         "У осьминога восемь ног.",
         "Sakkizoyoqning sakkizta oyog'i bor."
@@ -736,6 +758,7 @@
       "g": "f",
       "st": "меду́за",
       "tr": "meduza",
+      "en": "jellyfish",
       "a1": [
         "Медуза плавает в море.",
         "Meduza dengizda suzyapti."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "рак",
       "tr": "qisqichbaqa (daryo)",
+      "en": "crayfish",
       "a1": [
         "В реке живут раки.",
         "Daryoda qisqichbaqalar yashaydi."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "ома́р",
       "tr": "omar (yirik qisqichbaqa)",
+      "en": "lobster",
       "a1": [
         "Омар — очень дорогое блюдо.",
         "Omar — juda qimmat taom."
@@ -835,6 +860,7 @@
       "g": "f",
       "st": "морска́я звезда́",
       "tr": "dengiz yulduzi",
+      "en": "starfish",
       "a1": [
         "На берегу лежит морская звезда.",
         "Qirg'oqda dengiz yulduzi yotibdi."
@@ -868,6 +894,7 @@
       "g": "m",
       "st": "морско́й конёк",
       "tr": "dengiz otchasi",
+      "en": "seahorse",
       "a1": [
         "Морской конёк очень маленький.",
         "Dengiz otchasi juda kichkina."
@@ -901,6 +928,7 @@
       "g": "f",
       "st": "у́стрица",
       "tr": "ustritsa",
+      "en": "oyster",
       "a1": [
         "Он первый раз ел устрицы.",
         "U birinchi marta ustritsa yedi."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "кора́лл",
       "tr": "marjon (dengiz)",
+      "en": "coral",
       "a1": [
         "Кораллы бывают разных цветов.",
         "Marjonlar har xil rangda bo'ladi."
@@ -967,6 +996,7 @@
       "g": "m",
       "st": "морско́й ко́тик",
       "tr": "dengiz mushugi",
+      "en": "fur seal",
       "a1": [
         "Морской котик хорошо плавает.",
         "Dengiz mushugi yaxshi suzadi."
@@ -1000,6 +1030,7 @@
       "g": "f",
       "st": "каса́тка",
       "tr": "kosatka, qotil kit",
+      "en": "killer whale, orca",
       "a1": [
         "Касатка — опасный хищник.",
         "Kosatka — xavfli yirtqich."
@@ -1033,6 +1064,7 @@
       "g": "m",
       "st": "морско́й ёж",
       "tr": "dengiz tipratikoni",
+      "en": "sea urchin",
       "a1": [
         "Морской ёж очень колючий.",
         "Dengiz tipratikoni juda tikanli."
@@ -1066,6 +1098,7 @@
       "g": "m",
       "st": "морско́й лев",
       "tr": "dengiz sheri",
+      "en": "sea lion",
       "a1": [
         "Морской лев громко ревёт.",
         "Dengiz sheri baland ovozda o'kiryapti."
@@ -1099,6 +1132,7 @@
       "g": "m",
       "st": "плавни́к",
       "tr": "suzgich (baliqda)",
+      "en": "fin",
       "a1": [
         "У рыбы большой плавник.",
         "Baliqning suzgichi katta."
@@ -1132,6 +1166,7 @@
       "g": "f",
       "st": "чешуя́",
       "tr": "tangacha (baliqda)",
+      "en": "scales",
       "a1": [
         "Мама чистит чешую.",
         "Onam baliq tangachasini tozalayapti."
@@ -1165,6 +1200,7 @@
       "g": "pl",
       "st": "жа́бры",
       "tr": "jabra",
+      "en": "gills",
       "a1": [
         "Рыба дышит жабрами.",
         "Baliq jabra bilan nafas oladi."
@@ -1198,6 +1234,7 @@
       "g": "n",
       "st": "щу́пальце",
       "tr": "paypaslagich (osminogda)",
+      "en": "tentacle",
       "a1": [
         "У кальмара длинные щупальца.",
         "Kalmarning paypaslagichlari uzun."
@@ -1231,6 +1268,7 @@
       "g": "m",
       "st": "па́нцирь",
       "tr": "qobiq, kosa",
+      "en": "shell, carapace",
       "a1": [
         "У краба твёрдый панцирь.",
         "Krabning qobig'i qattiq."
@@ -1264,6 +1302,7 @@
       "g": "f",
       "st": "клешня́",
       "tr": "qisqich (krabda)",
+      "en": "claw, pincer",
       "a1": [
         "Рак схватил клешнёй палец.",
         "Qisqichbaqa qisqichi bilan barmoqni qisdi."
@@ -1297,6 +1336,7 @@
       "g": "m",
       "st": "рыба́к",
       "tr": "baliqchi",
+      "en": "fisherman",
       "a1": [
         "Рыбак сидит в лодке.",
         "Baliqchi qayiqda o'tiribdi."
@@ -1332,6 +1372,7 @@
       "g": "m",
       "st": "рыболо́в",
       "tr": "baliqchi, baliq ovlovchi",
+      "en": "angler",
       "a1": [
         "Мой брат — опытный рыболов.",
         "Akam — tajribali baliqchi."
@@ -1367,6 +1408,7 @@
       "g": "f",
       "st": "у́дочка",
       "tr": "qarmoq",
+      "en": "fishing rod",
       "a1": [
         "У меня новая удочка.",
         "Mening yangi qarmog'im bor."
@@ -1400,6 +1442,7 @@
       "g": "f",
       "st": "нажи́вка",
       "tr": "xo'rak (qarmoq uchun)",
+      "en": "bait",
       "a1": [
         "Червяк — хорошая наживка.",
         "Chuvalchang — yaxshi xo'rak."
@@ -1435,6 +1478,7 @@
       "g": "f",
       "st": "прима́нка",
       "tr": "xo'rak, yem (jalb qilish uchun)",
+      "en": "lure, bait",
       "a1": [
         "Хлеб — простая приманка.",
         "Non — oddiy xo'rak."
@@ -1470,6 +1514,7 @@
       "g": "f",
       "st": "ле́ска",
       "tr": "qarmoq ipi",
+      "en": "fishing line",
       "a1": [
         "Леска порвалась.",
         "Qarmoq ipi uzilib ketdi."
@@ -1503,6 +1548,7 @@
       "g": "m",
       "st": "поплаво́к",
       "tr": "po'kak",
+      "en": "float, bobber",
       "a1": [
         "Поплавок ушёл под воду.",
         "Po'kak suv ostiga ketdi."
@@ -1536,6 +1582,7 @@
       "g": "m",
       "st": "уло́в",
       "tr": "ov, tutilgan baliq",
+      "en": "catch",
       "a1": [
         "Сегодня хороший улов.",
         "Bugun ov yaxshi."
@@ -1569,6 +1616,7 @@
       "g": "m",
       "st": "клёв",
       "tr": "(baliqning) ilinishi",
+      "en": "bite (of fish)",
       "a1": [
         "Утром хороший клёв.",
         "Ertalab baliq yaxshi ilinadi."
@@ -1602,6 +1650,7 @@
       "g": "m",
       "st": "спи́ннинг",
       "tr": "spinning (qarmoq turi)",
+      "en": "spinning rod",
       "a1": [
         "Он ловит щуку на спиннинг.",
         "U cho'rtan baliqni spinning bilan tutadi."
@@ -1635,6 +1684,7 @@
       "g": "f",
       "st": "блесна́",
       "tr": "blesna (sun'iy xo'rak)",
+      "en": "spoon lure, spinner",
       "a1": [
         "Щука схватила блесну.",
         "Cho'rtan baliq blesnani tishladi."
@@ -1668,6 +1718,7 @@
       "g": "n",
       "st": "грузи́ло",
       "tr": "cho'ktirgich",
+      "en": "sinker",
       "a1": [
         "Грузило тянет леску вниз.",
         "Cho'ktirgich qarmoq ipini pastga tortadi."
@@ -1701,6 +1752,7 @@
       "g": "f",
       "st": "рыболо́вная сеть",
       "tr": "baliq to'ri",
+      "en": "fishing net",
       "a1": [
         "Рыбаки тянут рыболовную сеть.",
         "Baliqchilar baliq to'rini tortyapti."
@@ -1734,6 +1786,7 @@
       "g": "m",
       "st": "кося́к",
       "tr": "gala (baliqlar galasi)",
+      "en": "school (of fish)",
       "a1": [
         "Мимо плывёт косяк рыб.",
         "Yonimizdan baliqlar galasi suzib o'tyapti."
@@ -1767,6 +1820,7 @@
       "g": "m",
       "st": "я́корь",
       "tr": "langar",
+      "en": "anchor",
       "a1": [
         "Рыбаки бросили якорь.",
         "Baliqchilar langar tashladi."
@@ -1800,6 +1854,7 @@
       "g": "f",
       "st": "ры́бная ло́вля",
       "tr": "baliq ovi",
+      "en": "fishing",
       "a1": [
         "Рыбная ловля — моё хобби.",
         "Baliq ovi — mening xobbim."
@@ -1833,6 +1888,7 @@
       "g": "m",
       "st": "водоём",
       "tr": "suv havzasi",
+      "en": "body of water",
       "a1": [
         "Это чистый водоём.",
         "Bu toza suv havzasi."
@@ -1866,6 +1922,7 @@
       "g": "f",
       "st": "рези́новая ло́дка",
       "tr": "rezina qayiq",
+      "en": "rubber boat, inflatable boat",
       "a1": [
         "У нас есть резиновая лодка.",
         "Bizda rezina qayiq bor."
@@ -1899,6 +1956,7 @@
       "g": "m",
       "st": "ры́бный ры́нок",
       "tr": "baliq bozori",
+      "en": "fish market",
       "a1": [
         "Мы идём на рыбный рынок.",
         "Biz baliq bozoriga ketyapmiz."
@@ -1932,6 +1990,7 @@
       "g": "n",
       "st": "рыболо́вство",
       "tr": "baliqchilik",
+      "en": "fishery, fishing industry",
       "a1": [
         "Рыболовство — его работа.",
         "Baliqchilik — uning ishi."
@@ -1965,6 +2024,7 @@
       "g": "f",
       "st": "лу́нка",
       "tr": "muz teshigi (baliq ovi uchun)",
+      "en": "ice hole (for fishing)",
       "a1": [
         "Рыбак сделал лунку во льду.",
         "Baliqchi muzda teshik ochdi."
@@ -1998,6 +2058,7 @@
       "g": "f",
       "st": "сельдь",
       "tr": "seld (baliq)",
+      "en": "herring",
       "a1": [
         "Сельдь живёт в холодном море.",
         "Seld sovuq dengizda yashaydi."
@@ -2031,6 +2092,7 @@
       "g": "f",
       "st": "горбу́ша",
       "tr": "gorbusha (qizil baliq)",
+      "en": "pink salmon",
       "a1": [
         "Горбуша — красная рыба.",
         "Gorbusha — qizil baliq."
@@ -2064,6 +2126,7 @@
       "g": "f",
       "st": "плотва́",
       "tr": "plotva (mayda daryo baliqi)",
+      "en": "roach (fish)",
       "a1": [
         "Мальчик поймал плотву.",
         "Bola plotva tutdi."
@@ -2097,6 +2160,7 @@
       "g": "m",
       "st": "ёрш",
       "tr": "yorsh (tikanli mayda baliq)",
+      "en": "ruffe",
       "a1": [
         "Ёрш — маленькая колючая рыба.",
         "Yorsh — kichkina tikanli baliq."
@@ -2130,6 +2194,7 @@
       "g": "f",
       "st": "пира́нья",
       "tr": "piranya",
+      "en": "piranha",
       "a1": [
         "Пиранья живёт в реке Амазонка.",
         "Piranya Amazonka daryosida yashaydi."
@@ -2163,6 +2228,7 @@
       "g": "f",
       "st": "ры́ба-кло́ун",
       "tr": "masxaraboz baliq",
+      "en": "clownfish",
       "a1": [
         "Рыба-клоун оранжевая с белым.",
         "Masxaraboz baliq to'q sariq va oq rangda."
@@ -2196,6 +2262,7 @@
       "g": "f",
       "st": "морска́я черепа́ха",
       "tr": "dengiz toshbaqasi",
+      "en": "sea turtle",
       "a1": [
         "Морская черепаха плывёт к берегу.",
         "Dengiz toshbaqasi qirg'oqqa suzyapti."
@@ -2229,6 +2296,7 @@
       "g": "m",
       "st": "кашало́т",
       "tr": "kashalot (kit turi)",
+      "en": "sperm whale",
       "a1": [
         "Кашалот ныряет очень глубоко.",
         "Kashalot juda chuqur sho'ng'iydi."
@@ -2262,6 +2330,7 @@
       "g": "f",
       "st": "не́рпа",
       "tr": "nerpa (ko'l tyuleni)",
+      "en": "freshwater seal",
       "a1": [
         "Нерпа живёт в Байкале.",
         "Nerpa Baykalda yashaydi."
@@ -2295,6 +2364,7 @@
       "g": "f",
       "st": "вы́дра",
       "tr": "qunduz (suv qunduzi)",
+      "en": "otter",
       "a1": [
         "Выдра ест рыбу.",
         "Qunduz baliq yeydi."
@@ -2328,6 +2398,7 @@
       "g": "m",
       "st": "рак-отше́льник",
       "tr": "zohid qisqichbaqa",
+      "en": "hermit crab",
       "a1": [
         "Рак-отшельник живёт в ракушке.",
         "Zohid qisqichbaqa chig'anoqda yashaydi."
@@ -2361,6 +2432,7 @@
       "g": "m",
       "st": "па́лтус",
       "tr": "paltus (baliq)",
+      "en": "halibut",
       "a1": [
         "Палтус — плоская морская рыба.",
         "Paltus — yassi dengiz baliqi."
@@ -2394,6 +2466,7 @@
       "g": "m",
       "st": "минта́й",
       "tr": "mintay (baliq)",
+      "en": "pollock",
       "a1": [
         "Минтай — недорогая рыба.",
         "Mintay — arzon baliq."
@@ -2427,6 +2500,7 @@
       "g": "m",
       "st": "бе́лый аму́р",
       "tr": "oq amur (baliq)",
+      "en": "grass carp",
       "a1": [
         "В пруду живёт белый амур.",
         "Hovuzda oq amur yashaydi."
@@ -2460,6 +2534,7 @@
       "g": "m",
       "st": "змееголо́в",
       "tr": "ilonbosh baliq",
+      "en": "snakehead",
       "a1": [
         "Змееголов живёт в Сырдарье.",
         "Ilonbosh baliq Sirdaryoda yashaydi."
@@ -2493,6 +2568,7 @@
       "g": "n",
       "st": "уди́лище",
       "tr": "qarmoq dastasi",
+      "en": "rod (pole)",
       "a1": [
         "Удилище сделано из бамбука.",
         "Qarmoq dastasi bambukdan qilingan."
@@ -2526,6 +2602,7 @@
       "g": "f",
       "st": "кату́шка",
       "tr": "g'altak (qarmoqda)",
+      "en": "reel",
       "a1": [
         "На катушке много лески.",
         "G'altakda qarmoq ipi ko'p."
@@ -2559,6 +2636,7 @@
       "g": "m",
       "st": "подса́чек",
       "tr": "qo'l to'ri (baliq uchun)",
+      "en": "landing net",
       "a1": [
         "Дай мне подсачек!",
         "Menga qo'l to'rini ber!"
@@ -2592,6 +2670,7 @@
       "g": "m",
       "st": "червь",
       "tr": "chuvalchang (xo'rak)",
+      "en": "worm",
       "a1": [
         "Рыба любит червей.",
         "Baliq chuvalchangni yaxshi ko'radi."
@@ -2625,6 +2704,7 @@
       "g": "f",
       "st": "мото́рная ло́дка",
       "tr": "motorli qayiq",
+      "en": "motorboat",
       "a1": [
         "Мы взяли моторную лодку.",
         "Biz motorli qayiq oldik."
@@ -2658,6 +2738,7 @@
       "g": "m",
       "st": "не́рест",
       "tr": "uvildiriq tashlash (baliq)",
+      "en": "spawning",
       "a1": [
         "Весной у рыбы нерест.",
         "Bahorda baliq uvildiriq tashlaydi."
@@ -2691,6 +2772,7 @@
       "g": "n",
       "st": "ры́бное ме́сто",
       "tr": "baliqli joy",
+      "en": "fishing spot",
       "a1": [
         "Здесь хорошее рыбное место.",
         "Bu yer yaxshi baliqli joy."
@@ -2724,6 +2806,7 @@
       "g": "f",
       "st": "хи́щная ры́ба",
       "tr": "yirtqich baliq",
+      "en": "predatory fish",
       "a1": [
         "Щука — хищная рыба.",
         "Cho'rtan baliq — yirtqich baliq."
@@ -2757,6 +2840,7 @@
       "g": "m",
       "st": "ры́бий жир",
       "tr": "baliq yog'i",
+      "en": "fish oil",
       "a1": [
         "Рыбий жир полезен детям.",
         "Baliq yog'i bolalarga foydali."
@@ -2790,6 +2874,7 @@
       "g": "n",
       "st": "морско́е живо́тное",
       "tr": "dengiz hayvoni",
+      "en": "sea animal",
       "a1": [
         "Дельфин — умное морское животное.",
         "Delfin — aqlli dengiz hayvoni."
@@ -2822,6 +2907,7 @@
       "p": "verb",
       "st": "уди́ть",
       "tr": "qarmoq bilan baliq tutmoq",
+      "en": "to angle, to fish (with a rod)",
       "a1": [
         "Дед удит рыбу на реке.",
         "Bobom daryoda qarmoq bilan baliq tutyapti."
@@ -2873,6 +2959,7 @@
       "p": "verb",
       "st": "подсека́ть",
       "tr": "(qarmoqni) keskin tortmoq",
+      "en": "to strike, to hook (a fish)",
       "a1": [
         "Он быстро подсекает рыбу.",
         "U baliqni tez keskin tortadi."
@@ -2924,6 +3011,7 @@
       "p": "verb",
       "st": "подсе́чь",
       "tr": "(qarmoqni) keskin tortmoq",
+      "en": "to strike, to hook (a fish)",
       "a1": [
         "Я подсёк большую рыбу.",
         "Men katta baliqni keskin tortdim."
@@ -2975,6 +3063,7 @@
       "p": "verb",
       "st": "всплыва́ть",
       "tr": "suv yuziga chiqmoq",
+      "en": "to surface",
       "a1": [
         "Рыба всплывает к поверхности.",
         "Baliq suv yuziga chiqyapti."
@@ -3026,6 +3115,7 @@
       "p": "verb",
       "st": "всплы́ть",
       "tr": "suv yuziga chiqmoq",
+      "en": "to surface",
       "a1": [
         "Кит всплыл рядом с лодкой.",
         "Kit qayiq yonida suv yuziga chiqdi."
@@ -3077,6 +3167,7 @@
       "p": "verb",
       "st": "налови́ть",
       "tr": "ko'p tutmoq (baliq)",
+      "en": "to catch (a lot)",
       "a1": [
         "Мы наловили много рыбы.",
         "Biz ko'p baliq tutdik."
@@ -3128,6 +3219,7 @@
       "p": "verb",
       "st": "обита́ть",
       "tr": "yashamoq (hayvon)",
+      "en": "to inhabit, to live",
       "a1": [
         "Киты обитают в океане.",
         "Kitlar okeanda yashaydi."
@@ -3179,6 +3271,7 @@
       "p": "adjective",
       "st": "глубоково́дный",
       "tr": "chuqur suvda yashovchi",
+      "en": "deep-sea",
       "a1": [
         "Это глубоководная рыба.",
         "Bu chuqur suvda yashovchi baliq."
@@ -3211,6 +3304,7 @@
       "p": "adjective",
       "st": "океа́нский",
       "tr": "okean (-ga oid)",
+      "en": "ocean, oceanic",
       "a1": [
         "Океанская вода очень солёная.",
         "Okean suvi juda sho'r."
@@ -3243,6 +3337,7 @@
       "p": "adjective",
       "st": "по́йманный",
       "tr": "tutilgan",
+      "en": "caught",
       "a1": [
         "Пойманная рыба лежит в ведре.",
         "Tutilgan baliq chelakda yotibdi."
@@ -3275,6 +3370,7 @@
       "p": "verb",
       "st": "рыба́чить",
       "tr": "baliq ovlamoq",
+      "en": "to go fishing",
       "a1": [
         "Дед рыбачит каждое утро.",
         "Bobom har kuni ertalab baliq ovlaydi."
@@ -3326,6 +3422,7 @@
       "p": "verb",
       "st": "забра́сывать",
       "tr": "(qarmoqni) tashlamoq",
+      "en": "to cast",
       "a1": [
         "Он забрасывает удочку.",
         "U qarmoqni tashlayapti."
@@ -3377,6 +3474,7 @@
       "p": "verb",
       "st": "забро́сить",
       "tr": "(qarmoqni) tashlamoq",
+      "en": "to cast",
       "a1": [
         "Я забросил удочку в воду.",
         "Men qarmoqni suvga tashladim."
@@ -3428,6 +3526,7 @@
       "p": "verb",
       "st": "вы́тащить",
       "tr": "tortib chiqarmoq",
+      "en": "to pull out",
       "a1": [
         "Он вытащил большую рыбу.",
         "U katta baliqni tortib chiqardi."
@@ -3479,6 +3578,7 @@
       "p": "verb",
       "st": "выта́скивать",
       "tr": "tortib chiqarmoq",
+      "en": "to pull out",
       "a1": [
         "Рыбаки вытаскивают сеть.",
         "Baliqchilar to'rni tortib chiqaryapti."
@@ -3530,6 +3630,7 @@
       "p": "verb",
       "st": "води́ться",
       "tr": "uchramoq, yashamoq (hayvon, baliq)",
+      "en": "to be found, to live (of animals)",
       "a1": [
         "В этом озере водятся раки.",
         "Bu ko'lda qisqichbaqalar uchraydi."
@@ -3581,6 +3682,7 @@
       "p": "verb",
       "st": "лови́ться",
       "tr": "tutilmoq (baliq)",
+      "en": "to be caught, to bite",
       "a1": [
         "Сегодня рыба плохо ловится.",
         "Bugun baliq yomon tutilyapti."
@@ -3632,6 +3734,7 @@
       "p": "verb",
       "st": "наса́живать",
       "tr": "(qarmoqqa) ilmoq",
+      "en": "to bait (a hook)",
       "a1": [
         "Он насаживает червяка на крючок.",
         "U chuvalchangni ilmoqqa ilyapti."
@@ -3683,6 +3786,7 @@
       "p": "verb",
       "st": "насади́ть",
       "tr": "(qarmoqqa) ilmoq",
+      "en": "to bait (a hook)",
       "a1": [
         "Я насадил наживку на крючок.",
         "Men xo'rakni ilmoqqa ildim."
@@ -3734,6 +3838,7 @@
       "p": "verb",
       "st": "вы́ловить",
       "tr": "tutib olmoq, ovlab olmoq",
+      "en": "to catch, to fish out",
       "a1": [
         "Мы выловили три рыбы.",
         "Biz uchta baliq tutib oldik."
@@ -3785,6 +3890,7 @@
       "p": "verb",
       "st": "прича́лить",
       "tr": "qirg'oqqa kelib to'xtamoq",
+      "en": "to moor, to dock",
       "a1": [
         "Лодка причалила к берегу.",
         "Qayiq qirg'oqqa kelib to'xtadi."
@@ -3836,6 +3942,7 @@
       "p": "adjective",
       "st": "рыболо́вный",
       "tr": "baliq oviga oid",
+      "en": "fishing",
       "a1": [
         "Я купил рыболовный крючок.",
         "Men baliq ovi ilmog'ini sotib oldim."
@@ -3868,6 +3975,7 @@
       "p": "adjective",
       "st": "подво́дный",
       "tr": "suv osti",
+      "en": "underwater",
       "a1": [
         "Подводный мир очень красивый.",
         "Suv osti dunyosi juda chiroyli."
@@ -3900,6 +4008,7 @@
       "p": "adjective",
       "st": "рыба́цкий",
       "tr": "baliqchilar (-ga oid)",
+      "en": "fishermen's, fishing",
       "a1": [
         "Это старая рыбацкая лодка.",
         "Bu eski baliqchilar qayig'i."
@@ -3932,6 +4041,7 @@
       "p": "adjective",
       "st": "ры́бий",
       "tr": "baliq (-ning)",
+      "en": "fish, fish's",
       "a1": [
         "Кошка любит рыбий запах.",
         "Mushuk baliq hidini yaxshi ko'radi."
@@ -3965,7 +4075,8 @@
       "p": "noun",
       "g": "f",
       "st": "се́льдь",
-      "tr": "seld (baliq)"
+      "tr": "seld (baliq)",
+      "en": "herring"
     }
   }
 }

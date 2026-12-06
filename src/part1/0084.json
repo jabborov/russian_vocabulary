@@ -10,6 +10,7 @@
       "g": "m",
       "st": "портье́",
       "tr": "portye (mehmonxona navbatchisi)",
+      "en": "desk clerk, night porter",
       "a1": [
         "Портье работает ночью.",
         "Portye kechasi ishlaydi."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "го́рничная",
       "tr": "xona tozalovchi xodima",
+      "en": "maid, housekeeper",
       "a1": [
         "Горничная убирает номер.",
         "Xodima xonani tozalayapti."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "швейца́р",
       "tr": "eshik og'asi, shveytsar",
+      "en": "doorman",
       "a1": [
         "Швейцар открыл нам дверь.",
         "Eshik og'asi bizga eshikni ochdi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "носи́льщик",
       "tr": "hammol, yuk tashuvchi",
+      "en": "porter",
       "a1": [
         "Носильщик несёт наши чемоданы.",
         "Hammol chamadonlarimizni ko'taryapti."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "консье́рж",
       "tr": "konsyerj",
+      "en": "concierge",
       "a1": [
         "Консьерж знает все рестораны.",
         "Konsyerj hamma restoranlarni biladi."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "управля́ющий",
       "tr": "boshqaruvchi",
+      "en": "manager",
       "a1": [
         "Я хочу поговорить с управляющим.",
         "Men boshqaruvchi bilan gaplashmoqchiman."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "постоя́лец",
       "tr": "mehmonxonada yashovchi, mijoz",
+      "en": "hotel guest",
       "a1": [
         "Постоялец попросил ещё одно полотенце.",
         "Mehmon yana bitta sochiq so'radi."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "бронь",
       "tr": "bron",
+      "en": "reservation",
       "a1": [
         "У меня есть бронь.",
         "Mening bronim bor."
@@ -276,6 +284,7 @@
       "g": "n",
       "st": "брони́рование",
       "tr": "bron qilish",
+      "en": "booking",
       "a1": [
         "Бронирование прошло успешно.",
         "Bron qilish muvaffaqiyatli o'tdi."
@@ -311,6 +320,7 @@
       "g": "n",
       "st": "заселе́ние",
       "tr": "joylashish (mehmonxonaga)",
+      "en": "check-in",
       "a1": [
         "Заселение начинается в два часа.",
         "Joylashish soat ikkida boshlanadi."
@@ -345,6 +355,7 @@
       "p": "phrase",
       "st": "обслу́живание номеро́в",
       "tr": "xonaga xizmat ko'rsatish",
+      "en": "room service",
       "a1": [
         "Я позвонил в обслуживание номеров.",
         "Men xonaga xizmat ko'rsatish bo'limiga qo'ng'iroq qildim."
@@ -378,6 +389,7 @@
       "g": "f",
       "st": "прете́нзия",
       "tr": "e'tiroz, da'vo",
+      "en": "complaint, claim",
       "a1": [
         "У гостя претензия к номеру.",
         "Mehmonning xonaga e'tirozi bor."
@@ -412,6 +424,7 @@
       "p": "phrase",
       "st": "кни́га жа́лоб",
       "tr": "shikoyatlar daftari",
+      "en": "complaints book",
       "a1": [
         "Дайте мне книгу жалоб.",
         "Menga shikoyatlar daftarini bering."
@@ -445,6 +458,7 @@
       "g": "f",
       "st": "компенса́ция",
       "tr": "kompensatsiya, tovon",
+      "en": "compensation",
       "a1": [
         "Отель дал нам компенсацию.",
         "Mehmonxona bizga kompensatsiya berdi."
@@ -478,6 +492,7 @@
       "g": "m",
       "st": "люкс",
       "tr": "lyuks (xona)",
+      "en": "suite",
       "a1": [
         "Мы жили в номере люкс.",
         "Biz lyuks xonada yashadik."
@@ -511,6 +526,7 @@
       "g": "m",
       "st": "ми́ни-бар",
       "tr": "mini-bar",
+      "en": "minibar",
       "a1": [
         "В мини-баре есть вода.",
         "Mini-barda suv bor."
@@ -544,6 +560,7 @@
       "g": "f",
       "st": "простыня́",
       "tr": "choyshab",
+      "en": "bedsheet",
       "a1": [
         "Горничная поменяла простыню.",
         "Xodima choyshabni almashtirdi."
@@ -577,6 +594,7 @@
       "g": "f",
       "st": "ключ-ка́рта",
       "tr": "kalit-karta",
+      "en": "key card",
       "a1": [
         "Ключ-карта не работает.",
         "Kalit-karta ishlamayapti."
@@ -609,6 +627,7 @@
       "p": "phrase",
       "st": "не беспоко́ить",
       "tr": "bezovta qilmang",
+      "en": "do not disturb",
       "a1": [
         "Я повесил табличку «Не беспокоить».",
         "Men «Bezovta qilmang» lavhachasini osdim."
@@ -642,6 +661,7 @@
       "g": "m",
       "st": "вестибю́ль",
       "tr": "vestibyul, kirish zali",
+      "en": "lobby, entrance hall",
       "a1": [
         "Мы ждём в вестибюле.",
         "Biz vestibyulda kutyapmiz."
@@ -677,6 +697,7 @@
       "g": "m",
       "st": "хо́стел",
       "tr": "xostel",
+      "en": "hostel",
       "a1": [
         "Студенты живут в хостеле.",
         "Talabalar xostelda yashashadi."
@@ -710,6 +731,7 @@
       "g": "m",
       "st": "моте́ль",
       "tr": "motel",
+      "en": "motel",
       "a1": [
         "Мы ночевали в мотеле.",
         "Biz motelda tunadik."
@@ -742,6 +764,7 @@
       "p": "phrase",
       "st": "гостево́й дом",
       "tr": "mehmon uyi",
+      "en": "guesthouse",
       "a1": [
         "Мы сняли гостевой дом.",
         "Biz mehmon uyini ijaraga oldik."
@@ -775,6 +798,7 @@
       "g": "m",
       "st": "пансиона́т",
       "tr": "pansionat, dam olish uyi",
+      "en": "holiday hotel, boarding house",
       "a1": [
         "Летом мы отдыхали в пансионате.",
         "Yozda biz pansionatda dam oldik."
@@ -808,6 +832,7 @@
       "g": "m",
       "st": "санато́рий",
       "tr": "sanatoriy",
+      "en": "sanatorium, health resort",
       "a1": [
         "Бабушка поехала в санаторий.",
         "Buvim sanatoriyga ketdi."
@@ -840,6 +865,7 @@
       "p": "phrase",
       "st": "ба́за о́тдыха",
       "tr": "dam olish maskani",
+      "en": "holiday camp, recreation center",
       "a1": [
         "Мы поехали на базу отдыха.",
         "Biz dam olish maskaniga bordik."
@@ -873,6 +899,7 @@
       "g": "n",
       "st": "прожива́ние",
       "tr": "yashash, turish",
+      "en": "accommodation, stay",
       "a1": [
         "Проживание стоит сто долларов.",
         "Turish yuz dollar turadi."
@@ -906,6 +933,7 @@
       "g": "f",
       "st": "предопла́та",
       "tr": "oldindan to'lov",
+      "en": "prepayment",
       "a1": [
         "Нужна предоплата за одну ночь.",
         "Bir kecha uchun oldindan to'lov kerak."
@@ -939,6 +967,7 @@
       "g": "f",
       "st": "отме́на",
       "tr": "bekor qilish",
+      "en": "cancellation",
       "a1": [
         "Отмена брони бесплатная.",
         "Bronni bekor qilish bepul."
@@ -972,6 +1001,7 @@
       "g": "n",
       "st": "подтвержде́ние",
       "tr": "tasdiq",
+      "en": "confirmation",
       "a1": [
         "Я получил подтверждение по почте.",
         "Men pochta orqali tasdiq oldim."
@@ -1005,6 +1035,7 @@
       "g": "n",
       "st": "продле́ние",
       "tr": "uzaytirish",
+      "en": "extension",
       "a1": [
         "Продление стоит недорого.",
         "Uzaytirish qimmat emas."
@@ -1038,6 +1069,7 @@
       "g": "n",
       "st": "размеще́ние",
       "tr": "joylashtirish, joylashish",
+      "en": "accommodation, placement",
       "a1": [
         "Размещение гостей начинается утром.",
         "Mehmonlarni joylashtirish ertalab boshlanadi."
@@ -1071,6 +1103,7 @@
       "g": "pl",
       "st": "удо́бства",
       "tr": "qulayliklar",
+      "en": "amenities, facilities",
       "a1": [
         "В номере есть все удобства.",
         "Xonada barcha qulayliklar bor."
@@ -1104,6 +1137,7 @@
       "g": "m",
       "st": "комфо́рт",
       "tr": "qulaylik, komfort",
+      "en": "comfort",
       "a1": [
         "Мы любим комфорт.",
         "Biz qulaylikni yaxshi ko'ramiz."
@@ -1137,6 +1171,7 @@
       "g": "f",
       "st": "гру́бость",
       "tr": "qo'pollik",
+      "en": "rudeness",
       "a1": [
         "Мне не нравится грубость.",
         "Menga qo'pollik yoqmaydi."
@@ -1171,6 +1206,7 @@
       "p": "phrase",
       "st": "вид на мо́ре",
       "tr": "dengiz manzarasi",
+      "en": "sea view",
       "a1": [
         "Мы хотим номер с видом на море.",
         "Biz dengiz manzarali xona istaymiz."
@@ -1203,6 +1239,7 @@
       "p": "phrase",
       "st": "всё включено́",
       "tr": "hammasi kiritilgan",
+      "en": "all-inclusive",
       "a1": [
         "Мы взяли тур «всё включено».",
         "Biz «hammasi kiritilgan» turini oldik."
@@ -1235,6 +1272,7 @@
       "p": "phrase",
       "st": "мест нет",
       "tr": "bo'sh joy yo'q",
+      "en": "no vacancy",
       "a1": [
         "Извините, мест нет.",
         "Kechirasiz, bo'sh joy yo'q."
@@ -1267,6 +1305,7 @@
       "p": "adjective",
       "st": "гости́ничный",
       "tr": "mehmonxona ..., mehmonxonaga oid",
+      "en": "hotel",
       "a1": [
         "Гостиничный номер был чистым.",
         "Mehmonxona xonasi toza edi."
@@ -1299,6 +1338,7 @@
       "p": "adjective",
       "st": "комфорта́бельный",
       "tr": "qulay, shinam",
+      "en": "comfortable",
       "a1": [
         "Это комфортабельный отель.",
         "Bu qulay mehmonxona."
@@ -1331,6 +1371,7 @@
       "p": "adjective",
       "st": "станда́ртный",
       "tr": "standart, oddiy",
+      "en": "standard",
       "a1": [
         "Я взял стандартный номер.",
         "Men standart xona oldim."
@@ -1363,6 +1404,7 @@
       "p": "adjective",
       "st": "пятизвёздочный",
       "tr": "besh yulduzli",
+      "en": "five-star",
       "a1": [
         "Это пятизвёздочный отель.",
         "Bu besh yulduzli mehmonxona."
@@ -1395,6 +1437,7 @@
       "p": "adjective",
       "st": "недово́льный",
       "tr": "norozi",
+      "en": "dissatisfied",
       "a1": [
         "Гость был недоволен.",
         "Mehmon norozi edi."
@@ -1429,6 +1472,7 @@
       "p": "adjective",
       "st": "приве́тливый",
       "tr": "xushmuomala, ochiq chehrali",
+      "en": "friendly, welcoming",
       "a1": [
         "Администратор очень приветливый.",
         "Administrator juda xushmuomala."
@@ -1461,6 +1505,7 @@
       "p": "adjective",
       "st": "услу́жливый",
       "tr": "xizmatga tayyor, yordamga tayyor",
+      "en": "helpful, obliging",
       "a1": [
         "Портье был очень услужливым.",
         "Portye juda xizmatga tayyor edi."
@@ -1493,6 +1538,7 @@
       "p": "adjective",
       "st": "круглосу́точный",
       "tr": "kecha-kunduz ishlaydigan",
+      "en": "round-the-clock, 24-hour",
       "a1": [
         "В отеле круглосуточный сервис.",
         "Mehmonxonada kecha-kunduz servis bor."
@@ -1525,6 +1571,7 @@
       "p": "adverb",
       "st": "круглосу́точно",
       "tr": "kecha-kunduz",
+      "en": "around the clock",
       "a1": [
         "Ресепшен работает круглосуточно.",
         "Resepshn kecha-kunduz ishlaydi."
@@ -1557,6 +1604,7 @@
       "p": "adverb",
       "st": "гру́бо",
       "tr": "qo'pol",
+      "en": "rudely",
       "a1": [
         "Он говорил с нами грубо.",
         "U biz bilan qo'pol gaplashdi."
@@ -1591,6 +1639,7 @@
       "p": "adjective",
       "st": "заброни́рованный",
       "tr": "bron qilingan",
+      "en": "booked, reserved",
       "a1": [
         "Этот номер уже забронирован.",
         "Bu xona allaqachon bron qilingan."
@@ -1623,6 +1672,7 @@
       "p": "phrase",
       "st": "свобо́дный но́мер",
       "tr": "bo'sh xona",
+      "en": "vacant room",
       "a1": [
         "У вас есть свободный номер?",
         "Sizda bo'sh xona bormi?"
@@ -1656,6 +1706,7 @@
       "g": "n",
       "st": "ло́бби",
       "tr": "lobbi, kirish zali",
+      "en": "lobby",
       "a1": [
         "Встретимся в лобби отеля.",
         "Mehmonxona lobbisida uchrashamiz."
@@ -1689,6 +1740,7 @@
       "g": "m",
       "st": "ми́ни-оте́ль",
       "tr": "mini-mehmonxona",
+      "en": "mini-hotel",
       "a1": [
         "Мини-отель находится в центре.",
         "Mini-mehmonxona markazda joylashgan."
@@ -1722,6 +1774,7 @@
       "g": "pl",
       "st": "апартаме́нты",
       "tr": "apartamentlar",
+      "en": "apartment (rental)",
       "a1": [
         "Мы сняли апартаменты у моря.",
         "Biz dengiz bo'yida apartament ijaraga oldik."
@@ -1755,6 +1808,7 @@
       "g": "n",
       "st": "неудо́бство",
       "tr": "noqulaylik",
+      "en": "inconvenience",
       "a1": [
         "Извините за неудобство.",
         "Noqulaylik uchun uzr."
@@ -1787,6 +1841,7 @@
       "p": "phrase",
       "st": "ключ от но́мера",
       "tr": "xona kaliti",
+      "en": "room key",
       "a1": [
         "Я потерял ключ от номера.",
         "Men xona kalitini yo'qotdim."
@@ -1819,6 +1874,7 @@
       "p": "phrase",
       "st": "вид из окна́",
       "tr": "derazadan manzara",
+      "en": "view from the window",
       "a1": [
         "Вид из окна прекрасный.",
         "Derazadan manzara ajoyib."
@@ -1852,6 +1908,7 @@
       "g": "m",
       "st": "зае́зд",
       "tr": "kelib joylashish",
+      "en": "arrival, check-in",
       "a1": [
         "Заезд в отель после обеда.",
         "Mehmonxonaga joylashish tushdan keyin."
@@ -1886,6 +1943,7 @@
       "p": "phrase",
       "st": "по́здний вы́езд",
       "tr": "kech chiqib ketish",
+      "en": "late check-out",
       "a1": [
         "Можно поздний выезд?",
         "Kech chiqib ketsam bo'ladimi?"
@@ -1919,6 +1977,7 @@
       "g": "m",
       "st": "пансио́н",
       "tr": "pansion (ovqat bilan turish)",
+      "en": "board (meals included)",
       "a1": [
         "Цена включает полный пансион.",
         "Narxga to'liq pansion kiradi."
@@ -1952,6 +2011,7 @@
       "g": "m",
       "st": "полупансио́н",
       "tr": "yarim pansion (nonushta va kechki ovqat)",
+      "en": "half board",
       "a1": [
         "Мы взяли полупансион.",
         "Biz yarim pansionni oldik."
@@ -1985,6 +2045,7 @@
       "g": "n",
       "st": "ха́мство",
       "tr": "qo'pollik, surbetlik",
+      "en": "boorishness, rudeness",
       "a1": [
         "Это настоящее хамство!",
         "Bu haqiqiy qo'pollik!"
@@ -2020,6 +2081,7 @@
       "g": "f",
       "st": "допла́та",
       "tr": "qo'shimcha to'lov",
+      "en": "extra charge, surcharge",
       "a1": [
         "За завтрак нужна доплата.",
         "Nonushta uchun qo'shimcha to'lov kerak."
@@ -2053,6 +2115,7 @@
       "g": "f",
       "st": "звукоизоля́ция",
       "tr": "tovush izolyatsiyasi",
+      "en": "soundproofing",
       "a1": [
         "В номере плохая звукоизоляция.",
         "Xonada tovush izolyatsiyasi yomon."
@@ -2086,6 +2149,7 @@
       "g": "n",
       "st": "недово́льство",
       "tr": "norozilik",
+      "en": "dissatisfaction",
       "a1": [
         "Гость выразил недовольство.",
         "Mehmon norozilik bildirdi."
@@ -2118,6 +2182,7 @@
       "p": "adverb",
       "st": "приве́тливо",
       "tr": "xushmuomalalik bilan, ochiq chehra bilan",
+      "en": "in a friendly way",
       "a1": [
         "Нас встретили очень приветливо.",
         "Bizni juda ochiq chehra bilan kutib olishdi."
@@ -2150,6 +2215,7 @@
       "p": "adverb",
       "st": "гостеприи́мно",
       "tr": "mehmondo'stlik bilan",
+      "en": "hospitably",
       "a1": [
         "Нас приняли гостеприимно.",
         "Bizni mehmondo'stlik bilan qabul qilishdi."
@@ -2182,6 +2248,7 @@
       "p": "phrase",
       "st": "обслу́живающий персона́л",
       "tr": "xizmat ko'rsatuvchi xodimlar",
+      "en": "service staff",
       "a1": [
         "Обслуживающий персонал работает хорошо.",
         "Xizmat ko'rsatuvchi xodimlar yaxshi ishlaydi."
@@ -2214,6 +2281,7 @@
       "p": "adjective",
       "st": "оте́льный",
       "tr": "mehmonxona ..., mehmonxonaga oid",
+      "en": "hotel",
       "a1": [
         "Отельный пляж был чистым.",
         "Mehmonxona plyaji toza edi."
@@ -2247,6 +2315,7 @@
       "g": "m",
       "st": "отелье́р",
       "tr": "mehmonxona egasi, otelyer",
+      "en": "hotelier",
       "a1": [
         "Отельер купил новый отель.",
         "Otelyer yangi mehmonxona sotib oldi."
@@ -2279,6 +2348,7 @@
       "p": "phrase",
       "st": "сто́йка администра́тора",
       "tr": "administrator peshtaxtasi, resepshn",
+      "en": "reception desk, front desk",
       "a1": [
         "Ключи лежат на стойке администратора.",
         "Kalitlar administrator peshtaxtasida turibdi."
@@ -2311,6 +2381,7 @@
       "p": "phrase",
       "st": "дополни́тельная крова́ть",
       "tr": "qo'shimcha karavot",
+      "en": "extra bed",
       "a1": [
         "Нам нужна дополнительная кровать.",
         "Bizga qo'shimcha karavot kerak."
@@ -2343,6 +2414,7 @@
       "p": "phrase",
       "st": "де́тская крова́тка",
       "tr": "bolalar karavotchasi",
+      "en": "crib",
       "a1": [
         "В номере есть детская кроватка.",
         "Xonada bolalar karavotchasi bor."
@@ -2376,6 +2448,7 @@
       "g": "f",
       "st": "раскладу́шка",
       "tr": "yig'ma karavot",
+      "en": "folding bed, cot",
       "a1": [
         "Сыну дали раскладушку.",
         "O'g'limga yig'ma karavot berishdi."
@@ -2409,6 +2482,7 @@
       "g": "pl",
       "st": "пле́чики",
       "tr": "kiyim ilgich",
+      "en": "coat hangers",
       "a1": [
         "В шкафу висят плечики.",
         "Shkafda kiyim ilgichlar osilgan."
@@ -2441,6 +2515,7 @@
       "p": "phrase",
       "st": "расчётный час",
       "tr": "xonani bo'shatish vaqti",
+      "en": "check-out time",
       "a1": [
         "Расчётный час — двенадцать часов.",
         "Xonani bo'shatish vaqti — soat o'n ikki."
@@ -2473,6 +2548,7 @@
       "p": "phrase",
       "st": "ра́нний зае́зд",
       "tr": "erta joylashish",
+      "en": "early check-in",
       "a1": [
         "Ранний заезд стоит дороже.",
         "Erta joylashish qimmatroq turadi."
@@ -2506,6 +2582,7 @@
       "g": "f",
       "st": "аннуля́ция",
       "tr": "bekor qilish (bron)",
+      "en": "cancellation (of a booking)",
       "a1": [
         "За аннуляцию нужно платить штраф.",
         "Bekor qilish uchun jarima to'lash kerak."
@@ -2540,6 +2617,7 @@
       "p": "phrase",
       "st": "ка́рточка го́стя",
       "tr": "mehmon kartochkasi",
+      "en": "guest registration card",
       "a1": [
         "Заполните карточку гостя.",
         "Mehmon kartochkasini to'ldiring."
@@ -2572,6 +2650,7 @@
       "p": "adjective",
       "st": "учти́вый",
       "tr": "odobli, xushmuomala",
+      "en": "courteous",
       "a1": [
         "Портье очень учтивый.",
         "Portye juda odobli."
@@ -2604,6 +2683,7 @@
       "p": "adjective",
       "st": "любе́зный",
       "tr": "iltifotli, mehribon",
+      "en": "kind, gracious",
       "a1": [
         "Горничная была очень любезной.",
         "Xodima juda iltifotli edi."
@@ -2637,6 +2717,7 @@
       "g": "f",
       "st": "любе́зность",
       "tr": "iltifot, mehribonlik",
+      "en": "kindness, courtesy",
       "a1": [
         "Спасибо за любезность.",
         "Iltifotingiz uchun rahmat."
@@ -2669,6 +2750,7 @@
       "p": "adverb",
       "st": "операти́вно",
       "tr": "tezkorlik bilan",
+      "en": "promptly",
       "a1": [
         "Проблему решили оперативно.",
         "Muammoni tezkorlik bilan hal qilishdi."
@@ -2701,6 +2783,7 @@
       "p": "adjective",
       "st": "операти́вный",
       "tr": "tezkor",
+      "en": "prompt, efficient",
       "a1": [
         "Это очень оперативный сервис.",
         "Bu juda tezkor xizmat."
@@ -2733,6 +2816,7 @@
       "p": "adjective",
       "st": "перепо́лненный",
       "tr": "to'lib ketgan",
+      "en": "overcrowded, fully booked",
       "a1": [
         "Летом отель переполнен.",
         "Yozda mehmonxona to'lib ketadi."
@@ -2765,6 +2849,7 @@
       "p": "phrase",
       "st": "высо́кий сезо́н",
       "tr": "yuqori mavsum",
+      "en": "high season",
       "a1": [
         "В высокий сезон цены выше.",
         "Yuqori mavsumda narxlar balandroq."
@@ -2797,6 +2882,7 @@
       "p": "phrase",
       "st": "ни́зкий сезо́н",
       "tr": "past mavsum",
+      "en": "low season",
       "a1": [
         "В низкий сезон отели дешевле.",
         "Past mavsumda mehmonxonalar arzonroq."
@@ -2830,6 +2916,7 @@
       "g": "n",
       "st": "межсезо́нье",
       "tr": "mavsumlar oralig'i",
+      "en": "off-season",
       "a1": [
         "В межсезонье туристов мало.",
         "Mavsumlar oralig'ida sayyohlar kam."
@@ -2863,6 +2950,7 @@
       "g": "m",
       "st": "туропера́тор",
       "tr": "turoperator",
+      "en": "tour operator",
       "a1": [
         "Туроператор забронировал нам отель.",
         "Turoperator biz uchun mehmonxona bron qildi."
@@ -2895,6 +2983,7 @@
       "p": "phrase",
       "st": "горя́щий тур",
       "tr": "arzonlashtirilgan so'nggi daqiqa turi",
+      "en": "last-minute deal",
       "a1": [
         "Мы купили горящий тур.",
         "Biz so'nggi daqiqada arzon tur sotib oldik."
@@ -2927,6 +3016,7 @@
       "p": "verb",
       "st": "заселя́ться",
       "tr": "joylashmoq (mehmonxonaga)",
+      "en": "to check in",
       "a1": [
         "Гости заселяются в два часа.",
         "Mehmonlar soat ikkida joylashadi."
@@ -2978,6 +3068,7 @@
       "p": "verb",
       "st": "засели́ться",
       "tr": "joylashmoq (mehmonxonaga)",
+      "en": "to check in",
       "a1": [
         "Мы заселились вечером.",
         "Biz kechqurun joylashdik."
@@ -3029,6 +3120,7 @@
       "p": "verb",
       "st": "отмени́ть",
       "tr": "bekor qilmoq",
+      "en": "to cancel",
       "a1": [
         "Я отменил бронь.",
         "Men bronni bekor qildim."
@@ -3080,6 +3172,7 @@
       "p": "verb",
       "st": "отменя́ть",
       "tr": "bekor qilmoq",
+      "en": "to cancel",
       "a1": [
         "Почему вы отменяете бронь?",
         "Nega bronni bekor qilyapsiz?"
@@ -3131,6 +3224,7 @@
       "p": "verb",
       "st": "подтвержда́ть",
       "tr": "tasdiqlamoq",
+      "en": "to confirm",
       "a1": [
         "Я подтверждаю бронирование.",
         "Men bronni tasdiqlayapman."
@@ -3182,6 +3276,7 @@
       "p": "verb",
       "st": "освобожда́ть",
       "tr": "bo'shatmoq",
+      "en": "to vacate",
       "a1": [
         "Гости освобождают номер в полдень.",
         "Mehmonlar xonani tushda bo'shatadi."
@@ -3233,6 +3328,7 @@
       "p": "verb",
       "st": "обслужи́ть",
       "tr": "xizmat ko'rsatmoq",
+      "en": "to serve",
       "a1": [
         "Нас быстро обслужили.",
         "Bizga tez xizmat ko'rsatishdi."
@@ -3284,6 +3380,7 @@
       "p": "verb",
       "st": "предоставля́ть",
       "tr": "taqdim etmoq, bermoq",
+      "en": "to provide",
       "a1": [
         "Отель предоставляет бесплатный завтрак.",
         "Mehmonxona bepul nonushta beradi."
@@ -3335,6 +3432,7 @@
       "p": "verb",
       "st": "предоста́вить",
       "tr": "taqdim etmoq, bermoq",
+      "en": "to provide",
       "a1": [
         "Нам предоставили другой номер.",
         "Bizga boshqa xona berishdi."
@@ -3386,6 +3484,7 @@
       "p": "verb",
       "st": "устрани́ть",
       "tr": "bartaraf etmoq, tuzatmoq",
+      "en": "to fix, to eliminate",
       "a1": [
         "Мастер быстро устранил проблему.",
         "Usta muammoni tezda bartaraf etdi."
@@ -3437,6 +3536,7 @@
       "p": "verb",
       "st": "хами́ть",
       "tr": "qo'pollik qilmoq",
+      "en": "to be rude",
       "a1": [
         "Не хамите, пожалуйста.",
         "Iltimos, qo'pollik qilmang."
@@ -3488,6 +3588,7 @@
       "p": "verb",
       "st": "доплати́ть",
       "tr": "qo'shimcha to'lamoq",
+      "en": "to pay extra",
       "a1": [
         "Я доплатил за вид на море.",
         "Men dengiz manzarasi uchun qo'shimcha to'ladim."
@@ -3539,6 +3640,7 @@
       "p": "verb",
       "st": "допла́чивать",
       "tr": "qo'shimcha to'lamoq",
+      "en": "to pay extra",
       "a1": [
         "Мы доплачиваем за парковку.",
         "Biz avtoturargoh uchun qo'shimcha to'layapmiz."
@@ -3590,6 +3692,7 @@
       "p": "verb",
       "st": "сели́ться",
       "tr": "joylashmoq",
+      "en": "to settle, to stay",
       "a1": [
         "Туристы селятся в центре города.",
         "Sayyohlar shahar markazida joylashadi."
@@ -3641,6 +3744,7 @@
       "p": "verb",
       "st": "аннули́ровать",
       "tr": "bekor qilmoq",
+      "en": "to cancel, to annul",
       "a1": [
         "Отель аннулировал нашу бронь.",
         "Mehmonxona bronimizni bekor qildi."
@@ -3694,6 +3798,7 @@
       "p": "verb",
       "st": "заселя́ть",
       "tr": "joylashtirmoq",
+      "en": "to check in (guests), to accommodate",
       "a1": [
         "Администратор заселяет гостей.",
         "Administrator mehmonlarni joylashtiryapti."
@@ -3745,6 +3850,7 @@
       "p": "verb",
       "st": "размести́ться",
       "tr": "joylashmoq",
+      "en": "to settle in, to be accommodated",
       "a1": [
         "Мы разместились в двух номерах.",
         "Biz ikki xonaga joylashdik."

@@ -10,6 +10,7 @@
       "g": "m",
       "st": "распоря́док",
       "tr": "tartib, kun tartibi",
+      "en": "routine, schedule",
       "a1": [
         "У меня строгий распорядок.",
         "Mening qat'iy kun tartibim bor."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "режи́м",
       "tr": "rejim, tartib",
+      "en": "regime, routine",
       "a1": [
         "Режим дня очень важен.",
         "Kun rejimi juda muhim."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "буди́льник",
       "tr": "budilnik",
+      "en": "alarm clock",
       "a1": [
         "Будильник звонит в семь.",
         "Budilnik soat yettida jiringlaydi."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "привы́чка",
       "tr": "odat",
+      "en": "habit",
       "a1": [
         "Это хорошая привычка.",
         "Bu yaxshi odat."
@@ -142,6 +146,7 @@
       "g": "n",
       "st": "де́ло",
       "tr": "ish, yumush",
+      "en": "thing to do, task",
       "a1": [
         "Сегодня у меня много дел.",
         "Bugun mening ishlarim ko'p."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "сон",
       "tr": "uyqu; tush",
+      "en": "sleep, dream",
       "a1": [
         "Сон очень важен.",
         "Uyqu juda muhim."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "свет",
       "tr": "chiroq, yorug'lik",
+      "en": "light",
       "a1": [
         "Я выключаю свет.",
         "Men chiroqni o'chiraman."
@@ -240,6 +247,7 @@
       "p": "verb",
       "st": "встава́ть",
       "tr": "turmoq, o'rnidan turmoq",
+      "en": "to get up",
       "a1": [
         "Я встаю в семь.",
         "Men soat yettida turaman."
@@ -293,6 +301,7 @@
       "p": "verb",
       "st": "встать",
       "tr": "turmoq, o'rnidan turmoq",
+      "en": "to get up",
       "a1": [
         "Сегодня я встал рано.",
         "Bugun men erta turdim."
@@ -346,6 +355,7 @@
       "p": "verb",
       "st": "ложи́ться",
       "tr": "yotmoq",
+      "en": "to lie down, to go to bed",
       "a1": [
         "Я ложусь в десять.",
         "Men soat o'nda yotaman."
@@ -399,6 +409,7 @@
       "p": "verb",
       "st": "лечь",
       "tr": "yotmoq",
+      "en": "to lie down, to go to bed",
       "a1": [
         "Вчера я лёг поздно.",
         "Kecha men kech yotdim."
@@ -452,6 +463,7 @@
       "p": "verb",
       "st": "засыпа́ть",
       "tr": "uxlab qolmoq",
+      "en": "to fall asleep",
       "a1": [
         "Ребёнок быстро засыпает.",
         "Bola tez uxlab qoladi."
@@ -505,6 +517,7 @@
       "p": "verb",
       "st": "засну́ть",
       "tr": "uxlab qolmoq",
+      "en": "to fall asleep",
       "a1": [
         "Я не могу заснуть.",
         "Men uxlay olmayapman."
@@ -558,6 +571,7 @@
       "p": "verb",
       "st": "просну́ться",
       "tr": "uyg'onmoq",
+      "en": "to wake up",
       "a1": [
         "Я проснулся в шесть.",
         "Men soat oltida uyg'ondim."
@@ -611,6 +625,7 @@
       "p": "verb",
       "st": "буди́ть",
       "tr": "uyg'otmoq",
+      "en": "to wake (someone) up",
       "a1": [
         "Мама будит детей.",
         "Onam bolalarni uyg'otyapti."
@@ -662,6 +677,7 @@
       "p": "verb",
       "st": "разбуди́ть",
       "tr": "uyg'otmoq",
+      "en": "to wake (someone) up",
       "a1": [
         "Разбуди меня в семь.",
         "Meni soat yettida uyg'ot."
@@ -713,6 +729,7 @@
       "p": "verb",
       "st": "одева́ться",
       "tr": "kiyinmoq",
+      "en": "to get dressed",
       "a1": [
         "Я быстро одеваюсь.",
         "Men tez kiyinaman."
@@ -766,6 +783,7 @@
       "p": "verb",
       "st": "оде́ться",
       "tr": "kiyinmoq",
+      "en": "to get dressed",
       "a1": [
         "Оденься, на улице холодно.",
         "Kiyin, tashqarida sovuq."
@@ -817,6 +835,7 @@
       "p": "verb",
       "st": "раздева́ться",
       "tr": "yechinmoq",
+      "en": "to get undressed",
       "a1": [
         "Дома я раздеваюсь.",
         "Uyda men yechinaman."
@@ -870,6 +889,7 @@
       "p": "verb",
       "st": "собира́ться",
       "tr": "tayyorlanmoq, otlanmoq",
+      "en": "to get ready",
       "a1": [
         "Я собираюсь на работу.",
         "Men ishga tayyorlanyapman."
@@ -921,6 +941,7 @@
       "p": "verb",
       "st": "собра́ться",
       "tr": "tayyorlanmoq, otlanmoq",
+      "en": "to get ready",
       "a1": [
         "Он быстро собрался.",
         "U tez tayyorlandi."
@@ -972,6 +993,7 @@
       "p": "verb",
       "st": "уходи́ть",
       "tr": "ketmoq",
+      "en": "to leave",
       "a1": [
         "Я ухожу на работу.",
         "Men ishga ketyapman."
@@ -1025,6 +1047,7 @@
       "p": "verb",
       "st": "уйти́",
       "tr": "ketmoq",
+      "en": "to leave",
       "a1": [
         "Папа уже ушёл.",
         "Dadam allaqachon ketdi."
@@ -1078,6 +1101,7 @@
       "p": "verb",
       "st": "приходи́ть",
       "tr": "kelmoq",
+      "en": "to come, to arrive",
       "a1": [
         "Я прихожу домой в шесть.",
         "Men uyga soat oltida kelaman."
@@ -1131,6 +1155,7 @@
       "p": "verb",
       "st": "прийти́",
       "tr": "kelmoq",
+      "en": "to come, to arrive",
       "a1": [
         "Брат пришёл поздно.",
         "Akam kech keldi."
@@ -1184,6 +1209,7 @@
       "p": "verb",
       "st": "верну́ться",
       "tr": "qaytmoq",
+      "en": "to return, to come back",
       "a1": [
         "Мама вернулась с работы.",
         "Onam ishdan qaytdi."
@@ -1235,6 +1261,7 @@
       "p": "verb",
       "st": "уста́ть",
       "tr": "charchamoq",
+      "en": "to get tired",
       "a1": [
         "Я сегодня устал.",
         "Men bugun charchadim."
@@ -1286,6 +1313,7 @@
       "p": "verb",
       "st": "проводи́ть",
       "tr": "o'tkazmoq",
+      "en": "to spend (time)",
       "a1": [
         "Где ты проводишь выходные?",
         "Dam olish kunlarini qayerda o'tkazasan?"
@@ -1337,6 +1365,7 @@
       "p": "adverb",
       "st": "снача́ла",
       "tr": "avval, oldin",
+      "en": "first, at first",
       "a1": [
         "Сначала я завтракаю.",
         "Avval men nonushta qilaman."
@@ -1371,6 +1400,7 @@
       "p": "adverb",
       "st": "пото́м",
       "tr": "keyin",
+      "en": "then, later",
       "a1": [
         "Потом я иду на работу.",
         "Keyin men ishga boraman."
@@ -1407,6 +1437,7 @@
       "p": "adverb",
       "st": "зате́м",
       "tr": "so'ngra, keyin",
+      "en": "after that, then",
       "a1": [
         "Затем я читаю книгу.",
         "So'ngra men kitob o'qiyman."
@@ -1441,6 +1472,7 @@
       "p": "adverb",
       "st": "наконе́ц",
       "tr": "nihoyat",
+      "en": "finally",
       "a1": [
         "Наконец я дома!",
         "Nihoyat men uydaman!"
@@ -1473,6 +1505,7 @@
       "p": "adjective",
       "st": "со́нный",
       "tr": "uyqusiragan, uyqusi kelgan",
+      "en": "sleepy",
       "a1": [
         "Утром я сонный.",
         "Ertalab men uyqusiragan bo'laman."
@@ -1507,6 +1540,7 @@
       "p": "adjective",
       "st": "уста́лый",
       "tr": "charchagan",
+      "en": "tired",
       "a1": [
         "У него усталый вид.",
         "U charchagan ko'rinadi."
@@ -1541,6 +1575,7 @@
       "p": "adjective",
       "st": "бо́дрый",
       "tr": "tetik, bardam",
+      "en": "energetic, cheerful",
       "a1": [
         "Дедушка всегда бодрый.",
         "Bobom doim tetik."
@@ -1576,6 +1611,7 @@
       "p": "adjective",
       "st": "ежедне́вный",
       "tr": "kundalik, har kungi",
+      "en": "daily",
       "a1": [
         "Это мой ежедневный маршрут.",
         "Bu mening kundalik yo'nalishim."
@@ -1608,6 +1644,7 @@
       "p": "adjective",
       "st": "у́тренний",
       "tr": "ertalabki",
+      "en": "morning",
       "a1": [
         "Я люблю утренний кофе.",
         "Men ertalabki qahvani yaxshi ko'raman."
@@ -1642,6 +1679,7 @@
       "p": "adjective",
       "st": "вече́рний",
       "tr": "kechki",
+      "en": "evening",
       "a1": [
         "Вечерний чай очень приятный.",
         "Kechki choy juda yoqimli."
@@ -1676,6 +1714,7 @@
       "p": "verb",
       "st": "торопи́ться",
       "tr": "shoshilmoq",
+      "en": "to hurry",
       "a1": [
         "Не торопись, у нас есть время.",
         "Shoshilma, vaqtimiz bor."
@@ -1727,6 +1766,7 @@
       "p": "verb",
       "st": "разде́ться",
       "tr": "yechinmoq",
+      "en": "to get undressed",
       "a1": [
         "Разденься и садись.",
         "Yechin va o'tir."
@@ -1780,6 +1820,7 @@
       "p": "verb",
       "st": "проспа́ть",
       "tr": "uxlab qolmoq (kech uyg'onmoq)",
+      "en": "to oversleep",
       "a1": [
         "Сегодня я проспал.",
         "Bugun men uxlab qoldim."
@@ -1831,6 +1872,7 @@
       "p": "verb",
       "st": "вы́спаться",
       "tr": "to'yib uxlamoq",
+      "en": "to get enough sleep",
       "a1": [
         "Я хорошо выспался.",
         "Men yaxshilab to'yib uxladim."
@@ -1882,6 +1924,7 @@
       "p": "verb",
       "st": "переодева́ться",
       "tr": "kiyim almashtirmoq",
+      "en": "to change (clothes)",
       "a1": [
         "После работы я переодеваюсь.",
         "Ishdan keyin men kiyim almashtiraman."
@@ -1933,6 +1976,7 @@
       "p": "verb",
       "st": "провести́",
       "tr": "o'tkazmoq",
+      "en": "to spend (time)",
       "a1": [
         "Мы провели день дома.",
         "Biz kunni uyda o'tkazdik."
@@ -1984,6 +2028,7 @@
       "p": "verb",
       "st": "остава́ться",
       "tr": "qolmoq",
+      "en": "to stay",
       "a1": [
         "В субботу я остаюсь дома.",
         "Shanba kuni men uyda qolaman."
@@ -2036,6 +2081,7 @@
       "g": "f",
       "st": "посте́ль",
       "tr": "o'rin-ko'rpa, o'rin",
+      "en": "bed, bedding",
       "a1": [
         "Я убираю постель.",
         "Men o'rin-ko'rpani yig'ishtiraman."
@@ -2069,6 +2115,7 @@
       "g": "m",
       "st": "гра́фик",
       "tr": "jadval, ish jadvali",
+      "en": "schedule",
       "a1": [
         "У меня трудный график.",
         "Mening ish jadvalim og'ir."
@@ -2102,6 +2149,7 @@
       "g": "pl",
       "st": "бу́дни",
       "tr": "ish kunlari",
+      "en": "weekdays",
       "a1": [
         "В будни я работаю.",
         "Ish kunlari men ishlayman."
@@ -2135,6 +2183,7 @@
       "g": "m",
       "st": "подъём",
       "tr": "uyqudan turish",
+      "en": "getting up, wake-up",
       "a1": [
         "Подъём в шесть утра.",
         "Uyqudan turish ertalab soat oltida."
@@ -2167,6 +2216,7 @@
       "p": "adverb",
       "st": "пора́",
       "tr": "vaqt bo'ldi, payt keldi",
+      "en": "it's time",
       "a1": [
         "Пора вставать!",
         "Turish vaqti bo'ldi!"
@@ -2199,6 +2249,7 @@
       "p": "adverb",
       "st": "во́время",
       "tr": "o'z vaqtida",
+      "en": "on time",
       "a1": [
         "Я прихожу вовремя.",
         "Men o'z vaqtida kelaman."
@@ -2231,6 +2282,7 @@
       "p": "adverb",
       "st": "ра́но",
       "tr": "erta",
+      "en": "early",
       "a1": [
         "Я встаю рано.",
         "Men erta turaman."
@@ -2265,6 +2317,7 @@
       "p": "adverb",
       "st": "по́здно",
       "tr": "kech",
+      "en": "late",
       "a1": [
         "Папа приходит поздно.",
         "Dadam kech keladi."
@@ -2299,6 +2352,7 @@
       "p": "verb",
       "st": "опозда́ть",
       "tr": "kechikmoq",
+      "en": "to be late",
       "a1": [
         "Сегодня я опоздал на работу.",
         "Bugun men ishga kechikdim."
@@ -2352,6 +2406,7 @@
       "p": "verb",
       "st": "успе́ть",
       "tr": "ulgurmoq",
+      "en": "to make it (in time)",
       "a1": [
         "Я успел на автобус.",
         "Men avtobusga ulgurdim."
@@ -2405,6 +2460,7 @@
       "p": "verb",
       "st": "отдохну́ть",
       "tr": "dam olmoq",
+      "en": "to rest",
       "a1": [
         "После работы я отдохнул.",
         "Ishdan keyin men dam oldim."
@@ -2456,6 +2512,7 @@
       "p": "verb",
       "st": "вздремну́ть",
       "tr": "mizg'ib olmoq",
+      "en": "to take a nap",
       "a1": [
         "Днём дедушка вздремнул.",
         "Kunduzi bobom mizg'ib oldi."
@@ -2507,6 +2564,7 @@
       "p": "verb",
       "st": "дрема́ть",
       "tr": "mudramoq",
+      "en": "to doze",
       "a1": [
         "Кот дремлет на диване.",
         "Mushuk divanda mudrayapti."
@@ -2558,6 +2616,7 @@
       "p": "verb",
       "st": "зева́ть",
       "tr": "esnamoq",
+      "en": "to yawn",
       "a1": [
         "Утром я долго зеваю.",
         "Ertalab men uzoq esnayman."
@@ -2609,6 +2668,7 @@
       "p": "verb",
       "st": "зевну́ть",
       "tr": "bir esnamoq",
+      "en": "to yawn",
       "a1": [
         "Брат зевнул и лёг спать.",
         "Akam esnadi va uxlagani yotdi."
@@ -2660,6 +2720,7 @@
       "p": "verb",
       "st": "погуля́ть",
       "tr": "sayr qilib kelmoq",
+      "en": "to go for a walk",
       "a1": [
         "Вечером мы погуляли в парке.",
         "Kechqurun biz parkda sayr qildik."
@@ -2711,6 +2772,7 @@
       "p": "verb",
       "st": "заде́рживаться",
       "tr": "ushlanib qolmoq, kechikib qolmoq",
+      "en": "to be delayed, to stay late",
       "a1": [
         "Папа часто задерживается на работе.",
         "Dadam ishda tez-tez ushlanib qoladi."
@@ -2762,6 +2824,7 @@
       "p": "verb",
       "st": "задержа́ться",
       "tr": "ushlanib qolmoq",
+      "en": "to be delayed, to stay late",
       "a1": [
         "Сегодня я задержусь на работе.",
         "Bugun men ishda ushlanib qolaman."
@@ -2813,6 +2876,7 @@
       "p": "verb",
       "st": "укла́дывать",
       "tr": "yotqizmoq",
+      "en": "to put to bed",
       "a1": [
         "Мама укладывает сына спать.",
         "Onam o'g'lini uxlatish uchun yotqizyapti."
@@ -2864,6 +2928,7 @@
       "p": "verb",
       "st": "уложи́ть",
       "tr": "yotqizib qo'ymoq",
+      "en": "to put to bed",
       "a1": [
         "Я уложил детей в девять.",
         "Men bolalarni soat to'qqizda yotqizdim."
@@ -2915,6 +2980,7 @@
       "p": "verb",
       "st": "высыпа́ться",
       "tr": "to'yib uxlamoq",
+      "en": "to get enough sleep",
       "a1": [
         "Я никогда не высыпаюсь.",
         "Men hech qachon to'yib uxlamayman."
@@ -2966,6 +3032,7 @@
       "p": "verb",
       "st": "разува́ться",
       "tr": "poyabzal yechmoq",
+      "en": "to take off one's shoes",
       "a1": [
         "Дома мы всегда разуваемся.",
         "Uyda biz doim poyabzal yechamiz."
@@ -3017,6 +3084,7 @@
       "p": "verb",
       "st": "разу́ться",
       "tr": "poyabzalni yechib olmoq",
+      "en": "to take off one's shoes",
       "a1": [
         "Разуйся, пожалуйста.",
         "Iltimos, poyabzalingni yech."
@@ -3068,6 +3136,7 @@
       "p": "verb",
       "st": "не́житься",
       "tr": "erinib yotmoq, rohatlanib yotmoq",
+      "en": "to lounge, to laze",
       "a1": [
         "В субботу я нежусь в постели.",
         "Shanba kuni men to'shakda erinib yotaman."
@@ -3120,6 +3189,7 @@
       "g": "m",
       "st": "дневно́й сон",
       "tr": "kunduzgi uyqu",
+      "en": "nap, daytime sleep",
       "a1": [
         "Детям нужен дневной сон.",
         "Bolalarga kunduzgi uyqu kerak."
@@ -3153,6 +3223,7 @@
       "g": "m",
       "st": "обе́денный переры́в",
       "tr": "tushlik tanaffusi",
+      "en": "lunch break",
       "a1": [
         "Обеденный перерыв начинается в час.",
         "Tushlik tanaffusi soat birda boshlanadi."
@@ -3186,6 +3257,7 @@
       "g": "f",
       "st": "спе́шка",
       "tr": "shoshilish, shoshqaloqlik",
+      "en": "hurry, rush",
       "a1": [
         "Утром у нас всегда спешка.",
         "Ertalab bizda doim shoshilish."
@@ -3219,6 +3291,7 @@
       "g": "f",
       "st": "суета́",
       "tr": "g'alva, tashvish, notinchlik",
+      "en": "fuss, bustle",
       "a1": [
         "Я не люблю утреннюю суету.",
         "Men ertalabki g'alvani yoqtirmayman."
@@ -3252,6 +3325,7 @@
       "g": "pl",
       "st": "сбо́ры",
       "tr": "yig'inish, tayyorgarlik",
+      "en": "getting ready",
       "a1": [
         "Утренние сборы занимают час.",
         "Ertalabki yig'inish bir soat oladi."
@@ -3285,6 +3359,7 @@
       "g": "n",
       "st": "свобо́дное вре́мя",
       "tr": "bo'sh vaqt",
+      "en": "free time",
       "a1": [
         "В свободное время я читаю.",
         "Bo'sh vaqtimda men kitob o'qiyman."
@@ -3318,6 +3393,7 @@
       "g": "pl",
       "st": "дома́шние дела́",
       "tr": "uy ishlari",
+      "en": "household chores",
       "a1": [
         "Вечером я делаю домашние дела.",
         "Kechqurun men uy ishlarini qilaman."
@@ -3351,6 +3427,7 @@
       "g": "m",
       "st": "ритм",
       "tr": "ritm, sur'at",
+      "en": "pace, rhythm",
       "a1": [
         "У меня быстрый ритм жизни.",
         "Mening hayot sur'atim tez."
@@ -3384,6 +3461,7 @@
       "g": "m",
       "st": "спи́сок дел",
       "tr": "ishlar ro'yxati",
+      "en": "to-do list",
       "a1": [
         "Утром я пишу список дел.",
         "Ertalab men ishlar ro'yxatini yozaman."
@@ -3416,6 +3494,7 @@
       "p": "adjective",
       "st": "повседне́вный",
       "tr": "kundalik",
+      "en": "everyday",
       "a1": [
         "Это моя повседневная одежда.",
         "Bu mening kundalik kiyimim."
@@ -3450,6 +3529,7 @@
       "p": "adjective",
       "st": "обы́чный",
       "tr": "odatiy, oddiy",
+      "en": "usual, ordinary",
       "a1": [
         "Сегодня обычный день.",
         "Bugun odatiy kun."
@@ -3482,6 +3562,7 @@
       "p": "adjective",
       "st": "привы́чный",
       "tr": "odatdagi, o'rganilgan",
+      "en": "familiar, habitual",
       "a1": [
         "Я иду привычной дорогой.",
         "Men odatdagi yo'limdan ketyapman."
@@ -3514,6 +3595,7 @@
       "p": "adjective",
       "st": "бу́дничный",
       "tr": "ish kunidagi, kundalik",
+      "en": "weekday, everyday",
       "a1": [
         "Утро было будничное.",
         "Tong oddiy ish kuni tongi edi."
@@ -3546,6 +3628,7 @@
       "p": "adjective",
       "st": "дневно́й",
       "tr": "kunduzgi",
+      "en": "day, daytime",
       "a1": [
         "У него дневная смена.",
         "Uning kunduzgi smenasi bor."
@@ -3580,6 +3663,7 @@
       "p": "phrase",
       "st": "ка́ждый день",
       "tr": "har kuni",
+      "en": "every day",
       "a1": [
         "Я каждый день хожу на работу.",
         "Men har kuni ishga boraman."
@@ -3614,6 +3698,7 @@
       "p": "phrase",
       "st": "по утра́м",
       "tr": "ertalablari",
+      "en": "in the mornings",
       "a1": [
         "По утрам я пью кофе.",
         "Ertalablari men qahva ichaman."
@@ -3648,6 +3733,7 @@
       "p": "phrase",
       "st": "по вечера́м",
       "tr": "kechqurunlari",
+      "en": "in the evenings",
       "a1": [
         "По вечерам мы смотрим фильмы.",
         "Kechqurunlari biz film ko'ramiz."
@@ -3682,6 +3768,7 @@
       "p": "phrase",
       "st": "пе́ред сном",
       "tr": "uxlashdan oldin",
+      "en": "before bed",
       "a1": [
         "Перед сном я читаю книгу.",
         "Uxlashdan oldin men kitob o'qiyman."
@@ -3714,6 +3801,7 @@
       "p": "phrase",
       "st": "по́сле рабо́ты",
       "tr": "ishdan keyin",
+      "en": "after work",
       "a1": [
         "После работы я иду домой.",
         "Ishdan keyin men uyga boraman."
@@ -3746,6 +3834,7 @@
       "p": "phrase",
       "st": "как обы́чно",
       "tr": "odatdagidek",
+      "en": "as usual",
       "a1": [
         "Я встал в семь, как обычно.",
         "Men odatdagidek soat yettida turdim."
@@ -3778,6 +3867,7 @@
       "p": "phrase",
       "st": "с утра́",
       "tr": "ertalabdan",
+      "en": "since morning, in the morning",
       "a1": [
         "С утра идёт дождь.",
         "Ertalabdan yomg'ir yog'yapti."
@@ -3810,6 +3900,7 @@
       "p": "phrase",
       "st": "весь день",
       "tr": "kun bo'yi",
+      "en": "all day",
       "a1": [
         "Я весь день дома.",
         "Men kun bo'yi uydaman."
@@ -3842,6 +3933,7 @@
       "p": "phrase",
       "st": "де́лать заря́дку",
       "tr": "badantarbiya qilmoq",
+      "en": "to do morning exercises",
       "a1": [
         "Утром я делаю зарядку.",
         "Ertalab men badantarbiya qilaman."
@@ -3874,6 +3966,7 @@
       "p": "phrase",
       "st": "ложи́ться спать",
       "tr": "uxlashga yotmoq",
+      "en": "to go to bed",
       "a1": [
         "Я ложусь спать в одиннадцать.",
         "Men soat o'n birda uxlashga yotaman."
@@ -3906,6 +3999,7 @@
       "p": "phrase",
       "st": "встать с посте́ли",
       "tr": "o'rindan turmoq",
+      "en": "to get out of bed",
       "a1": [
         "Утром трудно встать с постели.",
         "Ertalab o'rindan turish qiyin."
@@ -3938,6 +4032,7 @@
       "p": "phrase",
       "st": "заправля́ть крова́ть",
       "tr": "o'rin-ko'rpani yig'ishtirmoq",
+      "en": "to make the bed",
       "a1": [
         "Я заправляю кровать каждое утро.",
         "Men har tong o'rnimni yig'ishtiraman."
@@ -3970,6 +4065,7 @@
       "p": "phrase",
       "st": "завести́ буди́льник",
       "tr": "budilnikni qo'ymoq",
+      "en": "to set the alarm",
       "a1": [
         "Я завёл будильник на шесть.",
         "Men budilnikni soat oltiga qo'ydim."
@@ -4002,6 +4098,7 @@
       "p": "verb",
       "st": "заси́живаться",
       "tr": "uzoq o'tirib qolmoq",
+      "en": "to stay up late, to sit too long",
       "a1": [
         "Я часто засиживаюсь допоздна.",
         "Men ko'pincha kechgacha o'tirib qolaman."
@@ -4053,6 +4150,7 @@
       "p": "verb",
       "st": "засиде́ться",
       "tr": "uzoq o'tirib qolmoq",
+      "en": "to stay up late, to sit too long",
       "a1": [
         "Вчера я засиделся за компьютером.",
         "Kecha men kompyuter oldida uzoq o'tirib qoldim."
@@ -4104,6 +4202,7 @@
       "p": "verb",
       "st": "застила́ть",
       "tr": "o'rinni yopmoq, o'rin yig'moq",
+      "en": "to make (the bed)",
       "a1": [
         "Утром я застилаю постель.",
         "Ertalab men o'rnimni yig'aman."
@@ -4155,6 +4254,7 @@
       "p": "verb",
       "st": "застели́ть",
       "tr": "o'rinni yopib qo'ymoq",
+      "en": "to make (the bed)",
       "a1": [
         "Застели кровать, пожалуйста.",
         "Iltimos, o'rningni yig'ishtir."
@@ -4206,6 +4306,7 @@
       "p": "verb",
       "st": "валя́ться",
       "tr": "ag'anab yotmoq, yotib olmoq",
+      "en": "to lie around",
       "a1": [
         "В выходной я валяюсь на диване.",
         "Dam olish kuni men divanda ag'anab yotaman."
@@ -4257,6 +4358,7 @@
       "p": "adjective",
       "st": "бессо́нный",
       "tr": "uyqusiz",
+      "en": "sleepless",
       "a1": [
         "У меня была бессонная ночь.",
         "Mening uyqusiz tunim bo'ldi."
@@ -4289,6 +4391,7 @@
       "p": "phrase",
       "st": "выходи́ть из до́ма",
       "tr": "uydan chiqmoq",
+      "en": "to leave home",
       "a1": [
         "Я выхожу из дома в восемь.",
         "Men soat sakkizda uydan chiqaman."
@@ -4321,6 +4424,7 @@
       "p": "phrase",
       "st": "возвраща́ться домо́й",
       "tr": "uyga qaytmoq",
+      "en": "to come home",
       "a1": [
         "Я возвращаюсь домой в шесть.",
         "Men soat oltida uyga qaytaman."
@@ -4353,6 +4457,7 @@
       "p": "phrase",
       "st": "собира́ться на рабо́ту",
       "tr": "ishga otlanmoq",
+      "en": "to get ready for work",
       "a1": [
         "Утром я собираюсь на работу.",
         "Ertalab men ishga otlanaman."
@@ -4385,6 +4490,7 @@
       "p": "phrase",
       "st": "по выходны́м",
       "tr": "dam olish kunlari",
+      "en": "on weekends",
       "a1": [
         "По выходным я долго сплю.",
         "Dam olish kunlari men uzoq uxlayman."
@@ -4417,6 +4523,7 @@
       "p": "phrase",
       "st": "в бу́дни",
       "tr": "ish kunlari",
+      "en": "on weekdays",
       "a1": [
         "В будни я встаю рано.",
         "Ish kunlari men erta turaman."
@@ -4449,6 +4556,7 @@
       "p": "phrase",
       "st": "в обе́д",
       "tr": "tushlikda, tushlik paytida",
+      "en": "at lunchtime",
       "a1": [
         "В обед я звоню маме.",
         "Tushlik paytida men onamga qo'ng'iroq qilaman."
@@ -4481,6 +4589,7 @@
       "p": "phrase",
       "st": "приводи́ть себя́ в поря́док",
       "tr": "o'zini tartibga keltirmoq",
+      "en": "to freshen up",
       "a1": [
         "Утром я привожу себя в порядок.",
         "Ertalab men o'zimni tartibga keltiraman."
@@ -4513,7 +4622,8 @@
     "просыпаться": {
       "p": "verb",
       "st": "просыпа́ться",
-      "tr": "uyg'onmoq"
+      "tr": "uyg'onmoq",
+      "en": "to wake up"
     }
   }
 }

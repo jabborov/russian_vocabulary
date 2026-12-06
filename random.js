@@ -32,7 +32,7 @@
     const set = (entry.examples[entry.topicKey] || {})[it.w] || [];
     // The sentences shown: [{lv, ru}].
     const exs = levels.map(lv => ({ lv, ru: set[LEVELS.indexOf(lv)] })).filter(x => x.ru);
-    return { uz: it.tr, exs, level: levels.join(' + ') };
+    return { en: it.en || '', uz: it.tr, exs, level: levels.join(' + ') };
   }
 
   // ----- Styles (uses the pages' existing theme variables) -----
@@ -60,7 +60,7 @@
   .rw-row{ margin-bottom:12px; }
   .rw-label{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted);
     text-transform:uppercase; letter-spacing:.04em; margin-bottom:2px; }
-  .rw-en{ font-size:15px; }
+  .rw-en{ font-size:16px; font-weight:500; color:var(--en, #fff); margin-bottom:2px; }
   .rw-uz{ font-size:16px; color:var(--accent); }
   .rw-ex{ font-size:14.5px; color:var(--muted); font-style:italic; }
   .rw-ex::before{ content:"\\201C"; } .rw-ex::after{ content:"\\201D"; }
@@ -103,7 +103,7 @@
         <span class="rw-forms" id="rw-forms"></span>
         <span class="rw-forms rw-related" id="rw-related"></span>
       </div>
-      <div class="rw-row"><div class="rw-label">Uzbek translation</div><div class="rw-uz" id="rw-uz"></div></div>
+      <div class="rw-row"><div class="rw-label">Translation</div><div class="rw-en" id="rw-en" lang="en"></div><div class="rw-uz" id="rw-uz"></div></div>
       <div class="rw-row" id="rw-verb-row"><div class="rw-label">Verb forms</div><div id="rw-verb"></div></div>
       <div class="rw-row"><div class="rw-label" id="rw-ex-label">Example</div><div id="rw-ex"></div></div>
       <div class="rw-actions">
@@ -135,6 +135,8 @@
     ].filter(Boolean) : [];
     $('rw-forms').innerHTML = window.gramHTML ? window.gramHTML(it) : '';
     $('rw-related').innerHTML = relParts.join(' · ');
+    $('rw-en').textContent = f.en;
+    $('rw-en').hidden = !f.en;
     $('rw-uz').textContent = f.uz;
     const table = window.verbTableHTML ? window.verbTableHTML(it) : '';
     $('rw-verb').innerHTML = table;

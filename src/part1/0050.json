@@ -10,6 +10,7 @@
       "g": "f",
       "st": "арифме́тика",
       "tr": "arifmetika",
+      "en": "arithmetic",
       "a1": [
         "Арифметика — это просто.",
         "Arifmetika — bu oson."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "матема́тик",
       "tr": "matematik",
+      "en": "mathematician",
       "a1": [
         "Мой дядя — математик.",
         "Amakim — matematik."
@@ -75,6 +77,7 @@
       "p": "adjective",
       "st": "математи́ческий",
       "tr": "matematik",
+      "en": "mathematical",
       "a1": [
         "Это математическая задача.",
         "Bu matematik masala."
@@ -108,6 +111,7 @@
       "g": "n",
       "st": "сложе́ние",
       "tr": "qo'shish",
+      "en": "addition",
       "a1": [
         "Сложение — это легко.",
         "Qo'shish — bu oson."
@@ -141,6 +145,7 @@
       "g": "n",
       "st": "вычита́ние",
       "tr": "ayirish",
+      "en": "subtraction",
       "a1": [
         "Мы учим вычитание.",
         "Biz ayirishni o'rganyapmiz."
@@ -174,6 +179,7 @@
       "g": "n",
       "st": "умноже́ние",
       "tr": "ko'paytirish",
+      "en": "multiplication",
       "a1": [
         "Умножение он знает хорошо.",
         "U ko'paytirishni yaxshi biladi."
@@ -207,6 +213,7 @@
       "g": "n",
       "st": "деле́ние",
       "tr": "bo'lish",
+      "en": "division",
       "a1": [
         "Деление — трудная тема.",
         "Bo'lish — qiyin mavzu."
@@ -239,6 +246,7 @@
       "p": "phrase",
       "st": "табли́ца умноже́ния",
       "tr": "karra jadvali",
+      "en": "multiplication table",
       "a1": [
         "Сын учит таблицу умножения.",
         "O'g'lim karra jadvalini o'rganyapti."
@@ -271,6 +279,7 @@
       "p": "conjunction",
       "st": "плюс",
       "tr": "qo'shuv, plyus",
+      "en": "plus",
       "a1": [
         "Два плюс два — четыре.",
         "Ikki qo'shuv ikki — to'rt."
@@ -305,6 +314,7 @@
       "p": "conjunction",
       "st": "ми́нус",
       "tr": "ayiruv, minus",
+      "en": "minus",
       "a1": [
         "Пять минус три — два.",
         "Beshdan uchni ayirsa — ikki."
@@ -339,6 +349,7 @@
       "p": "adverb",
       "st": "равно́",
       "tr": "teng",
+      "en": "equals",
       "a1": [
         "Три плюс три равно шесть.",
         "Uch qo'shuv uch oltiga teng."
@@ -372,6 +383,7 @@
       "g": "f",
       "st": "ра́зность",
       "tr": "ayirma",
+      "en": "difference",
       "a1": [
         "Найди разность чисел.",
         "Sonlar ayirmasini top."
@@ -405,6 +417,7 @@
       "g": "n",
       "st": "ча́стное",
       "tr": "bo'linma",
+      "en": "quotient",
       "a1": [
         "Частное равно пяти.",
         "Bo'linma beshga teng."
@@ -438,6 +451,7 @@
       "g": "f",
       "st": "дробь",
       "tr": "kasr",
+      "en": "fraction",
       "a1": [
         "Это простая дробь.",
         "Bu oddiy kasr."
@@ -471,6 +485,7 @@
       "g": "m",
       "st": "числи́тель",
       "tr": "surat (kasrda)",
+      "en": "numerator",
       "a1": [
         "Числитель стоит сверху.",
         "Surat yuqorida turadi."
@@ -506,6 +521,7 @@
       "g": "m",
       "st": "знамена́тель",
       "tr": "maxraj",
+      "en": "denominator",
       "a1": [
         "Знаменатель стоит снизу.",
         "Maxraj pastda turadi."
@@ -541,6 +557,7 @@
       "g": "f",
       "st": "треть",
       "tr": "uchdan bir",
+      "en": "third (one third)",
       "a1": [
         "Я съел треть торта.",
         "Men tortning uchdan birini yedim."
@@ -574,6 +591,7 @@
       "g": "f",
       "st": "до́ля",
       "tr": "ulush, hissa",
+      "en": "share, portion",
       "a1": [
         "Это твоя доля.",
         "Bu sening ulushing."
@@ -609,6 +627,7 @@
       "g": "f",
       "st": "часть",
       "tr": "qism, bo'lak",
+      "en": "part, piece",
       "a1": [
         "Возьми часть яблока.",
         "Olmaning bir qismini ol."
@@ -646,6 +665,7 @@
       "g": "n",
       "st": "це́лое",
       "tr": "butun",
+      "en": "whole",
       "a1": [
         "Две половины — это целое.",
         "Ikki yarim — bu butun."
@@ -681,6 +701,7 @@
       "g": "n",
       "st": "уравне́ние",
       "tr": "tenglama",
+      "en": "equation",
       "a1": [
         "Реши это уравнение.",
         "Bu tenglamani yech."
@@ -714,6 +735,7 @@
       "g": "n",
       "st": "вычисле́ние",
       "tr": "hisoblash",
+      "en": "computation",
       "a1": [
         "Вычисление заняло час.",
         "Hisoblash bir soat oldi."
@@ -749,6 +771,7 @@
       "g": "m",
       "st": "расчёт",
       "tr": "hisob-kitob",
+      "en": "calculation",
       "a1": [
         "Расчёт был правильный.",
         "Hisob-kitob to'g'ri edi."
@@ -784,6 +807,7 @@
       "g": "m",
       "st": "подсчёт",
       "tr": "sanash, hisoblash",
+      "en": "count, counting",
       "a1": [
         "Подсчёт голосов закончен.",
         "Ovozlarni sanash tugadi."
@@ -817,6 +841,7 @@
       "g": "m",
       "st": "калькуля́тор",
       "tr": "kalkulyator",
+      "en": "calculator",
       "a1": [
         "У меня есть калькулятор.",
         "Menda kalkulyator bor."
@@ -850,6 +875,7 @@
       "g": "f",
       "st": "табли́ца",
       "tr": "jadval",
+      "en": "table, chart",
       "a1": [
         "Посмотри на таблицу.",
         "Jadvalga qara."
@@ -883,6 +909,7 @@
       "g": "f",
       "st": "теоре́ма",
       "tr": "teorema",
+      "en": "theorem",
       "a1": [
         "Учитель объяснил теорему.",
         "O'qituvchi teoremani tushuntirdi."
@@ -916,6 +943,7 @@
       "g": "f",
       "st": "сте́пень",
       "tr": "daraja (sonning)",
+      "en": "power (exponent)",
       "a1": [
         "Два во второй степени — четыре.",
         "Ikkining ikkinchi darajasi — to'rt."
@@ -949,6 +977,7 @@
       "g": "f",
       "st": "пропо́рция",
       "tr": "proporsiya, nisbat",
+      "en": "proportion, ratio",
       "a1": [
         "Это простая пропорция.",
         "Bu oddiy proporsiya."
@@ -982,6 +1011,7 @@
       "g": "f",
       "st": "ско́бка",
       "tr": "qavs",
+      "en": "bracket, parenthesis",
       "a1": [
         "Открой скобку.",
         "Qavsni och."
@@ -1015,6 +1045,7 @@
       "g": "m",
       "st": "отре́зок",
       "tr": "kesma",
+      "en": "line segment",
       "a1": [
         "Начерти отрезок.",
         "Kesma chiz."
@@ -1048,6 +1079,7 @@
       "g": "m",
       "st": "диа́метр",
       "tr": "diametr",
+      "en": "diameter",
       "a1": [
         "Диаметр круга — десять сантиметров.",
         "Doira diametri — o'n santimetr."
@@ -1081,6 +1113,7 @@
       "g": "m",
       "st": "ра́диус",
       "tr": "radius",
+      "en": "radius",
       "a1": [
         "Радиус равен пяти.",
         "Radius beshga teng."
@@ -1114,6 +1147,7 @@
       "g": "f",
       "st": "окру́жность",
       "tr": "aylana",
+      "en": "circle, circumference",
       "a1": [
         "Нарисуй окружность.",
         "Aylana chiz."
@@ -1147,6 +1181,7 @@
       "g": "m",
       "st": "ко́нус",
       "tr": "konus",
+      "en": "cone",
       "a1": [
         "Мороженое в форме конуса.",
         "Muzqaymoq konus shaklida."
@@ -1180,6 +1215,7 @@
       "g": "m",
       "st": "цили́ндр",
       "tr": "silindr",
+      "en": "cylinder",
       "a1": [
         "Банка — это цилиндр.",
         "Banka — bu silindr."
@@ -1213,6 +1249,7 @@
       "g": "f",
       "st": "трапе́ция",
       "tr": "trapetsiya",
+      "en": "trapezoid",
       "a1": [
         "Это не квадрат, а трапеция.",
         "Bu kvadrat emas, trapetsiya."
@@ -1246,6 +1283,7 @@
       "g": "f",
       "st": "координа́та",
       "tr": "koordinata",
+      "en": "coordinate",
       "a1": [
         "Напиши координаты точки.",
         "Nuqtaning koordinatalarini yoz."
@@ -1279,6 +1317,7 @@
       "g": "f",
       "st": "диагона́ль",
       "tr": "diagonal",
+      "en": "diagonal",
       "a1": [
         "Проведи диагональ квадрата.",
         "Kvadratning diagonalini o'tkaz."
@@ -1312,6 +1351,7 @@
       "g": "m",
       "st": "пери́метр",
       "tr": "perimetr",
+      "en": "perimeter",
       "a1": [
         "Найди периметр комнаты.",
         "Xonaning perimetrini top."
@@ -1345,6 +1385,7 @@
       "g": "m",
       "st": "объём",
       "tr": "hajm",
+      "en": "volume",
       "a1": [
         "Какой объём у бутылки?",
         "Shishaning hajmi qancha?"
@@ -1378,6 +1419,7 @@
       "g": "n",
       "st": "расстоя́ние",
       "tr": "masofa",
+      "en": "distance",
       "a1": [
         "Расстояние — десять километров.",
         "Masofa — o'n kilometr."
@@ -1411,6 +1453,7 @@
       "g": "n",
       "st": "измере́ние",
       "tr": "o'lchash, o'lchov",
+      "en": "measurement",
       "a1": [
         "Измерение заняло минуту.",
         "O'lchash bir daqiqa oldi."
@@ -1444,6 +1487,7 @@
       "g": "f",
       "st": "ме́ра",
       "tr": "o'lchov",
+      "en": "measure",
       "a1": [
         "Метр — мера длины.",
         "Metr — uzunlik o'lchovi."
@@ -1477,6 +1521,7 @@
       "g": "f",
       "st": "едини́ца",
       "tr": "birlik",
+      "en": "unit",
       "a1": [
         "Грамм — единица веса.",
         "Gramm — og'irlik birligi."
@@ -1510,6 +1555,7 @@
       "g": "m",
       "st": "миллиме́тр",
       "tr": "millimetr",
+      "en": "millimeter",
       "a1": [
         "Это один миллиметр.",
         "Bu bir millimetr."
@@ -1543,6 +1589,7 @@
       "g": "f",
       "st": "то́нна",
       "tr": "tonna",
+      "en": "ton",
       "a1": [
         "Машина весит тонну.",
         "Mashina bir tonna keladi."
@@ -1576,6 +1623,7 @@
       "g": "m",
       "st": "миллили́тр",
       "tr": "millilitr",
+      "en": "milliliter",
       "a1": [
         "Выпей сто миллилитров воды.",
         "Yuz millilitr suv ich."
@@ -1609,6 +1657,7 @@
       "g": "m",
       "st": "миллигра́мм",
       "tr": "milligramm",
+      "en": "milligram",
       "a1": [
         "В таблетке десять миллиграммов.",
         "Tabletkada o'n milligramm bor."
@@ -1642,6 +1691,7 @@
       "g": "pl",
       "st": "весы́",
       "tr": "tarozi",
+      "en": "scales",
       "a1": [
         "Встань на весы.",
         "Taroziga chiq."
@@ -1675,6 +1725,7 @@
       "g": "f",
       "st": "руле́тка",
       "tr": "ruletka (o'lchov lentasi)",
+      "en": "tape measure",
       "a1": [
         "Возьми рулетку и измерь.",
         "Ruletkani olib o'lcha."
@@ -1708,6 +1759,7 @@
       "g": "m",
       "st": "ма́ксимум",
       "tr": "maksimum, eng ko'pi",
+      "en": "maximum",
       "a1": [
         "Максимум пять человек.",
         "Ko'pi bilan besh kishi."
@@ -1743,6 +1795,7 @@
       "g": "m",
       "st": "ми́нимум",
       "tr": "minimum, eng kami",
+      "en": "minimum",
       "a1": [
         "Нужно минимум два часа.",
         "Kamida ikki soat kerak."
@@ -1778,6 +1831,7 @@
       "g": "f",
       "st": "то́чность",
       "tr": "aniqlik",
+      "en": "accuracy, precision",
       "a1": [
         "Здесь важна точность.",
         "Bu yerda aniqlik muhim."
@@ -1811,6 +1865,7 @@
       "g": "f",
       "st": "бесконе́чность",
       "tr": "cheksizlik",
+      "en": "infinity",
       "a1": [
         "Числа идут в бесконечность.",
         "Sonlar cheksizlikka davom etadi."
@@ -1844,6 +1899,7 @@
       "g": "f",
       "st": "вероя́тность",
       "tr": "ehtimollik",
+      "en": "probability",
       "a1": [
         "Вероятность очень маленькая.",
         "Ehtimollik juda kichik."
@@ -1876,6 +1932,7 @@
       "p": "adjective",
       "st": "чётный",
       "tr": "juft",
+      "en": "even (number)",
       "a1": [
         "Четыре — чётное число.",
         "To'rt — juft son."
@@ -1910,6 +1967,7 @@
       "p": "adjective",
       "st": "нечётный",
       "tr": "toq",
+      "en": "odd (number)",
       "a1": [
         "Пять — нечётное число.",
         "Besh — toq son."
@@ -1944,6 +2002,7 @@
       "p": "adjective",
       "st": "десяти́чный",
       "tr": "o'nli",
+      "en": "decimal",
       "a1": [
         "Это десятичная дробь.",
         "Bu o'nli kasr."
@@ -1976,6 +2035,7 @@
       "p": "adjective",
       "st": "паралле́льный",
       "tr": "parallel",
+      "en": "parallel",
       "a1": [
         "Эти линии параллельные.",
         "Bu chiziqlar parallel."
@@ -2008,6 +2068,7 @@
       "p": "adjective",
       "st": "перпендикуля́рный",
       "tr": "perpendikulyar",
+      "en": "perpendicular",
       "a1": [
         "Нарисуй перпендикулярную линию.",
         "Perpendikulyar chiziq chiz."
@@ -2040,6 +2101,7 @@
       "p": "adjective",
       "st": "горизонта́льный",
       "tr": "gorizontal",
+      "en": "horizontal",
       "a1": [
         "Проведи горизонтальную линию.",
         "Gorizontal chiziq o'tkaz."
@@ -2074,6 +2136,7 @@
       "p": "adjective",
       "st": "вертика́льный",
       "tr": "vertikal, tik",
+      "en": "vertical",
       "a1": [
         "Проведи вертикальную линию.",
         "Vertikal chiziq o'tkaz."
@@ -2108,6 +2171,7 @@
       "p": "adverb",
       "st": "приме́рно",
       "tr": "taxminan",
+      "en": "about, roughly",
       "a1": [
         "Это примерно десять метров.",
         "Bu taxminan o'n metr."
@@ -2144,6 +2208,7 @@
       "p": "adverb",
       "st": "приблизи́тельно",
       "tr": "taxminan",
+      "en": "approximately",
       "a1": [
         "Приблизительно сто человек.",
         "Taxminan yuz kishi."
@@ -2178,6 +2243,7 @@
       "p": "adverb",
       "st": "ро́вно",
       "tr": "roppa-rosa, aniq",
+      "en": "exactly",
       "a1": [
         "Здесь ровно один литр.",
         "Bu yerda roppa-rosa bir litr."
@@ -2212,6 +2278,7 @@
       "p": "verb",
       "st": "умножа́ть",
       "tr": "ko'paytirmoq",
+      "en": "to multiply",
       "a1": [
         "Мы умножаем числа.",
         "Biz sonlarni ko'paytiryapmiz."
@@ -2263,6 +2330,7 @@
       "p": "verb",
       "st": "умно́жить",
       "tr": "ko'paytirmoq",
+      "en": "to multiply",
       "a1": [
         "Умножь три на два.",
         "Uchni ikkiga ko'paytir."
@@ -2316,6 +2384,7 @@
       "p": "verb",
       "st": "раздели́ть",
       "tr": "bo'lmoq",
+      "en": "to divide",
       "a1": [
         "Раздели десять на два.",
         "O'nni ikkiga bo'l."
@@ -2369,6 +2438,7 @@
       "p": "verb",
       "st": "сложи́ть",
       "tr": "qo'shmoq",
+      "en": "to add (up)",
       "a1": [
         "Сложи два и пять.",
         "Ikki bilan beshni qo'sh."
@@ -2424,6 +2494,7 @@
       "p": "verb",
       "st": "вы́честь",
       "tr": "ayirmoq",
+      "en": "to subtract",
       "a1": [
         "Вычти три из семи.",
         "Yettidan uchni ayir."
@@ -2479,6 +2550,7 @@
       "p": "verb",
       "st": "прибавля́ть",
       "tr": "qo'shmoq",
+      "en": "to add",
       "a1": [
         "Каждый день он прибавляет один.",
         "U har kuni bittadan qo'shadi."
@@ -2532,6 +2604,7 @@
       "p": "verb",
       "st": "приба́вить",
       "tr": "qo'shmoq",
+      "en": "to add",
       "a1": [
         "Прибавь к пяти два.",
         "Beshga ikkini qo'sh."
@@ -2587,6 +2660,7 @@
       "p": "verb",
       "st": "отнима́ть",
       "tr": "ayirmoq",
+      "en": "to subtract, to take away",
       "a1": [
         "Дети отнимают и прибавляют.",
         "Bolalar ayirishyapti va qo'shishyapti."
@@ -2640,6 +2714,7 @@
       "p": "verb",
       "st": "отня́ть",
       "tr": "ayirmoq",
+      "en": "to subtract, to take away",
       "a1": [
         "Отними от десяти четыре.",
         "O'ndan to'rtni ayir."
@@ -2695,6 +2770,7 @@
       "p": "verb",
       "st": "вычисля́ть",
       "tr": "hisoblamoq",
+      "en": "to calculate",
       "a1": [
         "Компьютер быстро вычисляет.",
         "Kompyuter tez hisoblaydi."
@@ -2746,6 +2822,7 @@
       "p": "verb",
       "st": "вы́числить",
       "tr": "hisoblab chiqmoq",
+      "en": "to calculate",
       "a1": [
         "Вычисли площадь комнаты.",
         "Xonaning maydonini hisoblab chiq."
@@ -2799,6 +2876,7 @@
       "p": "verb",
       "st": "взве́шивать",
       "tr": "tortmoq (tarozida)",
+      "en": "to weigh",
       "a1": [
         "Продавец взвешивает яблоки.",
         "Sotuvchi olmalarni tortyapti."
@@ -2850,6 +2928,7 @@
       "p": "verb",
       "st": "взве́сить",
       "tr": "tortib ko'rmoq (tarozida)",
+      "en": "to weigh",
       "a1": [
         "Взвесь, пожалуйста, мясо.",
         "Iltimos, go'shtni tortib ber."
@@ -2901,6 +2980,7 @@
       "p": "verb",
       "st": "равня́ться",
       "tr": "teng bo'lmoq",
+      "en": "to equal, to be equal (to)",
       "a1": [
         "Два плюс два равняется четырём.",
         "Ikki qo'shuv ikki to'rtga teng."
@@ -2952,6 +3032,7 @@
       "p": "verb",
       "st": "увели́чить",
       "tr": "oshirmoq, kattalashtirmoq",
+      "en": "to increase",
       "a1": [
         "Увеличь число на пять.",
         "Sonni beshga oshir."
@@ -3005,6 +3086,7 @@
       "p": "verb",
       "st": "уме́ньшить",
       "tr": "kamaytirmoq",
+      "en": "to decrease, to reduce",
       "a1": [
         "Уменьши число на два.",
         "Sonni ikkiga kamaytir."

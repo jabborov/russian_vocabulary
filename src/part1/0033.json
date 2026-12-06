@@ -10,6 +10,7 @@
       "g": "n",
       "st": "движе́ние",
       "tr": "harakat",
+      "en": "movement, motion",
       "a1": [
         "Движение — это жизнь.",
         "Harakat — bu hayot."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "шаг",
       "tr": "qadam",
+      "en": "step",
       "a1": [
         "Сделай шаг вперёд.",
         "Bir qadam oldinga yur."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "прыжо́к",
       "tr": "sakrash",
+      "en": "jump",
       "a1": [
         "Это был хороший прыжок.",
         "Bu yaxshi sakrash edi."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "ходьба́",
       "tr": "piyoda yurish",
+      "en": "walking",
       "a1": [
         "Ходьба полезна для здоровья.",
         "Piyoda yurish sog'liq uchun foydali."
@@ -141,6 +145,7 @@
       "p": "verb",
       "st": "ходи́ть",
       "tr": "yurmoq, bormoq",
+      "en": "to walk, to go (on foot)",
       "a1": [
         "Я хожу пешком.",
         "Men piyoda yuraman."
@@ -192,6 +197,7 @@
       "p": "verb",
       "st": "бе́гать",
       "tr": "yugurmoq",
+      "en": "to run (around)",
       "a1": [
         "Дети бегают в парке.",
         "Bolalar bog'da yugurishyapti."
@@ -243,6 +249,7 @@
       "p": "verb",
       "st": "бежа́ть",
       "tr": "yugurmoq (bir tomonga)",
+      "en": "to run (somewhere)",
       "a1": [
         "Куда ты бежишь?",
         "Qayerga yuguryapsan?"
@@ -294,6 +301,7 @@
       "p": "verb",
       "st": "пры́гать",
       "tr": "sakramoq",
+      "en": "to jump",
       "a1": [
         "Девочка прыгает.",
         "Qizcha sakrayapti."
@@ -345,6 +353,7 @@
       "p": "verb",
       "st": "пры́гнуть",
       "tr": "sakramoq",
+      "en": "to jump",
       "a1": [
         "Кошка прыгнула на стол.",
         "Mushuk stolga sakradi."
@@ -396,6 +405,7 @@
       "p": "verb",
       "st": "нести́",
       "tr": "ko'tarib bormoq, olib bormoq",
+      "en": "to carry",
       "a1": [
         "Я несу сумку.",
         "Men sumkani ko'tarib ketyapman."
@@ -447,6 +457,7 @@
       "p": "verb",
       "st": "входи́ть",
       "tr": "kirmoq",
+      "en": "to enter, to come in",
       "a1": [
         "Учитель входит в класс.",
         "O'qituvchi sinfga kiryapti."
@@ -500,6 +511,7 @@
       "p": "verb",
       "st": "войти́",
       "tr": "kirmoq",
+      "en": "to enter, to come in",
       "a1": [
         "Можно войти?",
         "Kirsam maylimi?"
@@ -553,6 +565,7 @@
       "p": "verb",
       "st": "вы́йти",
       "tr": "chiqmoq",
+      "en": "to go out, to exit",
       "a1": [
         "Он вышел из комнаты.",
         "U xonadan chiqdi."
@@ -606,6 +619,7 @@
       "p": "verb",
       "st": "подходи́ть",
       "tr": "yaqinlashmoq, yoniga kelmoq",
+      "en": "to approach, to come up",
       "a1": [
         "Собака подходит ко мне.",
         "It menga yaqinlashyapti."
@@ -657,6 +671,7 @@
       "p": "verb",
       "st": "подойти́",
       "tr": "yaqinlashmoq, yoniga kelmoq",
+      "en": "to approach, to come up",
       "a1": [
         "Подойди ко мне, пожалуйста.",
         "Iltimos, yonimga kel."
@@ -708,6 +723,7 @@
       "p": "verb",
       "st": "броса́ть",
       "tr": "otmoq, tashlamoq",
+      "en": "to throw",
       "a1": [
         "Мальчик бросает мяч.",
         "Bola to'p otyapti."
@@ -761,6 +777,7 @@
       "p": "verb",
       "st": "бро́сить",
       "tr": "otmoq, tashlamoq",
+      "en": "to throw",
       "a1": [
         "Брось мне мяч!",
         "Menga to'pni ot!"
@@ -812,6 +829,7 @@
       "p": "verb",
       "st": "пойма́ть",
       "tr": "tutib olmoq, ushlab olmoq",
+      "en": "to catch",
       "a1": [
         "Я поймал мяч!",
         "Men to'pni tutib oldim!"
@@ -863,6 +881,7 @@
       "p": "verb",
       "st": "па́дать",
       "tr": "yiqilmoq, tushmoq",
+      "en": "to fall",
       "a1": [
         "Листья падают осенью.",
         "Kuzda barglar tushadi."
@@ -914,6 +933,7 @@
       "p": "verb",
       "st": "упа́сть",
       "tr": "yiqilmoq, tushib ketmoq",
+      "en": "to fall",
       "a1": [
         "Ребёнок упал.",
         "Bola yiqildi."
@@ -965,6 +985,7 @@
       "p": "verb",
       "st": "поднима́ть",
       "tr": "ko'tarmoq",
+      "en": "to raise, to lift",
       "a1": [
         "Поднимайте руки!",
         "Qo'llaringizni ko'taring!"
@@ -1018,6 +1039,7 @@
       "p": "verb",
       "st": "подня́ть",
       "tr": "ko'tarmoq, yerdan olmoq",
+      "en": "to pick up, to lift",
       "a1": [
         "Он поднял ручку.",
         "U ruchkani yerdan oldi."
@@ -1069,6 +1091,7 @@
       "p": "verb",
       "st": "класть",
       "tr": "qo'ymoq (yotqizib)",
+      "en": "to put (lay down)",
       "a1": [
         "Я кладу книгу на стол.",
         "Men kitobni stolga qo'yaman."
@@ -1120,6 +1143,7 @@
       "p": "verb",
       "st": "положи́ть",
       "tr": "qo'ymoq (yotqizib)",
+      "en": "to put (lay down)",
       "a1": [
         "Положи ключи сюда.",
         "Kalitlarni bu yerga qo'y."
@@ -1171,6 +1195,7 @@
       "p": "verb",
       "st": "ста́вить",
       "tr": "qo'ymoq (tik qilib)",
+      "en": "to put (stand upright)",
       "a1": [
         "Я ставлю чашку на стол.",
         "Men piyolani stolga qo'yaman."
@@ -1222,6 +1247,7 @@
       "p": "verb",
       "st": "поста́вить",
       "tr": "qo'ymoq (tik qilib)",
+      "en": "to put (stand upright)",
       "a1": [
         "Поставь стул сюда.",
         "Stulni bu yerga qo'y."
@@ -1273,6 +1299,7 @@
       "p": "verb",
       "st": "брать",
       "tr": "olmoq",
+      "en": "to take",
       "a1": [
         "Я беру зонт.",
         "Men soyabonni olaman."
@@ -1326,6 +1353,7 @@
       "p": "verb",
       "st": "взять",
       "tr": "olmoq",
+      "en": "to take",
       "a1": [
         "Возьми эту книгу.",
         "Bu kitobni ol."
@@ -1379,6 +1407,7 @@
       "p": "verb",
       "st": "дава́ть",
       "tr": "bermoq",
+      "en": "to give",
       "a1": [
         "Мама даёт мне яблоко.",
         "Onam menga olma beryapti."
@@ -1432,6 +1461,7 @@
       "p": "verb",
       "st": "дать",
       "tr": "bermoq",
+      "en": "to give",
       "a1": [
         "Дай мне ручку, пожалуйста.",
         "Menga ruchkani ber, iltimos."
@@ -1485,6 +1515,7 @@
       "p": "verb",
       "st": "держа́ть",
       "tr": "ushlab turmoq",
+      "en": "to hold",
       "a1": [
         "Я держу ребёнка за руку.",
         "Men bolani qo'lidan ushlab turibman."
@@ -1546,6 +1577,7 @@
       "p": "verb",
       "st": "стоя́ть",
       "tr": "turmoq (tik turmoq)",
+      "en": "to stand",
       "a1": [
         "Он стоит у окна.",
         "U deraza yonida turibdi."
@@ -1607,6 +1639,7 @@
       "p": "verb",
       "st": "сиде́ть",
       "tr": "o'tirmoq",
+      "en": "to sit",
       "a1": [
         "Бабушка сидит на диване.",
         "Buvim divanda o'tiribdi."
@@ -1668,6 +1701,7 @@
       "p": "verb",
       "st": "лежа́ть",
       "tr": "yotmoq",
+      "en": "to lie",
       "a1": [
         "Книга лежит на столе.",
         "Kitob stol ustida yotibdi."
@@ -1729,6 +1763,7 @@
       "p": "verb",
       "st": "сесть",
       "tr": "o'tirmoq",
+      "en": "to sit down",
       "a1": [
         "Сядь, пожалуйста.",
         "O'tir, iltimos."
@@ -1782,6 +1817,7 @@
       "p": "verb",
       "st": "тяну́ть",
       "tr": "tortmoq",
+      "en": "to pull",
       "a1": [
         "Он тянет дверь.",
         "U eshikni tortyapti."
@@ -1835,6 +1871,7 @@
       "p": "verb",
       "st": "толка́ть",
       "tr": "itarmoq",
+      "en": "to push",
       "a1": [
         "Не толкай меня!",
         "Meni itarma!"
@@ -1888,6 +1925,7 @@
       "p": "verb",
       "st": "дви́гаться",
       "tr": "harakatlanmoq, qimirlamoq",
+      "en": "to move",
       "a1": [
         "Нужно больше двигаться.",
         "Ko'proq harakat qilish kerak."
@@ -1939,6 +1977,7 @@
       "p": "verb",
       "st": "де́лать",
       "tr": "qilmoq",
+      "en": "to do, to make",
       "a1": [
         "Что ты делаешь?",
         "Nima qilyapsan?"
@@ -1990,6 +2029,7 @@
       "p": "verb",
       "st": "сде́лать",
       "tr": "qilmoq, qilib bo'lmoq",
+      "en": "to do, to make",
       "a1": [
         "Я сделал это сам.",
         "Buni o'zim qildim."
@@ -2041,6 +2081,7 @@
       "p": "verb",
       "st": "тро́гать",
       "tr": "tegmoq, ushlamoq",
+      "en": "to touch",
       "a1": [
         "Не трогай мою сумку!",
         "Sumkamga tegma!"
@@ -2092,6 +2133,7 @@
       "p": "verb",
       "st": "маха́ть",
       "tr": "silkitmoq (qo'l silkitmoq)",
+      "en": "to wave",
       "a1": [
         "Дети машут рукой.",
         "Bolalar qo'l silkitishyapti."
@@ -2143,6 +2185,7 @@
       "p": "verb",
       "st": "пока́зывать",
       "tr": "ko'rsatmoq",
+      "en": "to show",
       "a1": [
         "Гид показывает город.",
         "Gid shaharni ko'rsatyapti."
@@ -2194,6 +2237,7 @@
       "p": "verb",
       "st": "показа́ть",
       "tr": "ko'rsatmoq",
+      "en": "to show",
       "a1": [
         "Покажи мне фото.",
         "Menga rasmni ko'rsat."
@@ -2245,6 +2289,7 @@
       "p": "verb",
       "st": "иска́ть",
       "tr": "qidirmoq, izlamoq",
+      "en": "to look for, to search",
       "a1": [
         "Я ищу ключи.",
         "Men kalitlarni qidiryapman."
@@ -2296,6 +2341,7 @@
       "p": "verb",
       "st": "найти́",
       "tr": "topmoq",
+      "en": "to find",
       "a1": [
         "Я нашёл ключи!",
         "Men kalitlarni topdim!"
@@ -2349,6 +2395,7 @@
       "p": "verb",
       "st": "опуска́ть",
       "tr": "tushirmoq",
+      "en": "to lower",
       "a1": [
         "Опускайте руки.",
         "Qo'llaringizni tushiring."
@@ -2402,6 +2449,7 @@
       "p": "verb",
       "st": "толкну́ть",
       "tr": "itarib yubormoq, turtib yubormoq",
+      "en": "to push, to shove",
       "a1": [
         "Он толкнул дверь.",
         "U eshikni itarib yubordi."
@@ -2453,6 +2501,7 @@
       "p": "verb",
       "st": "передава́ть",
       "tr": "uzatmoq, bermoq",
+      "en": "to pass, to hand",
       "a1": [
         "Я передаю тебе книгу.",
         "Men senga kitobni uzatyapman."
@@ -2504,6 +2553,7 @@
       "p": "verb",
       "st": "переда́ть",
       "tr": "uzatmoq, berib yubormoq",
+      "en": "to pass, to hand",
       "a1": [
         "Передай мне соль, пожалуйста.",
         "Iltimos, menga tuzni uzat."
@@ -2555,6 +2605,7 @@
       "p": "verb",
       "st": "отда́ть",
       "tr": "qaytarib bermoq, bermoq",
+      "en": "to give back, to hand over",
       "a1": [
         "Отдай мне мой телефон!",
         "Telefonimni menga qaytarib ber!"
@@ -2606,6 +2657,7 @@
       "p": "verb",
       "st": "пове́сить",
       "tr": "osmoq, ilmoq",
+      "en": "to hang (up)",
       "a1": [
         "Повесь куртку сюда.",
         "Kurtkani shu yerga il."
@@ -2657,6 +2709,7 @@
       "p": "adverb",
       "st": "вверх",
       "tr": "yuqoriga, tepaga",
+      "en": "up, upward",
       "a1": [
         "Посмотри вверх!",
         "Tepaga qara!"
@@ -2691,6 +2744,7 @@
       "p": "adverb",
       "st": "вниз",
       "tr": "pastga",
+      "en": "down, downward",
       "a1": [
         "Мяч катится вниз.",
         "To'p pastga dumalayapti."
@@ -2725,6 +2779,7 @@
       "p": "verb",
       "st": "ве́шать",
       "tr": "osmoq",
+      "en": "to hang (up)",
       "a1": [
         "Я вешаю куртку.",
         "Men kurtkani osyapman."
@@ -2776,6 +2831,7 @@
       "p": "verb",
       "st": "поверну́ться",
       "tr": "o'girilmoq, burilmoq",
+      "en": "to turn",
       "a1": [
         "Он повернулся ко мне.",
         "U menga o'girildi."
@@ -2829,6 +2885,7 @@
       "p": "verb",
       "st": "повора́чиваться",
       "tr": "o'girilmoq, aylanmoq",
+      "en": "to turn, to rotate",
       "a1": [
         "Колесо медленно поворачивается.",
         "G'ildirak sekin aylanyapti."
@@ -2880,6 +2937,7 @@
       "p": "verb",
       "st": "пря́тать",
       "tr": "yashirmoq",
+      "en": "to hide (something)",
       "a1": [
         "Он прячет подарок.",
         "U sovg'ani yashiryapti."
@@ -2931,6 +2989,7 @@
       "p": "verb",
       "st": "спря́тать",
       "tr": "yashirib qo'ymoq",
+      "en": "to hide (something)",
       "a1": [
         "Мама спрятала конфеты.",
         "Onam konfetlarni yashirib qo'ydi."
@@ -2982,6 +3041,7 @@
       "p": "verb",
       "st": "спря́таться",
       "tr": "yashirinmoq, berkinmoq",
+      "en": "to hide (oneself)",
       "a1": [
         "Мальчик спрятался за деревом.",
         "Bola daraxt ortiga yashirindi."
@@ -3033,6 +3093,7 @@
       "p": "verb",
       "st": "лезть",
       "tr": "tirmashmoq, tirmashib chiqmoq",
+      "en": "to climb",
       "a1": [
         "Кот лезет на дерево.",
         "Mushuk daraxtga tirmashyapti."
@@ -3084,6 +3145,7 @@
       "p": "verb",
       "st": "ла́зить",
       "tr": "tirmashib yurmoq",
+      "en": "to climb (around)",
       "a1": [
         "Дети лазят по деревьям.",
         "Bolalar daraxtlarga tirmashib yurishadi."
@@ -3135,6 +3197,7 @@
       "p": "verb",
       "st": "ползти́",
       "tr": "emaklamoq, o'rmalamoq",
+      "en": "to crawl",
       "a1": [
         "Малыш ползёт к маме.",
         "Chaqaloq onasiga qarab emaklayapti."
@@ -3186,6 +3249,7 @@
       "p": "verb",
       "st": "кати́ть",
       "tr": "dumalatmoq",
+      "en": "to roll",
       "a1": [
         "Мальчик катит мяч.",
         "Bola to'pni dumalatyapti."
@@ -3237,6 +3301,7 @@
       "p": "verb",
       "st": "бить",
       "tr": "urmoq",
+      "en": "to beat, to hit",
       "a1": [
         "Нельзя бить собаку.",
         "Itni urish mumkin emas."
@@ -3288,6 +3353,7 @@
       "p": "verb",
       "st": "ударя́ть",
       "tr": "urmoq, zarba bermoq",
+      "en": "to hit, to strike",
       "a1": [
         "Он ударяет по мячу.",
         "U to'pga zarba beryapti."
@@ -3339,6 +3405,7 @@
       "p": "verb",
       "st": "уда́рить",
       "tr": "urmoq, zarba bermoq",
+      "en": "to hit, to strike",
       "a1": [
         "Он ударил по столу.",
         "U stolni urdi."
@@ -3390,6 +3457,7 @@
       "p": "verb",
       "st": "потяну́ть",
       "tr": "tortmoq",
+      "en": "to pull",
       "a1": [
         "Потяни дверь на себя.",
         "Eshikni o'zingga tort."
@@ -3441,6 +3509,7 @@
       "p": "verb",
       "st": "тяну́ться",
       "tr": "cho'zilmoq, intilmoq",
+      "en": "to reach (for), to stretch",
       "a1": [
         "Ребёнок тянется к игрушке.",
         "Bola o'yinchoqqa cho'zilyapti."
@@ -3492,6 +3561,7 @@
       "p": "verb",
       "st": "крути́ть",
       "tr": "aylantirmoq, burmoq",
+      "en": "to turn, to twist",
       "a1": [
         "Он крутит руль.",
         "U rulni aylantiryapti."
@@ -3543,6 +3613,7 @@
       "p": "verb",
       "st": "кача́ть",
       "tr": "tebratmoq",
+      "en": "to rock, to swing",
       "a1": [
         "Мама качает ребёнка.",
         "Onam bolani tebratyapti."
@@ -3594,6 +3665,7 @@
       "p": "verb",
       "st": "кача́ться",
       "tr": "tebranmoq, chayqalmoq",
+      "en": "to sway, to swing",
       "a1": [
         "Дерево качается от ветра.",
         "Daraxt shamoldan tebranyapti."
@@ -3645,6 +3717,7 @@
       "p": "verb",
       "st": "наклоня́ться",
       "tr": "egilmoq",
+      "en": "to bend down, to lean",
       "a1": [
         "Он наклоняется к ребёнку.",
         "U bolaga egilyapti."
@@ -3696,6 +3769,7 @@
       "p": "verb",
       "st": "наклони́ться",
       "tr": "egilmoq",
+      "en": "to bend down, to lean",
       "a1": [
         "Она наклонилась и подняла ручку.",
         "U egilib ruchkani oldi."
@@ -3747,6 +3821,7 @@
       "p": "verb",
       "st": "поскользну́ться",
       "tr": "toyib ketmoq",
+      "en": "to slip",
       "a1": [
         "Я поскользнулся на льду.",
         "Men muzda toyib ketdim."
@@ -3798,6 +3873,7 @@
       "p": "verb",
       "st": "споткну́ться",
       "tr": "qoqilmoq",
+      "en": "to trip, to stumble",
       "a1": [
         "Он споткнулся о камень.",
         "U toshga qoqildi."
@@ -3849,6 +3925,7 @@
       "p": "verb",
       "st": "кида́ть",
       "tr": "otmoq, tashlamoq",
+      "en": "to throw, to toss",
       "a1": [
         "Дети кидают камни в реку.",
         "Bolalar daryoga tosh otyapti."
@@ -3902,6 +3979,7 @@
       "p": "verb",
       "st": "ки́нуть",
       "tr": "otmoq, tashlamoq",
+      "en": "to throw, to toss",
       "a1": [
         "Кинь мне мяч!",
         "Menga to'pni ot!"
@@ -3955,6 +4033,7 @@
       "p": "verb",
       "st": "хвата́ть",
       "tr": "ushlamoq, changallamoq",
+      "en": "to grab",
       "a1": [
         "Малыш хватает всё руками.",
         "Chaqaloq hamma narsani qo'li bilan ushlaydi."
@@ -4006,6 +4085,7 @@
       "p": "verb",
       "st": "схвати́ть",
       "tr": "ushlab olmoq",
+      "en": "to grab, to seize",
       "a1": [
         "Он схватил меня за руку.",
         "U qo'limdan ushlab oldi."
@@ -4057,6 +4137,7 @@
       "p": "verb",
       "st": "держа́ться",
       "tr": "ushlab turmoq",
+      "en": "to hold on",
       "a1": [
         "Держись за поручень!",
         "Tutqichdan ushlab tur!"
@@ -4108,6 +4189,7 @@
       "p": "verb",
       "st": "трясти́",
       "tr": "silkitmoq, qoqmoq",
+      "en": "to shake",
       "a1": [
         "Он трясёт дерево.",
         "U daraxtni silkityapti."
@@ -4159,6 +4241,7 @@
       "p": "verb",
       "st": "тащи́ть",
       "tr": "sudramoq, tortib bormoq",
+      "en": "to drag",
       "a1": [
         "Он тащит тяжёлый мешок.",
         "U og'ir qopni sudrayapti."
@@ -4210,6 +4293,7 @@
       "p": "verb",
       "st": "дви́гать",
       "tr": "surmoq, qimirlatmoq",
+      "en": "to move (something)",
       "a1": [
         "Мы двигаем стол.",
         "Biz stolni suryapmiz."
@@ -4261,6 +4345,7 @@
       "p": "verb",
       "st": "подви́нуть",
       "tr": "surib qo'ymoq",
+      "en": "to move (something), to shift",
       "a1": [
         "Подвинь стул, пожалуйста.",
         "Iltimos, stulni surib qo'y."
@@ -4313,6 +4398,7 @@
       "g": "m",
       "st": "поворо́т",
       "tr": "burilish",
+      "en": "turn, bend",
       "a1": [
         "За поворотом наш дом.",
         "Burilishdan keyin bizning uyimiz."
@@ -4346,6 +4432,7 @@
       "g": "n",
       "st": "паде́ние",
       "tr": "yiqilish, tushish",
+      "en": "fall",
       "a1": [
         "После падения болит нога.",
         "Yiqilishdan keyin oyoq og'riyapti."
@@ -4379,6 +4466,7 @@
       "g": "m",
       "st": "толчо́к",
       "tr": "turtki, turtish",
+      "en": "push, shove",
       "a1": [
         "Лёгкий толчок, и дверь открылась.",
         "Yengil turtki — va eshik ochildi."
@@ -4412,6 +4500,7 @@
       "g": "m",
       "st": "жест",
       "tr": "imo-ishora",
+      "en": "gesture",
       "a1": [
         "Он сделал странный жест.",
         "U g'alati imo-ishora qildi."
@@ -4445,6 +4534,7 @@
       "g": "f",
       "st": "по́за",
       "tr": "holat, poza",
+      "en": "pose, position",
       "a1": [
         "Сядь в удобную позу.",
         "Qulay holatda o'tir."
@@ -4477,6 +4567,7 @@
       "p": "verb",
       "st": "шевели́ться",
       "tr": "qimirlamoq",
+      "en": "to stir, to move",
       "a1": [
         "Не шевелись, я фотографирую!",
         "Qimirlama, men suratga olyapman!"
@@ -4528,6 +4619,7 @@
       "p": "verb",
       "st": "огляну́ться",
       "tr": "ortiga qaramoq",
+      "en": "to look back",
       "a1": [
         "Она оглянулась и улыбнулась.",
         "U ortiga qaradi va jilmaydi."
@@ -4579,6 +4671,7 @@
       "p": "verb",
       "st": "оберну́ться",
       "tr": "o'girilmoq",
+      "en": "to turn around",
       "a1": [
         "Я обернулся на голос.",
         "Men ovozga o'girildim."
@@ -4632,6 +4725,7 @@
       "p": "verb",
       "st": "сжать",
       "tr": "siqmoq, qismoq",
+      "en": "to squeeze, to clench",
       "a1": [
         "Он сжал кулак.",
         "U mushtini qisdi."
@@ -4683,6 +4777,7 @@
       "p": "verb",
       "st": "дёргать",
       "tr": "tortqilamoq",
+      "en": "to pull, to tug",
       "a1": [
         "Не дёргай кошку за хвост.",
         "Mushukning dumidan tortqilama."
@@ -4734,6 +4829,7 @@
       "p": "verb",
       "st": "махну́ть",
       "tr": "qo'l silkitmoq, siltamoq",
+      "en": "to wave",
       "a1": [
         "Он махнул мне рукой.",
         "U menga qo'l silkitdi."
@@ -4785,6 +4881,7 @@
       "p": "verb",
       "st": "кива́ть",
       "tr": "bosh irg'amoq",
+      "en": "to nod",
       "a1": [
         "Дедушка кивает и улыбается.",
         "Bobom bosh irg'ab jilmayyapti."
@@ -4836,6 +4933,7 @@
       "p": "verb",
       "st": "кивну́ть",
       "tr": "bosh irg'amoq",
+      "en": "to nod",
       "a1": [
         "Она кивнула мне.",
         "U menga bosh irg'adi."
@@ -4887,6 +4985,7 @@
       "p": "verb",
       "st": "хло́пать",
       "tr": "qarsak chalmoq, chapak chalmoq",
+      "en": "to clap",
       "a1": [
         "Зрители громко хлопают.",
         "Tomoshabinlar qattiq qarsak chalyapti."
@@ -4938,6 +5037,7 @@
       "p": "verb",
       "st": "урони́ть",
       "tr": "tushirib yubormoq",
+      "en": "to drop",
       "a1": [
         "Я уронил телефон.",
         "Men telefonni tushirib yubordim."
@@ -4989,6 +5089,7 @@
       "p": "verb",
       "st": "роня́ть",
       "tr": "tushirib yubormoq",
+      "en": "to drop",
       "a1": [
         "Он всё время роняет ключи.",
         "U doim kalitlarni tushirib yuboradi."
@@ -5040,6 +5141,7 @@
       "p": "adjective",
       "st": "ло́вкий",
       "tr": "chaqqon, epchil",
+      "en": "agile, nimble",
       "a1": [
         "Кошка очень ловкая.",
         "Mushuk juda chaqqon."
@@ -5072,22 +5174,26 @@
     "выходить": {
       "p": "verb",
       "st": "выходи́ть",
-      "tr": "chiqmoq"
+      "tr": "chiqmoq",
+      "en": "to go out, to exit"
     },
     "кидать": {
       "p": "verb",
       "st": "кида́ть",
-      "tr": "otmoq, tashlamoq"
+      "tr": "otmoq, tashlamoq",
+      "en": "to throw, to toss"
     },
     "потерять": {
       "p": "verb",
       "st": "потеря́ть",
-      "tr": "yo'qotmoq"
+      "tr": "yo'qotmoq",
+      "en": "to lose"
     },
     "встать": {
       "p": "verb",
       "st": "встать",
-      "tr": "turmoq"
+      "tr": "turmoq",
+      "en": "to stand up, to get up"
     }
   }
 }

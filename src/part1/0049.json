@@ -10,6 +10,7 @@
       "g": "f",
       "st": "нау́ка",
       "tr": "fan, ilm",
+      "en": "science",
       "a1": [
         "Я люблю науку.",
         "Men fanni yaxshi ko'raman."
@@ -43,6 +44,7 @@
       "g": "n",
       "st": "иссле́дование",
       "tr": "tadqiqot",
+      "en": "research, study",
       "a1": [
         "Это новое исследование.",
         "Bu yangi tadqiqot."
@@ -78,6 +80,7 @@
       "g": "m",
       "st": "иссле́дователь",
       "tr": "tadqiqotchi",
+      "en": "researcher",
       "a1": [
         "Исследователь работает в лаборатории.",
         "Tadqiqotchi laboratoriyada ishlaydi."
@@ -111,6 +114,7 @@
       "g": "m",
       "st": "экспериме́нт",
       "tr": "tajriba, eksperiment",
+      "en": "experiment",
       "a1": [
         "Эксперимент прошёл успешно.",
         "Tajriba muvaffaqiyatli o'tdi."
@@ -146,6 +150,7 @@
       "g": "f",
       "st": "лаборато́рия",
       "tr": "laboratoriya",
+      "en": "laboratory",
       "a1": [
         "Мы работаем в лаборатории.",
         "Biz laboratoriyada ishlaymiz."
@@ -179,6 +184,7 @@
       "g": "m",
       "st": "лабора́нт",
       "tr": "laborant",
+      "en": "lab assistant",
       "a1": [
         "Лаборант моет пробирки.",
         "Laborant probirkalarni yuvyapti."
@@ -212,6 +218,7 @@
       "g": "m",
       "st": "фи́зик",
       "tr": "fizik",
+      "en": "physicist",
       "a1": [
         "Мой дедушка был физиком.",
         "Bobom fizik edi."
@@ -245,6 +252,7 @@
       "g": "m",
       "st": "хи́мик",
       "tr": "kimyogar",
+      "en": "chemist",
       "a1": [
         "Химик делает опыт.",
         "Kimyogar tajriba qilyapti."
@@ -278,6 +286,7 @@
       "g": "m",
       "st": "био́лог",
       "tr": "biolog",
+      "en": "biologist",
       "a1": [
         "Биолог изучает растения.",
         "Biolog o'simliklarni o'rganadi."
@@ -311,6 +320,7 @@
       "g": "m",
       "st": "гене́тик",
       "tr": "genetik",
+      "en": "geneticist",
       "a1": [
         "Генетик изучает гены.",
         "Genetik genlarni o'rganadi."
@@ -344,6 +354,7 @@
       "g": "m",
       "st": "акаде́мик",
       "tr": "akademik",
+      "en": "academician",
       "a1": [
         "Он стал академиком.",
         "U akademik bo'ldi."
@@ -377,6 +388,7 @@
       "g": "m",
       "st": "изобрета́тель",
       "tr": "ixtirochi",
+      "en": "inventor",
       "a1": [
         "Эдисон — известный изобретатель.",
         "Edison — mashhur ixtirochi."
@@ -410,6 +422,7 @@
       "g": "f",
       "st": "тео́рия",
       "tr": "nazariya",
+      "en": "theory",
       "a1": [
         "Это интересная теория.",
         "Bu qiziqarli nazariya."
@@ -443,6 +456,7 @@
       "g": "f",
       "st": "гипо́теза",
       "tr": "gipoteza, faraz",
+      "en": "hypothesis",
       "a1": [
         "У учёного новая гипотеза.",
         "Olimning yangi farazi bor."
@@ -476,6 +490,7 @@
       "g": "n",
       "st": "откры́тие",
       "tr": "kashfiyot",
+      "en": "discovery",
       "a1": [
         "Это важное открытие.",
         "Bu muhim kashfiyot."
@@ -509,6 +524,7 @@
       "g": "n",
       "st": "изобрете́ние",
       "tr": "ixtiro",
+      "en": "invention",
       "a1": [
         "Телефон — великое изобретение.",
         "Telefon — buyuk ixtiro."
@@ -542,6 +558,7 @@
       "g": "n",
       "st": "доказа́тельство",
       "tr": "dalil, isbot",
+      "en": "proof, evidence",
       "a1": [
         "У нас есть доказательство.",
         "Bizda dalil bor."
@@ -575,6 +592,7 @@
       "g": "m",
       "st": "ана́лиз",
       "tr": "tahlil",
+      "en": "analysis",
       "a1": [
         "Анализ занял неделю.",
         "Tahlil bir hafta davom etdi."
@@ -608,6 +626,7 @@
       "g": "n",
       "st": "изуче́ние",
       "tr": "o'rganish",
+      "en": "study (studying)",
       "a1": [
         "Изучение космоса очень важно.",
         "Koinotni o'rganish juda muhim."
@@ -643,6 +662,7 @@
       "g": "n",
       "st": "наблюде́ние",
       "tr": "kuzatish",
+      "en": "observation",
       "a1": [
         "Он пишет наблюдения в тетрадь.",
         "U kuzatishlarni daftarga yozadi."
@@ -676,6 +696,7 @@
       "g": "f",
       "st": "прове́рка",
       "tr": "tekshirish, tekshiruv",
+      "en": "check, inspection",
       "a1": [
         "Проверка закончилась.",
         "Tekshiruv tugadi."
@@ -709,6 +730,7 @@
       "g": "m",
       "st": "ме́тод",
       "tr": "usul, metod",
+      "en": "method",
       "a1": [
         "Это новый метод.",
         "Bu yangi usul."
@@ -742,6 +764,7 @@
       "g": "f",
       "st": "моде́ль",
       "tr": "model",
+      "en": "model",
       "a1": [
         "Мы сделали модель атома.",
         "Biz atom modelini yasadik."
@@ -775,6 +798,7 @@
       "g": "m",
       "st": "образе́ц",
       "tr": "namuna",
+      "en": "sample",
       "a1": [
         "Дай мне образец воды.",
         "Menga suv namunasini ber."
@@ -808,6 +832,7 @@
       "g": "n",
       "st": "явле́ние",
       "tr": "hodisa",
+      "en": "phenomenon",
       "a1": [
         "Радуга — природное явление.",
         "Kamalak — tabiiy hodisa."
@@ -841,6 +866,7 @@
       "g": "m",
       "st": "проце́сс",
       "tr": "jarayon",
+      "en": "process",
       "a1": [
         "Это долгий процесс.",
         "Bu uzoq jarayon."
@@ -874,6 +900,7 @@
       "g": "f",
       "st": "структу́ра",
       "tr": "tuzilish, struktura",
+      "en": "structure",
       "a1": [
         "Мы изучаем структуру клетки.",
         "Biz hujayra tuzilishini o'rganyapmiz."
@@ -907,6 +934,7 @@
       "g": "f",
       "st": "та́йна",
       "tr": "sir",
+      "en": "mystery, secret",
       "a1": [
         "Природа полна тайн.",
         "Tabiat sirlarga to'la."
@@ -940,6 +968,7 @@
       "g": "f",
       "st": "конфере́нция",
       "tr": "konferensiya",
+      "en": "conference",
       "a1": [
         "Учёные едут на конференцию.",
         "Olimlar konferensiyaga ketyapti."
@@ -973,6 +1002,7 @@
       "g": "f",
       "st": "акаде́мия",
       "tr": "akademiya",
+      "en": "academy",
       "a1": [
         "Он работает в Академии наук.",
         "U Fanlar akademiyasida ishlaydi."
@@ -1006,6 +1036,7 @@
       "g": "f",
       "st": "Нобе́левская пре́мия",
       "tr": "Nobel mukofoti",
+      "en": "Nobel Prize",
       "a1": [
         "Она получила Нобелевскую премию.",
         "U Nobel mukofotini oldi."
@@ -1039,6 +1070,7 @@
       "g": "m",
       "st": "микроско́п",
       "tr": "mikroskop",
+      "en": "microscope",
       "a1": [
         "Смотри в микроскоп.",
         "Mikroskopga qara."
@@ -1072,6 +1104,7 @@
       "g": "f",
       "st": "проби́рка",
       "tr": "probirka",
+      "en": "test tube",
       "a1": [
         "В пробирке синяя вода.",
         "Probirkada ko'k suv bor."
@@ -1105,6 +1138,7 @@
       "g": "f",
       "st": "ко́лба",
       "tr": "kolba",
+      "en": "flask (lab)",
       "a1": [
         "Колба стоит на столе.",
         "Kolba stol ustida turibdi."
@@ -1138,6 +1172,7 @@
       "g": "f",
       "st": "лу́па",
       "tr": "lupa, kattalashtiruvchi oyna",
+      "en": "magnifying glass",
       "a1": [
         "Я смотрю через лупу.",
         "Men lupa orqali qarayapman."
@@ -1171,6 +1206,7 @@
       "g": "m",
       "st": "прибо́р",
       "tr": "asbob, uskuna",
+      "en": "device, instrument",
       "a1": [
         "Этот прибор очень точный.",
         "Bu asbob juda aniq."
@@ -1204,6 +1240,7 @@
       "g": "m",
       "st": "а́том",
       "tr": "atom",
+      "en": "atom",
       "a1": [
         "Всё состоит из атомов.",
         "Hamma narsa atomlardan iborat."
@@ -1237,6 +1274,7 @@
       "g": "f",
       "st": "моле́кула",
       "tr": "molekula",
+      "en": "molecule",
       "a1": [
         "Молекула воды очень маленькая.",
         "Suv molekulasi juda kichik."
@@ -1270,6 +1308,7 @@
       "g": "m",
       "st": "электро́н",
       "tr": "elektron",
+      "en": "electron",
       "a1": [
         "Электрон очень маленький.",
         "Elektron juda kichik."
@@ -1303,6 +1342,7 @@
       "g": "m",
       "st": "прото́н",
       "tr": "proton",
+      "en": "proton",
       "a1": [
         "В ядре есть протоны.",
         "Yadroda protonlar bor."
@@ -1336,6 +1376,7 @@
       "g": "n",
       "st": "ядро́",
       "tr": "yadro",
+      "en": "nucleus",
       "a1": [
         "У атома есть ядро.",
         "Atomning yadrosi bor."
@@ -1369,6 +1410,7 @@
       "g": "f",
       "st": "части́ца",
       "tr": "zarra, zarracha",
+      "en": "particle",
       "a1": [
         "Это очень маленькая частица.",
         "Bu juda kichik zarra."
@@ -1402,6 +1444,7 @@
       "g": "m",
       "st": "элеме́нт",
       "tr": "element",
+      "en": "element",
       "a1": [
         "Золото — химический элемент.",
         "Oltin — kimyoviy element."
@@ -1435,6 +1478,7 @@
       "g": "f",
       "st": "табли́ца Менделе́ева",
       "tr": "Mendeleyev jadvali",
+      "en": "periodic table",
       "a1": [
         "Учитель показал таблицу Менделеева.",
         "O'qituvchi Mendeleyev jadvalini ko'rsatdi."
@@ -1468,6 +1512,7 @@
       "g": "m",
       "st": "водоро́д",
       "tr": "vodorod",
+      "en": "hydrogen",
       "a1": [
         "Водород — лёгкий газ.",
         "Vodorod — yengil gaz."
@@ -1501,6 +1546,7 @@
       "g": "m",
       "st": "углеро́д",
       "tr": "uglerod",
+      "en": "carbon",
       "a1": [
         "Углерод есть в угле.",
         "Uglerod ko'mirda bor."
@@ -1534,6 +1580,7 @@
       "g": "f",
       "st": "щёлочь",
       "tr": "ishqor",
+      "en": "alkali",
       "a1": [
         "Мыло — это щёлочь.",
         "Sovun — bu ishqor."
@@ -1569,6 +1616,7 @@
       "g": "f",
       "st": "реа́кция",
       "tr": "reaksiya",
+      "en": "reaction",
       "a1": [
         "Началась быстрая реакция.",
         "Tez reaksiya boshlandi."
@@ -1602,6 +1650,7 @@
       "g": "f",
       "st": "фо́рмула",
       "tr": "formula",
+      "en": "formula",
       "a1": [
         "Формула воды — Н2О.",
         "Suvning formulasi — H2O."
@@ -1635,6 +1684,7 @@
       "g": "f",
       "st": "си́ла",
       "tr": "kuch",
+      "en": "force",
       "a1": [
         "Сила тянет вниз.",
         "Kuch pastga tortadi."
@@ -1668,6 +1718,7 @@
       "g": "f",
       "st": "ма́сса",
       "tr": "massa",
+      "en": "mass",
       "a1": [
         "Какая масса этого камня?",
         "Bu toshning massasi qancha?"
@@ -1701,6 +1752,7 @@
       "g": "n",
       "st": "тре́ние",
       "tr": "ishqalanish",
+      "en": "friction",
       "a1": [
         "Трение даёт тепло.",
         "Ishqalanish issiqlik beradi."
@@ -1734,6 +1786,7 @@
       "g": "m",
       "st": "магни́т",
       "tr": "magnit",
+      "en": "magnet",
       "a1": [
         "Магнит держит железо.",
         "Magnit temirni ushlaydi."
@@ -1767,6 +1820,7 @@
       "g": "n",
       "st": "магни́тное по́ле",
       "tr": "magnit maydoni",
+      "en": "magnetic field",
       "a1": [
         "У Земли есть магнитное поле.",
         "Yerning magnit maydoni bor."
@@ -1800,6 +1854,7 @@
       "g": "n",
       "st": "излуче́ние",
       "tr": "nurlanish",
+      "en": "radiation (emission)",
       "a1": [
         "Это излучение опасно.",
         "Bu nurlanish xavfli."
@@ -1833,6 +1888,7 @@
       "g": "f",
       "st": "радиа́ция",
       "tr": "radiatsiya",
+      "en": "radiation",
       "a1": [
         "Радиация очень опасна.",
         "Radiatsiya juda xavfli."
@@ -1866,6 +1922,7 @@
       "g": "m",
       "st": "ген",
       "tr": "gen",
+      "en": "gene",
       "a1": [
         "Цвет глаз зависит от генов.",
         "Ko'z rangi genlarga bog'liq."
@@ -1899,6 +1956,7 @@
       "g": "f",
       "st": "гене́тика",
       "tr": "genetika",
+      "en": "genetics",
       "a1": [
         "Генетика — молодая наука.",
         "Genetika — yosh fan."
@@ -1932,6 +1990,7 @@
       "g": "f",
       "st": "геоло́гия",
       "tr": "geologiya",
+      "en": "geology",
       "a1": [
         "Геология изучает камни.",
         "Geologiya toshlarni o'rganadi."
@@ -1965,6 +2024,7 @@
       "g": "m",
       "st": "органи́зм",
       "tr": "organizm",
+      "en": "organism",
       "a1": [
         "Каждый организм живой.",
         "Har bir organizm tirik."
@@ -1998,6 +2058,7 @@
       "g": "f",
       "st": "бакте́рия",
       "tr": "bakteriya",
+      "en": "bacterium",
       "a1": [
         "Бактерии очень маленькие.",
         "Bakteriyalar juda kichik."
@@ -2031,6 +2092,7 @@
       "g": "f",
       "st": "эволю́ция",
       "tr": "evolyutsiya",
+      "en": "evolution",
       "a1": [
         "Дарвин писал об эволюции.",
         "Darvin evolyutsiya haqida yozgan."
@@ -2064,6 +2126,7 @@
       "g": "m",
       "st": "фотоси́нтез",
       "tr": "fotosintez",
+      "en": "photosynthesis",
       "a1": [
         "Растениям нужен фотосинтез.",
         "O'simliklarga fotosintez kerak."
@@ -2097,6 +2160,7 @@
       "g": "m",
       "st": "прогре́сс",
       "tr": "taraqqiyot, progress",
+      "en": "progress",
       "a1": [
         "Наука даёт прогресс.",
         "Fan taraqqiyot beradi."
@@ -2130,6 +2194,7 @@
       "g": "m",
       "st": "ге́ний",
       "tr": "daho",
+      "en": "genius",
       "a1": [
         "Эйнштейн был гением.",
         "Eynshteyn daho edi."
@@ -2163,6 +2228,7 @@
       "g": "n",
       "st": "любопы́тство",
       "tr": "qiziquvchanlik",
+      "en": "curiosity",
       "a1": [
         "Любопытство помогает учёным.",
         "Qiziquvchanlik olimlarga yordam beradi."
@@ -2196,6 +2262,7 @@
       "g": "n",
       "st": "испыта́ние",
       "tr": "sinov",
+      "en": "test, trial",
       "a1": [
         "Испытание прошло хорошо.",
         "Sinov yaxshi o'tdi."
@@ -2229,6 +2296,7 @@
       "g": "m",
       "st": "нейтро́н",
       "tr": "neytron",
+      "en": "neutron",
       "a1": [
         "В ядре есть нейтроны.",
         "Yadroda neytronlar bor."
@@ -2262,6 +2330,7 @@
       "g": "f",
       "st": "зооло́гия",
       "tr": "zoologiya",
+      "en": "zoology",
       "a1": [
         "Зоология изучает животных.",
         "Zoologiya hayvonlarni o'rganadi."
@@ -2295,6 +2364,7 @@
       "g": "f",
       "st": "бота́ника",
       "tr": "botanika",
+      "en": "botany",
       "a1": [
         "Ботаника изучает растения.",
         "Botanika o'simliklarni o'rganadi."
@@ -2328,6 +2398,7 @@
       "g": "m",
       "st": "зако́н приро́ды",
       "tr": "tabiat qonuni",
+      "en": "law of nature",
       "a1": [
         "Это закон природы.",
         "Bu tabiat qonuni."
@@ -2361,6 +2432,7 @@
       "g": "m",
       "st": "нау́чный сотру́дник",
       "tr": "ilmiy xodim",
+      "en": "researcher (staff scientist)",
       "a1": [
         "Мама — научный сотрудник.",
         "Onam — ilmiy xodim."
@@ -2394,6 +2466,7 @@
       "g": "m",
       "st": "наблюда́тель",
       "tr": "kuzatuvchi",
+      "en": "observer",
       "a1": [
         "Наблюдатель записал результат.",
         "Kuzatuvchi natijani yozib oldi."
@@ -2427,6 +2500,7 @@
       "g": "n",
       "st": "ускоре́ние",
       "tr": "tezlanish",
+      "en": "acceleration",
       "a1": [
         "Физики измеряют ускорение.",
         "Fiziklar tezlanishni o'lchaydi."
@@ -2460,6 +2534,7 @@
       "g": "f",
       "st": "ско́рость све́та",
       "tr": "yorug'lik tezligi",
+      "en": "speed of light",
       "a1": [
         "Скорость света очень большая.",
         "Yorug'lik tezligi juda katta."
@@ -2493,6 +2568,7 @@
       "g": "m",
       "st": "реакти́в",
       "tr": "reaktiv, kimyoviy modda",
+      "en": "reagent",
       "a1": [
         "Не трогай этот реактив!",
         "Bu reaktivga tegma!"
@@ -2525,6 +2601,7 @@
       "p": "adjective",
       "st": "иссле́довательский",
       "tr": "tadqiqot, tadqiqotga oid",
+      "en": "research",
       "a1": [
         "Это исследовательский центр.",
         "Bu tadqiqot markazi."
@@ -2557,6 +2634,7 @@
       "p": "verb",
       "st": "эксперименти́ровать",
       "tr": "tajriba o'tkazmoq",
+      "en": "to experiment",
       "a1": [
         "Дети любят экспериментировать.",
         "Bolalar tajriba o'tkazishni yaxshi ko'radi."
@@ -2608,6 +2686,7 @@
       "p": "adjective",
       "st": "нау́чный",
       "tr": "ilmiy",
+      "en": "scientific",
       "a1": [
         "Он читает научный журнал.",
         "U ilmiy jurnal o'qiyapti."
@@ -2640,6 +2719,7 @@
       "p": "adjective",
       "st": "лаборато́рный",
       "tr": "laboratoriya, laboratoriyaga oid",
+      "en": "laboratory",
       "a1": [
         "Это лабораторная работа.",
         "Bu laboratoriya ishi."
@@ -2672,6 +2752,7 @@
       "p": "adjective",
       "st": "физи́ческий",
       "tr": "fizik, fizikaviy",
+      "en": "physical",
       "a1": [
         "Это физический закон.",
         "Bu fizika qonuni."
@@ -2704,6 +2785,7 @@
       "p": "adjective",
       "st": "биологи́ческий",
       "tr": "biologik",
+      "en": "biological",
       "a1": [
         "Это биологический процесс.",
         "Bu biologik jarayon."
@@ -2736,6 +2818,7 @@
       "p": "adjective",
       "st": "гениа́льный",
       "tr": "dahoona, ajoyib",
+      "en": "brilliant",
       "a1": [
         "Это гениальная идея!",
         "Bu dahoona g'oya!"
@@ -2768,6 +2851,7 @@
       "p": "adjective",
       "st": "магни́тный",
       "tr": "magnitli, magnit",
+      "en": "magnetic",
       "a1": [
         "Это магнитная доска.",
         "Bu magnitli doska."
@@ -2800,6 +2884,7 @@
       "p": "adjective",
       "st": "эксперимента́льный",
       "tr": "tajribaviy, eksperimental",
+      "en": "experimental",
       "a1": [
         "Это экспериментальный метод.",
         "Bu tajribaviy usul."
@@ -2832,6 +2917,7 @@
       "p": "verb",
       "st": "иссле́довать",
       "tr": "tadqiq qilmoq, o'rganmoq",
+      "en": "to research, to explore",
       "a1": [
         "Учёные исследуют океан.",
         "Olimlar okeanni tadqiq qilyapti."
@@ -2883,6 +2969,7 @@
       "p": "verb",
       "st": "изучи́ть",
       "tr": "o'rganib chiqmoq",
+      "en": "to study",
       "a1": [
         "Он изучил эту проблему.",
         "U bu muammoni o'rganib chiqdi."
@@ -2934,6 +3021,7 @@
       "p": "verb",
       "st": "наблюда́ть",
       "tr": "kuzatmoq",
+      "en": "to observe",
       "a1": [
         "Мы наблюдаем за звёздами.",
         "Biz yulduzlarni kuzatyapmiz."
@@ -2985,6 +3073,7 @@
       "p": "verb",
       "st": "дока́зывать",
       "tr": "isbotlamoq",
+      "en": "to prove",
       "a1": [
         "Он доказывает свою теорию.",
         "U o'z nazariyasini isbotlayapti."
@@ -3036,6 +3125,7 @@
       "p": "verb",
       "st": "доказа́ть",
       "tr": "isbotlamoq",
+      "en": "to prove",
       "a1": [
         "Учёный доказал гипотезу.",
         "Olim farazni isbotladi."
@@ -3087,6 +3177,7 @@
       "p": "verb",
       "st": "изобрета́ть",
       "tr": "ixtiro qilmoq",
+      "en": "to invent",
       "a1": [
         "Он любит изобретать.",
         "U ixtiro qilishni yaxshi ko'radi."
@@ -3138,6 +3229,7 @@
       "p": "verb",
       "st": "изобрести́",
       "tr": "ixtiro qilmoq",
+      "en": "to invent",
       "a1": [
         "Кто изобрёл радио?",
         "Radioni kim ixtiro qildi?"
@@ -3189,6 +3281,7 @@
       "p": "verb",
       "st": "анализи́ровать",
       "tr": "tahlil qilmoq",
+      "en": "to analyze",
       "a1": [
         "Она анализирует воду.",
         "U suvni tahlil qilyapti."
@@ -3240,6 +3333,7 @@
       "p": "verb",
       "st": "сравни́ть",
       "tr": "solishtirmoq, taqqoslamoq",
+      "en": "to compare",
       "a1": [
         "Сравни эти два образца.",
         "Bu ikki namunani solishtir."
@@ -3291,6 +3385,7 @@
       "p": "verb",
       "st": "обнару́живать",
       "tr": "aniqlamoq, topmoq",
+      "en": "to discover, to detect",
       "a1": [
         "Учёные обнаруживают новые виды.",
         "Olimlar yangi turlarni aniqlayapti."
@@ -3342,6 +3437,7 @@
       "p": "verb",
       "st": "обнару́жить",
       "tr": "aniqlamoq, topmoq",
+      "en": "to discover, to detect",
       "a1": [
         "Они обнаружили воду на Марсе.",
         "Ular Marsda suv topdi."
@@ -3393,6 +3489,7 @@
       "p": "verb",
       "st": "определя́ть",
       "tr": "aniqlamoq, belgilamoq",
+      "en": "to determine",
       "a1": [
         "Как определяют возраст камня?",
         "Toshning yoshi qanday aniqlanadi?"
@@ -3444,6 +3541,7 @@
       "p": "verb",
       "st": "определи́ть",
       "tr": "aniqlamoq, belgilamoq",
+      "en": "to determine",
       "a1": [
         "Мы определили температуру воды.",
         "Biz suvning haroratini aniqladik."

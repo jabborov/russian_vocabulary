@@ -10,6 +10,7 @@
       "g": "f",
       "st": "лепёшка",
       "tr": "non, lepyoshka",
+      "en": "flatbread",
       "a1": [
         "Бабушка печёт лепёшки в тандыре.",
         "Buvim tandirda non yopadi."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "паты́р",
       "tr": "patir non",
+      "en": "patyr (rich flatbread)",
       "a1": [
         "На свадьбу купили много патыров.",
         "To'yga ko'p patir non olishdi."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "катла́ма",
       "tr": "qatlama",
+      "en": "katlama (layered flatbread)",
       "a1": [
         "Мама испекла слоёную катламу.",
         "Onam qatlama pishirdi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "нары́н",
       "tr": "norin",
+      "en": "naryn (cold noodles with horse meat)",
       "a1": [
         "Нарын едят холодным.",
         "Norinni sovuq holda yeyishadi."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "чучва́ра",
       "tr": "chuchvara",
+      "en": "chuchvara (small dumplings)",
       "a1": [
         "Мы лепим чучвару вместе.",
         "Biz birga chuchvara tugyapmiz."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "димлама́",
       "tr": "dimlama",
+      "en": "dimlama (meat and vegetable stew)",
       "a1": [
         "Димлама готовится в казане.",
         "Dimlama qozonda tayyorlanadi."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "мастава́",
       "tr": "mastava",
+      "en": "mastava (rice soup)",
       "a1": [
         "На обед у нас мастава.",
         "Tushlikka bizda mastava."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "машху́рда",
       "tr": "moshxo'rda",
+      "en": "mashkhurda (mung bean soup)",
       "a1": [
         "Машхурда — суп с машем.",
         "Moshxo'rda — moshli sho'rva."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "до́лма",
       "tr": "do'lma",
+      "en": "dolma (stuffed vine leaves)",
       "a1": [
         "Долма — это мясо в листьях.",
         "Do'lma — barglarga o'ralgan go'sht."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "каза́н-кабо́б",
       "tr": "qozon kabob",
+      "en": "kazan kabob (meat and potatoes fried in a kazan)",
       "a1": [
         "Папа приготовил казан-кабоб.",
         "Dadam qozon kabob pishirdi."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "танды́р-кабо́б",
       "tr": "tandir kabob",
+      "en": "tandoor kabob",
       "a1": [
         "Тандыр-кабоб готовят несколько часов.",
         "Tandir kabobni bir necha soat pishirishadi."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "хану́м",
       "tr": "xonim (taom)",
+      "en": "khanum (steamed rolled dumpling)",
       "a1": [
         "Ханум похож на большие манты.",
         "Xonim katta mantiga o'xshaydi."
@@ -406,6 +418,7 @@
       "g": "f",
       "st": "каву́рма",
       "tr": "qovurma",
+      "en": "kavurma (fried meat)",
       "a1": [
         "Кавурма — жареное мясо.",
         "Qovurma — qovurilgan go'sht."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "хали́м",
       "tr": "halim",
+      "en": "halim (meat and wheat porridge)",
       "a1": [
         "Зимой мы едим горячий халим.",
         "Qishda biz issiq halim yeymiz."
@@ -472,6 +486,7 @@
       "g": "f",
       "st": "гу́мма",
       "tr": "gumma",
+      "en": "gumma (fried pie)",
       "a1": [
         "Гумму продают на базаре.",
         "Gummani bozorda sotishadi."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "хасы́п",
       "tr": "hasib",
+      "en": "khasyp (homemade sausage)",
       "a1": [
         "Хасып — домашняя колбаса.",
         "Hasib — uy kolbasasi."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "шиви́т-оши́",
       "tr": "shivit oshi",
+      "en": "shivit oshi (green dill noodles)",
       "a1": [
         "Шивит-оши — зелёный лагман.",
         "Shivit oshi — yashil lag'mon."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "шавля́",
       "tr": "shavla",
+      "en": "shavlya (rice dish, soupy pilaf)",
       "a1": [
         "Шавля похожа на жидкий плов.",
         "Shavla suyuq oshga o'xshaydi."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "туху́м-бара́к",
       "tr": "tuxum barak",
+      "en": "tukhum barak (egg dumplings)",
       "a1": [
         "Тухум-барак готовят в Хорезме.",
         "Tuxum barakni Xorazmda tayyorlashadi."
@@ -637,6 +656,7 @@
       "g": "m",
       "st": "чало́п",
       "tr": "chalop",
+      "en": "chalop (cold yogurt soup)",
       "a1": [
         "Летом приятно есть холодный чалоп.",
         "Yozda sovuq chalop yeyish yoqimli."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "ачичу́к",
       "tr": "achchiq-chuchuk",
+      "en": "achichuk (tomato and onion salad)",
       "a1": [
         "К плову подают ачичук.",
         "Oshga achchiq-chuchuk tortiladi."
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "сумаля́к",
       "tr": "sumalak",
+      "en": "sumalak (wheat sprout pudding)",
       "a1": [
         "Сумаляк варят на Навруз.",
         "Sumalakni Navro'zda pishirishadi."
@@ -736,6 +758,7 @@
       "g": "m",
       "st": "бешба́рмак",
       "tr": "beshbarmoq",
+      "en": "beshbarmak (meat and noodle dish)",
       "a1": [
         "Бешбармак едят руками.",
         "Beshbarmoqni qo'l bilan yeyishadi."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "чебуре́к",
       "tr": "cheburek",
+      "en": "chebureki (fried meat turnover)",
       "a1": [
         "Я купил горячий чебурек.",
         "Men issiq cheburek sotib oldim."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "беля́ш",
       "tr": "belyash",
+      "en": "belyash (fried meat pie)",
       "a1": [
         "Беляш жарят в масле.",
         "Belyashni yog'da qovurishadi."
@@ -835,6 +860,7 @@
       "g": "m",
       "st": "борщ",
       "tr": "borsh",
+      "en": "borscht",
       "a1": [
         "Мама варит красный борщ.",
         "Onam qizil borsh pishiryapti."
@@ -868,6 +894,7 @@
       "g": "pl",
       "st": "щи",
       "tr": "shchi (karam sho'rvasi)",
+      "en": "shchi (cabbage soup)",
       "a1": [
         "Щи варят из капусты.",
         "Shchi karamdan pishiriladi."
@@ -901,6 +928,7 @@
       "g": "f",
       "st": "соля́нка",
       "tr": "solyanka",
+      "en": "solyanka (thick meat soup)",
       "a1": [
         "Солянка — густой мясной суп.",
         "Solyanka — quyuq go'shtli sho'rva."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "рассо́льник",
       "tr": "rassolnik",
+      "en": "rassolnik (pickle soup)",
       "a1": [
         "Рассольник варят с огурцами.",
         "Rassolnikni tuzlangan bodring bilan pishirishadi."
@@ -967,6 +996,7 @@
       "g": "f",
       "st": "уха́",
       "tr": "baliq sho'rva",
+      "en": "fish soup",
       "a1": [
         "Папа сварил уху на реке.",
         "Dadam daryo bo'yida baliq sho'rva pishirdi."
@@ -1000,6 +1030,7 @@
       "g": "f",
       "st": "окро́шка",
       "tr": "okroshka",
+      "en": "okroshka (cold kvass soup)",
       "a1": [
         "Летом мы едим окрошку.",
         "Yozda biz okroshka yeymiz."
@@ -1033,6 +1064,7 @@
       "g": "pl",
       "st": "блины́",
       "tr": "quymoq, blinlar",
+      "en": "pancakes, blini",
       "a1": [
         "Бабушка печёт блины.",
         "Buvim quymoq pishiryapti."
@@ -1066,6 +1098,7 @@
       "g": "pl",
       "st": "варе́ники",
       "tr": "vareniki",
+      "en": "vareniki (boiled dumplings)",
       "a1": [
         "Вареники бывают с картошкой.",
         "Varenikilar kartoshkali bo'ladi."
@@ -1099,6 +1132,7 @@
       "g": "pl",
       "st": "сы́рники",
       "tr": "sirniki, tvorogli quymoq",
+      "en": "cottage cheese pancakes",
       "a1": [
         "На завтрак были сырники.",
         "Nonushtaga sirniki bor edi."
@@ -1132,6 +1166,7 @@
       "g": "pl",
       "st": "дра́ники",
       "tr": "draniki (kartoshka quymog'i)",
+      "en": "potato pancakes",
       "a1": [
         "Драники делают из картошки.",
         "Draniki kartoshkadan qilinadi."
@@ -1165,6 +1200,7 @@
       "g": "pl",
       "st": "голубцы́",
       "tr": "karam do'lma",
+      "en": "cabbage rolls",
       "a1": [
         "Голубцы — это мясо в капусте.",
         "Karam do'lma — karamga o'ralgan go'sht."
@@ -1198,6 +1234,7 @@
       "g": "pl",
       "st": "тефте́ли",
       "tr": "tefteli",
+      "en": "meatballs",
       "a1": [
         "Дети любят тефтели с рисом.",
         "Bolalar guruchli teftelini yaxshi ko'rishadi."
@@ -1231,6 +1268,7 @@
       "g": "m",
       "st": "бефстро́ганов",
       "tr": "befstroganov",
+      "en": "beef stroganoff",
       "a1": [
         "Бефстроганов готовят из говядины.",
         "Befstroganov mol go'shtidan tayyorlanadi."
@@ -1264,6 +1302,7 @@
       "g": "f",
       "st": "запека́нка",
       "tr": "zapekanka",
+      "en": "casserole, bake",
       "a1": [
         "Внук любит творожную запеканку.",
         "Nevara tvorogli zapekankani yaxshi ko'radi."
@@ -1297,6 +1336,7 @@
       "g": "m",
       "st": "пирожо́к",
       "tr": "pirojki",
+      "en": "pie, pirozhok",
       "a1": [
         "Я съел пирожок с капустой.",
         "Men karamli pirojki yedim."
@@ -1330,6 +1370,7 @@
       "g": "m",
       "st": "холоде́ц",
       "tr": "xolodets",
+      "en": "aspic, jellied meat",
       "a1": [
         "Холодец едят зимой.",
         "Xolodetsni qishda yeyishadi."
@@ -1365,6 +1406,7 @@
       "g": "m",
       "st": "сту́день",
       "tr": "xolodets",
+      "en": "jellied meat, aspic",
       "a1": [
         "Студень стоит в холодильнике.",
         "Xolodets muzlatgichda turibdi."
@@ -1400,6 +1442,7 @@
       "g": "m",
       "st": "винегре́т",
       "tr": "vinegret",
+      "en": "vinaigrette salad (beet salad)",
       "a1": [
         "Винегрет делают из свёклы.",
         "Vinegret lavlagidan qilinadi."
@@ -1433,6 +1476,7 @@
       "g": "m",
       "st": "оливье́",
       "tr": "olivye salati",
+      "en": "Olivier salad",
       "a1": [
         "Оливье готовят на Новый год.",
         "Olivyeni Yangi yilga tayyorlashadi."
@@ -1466,6 +1510,7 @@
       "g": "f",
       "st": "селёдка под шу́бой",
       "tr": "\"po'stin ostidagi seld\" salati",
+      "en": "herring under a fur coat (layered salad)",
       "a1": [
         "Мама сделала селёдку под шубой.",
         "Onam \"po'stin ostidagi seld\" salatini qildi."
@@ -1499,6 +1544,7 @@
       "g": "m",
       "st": "кисе́ль",
       "tr": "kisel",
+      "en": "kissel (fruit jelly drink)",
       "a1": [
         "Бабушка сварила вишнёвый кисель.",
         "Buvim olchali kisel pishirdi."
@@ -1532,6 +1578,7 @@
       "g": "m",
       "st": "морс",
       "tr": "mors",
+      "en": "mors (berry drink)",
       "a1": [
         "Клюквенный морс очень полезный.",
         "Klyukva morsi juda foydali."
@@ -1565,6 +1612,7 @@
       "g": "m",
       "st": "курдю́к",
       "tr": "dumba",
+      "en": "sheep tail fat",
       "a1": [
         "Для плова нужен курдюк.",
         "Osh uchun dumba kerak."
@@ -1598,6 +1646,7 @@
       "g": "n",
       "st": "хло́пковое ма́сло",
       "tr": "paxta yog'i",
+      "en": "cottonseed oil",
       "a1": [
         "Плов готовят на хлопковом масле.",
         "Oshni paxta yog'ida pishirishadi."
@@ -1631,6 +1680,7 @@
       "g": "m",
       "st": "зирва́к",
       "tr": "zirvak",
+      "en": "zirvak (pilaf base of meat, onion and carrot)",
       "a1": [
         "Сначала готовят зирвак.",
         "Avval zirvak tayyorlanadi."
@@ -1664,6 +1714,7 @@
       "g": "f",
       "st": "зира́",
       "tr": "zira",
+      "en": "cumin",
       "a1": [
         "Добавь в плов немного зиры.",
         "Oshga ozroq zira qo'sh."
@@ -1697,6 +1748,7 @@
       "g": "m",
       "st": "барба́рис",
       "tr": "zirk",
+      "en": "barberry",
       "a1": [
         "Барбарис кладут в плов.",
         "Zirkni oshga solishadi."
@@ -1730,6 +1782,7 @@
       "g": "m",
       "st": "кунжу́т",
       "tr": "kunjut",
+      "en": "sesame",
       "a1": [
         "Лепёшку посыпают кунжутом.",
         "Nonga kunjut sepiladi."
@@ -1763,6 +1816,7 @@
       "g": "m",
       "st": "рейха́н",
       "tr": "rayhon",
+      "en": "basil",
       "a1": [
         "Рейхан очень хорошо пахнет.",
         "Rayhon juda yaxshi hid taratadi."
@@ -1796,6 +1850,7 @@
       "g": "f",
       "st": "пря́ность",
       "tr": "ziravor, xushbo'y ziravor",
+      "en": "spice",
       "a1": [
         "Восточные пряности очень ароматные.",
         "Sharq ziravorlari juda xushbo'y."
@@ -1831,6 +1886,7 @@
       "g": "n",
       "st": "те́сто",
       "tr": "xamir",
+      "en": "dough",
       "a1": [
         "Мама делает тесто для мантов.",
         "Onam manti uchun xamir qilyapti."
@@ -1864,6 +1920,7 @@
       "g": "f",
       "st": "начи́нка",
       "tr": "ichi, qiyma (ichiga solinadigan)",
+      "en": "filling, stuffing",
       "a1": [
         "Начинка для самсы — мясо и лук.",
         "Somsaning ichi — go'sht va piyoz."
@@ -1897,6 +1954,7 @@
       "g": "f",
       "st": "лапша́",
       "tr": "lag'mon xamiri, ugra",
+      "en": "noodles",
       "a1": [
         "Лапшу для лагмана тянут руками.",
         "Lag'mon xamirini qo'l bilan cho'zishadi."
@@ -1930,6 +1988,7 @@
       "g": "m",
       "st": "бульо́н",
       "tr": "sho'rva suvi, bulon",
+      "en": "broth",
       "a1": [
         "Куриный бульон очень полезный.",
         "Tovuq bulyoni juda foydali."
@@ -1963,6 +2022,7 @@
       "g": "m",
       "st": "танды́р",
       "tr": "tandir",
+      "en": "tandoor (clay oven)",
       "a1": [
         "Во дворе стоит тандыр.",
         "Hovlida tandir turibdi."
@@ -1996,6 +2056,7 @@
       "g": "m",
       "st": "ляга́н",
       "tr": "lagan",
+      "en": "lagan (large serving platter)",
       "a1": [
         "Плов подают на лягане.",
         "Oshni laganda tortishadi."
@@ -2029,6 +2090,7 @@
       "g": "f",
       "st": "мантова́рка",
       "tr": "mantiqasqon",
+      "en": "steamer (for manti)",
       "a1": [
         "Манты варят в мантоварке.",
         "Mantini mantiqasqonda pishirishadi."
@@ -2062,6 +2124,7 @@
       "g": "m",
       "st": "ошпа́з",
       "tr": "oshpaz",
+      "en": "oshpaz (pilaf chef)",
       "a1": [
         "Ошпаз готовит плов на свадьбу.",
         "Oshpaz to'yga osh damlayapti."
@@ -2095,6 +2158,7 @@
       "g": "m",
       "st": "кулина́р",
       "tr": "pazanda",
+      "en": "cook, culinary expert",
       "a1": [
         "Моя тётя — хороший кулинар.",
         "Xolam — yaxshi pazanda."
@@ -2128,6 +2192,7 @@
       "g": "f",
       "st": "кулина́рия",
       "tr": "pazandachilik; kulinariya do'koni",
+      "en": "cookery; deli",
       "a1": [
         "Она любит кулинарию.",
         "U pazandachilikni yaxshi ko'radi."
@@ -2161,6 +2226,7 @@
       "g": "n",
       "st": "национа́льное блю́до",
       "tr": "milliy taom",
+      "en": "national dish",
       "a1": [
         "Плов — наше национальное блюдо.",
         "Osh — bizning milliy taomimiz."
@@ -2194,6 +2260,7 @@
       "g": "n",
       "st": "пе́рвое блю́до",
       "tr": "birinchi taom, suyuq ovqat",
+      "en": "first course",
       "a1": [
         "На первое блюдо — суп.",
         "Birinchi taomga — sho'rva."
@@ -2227,6 +2294,7 @@
       "g": "n",
       "st": "второ́е блю́до",
       "tr": "ikkinchi taom, quyuq ovqat",
+      "en": "main course",
       "a1": [
         "На второе блюдо будет плов.",
         "Ikkinchi taomga osh bo'ladi."
@@ -2259,6 +2327,7 @@
       "p": "adjective",
       "st": "кулина́рный",
       "tr": "pazandalik, kulinariya",
+      "en": "culinary, cooking",
       "a1": [
         "Я смотрю кулинарную передачу.",
         "Men pazandalik ko'rsatuvini ko'ryapman."
@@ -2291,6 +2360,7 @@
       "p": "adjective",
       "st": "навари́стый",
       "tr": "quyuq, to'yimli (sho'rva)",
+      "en": "rich (of broth)",
       "a1": [
         "Шурпа получилась наваристая.",
         "Sho'rva quyuq bo'ldi."
@@ -2323,6 +2393,7 @@
       "p": "adjective",
       "st": "рассы́пчатый",
       "tr": "ochiq-sochiq, bir-biriga yopishmagan",
+      "en": "fluffy, crumbly",
       "a1": [
         "Рис в плове рассыпчатый.",
         "Oshdagi guruch ochiq-sochiq."
@@ -2355,6 +2426,7 @@
       "p": "adjective",
       "st": "слоёный",
       "tr": "qatlamali",
+      "en": "flaky, layered",
       "a1": [
         "Я люблю слоёную самсу.",
         "Men qatlamali somsani yaxshi ko'raman."
@@ -2387,6 +2459,7 @@
       "p": "adjective",
       "st": "печёный",
       "tr": "pishirilgan (tandirda, pechda)",
+      "en": "baked",
       "a1": [
         "Мы ели печёную тыкву.",
         "Biz pishirilgan oshqovoq yedik."
@@ -2419,6 +2492,7 @@
       "p": "adjective",
       "st": "тушёный",
       "tr": "dimlangan",
+      "en": "stewed",
       "a1": [
         "Это тушёные овощи.",
         "Bu dimlangan sabzavotlar."
@@ -2451,6 +2525,7 @@
       "p": "adjective",
       "st": "отварно́й",
       "tr": "qaynatilgan",
+      "en": "boiled",
       "a1": [
         "Я ем отварное мясо.",
         "Men qaynatilgan go'sht yeyman."
@@ -2483,6 +2558,7 @@
       "p": "adjective",
       "st": "хрустя́щий",
       "tr": "qarsildoq",
+      "en": "crispy, crunchy",
       "a1": [
         "Лепёшка тёплая и хрустящая.",
         "Non iliq va qarsildoq."
@@ -2515,6 +2591,7 @@
       "p": "verb",
       "st": "запе́чь",
       "tr": "pechda pishirib qo'ymoq",
+      "en": "to bake",
       "a1": [
         "Бабушка запекла тыкву.",
         "Buvim oshqovoqni pechda pishirdi."
@@ -2566,6 +2643,7 @@
       "p": "verb",
       "st": "маринова́ть",
       "tr": "marinadlamoq",
+      "en": "to marinate",
       "a1": [
         "Папа маринует мясо для шашлыка.",
         "Dadam kabob uchun go'shtni marinadlayapti."
@@ -2617,6 +2695,7 @@
       "p": "verb",
       "st": "замаринова́ть",
       "tr": "marinadlab qo'ymoq",
+      "en": "to marinate",
       "a1": [
         "Я замариновал мясо вечером.",
         "Men go'shtni kechqurun marinadladim."
@@ -2668,6 +2747,7 @@
       "p": "verb",
       "st": "томи́ть",
       "tr": "dimlamoq",
+      "en": "to simmer, to braise",
       "a1": [
         "Плов томят под крышкой.",
         "Oshni qopqoq ostida dimlashadi."
@@ -2719,6 +2799,7 @@
       "p": "verb",
       "st": "заме́шивать",
       "tr": "qormoq (xamir)",
+      "en": "to knead",
       "a1": [
         "Бабушка замешивает тесто.",
         "Buvim xamir qoryapti."
@@ -2770,6 +2851,7 @@
       "p": "verb",
       "st": "замеси́ть",
       "tr": "qorib qo'ymoq (xamir)",
+      "en": "to knead",
       "a1": [
         "Мама замесила тесто для лепёшек.",
         "Onam non uchun xamir qordi."
@@ -2821,6 +2903,7 @@
       "p": "verb",
       "st": "раска́тывать",
       "tr": "yoymoq (xamir)",
+      "en": "to roll out",
       "a1": [
         "Сестра раскатывает тесто.",
         "Opam xamir yoyyapti."
@@ -2872,6 +2955,7 @@
       "p": "verb",
       "st": "раската́ть",
       "tr": "yoyib qo'ymoq (xamir)",
+      "en": "to roll out",
       "a1": [
         "Я раскатал тесто тонко.",
         "Men xamirni yupqa qilib yoydim."
@@ -2923,6 +3007,7 @@
       "p": "verb",
       "st": "обжа́ривать",
       "tr": "qovurmoq",
+      "en": "to fry, to brown",
       "a1": [
         "Ошпаз обжаривает мясо.",
         "Oshpaz go'shtni qovuryapti."
@@ -2974,6 +3059,7 @@
       "p": "verb",
       "st": "обжа́рить",
       "tr": "qovurib olmoq",
+      "en": "to fry, to brown",
       "a1": [
         "Сначала обжарь лук.",
         "Avval piyozni qovurib ol."
@@ -3025,6 +3111,7 @@
       "p": "verb",
       "st": "слепи́ть",
       "tr": "tugib bo'lmoq",
+      "en": "to make (dumplings), to shape",
       "a1": [
         "Мы слепили сто пельменей.",
         "Biz yuzta chuchvara tugdik."
@@ -3078,6 +3165,7 @@
       "p": "verb",
       "st": "фарширова́ть",
       "tr": "qiyma bilan to'ldirmoq",
+      "en": "to stuff",
       "a1": [
         "Мама фарширует перец мясом.",
         "Onam qalampirni go'sht bilan to'ldiryapti."
@@ -3130,6 +3218,7 @@
       "g": "m",
       "st": "у́тренний плов",
       "tr": "nahor osh",
+      "en": "morning pilaf",
       "a1": [
         "Утренний плов едят рано утром.",
         "Nahor oshni erta tongda yeyishadi."
@@ -3163,6 +3252,7 @@
       "g": "m",
       "st": "сва́дебный плов",
       "tr": "to'y oshi",
+      "en": "wedding pilaf",
       "a1": [
         "Свадебный плов готовят в большом казане.",
         "To'y oshini katta qozonda damlashadi."
@@ -3196,6 +3286,7 @@
       "g": "m",
       "st": "мампа́р",
       "tr": "mampar",
+      "en": "mampar (dough-piece soup)",
       "a1": [
         "Мампар — суп с кусочками теста.",
         "Mampar — xamir bo'lakchali sho'rva."
@@ -3229,6 +3320,7 @@
       "g": "f",
       "st": "угра́",
       "tr": "ugra",
+      "en": "ugra (thin homemade noodles)",
       "a1": [
         "Бабушка режет тонкую угру.",
         "Buvim ingichka ugra kesyapti."
@@ -3262,6 +3354,7 @@
       "g": "m",
       "st": "лю́ля-кеба́б",
       "tr": "lula kabob",
+      "en": "lula kebab",
       "a1": [
         "Люля-кебаб делают из фарша.",
         "Lula kabob qiymadan qilinadi."
@@ -3295,6 +3388,7 @@
       "g": "m",
       "st": "курт",
       "tr": "qurt",
+      "en": "kurt (dried salty cheese balls)",
       "a1": [
         "Дети любят солёный курт.",
         "Bolalar sho'r qurtni yaxshi ko'rishadi."
@@ -3328,6 +3422,7 @@
       "g": "f",
       "st": "чакка́",
       "tr": "chakki",
+      "en": "chakka (strained yogurt)",
       "a1": [
         "Чакку едят с зеленью.",
         "Chakkini ko'katlar bilan yeyishadi."
@@ -3361,6 +3456,7 @@
       "g": "f",
       "st": "гре́чневая ка́ша",
       "tr": "grechka bo'tqasi",
+      "en": "buckwheat porridge",
       "a1": [
         "Я ем гречневую кашу с молоком.",
         "Men grechka bo'tqasini sut bilan yeyman."
@@ -3394,6 +3490,7 @@
       "g": "f",
       "st": "ма́нная ка́ша",
       "tr": "manniy bo'tqa",
+      "en": "semolina porridge",
       "a1": [
         "Детям варят манную кашу.",
         "Bolalarga manniy bo'tqa pishirishadi."
@@ -3427,6 +3524,7 @@
       "g": "m",
       "st": "свеко́льник",
       "tr": "lavlagi sho'rvasi",
+      "en": "beet soup",
       "a1": [
         "Свекольник едят холодным.",
         "Lavlagi sho'rvasini sovuq yeyishadi."
@@ -3460,6 +3558,7 @@
       "g": "f",
       "st": "ква́шеная капу́ста",
       "tr": "tuzlangan karam",
+      "en": "sauerkraut",
       "a1": [
         "Бабушка делает квашеную капусту.",
         "Buvim karam tuzlaydi."
@@ -3493,6 +3592,7 @@
       "g": "f",
       "st": "жа́реная карто́шка",
       "tr": "qovurilgan kartoshka",
+      "en": "fried potatoes",
       "a1": [
         "Я люблю жареную картошку.",
         "Men qovurilgan kartoshkani yaxshi ko'raman."
@@ -3526,6 +3626,7 @@
       "g": "m",
       "st": "тмин",
       "tr": "zira (tmin)",
+      "en": "caraway",
       "a1": [
         "Тмин кладут в хлеб.",
         "Tminni nonga solishadi."
@@ -3558,6 +3659,7 @@
       "p": "adjective",
       "st": "фарширо́ванный",
       "tr": "qiyma solingan, to'ldirilgan",
+      "en": "stuffed",
       "a1": [
         "Мы ели фаршированный перец.",
         "Biz qiyma solingan qalampir yedik."
@@ -3590,6 +3692,7 @@
       "p": "verb",
       "st": "отвари́ть",
       "tr": "qaynatib pishirmoq",
+      "en": "to boil",
       "a1": [
         "Мама отварила картошку.",
         "Onam kartoshkani qaynatib pishirdi."

@@ -10,6 +10,7 @@
       "g": "m",
       "st": "автомоби́ль",
       "tr": "avtomobil",
+      "en": "car, automobile",
       "a1": [
         "У нас новый автомобиль.",
         "Bizda yangi avtomobil bor."
@@ -44,6 +45,7 @@
       "p": "adjective",
       "st": "легково́й",
       "tr": "yengil (avtomobil)",
+      "en": "passenger (car)",
       "a1": [
         "Это легковой автомобиль.",
         "Bu yengil avtomobil."
@@ -76,6 +78,7 @@
       "p": "adjective",
       "st": "автомоби́льный",
       "tr": "avtomobil, avtomobilga oid",
+      "en": "car, automotive",
       "a1": [
         "Это автомобильная дорога.",
         "Bu avtomobil yo'li."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "грузови́к",
       "tr": "yuk mashinasi",
+      "en": "truck",
       "a1": [
         "Грузовик везёт песок.",
         "Yuk mashinasi qum tashiyapti."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "фу́ра",
       "tr": "fura, katta yuk mashinasi",
+      "en": "semi-truck, tractor-trailer",
       "a1": [
         "На трассе много фур.",
         "Trassada furalar ko'p."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "мотоци́кл",
       "tr": "mototsikl",
+      "en": "motorcycle",
       "a1": [
         "Брат купил мотоцикл.",
         "Akam mototsikl sotib oldi."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "джип",
       "tr": "jip",
+      "en": "jeep",
       "a1": [
         "У папы большой джип.",
         "Dadamning katta jipi bor."
@@ -243,6 +250,7 @@
       "g": "m",
       "st": "внедоро́жник",
       "tr": "yo'ltanlamas avtomobil",
+      "en": "SUV, off-road vehicle",
       "a1": [
         "Внедорожник едет по горам.",
         "Yo'ltanlamas avtomobil tog'larda yuryapti."
@@ -278,6 +286,7 @@
       "g": "m",
       "st": "лимузи́н",
       "tr": "limuzin",
+      "en": "limousine",
       "a1": [
         "Жених приехал на лимузине.",
         "Kuyov limuzinda keldi."
@@ -311,6 +320,7 @@
       "g": "m",
       "st": "прице́п",
       "tr": "tirkama",
+      "en": "trailer",
       "a1": [
         "Прицеп полный дров.",
         "Tirkama o'tinga to'la."
@@ -344,6 +354,7 @@
       "g": "m",
       "st": "руль",
       "tr": "rul",
+      "en": "steering wheel",
       "a1": [
         "Держи руль крепко.",
         "Rulni mahkam ushla."
@@ -377,6 +388,7 @@
       "g": "n",
       "st": "колесо́",
       "tr": "g'ildirak",
+      "en": "wheel",
       "a1": [
         "У машины четыре колеса.",
         "Mashinaning to'rtta g'ildiragi bor."
@@ -410,6 +422,7 @@
       "g": "f",
       "st": "ши́на",
       "tr": "shina",
+      "en": "tire",
       "a1": [
         "Эта шина совсем старая.",
         "Bu shina juda eski."
@@ -443,6 +456,7 @@
       "g": "f",
       "st": "запа́ска",
       "tr": "zaxira g'ildirak",
+      "en": "spare tire",
       "a1": [
         "Запаска лежит в багажнике.",
         "Zaxira g'ildirak bagajnikda yotibdi."
@@ -476,6 +490,7 @@
       "g": "m",
       "st": "мото́р",
       "tr": "motor",
+      "en": "motor",
       "a1": [
         "Мотор не работает.",
         "Motor ishlamayapti."
@@ -511,6 +526,7 @@
       "g": "m",
       "st": "дви́гатель",
       "tr": "dvigatel",
+      "en": "engine",
       "a1": [
         "Двигатель громко шумит.",
         "Dvigatel qattiq shovqin qilyapti."
@@ -546,6 +562,7 @@
       "g": "m",
       "st": "то́рмоз",
       "tr": "tormoz",
+      "en": "brake",
       "a1": [
         "Нажми на тормоз!",
         "Tormozni bos!"
@@ -579,6 +596,7 @@
       "g": "m",
       "st": "ручни́к",
       "tr": "qo'l tormozi",
+      "en": "handbrake",
       "a1": [
         "Подними ручник.",
         "Qo'l tormozini tort."
@@ -612,6 +630,7 @@
       "g": "f",
       "st": "педа́ль",
       "tr": "pedal",
+      "en": "pedal",
       "a1": [
         "Педаль газа справа.",
         "Gaz pedali o'ngda."
@@ -645,6 +664,7 @@
       "g": "n",
       "st": "сцепле́ние",
       "tr": "ilashish (mufta)",
+      "en": "clutch",
       "a1": [
         "Выжми сцепление.",
         "Ilashish pedalini bos."
@@ -678,6 +698,7 @@
       "g": "f",
       "st": "коро́бка переда́ч",
       "tr": "uzatmalar qutisi",
+      "en": "gearbox, transmission",
       "a1": [
         "Коробка передач сломалась.",
         "Uzatmalar qutisi buzildi."
@@ -711,6 +732,7 @@
       "g": "n",
       "st": "зажига́ние",
       "tr": "o't oldirish tizimi",
+      "en": "ignition",
       "a1": [
         "Ключ в зажигании.",
         "Kalit o't oldirish qulfida."
@@ -744,6 +766,7 @@
       "g": "m",
       "st": "аккумуля́тор",
       "tr": "akkumulyator",
+      "en": "battery (car)",
       "a1": [
         "Аккумулятор совсем сел.",
         "Akkumulyator butunlay o'tirib qoldi."
@@ -777,6 +800,7 @@
       "g": "m",
       "st": "спидо́метр",
       "tr": "spidometr",
+      "en": "speedometer",
       "a1": [
         "Посмотри на спидометр.",
         "Spidometrga qara."
@@ -810,6 +834,7 @@
       "g": "m",
       "st": "бензи́н",
       "tr": "benzin",
+      "en": "gasoline, gas",
       "a1": [
         "Бензин сегодня дорогой.",
         "Benzin bugun qimmat."
@@ -843,6 +868,7 @@
       "g": "m",
       "st": "ди́зель",
       "tr": "dizel (yoqilg'i)",
+      "en": "diesel",
       "a1": [
         "Грузовик ездит на дизеле.",
         "Yuk mashinasi dizelda yuradi."
@@ -876,6 +902,7 @@
       "g": "m",
       "st": "бак",
       "tr": "bak",
+      "en": "tank (fuel)",
       "a1": [
         "Бак почти пустой.",
         "Bak deyarli bo'sh."
@@ -909,6 +936,7 @@
       "g": "f",
       "st": "кани́стра",
       "tr": "kanistr",
+      "en": "jerrycan, fuel can",
       "a1": [
         "В канистре есть бензин.",
         "Kanistrda benzin bor."
@@ -942,6 +970,7 @@
       "g": "f",
       "st": "запра́вка",
       "tr": "yoqilg'i quyish shoxobchasi",
+      "en": "gas station",
       "a1": [
         "Заправка за углом.",
         "Yoqilg'i shoxobchasi burchak ortida."
@@ -977,6 +1006,7 @@
       "g": "f",
       "st": "бензоколо́нка",
       "tr": "benzin kolonkasi",
+      "en": "gas pump",
       "a1": [
         "Бензоколонка сейчас закрыта.",
         "Benzin kolonkasi hozir yopiq."
@@ -1012,6 +1042,7 @@
       "g": "f",
       "st": "фа́ра",
       "tr": "fara",
+      "en": "headlight",
       "a1": [
         "Включи фары.",
         "Faralarni yoq."
@@ -1045,6 +1076,7 @@
       "g": "m",
       "st": "поворо́тник",
       "tr": "burilish chirog'i",
+      "en": "turn signal",
       "a1": [
         "Включи поворотник.",
         "Burilish chirog'ini yoq."
@@ -1078,6 +1110,7 @@
       "g": "m",
       "st": "бага́жник",
       "tr": "bagajnik, yukxona",
+      "en": "trunk (of a car)",
       "a1": [
         "Сумки в багажнике.",
         "Sumkalar bagajnikda."
@@ -1111,6 +1144,7 @@
       "g": "m",
       "st": "капо́т",
       "tr": "kapot",
+      "en": "hood (of a car)",
       "a1": [
         "Открой капот, пожалуйста.",
         "Iltimos, kapotni och."
@@ -1144,6 +1178,7 @@
       "g": "m",
       "st": "ба́мпер",
       "tr": "bamper",
+      "en": "bumper",
       "a1": [
         "Бампер совсем новый.",
         "Bamper butunlay yangi."
@@ -1177,6 +1212,7 @@
       "g": "m",
       "st": "ку́зов",
       "tr": "kuzov",
+      "en": "body (of a car)",
       "a1": [
         "Кузов машины красный.",
         "Mashina kuzovi qizil."
@@ -1210,6 +1246,7 @@
       "g": "m",
       "st": "сало́н",
       "tr": "salon (mashina ichi)",
+      "en": "interior (of a car)",
       "a1": [
         "В салоне тепло.",
         "Salonda iliq."
@@ -1243,6 +1280,7 @@
       "g": "f",
       "st": "две́рца",
       "tr": "mashina eshigi",
+      "en": "car door",
       "a1": [
         "Закрой дверцу машины.",
         "Mashina eshigini yop."
@@ -1276,6 +1314,7 @@
       "g": "n",
       "st": "сиде́нье",
       "tr": "o'rindiq",
+      "en": "seat",
       "a1": [
         "Переднее сиденье свободно.",
         "Oldingi o'rindiq bo'sh."
@@ -1309,6 +1348,7 @@
       "g": "n",
       "st": "лобово́е стекло́",
       "tr": "old oyna",
+      "en": "windshield",
       "a1": [
         "Лобовое стекло грязное.",
         "Old oyna iflos."
@@ -1342,6 +1382,7 @@
       "g": "m",
       "st": "глуши́тель",
       "tr": "glushitel, shovqin so'ndirgich",
+      "en": "muffler",
       "a1": [
         "Глушитель очень шумный.",
         "Glushitel juda shovqinli."
@@ -1375,6 +1416,7 @@
       "g": "m",
       "st": "номерно́й знак",
       "tr": "davlat raqami (mashina raqami)",
+      "en": "license plate",
       "a1": [
         "Номерной знак плохо видно.",
         "Mashina raqami yaxshi ko'rinmayapti."
@@ -1408,6 +1450,7 @@
       "g": "f",
       "st": "запча́сть",
       "tr": "ehtiyot qism",
+      "en": "spare part",
       "a1": [
         "Нужна новая запчасть.",
         "Yangi ehtiyot qism kerak."
@@ -1441,6 +1484,7 @@
       "g": "m",
       "st": "домкра́т",
       "tr": "domkrat",
+      "en": "jack (car)",
       "a1": [
         "Где наш домкрат?",
         "Domkratimiz qayerda?"
@@ -1474,6 +1518,7 @@
       "g": "m",
       "st": "насо́с",
       "tr": "nasos",
+      "en": "pump",
       "a1": [
         "Дай мне насос.",
         "Menga nasosni ber."
@@ -1507,6 +1552,7 @@
       "g": "f",
       "st": "парко́вка",
       "tr": "avtoturargoh, parkovka",
+      "en": "parking lot",
       "a1": [
         "Парковка здесь бесплатная.",
         "Bu yerda parkovka bepul."
@@ -1542,6 +1588,7 @@
       "g": "f",
       "st": "стоя́нка",
       "tr": "to'xtash joyi, turargoh",
+      "en": "parking area, parking place",
       "a1": [
         "Стоянка рядом с домом.",
         "Turargoh uy yonida."
@@ -1577,6 +1624,7 @@
       "g": "m",
       "st": "автосе́рвис",
       "tr": "avtoservis",
+      "en": "car repair shop",
       "a1": [
         "Машина сейчас в автосервисе.",
         "Mashina hozir avtoservisda."
@@ -1610,6 +1658,7 @@
       "g": "m",
       "st": "шиномонта́ж",
       "tr": "shina ta'mirlash ustaxonasi",
+      "en": "tire shop",
       "a1": [
         "Шиномонтаж работает до шести.",
         "Shina ustaxonasi oltigacha ishlaydi."
@@ -1643,6 +1692,7 @@
       "g": "f",
       "st": "автомо́йка",
       "tr": "avtomoyka",
+      "en": "car wash",
       "a1": [
         "Я еду на автомойку.",
         "Men avtomoykaga ketyapman."
@@ -1676,6 +1726,7 @@
       "g": "m",
       "st": "эвакуа́тор",
       "tr": "evakuator",
+      "en": "tow truck",
       "a1": [
         "Эвакуатор увёз машину.",
         "Evakuator mashinani olib ketdi."
@@ -1709,6 +1760,7 @@
       "g": "f",
       "st": "ско́рость",
       "tr": "tezlik",
+      "en": "speed",
       "a1": [
         "Здесь скорость шестьдесят километров.",
         "Bu yerda tezlik oltmish kilometr."
@@ -1742,6 +1794,7 @@
       "g": "m",
       "st": "знак",
       "tr": "belgi",
+      "en": "sign",
       "a1": [
         "Видишь этот знак?",
         "Bu belgini ko'ryapsanmi?"
@@ -1774,6 +1827,7 @@
       "p": "phrase",
       "st": "пра́вила доро́жного движе́ния",
       "tr": "yo'l harakati qoidalari",
+      "en": "traffic rules",
       "a1": [
         "Знай правила дорожного движения.",
         "Yo'l harakati qoidalarini bil."
@@ -1807,6 +1861,7 @@
       "g": "f",
       "st": "разме́тка",
       "tr": "yo'l chiziqlari",
+      "en": "road markings",
       "a1": [
         "Разметка на дороге белая.",
         "Yo'ldagi chiziqlar oq."
@@ -1840,6 +1895,7 @@
       "g": "n",
       "st": "шоссе́",
       "tr": "shosse, katta yo'l",
+      "en": "highway",
       "a1": [
         "Мы едем по шоссе.",
         "Biz shosse bo'ylab ketyapmiz."
@@ -1875,6 +1931,7 @@
       "g": "f",
       "st": "тра́сса",
       "tr": "trassa",
+      "en": "main road, route",
       "a1": [
         "Трасса идёт до Ташкента.",
         "Trassa Toshkentgacha boradi."
@@ -1910,6 +1967,7 @@
       "g": "f",
       "st": "автостра́да",
       "tr": "avtomagistral",
+      "en": "freeway, expressway",
       "a1": [
         "Автострада очень широкая.",
         "Avtomagistral juda keng."
@@ -1943,6 +2001,7 @@
       "g": "f",
       "st": "полоса́",
       "tr": "qator (yo'l qatori)",
+      "en": "lane",
       "a1": [
         "Езжай в правой полосе.",
         "O'ng qatorda yur."
@@ -1976,6 +2035,7 @@
       "g": "f",
       "st": "обо́чина",
       "tr": "yo'l chekkasi",
+      "en": "roadside, shoulder",
       "a1": [
         "Машина стоит на обочине.",
         "Mashina yo'l chekkasida turibdi."
@@ -2009,6 +2069,7 @@
       "g": "f",
       "st": "я́ма",
       "tr": "chuqur",
+      "en": "pothole, pit",
       "a1": [
         "На дороге большая яма.",
         "Yo'lda katta chuqur bor."
@@ -2042,6 +2103,7 @@
       "g": "m",
       "st": "разворо́т",
       "tr": "qayrilish, ortga burilish",
+      "en": "U-turn",
       "a1": [
         "Здесь разворот запрещён.",
         "Bu yerda qayrilish taqiqlangan."
@@ -2075,6 +2137,7 @@
       "g": "m",
       "st": "обго́н",
       "tr": "quvib o'tish",
+      "en": "overtaking, passing",
       "a1": [
         "Обгон здесь опасен.",
         "Bu yerda quvib o'tish xavfli."
@@ -2108,6 +2171,7 @@
       "g": "m",
       "st": "тонне́ль",
       "tr": "tunnel",
+      "en": "tunnel",
       "a1": [
         "Мы едем через тоннель.",
         "Biz tunneldan o'tyapmiz."
@@ -2141,6 +2205,7 @@
       "g": "m",
       "st": "автомобили́ст",
       "tr": "avtomobilchi, haydovchi",
+      "en": "motorist",
       "a1": [
         "Мой дядя опытный автомобилист.",
         "Amakim tajribali haydovchi."
@@ -2176,6 +2241,7 @@
       "g": "f",
       "st": "автошко́ла",
       "tr": "avtomaktab, haydovchilik maktabi",
+      "en": "driving school",
       "a1": [
         "Я учусь в автошколе.",
         "Men avtomaktabda o'qiyman."
@@ -2209,6 +2275,7 @@
       "g": "m",
       "st": "инстру́ктор",
       "tr": "instruktor, o'rgatuvchi",
+      "en": "instructor",
       "a1": [
         "Инструктор сидит рядом.",
         "Instruktor yonda o'tiribdi."
@@ -2241,6 +2308,7 @@
       "p": "adjective",
       "st": "води́тельский",
       "tr": "haydovchilik",
+      "en": "driver's",
       "a1": [
         "Покажите водительские права.",
         "Haydovchilik guvohnomangizni ko'rsating."
@@ -2274,6 +2342,7 @@
       "g": "m",
       "st": "инспе́ктор",
       "tr": "inspektor (YHXB xodimi)",
+      "en": "traffic police officer, inspector",
       "a1": [
         "Инспектор проверил документы.",
         "Inspektor hujjatlarni tekshirdi."
@@ -2307,6 +2376,7 @@
       "g": "n",
       "st": "наруше́ние",
       "tr": "qoidabuzarlik",
+      "en": "violation",
       "a1": [
         "Это серьёзное нарушение.",
         "Bu jiddiy qoidabuzarlik."
@@ -2340,6 +2410,7 @@
       "g": "m",
       "st": "техосмо́тр",
       "tr": "texnik ko'rik",
+      "en": "vehicle inspection",
       "a1": [
         "Завтра машина проходит техосмотр.",
         "Ertaga mashina texnik ko'rikdan o'tadi."
@@ -2373,6 +2444,7 @@
       "g": "m",
       "st": "уго́н",
       "tr": "mashina o'g'irlash",
+      "en": "car theft",
       "a1": [
         "Угон машины — это преступление.",
         "Mashina o'g'irlash — jinoyat."
@@ -2406,6 +2478,7 @@
       "g": "m",
       "st": "прока́т",
       "tr": "ijara, prokat",
+      "en": "rental",
       "a1": [
         "Прокат машины стоит дорого.",
         "Mashina ijarasi qimmat."
@@ -2439,6 +2512,7 @@
       "g": "m",
       "st": "пробе́г",
       "tr": "probeg, bosib o'tilgan masofa",
+      "en": "mileage",
       "a1": [
         "У машины маленький пробег.",
         "Mashinaning probegi kichik."
@@ -2471,6 +2545,7 @@
       "p": "adjective",
       "st": "поде́ржанный",
       "tr": "ishlatilgan (eski)",
+      "en": "used, second-hand",
       "a1": [
         "Я купил подержанную машину.",
         "Men ishlatilgan mashina sotib oldim."
@@ -2505,6 +2580,7 @@
       "p": "verb",
       "st": "тормози́ть",
       "tr": "tormoz bermoq",
+      "en": "to brake",
       "a1": [
         "Водитель резко тормозит.",
         "Haydovchi keskin tormoz beryapti."
@@ -2556,6 +2632,7 @@
       "p": "verb",
       "st": "затормози́ть",
       "tr": "tormoz bermoq, to'xtamoq",
+      "en": "to brake, to stop",
       "a1": [
         "Машина быстро затормозила.",
         "Mashina tez tormoz berdi."
@@ -2607,6 +2684,7 @@
       "p": "verb",
       "st": "обгоня́ть",
       "tr": "quvib o'tmoq",
+      "en": "to overtake, to pass",
       "a1": [
         "Он всегда обгоняет грузовики.",
         "U doim yuk mashinalarini quvib o'tadi."
@@ -2658,6 +2736,7 @@
       "p": "verb",
       "st": "обогна́ть",
       "tr": "quvib o'tmoq",
+      "en": "to overtake, to pass",
       "a1": [
         "Нас обогнал мотоцикл.",
         "Bizni mototsikl quvib o'tdi."
@@ -2709,6 +2788,7 @@
       "p": "verb",
       "st": "паркова́ть",
       "tr": "mashinani qo'ymoq, parkovka qilmoq",
+      "en": "to park",
       "a1": [
         "Здесь нельзя парковать машину.",
         "Bu yerda mashina qo'yib bo'lmaydi."
@@ -2760,6 +2840,7 @@
       "p": "verb",
       "st": "припаркова́ть",
       "tr": "mashinani qo'ymoq, parkovka qilmoq",
+      "en": "to park",
       "a1": [
         "Я припарковал машину у дома.",
         "Men mashinani uy yoniga qo'ydim."
@@ -2811,6 +2892,7 @@
       "p": "verb",
       "st": "заправля́ть",
       "tr": "yoqilg'i quymoq",
+      "en": "to fill up, to refuel",
       "a1": [
         "Папа заправляет машину.",
         "Dadam mashinaga yoqilg'i quyyapti."
@@ -2862,6 +2944,7 @@
       "p": "verb",
       "st": "запра́вить",
       "tr": "yoqilg'i quymoq",
+      "en": "to fill up, to refuel",
       "a1": [
         "Я заправил полный бак.",
         "Men to'liq bak quydim."
@@ -2913,6 +2996,7 @@
       "p": "verb",
       "st": "заводи́ть",
       "tr": "o't oldirmoq (motorni)",
+      "en": "to start (an engine)",
       "a1": [
         "Папа заводит машину.",
         "Dadam mashinani o't oldiryapti."
@@ -2964,6 +3048,7 @@
       "p": "verb",
       "st": "завести́",
       "tr": "o't oldirmoq (motorni)",
+      "en": "to start (an engine)",
       "a1": [
         "Я не могу завести машину.",
         "Men mashinani o't oldira olmayapman."
@@ -3015,6 +3100,7 @@
       "p": "verb",
       "st": "сигна́лить",
       "tr": "signal chalmoq",
+      "en": "to honk",
       "a1": [
         "Не сигналь так громко!",
         "Bunchalik qattiq signal chalma!"
@@ -3066,6 +3152,7 @@
       "p": "verb",
       "st": "пристёгиваться",
       "tr": "kamar taqmoq",
+      "en": "to buckle up",
       "a1": [
         "Я всегда пристёгиваюсь.",
         "Men doim kamar taqaman."
@@ -3117,6 +3204,7 @@
       "p": "verb",
       "st": "пристегну́ться",
       "tr": "kamar taqmoq",
+      "en": "to buckle up",
       "a1": [
         "Пристегнитесь, пожалуйста.",
         "Iltimos, kamar taqing."
@@ -3168,6 +3256,7 @@
       "p": "verb",
       "st": "превыша́ть",
       "tr": "oshirmoq (tezlikni)",
+      "en": "to exceed (speed)",
       "a1": [
         "Не превышай скорость.",
         "Tezlikni oshirma."
@@ -3219,6 +3308,7 @@
       "p": "verb",
       "st": "наруша́ть",
       "tr": "buzmoq (qoidani)",
+      "en": "to break (rules), to violate",
       "a1": [
         "Он часто нарушает правила.",
         "U qoidalarni tez-tez buzadi."
@@ -3270,6 +3360,7 @@
       "p": "verb",
       "st": "нару́шить",
       "tr": "buzmoq (qoidani)",
+      "en": "to break (rules), to violate",
       "a1": [
         "Водитель нарушил правила.",
         "Haydovchi qoidalarni buzdi."
@@ -3321,6 +3412,7 @@
       "p": "verb",
       "st": "останови́ть",
       "tr": "to'xtatmoq",
+      "en": "to stop",
       "a1": [
         "Останови машину здесь.",
         "Mashinani shu yerda to'xtat."
@@ -3372,6 +3464,7 @@
       "p": "verb",
       "st": "рули́ть",
       "tr": "rul boshqarmoq",
+      "en": "to steer",
       "a1": [
         "Сын уже хорошо рулит.",
         "O'g'lim allaqachon yaxshi rul boshqaradi."
@@ -3423,6 +3516,7 @@
       "p": "verb",
       "st": "развора́чиваться",
       "tr": "qayrilmoq, ortga burilmoq",
+      "en": "to turn around, to make a U-turn",
       "a1": [
         "Машина разворачивается на улице.",
         "Mashina ko'chada qayrilyapti."
@@ -3474,6 +3568,7 @@
       "p": "verb",
       "st": "разверну́ться",
       "tr": "qayrilmoq, ortga burilmoq",
+      "en": "to turn around, to make a U-turn",
       "a1": [
         "Мы развернулись и поехали домой.",
         "Biz qayrildik va uyga ketdik."
@@ -3525,6 +3620,7 @@
       "p": "verb",
       "st": "подвози́ть",
       "tr": "olib borib qo'ymoq (mashinada)",
+      "en": "to give a ride",
       "a1": [
         "Папа подвозит меня в школу.",
         "Dadam meni maktabga olib borib qo'yadi."
@@ -3576,6 +3672,7 @@
       "p": "verb",
       "st": "отвезти́",
       "tr": "olib bormoq (transportda)",
+      "en": "to drive (someone), to take",
       "a1": [
         "Я отвёз маму в больницу.",
         "Men onamni kasalxonaga olib bordim."
@@ -3627,6 +3724,7 @@
       "p": "verb",
       "st": "букси́ровать",
       "tr": "shatakka olmoq",
+      "en": "to tow",
       "a1": [
         "Грузовик буксирует нашу машину.",
         "Yuk mashinasi mashinamizni shatakka olyapti."
@@ -3678,6 +3776,7 @@
       "p": "verb",
       "st": "угна́ть",
       "tr": "o'g'irlab ketmoq (mashinani)",
+      "en": "to steal (a car)",
       "a1": [
         "Вчера угнали его машину.",
         "Kecha uning mashinasini o'g'irlab ketishdi."
@@ -3730,6 +3829,7 @@
       "g": "m",
       "st": "доро́жный знак",
       "tr": "yo'l belgisi",
+      "en": "road sign",
       "a1": [
         "Учи дорожные знаки.",
         "Yo'l belgilarini o'rgan."
@@ -3763,6 +3863,7 @@
       "g": "n",
       "st": "ограниче́ние ско́рости",
       "tr": "tezlik cheklovi",
+      "en": "speed limit",
       "a1": [
         "Здесь ограничение скорости.",
         "Bu yerda tezlik cheklovi bor."
@@ -3796,6 +3897,7 @@
       "g": "n",
       "st": "за́днее сиде́нье",
       "tr": "orqa o'rindiq",
+      "en": "back seat",
       "a1": [
         "Дети сидят на заднем сиденье.",
         "Bolalar orqa o'rindiqda o'tirishibdi."

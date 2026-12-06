@@ -10,6 +10,7 @@
       "g": "m",
       "st": "спорт",
       "tr": "sport",
+      "en": "sport, sports",
       "a1": [
         "Я люблю спорт.",
         "Men sportni yaxshi ko'raman."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "футбо́л",
       "tr": "futbol",
+      "en": "soccer, football",
       "a1": [
         "Мальчики играют в футбол.",
         "O'g'il bolalar futbol o'ynashyapti."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "баскетбо́л",
       "tr": "basketbol",
+      "en": "basketball",
       "a1": [
         "Он хорошо играет в баскетбол.",
         "U basketbolni yaxshi o'ynaydi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "волейбо́л",
       "tr": "voleybol",
+      "en": "volleyball",
       "a1": [
         "Летом мы играем в волейбол.",
         "Yozda biz voleybol o'ynaymiz."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "те́ннис",
       "tr": "tennis",
+      "en": "tennis",
       "a1": [
         "Папа любит теннис.",
         "Dadam tennisni yaxshi ko'radi."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "бокс",
       "tr": "boks",
+      "en": "boxing",
       "a1": [
         "Мой брат занимается боксом.",
         "Akam boks bilan shug'ullanadi."
@@ -208,6 +214,7 @@
       "g": "pl",
       "st": "ша́хматы",
       "tr": "shaxmat",
+      "en": "chess",
       "a1": [
         "Дедушка играет в шахматы.",
         "Bobom shaxmat o'ynayapti."
@@ -241,6 +248,7 @@
       "g": "pl",
       "st": "ша́шки",
       "tr": "shashka",
+      "en": "checkers, draughts",
       "a1": [
         "Давай играть в шашки.",
         "Kel, shashka o'ynaymiz."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "мяч",
       "tr": "to'p",
+      "en": "ball",
       "a1": [
         "Дай мне мяч.",
         "Menga to'pni ber."
@@ -307,6 +316,7 @@
       "g": "f",
       "st": "игра́",
       "tr": "o'yin",
+      "en": "game",
       "a1": [
         "Это интересная игра.",
         "Bu qiziqarli o'yin."
@@ -340,6 +350,7 @@
       "g": "f",
       "st": "кома́нда",
       "tr": "jamoa",
+      "en": "team",
       "a1": [
         "Наша команда сильная.",
         "Bizning jamoamiz kuchli."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "игро́к",
       "tr": "o'yinchi",
+      "en": "player",
       "a1": [
         "Он лучший игрок.",
         "U eng yaxshi o'yinchi."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "тре́нер",
       "tr": "murabbiy",
+      "en": "coach, trainer",
       "a1": [
         "Тренер говорит с командой.",
         "Murabbiy jamoa bilan gaplashyapti."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "спортсме́н",
       "tr": "sportchi",
+      "en": "athlete",
       "a1": [
         "Мой друг — спортсмен.",
         "Do'stim sportchi."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "боле́льщик",
       "tr": "muxlis",
+      "en": "fan, supporter",
       "a1": [
         "Болельщики кричат на стадионе.",
         "Muxlislar stadionda baqiryapti."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "стадио́н",
       "tr": "stadion",
+      "en": "stadium",
       "a1": [
         "Мы идём на стадион.",
         "Biz stadionga ketyapmiz."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "бассе́йн",
       "tr": "basseyn, suzish havzasi",
+      "en": "swimming pool",
       "a1": [
         "Я хожу в бассейн.",
         "Men basseynga qatnayman."
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "спортза́л",
       "tr": "sport zali",
+      "en": "gym",
       "a1": [
         "Вечером я в спортзале.",
         "Kechqurun men sport zalidaman."
@@ -604,6 +622,7 @@
       "g": "f",
       "st": "площа́дка",
       "tr": "maydoncha",
+      "en": "sports ground, playground",
       "a1": [
         "Дети на детской площадке.",
         "Bolalar o'yin maydonchasida."
@@ -637,6 +656,7 @@
       "g": "m",
       "st": "матч",
       "tr": "o'yin, uchrashuv (sport)",
+      "en": "match, game (sports)",
       "a1": [
         "Сегодня большой матч.",
         "Bugun katta o'yin bor."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "гол",
       "tr": "gol",
+      "en": "goal",
       "a1": [
         "Он забил гол!",
         "U gol urdi!"
@@ -703,6 +724,7 @@
       "g": "f",
       "st": "побе́да",
       "tr": "g'alaba",
+      "en": "victory, win",
       "a1": [
         "Это наша победа!",
         "Bu bizning g'alabamiz!"
@@ -738,6 +760,7 @@
       "g": "n",
       "st": "пораже́ние",
       "tr": "mag'lubiyat",
+      "en": "defeat, loss",
       "a1": [
         "Это было тяжёлое поражение.",
         "Bu og'ir mag'lubiyat edi."
@@ -773,6 +796,7 @@
       "g": "m",
       "st": "чемпио́н",
       "tr": "chempion",
+      "en": "champion",
       "a1": [
         "Он чемпион мира.",
         "U jahon chempioni."
@@ -806,6 +830,7 @@
       "g": "n",
       "st": "соревнова́ние",
       "tr": "musobaqa",
+      "en": "competition",
       "a1": [
         "Завтра будет соревнование.",
         "Ertaga musobaqa bo'ladi."
@@ -839,6 +864,7 @@
       "g": "f",
       "st": "трениро́вка",
       "tr": "mashg'ulot, trenirovka",
+      "en": "training, workout",
       "a1": [
         "Тренировка начинается в шесть.",
         "Mashg'ulot soat oltida boshlanadi."
@@ -872,6 +898,7 @@
       "g": "m",
       "st": "бег",
       "tr": "yugurish",
+      "en": "running",
       "a1": [
         "Бег — хороший спорт.",
         "Yugurish — yaxshi sport."
@@ -905,6 +932,7 @@
       "g": "f",
       "st": "борьба́",
       "tr": "kurash",
+      "en": "wrestling",
       "a1": [
         "Он занимается борьбой.",
         "U kurash bilan shug'ullanadi."
@@ -938,6 +966,7 @@
       "g": "f",
       "st": "гимна́стика",
       "tr": "gimnastika",
+      "en": "gymnastics",
       "a1": [
         "Сестра занимается гимнастикой.",
         "Singlim gimnastika bilan shug'ullanadi."
@@ -971,6 +1000,7 @@
       "g": "pl",
       "st": "лы́жи",
       "tr": "chang'i",
+      "en": "skis",
       "a1": [
         "Зимой мы катаемся на лыжах.",
         "Qishda biz chang'i uchamiz."
@@ -1004,6 +1034,7 @@
       "g": "pl",
       "st": "коньки́",
       "tr": "konki",
+      "en": "skates",
       "a1": [
         "Это мои новые коньки.",
         "Bu mening yangi konkilarim."
@@ -1037,6 +1068,7 @@
       "g": "m",
       "st": "о́тдых",
       "tr": "dam olish",
+      "en": "rest, leisure",
       "a1": [
         "Мне нужен отдых.",
         "Menga dam olish kerak."
@@ -1072,6 +1104,7 @@
       "g": "n",
       "st": "хо́бби",
       "tr": "xobbi, sevimli mashg'ulot",
+      "en": "hobby",
       "a1": [
         "Какое у тебя хобби?",
         "Sening xobbing nima?"
@@ -1105,6 +1138,7 @@
       "g": "f",
       "st": "рыба́лка",
       "tr": "baliq ovi",
+      "en": "fishing",
       "a1": [
         "Папа любит рыбалку.",
         "Dadam baliq ovini yaxshi ko'radi."
@@ -1138,6 +1172,7 @@
       "g": "f",
       "st": "прогу́лка",
       "tr": "sayr",
+      "en": "walk, stroll",
       "a1": [
         "Мы идём на прогулку.",
         "Biz sayrga chiqyapmiz."
@@ -1171,6 +1206,7 @@
       "g": "m",
       "st": "пикни́к",
       "tr": "piknik",
+      "en": "picnic",
       "a1": [
         "В субботу у нас пикник.",
         "Shanba kuni bizda piknik."
@@ -1203,6 +1239,7 @@
       "p": "verb",
       "st": "игра́ть",
       "tr": "o'ynamoq",
+      "en": "to play",
       "a1": [
         "Дети играют во дворе.",
         "Bolalar hovlida o'ynashyapti."
@@ -1254,6 +1291,7 @@
       "p": "verb",
       "st": "пла́вать",
       "tr": "suzmoq",
+      "en": "to swim",
       "a1": [
         "Я хорошо плаваю.",
         "Men yaxshi suzaman."
@@ -1305,6 +1343,7 @@
       "p": "verb",
       "st": "отдыха́ть",
       "tr": "dam olmoq",
+      "en": "to rest, to relax",
       "a1": [
         "Летом мы отдыхаем.",
         "Yozda biz dam olamiz."
@@ -1358,6 +1397,7 @@
       "p": "verb",
       "st": "тренирова́ться",
       "tr": "mashq qilmoq",
+      "en": "to train, to work out",
       "a1": [
         "Команда тренируется каждый день.",
         "Jamoa har kuni mashq qiladi."
@@ -1409,6 +1449,7 @@
       "p": "verb",
       "st": "занима́ться",
       "tr": "shug'ullanmoq",
+      "en": "to do, to go in for (a sport)",
       "a1": [
         "Я занимаюсь спортом.",
         "Men sport bilan shug'ullanaman."
@@ -1460,6 +1501,7 @@
       "p": "verb",
       "st": "побежда́ть",
       "tr": "g'alaba qilmoq, yengmoq",
+      "en": "to win, to defeat",
       "a1": [
         "Наша команда всегда побеждает.",
         "Bizning jamoa doim g'alaba qiladi."
@@ -1515,6 +1557,7 @@
       "p": "verb",
       "st": "вы́игрывать",
       "tr": "yutmoq",
+      "en": "to win",
       "a1": [
         "Кто сейчас выигрывает матч?",
         "Hozir o'yinda kim yutyapti?"
@@ -1570,6 +1613,7 @@
       "p": "verb",
       "st": "прои́грывать",
       "tr": "yutqazmoq",
+      "en": "to lose",
       "a1": [
         "Мы никогда не проигрываем.",
         "Biz hech qachon yutqazmaymiz."
@@ -1624,6 +1668,7 @@
       "p": "verb",
       "st": "забива́ть",
       "tr": "(gol) urmoq, kiritmoq",
+      "en": "to score (a goal)",
       "a1": [
         "Он часто забивает голы.",
         "U tez-tez gol uradi."
@@ -1675,6 +1720,7 @@
       "p": "verb",
       "st": "гуля́ть",
       "tr": "sayr qilmoq",
+      "en": "to go for a walk",
       "a1": [
         "Мы гуляем в парке.",
         "Biz bog'da sayr qilyapmiz."
@@ -1726,6 +1772,7 @@
       "p": "verb",
       "st": "ката́ться",
       "tr": "uchmoq (konki, chang'i), minib sayr qilmoq",
+      "en": "to ride, to skate, to ski",
       "a1": [
         "Я катаюсь на коньках.",
         "Men konkida uchyapman."
@@ -1777,6 +1824,7 @@
       "p": "verb",
       "st": "лови́ть",
       "tr": "tutmoq",
+      "en": "to catch",
       "a1": [
         "Мы ловим рыбу.",
         "Biz baliq tutyapmiz."
@@ -1828,6 +1876,7 @@
       "p": "verb",
       "st": "собира́ть",
       "tr": "yig'moq, to'plamoq",
+      "en": "to collect",
       "a1": [
         "Я собираю марки.",
         "Men marka yig'aman."
@@ -1879,6 +1928,7 @@
       "p": "adjective",
       "st": "спорти́вный",
       "tr": "sport (sifat), sportchaga xos",
+      "en": "sports, athletic",
       "a1": [
         "У меня спортивная сумка.",
         "Mening sport sumkam bor."
@@ -1911,6 +1961,7 @@
       "p": "adjective",
       "st": "свобо́дный",
       "tr": "bo'sh, erkin",
+      "en": "free",
       "a1": [
         "У меня есть свободное время.",
         "Mening bo'sh vaqtim bor."
@@ -1945,6 +1996,7 @@
       "p": "adjective",
       "st": "акти́вный",
       "tr": "faol",
+      "en": "active",
       "a1": [
         "Это активный отдых.",
         "Bu faol dam olish."
@@ -1979,6 +2031,7 @@
       "p": "adjective",
       "st": "люби́мый",
       "tr": "sevimli",
+      "en": "favorite",
       "a1": [
         "Футбол — мой любимый спорт.",
         "Futbol — mening sevimli sportim."
@@ -2012,6 +2065,7 @@
       "g": "m",
       "st": "хокке́й",
       "tr": "xokkey",
+      "en": "hockey",
       "a1": [
         "Зимой мы играем в хоккей.",
         "Qishda biz xokkey o'ynaymiz."
@@ -2045,6 +2099,7 @@
       "g": "m",
       "st": "бадминто́н",
       "tr": "badminton",
+      "en": "badminton",
       "a1": [
         "Летом мы играем в бадминтон.",
         "Yozda biz badminton o'ynaymiz."
@@ -2078,6 +2133,7 @@
       "g": "m",
       "st": "насто́льный те́ннис",
       "tr": "stol tennisi",
+      "en": "table tennis",
       "a1": [
         "Мы играем в настольный теннис.",
         "Biz stol tennisi o'ynaymiz."
@@ -2111,6 +2167,7 @@
       "g": "n",
       "st": "пла́вание",
       "tr": "suzish",
+      "en": "swimming",
       "a1": [
         "Плавание полезно для здоровья.",
         "Suzish sog'liq uchun foydali."
@@ -2144,6 +2201,7 @@
       "g": "n",
       "st": "каратэ́",
       "tr": "karate",
+      "en": "karate",
       "a1": [
         "Сын ходит на каратэ.",
         "O'g'lim karatega qatnaydi."
@@ -2177,6 +2235,7 @@
       "g": "m",
       "st": "боре́ц",
       "tr": "kurashchi, polvon",
+      "en": "wrestler",
       "a1": [
         "Мой дядя — сильный борец.",
         "Amakim — kuchli kurashchi."
@@ -2210,6 +2269,7 @@
       "g": "m",
       "st": "боксёр",
       "tr": "bokschi",
+      "en": "boxer",
       "a1": [
         "Боксёр готовится к матчу.",
         "Bokschi bellashuvga tayyorlanyapti."
@@ -2243,6 +2303,7 @@
       "g": "m",
       "st": "футболи́ст",
       "tr": "futbolchi",
+      "en": "soccer player, footballer",
       "a1": [
         "Этот футболист очень быстрый.",
         "Bu futbolchi juda tez."
@@ -2276,6 +2337,7 @@
       "g": "m",
       "st": "врата́рь",
       "tr": "darvozabon",
+      "en": "goalkeeper",
       "a1": [
         "Вратарь поймал мяч.",
         "Darvozabon to'pni ushlab oldi."
@@ -2309,6 +2371,7 @@
       "g": "m",
       "st": "свисто́к",
       "tr": "hushtak",
+      "en": "whistle",
       "a1": [
         "У тренера есть свисток.",
         "Murabbiyda hushtak bor."
@@ -2342,6 +2405,7 @@
       "g": "f",
       "st": "се́тка",
       "tr": "to'r",
+      "en": "net",
       "a1": [
         "Мяч попал в сетку.",
         "To'p to'rga tegdi."
@@ -2375,6 +2439,7 @@
       "g": "f",
       "st": "раке́тка",
       "tr": "raketka",
+      "en": "racket",
       "a1": [
         "У меня новая ракетка.",
         "Mening yangi raketkam bor."
@@ -2408,6 +2473,7 @@
       "g": "f",
       "st": "ша́йба",
       "tr": "shayba",
+      "en": "puck",
       "a1": [
         "Шайба лежит на льду.",
         "Shayba muz ustida yotibdi."
@@ -2441,6 +2507,7 @@
       "g": "f",
       "st": "клю́шка",
       "tr": "klyushka (xokkey tayog'i)",
+      "en": "hockey stick",
       "a1": [
         "Это моя хоккейная клюшка.",
         "Bu mening xokkey klyushkam."
@@ -2474,6 +2541,7 @@
       "g": "pl",
       "st": "ганте́ли",
       "tr": "gantellar",
+      "en": "dumbbells",
       "a1": [
         "Папа поднимает гантели.",
         "Dadam gantel ko'taryapti."
@@ -2507,6 +2575,7 @@
       "g": "f",
       "st": "шта́нга",
       "tr": "shtanga",
+      "en": "barbell",
       "a1": [
         "Спортсмен поднял тяжёлую штангу.",
         "Sportchi og'ir shtangani ko'tardi."
@@ -2540,6 +2609,7 @@
       "g": "f",
       "st": "меда́ль",
       "tr": "medal",
+      "en": "medal",
       "a1": [
         "Она получила золотую медаль.",
         "U oltin medal oldi."
@@ -2573,6 +2643,7 @@
       "g": "m",
       "st": "ку́бок",
       "tr": "kubok",
+      "en": "cup, trophy",
       "a1": [
         "Наша команда выиграла кубок.",
         "Jamoamiz kubokni yutib oldi."
@@ -2606,6 +2677,7 @@
       "g": "m",
       "st": "приз",
       "tr": "sovrin",
+      "en": "prize",
       "a1": [
         "Победитель получил приз.",
         "G'olib sovrin oldi."
@@ -2639,6 +2711,7 @@
       "g": "m",
       "st": "реко́рд",
       "tr": "rekord",
+      "en": "record",
       "a1": [
         "Он поставил новый рекорд.",
         "U yangi rekord o'rnatdi."
@@ -2672,6 +2745,7 @@
       "g": "f",
       "st": "ничья́",
       "tr": "durang",
+      "en": "draw, tie",
       "a1": [
         "Матч закончился ничьей.",
         "O'yin durang bilan tugadi."
@@ -2705,6 +2779,7 @@
       "g": "m",
       "st": "фина́л",
       "tr": "final",
+      "en": "final",
       "a1": [
         "Наша команда в финале.",
         "Jamoamiz finalda."
@@ -2738,6 +2813,7 @@
       "g": "m",
       "st": "турни́р",
       "tr": "turnir",
+      "en": "tournament",
       "a1": [
         "Завтра начинается шахматный турнир.",
         "Ertaga shaxmat turniri boshlanadi."
@@ -2771,6 +2847,7 @@
       "g": "f",
       "st": "олимпиа́да",
       "tr": "olimpiada",
+      "en": "Olympics, Olympiad",
       "a1": [
         "Он смотрит олимпиаду по телевизору.",
         "U olimpiadani televizorda ko'ryapti."
@@ -2804,6 +2881,7 @@
       "g": "m",
       "st": "чемпиона́т",
       "tr": "chempionat",
+      "en": "championship",
       "a1": [
         "Скоро чемпионат мира по футболу.",
         "Tez orada futbol bo'yicha jahon chempionati."
@@ -2837,6 +2915,7 @@
       "g": "m",
       "st": "фи́тнес",
       "tr": "fitnes",
+      "en": "fitness",
       "a1": [
         "Мама ходит на фитнес.",
         "Onam fitnesga qatnaydi."
@@ -2870,6 +2949,7 @@
       "g": "f",
       "st": "йо́га",
       "tr": "yoga",
+      "en": "yoga",
       "a1": [
         "Утром я занимаюсь йогой.",
         "Ertalab men yoga bilan shug'ullanaman."
@@ -2903,6 +2983,7 @@
       "g": "f",
       "st": "разми́нка",
       "tr": "badan qizdirish (mashq oldidan)",
+      "en": "warm-up",
       "a1": [
         "Сначала мы делаем разминку.",
         "Avval biz badan qizdiramiz."
@@ -2936,6 +3017,7 @@
       "g": "f",
       "st": "пробе́жка",
       "tr": "yugurish (qisqa)",
+      "en": "jog, run",
       "a1": [
         "Утром у меня пробежка.",
         "Ertalab men yugurishga chiqaman."
@@ -2969,6 +3051,7 @@
       "g": "m",
       "st": "уда́р",
       "tr": "zarba",
+      "en": "kick, hit, blow",
       "a1": [
         "Какой сильный удар!",
         "Qanday kuchli zarba!"
@@ -3002,6 +3085,7 @@
       "g": "m",
       "st": "марафо́н",
       "tr": "marafon",
+      "en": "marathon",
       "a1": [
         "Он пробежал марафон.",
         "U marafonni yugurib o'tdi."
@@ -3035,6 +3119,7 @@
       "g": "m",
       "st": "плове́ц",
       "tr": "suzuvchi",
+      "en": "swimmer",
       "a1": [
         "Мой брат — хороший пловец.",
         "Akam — yaxshi suzuvchi."
@@ -3068,6 +3153,7 @@
       "g": "m",
       "st": "уча́стник",
       "tr": "ishtirokchi",
+      "en": "participant",
       "a1": [
         "Каждый участник получил медаль.",
         "Har bir ishtirokchi medal oldi."
@@ -3101,6 +3187,7 @@
       "g": "m",
       "st": "сопе́рник",
       "tr": "raqib",
+      "en": "rival, opponent",
       "a1": [
         "Соперник был очень сильным.",
         "Raqib juda kuchli edi."
@@ -3136,6 +3223,7 @@
       "g": "m",
       "st": "победи́тель",
       "tr": "g'olib",
+      "en": "winner",
       "a1": [
         "Победитель получил кубок.",
         "G'olib kubokni oldi."
@@ -3169,6 +3257,7 @@
       "g": "f",
       "st": "сбо́рная",
       "tr": "terma jamoa",
+      "en": "national team",
       "a1": [
         "Сборная Узбекистана выиграла матч.",
         "O'zbekiston terma jamoasi o'yinda yutdi."
@@ -3202,6 +3291,7 @@
       "g": "m",
       "st": "фи́ниш",
       "tr": "marra, finish",
+      "en": "finish (line)",
       "a1": [
         "Он первым пришёл к финишу.",
         "U marraga birinchi bo'lib keldi."
@@ -3237,6 +3327,7 @@
       "g": "m",
       "st": "старт",
       "tr": "start",
+      "en": "start",
       "a1": [
         "Бегуны стоят на старте.",
         "Yuguruvchilar startda turibdi."
@@ -3272,6 +3363,7 @@
       "g": "f",
       "st": "трибу́на",
       "tr": "tribuna",
+      "en": "stands, grandstand",
       "a1": [
         "Болельщики сидят на трибуне.",
         "Muxlislar tribunada o'tirishibdi."
@@ -3305,6 +3397,7 @@
       "g": "m",
       "st": "фана́т",
       "tr": "ishqiboz, fanat",
+      "en": "fan",
       "a1": [
         "Он большой фанат футбола.",
         "U futbolning katta ishqibozi."
@@ -3340,6 +3433,7 @@
       "g": "pl",
       "st": "на́рды",
       "tr": "nard",
+      "en": "backgammon",
       "a1": [
         "Дедушка играет в нарды.",
         "Bobom nard o'ynaydi."
@@ -3373,6 +3467,7 @@
       "g": "n",
       "st": "домино́",
       "tr": "domino",
+      "en": "dominoes",
       "a1": [
         "Вечером мы играли в домино.",
         "Kechqurun biz domino o'ynadik."
@@ -3406,6 +3501,7 @@
       "g": "m",
       "st": "досу́г",
       "tr": "bo'sh vaqt, hordiq",
+      "en": "leisure, free time",
       "a1": [
         "Как вы проводите досуг?",
         "Bo'sh vaqtingizni qanday o'tkazasiz?"
@@ -3439,6 +3535,7 @@
       "g": "n",
       "st": "развлече́ние",
       "tr": "ko'ngilochar mashg'ulot",
+      "en": "entertainment",
       "a1": [
         "Здесь много развлечений для детей.",
         "Bu yerda bolalar uchun ko'ngilochar narsalar ko'p."
@@ -3471,6 +3568,7 @@
       "p": "adjective",
       "st": "футбо́льный",
       "tr": "futbol (sifat), futbolga oid",
+      "en": "soccer, football",
       "a1": [
         "Это футбольный мяч.",
         "Bu futbol to'pi."
@@ -3503,6 +3601,7 @@
       "p": "adjective",
       "st": "олимпи́йский",
       "tr": "olimpiya (sifat)",
+      "en": "Olympic",
       "a1": [
         "Он олимпийский чемпион.",
         "U olimpiya chempioni."
@@ -3535,6 +3634,7 @@
       "p": "verb",
       "st": "соревнова́ться",
       "tr": "musobaqalashmoq",
+      "en": "to compete",
       "a1": [
         "Мы соревнуемся с другой школой.",
         "Biz boshqa maktab bilan musobaqalashyapmiz."
@@ -3586,6 +3686,7 @@
       "p": "verb",
       "st": "уча́ствовать",
       "tr": "ishtirok etmoq, qatnashmoq",
+      "en": "to take part, to participate",
       "a1": [
         "Я участвую в соревновании.",
         "Men musobaqada qatnashyapman."
@@ -3637,6 +3738,7 @@
       "p": "verb",
       "st": "вы́играть",
       "tr": "yutmoq, yutib olmoq",
+      "en": "to win",
       "a1": [
         "Мы выиграли матч!",
         "Biz o'yinda yutdik!"
@@ -3690,6 +3792,7 @@
       "p": "verb",
       "st": "проигра́ть",
       "tr": "yutqazmoq",
+      "en": "to lose",
       "a1": [
         "Вчера они проиграли.",
         "Kecha ular yutqazishdi."
@@ -3743,6 +3846,7 @@
       "p": "verb",
       "st": "тренирова́ть",
       "tr": "mashq qildirmoq, murabbiylik qilmoq",
+      "en": "to train, to coach",
       "a1": [
         "Он тренирует детскую команду.",
         "U bolalar jamoasini mashq qildiradi."
@@ -3795,28 +3899,33 @@
       "p": "noun",
       "g": "f",
       "st": "рабо́та",
-      "tr": "ish"
+      "tr": "ish",
+      "en": "work, job"
     },
     "работать": {
       "p": "verb",
       "st": "рабо́тать",
-      "tr": "ishlamoq"
+      "tr": "ishlamoq",
+      "en": "to work"
     },
     "занятый": {
       "p": "adjective",
       "st": "за́нятый",
-      "tr": "band"
+      "tr": "band",
+      "en": "busy"
     },
     "пассивный": {
       "p": "adjective",
       "st": "пасси́вный",
-      "tr": "passiv, sust"
+      "tr": "passiv, sust",
+      "en": "passive"
     },
     "противник": {
       "p": "noun",
       "g": "m",
       "st": "проти́вник",
-      "tr": "raqib, dushman"
+      "tr": "raqib, dushman",
+      "en": "opponent, enemy"
     }
   }
 }

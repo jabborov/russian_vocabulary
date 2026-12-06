@@ -10,6 +10,7 @@
       "g": "f",
       "st": "жи́знь",
       "tr": "hayot, umr",
+      "en": "life",
       "a1": [
         "Жизнь очень интересная.",
         "Hayot juda qiziq."
@@ -45,6 +46,7 @@
       "g": "f",
       "st": "смерть",
       "tr": "o'lim, vafot",
+      "en": "death",
       "a1": [
         "Смерть деда — большое горе.",
         "Bobomning vafoti — katta qayg'u."
@@ -81,6 +83,7 @@
       "g": "n",
       "st": "рожде́ние",
       "tr": "tug'ilish",
+      "en": "birth",
       "a1": [
         "Рождение сына — большая радость.",
         "O'g'il tug'ilishi — katta quvonch."
@@ -116,6 +119,7 @@
       "g": "n",
       "st": "младе́нчество",
       "tr": "go'daklik",
+      "en": "infancy",
       "a1": [
         "Он болел в младенчестве.",
         "U go'dakligida kasal bo'lgan."
@@ -149,6 +153,7 @@
       "g": "f",
       "st": "ю́ность",
       "tr": "o'smirlik, yoshlik",
+      "en": "adolescence, youth",
       "a1": [
         "В юности я много читал.",
         "Yoshligimda ko'p kitob o'qidim."
@@ -186,6 +191,7 @@
       "g": "f",
       "st": "мо́лодость",
       "tr": "yoshlik",
+      "en": "youth, young years",
       "a1": [
         "Молодость быстро проходит.",
         "Yoshlik tez o'tadi."
@@ -223,6 +229,7 @@
       "g": "f",
       "st": "зре́лость",
       "tr": "yetuklik",
+      "en": "maturity",
       "a1": [
         "Зрелость приходит с опытом.",
         "Yetuklik tajriba bilan keladi."
@@ -256,6 +263,7 @@
       "g": "f",
       "st": "ста́рость",
       "tr": "qarilik, keksalik",
+      "en": "old age",
       "a1": [
         "Старость — это не болезнь.",
         "Qarilik — bu kasallik emas."
@@ -292,6 +300,7 @@
       "g": "m",
       "st": "младе́нец",
       "tr": "go'dak, chaqaloq",
+      "en": "infant, baby",
       "a1": [
         "Младенец спит в кроватке.",
         "Chaqaloq karavotchada uxlayapti."
@@ -325,6 +334,7 @@
       "g": "m",
       "st": "новорождённый",
       "tr": "yangi tug'ilgan chaqaloq",
+      "en": "newborn",
       "a1": [
         "Новорождённый весит три килограмма.",
         "Yangi tug'ilgan chaqaloq uch kilo keladi."
@@ -358,6 +368,7 @@
       "g": "m",
       "st": "подро́сток",
       "tr": "o'smir",
+      "en": "teenager",
       "a1": [
         "Мой сын уже подросток.",
         "O'g'lim allaqachon o'smir."
@@ -391,6 +402,7 @@
       "g": "m",
       "st": "ю́ноша",
       "tr": "yigit, o'smir yigit",
+      "en": "young man, youth",
       "a1": [
         "Этот юноша — мой брат.",
         "Bu yigit — mening akam."
@@ -424,6 +436,7 @@
       "g": "m",
       "st": "стари́к",
       "tr": "chol, qariya",
+      "en": "old man",
       "a1": [
         "Старик сидит на скамейке.",
         "Chol skameykada o'tiribdi."
@@ -459,6 +472,7 @@
       "g": "f",
       "st": "стару́шка",
       "tr": "kampir, qariya ayol",
+      "en": "old woman",
       "a1": [
         "Старушка кормит голубей.",
         "Kampir kaptarlarga don beryapti."
@@ -492,6 +506,7 @@
       "g": "m",
       "st": "пенсионе́р",
       "tr": "nafaqaxo'r",
+      "en": "retiree, pensioner",
       "a1": [
         "Мой дедушка — пенсионер.",
         "Bobom — nafaqaxo'r."
@@ -525,6 +540,7 @@
       "g": "f",
       "st": "пенсионе́рка",
       "tr": "nafaqaxo'r ayol",
+      "en": "retiree (female), pensioner",
       "a1": [
         "Моя бабушка давно пенсионерка.",
         "Buvim ancha vaqtdan beri nafaqaxo'r."
@@ -558,6 +574,7 @@
       "g": "m",
       "st": "рове́сник",
       "tr": "tengdosh",
+      "en": "peer (same age)",
       "a1": [
         "Мы с ним ровесники.",
         "U bilan tengdoshmiz."
@@ -591,6 +608,7 @@
       "g": "f",
       "st": "рове́сница",
       "tr": "tengdosh (qiz)",
+      "en": "peer (female, same age)",
       "a1": [
         "Она моя ровесница.",
         "U mening tengdoshim."
@@ -624,6 +642,7 @@
       "g": "n",
       "st": "поколе́ние",
       "tr": "avlod",
+      "en": "generation",
       "a1": [
         "Это новое поколение.",
         "Bu yangi avlod."
@@ -657,6 +676,7 @@
       "g": "f",
       "st": "молодёжь",
       "tr": "yoshlar",
+      "en": "young people",
       "a1": [
         "Молодёжь любит музыку.",
         "Yoshlar musiqani yaxshi ko'radi."
@@ -690,6 +710,7 @@
       "g": "m",
       "st": "долгожи́тель",
       "tr": "uzoq umr ko'rgan odam",
+      "en": "long-lived person, centenarian",
       "a1": [
         "В селе живёт долгожитель.",
         "Qishloqda uzoq umr ko'rgan odam yashaydi."
@@ -723,6 +744,7 @@
       "g": "m",
       "st": "пото́мок",
       "tr": "avlod, zurriyod",
+      "en": "descendant",
       "a1": [
         "Он потомок великого поэта.",
         "U buyuk shoirning avlodi."
@@ -758,6 +780,7 @@
       "g": "f",
       "st": "пра́внучка",
       "tr": "chevara (qiz)",
+      "en": "great-granddaughter",
       "a1": [
         "Правнучка играет с дедом.",
         "Chevara bobosi bilan o'ynayapti."
@@ -791,6 +814,7 @@
       "g": "f",
       "st": "бере́менность",
       "tr": "homiladorlik",
+      "en": "pregnancy",
       "a1": [
         "Беременность длится девять месяцев.",
         "Homiladorlik to'qqiz oy davom etadi."
@@ -824,6 +848,7 @@
       "g": "pl",
       "st": "ро́ды",
       "tr": "tug'ruq",
+      "en": "childbirth, labor",
       "a1": [
         "Роды прошли хорошо.",
         "Tug'ruq yaxshi o'tdi."
@@ -857,6 +882,7 @@
       "g": "m",
       "st": "роддо́м",
       "tr": "tug'ruqxona",
+      "en": "maternity hospital",
       "a1": [
         "Мама сейчас в роддоме.",
         "Onam hozir tug'ruqxonada."
@@ -890,6 +916,7 @@
       "g": "f",
       "st": "дво́йня",
       "tr": "egizaklar (ikki bola)",
+      "en": "twins",
       "a1": [
         "У соседей родилась двойня.",
         "Qo'shnilarda egizaklar tug'ildi."
@@ -923,6 +950,7 @@
       "g": "n",
       "st": "соверше́ннолетие",
       "tr": "voyaga yetish (18 yosh)",
+      "en": "coming of age (18)",
       "a1": [
         "Сегодня его совершеннолетие.",
         "Bugun u voyaga yetdi."
@@ -956,6 +984,7 @@
       "g": "pl",
       "st": "по́хороны",
       "tr": "dafn marosimi",
+      "en": "funeral",
       "a1": [
         "Похороны были вчера.",
         "Dafn marosimi kecha bo'ldi."
@@ -989,6 +1018,7 @@
       "g": "f",
       "st": "моги́ла",
       "tr": "qabr, go'r",
+      "en": "grave",
       "a1": [
         "Мы были на могиле деда.",
         "Bobomning qabrida bo'ldik."
@@ -1022,6 +1052,7 @@
       "g": "pl",
       "st": "по́минки",
       "tr": "marhumni xotirlash marosimi, ehson",
+      "en": "funeral feast, memorial meal",
       "a1": [
         "Поминки будут дома.",
         "Ehson uyda bo'ladi."
@@ -1055,6 +1086,7 @@
       "g": "n",
       "st": "взросле́ние",
       "tr": "ulg'ayish, voyaga yetish",
+      "en": "growing up",
       "a1": [
         "Взросление — трудный период.",
         "Ulg'ayish — qiyin davr."
@@ -1088,6 +1120,7 @@
       "g": "m",
       "st": "насле́дник",
       "tr": "merosxo'r, voris",
+      "en": "heir",
       "a1": [
         "Сын — его наследник.",
         "O'g'li — uning merosxo'ri."
@@ -1121,6 +1154,7 @@
       "g": "n",
       "st": "старе́ние",
       "tr": "qarish, keksayish",
+      "en": "aging",
       "a1": [
         "Старение — это естественно.",
         "Qarish — bu tabiiy hol."
@@ -1154,6 +1188,7 @@
       "g": "n",
       "st": "долголе́тие",
       "tr": "uzoq umr",
+      "en": "longevity",
       "a1": [
         "Это секрет долголетия.",
         "Bu uzoq umr siri."
@@ -1187,6 +1222,7 @@
       "g": "m",
       "st": "эта́п",
       "tr": "bosqich",
+      "en": "stage",
       "a1": [
         "Это новый этап жизни.",
         "Bu hayotning yangi bosqichi."
@@ -1220,6 +1256,7 @@
       "g": "n",
       "st": "бессме́ртие",
       "tr": "o'lmaslik, boqiylik",
+      "en": "immortality",
       "a1": [
         "Люди мечтают о бессмертии.",
         "Odamlar o'lmaslikni orzu qiladi."
@@ -1253,6 +1290,7 @@
       "g": "f",
       "st": "колыбе́ль",
       "tr": "beshik",
+      "en": "cradle",
       "a1": [
         "Ребёнок спит в колыбели.",
         "Bola beshikda uxlayapti."
@@ -1286,6 +1324,7 @@
       "g": "f",
       "st": "коля́ска",
       "tr": "bolalar aravachasi",
+      "en": "baby stroller",
       "a1": [
         "Мама гуляет с коляской.",
         "Onam aravacha bilan sayr qilyapti."
@@ -1319,6 +1358,7 @@
       "g": "f",
       "st": "пелёнка",
       "tr": "yo'rgak",
+      "en": "swaddling cloth, diaper",
       "a1": [
         "Мама меняет пелёнку.",
         "Onam yo'rgakni almashtiryapti."
@@ -1352,6 +1392,7 @@
       "g": "f",
       "st": "со́ска",
       "tr": "so'rg'ich",
+      "en": "pacifier",
       "a1": [
         "Малыш спит с соской.",
         "Chaqaloq so'rg'ich bilan uxlayapti."
@@ -1385,6 +1426,7 @@
       "g": "f",
       "st": "буты́лочка",
       "tr": "shishacha (bolaning sut idishi)",
+      "en": "baby bottle",
       "a1": [
         "В бутылочке тёплое молоко.",
         "Shishachada iliq sut bor."
@@ -1417,6 +1459,7 @@
       "p": "verb",
       "st": "рожда́ться",
       "tr": "tug'ilmoq",
+      "en": "to be born",
       "a1": [
         "Весной рождаются ягнята.",
         "Bahorda qo'zichoqlar tug'iladi."
@@ -1470,6 +1513,7 @@
       "p": "verb",
       "st": "умира́ть",
       "tr": "o'lmoq, vafot etmoq",
+      "en": "to die",
       "a1": [
         "Цветы умирают без воды.",
         "Gullar suvsiz o'ladi."
@@ -1523,6 +1567,7 @@
       "p": "verb",
       "st": "умере́ть",
       "tr": "o'lmoq, vafot etmoq",
+      "en": "to die",
       "a1": [
         "Его дедушка умер давно.",
         "Uning bobosi ancha oldin vafot etgan."
@@ -1576,6 +1621,7 @@
       "p": "verb",
       "st": "рожа́ть",
       "tr": "tug'moq",
+      "en": "to give birth",
       "a1": [
         "Она рожает в этом роддоме.",
         "U shu tug'ruqxonada tug'adi."
@@ -1627,6 +1673,7 @@
       "p": "verb",
       "st": "роди́ть",
       "tr": "tug'moq, dunyoga keltirmoq",
+      "en": "to give birth",
       "a1": [
         "Она родила дочку.",
         "U qiz tug'di."
@@ -1678,6 +1725,7 @@
       "p": "verb",
       "st": "взросле́ть",
       "tr": "ulg'aymoq, voyaga yetmoq",
+      "en": "to grow up",
       "a1": [
         "Дети быстро взрослеют.",
         "Bolalar tez ulg'ayadi."
@@ -1729,6 +1777,7 @@
       "p": "verb",
       "st": "повзросле́ть",
       "tr": "ulg'aymoq, katta bo'lmoq",
+      "en": "to grow up",
       "a1": [
         "Ты очень повзрослел.",
         "Sen juda ulg'ayibsan."
@@ -1780,6 +1829,7 @@
       "p": "verb",
       "st": "постаре́ть",
       "tr": "qarimoq, keksaymoq",
+      "en": "to grow old, to age",
       "a1": [
         "Отец немного постарел.",
         "Otam biroz qaribdi."
@@ -1831,6 +1881,7 @@
       "p": "verb",
       "st": "прожи́ть",
       "tr": "umr ko'rmoq, yashamoq",
+      "en": "to live (a life, a period)",
       "a1": [
         "Бабушка прожила долгую жизнь.",
         "Buvim uzoq umr ko'rdi."
@@ -1882,6 +1933,7 @@
       "p": "verb",
       "st": "дожи́ть",
       "tr": "(biror yoshgacha) yashamoq",
+      "en": "to live to (an age)",
       "a1": [
         "Дед дожил до ста лет.",
         "Bobom yuz yoshgacha yashadi."
@@ -1933,6 +1985,7 @@
       "p": "verb",
       "st": "испо́лниться",
       "tr": "to'lmoq (yoshga)",
+      "en": "to turn (an age)",
       "a1": [
         "Мне исполнилось десять лет.",
         "Men o'n yoshga to'ldim."
@@ -1984,6 +2037,7 @@
       "p": "verb",
       "st": "хорони́ть",
       "tr": "dafn qilmoq, ko'mmoq",
+      "en": "to bury",
       "a1": [
         "Здесь хоронят героев.",
         "Bu yerda qahramonlarni dafn qilishadi."
@@ -2035,6 +2089,7 @@
       "p": "verb",
       "st": "похорони́ть",
       "tr": "dafn qilmoq",
+      "en": "to bury",
       "a1": [
         "Деда похоронили в селе.",
         "Bobomni qishloqda dafn qilishdi."
@@ -2086,6 +2141,7 @@
       "p": "verb",
       "st": "воспита́ть",
       "tr": "tarbiyalab o'stirmoq",
+      "en": "to bring up, to raise",
       "a1": [
         "Бабушка воспитала пять детей.",
         "Buvim besh bolani tarbiyalab o'stirdi."
@@ -2137,6 +2193,7 @@
       "p": "phrase",
       "st": "вы́йти на пе́нсию",
       "tr": "nafaqaga chiqmoq",
+      "en": "to retire",
       "a1": [
         "Папа вышел на пенсию.",
         "Dadam nafaqaga chiqdi."
@@ -2169,6 +2226,7 @@
       "p": "adjective",
       "st": "ю́ный",
       "tr": "yosh, navqiron",
+      "en": "young",
       "a1": [
         "Это юный художник.",
         "Bu yosh rassom."
@@ -2203,6 +2261,7 @@
       "p": "adjective",
       "st": "живо́й",
       "tr": "tirik",
+      "en": "alive, living",
       "a1": [
         "Рыба ещё живая.",
         "Baliq hali tirik."
@@ -2237,6 +2296,7 @@
       "p": "adjective",
       "st": "мёртвый",
       "tr": "o'lik, jonsiz",
+      "en": "dead",
       "a1": [
         "На дороге мёртвая птица.",
         "Yo'lda o'lik qush yotibdi."
@@ -2271,6 +2331,7 @@
       "p": "adjective",
       "st": "поко́йный",
       "tr": "marhum",
+      "en": "late (deceased)",
       "a1": [
         "Это фото покойного деда.",
         "Bu marhum bobomning surati."
@@ -2303,6 +2364,7 @@
       "p": "adjective",
       "st": "сме́ртный",
       "tr": "o'ladigan, foniy",
+      "en": "mortal",
       "a1": [
         "Все люди смертны.",
         "Hamma odamlar foniy."
@@ -2335,6 +2397,7 @@
       "p": "adjective",
       "st": "жи́зненный",
       "tr": "hayotiy",
+      "en": "life, vital",
       "a1": [
         "У него большой жизненный опыт.",
         "Uning hayotiy tajribasi katta."
@@ -2367,6 +2430,7 @@
       "p": "adjective",
       "st": "подростко́вый",
       "tr": "o'smirlik (sifat), o'smirlarga oid",
+      "en": "teenage, adolescent",
       "a1": [
         "Это подростковый журнал.",
         "Bu o'smirlar jurnali."
@@ -2399,6 +2463,7 @@
       "p": "adjective",
       "st": "возрастно́й",
       "tr": "yoshga oid",
+      "en": "age-related",
       "a1": [
         "Это возрастная проблема.",
         "Bu yoshga oid muammo."
@@ -2431,6 +2496,7 @@
       "p": "adjective",
       "st": "пенсио́нный",
       "tr": "nafaqa (sifat)",
+      "en": "pension, retirement",
       "a1": [
         "У папы пенсионный возраст.",
         "Dadam nafaqa yoshida."
@@ -2463,6 +2529,7 @@
       "p": "adjective",
       "st": "бере́менная",
       "tr": "homilador",
+      "en": "pregnant",
       "a1": [
         "Моя сестра беременная.",
         "Opam homilador."
@@ -2495,6 +2562,7 @@
       "p": "adjective",
       "st": "соверше́ннолетний",
       "tr": "voyaga yetgan",
+      "en": "of age, adult",
       "a1": [
         "Теперь он совершеннолетний.",
         "Endi u voyaga yetgan."
@@ -2529,6 +2597,7 @@
       "p": "adjective",
       "st": "несоверше́ннолетний",
       "tr": "voyaga yetmagan",
+      "en": "underage, minor",
       "a1": [
         "Она ещё несовершеннолетняя.",
         "U hali voyaga yetmagan."
@@ -2563,6 +2632,7 @@
       "p": "adjective",
       "st": "грудно́й",
       "tr": "emizikli, ko'krak yoshidagi",
+      "en": "nursing, breastfed (baby)",
       "a1": [
         "У неё грудной ребёнок.",
         "Uning emizikli bolasi bor."
@@ -2595,6 +2665,7 @@
       "p": "adjective",
       "st": "годова́лый",
       "tr": "bir yashar",
+      "en": "one-year-old",
       "a1": [
         "Это мой годовалый сын.",
         "Bu mening bir yashar o'g'lim."
@@ -2627,6 +2698,7 @@
       "p": "adjective",
       "st": "столе́тний",
       "tr": "yuz yillik, yuz yashar",
+      "en": "hundred-year-old, centuries-old",
       "a1": [
         "Здесь растёт столетний дуб.",
         "Bu yerda yuz yillik eman o'sadi."
@@ -2659,6 +2731,7 @@
       "p": "adjective",
       "st": "молодёжный",
       "tr": "yoshlar (sifat), yoshlarga oid",
+      "en": "youth",
       "a1": [
         "Это молодёжный клуб.",
         "Bu yoshlar klubi."
@@ -2691,6 +2764,7 @@
       "p": "adjective",
       "st": "престаре́лый",
       "tr": "keksa, qari",
+      "en": "elderly, aged",
       "a1": [
         "Он помогает престарелым людям.",
         "U keksa odamlarga yordam beradi."
@@ -2723,6 +2797,7 @@
       "p": "adverb",
       "st": "ста́рше",
       "tr": "kattaroq (yoshda)",
+      "en": "older",
       "a1": [
         "Брат старше меня.",
         "Akam mendan katta."
@@ -2758,6 +2833,7 @@
       "p": "adverb",
       "st": "мла́дше",
       "tr": "kichikroq (yoshda)",
+      "en": "younger (junior)",
       "a1": [
         "Сестра младше меня.",
         "Singlim mendan kichik."
@@ -2794,6 +2870,7 @@
       "p": "adverb",
       "st": "моло́же",
       "tr": "yoshroq",
+      "en": "younger",
       "a1": [
         "Мама моложе папы.",
         "Onam dadamdan yoshroq."
@@ -2830,6 +2907,7 @@
       "p": "phrase",
       "st": "ско́лько тебе́ лет",
       "tr": "necha yoshdasan",
+      "en": "how old are you",
       "a1": [
         "Сколько тебе лет?",
         "Necha yoshdasan?"
@@ -2862,6 +2940,7 @@
       "p": "phrase",
       "st": "сре́дний во́зраст",
       "tr": "o'rta yosh",
+      "en": "middle age",
       "a1": [
         "Он человек среднего возраста.",
         "U o'rta yoshli odam."
@@ -2894,6 +2973,7 @@
       "p": "phrase",
       "st": "перехо́дный во́зраст",
       "tr": "o'tish davri (o'smirlik yoshi)",
+      "en": "adolescence, puberty",
       "a1": [
         "У сына переходный возраст.",
         "O'g'limning o'tish davri."
@@ -2926,6 +3006,7 @@
       "p": "phrase",
       "st": "в де́тстве",
       "tr": "bolalikda",
+      "en": "in childhood, as a child",
       "a1": [
         "В детстве я жил в селе.",
         "Bolaligimda qishloqda yashardim."
@@ -2958,6 +3039,7 @@
       "p": "phrase",
       "st": "в мо́лодости",
       "tr": "yoshlikda",
+      "en": "in one's youth",
       "a1": [
         "В молодости папа играл в футбол.",
         "Yoshligida dadam futbol o'ynagan."
@@ -2990,6 +3072,7 @@
       "p": "phrase",
       "st": "в ста́рости",
       "tr": "qariganda, qarilikda",
+      "en": "in old age",
       "a1": [
         "В старости нужна забота.",
         "Qariganda g'amxo'rlik kerak."
@@ -3022,6 +3105,7 @@
       "p": "phrase",
       "st": "всю жизнь",
       "tr": "butun umr",
+      "en": "all one's life",
       "a1": [
         "Он всю жизнь жил здесь.",
         "U butun umr shu yerda yashadi."
@@ -3054,6 +3138,7 @@
       "p": "phrase",
       "st": "на пе́нсии",
       "tr": "nafaqada",
+      "en": "retired",
       "a1": [
         "Бабушка уже на пенсии.",
         "Buvim allaqachon nafaqada."
@@ -3086,6 +3171,7 @@
       "p": "phrase",
       "st": "продолжи́тельность жи́зни",
       "tr": "umr davomiyligi",
+      "en": "life expectancy",
       "a1": [
         "Продолжительность жизни растёт.",
         "Umr davomiyligi oshyapti."
@@ -3118,6 +3204,7 @@
       "p": "phrase",
       "st": "де́тский дом",
       "tr": "bolalar uyi (yetimxona)",
+      "en": "orphanage",
       "a1": [
         "Он вырос в детском доме.",
         "U bolalar uyida o'sgan."
@@ -3150,6 +3237,7 @@
       "p": "phrase",
       "st": "дом престаре́лых",
       "tr": "qariyalar uyi",
+      "en": "nursing home, retirement home",
       "a1": [
         "Мы были в доме престарелых.",
         "Biz qariyalar uyida bo'ldik."
@@ -3182,6 +3270,7 @@
       "p": "phrase",
       "st": "смысл жи́зни",
       "tr": "hayot mazmuni",
+      "en": "meaning of life",
       "a1": [
         "Дети — смысл моей жизни.",
         "Bolalar — hayotimning mazmuni."
@@ -3214,6 +3303,7 @@
       "p": "phrase",
       "st": "о́браз жи́зни",
       "tr": "turmush tarzi",
+      "en": "lifestyle, way of life",
       "a1": [
         "У него здоровый образ жизни.",
         "Uning turmush tarzi sog'lom."
@@ -3247,6 +3337,7 @@
       "g": "f",
       "st": "крова́тка",
       "tr": "bolalar karavoti, karavotcha",
+      "en": "crib",
       "a1": [
         "Малыш спит в кроватке.",
         "Chaqaloq karavotchada uxlayapti."
@@ -3280,6 +3371,7 @@
       "g": "m",
       "st": "поко́йник",
       "tr": "marhum, o'lik",
+      "en": "the deceased, dead person",
       "a1": [
         "Покойника несут на кладбище.",
         "Marhumni qabristonga olib borishyapti."
@@ -3313,6 +3405,7 @@
       "g": "n",
       "st": "надгро́бие",
       "tr": "qabr toshi",
+      "en": "gravestone, tombstone",
       "a1": [
         "На надгробии его имя.",
         "Qabr toshida uning ismi bor."
@@ -3345,6 +3438,7 @@
       "p": "verb",
       "st": "молоде́ть",
       "tr": "yasharmoq",
+      "en": "to look younger, to grow younger",
       "a1": [
         "Бабушка молодеет на море.",
         "Buvim dengizda yasharadi."
@@ -3396,6 +3490,7 @@
       "p": "verb",
       "st": "помолоде́ть",
       "tr": "yasharmoq",
+      "en": "to look younger, to grow younger",
       "a1": [
         "Мама помолодела после отпуска.",
         "Onam ta'tildan keyin yashardi."
@@ -3449,6 +3544,7 @@
       "p": "adjective",
       "st": "младе́нческий",
       "tr": "go'daklik (sifat), go'dakka oid",
+      "en": "infant, infantile",
       "a1": [
         "Это младенческий возраст.",
         "Bu go'daklik yoshi."
@@ -3481,6 +3577,7 @@
       "p": "adjective",
       "st": "ю́ношеский",
       "tr": "yoshlik (sifat), o'smirlik",
+      "en": "youthful, adolescent",
       "a1": [
         "Это мой юношеский дневник.",
         "Bu mening yoshlik kundaligim."
@@ -3513,6 +3610,7 @@
       "p": "phrase",
       "st": "пожило́й во́зраст",
       "tr": "keksa yosh",
+      "en": "old age, advanced age",
       "a1": [
         "В пожилом возрасте нужен отдых.",
         "Keksa yoshda dam olish kerak."
@@ -3545,6 +3643,7 @@
       "p": "phrase",
       "st": "ста́ршее поколе́ние",
       "tr": "katta avlod",
+      "en": "older generation",
       "a1": [
         "Старшее поколение любит эти песни.",
         "Katta avlod bu qo'shiqlarni yaxshi ko'radi."
@@ -3579,6 +3678,7 @@
       "p": "phrase",
       "st": "молодо́е поколе́ние",
       "tr": "yosh avlod",
+      "en": "younger generation",
       "a1": [
         "Молодое поколение учит языки.",
         "Yosh avlod tillarni o'rganyapti."
@@ -3613,6 +3713,7 @@
       "p": "phrase",
       "st": "де́тские го́ды",
       "tr": "bolalik yillari",
+      "en": "childhood years",
       "a1": [
         "Я помню детские годы.",
         "Bolalik yillarimni eslayman."
@@ -3645,6 +3746,7 @@
       "p": "phrase",
       "st": "пе́рвые шаги́",
       "tr": "birinchi qadamlar",
+      "en": "first steps",
       "a1": [
         "Малыш сделал первые шаги.",
         "Chaqaloq birinchi qadamlarini qo'ydi."
@@ -3677,6 +3779,7 @@
       "p": "phrase",
       "st": "де́тское пита́ние",
       "tr": "bolalar ovqati",
+      "en": "baby food",
       "a1": [
         "Мама покупает детское питание.",
         "Onam bolalar ovqatini sotib olyapti."

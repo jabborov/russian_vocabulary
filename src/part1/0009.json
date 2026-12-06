@@ -10,6 +10,7 @@
       "g": "f",
       "st": "пого́да",
       "tr": "ob-havo",
+      "en": "weather",
       "a1": [
         "Сегодня хорошая погода.",
         "Bugun havo yaxshi."
@@ -43,6 +44,7 @@
       "g": "n",
       "st": "со́лнце",
       "tr": "quyosh",
+      "en": "sun",
       "a1": [
         "Солнце очень яркое.",
         "Quyosh juda yorqin."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "дождь",
       "tr": "yomg'ir",
+      "en": "rain",
       "a1": [
         "Сейчас идёт сильный дождь.",
         "Hozir kuchli yomg'ir yog'yapti."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "снег",
       "tr": "qor",
+      "en": "snow",
       "a1": [
         "Зимой идёт снег.",
         "Qishda qor yog'adi."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "ве́тер",
       "tr": "shamol",
+      "en": "wind",
       "a1": [
         "На улице сильный ветер.",
         "Tashqarida kuchli shamol esyapti."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "зима́",
       "tr": "qish",
+      "en": "winter",
       "a1": [
         "Зима — холодное время года.",
         "Qish — yilning sovuq fasli."
@@ -210,6 +216,7 @@
       "g": "n",
       "st": "ле́то",
       "tr": "yoz",
+      "en": "summer",
       "a1": [
         "Я очень люблю лето.",
         "Men yozni juda yaxshi ko'raman."
@@ -245,6 +252,7 @@
       "g": "f",
       "st": "весна́",
       "tr": "bahor",
+      "en": "spring",
       "a1": [
         "Весна уже пришла.",
         "Bahor allaqachon keldi."
@@ -280,6 +288,7 @@
       "g": "f",
       "st": "о́сень",
       "tr": "kuz",
+      "en": "fall, autumn",
       "a1": [
         "Осенью часто идёт дождь.",
         "Kuzda tez-tez yomg'ir yog'adi."
@@ -315,6 +324,7 @@
       "g": "n",
       "st": "де́рево",
       "tr": "daraxt",
+      "en": "tree",
       "a1": [
         "Это высокое дерево.",
         "Bu baland daraxt."
@@ -348,6 +358,7 @@
       "g": "m",
       "st": "цвето́к",
       "tr": "gul",
+      "en": "flower",
       "a1": [
         "Это красивый цветок.",
         "Bu chiroyli gul."
@@ -380,6 +391,7 @@
       "p": "verb",
       "st": "свети́ть",
       "tr": "nur sochmoq, charaqlamoq",
+      "en": "to shine",
       "a1": [
         "Солнце ярко светит.",
         "Quyosh charaqlab turibdi."
@@ -431,6 +443,7 @@
       "p": "verb",
       "st": "дуть",
       "tr": "esmoq (shamol)",
+      "en": "to blow",
       "a1": [
         "Сильно дует ветер.",
         "Shamol kuchli esyapti."
@@ -482,6 +495,7 @@
       "p": "verb",
       "st": "та́ять",
       "tr": "erimoq",
+      "en": "to melt",
       "a1": [
         "Снег уже тает.",
         "Qor allaqachon eriyapti."
@@ -535,6 +549,7 @@
       "p": "verb",
       "st": "замерза́ть",
       "tr": "muzlamoq; sovqotmoq",
+      "en": "to freeze",
       "a1": [
         "Зимой река замерзает.",
         "Qishda daryo muzlaydi."
@@ -588,6 +603,7 @@
       "p": "verb",
       "st": "расти́",
       "tr": "o'smoq",
+      "en": "to grow",
       "a1": [
         "В саду растут яблони.",
         "Bog'da olma daraxtlari o'sadi."
@@ -639,6 +655,7 @@
       "p": "adjective",
       "st": "тёплый",
       "tr": "iliq",
+      "en": "warm",
       "a1": [
         "Сегодня тёплый день.",
         "Bugun iliq kun."
@@ -673,6 +690,7 @@
       "p": "adjective",
       "st": "холо́дный",
       "tr": "sovuq",
+      "en": "cold",
       "a1": [
         "Вода очень холодная.",
         "Suv juda sovuq."
@@ -707,6 +725,7 @@
       "p": "adjective",
       "st": "со́лнечный",
       "tr": "quyoshli",
+      "en": "sunny",
       "a1": [
         "Был солнечный день.",
         "Quyoshli kun edi."
@@ -741,6 +760,7 @@
       "p": "adverb",
       "st": "жа́рко",
       "tr": "issiq",
+      "en": "hot",
       "a1": [
         "Летом очень жарко.",
         "Yozda juda issiq."
@@ -776,6 +796,7 @@
       "g": "n",
       "st": "не́бо",
       "tr": "osmon",
+      "en": "sky",
       "a1": [
         "Сегодня небо голубое.",
         "Bugun osmon moviy."
@@ -809,6 +830,7 @@
       "g": "n",
       "st": "о́блако",
       "tr": "bulut",
+      "en": "cloud",
       "a1": [
         "В небе белое облако.",
         "Osmonda oq bulut bor."
@@ -842,6 +864,7 @@
       "g": "f",
       "st": "ту́ча",
       "tr": "qora bulut",
+      "en": "storm cloud, dark cloud",
       "a1": [
         "На небе тёмные тучи.",
         "Osmonda qora bulutlar bor."
@@ -875,6 +898,7 @@
       "g": "f",
       "st": "гроза́",
       "tr": "momaqaldiroqli yomg'ir",
+      "en": "thunderstorm",
       "a1": [
         "Вечером будет гроза.",
         "Kechqurun momaqaldiroqli yomg'ir bo'ladi."
@@ -908,6 +932,7 @@
       "g": "m",
       "st": "гром",
       "tr": "momaqaldiroq",
+      "en": "thunder",
       "a1": [
         "Ребёнок боится грома.",
         "Bola momaqaldiroqdan qo'rqadi."
@@ -941,6 +966,7 @@
       "g": "f",
       "st": "мо́лния",
       "tr": "chaqmoq",
+      "en": "lightning",
       "a1": [
         "Я вижу молнию.",
         "Men chaqmoqni ko'ryapman."
@@ -974,6 +1000,7 @@
       "g": "m",
       "st": "тума́н",
       "tr": "tuman",
+      "en": "fog",
       "a1": [
         "Утром был туман.",
         "Ertalab tuman bor edi."
@@ -1007,6 +1034,7 @@
       "g": "f",
       "st": "ра́дуга",
       "tr": "kamalak",
+      "en": "rainbow",
       "a1": [
         "Смотри, на небе радуга!",
         "Qara, osmonda kamalak!"
@@ -1040,6 +1068,7 @@
       "g": "m",
       "st": "лёд",
       "tr": "muz",
+      "en": "ice",
       "a1": [
         "Лёд очень скользкий.",
         "Muz juda sirpanchiq."
@@ -1073,6 +1102,7 @@
       "g": "m",
       "st": "моро́з",
       "tr": "ayoz, qattiq sovuq",
+      "en": "frost, freezing cold",
       "a1": [
         "На улице сильный мороз.",
         "Tashqarida qattiq ayoz."
@@ -1108,6 +1138,7 @@
       "g": "f",
       "st": "жара́",
       "tr": "jazirama, issiq",
+      "en": "heat, hot weather",
       "a1": [
         "Летом в Ташкенте жара.",
         "Yozda Toshkentda jazirama bo'ladi."
@@ -1143,6 +1174,7 @@
       "g": "f",
       "st": "луна́",
       "tr": "oy",
+      "en": "moon",
       "a1": [
         "Ночью светит луна.",
         "Kechasi oy charaqlaydi."
@@ -1176,6 +1208,7 @@
       "g": "f",
       "st": "звезда́",
       "tr": "yulduz",
+      "en": "star",
       "a1": [
         "На небе много звёзд.",
         "Osmonda yulduzlar ko'p."
@@ -1209,6 +1242,7 @@
       "g": "f",
       "st": "трава́",
       "tr": "o't, maysa",
+      "en": "grass",
       "a1": [
         "Весной трава зелёная.",
         "Bahorda o't yashil."
@@ -1242,6 +1276,7 @@
       "g": "m",
       "st": "лист",
       "tr": "barg",
+      "en": "leaf",
       "a1": [
         "Осенью листья жёлтые.",
         "Kuzda barglar sariq."
@@ -1275,6 +1310,7 @@
       "g": "f",
       "st": "приро́да",
       "tr": "tabiat",
+      "en": "nature",
       "a1": [
         "Я люблю природу.",
         "Men tabiatni yaxshi ko'raman."
@@ -1308,6 +1344,7 @@
       "g": "m",
       "st": "прогно́з",
       "tr": "prognoz, bashorat",
+      "en": "forecast",
       "a1": [
         "Какой прогноз погоды?",
         "Ob-havo prognozi qanday?"
@@ -1341,6 +1378,7 @@
       "g": "m",
       "st": "гра́дус",
       "tr": "daraja",
+      "en": "degree",
       "a1": [
         "Сегодня тридцать градусов.",
         "Bugun o'ttiz daraja."
@@ -1374,6 +1412,7 @@
       "g": "m",
       "st": "во́здух",
       "tr": "havo",
+      "en": "air",
       "a1": [
         "Здесь чистый воздух.",
         "Bu yerda havo toza."
@@ -1406,6 +1445,7 @@
       "p": "verb",
       "st": "цвести́",
       "tr": "gullamoq",
+      "en": "to bloom, to blossom",
       "a1": [
         "Весной цветут деревья.",
         "Bahorda daraxtlar gullaydi."
@@ -1457,6 +1497,7 @@
       "p": "verb",
       "st": "мёрзнуть",
       "tr": "sovqotmoq",
+      "en": "to feel cold, to freeze",
       "a1": [
         "Зимой я мёрзну.",
         "Qishda men sovqotaman."
@@ -1508,6 +1549,7 @@
       "p": "adjective",
       "st": "о́блачный",
       "tr": "bulutli",
+      "en": "cloudy",
       "a1": [
         "Сегодня облачный день.",
         "Bugun bulutli kun."
@@ -1542,6 +1584,7 @@
       "p": "adjective",
       "st": "дождли́вый",
       "tr": "yomg'irli",
+      "en": "rainy",
       "a1": [
         "Осень была дождливая.",
         "Kuz yomg'irli bo'ldi."
@@ -1574,6 +1617,7 @@
       "p": "adjective",
       "st": "ве́треный",
       "tr": "shamolli",
+      "en": "windy",
       "a1": [
         "Сегодня ветреная погода.",
         "Bugun havo shamolli."
@@ -1606,6 +1650,7 @@
       "p": "adjective",
       "st": "жа́ркий",
       "tr": "issiq, jazirama",
+      "en": "hot",
       "a1": [
         "Это был жаркий день.",
         "Bu issiq kun edi."
@@ -1641,6 +1686,7 @@
       "p": "adjective",
       "st": "я́сный",
       "tr": "ochiq, musaffo",
+      "en": "clear",
       "a1": [
         "Сегодня ясное небо.",
         "Bugun osmon musaffo."
@@ -1675,6 +1721,7 @@
       "p": "adjective",
       "st": "прохла́дный",
       "tr": "salqin",
+      "en": "cool",
       "a1": [
         "Сегодня прохладный вечер.",
         "Bugun kechqurun salqin."
@@ -1709,6 +1756,7 @@
       "p": "adverb",
       "st": "хо́лодно",
       "tr": "sovuq",
+      "en": "cold",
       "a1": [
         "Зимой очень холодно.",
         "Qishda juda sovuq."
@@ -1744,6 +1792,7 @@
       "p": "adverb",
       "st": "тепло́",
       "tr": "iliq",
+      "en": "warm",
       "a1": [
         "Сегодня на улице тепло.",
         "Bugun tashqarida iliq."
@@ -1778,6 +1827,7 @@
       "p": "adverb",
       "st": "па́смурно",
       "tr": "bulutli, xira",
+      "en": "overcast",
       "a1": [
         "Сегодня весь день пасмурно.",
         "Bugun kun bo'yi havo bulutli."
@@ -1813,6 +1863,7 @@
       "g": "m",
       "st": "ли́вень",
       "tr": "jala, kuchli yomg'ir",
+      "en": "downpour, heavy rain",
       "a1": [
         "Вчера был сильный ливень.",
         "Kecha kuchli jala bo'ldi."
@@ -1846,6 +1897,7 @@
       "g": "m",
       "st": "град",
       "tr": "do'l",
+      "en": "hail",
       "a1": [
         "Летом иногда идёт град.",
         "Yozda ba'zan do'l yog'adi."
@@ -1879,6 +1931,7 @@
       "g": "f",
       "st": "снежи́нка",
       "tr": "qor parchasi",
+      "en": "snowflake",
       "a1": [
         "Снежинка упала мне на руку.",
         "Qor parchasi qo'limga tushdi."
@@ -1912,6 +1965,7 @@
       "g": "m",
       "st": "сугро́б",
       "tr": "qor uyumi",
+      "en": "snowdrift",
       "a1": [
         "Во дворе большой сугроб.",
         "Hovlida katta qor uyumi bor."
@@ -1945,6 +1999,7 @@
       "g": "f",
       "st": "мете́ль",
       "tr": "bo'ron, qor bo'roni",
+      "en": "snowstorm",
       "a1": [
         "Ночью была метель.",
         "Kechasi qor bo'roni bo'ldi."
@@ -1980,6 +2035,7 @@
       "g": "m",
       "st": "гололёд",
       "tr": "yaxmalak, muz qoplagan yo'l",
+      "en": "black ice, icy roads",
       "a1": [
         "Сегодня на улице гололёд.",
         "Bugun ko'chada yaxmalak."
@@ -2013,6 +2069,7 @@
       "g": "f",
       "st": "о́ттепель",
       "tr": "iliq kunlar, qor erishi",
+      "en": "thaw",
       "a1": [
         "В феврале была оттепель.",
         "Fevralda iliq kunlar bo'ldi."
@@ -2046,6 +2103,7 @@
       "g": "m",
       "st": "и́ней",
       "tr": "qirov",
+      "en": "hoarfrost",
       "a1": [
         "На траве белый иней.",
         "O'tlarda oq qirov bor."
@@ -2079,6 +2137,7 @@
       "g": "f",
       "st": "роса́",
       "tr": "shudring",
+      "en": "dew",
       "a1": [
         "Утром на траве роса.",
         "Ertalab o'tlarda shudring bor."
@@ -2112,6 +2171,7 @@
       "g": "f",
       "st": "лу́жа",
       "tr": "ko'lmak",
+      "en": "puddle",
       "a1": [
         "Мальчик прыгает в лужу.",
         "Bola ko'lmakka sakrayapti."
@@ -2145,6 +2205,7 @@
       "g": "f",
       "st": "ка́пля",
       "tr": "tomchi",
+      "en": "drop",
       "a1": [
         "Упала первая капля дождя.",
         "Yomg'irning birinchi tomchisi tushdi."
@@ -2178,6 +2239,7 @@
       "g": "f",
       "st": "тень",
       "tr": "soya",
+      "en": "shade, shadow",
       "a1": [
         "Мы сидим в тени.",
         "Biz soyada o'tiribmiz."
@@ -2211,6 +2273,7 @@
       "g": "n",
       "st": "вре́мя го́да",
       "tr": "yil fasli",
+      "en": "season",
       "a1": [
         "Какое сейчас время года?",
         "Hozir yilning qaysi fasli?"
@@ -2244,6 +2307,7 @@
       "g": "f",
       "st": "вью́га",
       "tr": "qor bo'roni, bo'ron",
+      "en": "blizzard",
       "a1": [
         "На улице сильная вьюга.",
         "Tashqarida kuchli qor bo'roni."
@@ -2279,6 +2343,7 @@
       "g": "pl",
       "st": "за́морозки",
       "tr": "qora sovuq, erta sovuq",
+      "en": "light frost",
       "a1": [
         "Ночью были заморозки.",
         "Kechasi qora sovuq tushdi."
@@ -2312,6 +2377,7 @@
       "g": "n",
       "st": "со́лнышко",
       "tr": "quyoshcha, quyosh",
+      "en": "sunshine, the sun",
       "a1": [
         "Вышло солнышко.",
         "Quyosh chiqdi."
@@ -2345,6 +2411,7 @@
       "g": "m",
       "st": "ветеро́к",
       "tr": "shabada, yengil shamol",
+      "en": "breeze",
       "a1": [
         "Дует лёгкий ветерок.",
         "Yengil shabada esyapti."
@@ -2378,6 +2445,7 @@
       "g": "m",
       "st": "термо́метр",
       "tr": "termometr, issiqlik o'lchagich",
+      "en": "thermometer",
       "a1": [
         "Термометр показывает десять градусов.",
         "Termometr o'n darajani ko'rsatyapti."
@@ -2411,6 +2479,7 @@
       "g": "m",
       "st": "луч",
       "tr": "nur",
+      "en": "ray, beam",
       "a1": [
         "Солнечный луч в окне.",
         "Derazada quyosh nuri."
@@ -2444,6 +2513,7 @@
       "g": "f",
       "st": "сосу́лька",
       "tr": "osilib turgan muz (sosulka)",
+      "en": "icicle",
       "a1": [
         "На крыше висит сосулька.",
         "Tomda muz osilib turibdi."
@@ -2477,6 +2547,7 @@
       "g": "m",
       "st": "снегови́к",
       "tr": "qordan yasalgan odam",
+      "en": "snowman",
       "a1": [
         "Дети лепят снеговика.",
         "Bolalar qordan odam yasayapti."
@@ -2510,6 +2581,7 @@
       "g": "m",
       "st": "снегопа́д",
       "tr": "qor yog'ishi",
+      "en": "snowfall",
       "a1": [
         "Вечером начался снегопад.",
         "Kechqurun qor yog'a boshladi."
@@ -2543,6 +2615,7 @@
       "g": "m",
       "st": "листопа́д",
       "tr": "xazonrezgi, barg to'kilishi",
+      "en": "falling leaves, leaf fall",
       "a1": [
         "В октябре начинается листопад.",
         "Oktabrda barglar to'kila boshlaydi."
@@ -2576,6 +2649,7 @@
       "g": "f",
       "st": "темнота́",
       "tr": "qorong'ilik",
+      "en": "darkness",
       "a1": [
         "Зимой рано наступает темнота.",
         "Qishda qorong'ilik erta tushadi."
@@ -2609,6 +2683,7 @@
       "g": "m",
       "st": "сино́птик",
       "tr": "sinoptik, ob-havo bashoratchisi",
+      "en": "weather forecaster",
       "a1": [
         "Синоптик обещает дождь.",
         "Sinoptik yomg'ir va'da qilyapti."
@@ -2642,6 +2717,7 @@
       "g": "f",
       "st": "вла́жность",
       "tr": "namlik",
+      "en": "humidity",
       "a1": [
         "Сегодня высокая влажность.",
         "Bugun namlik yuqori."
@@ -2675,6 +2751,7 @@
       "g": "m",
       "st": "хо́лод",
       "tr": "sovuq",
+      "en": "cold",
       "a1": [
         "Я не люблю холод.",
         "Men sovuqni yoqtirmayman."
@@ -2710,6 +2787,7 @@
       "g": "f",
       "st": "прохла́да",
       "tr": "salqin",
+      "en": "coolness",
       "a1": [
         "Вечером приятная прохлада.",
         "Kechqurun yoqimli salqin."
@@ -2742,6 +2820,7 @@
       "p": "adjective",
       "st": "весе́нний",
       "tr": "bahorgi",
+      "en": "spring",
       "a1": [
         "Сегодня тёплый весенний день.",
         "Bugun iliq bahorgi kun."
@@ -2776,6 +2855,7 @@
       "p": "adjective",
       "st": "ле́тний",
       "tr": "yozgi",
+      "en": "summer",
       "a1": [
         "Был тёплый летний вечер.",
         "Iliq yozgi oqshom edi."
@@ -2810,6 +2890,7 @@
       "p": "adjective",
       "st": "осе́нний",
       "tr": "kuzgi",
+      "en": "fall, autumn",
       "a1": [
         "Идёт холодный осенний дождь.",
         "Sovuq kuzgi yomg'ir yog'yapti."
@@ -2844,6 +2925,7 @@
       "p": "adjective",
       "st": "зи́мний",
       "tr": "qishki",
+      "en": "winter",
       "a1": [
         "Это холодный зимний день.",
         "Bu sovuq qishki kun."
@@ -2878,6 +2960,7 @@
       "p": "adjective",
       "st": "вла́жный",
       "tr": "nam, rutubatli",
+      "en": "humid, damp",
       "a1": [
         "Воздух сегодня влажный.",
         "Havo bugun nam."
@@ -2912,6 +2995,7 @@
       "p": "adjective",
       "st": "моро́зный",
       "tr": "ayozli",
+      "en": "frosty",
       "a1": [
         "Было морозное утро.",
         "Ayozli tong edi."
@@ -2944,6 +3028,7 @@
       "p": "adjective",
       "st": "сне́жный",
       "tr": "qorli",
+      "en": "snowy",
       "a1": [
         "Была снежная зима.",
         "Qorli qish bo'ldi."
@@ -2976,6 +3061,7 @@
       "p": "adjective",
       "st": "тума́нный",
       "tr": "tumanli",
+      "en": "foggy",
       "a1": [
         "Утро было туманное.",
         "Tong tumanli edi."
@@ -3008,6 +3094,7 @@
       "p": "adjective",
       "st": "па́смурный",
       "tr": "bulut qoplagan, xira",
+      "en": "overcast, gloomy",
       "a1": [
         "Сегодня пасмурный день.",
         "Bugun bulutli, xira kun."
@@ -3042,6 +3129,7 @@
       "p": "adjective",
       "st": "ледяно́й",
       "tr": "muzdek, muzli",
+      "en": "icy, ice-cold",
       "a1": [
         "Дует ледяной ветер.",
         "Muzdek shamol esyapti."
@@ -3074,6 +3162,7 @@
       "p": "adjective",
       "st": "безо́блачный",
       "tr": "bulutsiz",
+      "en": "cloudless",
       "a1": [
         "Небо сегодня безоблачное.",
         "Osmon bugun bulutsiz."
@@ -3108,6 +3197,7 @@
       "p": "adverb",
       "st": "ду́шно",
       "tr": "dim, havo yetishmaydi",
+      "en": "stuffy",
       "a1": [
         "В комнате очень душно.",
         "Xonada juda dim."
@@ -3140,6 +3230,7 @@
       "p": "adverb",
       "st": "о́блачно",
       "tr": "bulutli",
+      "en": "cloudy",
       "a1": [
         "Сегодня облачно.",
         "Bugun bulutli."
@@ -3174,6 +3265,7 @@
       "p": "adverb",
       "st": "я́сно",
       "tr": "ochiq, musaffo (havo)",
+      "en": "clear",
       "a1": [
         "Утром было ясно.",
         "Ertalab havo ochiq edi."
@@ -3209,6 +3301,7 @@
       "p": "adverb",
       "st": "со́лнечно",
       "tr": "quyoshli",
+      "en": "sunny",
       "a1": [
         "Завтра будет солнечно.",
         "Ertaga quyoshli bo'ladi."
@@ -3241,6 +3334,7 @@
       "p": "adverb",
       "st": "ве́трено",
       "tr": "shamolli",
+      "en": "windy",
       "a1": [
         "На улице очень ветрено.",
         "Tashqarida juda shamolli."
@@ -3273,6 +3367,7 @@
       "p": "adverb",
       "st": "моро́зно",
       "tr": "ayozli, sovuq",
+      "en": "frosty",
       "a1": [
         "Сегодня морозно.",
         "Bugun ayozli."
@@ -3305,6 +3400,7 @@
       "p": "verb",
       "st": "ка́пать",
       "tr": "tomchilamoq",
+      "en": "to drip",
       "a1": [
         "С крыши капает вода.",
         "Tomdan suv tomchilayapti."
@@ -3356,6 +3452,7 @@
       "p": "verb",
       "st": "греть",
       "tr": "isitmoq",
+      "en": "to warm, to heat",
       "a1": [
         "Солнце хорошо греет.",
         "Quyosh yaxshi isityapti."
@@ -3407,6 +3504,7 @@
       "p": "verb",
       "st": "гре́ться",
       "tr": "isinmoq",
+      "en": "to warm oneself, to bask",
       "a1": [
         "Кот греется на солнце.",
         "Mushuk quyoshda isinyapti."
@@ -3458,6 +3556,7 @@
       "p": "verb",
       "st": "сия́ть",
       "tr": "charaqlamoq, porlamoq",
+      "en": "to shine brightly, to beam",
       "a1": [
         "Солнце ярко сияет.",
         "Quyosh charaqlab porlayapti."
@@ -3509,6 +3608,7 @@
       "p": "verb",
       "st": "раста́ять",
       "tr": "erib ketmoq",
+      "en": "to melt",
       "a1": [
         "Снег уже растаял.",
         "Qor allaqachon erib ketdi."
@@ -3560,6 +3660,7 @@
       "p": "verb",
       "st": "замёрзнуть",
       "tr": "muzlamoq, sovqotib qolmoq",
+      "en": "to freeze",
       "a1": [
         "Река зимой замёрзла.",
         "Daryo qishda muzladi."
@@ -3611,6 +3712,7 @@
       "p": "verb",
       "st": "промо́кнуть",
       "tr": "ho'l bo'lmoq, ivib ketmoq",
+      "en": "to get wet, to get soaked",
       "a1": [
         "Я промок под дождём.",
         "Men yomg'irda ivib ketdim."
@@ -3662,6 +3764,7 @@
       "p": "verb",
       "st": "темне́ть",
       "tr": "qorong'ilashmoq",
+      "en": "to get dark",
       "a1": [
         "Зимой рано темнеет.",
         "Qishda erta qorong'i tushadi."
@@ -3713,17 +3816,20 @@
     "пасмурный": {
       "p": "adjective",
       "st": "па́смурный",
-      "tr": "bulutli, xira"
+      "tr": "bulutli, xira",
+      "en": "overcast, gloomy"
     },
     "холодно": {
       "p": "adverb",
       "st": "хо́лодно",
-      "tr": "sovuq"
+      "tr": "sovuq",
+      "en": "cold"
     },
     "ясно": {
       "p": "adverb",
       "st": "я́сно",
-      "tr": "ochiq, musaffo"
+      "tr": "ochiq, musaffo",
+      "en": "clear"
     }
   }
 }

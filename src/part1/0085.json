@@ -9,6 +9,7 @@
       "p": "phrase",
       "st": "вы́ход на поса́дку",
       "tr": "samolyotga chiqish joyi (geyt)",
+      "en": "boarding gate",
       "a1": [
         "Где выход на посадку?",
         "Samolyotga chiqish joyi qayerda?"
@@ -41,6 +42,7 @@
       "p": "phrase",
       "st": "поса́дочный тало́н",
       "tr": "bort taloni",
+      "en": "boarding pass",
       "a1": [
         "Покажите посадочный талон, пожалуйста.",
         "Bort talonini ko'rsating, iltimos."
@@ -73,6 +75,7 @@
       "p": "phrase",
       "st": "сто́йка регистра́ции",
       "tr": "ro'yxatdan o'tish peshtaxtasi",
+      "en": "check-in desk",
       "a1": [
         "Стойка регистрации уже открыта.",
         "Ro'yxatdan o'tish peshtaxtasi allaqachon ochiq."
@@ -106,6 +109,7 @@
       "g": "f",
       "st": "онла́йн-регистра́ция",
       "tr": "onlayn ro'yxatdan o'tish",
+      "en": "online check-in",
       "a1": [
         "Я прошёл онлайн-регистрацию.",
         "Men onlayn ro'yxatdan o'tdim."
@@ -139,6 +143,7 @@
       "g": "m",
       "st": "авиабиле́т",
       "tr": "aviachipta",
+      "en": "plane ticket",
       "a1": [
         "Я купил авиабилет в Москву.",
         "Men Moskvaga aviachipta sotib oldim."
@@ -172,6 +177,7 @@
       "g": "f",
       "st": "авиакомпа́ния",
       "tr": "aviakompaniya",
+      "en": "airline",
       "a1": [
         "Это хорошая авиакомпания.",
         "Bu yaxshi aviakompaniya."
@@ -205,6 +211,7 @@
       "g": "m",
       "st": "лётчик",
       "tr": "uchuvchi",
+      "en": "pilot, aviator",
       "a1": [
         "Мой брат — лётчик.",
         "Akam uchuvchi."
@@ -240,6 +247,7 @@
       "g": "f",
       "st": "стюарде́сса",
       "tr": "styuardessa",
+      "en": "stewardess, flight attendant (female)",
       "a1": [
         "Стюардесса принесла воду.",
         "Styuardessa suv olib keldi."
@@ -273,6 +281,7 @@
       "g": "m",
       "st": "стю́ард",
       "tr": "styuard",
+      "en": "steward",
       "a1": [
         "Стюард помог мне с сумкой.",
         "Styuard menga sumka bilan yordam berdi."
@@ -308,6 +317,7 @@
       "g": "m",
       "st": "бортпроводни́к",
       "tr": "bort kuzatuvchisi, styuard",
+      "en": "flight attendant",
       "a1": [
         "Бортпроводник закрыл дверь.",
         "Bort kuzatuvchisi eshikni yopdi."
@@ -342,6 +352,7 @@
       "p": "phrase",
       "st": "команди́р экипа́жа",
       "tr": "ekipaj komandiri",
+      "en": "captain (of the crew)",
       "a1": [
         "Говорит командир экипажа.",
         "Ekipaj komandiri gapiryapti."
@@ -375,6 +386,7 @@
       "g": "m",
       "st": "диспе́тчер",
       "tr": "dispetcher",
+      "en": "air traffic controller",
       "a1": [
         "Диспетчер говорит с пилотом.",
         "Dispetcher uchuvchi bilan gaplashyapti."
@@ -408,6 +420,7 @@
       "g": "m",
       "st": "тамо́женник",
       "tr": "bojxonachi",
+      "en": "customs officer",
       "a1": [
         "Таможенник открыл мой чемодан.",
         "Bojxonachi chamadonimni ochdi."
@@ -440,6 +453,7 @@
       "p": "phrase",
       "st": "ме́сто у окна́",
       "tr": "deraza yonidagi joy",
+      "en": "window seat",
       "a1": [
         "Я хочу место у окна.",
         "Men deraza yonidagi joyni xohlayman."
@@ -473,6 +487,7 @@
       "g": "m",
       "st": "прохо́д",
       "tr": "o'tish joyi, yo'lak",
+      "en": "aisle",
       "a1": [
         "Моё место у прохода.",
         "Mening joyim yo'lak yonida."
@@ -506,6 +521,7 @@
       "g": "m",
       "st": "взлёт",
       "tr": "havoga ko'tarilish",
+      "en": "takeoff",
       "a1": [
         "Взлёт через пять минут.",
         "Havoga ko'tarilish besh daqiqadan keyin."
@@ -541,6 +557,7 @@
       "g": "n",
       "st": "приземле́ние",
       "tr": "qo'nish",
+      "en": "landing",
       "a1": [
         "Приземление было мягким.",
         "Qo'nish yumshoq bo'ldi."
@@ -578,6 +595,7 @@
       "g": "f",
       "st": "заде́ржка",
       "tr": "kechikish",
+      "en": "delay",
       "a1": [
         "Рейс прилетел с задержкой.",
         "Reys kechikib keldi."
@@ -610,6 +628,7 @@
       "p": "phrase",
       "st": "ручна́я кладь",
       "tr": "qo'l yuki",
+      "en": "carry-on luggage",
       "a1": [
         "У меня только ручная кладь.",
         "Menda faqat qo'l yuki bor."
@@ -643,6 +662,7 @@
       "g": "m",
       "st": "переве́с",
       "tr": "ortiqcha vazn",
+      "en": "excess baggage",
       "a1": [
         "За перевес нужно платить.",
         "Ortiqcha vazn uchun to'lash kerak."
@@ -675,6 +695,7 @@
       "p": "phrase",
       "st": "бага́жная ле́нта",
       "tr": "bagaj lentasi",
+      "en": "baggage carousel",
       "a1": [
         "Чемоданы едут по багажной ленте.",
         "Chamadonlar bagaj lentasida kelyapti."
@@ -707,6 +728,7 @@
       "p": "phrase",
       "st": "бага́жная теле́жка",
       "tr": "bagaj aravachasi",
+      "en": "luggage cart",
       "a1": [
         "Возьми багажную тележку.",
         "Bagaj aravachasini ol."
@@ -739,6 +761,7 @@
       "p": "phrase",
       "st": "бага́жная по́лка",
       "tr": "yuk javoni (samolyotda)",
+      "en": "overhead bin",
       "a1": [
         "Положите сумку на багажную полку.",
         "Sumkani yuk javoniga qo'ying."
@@ -771,6 +794,7 @@
       "p": "phrase",
       "st": "вы́дача багажа́",
       "tr": "bagaj berish joyi",
+      "en": "baggage claim",
       "a1": [
         "Мы ждём в зоне выдачи багажа.",
         "Biz bagaj berish joyida kutyapmiz."
@@ -803,6 +827,7 @@
       "p": "phrase",
       "st": "па́спортный контро́ль",
       "tr": "pasport nazorati",
+      "en": "passport control",
       "a1": [
         "Мы прошли паспортный контроль.",
         "Biz pasport nazoratidan o'tdik."
@@ -836,6 +861,7 @@
       "g": "m",
       "st": "досмо́тр",
       "tr": "ko'rik, tekshiruv",
+      "en": "security check, inspection",
       "a1": [
         "Все пассажиры проходят досмотр.",
         "Hamma yo'lovchilar ko'rikdan o'tadi."
@@ -869,6 +895,7 @@
       "g": "n",
       "st": "табло́",
       "tr": "tablo",
+      "en": "departures board, display board",
       "a1": [
         "Посмотри на табло.",
         "Tabloga qara."
@@ -902,6 +929,7 @@
       "g": "m",
       "st": "транзи́т",
       "tr": "tranzit",
+      "en": "transit",
       "a1": [
         "Я лечу транзитом через Москву.",
         "Men Moskva orqali tranzit uchyapman."
@@ -934,6 +962,7 @@
       "p": "phrase",
       "st": "прямо́й рейс",
       "tr": "to'g'ridan-to'g'ri reys",
+      "en": "direct flight",
       "a1": [
         "Есть прямой рейс в Ташкент?",
         "Toshkentga to'g'ridan-to'g'ri reys bormi?"
@@ -967,6 +996,7 @@
       "g": "m",
       "st": "би́знес-класс",
       "tr": "biznes-klass",
+      "en": "business class",
       "a1": [
         "Мы летели бизнес-классом.",
         "Biz biznes-klassda uchdik."
@@ -1000,6 +1030,7 @@
       "g": "m",
       "st": "эконо́м-класс",
       "tr": "ekonom-klass",
+      "en": "economy class",
       "a1": [
         "Билет в эконом-класс дешевле.",
         "Ekonom-klass chiptasi arzonroq."
@@ -1033,6 +1064,7 @@
       "g": "n",
       "st": "шасси́",
       "tr": "shassi",
+      "en": "landing gear",
       "a1": [
         "Самолёт выпустил шасси.",
         "Samolyot shassini chiqardi."
@@ -1066,6 +1098,7 @@
       "g": "m",
       "st": "штурва́л",
       "tr": "shturval, boshqaruv g'ildiragi",
+      "en": "control wheel, yoke",
       "a1": [
         "Пилот держит штурвал.",
         "Uchuvchi shturvalni ushlab turibdi."
@@ -1099,6 +1132,7 @@
       "g": "f",
       "st": "турбуле́нтность",
       "tr": "turbulentlik, chayqalish",
+      "en": "turbulence",
       "a1": [
         "Самолёт попал в турбулентность.",
         "Samolyot chayqalishga tushdi."
@@ -1132,6 +1166,7 @@
       "g": "m",
       "st": "трап",
       "tr": "trap, samolyot narvoni",
+      "en": "airstairs, boarding ramp",
       "a1": [
         "Пассажиры спускаются по трапу.",
         "Yo'lovchilar trapdan tushyapti."
@@ -1164,6 +1199,7 @@
       "p": "phrase",
       "st": "взлётная полоса́",
       "tr": "uchish-qo'nish yo'lagi",
+      "en": "runway",
       "a1": [
         "Самолёт стоит на взлётной полосе.",
         "Samolyot uchish-qo'nish yo'lagida turibdi."
@@ -1197,6 +1233,7 @@
       "g": "f",
       "st": "каби́на",
       "tr": "kabina",
+      "en": "cockpit, cabin",
       "a1": [
         "Пилоты сидят в кабине.",
         "Uchuvchilar kabinada o'tirishadi."
@@ -1230,6 +1267,7 @@
       "g": "m",
       "st": "борт",
       "tr": "bort",
+      "en": "board (aircraft)",
       "a1": [
         "Добро пожаловать на борт!",
         "Bortga xush kelibsiz!"
@@ -1262,6 +1300,7 @@
       "p": "phrase",
       "st": "кислоро́дная ма́ска",
       "tr": "kislorod niqobi",
+      "en": "oxygen mask",
       "a1": [
         "Наденьте кислородную маску.",
         "Kislorod niqobini taqing."
@@ -1294,6 +1333,7 @@
       "p": "phrase",
       "st": "авари́йный вы́ход",
       "tr": "favqulodda chiqish",
+      "en": "emergency exit",
       "a1": [
         "Аварийный выход находится здесь.",
         "Favqulodda chiqish shu yerda."
@@ -1327,6 +1367,7 @@
       "g": "f",
       "st": "деклара́ция",
       "tr": "deklaratsiya",
+      "en": "declaration",
       "a1": [
         "Заполните таможенную декларацию.",
         "Bojxona deklaratsiyasini to'ldiring."
@@ -1360,6 +1401,7 @@
       "g": "f",
       "st": "контраба́нда",
       "tr": "kontrabanda",
+      "en": "contraband, smuggling",
       "a1": [
         "Таможня нашла контрабанду.",
         "Bojxona kontrabanda topdi."
@@ -1393,6 +1435,7 @@
       "g": "n",
       "st": "отправле́ние",
       "tr": "jo'nash",
+      "en": "departure",
       "a1": [
         "Отправление рейса в десять часов.",
         "Reys soat o'nda jo'naydi."
@@ -1428,6 +1471,7 @@
       "g": "m",
       "st": "аэродро́м",
       "tr": "aerodrom",
+      "en": "airfield",
       "a1": [
         "Самолёт стоит на аэродроме.",
         "Samolyot aerodromda turibdi."
@@ -1461,6 +1505,7 @@
       "g": "m",
       "st": "аэровокза́л",
       "tr": "aerovokzal",
+      "en": "air terminal",
       "a1": [
         "Новый аэровокзал очень красивый.",
         "Yangi aerovokzal juda chiroyli."
@@ -1494,6 +1539,7 @@
       "g": "m",
       "st": "авиала́йнер",
       "tr": "avialayner, katta yo'lovchi samolyoti",
+      "en": "airliner",
       "a1": [
         "Это новый авиалайнер.",
         "Bu yangi avialayner."
@@ -1527,6 +1573,7 @@
       "g": "f",
       "st": "авиа́ция",
       "tr": "aviatsiya",
+      "en": "aviation",
       "a1": [
         "Отец работает в авиации.",
         "Otam aviatsiyada ishlaydi."
@@ -1560,6 +1607,7 @@
       "g": "m",
       "st": "дью́ти-фри",
       "tr": "dyuti-fri (bojsiz do'kon)",
+      "en": "duty-free shop",
       "a1": [
         "Я купил духи в дьюти-фри.",
         "Men dyuti-fridan atir sotib oldim."
@@ -1592,6 +1640,7 @@
       "p": "phrase",
       "st": "зал ожида́ния",
       "tr": "kutish zali",
+      "en": "waiting lounge",
       "a1": [
         "Мы сидим в зале ожидания.",
         "Biz kutish zalida o'tiribmiz."
@@ -1625,6 +1674,7 @@
       "g": "m",
       "st": "встреча́ющий",
       "tr": "kutib oluvchi",
+      "en": "greeter, person meeting someone",
       "a1": [
         "Встречающие ждут у выхода.",
         "Kutib oluvchilar chiqish oldida kutishyapti."
@@ -1658,6 +1708,7 @@
       "g": "m",
       "st": "аэроэкспре́сс",
       "tr": "aeroekspress poyezdi",
+      "en": "airport express train",
       "a1": [
         "Мы поехали на аэроэкспрессе.",
         "Biz aeroekspressda bordik."
@@ -1691,6 +1742,7 @@
       "g": "m",
       "st": "трансфе́р",
       "tr": "transfer",
+      "en": "transfer, shuttle",
       "a1": [
         "Отель заказал нам трансфер.",
         "Mehmonxona bizga transfer buyurtma qildi."
@@ -1723,6 +1775,7 @@
       "p": "phrase",
       "st": "пункт назначе́ния",
       "tr": "borish manzili",
+      "en": "destination",
       "a1": [
         "Мы прибыли в пункт назначения.",
         "Biz manzilga yetib keldik."
@@ -1755,6 +1808,7 @@
       "p": "phrase",
       "st": "часово́й по́яс",
       "tr": "soat mintaqasi",
+      "en": "time zone",
       "a1": [
         "Здесь другой часовой пояс.",
         "Bu yerda boshqa soat mintaqasi."
@@ -1787,6 +1841,7 @@
       "p": "phrase",
       "st": "сдать бага́ж",
       "tr": "bagajni topshirmoq",
+      "en": "to check in luggage",
       "a1": [
         "Сначала нужно сдать багаж.",
         "Avval bagajni topshirish kerak."
@@ -1819,6 +1874,7 @@
       "p": "adjective",
       "st": "пассажи́рский",
       "tr": "yo'lovchi ...",
+      "en": "passenger",
       "a1": [
         "Это большой пассажирский самолёт.",
         "Bu katta yo'lovchi samolyoti."
@@ -1851,6 +1907,7 @@
       "p": "adjective",
       "st": "бортово́й",
       "tr": "bort ..., samolyotdagi",
+      "en": "onboard, in-flight",
       "a1": [
         "Бортовое питание было вкусным.",
         "Samolyotdagi ovqat mazali edi."
@@ -1883,6 +1940,7 @@
       "p": "adjective",
       "st": "бага́жный",
       "tr": "bagaj ...",
+      "en": "baggage",
       "a1": [
         "Где багажный зал?",
         "Bagaj zali qayerda?"
@@ -1915,6 +1973,7 @@
       "p": "adjective",
       "st": "тамо́женный",
       "tr": "bojxona ...",
+      "en": "customs",
       "a1": [
         "Таможенный контроль прошёл быстро.",
         "Bojxona nazorati tez o'tdi."
@@ -1947,6 +2006,7 @@
       "p": "adjective",
       "st": "беспо́шлинный",
       "tr": "bojsiz",
+      "en": "duty-free",
       "a1": [
         "Это беспошлинный магазин.",
         "Bu bojsiz do'kon."
@@ -1979,6 +2039,7 @@
       "p": "adjective",
       "st": "отменённый",
       "tr": "bekor qilingan",
+      "en": "canceled",
       "a1": [
         "Наш рейс отменён.",
         "Bizning reysimiz bekor qilindi."
@@ -2011,6 +2072,7 @@
       "p": "adjective",
       "st": "ча́ртерный",
       "tr": "charter",
+      "en": "charter",
       "a1": [
         "Мы летели чартерным рейсом.",
         "Biz charter reys bilan uchdik."
@@ -2043,6 +2105,7 @@
       "p": "adjective",
       "st": "возду́шный",
       "tr": "havo ...",
+      "en": "air",
       "a1": [
         "Самолёт — это воздушный транспорт.",
         "Samolyot — bu havo transporti."
@@ -2076,6 +2139,7 @@
       "g": "m",
       "st": "авиаре́йс",
       "tr": "aviareys",
+      "en": "flight",
       "a1": [
         "Авиарейс в Ташкент задерживается.",
         "Toshkentga aviareys kechikyapti."
@@ -2108,6 +2172,7 @@
       "p": "phrase",
       "st": "второ́й пило́т",
       "tr": "ikkinchi uchuvchi",
+      "en": "copilot",
       "a1": [
         "Второй пилот помогает командиру.",
         "Ikkinchi uchuvchi komandirga yordam beradi."
@@ -2141,6 +2206,7 @@
       "g": "m",
       "st": "шту́рман",
       "tr": "shturman",
+      "en": "navigator",
       "a1": [
         "Штурман смотрит на карту.",
         "Shturman xaritaga qarayapti."
@@ -2174,6 +2240,7 @@
       "g": "m",
       "st": "авиапассажи́р",
       "tr": "aviayo'lovchi",
+      "en": "air passenger",
       "a1": [
         "Авиапассажиры ждут посадку.",
         "Aviayo'lovchilar samolyotga chiqishni kutyapti."
@@ -2206,6 +2273,7 @@
       "p": "phrase",
       "st": "но́мер ре́йса",
       "tr": "reys raqami",
+      "en": "flight number",
       "a1": [
         "Какой у вас номер рейса?",
         "Reysingiz raqami qanday?"
@@ -2238,6 +2306,7 @@
       "p": "phrase",
       "st": "откидно́й сто́лик",
       "tr": "yig'ma stolcha",
+      "en": "tray table",
       "a1": [
         "Поднимите откидной столик.",
         "Yig'ma stolchani ko'taring."
@@ -2270,6 +2339,7 @@
       "p": "phrase",
       "st": "спи́нка кре́сла",
       "tr": "o'rindiq suyanchig'i",
+      "en": "seat back",
       "a1": [
         "Поднимите спинку кресла.",
         "O'rindiq suyanchig'ini ko'taring."
@@ -2303,6 +2373,7 @@
       "g": "f",
       "st": "што́рка",
       "tr": "pardacha",
+      "en": "window shade",
       "a1": [
         "Откройте шторку иллюминатора.",
         "Illyuminator pardachasini oching."
@@ -2335,6 +2406,7 @@
       "p": "phrase",
       "st": "высота́ полёта",
       "tr": "parvoz balandligi",
+      "en": "altitude, flight altitude",
       "a1": [
         "Высота полёта — десять километров.",
         "Parvoz balandligi — o'n kilometr."
@@ -2367,6 +2439,7 @@
       "p": "phrase",
       "st": "возду́шная я́ма",
       "tr": "havo chuquri",
+      "en": "air pocket",
       "a1": [
         "Самолёт попал в воздушную яму.",
         "Samolyot havo chuquriga tushdi."
@@ -2399,6 +2472,7 @@
       "p": "phrase",
       "st": "гигиени́ческий паке́т",
       "tr": "gigiyenik paket",
+      "en": "airsickness bag",
       "a1": [
         "Гигиенический пакет лежит в кармане.",
         "Gigiyenik paket cho'ntakda turibdi."
@@ -2432,6 +2506,7 @@
       "g": "m",
       "st": "металлоиска́тель",
       "tr": "metall izlagich",
+      "en": "metal detector",
       "a1": [
         "Пройдите через металлоискатель.",
         "Metall izlagichdan o'ting."
@@ -2464,6 +2539,7 @@
       "p": "phrase",
       "st": "зелёный коридо́р",
       "tr": "yashil yo'lak (bojxonada)",
+      "en": "green channel",
       "a1": [
         "Мы прошли через зелёный коридор.",
         "Biz yashil yo'lakdan o'tdik."
@@ -2496,6 +2572,7 @@
       "p": "phrase",
       "st": "кра́сный коридо́р",
       "tr": "qizil yo'lak (bojxonada)",
+      "en": "red channel",
       "a1": [
         "С декларацией идите в красный коридор.",
         "Deklaratsiya bilan qizil yo'lakka boring."
@@ -2528,6 +2605,7 @@
       "p": "phrase",
       "st": "бага́жная квита́нция",
       "tr": "bagaj kvitansiyasi",
+      "en": "baggage claim tag",
       "a1": [
         "Не теряйте багажную квитанцию.",
         "Bagaj kvitansiyasini yo'qotmang."
@@ -2560,6 +2638,7 @@
       "p": "phrase",
       "st": "но́рма багажа́",
       "tr": "bagaj me'yori",
+      "en": "baggage allowance",
       "a1": [
         "Норма багажа — двадцать килограммов.",
         "Bagaj me'yori — yigirma kilogramm."
@@ -2592,6 +2671,7 @@
       "p": "phrase",
       "st": "ручно́й бага́ж",
       "tr": "qo'l yuki",
+      "en": "hand luggage",
       "a1": [
         "Ручной багаж берите с собой.",
         "Qo'l yukini o'zingiz bilan oling."
@@ -2626,6 +2706,7 @@
       "p": "phrase",
       "st": "негабари́тный бага́ж",
       "tr": "katta o'lchamli bagaj",
+      "en": "oversized baggage",
       "a1": [
         "Велосипед — это негабаритный багаж.",
         "Velosiped — bu katta o'lchamli bagaj."
@@ -2658,6 +2739,7 @@
       "p": "phrase",
       "st": "зал вы́лета",
       "tr": "jo'nash zali",
+      "en": "departure hall",
       "a1": [
         "Зал вылета на втором этаже.",
         "Jo'nash zali ikkinchi qavatda."
@@ -2690,6 +2772,7 @@
       "p": "phrase",
       "st": "зал прилёта",
       "tr": "kelish zali",
+      "en": "arrivals hall",
       "a1": [
         "Мама ждёт в зале прилёта.",
         "Onam kelish zalida kutyapti."
@@ -2722,6 +2805,7 @@
       "p": "phrase",
       "st": "нелётная пого́да",
       "tr": "parvozga yaroqsiz ob-havo",
+      "en": "non-flying weather",
       "a1": [
         "Сегодня нелётная погода.",
         "Bugun parvozga yaroqsiz ob-havo."
@@ -2755,6 +2839,7 @@
       "g": "f",
       "st": "стыко́вка",
       "tr": "ulanish (reyslar orasida)",
+      "en": "connection, layover",
       "a1": [
         "У нас короткая стыковка.",
         "Reyslar orasidagi ulanishimiz qisqa."
@@ -2788,6 +2873,7 @@
       "g": "m",
       "st": "авиаперелёт",
       "tr": "aviaparvoz",
+      "en": "air travel, flight (journey)",
       "a1": [
         "Авиаперелёт длился три часа.",
         "Aviaparvoz uch soat davom etdi."
@@ -2822,6 +2908,7 @@
       "p": "phrase",
       "st": "лётное по́ле",
       "tr": "uchish maydoni",
+      "en": "tarmac, airfield",
       "a1": [
         "Автобус едет по лётному полю.",
         "Avtobus uchish maydonida ketyapti."
@@ -2855,6 +2942,7 @@
       "g": "m",
       "st": "телетра́п",
       "tr": "teletrap (yopiq ko'prik)",
+      "en": "jet bridge",
       "a1": [
         "Мы вышли через телетрап.",
         "Biz teletrap orqali chiqdik."
@@ -2887,6 +2975,7 @@
       "p": "phrase",
       "st": "авари́йная поса́дка",
       "tr": "favqulodda qo'nish",
+      "en": "emergency landing",
       "a1": [
         "Самолёт совершил аварийную посадку.",
         "Samolyot favqulodda qo'ndi."
@@ -2920,6 +3009,7 @@
       "g": "f",
       "st": "авиакатастро́фа",
       "tr": "aviahalokat",
+      "en": "plane crash",
       "a1": [
         "Авиакатастрофы бывают очень редко.",
         "Aviahalokatlar juda kam bo'ladi."
@@ -2953,6 +3043,7 @@
       "g": "f",
       "st": "аэрофо́бия",
       "tr": "uchishdan qo'rqish",
+      "en": "fear of flying",
       "a1": [
         "У моей сестры аэрофобия.",
         "Singlimda uchishdan qo'rqish bor."
@@ -2986,6 +3077,7 @@
       "g": "m",
       "st": "фюзеля́ж",
       "tr": "fyuzelyaj, samolyot korpusi",
+      "en": "fuselage",
       "a1": [
         "Фюзеляж самолёта белый.",
         "Samolyot fyuzelyaji oq."
@@ -3019,6 +3111,7 @@
       "g": "m",
       "st": "би́знес-зал",
       "tr": "biznes-zal",
+      "en": "business lounge",
       "a1": [
         "Мы ждали рейс в бизнес-зале.",
         "Biz reysni biznes-zalda kutdik."
@@ -3051,6 +3144,7 @@
       "p": "phrase",
       "st": "ночно́й рейс",
       "tr": "tungi reys",
+      "en": "night flight, red-eye",
       "a1": [
         "Я не люблю ночные рейсы.",
         "Men tungi reyslarni yoqtirmayman."
@@ -3083,6 +3177,7 @@
       "p": "phrase",
       "st": "обра́тный биле́т",
       "tr": "qaytish chiptasi",
+      "en": "return ticket",
       "a1": [
         "Я уже купил обратный билет.",
         "Men allaqachon qaytish chiptasini oldim."
@@ -3115,6 +3210,7 @@
       "p": "phrase",
       "st": "туда́ и обра́тно",
       "tr": "borish va qaytish",
+      "en": "round trip",
       "a1": [
         "Билет туда и обратно дешевле.",
         "Borish-qaytish chiptasi arzonroq."
@@ -3147,6 +3243,7 @@
       "p": "adjective",
       "st": "лётный",
       "tr": "uchuvchilik ..., parvoz ...",
+      "en": "flight, flying",
       "a1": [
         "Пилот в лётной форме.",
         "Uchuvchi parvoz formasida."
@@ -3179,6 +3276,7 @@
       "p": "adjective",
       "st": "межконтинента́льный",
       "tr": "qit'alararo",
+      "en": "intercontinental",
       "a1": [
         "Это межконтинентальный рейс.",
         "Bu qit'alararo reys."
@@ -3211,6 +3309,7 @@
       "p": "adjective",
       "st": "беспоса́дочный",
       "tr": "qo'nishsiz, to'xtovsiz",
+      "en": "nonstop",
       "a1": [
         "Это беспосадочный перелёт.",
         "Bu to'xtovsiz parvoz."
@@ -3243,6 +3342,7 @@
       "p": "adjective",
       "st": "реакти́вный",
       "tr": "reaktiv",
+      "en": "jet",
       "a1": [
         "Это реактивный самолёт.",
         "Bu reaktiv samolyot."
@@ -3275,6 +3375,7 @@
       "p": "adjective",
       "st": "авиацио́нный",
       "tr": "aviatsiya ...",
+      "en": "aviation",
       "a1": [
         "Брат учится в авиационном институте.",
         "Akam aviatsiya institutida o'qiydi."
@@ -3307,6 +3408,7 @@
       "p": "verb",
       "st": "регистри́роваться",
       "tr": "ro'yxatdan o'tmoq",
+      "en": "to check in, to register",
       "a1": [
         "Пассажиры регистрируются на рейс.",
         "Yo'lovchilar reysga ro'yxatdan o'tyapti."
@@ -3358,6 +3460,7 @@
       "p": "verb",
       "st": "прибыва́ть",
       "tr": "yetib kelmoq",
+      "en": "to arrive",
       "a1": [
         "Рейс прибывает в восемь.",
         "Reys soat sakkizda yetib keladi."
@@ -3409,6 +3512,7 @@
       "p": "verb",
       "st": "деклари́ровать",
       "tr": "deklaratsiya qilmoq",
+      "en": "to declare",
       "a1": [
         "Я декларирую эти деньги.",
         "Men bu pulni deklaratsiya qilyapman."
@@ -3460,6 +3564,7 @@
       "p": "verb",
       "st": "предъявля́ть",
       "tr": "ko'rsatmoq, taqdim etmoq",
+      "en": "to present, to show",
       "a1": [
         "Пассажиры предъявляют паспорта.",
         "Yo'lovchilar pasportlarini ko'rsatyapti."
@@ -3511,6 +3616,7 @@
       "p": "verb",
       "st": "досма́тривать",
       "tr": "ko'zdan kechirmoq, tekshirmoq",
+      "en": "to inspect, to search",
       "a1": [
         "Охрана досматривает багаж.",
         "Qo'riqchilar bagajni ko'zdan kechiryapti."
@@ -3562,6 +3668,7 @@
       "p": "verb",
       "st": "досмотре́ть",
       "tr": "ko'zdan kechirmoq, tekshirmoq",
+      "en": "to inspect, to search",
       "a1": [
         "Мою сумку досмотрели.",
         "Sumkamni ko'zdan kechirishdi."
@@ -3613,6 +3720,7 @@
       "p": "verb",
       "st": "конфискова́ть",
       "tr": "musodara qilmoq",
+      "en": "to confiscate",
       "a1": [
         "Таможня конфисковала ножи.",
         "Bojxona pichoqlarni musodara qildi."
@@ -3664,6 +3772,7 @@
       "p": "verb",
       "st": "ввози́ть",
       "tr": "olib kirmoq",
+      "en": "to bring in, to import",
       "a1": [
         "Мы ввозим только личные вещи.",
         "Biz faqat shaxsiy narsalarni olib kiryapmiz."
@@ -3715,6 +3824,7 @@
       "p": "verb",
       "st": "ввезти́",
       "tr": "olib kirmoq",
+      "en": "to bring in, to import",
       "a1": [
         "Он ввёз в страну два телефона.",
         "U mamlakatga ikkita telefon olib kirdi."
@@ -3766,6 +3876,7 @@
       "p": "verb",
       "st": "провози́ть",
       "tr": "olib o'tmoq",
+      "en": "to carry through, to take through",
       "a1": [
         "Нельзя провозить ножи.",
         "Pichoqlarni olib o'tish mumkin emas."
@@ -3817,6 +3928,7 @@
       "p": "verb",
       "st": "провезти́",
       "tr": "olib o'tmoq",
+      "en": "to carry through, to take through",
       "a1": [
         "Я провёз в багаже вино.",
         "Men bagajda vino olib o'tdim."
@@ -3868,7 +3980,8 @@
     "разрешённый": {
       "p": "adjective",
       "st": "разрешённый",
-      "tr": "ruxsat etilgan"
+      "tr": "ruxsat etilgan",
+      "en": "allowed, permitted"
     }
   }
 }

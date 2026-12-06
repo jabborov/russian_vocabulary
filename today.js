@@ -80,7 +80,7 @@
   .td-remove{ margin-left:auto; background:none; border:1px solid var(--line); border-radius:6px; color:var(--muted);
     font-size:12px; padding:2px 8px; cursor:pointer; font-family:'JetBrains Mono',monospace; }
   .td-remove:hover{ color:var(--text); border-color:var(--text); }
-  .td-en{ font-size:15px; margin-bottom:3px; }
+  .td-en{ font-size:15.5px; font-weight:500; color:var(--en, #fff); margin-bottom:2px; }
   .td-uz{ font-size:15px; color:var(--accent); margin-bottom:6px; }
   .td-ex{ font-size:14px; color:var(--muted); font-style:italic; }
   .td-ex + .td-ex, .td-uzex + .td-ex{ margin-top:5px; }
@@ -210,6 +210,7 @@
         ${relParts.length ? `<span class="td-forms td-related">${relParts.join(' · ')}</span>` : ''}
         <button class="td-remove" type="button" title="Remove this word from Today">× Remove</button>
       </div>
+      ${it.en ? `<div class="td-en" lang="en">${it.en}</div>` : ''}
       <div class="td-uz">${it.tr}</div>
       ${window.verbTableHTML ? window.verbTableHTML(it) : ''}
       ${exs}

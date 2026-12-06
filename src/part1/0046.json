@@ -10,6 +10,7 @@
       "g": "m",
       "st": "похо́д",
       "tr": "sayr, piyoda sayohat",
+      "en": "hike, hiking trip",
       "a1": [
         "Летом мы ходили в поход.",
         "Yozda biz sayrga chiqdik."
@@ -42,6 +43,7 @@
       "p": "phrase",
       "st": "идти́ в похо́д",
       "tr": "sayrga chiqmoq",
+      "en": "to go hiking",
       "a1": [
         "Завтра мы идём в поход.",
         "Ertaga biz sayrga chiqamiz."
@@ -74,6 +76,7 @@
       "p": "phrase",
       "st": "на приро́де",
       "tr": "tabiat qo'ynida",
+      "en": "outdoors, in nature",
       "a1": [
         "Мы отдыхали на природе.",
         "Biz tabiat qo'ynida dam oldik."
@@ -106,6 +109,7 @@
       "p": "phrase",
       "st": "све́жий во́здух",
       "tr": "toza havo",
+      "en": "fresh air",
       "a1": [
         "В лесу свежий воздух.",
         "O'rmonda havo toza."
@@ -139,6 +143,7 @@
       "g": "m",
       "st": "костёр",
       "tr": "gulxan",
+      "en": "campfire",
       "a1": [
         "Вечером мы сидели у костра.",
         "Kechqurun biz gulxan yonida o'tirdik."
@@ -171,6 +176,7 @@
       "p": "verb",
       "st": "разжига́ть",
       "tr": "yoqmoq, alangalatmoq",
+      "en": "to light (a fire)",
       "a1": [
         "Папа разжигает костёр.",
         "Dadam gulxan yoqyapti."
@@ -222,6 +228,7 @@
       "p": "verb",
       "st": "разже́чь",
       "tr": "yoqmoq, alangalatmoq",
+      "en": "to light (a fire)",
       "a1": [
         "Я быстро разжёг огонь.",
         "Men tezda olov yoqdim."
@@ -273,6 +280,7 @@
       "p": "verb",
       "st": "потуши́ть",
       "tr": "o'chirmoq",
+      "en": "to put out",
       "a1": [
         "Мы потушили костёр.",
         "Biz gulxanni o'chirdik."
@@ -325,6 +333,7 @@
       "g": "m",
       "st": "хво́рост",
       "tr": "quruq shox-shabba",
+      "en": "brushwood",
       "a1": [
         "Дети несут хворост.",
         "Bolalar quruq shox-shabba olib kelyapti."
@@ -358,6 +367,7 @@
       "g": "f",
       "st": "спи́чка",
       "tr": "gugurt (cho'pi)",
+      "en": "match",
       "a1": [
         "У тебя есть спички?",
         "Senda gugurt bormi?"
@@ -391,6 +401,7 @@
       "g": "f",
       "st": "зажига́лка",
       "tr": "zajigalka, chaqmoq",
+      "en": "lighter",
       "a1": [
         "Возьми зажигалку в поход.",
         "Sayrga zajigalka olib ol."
@@ -424,6 +435,7 @@
       "g": "n",
       "st": "пла́мя",
       "tr": "alanga, olov",
+      "en": "flame",
       "a1": [
         "Пламя было очень яркое.",
         "Alanga juda yorqin edi."
@@ -457,6 +469,7 @@
       "g": "f",
       "st": "и́скра",
       "tr": "uchqun",
+      "en": "spark",
       "a1": [
         "Из костра летят искры.",
         "Gulxandan uchqunlar uchyapti."
@@ -490,6 +503,7 @@
       "g": "m",
       "st": "пе́пел",
       "tr": "kul",
+      "en": "ash",
       "a1": [
         "Пепел ещё тёплый.",
         "Kul hali iliq."
@@ -523,6 +537,7 @@
       "g": "m",
       "st": "у́голь",
       "tr": "ko'mir, cho'g'",
+      "en": "coal, embers",
       "a1": [
         "Уголь ещё горячий.",
         "Ko'mir hali issiq."
@@ -556,6 +571,7 @@
       "g": "m",
       "st": "манга́л",
       "tr": "mangal",
+      "en": "grill, barbecue",
       "a1": [
         "Мы купили новый мангал.",
         "Biz yangi mangal sotib oldik."
@@ -589,6 +605,7 @@
       "g": "m",
       "st": "котело́к",
       "tr": "qozoncha (sayr qozoni)",
+      "en": "camping pot",
       "a1": [
         "Суп варится в котелке.",
         "Sho'rva qozonchada qaynayapti."
@@ -622,6 +639,7 @@
       "g": "f",
       "st": "горе́лка",
       "tr": "gorelka (sayr plitasi)",
+      "en": "camping stove",
       "a1": [
         "Мы готовим на горелке.",
         "Biz gorelkada ovqat pishiramiz."
@@ -655,6 +673,7 @@
       "g": "m",
       "st": "грибни́к",
       "tr": "qo'ziqorin teruvchi",
+      "en": "mushroom picker",
       "a1": [
         "Грибник идёт в лес.",
         "Qo'ziqorin teruvchi o'rmonga ketyapti."
@@ -688,6 +707,7 @@
       "g": "m",
       "st": "бе́лый гриб",
       "tr": "oq qo'ziqorin",
+      "en": "porcini",
       "a1": [
         "Я нашёл белый гриб!",
         "Men oq qo'ziqorin topdim!"
@@ -721,6 +741,7 @@
       "g": "m",
       "st": "подоси́новик",
       "tr": "qizil qalpoqli qo'ziqorin",
+      "en": "orange birch bolete",
       "a1": [
         "Подосиновик растёт под осиной.",
         "Qizil qalpoqli qo'ziqorin terak tagida o'sadi."
@@ -754,6 +775,7 @@
       "g": "m",
       "st": "подберёзовик",
       "tr": "qayin qo'ziqorini",
+      "en": "birch bolete",
       "a1": [
         "Под берёзой растёт подберёзовик.",
         "Qayin tagida qayin qo'ziqorini o'sadi."
@@ -787,6 +809,7 @@
       "g": "f",
       "st": "лиси́чка",
       "tr": "sariq qo'ziqorin (lisichka)",
+      "en": "chanterelle",
       "a1": [
         "Лисички жёлтые и вкусные.",
         "Lisichkalar sariq va mazali."
@@ -820,6 +843,7 @@
       "g": "m",
       "st": "мухомо́р",
       "tr": "zaharli qo'ziqorin (muxomor)",
+      "en": "fly agaric",
       "a1": [
         "Мухомор нельзя есть.",
         "Muxomorni yeb bo'lmaydi."
@@ -853,6 +877,7 @@
       "g": "m",
       "st": "опёнок",
       "tr": "to'nka qo'ziqorini",
+      "en": "honey mushroom",
       "a1": [
         "Это вкусный опёнок.",
         "Bu mazali to'nka qo'ziqorini."
@@ -886,6 +911,7 @@
       "g": "f",
       "st": "сырое́жка",
       "tr": "siroyejka qo'ziqorini",
+      "en": "russula",
       "a1": [
         "Сыроежка — съедобный гриб.",
         "Siroyejka — yeyiladigan qo'ziqorin."
@@ -918,6 +944,7 @@
       "p": "adjective",
       "st": "съедо́бный",
       "tr": "yeyiladigan",
+      "en": "edible",
       "a1": [
         "Этот гриб съедобный.",
         "Bu qo'ziqorin yeyiladigan."
@@ -952,6 +979,7 @@
       "p": "adjective",
       "st": "несъедо́бный",
       "tr": "yeyilmaydigan",
+      "en": "inedible",
       "a1": [
         "Этот гриб несъедобный.",
         "Bu qo'ziqorin yeyilmaydi."
@@ -987,6 +1015,7 @@
       "g": "f",
       "st": "корзи́на",
       "tr": "savat",
+      "en": "basket",
       "a1": [
         "Корзина полна грибов.",
         "Savat qo'ziqoringa to'la."
@@ -1020,6 +1049,7 @@
       "g": "f",
       "st": "тропа́",
       "tr": "so'qmoq, yo'lak",
+      "en": "trail",
       "a1": [
         "Тропа идёт в горы.",
         "So'qmoq tog'larga boradi."
@@ -1055,6 +1085,7 @@
       "g": "f",
       "st": "тропи́нка",
       "tr": "so'qmoqcha, yo'lak",
+      "en": "path",
       "a1": [
         "Мы идём по тропинке.",
         "Biz so'qmoqdan ketyapmiz."
@@ -1090,6 +1121,7 @@
       "g": "m",
       "st": "спуск",
       "tr": "tushish, nishablik",
+      "en": "descent, slope",
       "a1": [
         "Спуск был трудный.",
         "Tushish qiyin bo'ldi."
@@ -1123,6 +1155,7 @@
       "g": "m",
       "st": "пик",
       "tr": "cho'qqi",
+      "en": "peak",
       "a1": [
         "Этот пик очень высокий.",
         "Bu cho'qqi juda baland."
@@ -1158,6 +1191,7 @@
       "g": "f",
       "st": "про́пасть",
       "tr": "tubsiz jarlik",
+      "en": "abyss, precipice",
       "a1": [
         "Внизу глубокая пропасть.",
         "Pastda chuqur jarlik bor."
@@ -1191,6 +1225,7 @@
       "g": "f",
       "st": "лави́на",
       "tr": "ko'chki, qor ko'chkisi",
+      "en": "avalanche",
       "a1": [
         "В горах сошла лавина.",
         "Tog'larda qor ko'chkisi tushdi."
@@ -1224,6 +1259,7 @@
       "g": "m",
       "st": "альпини́ст",
       "tr": "alpinist",
+      "en": "mountaineer",
       "a1": [
         "Альпинист поднялся на вершину.",
         "Alpinist cho'qqiga chiqdi."
@@ -1257,6 +1293,7 @@
       "g": "m",
       "st": "альпини́зм",
       "tr": "alpinizm",
+      "en": "mountaineering",
       "a1": [
         "Альпинизм — опасный спорт.",
         "Alpinizm — xavfli sport."
@@ -1290,6 +1327,7 @@
       "g": "n",
       "st": "снаряже́ние",
       "tr": "jihozlar, anjomlar",
+      "en": "gear, equipment",
       "a1": [
         "Проверь своё снаряжение.",
         "O'z jihozlaringni tekshir."
@@ -1323,6 +1361,7 @@
       "g": "m",
       "st": "спа́льник",
       "tr": "uyqu xaltasi",
+      "en": "sleeping bag",
       "a1": [
         "В спальнике тепло.",
         "Uyqu xaltasida issiq."
@@ -1356,6 +1395,7 @@
       "g": "m",
       "st": "ко́врик",
       "tr": "gilamcha, to'shama",
+      "en": "mat",
       "a1": [
         "Положи коврик в палатку.",
         "Gilamchani chodirga qo'y."
@@ -1389,6 +1429,7 @@
       "g": "m",
       "st": "гама́к",
       "tr": "gamak, osma to'r karavot",
+      "en": "hammock",
       "a1": [
         "Я сплю в гамаке.",
         "Men gamakda uxlayman."
@@ -1422,6 +1463,7 @@
       "g": "m",
       "st": "фона́рик",
       "tr": "fonar, cho'ntak chirog'i",
+      "en": "flashlight",
       "a1": [
         "Ночью нужен фонарик.",
         "Kechasi fonar kerak."
@@ -1455,6 +1497,7 @@
       "g": "m",
       "st": "ко́мпас",
       "tr": "kompas",
+      "en": "compass",
       "a1": [
         "Компас показывает север.",
         "Kompas shimolni ko'rsatadi."
@@ -1488,6 +1531,7 @@
       "g": "f",
       "st": "верёвка",
       "tr": "arqon",
+      "en": "rope",
       "a1": [
         "У нас есть длинная верёвка.",
         "Bizda uzun arqon bor."
@@ -1521,6 +1565,7 @@
       "g": "f",
       "st": "фля́га",
       "tr": "flyaga, suv idishi",
+      "en": "flask, canteen",
       "a1": [
         "Во фляге холодная вода.",
         "Flyagada sovuq suv bor."
@@ -1554,6 +1599,7 @@
       "g": "m",
       "st": "дождеви́к",
       "tr": "yomg'irpo'sh",
+      "en": "raincoat",
       "a1": [
         "Надень дождевик, идёт дождь.",
         "Yomg'irpo'sh kiy, yomg'ir yog'yapti."
@@ -1587,6 +1633,7 @@
       "g": "m",
       "st": "бино́кль",
       "tr": "durbin",
+      "en": "binoculars",
       "a1": [
         "Я смотрю в бинокль.",
         "Men durbin bilan qarayapman."
@@ -1620,6 +1667,7 @@
       "g": "f",
       "st": "ка́ска",
       "tr": "kaska, dubulg'a",
+      "en": "helmet, hard hat",
       "a1": [
         "Альпинист надел каску.",
         "Alpinist kaska kiydi."
@@ -1653,6 +1701,7 @@
       "g": "pl",
       "st": "консе́рвы",
       "tr": "konserva",
+      "en": "canned food",
       "a1": [
         "Мы взяли консервы и хлеб.",
         "Biz konserva va non oldik."
@@ -1686,6 +1735,7 @@
       "g": "f",
       "st": "тушёнка",
       "tr": "dimlangan go'sht konservasi",
+      "en": "canned stewed meat",
       "a1": [
         "На ужин у нас тушёнка.",
         "Kechki ovqatga bizda go'sht konservasi."
@@ -1719,6 +1769,7 @@
       "g": "m",
       "st": "прива́л",
       "tr": "dam olish to'xtashi, qo'nalg'a",
+      "en": "rest stop",
       "a1": [
         "Сделаем привал у реки.",
         "Daryo bo'yida to'xtab dam olamiz."
@@ -1752,6 +1803,7 @@
       "g": "m",
       "st": "ночле́г",
       "tr": "tunash joyi, tunash",
+      "en": "overnight stay, place to sleep",
       "a1": [
         "Мы ищем место для ночлега.",
         "Biz tunash uchun joy qidiryapmiz."
@@ -1785,6 +1837,7 @@
       "g": "m",
       "st": "ла́герь",
       "tr": "lager, qarorgoh",
+      "en": "camp",
       "a1": [
         "Наш лагерь у озера.",
         "Bizning lagerimiz ko'l bo'yida."
@@ -1818,6 +1871,7 @@
       "g": "m",
       "st": "ке́мпинг",
       "tr": "kemping",
+      "en": "campsite",
       "a1": [
         "Мы живём в кемпинге.",
         "Biz kempingda yashayapmiz."
@@ -1851,6 +1905,7 @@
       "g": "f",
       "st": "турба́за",
       "tr": "turbaza, sayyohlar bazasi",
+      "en": "tourist lodge",
       "a1": [
         "Турбаза стоит в горах.",
         "Turbaza tog'larda joylashgan."
@@ -1884,6 +1939,7 @@
       "g": "m",
       "st": "шала́ш",
       "tr": "kapa, chayla",
+      "en": "hut, shelter (of branches)",
       "a1": [
         "Дети построили шалаш.",
         "Bolalar kapa qurishdi."
@@ -1916,6 +1972,7 @@
       "p": "phrase",
       "st": "ста́вить пала́тку",
       "tr": "chodir tikmoq",
+      "en": "to pitch a tent",
       "a1": [
         "Мы ставим палатку у реки.",
         "Biz daryo bo'yida chodir tikyapmiz."
@@ -1948,6 +2005,7 @@
       "p": "verb",
       "st": "ночева́ть",
       "tr": "tunamoq",
+      "en": "to spend the night",
       "a1": [
         "Мы ночуем в палатке.",
         "Biz chodirda tunayapmiz."
@@ -1999,6 +2057,7 @@
       "p": "verb",
       "st": "переночева́ть",
       "tr": "tunab qolmoq",
+      "en": "to spend the night",
       "a1": [
         "Мы переночевали в лесу.",
         "Biz o'rmonda tunab qoldik."
@@ -2050,6 +2109,7 @@
       "p": "verb",
       "st": "блужда́ть",
       "tr": "adashib yurmoq, kezmoq",
+      "en": "to wander, to roam",
       "a1": [
         "Мы долго блуждали по лесу.",
         "Biz uzoq vaqt o'rmonda adashib yurdik."
@@ -2101,6 +2161,7 @@
       "p": "verb",
       "st": "подня́ться",
       "tr": "ko'tarilmoq, chiqmoq",
+      "en": "to climb, to go up",
       "a1": [
         "Мы поднялись на гору.",
         "Biz tog'ga chiqdik."
@@ -2154,6 +2215,7 @@
       "p": "verb",
       "st": "спуска́ться",
       "tr": "tushmoq",
+      "en": "to go down, to descend",
       "a1": [
         "Мы спускаемся с горы.",
         "Biz tog'dan tushyapmiz."
@@ -2207,6 +2269,7 @@
       "p": "verb",
       "st": "спусти́ться",
       "tr": "tushmoq",
+      "en": "to go down, to descend",
       "a1": [
         "Вечером мы спустились вниз.",
         "Kechqurun biz pastga tushdik."
@@ -2260,6 +2323,7 @@
       "p": "verb",
       "st": "кара́бкаться",
       "tr": "tirmashib chiqmoq",
+      "en": "to clamber, to scramble",
       "a1": [
         "Мальчик карабкается на скалу.",
         "Bola qoyaga tirmashib chiqyapti."
@@ -2312,6 +2376,7 @@
       "g": "n",
       "st": "бревно́",
       "tr": "xoda, g'o'la",
+      "en": "log",
       "a1": [
         "У костра лежит бревно.",
         "Gulxan yonida xoda yotibdi."
@@ -2345,6 +2410,7 @@
       "g": "f",
       "st": "поля́на",
       "tr": "o'rmon ochiq maydoni, yalanglik",
+      "en": "glade, clearing",
       "a1": [
         "На поляне много цветов.",
         "Yalanglikda gullar ko'p."
@@ -2378,6 +2444,7 @@
       "g": "f",
       "st": "опу́шка",
       "tr": "o'rmon cheti",
+      "en": "edge of the forest",
       "a1": [
         "Мы отдыхаем на опушке.",
         "Biz o'rmon chetida dam olyapmiz."
@@ -2411,6 +2478,7 @@
       "g": "f",
       "st": "ча́ща",
       "tr": "changalzor, o'rmon qalin joyi",
+      "en": "thicket",
       "a1": [
         "В чаще темно.",
         "Changalzorda qorong'i."
@@ -2444,6 +2512,7 @@
       "g": "m",
       "st": "бор",
       "tr": "qarag'ayzor",
+      "en": "pine forest",
       "a1": [
         "Мы гуляли в сосновом бору.",
         "Biz qarag'ayzorda sayr qildik."
@@ -2477,6 +2546,7 @@
       "g": "pl",
       "st": "за́росли",
       "tr": "changalzor, chakalakzor",
+      "en": "undergrowth",
       "a1": [
         "Тропа идёт через заросли.",
         "So'qmoq chakalakzor orqali o'tadi."
@@ -2510,6 +2580,7 @@
       "g": "m",
       "st": "мураве́йник",
       "tr": "chumoli uyasi",
+      "en": "anthill",
       "a1": [
         "Под деревом большой муравейник.",
         "Daraxt tagida katta chumoli uyasi bor."
@@ -2543,6 +2614,7 @@
       "g": "m",
       "st": "клещ",
       "tr": "kana",
+      "en": "tick",
       "a1": [
         "В лесу есть клещи.",
         "O'rmonda kanalar bor."
@@ -2576,6 +2648,7 @@
       "g": "m",
       "st": "охо́тник",
       "tr": "ovchi",
+      "en": "hunter",
       "a1": [
         "Охотник идёт в лес.",
         "Ovchi o'rmonga ketyapti."
@@ -2609,6 +2682,7 @@
       "g": "f",
       "st": "охо́та",
       "tr": "ov",
+      "en": "hunting",
       "a1": [
         "Папа любит охоту.",
         "Dadam ovni yaxshi ko'radi."
@@ -2642,6 +2716,7 @@
       "g": "m",
       "st": "след",
       "tr": "iz",
+      "en": "track, footprint",
       "a1": [
         "На снегу следы зайца.",
         "Qorda quyon izlari bor."
@@ -2675,6 +2750,7 @@
       "g": "m",
       "st": "проводни́к",
       "tr": "yo'lboshchi, gid",
+      "en": "guide",
       "a1": [
         "Проводник знает дорогу.",
         "Yo'lboshchi yo'lni biladi."
@@ -2708,6 +2784,7 @@
       "g": "n",
       "st": "э́хо",
       "tr": "aks-sado",
+      "en": "echo",
       "a1": [
         "В горах громкое эхо.",
         "Tog'larda aks-sado baland."
@@ -2740,6 +2817,7 @@
       "p": "adjective",
       "st": "лесно́й",
       "tr": "o'rmon (sifat), o'rmonga oid",
+      "en": "forest",
       "a1": [
         "Это лесная дорога.",
         "Bu o'rmon yo'li."
@@ -2772,6 +2850,7 @@
       "p": "adjective",
       "st": "густо́й",
       "tr": "qalin, zich",
+      "en": "thick, dense",
       "a1": [
         "Здесь густой лес.",
         "Bu yerda o'rmon qalin."
@@ -2804,6 +2883,7 @@
       "p": "adjective",
       "st": "дрему́чий",
       "tr": "qalin, qorong'i (o'rmon)",
+      "en": "deep, dark (forest)",
       "a1": [
         "Это дремучий лес.",
         "Bu qalin, qorong'i o'rmon."
@@ -2836,6 +2916,7 @@
       "p": "adjective",
       "st": "похо́дный",
       "tr": "sayr uchun mo'ljallangan, dala",
+      "en": "camping, field",
       "a1": [
         "У нас походная кухня.",
         "Bizda dala oshxonasi bor."
@@ -2868,6 +2949,7 @@
       "p": "adjective",
       "st": "непроходи́мый",
       "tr": "o'tib bo'lmaydigan",
+      "en": "impassable",
       "a1": [
         "Здесь непроходимый лес.",
         "Bu yerda o'tib bo'lmaydigan o'rmon."
@@ -2900,6 +2982,7 @@
       "p": "adjective",
       "st": "ско́льзкий",
       "tr": "sirpanchiq",
+      "en": "slippery",
       "a1": [
         "Тропа мокрая и скользкая.",
         "So'qmoq ho'l va sirpanchiq."
@@ -2933,12 +3016,14 @@
       "p": "noun",
       "g": "f",
       "st": "верши́на",
-      "tr": "cho'qqi"
+      "tr": "cho'qqi",
+      "en": "summit, top"
     },
     "подниматься": {
       "p": "verb",
       "st": "поднима́ться",
-      "tr": "ko'tarilmoq, chiqmoq"
+      "tr": "ko'tarilmoq, chiqmoq",
+      "en": "to climb, to go up"
     }
   }
 }

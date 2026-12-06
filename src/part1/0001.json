@@ -9,6 +9,7 @@
       "p": "interjection",
       "st": "здра́вствуйте",
       "tr": "assalomu alaykum, salom (hurmat bilan)",
+      "en": "hello (formal)",
       "a1": [
         "Здравствуйте, Анна Ивановна!",
         "Assalomu alaykum, Anna Ivanovna!"
@@ -45,6 +46,7 @@
       "p": "interjection",
       "st": "спаси́бо",
       "tr": "rahmat",
+      "en": "thank you, thanks",
       "a1": [
         "Спасибо за помощь!",
         "Yordam uchun rahmat!"
@@ -78,6 +80,7 @@
       "g": "n",
       "st": "и́мя",
       "tr": "ism",
+      "en": "name, first name",
       "a1": [
         "Как ваше имя?",
         "Ismingiz nima?"
@@ -111,6 +114,7 @@
       "g": "f",
       "st": "фами́лия",
       "tr": "familiya",
+      "en": "surname, last name",
       "a1": [
         "Моя фамилия — Каримов.",
         "Mening familiyam — Karimov."
@@ -144,6 +148,7 @@
       "g": "n",
       "st": "о́тчество",
       "tr": "otasining ismi (sharif)",
+      "en": "patronymic",
       "a1": [
         "Как ваше отчество?",
         "Sharifingiz nima?"
@@ -177,6 +182,7 @@
       "g": "m",
       "st": "друг",
       "tr": "do'st",
+      "en": "friend",
       "a1": [
         "Это мой друг Тимур.",
         "Bu mening do'stim Temur."
@@ -214,6 +220,7 @@
       "g": "n",
       "st": "знако́мство",
       "tr": "tanishuv",
+      "en": "acquaintance, getting to know",
       "a1": [
         "Рад знакомству!",
         "Tanishganimdan xursandman!"
@@ -247,6 +254,7 @@
       "g": "f",
       "st": "встре́ча",
       "tr": "uchrashuv",
+      "en": "meeting",
       "a1": [
         "Встреча в пять часов.",
         "Uchrashuv soat beshda."
@@ -280,6 +288,7 @@
       "g": "n",
       "st": "приве́тствие",
       "tr": "salomlashish, salom",
+      "en": "greeting",
       "a1": [
         "Это русское приветствие.",
         "Bu ruscha salomlashish."
@@ -313,6 +322,7 @@
       "g": "m",
       "st": "челове́к",
       "tr": "odam, inson",
+      "en": "person, human being",
       "a1": [
         "Он хороший человек.",
         "U yaxshi odam."
@@ -346,6 +356,7 @@
       "g": "f",
       "st": "страна́",
       "tr": "mamlakat",
+      "en": "country",
       "a1": [
         "Из какой вы страны?",
         "Siz qaysi mamlakatdansiz?"
@@ -378,6 +389,7 @@
       "p": "verb",
       "st": "звать",
       "tr": "chaqirmoq; (ismi) ... bo'lmoq (меня зовут)",
+      "en": "to call",
       "a1": [
         "Меня зовут Азиз.",
         "Mening ismim Aziz."
@@ -429,6 +441,7 @@
       "p": "verb",
       "st": "знако́миться",
       "tr": "tanishmoq",
+      "en": "to get acquainted, to meet",
       "a1": [
         "Давайте знакомиться!",
         "Keling, tanishaylik!"
@@ -480,6 +493,7 @@
       "p": "verb",
       "st": "говори́ть",
       "tr": "gapirmoq, aytmoq",
+      "en": "to speak, to say",
       "a1": [
         "Я говорю по-русски.",
         "Men ruscha gapiraman."
@@ -533,6 +547,7 @@
       "p": "verb",
       "st": "здоро́ваться",
       "tr": "salomlashmoq",
+      "en": "to greet, to say hello",
       "a1": [
         "Он всегда здоровается.",
         "U doim salomlashadi."
@@ -586,6 +601,7 @@
       "p": "verb",
       "st": "проща́ться",
       "tr": "xayrlashmoq",
+      "en": "to say goodbye",
       "a1": [
         "Мы прощаемся с гостями.",
         "Biz mehmonlar bilan xayrlashamiz."
@@ -639,6 +655,7 @@
       "p": "verb",
       "st": "благодари́ть",
       "tr": "minnatdorchilik bildirmoq, rahmat aytmoq",
+      "en": "to thank",
       "a1": [
         "Благодарю вас!",
         "Sizga rahmat!"
@@ -690,6 +707,7 @@
       "p": "adjective",
       "st": "рад",
       "tr": "xursand, shod",
+      "en": "glad, happy",
       "a1": [
         "Я очень рад!",
         "Men juda xursandman!"
@@ -722,6 +740,7 @@
       "p": "adjective",
       "st": "ве́жливый",
       "tr": "xushmuomala, odobli",
+      "en": "polite",
       "a1": [
         "Он вежливый мальчик.",
         "U xushmuomala bola."
@@ -756,6 +775,7 @@
       "p": "adjective",
       "st": "прия́тный",
       "tr": "yoqimli",
+      "en": "pleasant, nice",
       "a1": [
         "Он приятный человек.",
         "U yoqimli odam."
@@ -790,6 +810,7 @@
       "p": "interjection",
       "st": "приве́т",
       "tr": "salom",
+      "en": "hi",
       "a1": [
         "Привет, как ты?",
         "Salom, qalaysan?"
@@ -824,6 +845,7 @@
       "p": "interjection",
       "st": "пока́",
       "tr": "xayr",
+      "en": "bye",
       "a1": [
         "Пока, до завтра!",
         "Xayr, ertagacha!"
@@ -858,6 +880,7 @@
       "p": "phrase",
       "st": "до свида́ния",
       "tr": "xayr, ko'rishguncha",
+      "en": "goodbye",
       "a1": [
         "До свидания, учитель!",
         "Xayr, ustoz!"
@@ -892,6 +915,7 @@
       "p": "particle",
       "st": "пожа́луйста",
       "tr": "iltimos; marhamat",
+      "en": "please, you're welcome",
       "a1": [
         "Дайте воды, пожалуйста.",
         "Iltimos, suv bering."
@@ -924,6 +948,7 @@
       "p": "phrase",
       "st": "извини́те",
       "tr": "kechirasiz",
+      "en": "excuse me, sorry",
       "a1": [
         "Извините, где метро?",
         "Kechirasiz, metro qayerda?"
@@ -958,6 +983,7 @@
       "p": "phrase",
       "st": "до́брое у́тро",
       "tr": "xayrli tong",
+      "en": "good morning",
       "a1": [
         "Доброе утро, мама!",
         "Xayrli tong, oyi!"
@@ -990,6 +1016,7 @@
       "p": "phrase",
       "st": "до́брый день",
       "tr": "xayrli kun",
+      "en": "good afternoon",
       "a1": [
         "Добрый день, Анна!",
         "Xayrli kun, Anna!"
@@ -1022,6 +1049,7 @@
       "p": "phrase",
       "st": "до́брый ве́чер",
       "tr": "xayrli kech",
+      "en": "good evening",
       "a1": [
         "Добрый вечер, друзья!",
         "Xayrli kech, do'stlar!"
@@ -1054,6 +1082,7 @@
       "p": "phrase",
       "st": "споко́йной но́чи",
       "tr": "xayrli tun",
+      "en": "good night",
       "a1": [
         "Спокойной ночи, папа!",
         "Xayrli tun, dada!"
@@ -1086,6 +1115,7 @@
       "p": "phrase",
       "st": "как дела́",
       "tr": "ishlar qalay?",
+      "en": "how are you?",
       "a1": [
         "Привет! Как дела?",
         "Salom! Ishlar qalay?"
@@ -1118,6 +1148,7 @@
       "p": "phrase",
       "st": "добро́ пожа́ловать",
       "tr": "xush kelibsiz",
+      "en": "welcome",
       "a1": [
         "Добро пожаловать в Ташкент!",
         "Toshkentga xush kelibsiz!"
@@ -1150,6 +1181,7 @@
       "p": "phrase",
       "st": "о́чень прия́тно",
       "tr": "tanishganimdan xursandman",
+      "en": "nice to meet you",
       "a1": [
         "Очень приятно, я Анвар.",
         "Tanishganimdan xursandman, men Anvarman."
@@ -1182,6 +1214,7 @@
       "p": "phrase",
       "st": "не́ за что",
       "tr": "arzimaydi",
+      "en": "you're welcome, not at all",
       "a1": [
         "Спасибо! — Не за что.",
         "Rahmat! — Arzimaydi."
@@ -1214,6 +1247,7 @@
       "p": "phrase",
       "st": "до встре́чи",
       "tr": "ko'rishguncha",
+      "en": "see you",
       "a1": [
         "До встречи завтра!",
         "Ertaga ko'rishguncha!"
@@ -1247,6 +1281,7 @@
       "g": "m",
       "st": "во́зраст",
       "tr": "yosh",
+      "en": "age",
       "a1": [
         "Ваш возраст, пожалуйста.",
         "Yoshingiz, iltimos."
@@ -1280,6 +1315,7 @@
       "g": "m",
       "st": "а́дрес",
       "tr": "manzil",
+      "en": "address",
       "a1": [
         "Какой у тебя адрес?",
         "Sening manziling qanday?"
@@ -1313,6 +1349,7 @@
       "g": "m",
       "st": "гость",
       "tr": "mehmon",
+      "en": "guest",
       "a1": [
         "У нас сегодня гости.",
         "Bugun bizda mehmonlar bor."
@@ -1346,6 +1383,7 @@
       "g": "m",
       "st": "знако́мый",
       "tr": "tanish",
+      "en": "acquaintance",
       "a1": [
         "Он мой старый знакомый.",
         "U mening eski tanishim."
@@ -1381,6 +1419,7 @@
       "g": "m",
       "st": "мужчи́на",
       "tr": "erkak",
+      "en": "man",
       "a1": [
         "Этот мужчина — мой учитель.",
         "Bu erkak — mening o'qituvchim."
@@ -1416,6 +1455,7 @@
       "g": "f",
       "st": "же́нщина",
       "tr": "ayol",
+      "en": "woman",
       "a1": [
         "Эта женщина — врач.",
         "Bu ayol — shifokor."
@@ -1451,6 +1491,7 @@
       "g": "f",
       "st": "де́вушка",
       "tr": "qiz, yosh ayol",
+      "en": "girl, young woman",
       "a1": [
         "Эта девушка — студентка.",
         "Bu qiz — talaba."
@@ -1484,6 +1525,7 @@
       "g": "m",
       "st": "господи́н",
       "tr": "janob",
+      "en": "Mr., sir",
       "a1": [
         "Господин Петров здесь.",
         "Janob Petrov shu yerda."
@@ -1517,6 +1559,7 @@
       "g": "f",
       "st": "госпожа́",
       "tr": "xonim",
+      "en": "Mrs., madam",
       "a1": [
         "Госпожа Иванова, здравствуйте!",
         "Ivanova xonim, assalomu alaykum!"
@@ -1549,6 +1592,7 @@
       "p": "adjective",
       "st": "уважа́емый",
       "tr": "hurmatli",
+      "en": "dear, respected",
       "a1": [
         "Уважаемые гости, добро пожаловать!",
         "Hurmatli mehmonlar, xush kelibsiz!"
@@ -1581,6 +1625,7 @@
       "p": "verb",
       "st": "представля́ться",
       "tr": "o'zini tanishtirmoq",
+      "en": "to introduce oneself",
       "a1": [
         "Новый студент представляется классу.",
         "Yangi talaba sinfga o'zini tanishtiryapti."
@@ -1658,6 +1703,7 @@
       "p": "verb",
       "st": "встреча́ть",
       "tr": "kutib olmoq",
+      "en": "to meet, to welcome",
       "a1": [
         "Я встречаю друга на вокзале.",
         "Men do'stimni vokzalda kutib olyapman."
@@ -1711,6 +1757,7 @@
       "p": "verb",
       "st": "улыба́ться",
       "tr": "jilmaymoq, kulimsiramoq",
+      "en": "to smile",
       "a1": [
         "Она всегда улыбается.",
         "U doim jilmayadi."
@@ -1762,6 +1809,7 @@
       "p": "verb",
       "st": "извиня́ться",
       "tr": "kechirim so'ramoq",
+      "en": "to apologize",
       "a1": [
         "Он извиняется перед мамой.",
         "U onasidan kechirim so'rayapti."
@@ -1813,6 +1861,7 @@
       "p": "verb",
       "st": "жела́ть",
       "tr": "tilamoq",
+      "en": "to wish",
       "a1": [
         "Желаю вам удачи!",
         "Sizga omad tilayman!"
@@ -1864,6 +1913,7 @@
       "p": "verb",
       "st": "приглаша́ть",
       "tr": "taklif qilmoq",
+      "en": "to invite",
       "a1": [
         "Я приглашаю тебя в гости.",
         "Men seni mehmonga taklif qilyapman."
@@ -1916,6 +1966,7 @@
       "g": "n",
       "st": "проща́ние",
       "tr": "xayrlashuv",
+      "en": "farewell, parting",
       "a1": [
         "Прощание было коротким.",
         "Xayrlashuv qisqa bo'ldi."
@@ -1949,6 +2000,7 @@
       "g": "n",
       "st": "рукопожа́тие",
       "tr": "qo'l berib ko'rishish",
+      "en": "handshake",
       "a1": [
         "У него крепкое рукопожатие.",
         "Uning qo'l berib ko'rishishi qattiq."
@@ -1982,6 +2034,7 @@
       "g": "f",
       "st": "визи́тка",
       "tr": "tashrif qog'ozi, vizitka",
+      "en": "business card",
       "a1": [
         "Вот моя визитка.",
         "Mana mening vizitkam."
@@ -2015,6 +2068,7 @@
       "g": "n",
       "st": "обраще́ние",
       "tr": "murojaat, murojaat shakli",
+      "en": "form of address",
       "a1": [
         "Это вежливое обращение.",
         "Bu xushmuomala murojaat."
@@ -2047,6 +2101,7 @@
       "p": "phrase",
       "st": "да́та рожде́ния",
       "tr": "tug'ilgan sana",
+      "en": "date of birth",
       "a1": [
         "Напишите вашу дату рождения.",
         "Tug'ilgan sanangizni yozing."
@@ -2079,6 +2134,7 @@
       "p": "phrase",
       "st": "ме́сто рожде́ния",
       "tr": "tug'ilgan joy",
+      "en": "place of birth",
       "a1": [
         "Моё место рождения — Ташкент.",
         "Mening tug'ilgan joyim — Toshkent."
@@ -2111,6 +2167,7 @@
       "p": "phrase",
       "st": "бу́дьте добры́",
       "tr": "marhamat qilib, iltimos",
+      "en": "would you be so kind",
       "a1": [
         "Будьте добры, дайте воды.",
         "Iltimos, suv bering."
@@ -2143,6 +2200,7 @@
       "p": "phrase",
       "st": "прости́те",
       "tr": "kechirasiz",
+      "en": "sorry, forgive me",
       "a1": [
         "Простите, я опоздал.",
         "Kechirasiz, men kechikdim."
@@ -2177,6 +2235,7 @@
       "p": "phrase",
       "st": "прошу́ проще́ния",
       "tr": "uzr so'rayman",
+      "en": "I beg your pardon",
       "a1": [
         "Прошу прощения за ошибку.",
         "Xato uchun uzr so'rayman."
@@ -2209,6 +2268,7 @@
       "p": "phrase",
       "st": "благодарю́",
       "tr": "minnatdorman, rahmat",
+      "en": "thank you (formal)",
       "a1": [
         "Благодарю вас за помощь.",
         "Yordamingiz uchun minnatdorman."
@@ -2243,6 +2303,7 @@
       "p": "phrase",
       "st": "большо́е спаси́бо",
       "tr": "katta rahmat",
+      "en": "thank you very much",
       "a1": [
         "Большое спасибо за подарок!",
         "Sovg'a uchun katta rahmat!"
@@ -2275,6 +2336,7 @@
       "p": "phrase",
       "st": "с удово́льствием",
       "tr": "jon deb, mamnuniyat bilan",
+      "en": "with pleasure",
       "a1": [
         "Я с удовольствием помогу.",
         "Men jon deb yordam beraman."
@@ -2307,6 +2369,7 @@
       "p": "phrase",
       "st": "всего́ хоро́шего",
       "tr": "hammasi yaxshi bo'lsin, xayr",
+      "en": "all the best",
       "a1": [
         "Всего хорошего, до свидания!",
         "Hammasi yaxshi bo'lsin, xayr!"
@@ -2339,6 +2402,7 @@
       "p": "phrase",
       "st": "уви́димся",
       "tr": "ko'rishguncha, ko'rishamiz",
+      "en": "see you",
       "a1": [
         "Увидимся завтра!",
         "Ertaga ko'rishamiz!"
@@ -2371,6 +2435,7 @@
       "p": "phrase",
       "st": "до за́втра",
       "tr": "ertagacha",
+      "en": "see you tomorrow",
       "a1": [
         "Пока, до завтра!",
         "Xayr, ertagacha!"
@@ -2403,6 +2468,7 @@
       "p": "phrase",
       "st": "до ско́рой встре́чи",
       "tr": "tez orada ko'rishguncha",
+      "en": "see you soon",
       "a1": [
         "До скорой встречи, друзья!",
         "Tez orada ko'rishguncha, do'stlar!"
@@ -2437,6 +2503,7 @@
       "p": "phrase",
       "st": "как вас зову́т",
       "tr": "ismingiz nima",
+      "en": "what is your name?",
       "a1": [
         "Простите, как вас зовут?",
         "Kechirasiz, ismingiz nima?"
@@ -2469,6 +2536,7 @@
       "p": "phrase",
       "st": "меня́ зову́т",
       "tr": "mening ismim",
+      "en": "my name is",
       "a1": [
         "Меня зовут Анвар.",
         "Mening ismim Anvar."
@@ -2501,6 +2569,7 @@
       "p": "phrase",
       "st": "ско́лько вам лет",
       "tr": "yoshingiz nechada",
+      "en": "how old are you?",
       "a1": [
         "Сколько вам лет?",
         "Yoshingiz nechada?"
@@ -2533,6 +2602,7 @@
       "p": "phrase",
       "st": "как пожива́ете",
       "tr": "qalaysiz, ahvollaringiz qanday",
+      "en": "how are you doing?",
       "a1": [
         "Здравствуйте! Как поживаете?",
         "Assalomu alaykum! Qalaysiz?"
@@ -2567,6 +2637,7 @@
       "p": "phrase",
       "st": "рад познако́миться",
       "tr": "tanishganimdan xursandman",
+      "en": "pleased to meet you",
       "a1": [
         "Рад познакомиться с вами!",
         "Siz bilan tanishganimdan xursandman!"
@@ -2601,6 +2672,7 @@
       "p": "adverb",
       "st": "взаи́мно",
       "tr": "men ham, o'zaro",
+      "en": "likewise, same here",
       "a1": [
         "Очень приятно! — Взаимно.",
         "Juda xursandman! — Men ham."
@@ -2633,6 +2705,7 @@
       "p": "phrase",
       "st": "молодо́й челове́к",
       "tr": "yigit, yosh yigit (murojaat)",
+      "en": "young man",
       "a1": [
         "Молодой человек, помогите, пожалуйста.",
         "Yigit, iltimos, yordam bering."
@@ -2666,6 +2739,7 @@
       "g": "f",
       "st": "да́ма",
       "tr": "xonim",
+      "en": "lady",
       "a1": [
         "Эта дама — мой учитель.",
         "Bu xonim — mening o'qituvchim."
@@ -2699,6 +2773,7 @@
       "g": "pl",
       "st": "ребя́та",
       "tr": "bolalar, yigitlar (murojaat)",
+      "en": "guys, kids",
       "a1": [
         "Привет, ребята!",
         "Salom, bolalar!"
@@ -2732,6 +2807,7 @@
       "g": "m",
       "st": "това́рищ",
       "tr": "o'rtoq",
+      "en": "comrade, mate",
       "a1": [
         "Это мой товарищ Олег.",
         "Bu mening o'rtog'im Oleg."
@@ -2764,6 +2840,7 @@
       "p": "phrase",
       "st": "на ты",
       "tr": "sen deb (murojaat)",
+      "en": "on first-name terms (informal \"you\")",
       "a1": [
         "Давай на ты!",
         "Keling, sen deb gaplashaylik!"
@@ -2798,6 +2875,7 @@
       "p": "phrase",
       "st": "на вы",
       "tr": "siz deb (murojaat)",
+      "en": "on formal terms (polite \"you\")",
       "a1": [
         "С учителем говорят на вы.",
         "O'qituvchi bilan siz deb gaplashiladi."
@@ -2833,6 +2911,7 @@
       "g": "n",
       "st": "про́звище",
       "tr": "laqab",
+      "en": "nickname",
       "a1": [
         "У него смешное прозвище.",
         "Uning kulgili laqabi bor."
@@ -2866,6 +2945,7 @@
       "g": "m",
       "st": "этике́т",
       "tr": "odob qoidalari, etiket",
+      "en": "etiquette",
       "a1": [
         "Он знает этикет.",
         "U odob qoidalarini biladi."
@@ -2899,6 +2979,7 @@
       "g": "f",
       "st": "ве́жливость",
       "tr": "xushmuomalalik, odoblilik",
+      "en": "politeness",
       "a1": [
         "Вежливость всем нравится.",
         "Xushmuomalalik hammaga yoqadi."
@@ -2932,6 +3013,7 @@
       "g": "m",
       "st": "комплиме́нт",
       "tr": "maqtov so'z, kompliment",
+      "en": "compliment",
       "a1": [
         "Он сказал ей комплимент.",
         "U unga maqtov so'z aytdi."
@@ -2965,6 +3047,7 @@
       "g": "m",
       "st": "незнако́мец",
       "tr": "notanish odam",
+      "en": "stranger",
       "a1": [
         "Ко мне подошёл незнакомец.",
         "Menga notanish odam yaqinlashdi."
@@ -2997,6 +3080,7 @@
       "p": "adjective",
       "st": "незнако́мый",
       "tr": "notanish",
+      "en": "unfamiliar, unknown",
       "a1": [
         "Это незнакомый человек.",
         "Bu notanish odam."
@@ -3031,6 +3115,7 @@
       "p": "phrase",
       "st": "здра́вствуй",
       "tr": "salom, assalomu alaykum (senga)",
+      "en": "hello (informal)",
       "a1": [
         "Здравствуй, Саша!",
         "Salom, Sasha!"
@@ -3065,6 +3150,7 @@
       "p": "phrase",
       "st": "ничего́ стра́шного",
       "tr": "hechqisi yo'q",
+      "en": "never mind, no problem",
       "a1": [
         "Ничего страшного, всё хорошо.",
         "Hechqisi yo'q, hammasi yaxshi."
@@ -3097,6 +3183,7 @@
       "p": "phrase",
       "st": "что но́вого",
       "tr": "nima yangiliklar",
+      "en": "what's new?",
       "a1": [
         "Привет! Что нового?",
         "Salom! Nima yangiliklar?"
@@ -3129,6 +3216,7 @@
       "p": "phrase",
       "st": "давно́ не ви́делись",
       "tr": "ko'rishmaganimizga ancha bo'ldi",
+      "en": "long time no see",
       "a1": [
         "Привет! Давно не виделись!",
         "Salom! Ko'rishmaganimizga ancha bo'ldi!"
@@ -3161,6 +3249,7 @@
       "p": "adverb",
       "st": "ве́жливо",
       "tr": "xushmuomalalik bilan, odob bilan",
+      "en": "politely",
       "a1": [
         "Он говорит вежливо.",
         "U odob bilan gapiradi."
@@ -3195,6 +3284,7 @@
       "p": "adjective",
       "st": "неве́жливый",
       "tr": "odobsiz, qo'pol",
+      "en": "impolite, rude",
       "a1": [
         "Это невежливый ответ.",
         "Bu odobsiz javob."
@@ -3231,6 +3321,7 @@
       "p": "verb",
       "st": "называ́ть",
       "tr": "atamoq, nomlamoq",
+      "en": "to call, to name",
       "a1": [
         "Друзья называют меня Саша.",
         "Do'stlar meni Sasha deb atashadi."
@@ -3282,6 +3373,7 @@
       "p": "verb",
       "st": "назва́ть",
       "tr": "nom qo'ymoq, atamoq",
+      "en": "to name, to call",
       "a1": [
         "Они назвали сына Тимур.",
         "Ular o'g'liga Temur deb nom qo'yishdi."
@@ -3333,6 +3425,7 @@
       "p": "verb",
       "st": "предста́виться",
       "tr": "o'zini tanishtirmoq",
+      "en": "to introduce oneself",
       "a1": [
         "Он встал и представился.",
         "U o'rnidan turib, o'zini tanishtirdi."
@@ -3402,6 +3495,7 @@
       "p": "verb",
       "st": "познако́миться",
       "tr": "tanishmoq",
+      "en": "to get acquainted, to meet",
       "a1": [
         "Мы познакомились в школе.",
         "Biz maktabda tanishdik."
@@ -3453,6 +3547,7 @@
       "p": "verb",
       "st": "познако́мить",
       "tr": "tanishtirmoq",
+      "en": "to introduce",
       "a1": [
         "Я познакомил друга с мамой.",
         "Men do'stimni onam bilan tanishtirdim."
@@ -3504,6 +3599,7 @@
       "p": "verb",
       "st": "поздоро́ваться",
       "tr": "salomlashmoq",
+      "en": "to greet, to say hello",
       "a1": [
         "Он поздоровался с соседом.",
         "U qo'shnisi bilan salomlashdi."
@@ -3557,6 +3653,7 @@
       "p": "verb",
       "st": "попроща́ться",
       "tr": "xayrlashmoq",
+      "en": "to say goodbye",
       "a1": [
         "Мы попрощались у двери.",
         "Biz eshik oldida xayrlashdik."
@@ -3610,6 +3707,7 @@
       "p": "verb",
       "st": "поблагодари́ть",
       "tr": "rahmat aytmoq, minnatdorchilik bildirmoq",
+      "en": "to thank",
       "a1": [
         "Я поблагодарил врача.",
         "Men shifokorga rahmat aytdim."
@@ -3661,6 +3759,7 @@
       "p": "verb",
       "st": "приве́тствовать",
       "tr": "qutlamoq, salom bermoq",
+      "en": "to greet, to welcome",
       "a1": [
         "Директор приветствует гостей.",
         "Direktor mehmonlarni qutlayapti."
@@ -3712,6 +3811,7 @@
       "p": "verb",
       "st": "обраща́ться",
       "tr": "murojaat qilmoq",
+      "en": "to address, to turn to",
       "a1": [
         "Он обращается ко мне на вы.",
         "U menga siz deb murojaat qiladi."
@@ -3763,60 +3863,71 @@
     "привет": {
       "p": "interjection",
       "st": "приве́т",
-      "tr": "salom"
+      "tr": "salom",
+      "en": "hi"
     },
     "до свидания": {
       "p": "phrase",
       "st": "до свида́ния",
-      "tr": "xayr, ko'rishguncha"
+      "tr": "xayr, ko'rishguncha",
+      "en": "goodbye"
     },
     "товарищ": {
       "p": "noun",
       "g": "m",
       "st": "това́рищ",
-      "tr": "o'rtoq"
+      "tr": "o'rtoq",
+      "en": "comrade, mate"
     },
     "враг": {
       "p": "noun",
       "g": "m",
       "st": "враг",
-      "tr": "dushman"
+      "tr": "dushman",
+      "en": "enemy"
     },
     "молчать": {
       "p": "verb",
       "st": "молча́ть",
-      "tr": "jim turmoq"
+      "tr": "jim turmoq",
+      "en": "to be silent"
     },
     "грубый": {
       "p": "adjective",
       "st": "гру́бый",
-      "tr": "qo'pol"
+      "tr": "qo'pol",
+      "en": "rude, coarse"
     },
     "неприятный": {
       "p": "adjective",
       "st": "неприя́тный",
-      "tr": "yoqimsiz"
+      "tr": "yoqimsiz",
+      "en": "unpleasant"
     },
     "простите": {
       "p": "phrase",
       "st": "прости́те",
-      "tr": "kechirasiz"
+      "tr": "kechirasiz",
+      "en": "sorry, forgive me"
     },
     "незнакомец": {
       "p": "noun",
       "g": "m",
       "st": "незнако́мец",
-      "tr": "notanish odam"
+      "tr": "notanish odam",
+      "en": "stranger"
     },
     "провожать": {
       "p": "verb",
       "st": "провожа́ть",
-      "tr": "kuzatib qo'ymoq"
+      "tr": "kuzatib qo'ymoq",
+      "en": "to see off"
     },
     "грубо": {
       "p": "adverb",
       "st": "гру́бо",
-      "tr": "qo'pol, qo'pollik bilan"
+      "tr": "qo'pol, qo'pollik bilan",
+      "en": "rudely"
     }
   }
 }

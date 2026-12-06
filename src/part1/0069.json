@@ -9,6 +9,7 @@
       "p": "verb",
       "st": "име́ть",
       "tr": "ega bo'lmoq, bor bo'lmoq",
+      "en": "to have",
       "a1": [
         "Он имеет большой дом.",
         "Uning katta uyi bor."
@@ -88,6 +89,7 @@
       "p": "verb",
       "st": "владе́ть",
       "tr": "egalik qilmoq, (tilni) bilmoq",
+      "en": "to own, to possess",
       "a1": [
         "Он владеет большим домом.",
         "U katta uyga egalik qiladi."
@@ -141,6 +143,7 @@
       "p": "verb",
       "st": "облада́ть",
       "tr": "ega bo'lmoq (sifat, qobiliyatga)",
+      "en": "to possess (a quality)",
       "a1": [
         "Она обладает хорошим голосом.",
         "U yaxshi ovozga ega."
@@ -221,6 +224,7 @@
       "p": "verb",
       "st": "принадлежа́ть",
       "tr": "tegishli bo'lmoq",
+      "en": "to belong",
       "a1": [
         "Эта книга принадлежит мне.",
         "Bu kitob menga tegishli."
@@ -298,6 +302,7 @@
       "p": "verb",
       "st": "отдава́ть",
       "tr": "qaytarib bermoq, bermoq",
+      "en": "to give back, to give away",
       "a1": [
         "Я всегда отдаю долги.",
         "Men doim qarzlarimni qaytarib beraman."
@@ -353,6 +358,7 @@
       "p": "verb",
       "st": "возвраща́ть",
       "tr": "qaytarmoq, qaytarib bermoq",
+      "en": "to return, to give back",
       "a1": [
         "Он возвращает книги вовремя.",
         "U kitoblarni o'z vaqtida qaytaradi."
@@ -406,6 +412,7 @@
       "p": "verb",
       "st": "верну́ть",
       "tr": "qaytarmoq, qaytarib bermoq",
+      "en": "to return, to give back",
       "a1": [
         "Верни мне мою ручку!",
         "Ruchkamni menga qaytar!"
@@ -459,6 +466,7 @@
       "p": "verb",
       "st": "храни́ть",
       "tr": "saqlamoq",
+      "en": "to keep, to store",
       "a1": [
         "Где ты хранишь документы?",
         "Hujjatlarni qayerda saqlaysan?"
@@ -510,6 +518,7 @@
       "p": "verb",
       "st": "теря́ть",
       "tr": "yo'qotmoq",
+      "en": "to lose",
       "a1": [
         "Он часто теряет ключи.",
         "U tez-tez kalitlarini yo'qotadi."
@@ -563,6 +572,7 @@
       "p": "verb",
       "st": "теря́ться",
       "tr": "yo'qolmoq, adashib qolmoq",
+      "en": "to get lost",
       "a1": [
         "Дети часто теряются в магазине.",
         "Bolalar do'konda tez-tez adashib qoladi."
@@ -616,6 +626,7 @@
       "p": "verb",
       "st": "потеря́ться",
       "tr": "yo'qolib qolmoq, adashib qolmoq",
+      "en": "to get lost",
       "a1": [
         "Мой кот потерялся вчера.",
         "Mushugim kecha yo'qolib qoldi."
@@ -671,6 +682,7 @@
       "p": "verb",
       "st": "находи́ть",
       "tr": "topmoq",
+      "en": "to find",
       "a1": [
         "Я всегда нахожу свои вещи.",
         "Men doim narsalarimni topaman."
@@ -724,6 +736,7 @@
       "p": "verb",
       "st": "найти́сь",
       "tr": "topilmoq",
+      "en": "to be found, to turn up",
       "a1": [
         "Телефон нашёлся под диваном.",
         "Telefon divan tagidan topildi."
@@ -777,6 +790,7 @@
       "p": "verb",
       "st": "пропада́ть",
       "tr": "yo'qolmoq, g'oyib bo'lmoq",
+      "en": "to disappear, to go missing",
       "a1": [
         "Куда пропадают мои носки?",
         "Paypoqlarim qayerga yo'qolyapti?"
@@ -830,6 +844,7 @@
       "p": "verb",
       "st": "обме́нивать",
       "tr": "almashtirmoq",
+      "en": "to exchange",
       "a1": [
         "Я обмениваю доллары на сумы.",
         "Men dollarni so'mga almashtiraman."
@@ -883,6 +898,7 @@
       "p": "verb",
       "st": "обменя́ться",
       "tr": "almashmoq, almashinmoq",
+      "en": "to exchange",
       "a1": [
         "Мы обменялись номерами телефонов.",
         "Biz telefon raqamlarimizni almashdik."
@@ -934,6 +950,7 @@
       "p": "verb",
       "st": "отбира́ть",
       "tr": "tortib olmoq; tanlab olmoq",
+      "en": "to take away; to select",
       "a1": [
         "Мама отбирает у сына телефон.",
         "Onam o'g'lidan telefonni tortib olyapti."
@@ -987,6 +1004,7 @@
       "p": "verb",
       "st": "отобра́ть",
       "tr": "tortib olmoq; tanlab olmoq",
+      "en": "to take away; to select",
       "a1": [
         "Учитель отобрал у него телефон.",
         "O'qituvchi undan telefonni tortib oldi."
@@ -1040,6 +1058,7 @@
       "p": "verb",
       "st": "забира́ть",
       "tr": "olib ketmoq",
+      "en": "to pick up, to take away",
       "a1": [
         "Я забираю сына из школы.",
         "Men o'g'limni maktabdan olib ketaman."
@@ -1093,6 +1112,7 @@
       "p": "verb",
       "st": "забра́ть",
       "tr": "olib ketmoq, olib qo'ymoq",
+      "en": "to pick up, to take away",
       "a1": [
         "Он забрал свои вещи.",
         "U narsalarini olib ketdi."
@@ -1146,6 +1166,7 @@
       "p": "verb",
       "st": "оставля́ть",
       "tr": "qoldirmoq",
+      "en": "to leave",
       "a1": [
         "Не оставляй сумку здесь.",
         "Sumkani bu yerda qoldirma."
@@ -1199,6 +1220,7 @@
       "p": "verb",
       "st": "оста́вить",
       "tr": "qoldirmoq",
+      "en": "to leave",
       "a1": [
         "Я оставил зонт дома.",
         "Men soyabonni uyda qoldirdim."
@@ -1252,6 +1274,7 @@
       "p": "verb",
       "st": "раздава́ть",
       "tr": "tarqatmoq",
+      "en": "to hand out",
       "a1": [
         "Учитель раздаёт тетради.",
         "O'qituvchi daftarlarni tarqatyapti."
@@ -1303,6 +1326,7 @@
       "p": "verb",
       "st": "разда́ть",
       "tr": "tarqatib bermoq",
+      "en": "to hand out",
       "a1": [
         "Мы раздали всем конфеты.",
         "Biz hammaga konfet tarqatdik."
@@ -1354,6 +1378,7 @@
       "p": "verb",
       "st": "достава́ть",
       "tr": "olmoq, chiqarib olmoq",
+      "en": "to take out, to get out",
       "a1": [
         "Он достаёт книгу из сумки.",
         "U sumkadan kitobni olyapti."
@@ -1407,6 +1432,7 @@
       "p": "verb",
       "st": "доста́ть",
       "tr": "chiqarib olmoq; topib olmoq",
+      "en": "to take out; to get hold of",
       "a1": [
         "Она достала ключи из кармана.",
         "U cho'ntagidan kalitlarni oldi."
@@ -1460,6 +1486,7 @@
       "p": "verb",
       "st": "приобрета́ть",
       "tr": "sotib olmoq, orttirmoq",
+      "en": "to acquire, to gain",
       "a1": [
         "Мы приобретаем новых друзей.",
         "Biz yangi do'stlar orttiryapmiz."
@@ -1511,6 +1538,7 @@
       "p": "verb",
       "st": "приобрести́",
       "tr": "sotib olmoq, ega bo'lmoq",
+      "en": "to acquire, to buy",
       "a1": [
         "Он приобрёл новую машину.",
         "U yangi mashina sotib oldi."
@@ -1562,6 +1590,7 @@
       "p": "verb",
       "st": "воспо́льзоваться",
       "tr": "foydalanmoq",
+      "en": "to use, to make use of",
       "a1": [
         "Можно воспользоваться вашим телефоном?",
         "Telefoningizdan foydalansam bo'ladimi?"
@@ -1615,6 +1644,7 @@
       "p": "verb",
       "st": "испо́льзовать",
       "tr": "ishlatmoq, foydalanmoq",
+      "en": "to use",
       "a1": [
         "Я использую этот нож.",
         "Men bu pichoqni ishlataman."
@@ -1668,6 +1698,7 @@
       "p": "verb",
       "st": "лиша́ться",
       "tr": "mahrum bo'lmoq, ayrilmoq",
+      "en": "to lose, to be deprived of",
       "a1": [
         "Люди лишаются работы.",
         "Odamlar ishidan ayrilyapti."
@@ -1719,6 +1750,7 @@
       "p": "verb",
       "st": "лиши́ться",
       "tr": "mahrum bo'lmoq, ayrilmoq",
+      "en": "to lose, to be deprived of",
       "a1": [
         "Он лишился всех денег.",
         "U barcha pulidan ayrildi."
@@ -1772,6 +1804,7 @@
       "p": "verb",
       "st": "вынима́ть",
       "tr": "chiqarib olmoq",
+      "en": "to take out, to pull out",
       "a1": [
         "Он вынимает деньги из кошелька.",
         "U hamyondan pul chiqaryapti."
@@ -1825,6 +1858,7 @@
       "p": "verb",
       "st": "вы́нуть",
       "tr": "chiqarib olmoq",
+      "en": "to take out, to pull out",
       "a1": [
         "Я вынул письмо из конверта.",
         "Men konvertdan xatni chiqarib oldim."
@@ -1878,6 +1912,7 @@
       "p": "verb",
       "st": "сдава́ть",
       "tr": "topshirmoq; ijaraga bermoq",
+      "en": "to hand in; to rent out",
       "a1": [
         "Студенты сдают книги в библиотеку.",
         "Talabalar kitoblarni kutubxonaga topshiradi."
@@ -1929,6 +1964,7 @@
       "p": "verb",
       "st": "сдать",
       "tr": "topshirmoq",
+      "en": "to hand in, to check in",
       "a1": [
         "Я сдал багаж.",
         "Men yukni topshirdim."
@@ -1980,6 +2016,7 @@
       "p": "verb",
       "st": "распредели́ть",
       "tr": "taqsimlamoq",
+      "en": "to distribute",
       "a1": [
         "Мы распределили работу.",
         "Biz ishni taqsimladik."
@@ -2034,6 +2071,7 @@
       "g": "n",
       "st": "владе́ние",
       "tr": "egalik; mulk",
+      "en": "possession; property",
       "a1": [
         "Земля теперь в его владении.",
         "Yer endi uning egaligida."
@@ -2067,6 +2105,7 @@
       "g": "f",
       "st": "поте́ря",
       "tr": "yo'qotish",
+      "en": "loss",
       "a1": [
         "Это большая потеря для нас.",
         "Bu biz uchun katta yo'qotish."
@@ -2102,6 +2141,7 @@
       "g": "f",
       "st": "нахо́дка",
       "tr": "topilma",
+      "en": "find",
       "a1": [
         "Это отличная находка!",
         "Bu ajoyib topilma!"
@@ -2137,6 +2177,7 @@
       "g": "f",
       "st": "пропа́жа",
       "tr": "yo'qolgan narsa, yo'qolish",
+      "en": "missing item, loss",
       "a1": [
         "Пропажа нашлась утром.",
         "Yo'qolgan narsa ertalab topildi."
@@ -2170,6 +2211,7 @@
       "g": "m",
       "st": "возвра́т",
       "tr": "qaytarish",
+      "en": "return, refund",
       "a1": [
         "Возврат денег через неделю.",
         "Pul bir haftadan keyin qaytariladi."
@@ -2203,6 +2245,7 @@
       "g": "n",
       "st": "хране́ние",
       "tr": "saqlash",
+      "en": "storage",
       "a1": [
         "Сдайте сумку на хранение.",
         "Sumkani saqlashga topshiring."
@@ -2236,6 +2279,7 @@
       "g": "n",
       "st": "получе́ние",
       "tr": "olish, qabul qilish",
+      "en": "receipt, obtaining",
       "a1": [
         "Получение паспорта заняло неделю.",
         "Pasport olish bir hafta vaqt oldi."
@@ -2269,6 +2313,7 @@
       "g": "m",
       "st": "дар",
       "tr": "in'om, sovg'a; iqtidor",
+      "en": "gift; talent",
       "a1": [
         "Это дар от друга.",
         "Bu do'stdan in'om."
@@ -2304,6 +2349,7 @@
       "g": "f",
       "st": "награ́да",
       "tr": "mukofot",
+      "en": "award, reward",
       "a1": [
         "Он получил награду.",
         "U mukofot oldi."
@@ -2337,6 +2383,7 @@
       "g": "m",
       "st": "запа́с",
       "tr": "zaxira",
+      "en": "supply, reserve",
       "a1": [
         "У нас есть запас воды.",
         "Bizda suv zaxirasi bor."
@@ -2370,6 +2417,7 @@
       "g": "n",
       "st": "сокро́вище",
       "tr": "xazina",
+      "en": "treasure",
       "a1": [
         "Пираты искали сокровище.",
         "Qaroqchilar xazina qidirdi."
@@ -2405,6 +2453,7 @@
       "g": "m",
       "st": "клад",
       "tr": "ko'milgan xazina",
+      "en": "buried treasure",
       "a1": [
         "Дети нашли клад.",
         "Bolalar xazina topdi."
@@ -2440,6 +2489,7 @@
       "g": "m",
       "st": "облада́тель",
       "tr": "sohibi, egasi",
+      "en": "holder, owner",
       "a1": [
         "Он обладатель золотой медали.",
         "U oltin medal sohibi."
@@ -2475,6 +2525,7 @@
       "g": "n",
       "st": "нали́чие",
       "tr": "mavjudlik, borligi",
+      "en": "availability, presence",
       "a1": [
         "Проверьте наличие билетов.",
         "Chiptalar borligini tekshiring."
@@ -2510,6 +2561,7 @@
       "g": "n",
       "st": "отсу́тствие",
       "tr": "yo'qlik, mavjud emaslik",
+      "en": "absence, lack",
       "a1": [
         "Отсутствие денег — большая проблема.",
         "Pulning yo'qligi — katta muammo."
@@ -2544,6 +2596,7 @@
       "p": "adjective",
       "st": "поте́рянный",
       "tr": "yo'qolgan",
+      "en": "lost",
       "a1": [
         "Я нашёл потерянный ключ.",
         "Men yo'qolgan kalitni topdim."
@@ -2580,6 +2633,7 @@
       "p": "adjective",
       "st": "на́йденный",
       "tr": "topilgan",
+      "en": "found",
       "a1": [
         "Найденные вещи лежат здесь.",
         "Topilgan narsalar shu yerda turadi."
@@ -2614,6 +2668,7 @@
       "p": "adjective",
       "st": "запасно́й",
       "tr": "zaxira, ehtiyot",
+      "en": "spare",
       "a1": [
         "Где запасной ключ?",
         "Ehtiyot kalit qayerda?"
@@ -2646,6 +2701,7 @@
       "p": "adverb",
       "st": "взаймы́",
       "tr": "qarzga",
+      "en": "on loan",
       "a1": [
         "Дай мне денег взаймы.",
         "Menga qarzga pul ber."
@@ -2678,6 +2734,7 @@
       "p": "adverb",
       "st": "по́ровну",
       "tr": "teng, barobar",
+      "en": "equally",
       "a1": [
         "Мы разделили всё поровну.",
         "Biz hammasini teng bo'ldik."
@@ -2710,6 +2767,7 @@
       "p": "adverb",
       "st": "попола́м",
       "tr": "teng ikkiga",
+      "en": "in half",
       "a1": [
         "Давай разделим яблоко пополам.",
         "Olmani teng ikkiga bo'laylik."
@@ -2742,6 +2800,7 @@
       "p": "adverb",
       "st": "да́ром",
       "tr": "tekinga, bepul",
+      "en": "for free",
       "a1": [
         "Он отдал велосипед даром.",
         "U velosipedni tekinga berib yubordi."
@@ -2774,6 +2833,7 @@
       "p": "phrase",
       "st": "у меня́ есть",
       "tr": "menda bor",
+      "en": "I have",
       "a1": [
         "У меня есть брат.",
         "Mening akam bor."
@@ -2808,6 +2868,7 @@
       "p": "phrase",
       "st": "у меня́ нет",
       "tr": "menda yo'q",
+      "en": "I don't have",
       "a1": [
         "У меня нет машины.",
         "Mening mashinam yo'q."
@@ -2842,6 +2903,7 @@
       "p": "phrase",
       "st": "бюро́ нахо́док",
       "tr": "topilmalar byurosi",
+      "en": "lost and found",
       "a1": [
         "Иди в бюро находок.",
         "Topilmalar byurosiga bor."
@@ -2874,6 +2936,7 @@
       "p": "phrase",
       "st": "ка́мера хране́ния",
       "tr": "yuk saqlash xonasi",
+      "en": "left-luggage office",
       "a1": [
         "Камера хранения на вокзале.",
         "Yuk saqlash xonasi vokzalda."
@@ -2906,6 +2969,7 @@
       "p": "verb",
       "st": "достава́ться",
       "tr": "tegmoq, nasib qilmoq",
+      "en": "to fall to, to go to",
       "a1": [
         "Младшему всегда достаётся больше.",
         "Kenjaga doim ko'proq tegadi."
@@ -2957,6 +3021,7 @@
       "p": "verb",
       "st": "доста́ться",
       "tr": "tegmoq, nasib qilmoq",
+      "en": "to fall to, to go to",
       "a1": [
         "Мне досталась большая комната.",
         "Menga katta xona tegdi."
@@ -3008,6 +3073,7 @@
       "p": "verb",
       "st": "хвати́ть",
       "tr": "yetmoq, yetarli bo'lmoq",
+      "en": "to be enough",
       "a1": [
         "Денег хватит на всё.",
         "Pul hammasiga yetadi."
@@ -3059,6 +3125,7 @@
       "p": "verb",
       "st": "име́ться",
       "tr": "mavjud bo'lmoq, bor bo'lmoq",
+      "en": "to be available, to be",
       "a1": [
         "В номере имеется холодильник.",
         "Xonada muzlatgich bor."
@@ -3136,6 +3203,7 @@
       "p": "verb",
       "st": "отыска́ть",
       "tr": "qidirib topmoq",
+      "en": "to find, to track down",
       "a1": [
         "Я отыскал старое фото.",
         "Men eski suratni qidirib topdim."
@@ -3189,6 +3257,7 @@
       "p": "verb",
       "st": "награжда́ть",
       "tr": "taqdirlamoq, mukofotlamoq",
+      "en": "to award",
       "a1": [
         "Школа награждает лучших учеников.",
         "Maktab eng yaxshi o'quvchilarni taqdirlaydi."
@@ -3240,6 +3309,7 @@
       "p": "verb",
       "st": "награди́ть",
       "tr": "taqdirlamoq, mukofotlamoq",
+      "en": "to award",
       "a1": [
         "Его наградили медалью.",
         "U medal bilan taqdirlandi."
@@ -3291,6 +3361,7 @@
       "p": "verb",
       "st": "поменя́ть",
       "tr": "almashtirmoq",
+      "en": "to change, to swap",
       "a1": [
         "Я поменял старый телефон.",
         "Men eski telefonimni almashtirdim."
@@ -3344,6 +3415,7 @@
       "p": "verb",
       "st": "поменя́ться",
       "tr": "almashmoq, almashib olmoq",
+      "en": "to swap, to trade",
       "a1": [
         "Давай поменяемся местами.",
         "Kel, joy almashaylik."
@@ -3397,6 +3469,7 @@
       "p": "verb",
       "st": "подели́ть",
       "tr": "bo'lib olmoq, bo'lmoq",
+      "en": "to divide, to share",
       "a1": [
         "Братья поделили деньги.",
         "Aka-ukalar pulni bo'lib olishdi."
@@ -3450,6 +3523,7 @@
       "p": "verb",
       "st": "присыла́ть",
       "tr": "yubormoq",
+      "en": "to send",
       "a1": [
         "Мама присылает мне посылки.",
         "Onam menga posilkalar yuboradi."
@@ -3501,6 +3575,7 @@
       "p": "verb",
       "st": "присла́ть",
       "tr": "yubormoq",
+      "en": "to send",
       "a1": [
         "Пришли мне фото.",
         "Menga rasm yubor."
@@ -3552,6 +3627,7 @@
       "p": "verb",
       "st": "обме́ниваться",
       "tr": "almashmoq",
+      "en": "to exchange",
       "a1": [
         "Друзья обмениваются подарками.",
         "Do'stlar sovg'alar almashadi."
@@ -3603,6 +3679,7 @@
       "p": "verb",
       "st": "распределя́ть",
       "tr": "taqsimlamoq",
+      "en": "to distribute",
       "a1": [
         "Начальник распределяет задания.",
         "Boshliq vazifalarni taqsimlaydi."
@@ -3655,6 +3732,7 @@
       "g": "n",
       "st": "возвраще́ние",
       "tr": "qaytarish, qaytish",
+      "en": "return, returning",
       "a1": [
         "Мы ждём возвращения книги.",
         "Biz kitobning qaytarilishini kutyapmiz."
@@ -3690,6 +3768,7 @@
       "g": "f",
       "st": "разда́ча",
       "tr": "tarqatish",
+      "en": "handing out, distribution",
       "a1": [
         "Раздача подарков начнётся в пять.",
         "Sovg'alarni tarqatish soat beshda boshlanadi."
@@ -3723,6 +3802,7 @@
       "g": "f",
       "st": "це́нность",
       "tr": "qimmatbaho narsa; qadr",
+      "en": "valuable; value",
       "a1": [
         "Храните ценности в сейфе.",
         "Qimmatbaho narsalarni seyfda saqlang."
@@ -3756,6 +3836,7 @@
       "g": "n",
       "st": "по́льзование",
       "tr": "foydalanish",
+      "en": "use",
       "a1": [
         "Пользование интернетом бесплатное.",
         "Internetdan foydalanish bepul."
@@ -3791,6 +3872,7 @@
       "g": "n",
       "st": "испо́льзование",
       "tr": "ishlatish, foydalanish",
+      "en": "use, usage",
       "a1": [
         "Прочитайте правила использования.",
         "Foydalanish qoidalarini o'qing."
@@ -3826,6 +3908,7 @@
       "g": "f",
       "st": "жа́дность",
       "tr": "ochko'zlik, xasislik",
+      "en": "greed",
       "a1": [
         "Жадность — плохая черта.",
         "Xasislik — yomon xislat."
@@ -3861,6 +3944,7 @@
       "g": "n",
       "st": "распределе́ние",
       "tr": "taqsimlash",
+      "en": "distribution",
       "a1": [
         "Распределение денег было честным.",
         "Pulni taqsimlash adolatli bo'ldi."
@@ -3894,6 +3978,7 @@
       "g": "n",
       "st": "вруче́ние",
       "tr": "topshirish",
+      "en": "presentation (of an award)",
       "a1": [
         "Вручение дипломов будет завтра.",
         "Diplomlar ertaga topshiriladi."
@@ -3926,6 +4011,7 @@
       "p": "adjective",
       "st": "досту́пный",
       "tr": "hamyonbop; hamma uchun ochiq",
+      "en": "affordable; accessible",
       "a1": [
         "Это доступная цена.",
         "Bu hamyonbop narx."
@@ -3958,6 +4044,7 @@
       "p": "adjective",
       "st": "пода́ренный",
       "tr": "sovg'a qilingan",
+      "en": "given as a gift",
       "a1": [
         "Это подаренная книга.",
         "Bu sovg'a qilingan kitob."
@@ -3990,6 +4077,7 @@
       "p": "adjective",
       "st": "уте́рянный",
       "tr": "yo'qolgan (rasmiy)",
+      "en": "lost (formal)",
       "a1": [
         "Он восстановил утерянный паспорт.",
         "U yo'qolgan pasportini tikladi."
@@ -4026,6 +4114,7 @@
       "p": "adverb",
       "st": "напрока́т",
       "tr": "ijaraga, vaqtincha foydalanishga",
+      "en": "for hire, rented",
       "a1": [
         "Мы взяли машину напрокат.",
         "Biz mashinani ijaraga oldik."
@@ -4058,6 +4147,7 @@
       "p": "adverb",
       "st": "насовсе́м",
       "tr": "butunlay, butunlayga",
+      "en": "for good, permanently",
       "a1": [
         "Он отдал мне книгу насовсем.",
         "U kitobni menga butunlayga berdi."
@@ -4090,6 +4180,7 @@
       "p": "phrase",
       "st": "брать с собо́й",
       "tr": "o'zi bilan olmoq",
+      "en": "to take along",
       "a1": [
         "Я всегда беру с собой воду.",
         "Men doim o'zim bilan suv olaman."
@@ -4122,6 +4213,7 @@
       "p": "phrase",
       "st": "взять с собо́й",
       "tr": "o'zi bilan olib olmoq",
+      "en": "to take along",
       "a1": [
         "Возьми с собой зонт.",
         "O'zing bilan soyabon ol."
@@ -4154,6 +4246,7 @@
       "p": "phrase",
       "st": "дать в долг",
       "tr": "qarzga bermoq",
+      "en": "to lend",
       "a1": [
         "Он дал мне в долг.",
         "U menga qarz berdi."
@@ -4188,6 +4281,7 @@
       "p": "phrase",
       "st": "взять в долг",
       "tr": "qarzga olmoq",
+      "en": "to borrow",
       "a1": [
         "Я взял в долг сто долларов.",
         "Men yuz dollar qarz oldim."
@@ -4222,6 +4316,7 @@
       "p": "phrase",
       "st": "име́ть пра́во",
       "tr": "huquqi bor bo'lmoq",
+      "en": "to have the right",
       "a1": [
         "Вы имеете право на отдых.",
         "Siz dam olish huquqiga egasiz."
@@ -4254,6 +4349,7 @@
       "p": "verb",
       "st": "унасле́довать",
       "tr": "meros qilib olmoq",
+      "en": "to inherit",
       "a1": [
         "Он унаследовал дом от деда.",
         "U uyni bobosidan meros qilib oldi."
@@ -4306,6 +4402,7 @@
       "g": "m",
       "st": "обме́нник",
       "tr": "valyuta ayirboshlash shoxobchasi",
+      "en": "currency exchange office",
       "a1": [
         "Обменник работает до восьми.",
         "Ayirboshlash shoxobchasi soat sakkizgacha ishlaydi."
@@ -4338,6 +4435,7 @@
       "p": "adjective",
       "st": "скупо́й",
       "tr": "xasis, ziqna",
+      "en": "stingy",
       "a1": [
         "Он очень скупой человек.",
         "U juda xasis odam."
@@ -4374,6 +4472,7 @@
       "p": "phrase",
       "st": "есть ли у вас",
       "tr": "sizda ... bormi?",
+      "en": "do you have",
       "a1": [
         "Есть ли у вас сдача?",
         "Sizda qaytim bormi?"
@@ -4406,6 +4505,7 @@
       "p": "phrase",
       "st": "верну́ть долг",
       "tr": "qarzni qaytarmoq",
+      "en": "to pay back a debt",
       "a1": [
         "Я вернул долг вчера.",
         "Men qarzni kecha qaytardim."

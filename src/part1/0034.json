@@ -10,6 +10,7 @@
       "g": "m",
       "st": "разгово́р",
       "tr": "suhbat, gap",
+      "en": "conversation, talk",
       "a1": [
         "Это был долгий разговор.",
         "Bu uzoq suhbat edi."
@@ -45,6 +46,7 @@
       "g": "f",
       "st": "бесе́да",
       "tr": "suhbat",
+      "en": "conversation, chat",
       "a1": [
         "У нас интересная беседа.",
         "Bizda qiziqarli suhbat bo'lyapti."
@@ -80,6 +82,7 @@
       "g": "m",
       "st": "вопро́с",
       "tr": "savol",
+      "en": "question",
       "a1": [
         "У меня есть вопрос.",
         "Mening savolim bor."
@@ -115,6 +118,7 @@
       "g": "m",
       "st": "отве́т",
       "tr": "javob",
+      "en": "answer",
       "a1": [
         "Это правильный ответ.",
         "Bu to'g'ri javob."
@@ -150,6 +154,7 @@
       "g": "n",
       "st": "сло́во",
       "tr": "so'z",
+      "en": "word",
       "a1": [
         "Это новое слово.",
         "Bu yangi so'z."
@@ -183,6 +188,7 @@
       "g": "f",
       "st": "речь",
       "tr": "nutq",
+      "en": "speech",
       "a1": [
         "У него красивая речь.",
         "Uning nutqi chiroyli."
@@ -216,6 +222,7 @@
       "g": "m",
       "st": "спор",
       "tr": "bahs, tortishuv",
+      "en": "argument, dispute",
       "a1": [
         "Это глупый спор.",
         "Bu bema'ni bahs."
@@ -249,6 +256,7 @@
       "g": "m",
       "st": "сове́т",
       "tr": "maslahat",
+      "en": "advice",
       "a1": [
         "Спасибо за совет!",
         "Maslahat uchun rahmat!"
@@ -282,6 +290,7 @@
       "g": "f",
       "st": "про́сьба",
       "tr": "iltimos, so'rov",
+      "en": "request",
       "a1": [
         "У меня к вам просьба.",
         "Sizga bir iltimosim bor."
@@ -315,6 +324,7 @@
       "g": "f",
       "st": "шу́тка",
       "tr": "hazil",
+      "en": "joke",
       "a1": [
         "Это была шутка.",
         "Bu hazil edi."
@@ -348,6 +358,7 @@
       "g": "f",
       "st": "фра́за",
       "tr": "ibora, jumla",
+      "en": "phrase, sentence",
       "a1": [
         "Повтори эту фразу.",
         "Bu iborani takrorla."
@@ -381,6 +392,7 @@
       "g": "m",
       "st": "собесе́дник",
       "tr": "suhbatdosh",
+      "en": "conversation partner",
       "a1": [
         "Он хороший собеседник.",
         "U yaxshi suhbatdosh."
@@ -414,6 +426,7 @@
       "g": "n",
       "st": "обеща́ние",
       "tr": "va'da",
+      "en": "promise",
       "a1": [
         "Это моё обещание.",
         "Bu mening va'dam."
@@ -446,6 +459,7 @@
       "p": "verb",
       "st": "сказа́ть",
       "tr": "aytmoq",
+      "en": "to say, to tell",
       "a1": [
         "Скажи, где ты?",
         "Ayt, qayerdasan?"
@@ -497,6 +511,7 @@
       "p": "verb",
       "st": "поговори́ть",
       "tr": "gaplashmoq, gaplashib olmoq",
+      "en": "to talk, to have a talk",
       "a1": [
         "Давай поговорим.",
         "Keling, gaplashaylik."
@@ -548,6 +563,7 @@
       "p": "verb",
       "st": "расска́зывать",
       "tr": "aytib bermoq, hikoya qilmoq",
+      "en": "to tell",
       "a1": [
         "Дедушка рассказывает сказку.",
         "Bobom ertak aytib beryapti."
@@ -599,6 +615,7 @@
       "p": "verb",
       "st": "рассказа́ть",
       "tr": "aytib bermoq, hikoya qilib bermoq",
+      "en": "to tell",
       "a1": [
         "Расскажи о себе.",
         "O'zing haqingda aytib ber."
@@ -650,6 +667,7 @@
       "p": "verb",
       "st": "спра́шивать",
       "tr": "so'ramoq",
+      "en": "to ask",
       "a1": [
         "Учитель спрашивает студента.",
         "O'qituvchi talabadan so'rayapti."
@@ -703,6 +721,7 @@
       "p": "verb",
       "st": "спроси́ть",
       "tr": "so'ramoq",
+      "en": "to ask",
       "a1": [
         "Можно спросить?",
         "So'rasam maylimi?"
@@ -756,6 +775,7 @@
       "p": "verb",
       "st": "отвеча́ть",
       "tr": "javob bermoq",
+      "en": "to answer",
       "a1": [
         "Студент отвечает на вопрос.",
         "Talaba savolga javob beryapti."
@@ -809,6 +829,7 @@
       "p": "verb",
       "st": "отве́тить",
       "tr": "javob bermoq",
+      "en": "to answer",
       "a1": [
         "Он не ответил.",
         "U javob bermadi."
@@ -862,6 +883,7 @@
       "p": "verb",
       "st": "объясня́ть",
       "tr": "tushuntirmoq",
+      "en": "to explain",
       "a1": [
         "Учитель хорошо объясняет.",
         "O'qituvchi yaxshi tushuntiradi."
@@ -913,6 +935,7 @@
       "p": "verb",
       "st": "объясни́ть",
       "tr": "tushuntirmoq, tushuntirib bermoq",
+      "en": "to explain",
       "a1": [
         "Объясни ещё раз, пожалуйста.",
         "Iltimos, yana bir marta tushuntir."
@@ -964,6 +987,7 @@
       "p": "verb",
       "st": "разгова́ривать",
       "tr": "suhbatlashmoq, gaplashmoq",
+      "en": "to talk, to speak",
       "a1": [
         "Мы разговариваем по-русски.",
         "Biz ruscha gaplashyapmiz."
@@ -1017,6 +1041,7 @@
       "p": "verb",
       "st": "спо́рить",
       "tr": "bahslashmoq, tortishmoq",
+      "en": "to argue",
       "a1": [
         "Не надо спорить.",
         "Bahslashish shart emas."
@@ -1068,6 +1093,7 @@
       "p": "verb",
       "st": "ссо́риться",
       "tr": "urishmoq, janjallashmoq",
+      "en": "to quarrel",
       "a1": [
         "Дети часто ссорятся.",
         "Bolalar tez-tez urishib qolishadi."
@@ -1121,6 +1147,7 @@
       "p": "verb",
       "st": "повтори́ть",
       "tr": "takrorlamoq",
+      "en": "to repeat",
       "a1": [
         "Повторите, пожалуйста.",
         "Iltimos, takrorlang."
@@ -1172,6 +1199,7 @@
       "p": "verb",
       "st": "слы́шать",
       "tr": "eshitmoq",
+      "en": "to hear",
       "a1": [
         "Я тебя не слышу.",
         "Men seni eshitmayapman."
@@ -1223,6 +1251,7 @@
       "p": "verb",
       "st": "услы́шать",
       "tr": "eshitmoq, eshitib qolmoq",
+      "en": "to hear",
       "a1": [
         "Я услышал голос.",
         "Men ovoz eshitdim."
@@ -1274,6 +1303,7 @@
       "p": "verb",
       "st": "крича́ть",
       "tr": "baqirmoq, qichqirmoq",
+      "en": "to shout, to yell",
       "a1": [
         "Не кричи, пожалуйста.",
         "Iltimos, baqirma."
@@ -1327,6 +1357,7 @@
       "p": "verb",
       "st": "молча́ть",
       "tr": "jim turmoq, gapirmaslik",
+      "en": "to be silent",
       "a1": [
         "Почему ты молчишь?",
         "Nega jimsan?"
@@ -1390,6 +1421,7 @@
       "p": "verb",
       "st": "шепта́ть",
       "tr": "shivirlamoq",
+      "en": "to whisper",
       "a1": [
         "Она шепчет мне на ухо.",
         "U qulog'imga shivirlayapti."
@@ -1443,6 +1475,7 @@
       "p": "verb",
       "st": "проси́ть",
       "tr": "so'ramoq, iltimos qilmoq",
+      "en": "to ask (for), to request",
       "a1": [
         "Я прошу помощи.",
         "Men yordam so'rayapman."
@@ -1494,6 +1527,7 @@
       "p": "verb",
       "st": "попроси́ть",
       "tr": "so'ramoq, iltimos qilmoq",
+      "en": "to ask (for), to request",
       "a1": [
         "Он попросил воды.",
         "U suv so'radi."
@@ -1545,6 +1579,7 @@
       "p": "verb",
       "st": "сове́товать",
       "tr": "maslahat bermoq",
+      "en": "to advise",
       "a1": [
         "Что вы советуете?",
         "Nima maslahat berasiz?"
@@ -1596,6 +1631,7 @@
       "p": "verb",
       "st": "обеща́ть",
       "tr": "va'da bermoq",
+      "en": "to promise",
       "a1": [
         "Я обещаю прийти.",
         "Kelishga va'da beraman."
@@ -1647,6 +1683,7 @@
       "p": "verb",
       "st": "шути́ть",
       "tr": "hazillashmoq, hazil qilmoq",
+      "en": "to joke",
       "a1": [
         "Мой брат любит шутить.",
         "Akam hazillashishni yaxshi ko'radi."
@@ -1698,6 +1735,7 @@
       "p": "verb",
       "st": "обсужда́ть",
       "tr": "muhokama qilmoq",
+      "en": "to discuss",
       "a1": [
         "Мы обсуждаем план.",
         "Biz rejani muhokama qilyapmiz."
@@ -1749,6 +1787,7 @@
       "p": "verb",
       "st": "предлага́ть",
       "tr": "taklif qilmoq",
+      "en": "to suggest, to offer",
       "a1": [
         "Я предлагаю пойти в кино.",
         "Men kinoga borishni taklif qilaman."
@@ -1800,6 +1839,7 @@
       "p": "verb",
       "st": "хвали́ть",
       "tr": "maqtamoq",
+      "en": "to praise",
       "a1": [
         "Учитель хвалит ученика.",
         "O'qituvchi o'quvchini maqtayapti."
@@ -1851,6 +1891,7 @@
       "p": "adverb",
       "st": "ти́хо",
       "tr": "sekin, past ovozda",
+      "en": "quietly",
       "a1": [
         "Говорите тихо, ребёнок спит.",
         "Sekin gapiring, bola uxlayapti."
@@ -1885,6 +1926,7 @@
       "p": "adverb",
       "st": "поня́тно",
       "tr": "tushunarli",
+      "en": "clear, understandable",
       "a1": [
         "Теперь всё понятно.",
         "Endi hammasi tushunarli."
@@ -1917,6 +1959,7 @@
       "p": "verb",
       "st": "обща́ться",
       "tr": "muloqot qilmoq, gaplashmoq",
+      "en": "to communicate",
       "a1": [
         "Мы общаемся по-русски.",
         "Biz ruscha muloqot qilamiz."
@@ -1969,6 +2012,7 @@
       "g": "n",
       "st": "обще́ние",
       "tr": "muloqot",
+      "en": "communication",
       "a1": [
         "Общение очень важно.",
         "Muloqot juda muhim."
@@ -2002,6 +2046,7 @@
       "g": "f",
       "st": "ссо́ра",
       "tr": "janjal",
+      "en": "quarrel",
       "a1": [
         "У них была ссора.",
         "Ular o'rtasida janjal bo'ldi."
@@ -2035,6 +2080,7 @@
       "g": "m",
       "st": "крик",
       "tr": "qichqiriq, baqiriq",
+      "en": "shout, scream",
       "a1": [
         "Я слышу крик.",
         "Men qichqiriq eshityapman."
@@ -2068,6 +2114,7 @@
       "g": "m",
       "st": "диало́г",
       "tr": "dialog, suhbat",
+      "en": "dialogue",
       "a1": [
         "Прочитайте диалог.",
         "Dialogni o'qing."
@@ -2100,6 +2147,7 @@
       "p": "verb",
       "st": "договори́ться",
       "tr": "kelishmoq, kelishib olmoq",
+      "en": "to agree, to arrange",
       "a1": [
         "Мы договорились встретиться.",
         "Biz uchrashishga kelishdik."
@@ -2151,6 +2199,7 @@
       "p": "verb",
       "st": "жа́ловаться",
       "tr": "shikoyat qilmoq",
+      "en": "to complain",
       "a1": [
         "Он всегда жалуется.",
         "U doim shikoyat qiladi."
@@ -2202,6 +2251,7 @@
       "p": "verb",
       "st": "болта́ть",
       "tr": "gap sotmoq, valaqlashmoq",
+      "en": "to chat, to chatter",
       "a1": [
         "Подруги болтают по телефону.",
         "Dugonalar telefonda gap sotishyapti."
@@ -2253,6 +2303,7 @@
       "p": "verb",
       "st": "замолча́ть",
       "tr": "jim bo'lib qolmoq",
+      "en": "to fall silent",
       "a1": [
         "Вдруг он замолчал.",
         "To'satdan u jim bo'lib qoldi."
@@ -2304,6 +2355,7 @@
       "p": "adjective",
       "st": "молчали́вый",
       "tr": "kamgap",
+      "en": "quiet, taciturn",
       "a1": [
         "Мой брат очень молчаливый.",
         "Akam juda kamgap."
@@ -2338,6 +2390,7 @@
       "p": "adjective",
       "st": "разгово́рчивый",
       "tr": "sergap, gapdon",
+      "en": "talkative",
       "a1": [
         "Моя соседка очень разговорчивая.",
         "Qo'shnim juda sergap."
@@ -2372,6 +2425,7 @@
       "p": "verb",
       "st": "сообща́ть",
       "tr": "xabar bermoq, ma'lum qilmoq",
+      "en": "to inform, to report",
       "a1": [
         "Диктор сообщает новости.",
         "Diktor yangiliklarni xabar qilyapti."
@@ -2423,6 +2477,7 @@
       "p": "verb",
       "st": "сообщи́ть",
       "tr": "xabar bermoq, ma'lum qilmoq",
+      "en": "to inform, to report",
       "a1": [
         "Сообщи мне адрес.",
         "Menga manzilni xabar qil."
@@ -2474,6 +2529,7 @@
       "p": "verb",
       "st": "позва́ть",
       "tr": "chaqirmoq",
+      "en": "to call",
       "a1": [
         "Позови маму к столу.",
         "Onangni dasturxonga chaqir."
@@ -2525,6 +2581,7 @@
       "p": "verb",
       "st": "обсуди́ть",
       "tr": "muhokama qilmoq",
+      "en": "to discuss",
       "a1": [
         "Давай обсудим план.",
         "Keling, rejani muhokama qilamiz."
@@ -2576,6 +2633,7 @@
       "p": "verb",
       "st": "предложи́ть",
       "tr": "taklif qilmoq",
+      "en": "to suggest, to offer",
       "a1": [
         "Он предложил хорошую идею.",
         "U yaxshi g'oya taklif qildi."
@@ -2627,6 +2685,7 @@
       "p": "verb",
       "st": "переспроси́ть",
       "tr": "qayta so'ramoq",
+      "en": "to ask again",
       "a1": [
         "Я не понял и переспросил.",
         "Men tushunmadim va qayta so'radim."
@@ -2678,6 +2737,7 @@
       "p": "verb",
       "st": "уточни́ть",
       "tr": "aniqlashtirmoq",
+      "en": "to clarify",
       "a1": [
         "Можно уточнить время?",
         "Vaqtni aniqlashtirsam bo'ladimi?"
@@ -2729,6 +2789,7 @@
       "p": "verb",
       "st": "уточня́ть",
       "tr": "aniqlashtirmoq",
+      "en": "to clarify",
       "a1": [
         "Он всегда уточняет детали.",
         "U doim tafsilotlarni aniqlashtiradi."
@@ -2780,6 +2841,7 @@
       "p": "verb",
       "st": "описа́ть",
       "tr": "tasvirlamoq, ta'riflamoq",
+      "en": "to describe",
       "a1": [
         "Опиши свою комнату.",
         "Xonangni tasvirlab ber."
@@ -2832,6 +2894,7 @@
       "g": "m",
       "st": "прика́з",
       "tr": "buyruq",
+      "en": "order, command",
       "a1": [
         "Это приказ директора.",
         "Bu direktorning buyrug'i."
@@ -2864,6 +2927,7 @@
       "p": "verb",
       "st": "приказа́ть",
       "tr": "buyurmoq, buyruq bermoq",
+      "en": "to order, to command",
       "a1": [
         "Учитель приказал всем сесть.",
         "O'qituvchi hammaga o'tirishni buyurdi."
@@ -2915,6 +2979,7 @@
       "p": "verb",
       "st": "тре́бовать",
       "tr": "talab qilmoq",
+      "en": "to demand",
       "a1": [
         "Он требует ответа.",
         "U javob talab qilyapti."
@@ -2966,6 +3031,7 @@
       "p": "verb",
       "st": "убежда́ть",
       "tr": "ishontirmoq, ko'ndirmoq",
+      "en": "to persuade, to convince",
       "a1": [
         "Она убеждает мужа.",
         "U erini ko'ndiryapti."
@@ -3017,6 +3083,7 @@
       "p": "verb",
       "st": "возража́ть",
       "tr": "e'tiroz bildirmoq, qarshi chiqmoq",
+      "en": "to object",
       "a1": [
         "Брат всегда мне возражает.",
         "Akam doim menga e'tiroz bildiradi."
@@ -3068,6 +3135,7 @@
       "p": "verb",
       "st": "пообеща́ть",
       "tr": "va'da bermoq",
+      "en": "to promise",
       "a1": [
         "Папа пообещал купить велосипед.",
         "Dadam velosiped olib berishga va'da berdi."
@@ -3119,6 +3187,7 @@
       "p": "verb",
       "st": "похвали́ть",
       "tr": "maqtamoq",
+      "en": "to praise",
       "a1": [
         "Учитель похвалил меня.",
         "O'qituvchi meni maqtadi."
@@ -3170,6 +3239,7 @@
       "p": "verb",
       "st": "перебива́ть",
       "tr": "gapni bo'lmoq",
+      "en": "to interrupt",
       "a1": [
         "Не перебивай меня!",
         "Gapimni bo'lma!"
@@ -3221,6 +3291,7 @@
       "p": "verb",
       "st": "кри́кнуть",
       "tr": "qichqirmoq, baqirib yubormoq",
+      "en": "to shout",
       "a1": [
         "Он громко крикнул.",
         "U baland ovozda qichqirdi."
@@ -3272,6 +3343,7 @@
       "p": "verb",
       "st": "прошепта́ть",
       "tr": "shivirlamoq",
+      "en": "to whisper",
       "a1": [
         "Она прошептала моё имя.",
         "U ismimni shivirladi."
@@ -3324,6 +3396,7 @@
       "g": "m",
       "st": "шёпот",
       "tr": "shivir, pichirlash",
+      "en": "whisper",
       "a1": [
         "Я слышу тихий шёпот.",
         "Men past shivirni eshityapman."
@@ -3359,6 +3432,7 @@
       "g": "f",
       "st": "спле́тня",
       "tr": "g'iybat, mish-mish",
+      "en": "gossip, rumor",
       "a1": [
         "Не верь этой сплетне.",
         "Bu g'iybatga ishonma."
@@ -3391,6 +3465,7 @@
       "p": "verb",
       "st": "выступа́ть",
       "tr": "nutq so'zlamoq, chiqish qilmoq",
+      "en": "to speak (in public), to perform",
       "a1": [
         "Сегодня выступает директор.",
         "Bugun direktor nutq so'zlaydi."
@@ -3443,6 +3518,7 @@
       "g": "n",
       "st": "выступле́ние",
       "tr": "chiqish, nutq",
+      "en": "speech, performance",
       "a1": [
         "Его выступление было коротким.",
         "Uning chiqishi qisqa bo'ldi."
@@ -3476,6 +3552,7 @@
       "g": "m",
       "st": "докла́д",
       "tr": "ma'ruza",
+      "en": "report, presentation",
       "a1": [
         "Я готовлю доклад.",
         "Men ma'ruza tayyorlayapman."
@@ -3508,6 +3585,7 @@
       "p": "verb",
       "st": "поспо́рить",
       "tr": "bahslashmoq, garov o'ynamoq",
+      "en": "to argue, to bet",
       "a1": [
         "Мы немного поспорили.",
         "Biz biroz bahslashdik."
@@ -3560,6 +3638,7 @@
       "g": "m",
       "st": "аргуме́нт",
       "tr": "dalil, argument",
+      "en": "argument (reason)",
       "a1": [
         "Это хороший аргумент.",
         "Bu yaxshi dalil."
@@ -3594,6 +3673,7 @@
       "p": "verb",
       "st": "призна́ться",
       "tr": "tan olmoq, iqror bo'lmoq",
+      "en": "to admit, to confess",
       "a1": [
         "Он признался в ошибке.",
         "U xatosini tan oldi."
@@ -3645,6 +3725,7 @@
       "p": "verb",
       "st": "пожа́ловаться",
       "tr": "shikoyat qilmoq",
+      "en": "to complain",
       "a1": [
         "Она пожаловалась на соседа.",
         "U qo'shnisidan shikoyat qildi."
@@ -3696,6 +3777,7 @@
       "p": "verb",
       "st": "обма́нывать",
       "tr": "aldamoq",
+      "en": "to deceive",
       "a1": [
         "Не обманывай меня!",
         "Meni aldama!"
@@ -3747,6 +3829,7 @@
       "p": "verb",
       "st": "обману́ть",
       "tr": "aldamoq",
+      "en": "to deceive, to cheat",
       "a1": [
         "Продавец обманул нас.",
         "Sotuvchi bizni aldadi."
@@ -3798,6 +3881,7 @@
       "p": "verb",
       "st": "врать",
       "tr": "yolg'on gapirmoq, aldamoq",
+      "en": "to lie",
       "a1": [
         "Не ври мне!",
         "Menga yolg'on gapirma!"
@@ -3851,6 +3935,7 @@
       "p": "adverb",
       "st": "вслух",
       "tr": "ovoz chiqarib",
+      "en": "aloud",
       "a1": [
         "Читай текст вслух.",
         "Matnni ovoz chiqarib o'qi."
@@ -3883,6 +3968,7 @@
       "p": "adverb",
       "st": "мо́лча",
       "tr": "indamay, jim",
+      "en": "silently",
       "a1": [
         "Он молча слушал.",
         "U indamay tingladi."
@@ -3915,6 +4001,7 @@
       "p": "adverb",
       "st": "подро́бно",
       "tr": "batafsil",
+      "en": "in detail",
       "a1": [
         "Расскажи мне всё подробно.",
         "Menga hammasini batafsil gapirib ber."
@@ -3947,6 +4034,7 @@
       "p": "adverb",
       "st": "кста́ти",
       "tr": "aytgancha, darvoqe",
+      "en": "by the way",
       "a1": [
         "Кстати, где твой брат?",
         "Aytgancha, akang qayerda?"
@@ -3980,6 +4068,7 @@
       "g": "m",
       "st": "болту́н",
       "tr": "vaysaqi, ezma",
+      "en": "chatterbox",
       "a1": [
         "Мой сосед — болтун.",
         "Qo'shnim — vaysaqi."
@@ -4013,6 +4102,7 @@
       "g": "n",
       "st": "обсужде́ние",
       "tr": "muhokama",
+      "en": "discussion",
       "a1": [
         "Обсуждение было долгим.",
         "Muhokama uzoq davom etdi."
@@ -4045,6 +4135,7 @@
       "p": "verb",
       "st": "бесе́довать",
       "tr": "suhbatlashmoq",
+      "en": "to converse, to chat",
       "a1": [
         "Мы беседуем за чаем.",
         "Biz choy ustida suhbatlashyapmiz."
@@ -4098,6 +4189,7 @@
       "p": "verb",
       "st": "выска́заться",
       "tr": "fikr bildirmoq",
+      "en": "to speak one's mind",
       "a1": [
         "Каждый может высказаться.",
         "Har kim fikr bildirishi mumkin."
@@ -4149,6 +4241,7 @@
       "p": "verb",
       "st": "упомяну́ть",
       "tr": "tilga olmoq, eslatib o'tmoq",
+      "en": "to mention",
       "a1": [
         "Он упомянул твоё имя.",
         "U ismingni tilga oldi."
@@ -4200,6 +4293,7 @@
       "p": "verb",
       "st": "поболта́ть",
       "tr": "gaplashib olmoq, valdirashmoq",
+      "en": "to have a chat",
       "a1": [
         "Давай поболтаем вечером.",
         "Kechqurun gaplashib olaylik."
@@ -4251,6 +4345,7 @@
       "p": "verb",
       "st": "совра́ть",
       "tr": "yolg'on gapirmoq",
+      "en": "to lie, to tell a lie",
       "a1": [
         "Он соврал маме.",
         "U onasiga yolg'on gapirdi."
@@ -4302,6 +4397,7 @@
       "p": "verb",
       "st": "лгать",
       "tr": "yolg'on gapirmoq",
+      "en": "to lie",
       "a1": [
         "Он никогда не лжёт.",
         "U hech qachon yolg'on gapirmaydi."
@@ -4355,6 +4451,7 @@
       "p": "verb",
       "st": "утвержда́ть",
       "tr": "ta'kidlamoq, qat'iy aytmoq",
+      "en": "to claim, to assert",
       "a1": [
         "Он утверждает, что прав.",
         "U haq ekanini ta'kidlayapti."
@@ -4408,6 +4505,7 @@
       "p": "verb",
       "st": "отрица́ть",
       "tr": "inkor qilmoq",
+      "en": "to deny",
       "a1": [
         "Он отрицает свою вину.",
         "U aybini inkor qilyapti."
@@ -4461,6 +4559,7 @@
       "p": "verb",
       "st": "спле́тничать",
       "tr": "g'iybat qilmoq",
+      "en": "to gossip",
       "a1": [
         "Соседки сплетничают во дворе.",
         "Qo'shni ayollar hovlida g'iybat qilishyapti."
@@ -4512,6 +4611,7 @@
       "p": "verb",
       "st": "возрази́ть",
       "tr": "e'tiroz bildirmoq",
+      "en": "to object",
       "a1": [
         "Никто не возразил.",
         "Hech kim e'tiroz bildirmadi."
@@ -4563,6 +4663,7 @@
       "p": "verb",
       "st": "потре́бовать",
       "tr": "talab qilmoq",
+      "en": "to demand",
       "a1": [
         "Покупатель потребовал деньги назад.",
         "Xaridor pulini qaytarishni talab qildi."
@@ -4614,6 +4715,7 @@
       "p": "verb",
       "st": "переби́ть",
       "tr": "gapni bo'lmoq",
+      "en": "to interrupt",
       "a1": [
         "Он перебил учителя.",
         "U o'qituvchining gapini bo'ldi."
@@ -4666,6 +4768,7 @@
       "g": "m",
       "st": "намёк",
       "tr": "ishora, shama",
+      "en": "hint",
       "a1": [
         "Я понял твой намёк.",
         "Men ishorangni tushundim."
@@ -4698,6 +4801,7 @@
       "p": "verb",
       "st": "промолча́ть",
       "tr": "indamay qolmoq",
+      "en": "to keep silent",
       "a1": [
         "Я промолчал и ушёл.",
         "Men indamay qolib, ketdim."
@@ -4749,27 +4853,32 @@
     "говорить": {
       "p": "verb",
       "st": "говори́ть",
-      "tr": "gapirmoq"
+      "tr": "gapirmoq",
+      "en": "to speak, to talk"
     },
     "тихий": {
       "p": "adjective",
       "st": "ти́хий",
-      "tr": "sokin, past (ovoz)"
+      "tr": "sokin, past (ovoz)",
+      "en": "quiet"
     },
     "мириться": {
       "p": "verb",
       "st": "мири́ться",
-      "tr": "yarashmoq"
+      "tr": "yarashmoq",
+      "en": "to make up, to reconcile"
     },
     "громко": {
       "p": "adverb",
       "st": "гро́мко",
-      "tr": "baland ovozda"
+      "tr": "baland ovozda",
+      "en": "loudly"
     },
     "лгать": {
       "p": "verb",
       "st": "лгать",
-      "tr": "yolg'on gapirmoq"
+      "tr": "yolg'on gapirmoq",
+      "en": "to lie"
     }
   }
 }

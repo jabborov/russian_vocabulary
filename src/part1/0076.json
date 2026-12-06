@@ -10,6 +10,7 @@
       "g": "f",
       "st": "а́рмия",
       "tr": "armiya",
+      "en": "army",
       "a1": [
         "Мой брат служит в армии.",
         "Akam armiyada xizmat qiladi."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "солда́т",
       "tr": "askar",
+      "en": "soldier",
       "a1": [
         "Солдат стоит у ворот.",
         "Askar darvoza oldida turibdi."
@@ -78,6 +80,7 @@
       "g": "f",
       "st": "война́",
       "tr": "urush",
+      "en": "war",
       "a1": [
         "Война — это большое горе.",
         "Urush — bu katta qayg'u."
@@ -113,6 +116,7 @@
       "g": "f",
       "st": "слу́жба",
       "tr": "xizmat",
+      "en": "service",
       "a1": [
         "Служба в армии длится год.",
         "Armiyadagi xizmat bir yil davom etadi."
@@ -146,6 +150,7 @@
       "g": "f",
       "st": "оборо́на",
       "tr": "mudofaa",
+      "en": "defense",
       "a1": [
         "Оборона страны очень важна.",
         "Mamlakat mudofaasi juda muhim."
@@ -183,6 +188,7 @@
       "g": "m",
       "st": "сою́зник",
       "tr": "ittifoqchi",
+      "en": "ally",
       "a1": [
         "Это наш союзник.",
         "Bu bizning ittifoqchimiz."
@@ -218,6 +224,7 @@
       "g": "m",
       "st": "бой",
       "tr": "jang",
+      "en": "combat, fight",
       "a1": [
         "Бой шёл всю ночь.",
         "Jang tun bo'yi davom etdi."
@@ -253,6 +260,7 @@
       "g": "f",
       "st": "би́тва",
       "tr": "jang, muhoraba",
+      "en": "battle",
       "a1": [
         "Это была большая битва.",
         "Bu katta jang edi."
@@ -288,6 +296,7 @@
       "g": "f",
       "st": "ата́ка",
       "tr": "hujum",
+      "en": "attack",
       "a1": [
         "Атака началась утром.",
         "Hujum ertalab boshlandi."
@@ -323,6 +332,7 @@
       "g": "n",
       "st": "нападе́ние",
       "tr": "hujum",
+      "en": "assault, attack",
       "a1": [
         "Нападение было ночью.",
         "Hujum kechasi bo'ldi."
@@ -360,6 +370,7 @@
       "g": "n",
       "st": "наступле́ние",
       "tr": "hujum, oldinga siljish",
+      "en": "offensive, advance",
       "a1": [
         "Наступление началось весной.",
         "Hujum bahorda boshlandi."
@@ -395,6 +406,7 @@
       "g": "n",
       "st": "отступле́ние",
       "tr": "chekinish",
+      "en": "retreat",
       "a1": [
         "Отступление было быстрым.",
         "Chekinish tez bo'ldi."
@@ -430,6 +442,7 @@
       "g": "m",
       "st": "фронт",
       "tr": "front",
+      "en": "front",
       "a1": [
         "Дедушка был на фронте.",
         "Bobom frontda bo'lgan."
@@ -465,6 +478,7 @@
       "g": "m",
       "st": "тыл",
       "tr": "front orti",
+      "en": "home front, rear",
       "a1": [
         "Мама работала в тылу.",
         "Onam front ortida ishlagan."
@@ -500,6 +514,7 @@
       "g": "m",
       "st": "око́п",
       "tr": "okop, xandaq",
+      "en": "trench",
       "a1": [
         "Солдаты сидят в окопе.",
         "Askarlar okopda o'tirishibdi."
@@ -533,6 +548,7 @@
       "g": "m",
       "st": "офице́р",
       "tr": "ofitser",
+      "en": "officer",
       "a1": [
         "Офицер даёт приказ.",
         "Ofitser buyruq beradi."
@@ -566,6 +582,7 @@
       "g": "m",
       "st": "генера́л",
       "tr": "general",
+      "en": "general",
       "a1": [
         "Генерал приехал на базу.",
         "General bazaga keldi."
@@ -599,6 +616,7 @@
       "g": "m",
       "st": "команди́р",
       "tr": "komandir, qo'mondon",
+      "en": "commander",
       "a1": [
         "Командир — смелый человек.",
         "Komandir — jasur odam."
@@ -632,6 +650,7 @@
       "g": "m",
       "st": "капита́н",
       "tr": "kapitan",
+      "en": "captain",
       "a1": [
         "Капитан говорит с солдатами.",
         "Kapitan askarlar bilan gaplashyapti."
@@ -665,6 +684,7 @@
       "g": "m",
       "st": "лейтена́нт",
       "tr": "leytenant",
+      "en": "lieutenant",
       "a1": [
         "Мой брат — лейтенант.",
         "Akam — leytenant."
@@ -698,6 +718,7 @@
       "g": "m",
       "st": "сержа́нт",
       "tr": "serjant",
+      "en": "sergeant",
       "a1": [
         "Сержант учит новобранцев.",
         "Serjant yangi askarlarni o'rgatadi."
@@ -731,6 +752,7 @@
       "g": "m",
       "st": "рядово́й",
       "tr": "oddiy askar",
+      "en": "private",
       "a1": [
         "Он служил рядовым.",
         "U oddiy askar bo'lib xizmat qilgan."
@@ -764,6 +786,7 @@
       "g": "m",
       "st": "полко́вник",
       "tr": "polkovnik",
+      "en": "colonel",
       "a1": [
         "Мой дед был полковником.",
         "Bobom polkovnik bo'lgan."
@@ -797,6 +820,7 @@
       "g": "m",
       "st": "майо́р",
       "tr": "mayor",
+      "en": "major",
       "a1": [
         "Майор читает карту.",
         "Mayor xaritani o'qiyapti."
@@ -830,6 +854,7 @@
       "g": "m",
       "st": "адмира́л",
       "tr": "admiral",
+      "en": "admiral",
       "a1": [
         "Адмирал командует флотом.",
         "Admiral flotga qo'mondonlik qiladi."
@@ -863,6 +888,7 @@
       "g": "n",
       "st": "зва́ние",
       "tr": "unvon",
+      "en": "rank",
       "a1": [
         "Какое у него звание?",
         "Uning unvoni qanday?"
@@ -896,6 +922,7 @@
       "g": "pl",
       "st": "пого́ны",
       "tr": "pogon",
+      "en": "shoulder straps, epaulets",
       "a1": [
         "На погонах три звезды.",
         "Pogonlarda uchta yulduz bor."
@@ -929,6 +956,7 @@
       "g": "m",
       "st": "мунди́р",
       "tr": "mundir, harbiy kiyim",
+      "en": "uniform (dress)",
       "a1": [
         "Он надел новый мундир.",
         "U yangi mundirini kiydi."
@@ -963,6 +991,7 @@
       "p": "phrase",
       "st": "вое́нная фо́рма",
       "tr": "harbiy forma",
+      "en": "military uniform",
       "a1": [
         "Солдат в военной форме.",
         "Askar harbiy formada."
@@ -998,6 +1027,7 @@
       "g": "m",
       "st": "автома́т",
       "tr": "avtomat",
+      "en": "assault rifle",
       "a1": [
         "У солдата есть автомат.",
         "Askarda avtomat bor."
@@ -1031,6 +1061,7 @@
       "g": "f",
       "st": "винто́вка",
       "tr": "miltiq",
+      "en": "rifle",
       "a1": [
         "Это старая винтовка.",
         "Bu eski miltiq."
@@ -1064,6 +1095,7 @@
       "g": "f",
       "st": "пу́ля",
       "tr": "o'q",
+      "en": "bullet",
       "a1": [
         "Пуля попала в стену.",
         "O'q devorga tegdi."
@@ -1097,6 +1129,7 @@
       "g": "m",
       "st": "патро́н",
       "tr": "patron",
+      "en": "cartridge, round",
       "a1": [
         "У нас нет патронов.",
         "Bizda patron yo'q."
@@ -1130,6 +1163,7 @@
       "g": "f",
       "st": "грана́та",
       "tr": "granata",
+      "en": "grenade",
       "a1": [
         "Граната не взорвалась.",
         "Granata portlamadi."
@@ -1163,6 +1197,7 @@
       "g": "f",
       "st": "ми́на",
       "tr": "mina",
+      "en": "mine",
       "a1": [
         "Здесь есть мины!",
         "Bu yerda minalar bor!"
@@ -1196,6 +1231,7 @@
       "g": "f",
       "st": "пу́шка",
       "tr": "to'p",
+      "en": "cannon",
       "a1": [
         "На холме стоит пушка.",
         "Tepalikda to'p turibdi."
@@ -1229,6 +1265,7 @@
       "g": "m",
       "st": "снаря́д",
       "tr": "snaryad",
+      "en": "shell",
       "a1": [
         "Снаряд упал рядом.",
         "Snaryad yaqinga tushdi."
@@ -1262,6 +1299,7 @@
       "g": "m",
       "st": "танк",
       "tr": "tank",
+      "en": "tank",
       "a1": [
         "Танк едет по дороге.",
         "Tank yo'lda ketyapti."
@@ -1295,6 +1333,7 @@
       "g": "m",
       "st": "вертолёт",
       "tr": "vertolyot",
+      "en": "helicopter",
       "a1": [
         "Над городом летит вертолёт.",
         "Shahar ustida vertolyot uchyapti."
@@ -1328,6 +1367,7 @@
       "g": "m",
       "st": "истреби́тель",
       "tr": "qiruvchi samolyot",
+      "en": "fighter (plane)",
       "a1": [
         "Истребитель летит очень быстро.",
         "Qiruvchi samolyot juda tez uchadi."
@@ -1361,6 +1401,7 @@
       "g": "m",
       "st": "беспило́тник",
       "tr": "dron, uchuvchisiz apparat",
+      "en": "drone",
       "a1": [
         "В небе летит беспилотник.",
         "Osmonda dron uchyapti."
@@ -1394,6 +1435,7 @@
       "g": "m",
       "st": "кора́бль",
       "tr": "kema",
+      "en": "ship",
       "a1": [
         "Военный корабль стоит в порту.",
         "Harbiy kema portda turibdi."
@@ -1426,6 +1468,7 @@
       "p": "phrase",
       "st": "подво́дная ло́дка",
       "tr": "suv osti kemasi",
+      "en": "submarine",
       "a1": [
         "Подводная лодка ушла под воду.",
         "Suv osti kemasi suv ostiga tushdi."
@@ -1459,6 +1502,7 @@
       "g": "m",
       "st": "флот",
       "tr": "flot",
+      "en": "navy, fleet",
       "a1": [
         "Мой дядя служит во флоте.",
         "Amakim flotda xizmat qiladi."
@@ -1492,6 +1536,7 @@
       "g": "m",
       "st": "моря́к",
       "tr": "dengizchi",
+      "en": "sailor",
       "a1": [
         "Моряк смотрит на море.",
         "Dengizchi dengizga qarayapti."
@@ -1525,6 +1570,7 @@
       "g": "m",
       "st": "пограни́чник",
       "tr": "chegarachi",
+      "en": "border guard",
       "a1": [
         "Пограничник проверяет паспорт.",
         "Chegarachi pasportni tekshiryapti."
@@ -1558,6 +1604,7 @@
       "g": "m",
       "st": "деса́нтник",
       "tr": "desantchi",
+      "en": "paratrooper",
       "a1": [
         "Десантник прыгнул с парашютом.",
         "Desantchi parashyut bilan sakradi."
@@ -1591,6 +1638,7 @@
       "g": "m",
       "st": "парашю́т",
       "tr": "parashyut",
+      "en": "parachute",
       "a1": [
         "Парашют открылся.",
         "Parashyut ochildi."
@@ -1624,6 +1672,7 @@
       "g": "m",
       "st": "разве́дчик",
       "tr": "razvedkachi",
+      "en": "scout",
       "a1": [
         "Разведчик вернулся ночью.",
         "Razvedkachi kechasi qaytdi."
@@ -1657,6 +1706,7 @@
       "g": "f",
       "st": "разве́дка",
       "tr": "razvedka",
+      "en": "intelligence, reconnaissance",
       "a1": [
         "Он работает в разведке.",
         "U razvedkada ishlaydi."
@@ -1690,6 +1740,7 @@
       "g": "m",
       "st": "сна́йпер",
       "tr": "snayper, merganchi",
+      "en": "sniper",
       "a1": [
         "Снайпер хорошо стреляет.",
         "Snayper yaxshi otadi."
@@ -1723,6 +1774,7 @@
       "g": "m",
       "st": "бое́ц",
       "tr": "jangchi",
+      "en": "fighter",
       "a1": [
         "Боец готов к бою.",
         "Jangchi jangga tayyor."
@@ -1758,6 +1810,7 @@
       "g": "m",
       "st": "часово́й",
       "tr": "soqchi",
+      "en": "sentry",
       "a1": [
         "Часовой стоит у двери.",
         "Soqchi eshik oldida turibdi."
@@ -1791,6 +1844,7 @@
       "g": "m",
       "st": "карау́л",
       "tr": "qorovul, soqchilik",
+      "en": "guard (duty)",
       "a1": [
         "Солдаты стоят в карауле.",
         "Askarlar qorovulda turishibdi."
@@ -1824,6 +1878,7 @@
       "g": "f",
       "st": "каза́рма",
       "tr": "kazarma",
+      "en": "barracks",
       "a1": [
         "Солдаты живут в казарме.",
         "Askarlar kazarmada yashaydi."
@@ -1857,6 +1912,7 @@
       "g": "m",
       "st": "штаб",
       "tr": "shtab",
+      "en": "headquarters",
       "a1": [
         "Командир сейчас в штабе.",
         "Komandir hozir shtabda."
@@ -1890,6 +1946,7 @@
       "g": "f",
       "st": "ба́за",
       "tr": "baza",
+      "en": "base",
       "a1": [
         "Военная база далеко.",
         "Harbiy baza uzoqda."
@@ -1923,6 +1980,7 @@
       "g": "m",
       "st": "полк",
       "tr": "polk",
+      "en": "regiment",
       "a1": [
         "Наш полк ушёл на фронт.",
         "Bizning polkimiz frontga ketdi."
@@ -1956,6 +2014,7 @@
       "g": "f",
       "st": "ро́та",
       "tr": "rota",
+      "en": "company",
       "a1": [
         "В роте сто солдат.",
         "Rotada yuzta askar bor."
@@ -1989,6 +2048,7 @@
       "g": "m",
       "st": "взвод",
       "tr": "vzvod",
+      "en": "platoon",
       "a1": [
         "Взвод идёт на учения.",
         "Vzvod mashg'ulotga ketyapti."
@@ -2022,6 +2082,7 @@
       "g": "m",
       "st": "батальо́н",
       "tr": "batalyon",
+      "en": "battalion",
       "a1": [
         "Батальон стоит у реки.",
         "Batalyon daryo bo'yida turibdi."
@@ -2055,6 +2116,7 @@
       "g": "m",
       "st": "отря́д",
       "tr": "otryad, guruh",
+      "en": "detachment, squad",
       "a1": [
         "Отряд вошёл в лес.",
         "Otryad o'rmonga kirdi."
@@ -2088,6 +2150,7 @@
       "g": "pl",
       "st": "уче́ния",
       "tr": "harbiy mashg'ulotlar",
+      "en": "military exercises",
       "a1": [
         "Завтра у нас учения.",
         "Ertaga bizda harbiy mashg'ulotlar bor."
@@ -2121,6 +2184,7 @@
       "g": "f",
       "st": "прися́га",
       "tr": "qasamyod",
+      "en": "oath",
       "a1": [
         "Сегодня солдаты дают присягу.",
         "Bugun askarlar qasamyod qiladilar."
@@ -2154,6 +2218,7 @@
       "g": "f",
       "st": "дисципли́на",
       "tr": "intizom",
+      "en": "discipline",
       "a1": [
         "В армии строгая дисциплина.",
         "Armiyada qattiq intizom bor."
@@ -2187,6 +2252,7 @@
       "g": "m",
       "st": "призы́в",
       "tr": "chaqiruv",
+      "en": "draft, conscription",
       "a1": [
         "Весной начался призыв.",
         "Bahorda chaqiruv boshlandi."
@@ -2220,6 +2286,7 @@
       "g": "m",
       "st": "призывни́к",
       "tr": "chaqiriluvchi",
+      "en": "conscript",
       "a1": [
         "Призывник пришёл в военкомат.",
         "Chaqiriluvchi harbiy komissariatga keldi."
@@ -2253,6 +2320,7 @@
       "g": "m",
       "st": "военкома́т",
       "tr": "harbiy komissariat",
+      "en": "military enlistment office",
       "a1": [
         "Брат пошёл в военкомат.",
         "Akam harbiy komissariatga bordi."
@@ -2286,6 +2354,7 @@
       "g": "m",
       "st": "новобра́нец",
       "tr": "yangi askar",
+      "en": "recruit",
       "a1": [
         "Новобранцы учатся стрелять.",
         "Yangi askarlar otishni o'rganishyapti."
@@ -2319,6 +2388,7 @@
       "g": "m",
       "st": "ветера́н",
       "tr": "faxriy",
+      "en": "veteran",
       "a1": [
         "Ветеран рассказал о войне.",
         "Faxriy urush haqida gapirib berdi."
@@ -2352,6 +2422,7 @@
       "g": "m",
       "st": "о́рден",
       "tr": "orden",
+      "en": "order, decoration",
       "a1": [
         "У дедушки есть орден.",
         "Bobomning ordeni bor."
@@ -2385,6 +2456,7 @@
       "g": "m",
       "st": "по́двиг",
       "tr": "qahramonlik",
+      "en": "heroic deed, feat",
       "a1": [
         "Это был настоящий подвиг.",
         "Bu haqiqiy qahramonlik edi."
@@ -2418,6 +2490,7 @@
       "g": "n",
       "st": "му́жество",
       "tr": "mardlik",
+      "en": "courage",
       "a1": [
         "Солдаты показали мужество.",
         "Askarlar mardlik ko'rsatdilar."
@@ -2453,6 +2526,7 @@
       "g": "f",
       "st": "хра́брость",
       "tr": "jasurlik",
+      "en": "bravery",
       "a1": [
         "Его храбрость всем известна.",
         "Uning jasurligi hammaga ma'lum."
@@ -2488,6 +2562,7 @@
       "g": "m",
       "st": "трус",
       "tr": "qo'rqoq",
+      "en": "coward",
       "a1": [
         "Он не трус.",
         "U qo'rqoq emas."
@@ -2523,6 +2598,7 @@
       "g": "m",
       "st": "плен",
       "tr": "asirlik",
+      "en": "captivity",
       "a1": [
         "Солдат был в плену.",
         "Askar asirlikda edi."
@@ -2556,6 +2632,7 @@
       "g": "m",
       "st": "пле́нный",
       "tr": "asir",
+      "en": "prisoner of war",
       "a1": [
         "Пленных отпустили домой.",
         "Asirlarni uyga qo'yib yuborishdi."
@@ -2589,6 +2666,7 @@
       "g": "n",
       "st": "ране́ние",
       "tr": "yara, jarohat",
+      "en": "wound",
       "a1": [
         "У него тяжёлое ранение.",
         "U og'ir yarador bo'lgan."
@@ -2622,6 +2700,7 @@
       "g": "n",
       "st": "зна́мя",
       "tr": "bayroq, tug'",
+      "en": "banner",
       "a1": [
         "Солдат несёт знамя.",
         "Askar bayroqni ko'tarib boryapti."
@@ -2657,6 +2736,7 @@
       "g": "n",
       "st": "переми́рие",
       "tr": "sulh",
+      "en": "truce, ceasefire",
       "a1": [
         "Стороны подписали перемирие.",
         "Tomonlar sulh imzoladi."
@@ -2689,6 +2769,7 @@
       "p": "phrase",
       "st": "ми́рное вре́мя",
       "tr": "tinchlik davri",
+      "en": "peacetime",
       "a1": [
         "В мирное время армия учится.",
         "Tinchlik davrida armiya o'qiydi."
@@ -2724,6 +2805,7 @@
       "g": "n",
       "st": "вооруже́ние",
       "tr": "qurol-yarog'",
+      "en": "weapons, armament",
       "a1": [
         "Армия получила новое вооружение.",
         "Armiya yangi qurol-yarog' oldi."
@@ -2758,6 +2840,7 @@
       "p": "adjective",
       "st": "арме́йский",
       "tr": "armiyaga oid, armiya",
+      "en": "army",
       "a1": [
         "У него армейская сумка.",
         "Uning armiya sumkasi bor."
@@ -2792,6 +2875,7 @@
       "p": "adjective",
       "st": "ми́рный",
       "tr": "tinch",
+      "en": "peaceful",
       "a1": [
         "Мы хотим мирной жизни.",
         "Biz tinch hayot xohlaymiz."
@@ -2826,6 +2910,7 @@
       "p": "adjective",
       "st": "вооружённый",
       "tr": "qurollangan",
+      "en": "armed",
       "a1": [
         "Солдаты были вооружены.",
         "Askarlar qurollangan edi."
@@ -2858,6 +2943,7 @@
       "p": "verb",
       "st": "воева́ть",
       "tr": "urushmoq, jang qilmoq",
+      "en": "to fight, to be at war",
       "a1": [
         "Дед воевал на фронте.",
         "Bobom frontda urushgan."
@@ -2909,6 +2995,7 @@
       "p": "verb",
       "st": "сража́ться",
       "tr": "jang qilmoq",
+      "en": "to fight, to battle",
       "a1": [
         "Солдаты храбро сражались.",
         "Askarlar jasorat bilan jang qildilar."
@@ -2962,6 +3049,7 @@
       "p": "verb",
       "st": "обороня́ть",
       "tr": "mudofaa qilmoq",
+      "en": "to defend",
       "a1": [
         "Солдаты обороняют город.",
         "Askarlar shaharni mudofaa qilyapti."
@@ -3017,6 +3105,7 @@
       "p": "verb",
       "st": "атакова́ть",
       "tr": "hujum qilmoq",
+      "en": "to attack",
       "a1": [
         "Танки атакуют врага.",
         "Tanklar dushmanga hujum qilyapti."
@@ -3070,6 +3159,7 @@
       "p": "verb",
       "st": "вы́стрелить",
       "tr": "o'q uzmoq",
+      "en": "to fire, to shoot",
       "a1": [
         "Он выстрелил один раз.",
         "U bir marta o'q uzdi."
@@ -3121,6 +3211,7 @@
       "p": "verb",
       "st": "прика́зывать",
       "tr": "buyurmoq, buyruq bermoq",
+      "en": "to order",
       "a1": [
         "Командир приказывает идти.",
         "Komandir yurishni buyuryapti."
@@ -3172,6 +3263,7 @@
       "p": "verb",
       "st": "отступа́ть",
       "tr": "chekinmoq",
+      "en": "to retreat",
       "a1": [
         "Враг отступает.",
         "Dushman chekinyapti."
@@ -3225,6 +3317,7 @@
       "p": "verb",
       "st": "отступи́ть",
       "tr": "chekinmoq",
+      "en": "to retreat",
       "a1": [
         "Армия отступила к реке.",
         "Armiya daryo tomon chekindi."
@@ -3276,6 +3369,7 @@
       "p": "verb",
       "st": "наступа́ть",
       "tr": "hujum qilmoq, oldinga siljimoq",
+      "en": "to advance",
       "a1": [
         "Армия наступает на запад.",
         "Armiya g'arbga qarab hujum qilyapti."
@@ -3329,6 +3423,7 @@
       "p": "verb",
       "st": "сда́ться",
       "tr": "taslim bo'lmoq",
+      "en": "to surrender",
       "a1": [
         "Враг сдался утром.",
         "Dushman ertalab taslim bo'ldi."
@@ -3380,6 +3475,7 @@
       "p": "verb",
       "st": "ра́нить",
       "tr": "yaralamoq",
+      "en": "to wound",
       "a1": [
         "Его ранили в бою.",
         "U jangda yaralandi."
@@ -3431,6 +3527,7 @@
       "p": "verb",
       "st": "марширова́ть",
       "tr": "saf bo'lib yurmoq",
+      "en": "to march",
       "a1": [
         "Солдаты маршируют на площади.",
         "Askarlar maydonda saf bo'lib yurishyapti."
@@ -3482,6 +3579,7 @@
       "p": "verb",
       "st": "отслужи́ть",
       "tr": "xizmatni o'tamoq",
+      "en": "to serve (one's term)",
       "a1": [
         "Брат отслужил в армии год.",
         "Akam armiyada bir yil xizmat qildi."

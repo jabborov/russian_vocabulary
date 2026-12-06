@@ -32,6 +32,7 @@
     --text: #E7E9EC;
     --muted: #8B93A1;
     --accent: #F2B84B;
+    --en: #FFFFFF;          /* English translation: white */
     --accent-dim: #7A6435;
     --shadow: rgba(0,0,0,0.35);
     --ok: #6CC08B;
@@ -44,6 +45,7 @@
     --text: #201D18;
     --muted: #6E6A62;
     --accent: #A8681B;
+    --en: #201D18;          /* English translation (white would not show on the light background) */
     --accent-dim: #E7D2AC;
     --shadow: rgba(32,29,24,0.08);
     --ok: #2F7D4F;
@@ -154,6 +156,7 @@
   .entry-forms{ font-size: 13px; color: var(--muted); }
   .entry-forms b{ font-weight: 600; color: var(--text); }
   .entry-forms .lbl{ font-style: normal; color: var(--accent); }
+  .entry-en{ font-size: 16px; font-weight: 500; color: var(--en); margin-bottom: 2px; }
   .entry-tr{ font-size: 15.5px; color: var(--accent); margin-bottom: 8px; }
   .entry-ex{ font-size: 14px; color: var(--muted); font-style: italic; }
   .entry-ex::before{ content: "“"; }
@@ -237,7 +240,7 @@
     <p id="topic-desc"></p>
     <div class="search-box">
       <span class="search-icon mono">/</span>
-      <input id="search" type="text" placeholder="Search Russian words or Uzbek translations..." autocomplete="off">
+      <input id="search" type="text" placeholder="Search Russian words, English or Uzbek translations..." autocomplete="off">
     </div>
   </div>
 </header>
@@ -516,7 +519,7 @@
   function render(filter){
     const q = norm((filter || '').trim());
     const filtered = data.words.filter(item =>
-      !q || norm(item.w).includes(q) || norm(item.tr).includes(q)
+      !q || norm(item.w).includes(q) || norm(item.tr).includes(q) || norm(item.en).includes(q)
     );
 
     entriesEl.innerHTML = '';
@@ -537,6 +540,7 @@
             ${isLastWord(item) ? '<span class="entry-last" title="Your Last word (opened by the Last word button on the main page)">⤓ Last word</span>' : ''}
             ${gramHTML(item)}${relatedHTML(item)}
           </div>
+          ${item.en ? `<div class="entry-en" lang="en">${item.en}</div>` : ''}
           <div class="entry-tr">${item.tr}</div>
           ${verbTableHTML(item)}
           ${exampleHTML(item)}

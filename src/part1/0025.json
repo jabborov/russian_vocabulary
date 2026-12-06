@@ -10,6 +10,7 @@
       "g": "m",
       "st": "банк",
       "tr": "bank",
+      "en": "bank",
       "a1": [
         "Я иду в банк.",
         "Men bankka ketyapman."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "ба́нковская ка́рта",
       "tr": "bank kartasi, plastik karta",
+      "en": "bank card",
       "a1": [
         "У меня есть банковская карта.",
         "Mening bank kartam bor."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "рубль",
       "tr": "rubl",
+      "en": "ruble",
       "a1": [
         "Это стоит сто рублей.",
         "Bu yuz rubl turadi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "до́ллар",
       "tr": "dollar",
+      "en": "dollar",
       "a1": [
         "У меня десять долларов.",
         "Menda o'n dollar bor."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "е́вро",
       "tr": "yevro",
+      "en": "euro",
       "a1": [
         "Сколько стоит один евро?",
         "Bir yevro qancha turadi?"
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "сум",
       "tr": "so'm",
+      "en": "sum (Uzbek currency)",
       "a1": [
         "Хлеб стоит пять тысяч сумов.",
         "Non besh ming so'm turadi."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "копе́йка",
       "tr": "tiyin (kopek)",
+      "en": "kopeck",
       "a1": [
         "У меня нет ни копейки.",
         "Menda bir tiyin ham yo'q."
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "моне́та",
       "tr": "tanga",
+      "en": "coin",
       "a1": [
         "Это старая монета.",
         "Bu eski tanga."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "купю́ра",
       "tr": "pul qog'ozi, kupyura",
+      "en": "banknote, bill",
       "a1": [
         "Это новая купюра.",
         "Bu yangi pul qog'ozi."
@@ -309,6 +318,7 @@
       "g": "pl",
       "st": "нали́чные",
       "tr": "naqd pul",
+      "en": "cash",
       "a1": [
         "У вас есть наличные?",
         "Sizda naqd pul bormi?"
@@ -342,6 +352,7 @@
       "g": "m",
       "st": "кошелёк",
       "tr": "hamyon",
+      "en": "wallet, purse",
       "a1": [
         "Мой кошелёк пустой.",
         "Mening hamyonim bo'sh."
@@ -375,6 +386,7 @@
       "g": "m",
       "st": "банкома́т",
       "tr": "bankomat",
+      "en": "ATM",
       "a1": [
         "Где здесь банкомат?",
         "Bu yerda bankomat qayerda?"
@@ -408,6 +420,7 @@
       "g": "m",
       "st": "креди́т",
       "tr": "kredit",
+      "en": "credit, loan",
       "a1": [
         "Брат взял кредит.",
         "Akam kredit oldi."
@@ -441,6 +454,7 @@
       "g": "m",
       "st": "долг",
       "tr": "qarz",
+      "en": "debt",
       "a1": [
         "У меня нет долгов.",
         "Mening qarzim yo'q."
@@ -474,6 +488,7 @@
       "g": "f",
       "st": "зарпла́та",
       "tr": "maosh, ish haqi",
+      "en": "salary, wages",
       "a1": [
         "У меня хорошая зарплата.",
         "Mening maoshim yaxshi."
@@ -507,6 +522,7 @@
       "g": "f",
       "st": "пе́нсия",
       "tr": "pensiya",
+      "en": "pension",
       "a1": [
         "Бабушка получает пенсию.",
         "Buvim pensiya oladi."
@@ -540,6 +556,7 @@
       "g": "f",
       "st": "стипе́ндия",
       "tr": "stipendiya",
+      "en": "scholarship, stipend",
       "a1": [
         "У студента маленькая стипендия.",
         "Talabaning stipendiyasi kichik."
@@ -573,6 +590,7 @@
       "g": "m",
       "st": "нало́г",
       "tr": "soliq",
+      "en": "tax",
       "a1": [
         "Мы платим налоги.",
         "Biz soliq to'laymiz."
@@ -606,6 +624,7 @@
       "g": "f",
       "st": "су́мма",
       "tr": "summa, miqdor",
+      "en": "sum, amount",
       "a1": [
         "Это большая сумма.",
         "Bu katta summa."
@@ -639,6 +658,7 @@
       "g": "m",
       "st": "перево́д",
       "tr": "pul o'tkazmasi",
+      "en": "money transfer",
       "a1": [
         "Я жду перевод.",
         "Men pul o'tkazmasini kutyapman."
@@ -672,6 +692,7 @@
       "g": "m",
       "st": "дохо́д",
       "tr": "daromad",
+      "en": "income",
       "a1": [
         "У него большой доход.",
         "Uning daromadi katta."
@@ -707,6 +728,7 @@
       "g": "f",
       "st": "копи́лка",
       "tr": "kopilka, pul yig'adigan quticha",
+      "en": "piggy bank",
       "a1": [
         "У ребёнка есть копилка.",
         "Bolaning kopilkasi bor."
@@ -740,6 +762,7 @@
       "g": "m",
       "st": "клие́нт",
       "tr": "mijoz",
+      "en": "client, customer",
       "a1": [
         "Клиент ждёт в банке.",
         "Mijoz bankda kutyapti."
@@ -773,6 +796,7 @@
       "g": "m",
       "st": "обме́н",
       "tr": "almashtirish (pul)",
+      "en": "exchange",
       "a1": [
         "Здесь есть обмен валюты?",
         "Bu yerda valyuta almashtirish bormi?"
@@ -806,6 +830,7 @@
       "g": "m",
       "st": "штраф",
       "tr": "jarima",
+      "en": "fine",
       "a1": [
         "Это большой штраф.",
         "Bu katta jarima."
@@ -839,6 +864,7 @@
       "g": "f",
       "st": "опла́та",
       "tr": "to'lov",
+      "en": "payment",
       "a1": [
         "Оплата картой, пожалуйста.",
         "To'lov karta orqali, iltimos."
@@ -872,6 +898,7 @@
       "g": "m",
       "st": "вклад",
       "tr": "omonat",
+      "en": "savings deposit",
       "a1": [
         "У мамы есть вклад в банке.",
         "Onamning bankda omonati bor."
@@ -905,6 +932,7 @@
       "g": "m",
       "st": "пин-ко́д",
       "tr": "PIN-kod",
+      "en": "PIN code",
       "a1": [
         "Я забыл пин-код.",
         "Men PIN-kodni unutdim."
@@ -938,6 +966,7 @@
       "g": "f",
       "st": "услу́га",
       "tr": "xizmat",
+      "en": "service",
       "a1": [
         "Это платная услуга.",
         "Bu pullik xizmat."
@@ -971,6 +1000,7 @@
       "g": "f",
       "st": "валю́та",
       "tr": "valyuta",
+      "en": "currency",
       "a1": [
         "Какая здесь валюта?",
         "Bu yerda qaysi valyuta?"
@@ -1003,6 +1033,7 @@
       "p": "adjective",
       "st": "ба́нковский",
       "tr": "bank (sifat), bankka oid",
+      "en": "bank, banking",
       "a1": [
         "Это мой банковский счёт.",
         "Bu mening bank hisobim."
@@ -1035,6 +1066,7 @@
       "p": "adjective",
       "st": "бога́тый",
       "tr": "boy",
+      "en": "rich",
       "a1": [
         "Он богатый человек.",
         "U boy odam."
@@ -1069,6 +1101,7 @@
       "p": "adjective",
       "st": "бе́дный",
       "tr": "kambag'al",
+      "en": "poor",
       "a1": [
         "Это бедная семья.",
         "Bu kambag'al oila."
@@ -1103,6 +1136,7 @@
       "p": "adjective",
       "st": "беспла́тный",
       "tr": "bepul",
+      "en": "free (of charge)",
       "a1": [
         "Здесь бесплатный интернет.",
         "Bu yerda bepul internet bor."
@@ -1137,6 +1171,7 @@
       "p": "adjective",
       "st": "пла́тный",
       "tr": "pullik",
+      "en": "paid",
       "a1": [
         "Это платная парковка.",
         "Bu pullik avtoturargoh."
@@ -1171,6 +1206,7 @@
       "p": "adjective",
       "st": "де́нежный",
       "tr": "pul (sifat), pulga oid",
+      "en": "money, monetary",
       "a1": [
         "Это денежный перевод.",
         "Bu pul o'tkazmasi."
@@ -1203,6 +1239,7 @@
       "p": "verb",
       "st": "копи́ть",
       "tr": "(pul) yig'moq, jamg'armoq",
+      "en": "to save up",
       "a1": [
         "Я коплю деньги.",
         "Men pul yig'yapman."
@@ -1256,6 +1293,7 @@
       "p": "verb",
       "st": "накопи́ть",
       "tr": "(pul) yig'ib qo'ymoq, jamg'armoq",
+      "en": "to save up",
       "a1": [
         "Я накопил на машину.",
         "Men mashinaga pul yig'dim."
@@ -1317,6 +1355,7 @@
       "p": "verb",
       "st": "тра́тить",
       "tr": "sarflamoq",
+      "en": "to spend",
       "a1": [
         "Ты много тратишь.",
         "Sen ko'p sarflaysan."
@@ -1371,6 +1410,7 @@
       "p": "verb",
       "st": "потра́тить",
       "tr": "sarflamoq",
+      "en": "to spend",
       "a1": [
         "Я потратил все деньги.",
         "Men hamma pulni sarfladim."
@@ -1422,6 +1462,7 @@
       "p": "verb",
       "st": "обменя́ть",
       "tr": "almashtirmoq",
+      "en": "to exchange",
       "a1": [
         "Я хочу обменять доллары.",
         "Men dollar almashtirmoqchiman."
@@ -1473,6 +1514,7 @@
       "p": "verb",
       "st": "снима́ть",
       "tr": "(pul) yechib olmoq",
+      "en": "to withdraw",
       "a1": [
         "Я снимаю деньги в банкомате.",
         "Men bankomatdan pul yechyapman."
@@ -1524,6 +1566,7 @@
       "p": "verb",
       "st": "снять",
       "tr": "(pul) yechib olmoq",
+      "en": "to withdraw",
       "a1": [
         "Мне надо снять деньги.",
         "Men pul yechib olishim kerak."
@@ -1575,6 +1618,7 @@
       "p": "verb",
       "st": "перевести́",
       "tr": "(pul) o'tkazmoq",
+      "en": "to transfer",
       "a1": [
         "Переведи мне деньги, пожалуйста.",
         "Menga pul o'tkazib yubor, iltimos."
@@ -1626,6 +1670,7 @@
       "p": "verb",
       "st": "занима́ть",
       "tr": "qarz olmoq",
+      "en": "to borrow",
       "a1": [
         "Я не занимаю деньги.",
         "Men qarz olmayman."
@@ -1677,6 +1722,7 @@
       "p": "verb",
       "st": "заня́ть",
       "tr": "qarz olmoq",
+      "en": "to borrow",
       "a1": [
         "Можно занять сто рублей?",
         "Yuz rubl qarz olsam bo'ladimi?"
@@ -1728,6 +1774,7 @@
       "p": "verb",
       "st": "зарабо́тать",
       "tr": "pul topmoq, ishlab topmoq",
+      "en": "to earn",
       "a1": [
         "Я заработал много денег.",
         "Men ko'p pul ishlab topdim."
@@ -1779,6 +1826,7 @@
       "p": "verb",
       "st": "эконо́мить",
       "tr": "tejamoq",
+      "en": "to economize, to save",
       "a1": [
         "Мы экономим деньги.",
         "Biz pulni tejayapmiz."
@@ -1832,6 +1880,7 @@
       "p": "verb",
       "st": "оплати́ть",
       "tr": "to'lamoq (biror narsa uchun)",
+      "en": "to pay (for)",
       "a1": [
         "Я оплатил телефон.",
         "Men telefon uchun to'ladim."
@@ -1883,6 +1932,7 @@
       "p": "verb",
       "st": "одолжи́ть",
       "tr": "qarzga bermoq",
+      "en": "to lend",
       "a1": [
         "Одолжи мне денег, пожалуйста.",
         "Menga qarzga pul berib tur, iltimos."
@@ -1935,6 +1985,7 @@
       "g": "f",
       "st": "креди́тная ка́рта",
       "tr": "kredit karta",
+      "en": "credit card",
       "a1": [
         "У меня есть кредитная карта.",
         "Menda kredit karta bor."
@@ -1968,6 +2019,7 @@
       "g": "m",
       "st": "ба́нковский счёт",
       "tr": "bank hisobi",
+      "en": "bank account",
       "a1": [
         "Я открыл банковский счёт.",
         "Men bank hisobi ochdim."
@@ -2001,6 +2053,7 @@
       "g": "m",
       "st": "оста́ток",
       "tr": "qoldiq",
+      "en": "balance, remainder",
       "a1": [
         "Какой остаток на карте?",
         "Kartada qancha qoldiq bor?"
@@ -2034,6 +2087,7 @@
       "g": "f",
       "st": "коми́ссия",
       "tr": "komissiya, xizmat haqi",
+      "en": "commission, fee",
       "a1": [
         "Банк берёт маленькую комиссию.",
         "Bank kichik komissiya oladi."
@@ -2067,6 +2121,7 @@
       "g": "f",
       "st": "ипоте́ка",
       "tr": "ipoteka",
+      "en": "mortgage",
       "a1": [
         "Они купили квартиру в ипотеку.",
         "Ular kvartirani ipotekaga sotib oldilar."
@@ -2100,6 +2155,7 @@
       "g": "m",
       "st": "заём",
       "tr": "qarz, zayom",
+      "en": "loan",
       "a1": [
         "Банк дал ему заём.",
         "Bank unga qarz berdi."
@@ -2135,6 +2191,7 @@
       "g": "pl",
       "st": "сбереже́ния",
       "tr": "jamg'arma",
+      "en": "savings",
       "a1": [
         "Все сбережения лежат в банке.",
         "Barcha jamg'armalar bankda turibdi."
@@ -2168,6 +2225,7 @@
       "g": "m",
       "st": "бюдже́т",
       "tr": "byudjet",
+      "en": "budget",
       "a1": [
         "У нас маленький бюджет.",
         "Bizning byudjetimiz kichik."
@@ -2201,6 +2259,7 @@
       "g": "m",
       "st": "расхо́д",
       "tr": "xarajat, sarf",
+      "en": "expense, expenditure",
       "a1": [
         "Это большой расход.",
         "Bu katta xarajat."
@@ -2236,6 +2295,7 @@
       "g": "f",
       "st": "ме́лочь",
       "tr": "mayda pul, chaqa",
+      "en": "small change",
       "a1": [
         "У вас есть мелочь?",
         "Sizda mayda pul bormi?"
@@ -2269,6 +2329,7 @@
       "g": "m",
       "st": "сейф",
       "tr": "seyf",
+      "en": "safe",
       "a1": [
         "Деньги лежат в сейфе.",
         "Pul seyfda turibdi."
@@ -2302,6 +2363,7 @@
       "g": "m",
       "st": "обме́нный пункт",
       "tr": "valyuta ayirboshlash shoxobchasi",
+      "en": "currency exchange office",
       "a1": [
         "Обменный пункт рядом с банком.",
         "Ayirboshlash shoxobchasi bank yonida."
@@ -2335,6 +2397,7 @@
       "g": "m",
       "st": "курс валю́т",
       "tr": "valyuta kursi",
+      "en": "exchange rate",
       "a1": [
         "Сегодня хороший курс валют.",
         "Bugun valyuta kursi yaxshi."
@@ -2368,6 +2431,7 @@
       "g": "f",
       "st": "вы́писка",
       "tr": "hisob ko'chirmasi",
+      "en": "bank statement",
       "a1": [
         "Мне нужна выписка из банка.",
         "Menga bankdan hisob ko'chirmasi kerak."
@@ -2401,6 +2465,7 @@
       "g": "m",
       "st": "платёж",
       "tr": "to'lov",
+      "en": "payment (installment)",
       "a1": [
         "Платёж прошёл успешно.",
         "To'lov muvaffaqiyatli o'tdi."
@@ -2436,6 +2501,7 @@
       "g": "m",
       "st": "взнос",
       "tr": "badal, to'lov",
+      "en": "contribution, fee",
       "a1": [
         "Первый взнос — сто долларов.",
         "Birinchi badal yuz dollar."
@@ -2469,6 +2535,7 @@
       "g": "m",
       "st": "депози́т",
       "tr": "depozit, omonat",
+      "en": "deposit",
       "a1": [
         "Я положил деньги на депозит.",
         "Men pulni depozitga qo'ydim."
@@ -2504,6 +2571,7 @@
       "g": "m",
       "st": "кешбэ́к",
       "tr": "keshbek",
+      "en": "cashback",
       "a1": [
         "Эта карта даёт кешбэк.",
         "Bu karta keshbek beradi."
@@ -2537,6 +2605,7 @@
       "g": "m",
       "st": "должни́к",
       "tr": "qarzdor",
+      "en": "debtor",
       "a1": [
         "Он мой должник.",
         "U mening qarzdorim."
@@ -2570,6 +2639,7 @@
       "g": "pl",
       "st": "фина́нсы",
       "tr": "moliya",
+      "en": "finance",
       "a1": [
         "Она хорошо знает финансы.",
         "U moliyani yaxshi biladi."
@@ -2603,6 +2673,7 @@
       "g": "m",
       "st": "лими́т",
       "tr": "limit, chegara",
+      "en": "limit",
       "a1": [
         "На карте есть лимит.",
         "Kartada limit bor."
@@ -2636,6 +2707,7 @@
       "g": "n",
       "st": "бога́тство",
       "tr": "boylik",
+      "en": "wealth",
       "a1": [
         "Здоровье — главное богатство.",
         "Sog'liq — eng katta boylik."
@@ -2671,6 +2743,7 @@
       "g": "f",
       "st": "бе́дность",
       "tr": "kambag'allik",
+      "en": "poverty",
       "a1": [
         "Они жили в бедности.",
         "Ular kambag'allikda yashadilar."
@@ -2706,6 +2779,7 @@
       "g": "m",
       "st": "ни́щий",
       "tr": "gado, tilanchi",
+      "en": "beggar",
       "a1": [
         "Нищий просит деньги.",
         "Gado pul so'rayapti."
@@ -2741,6 +2815,7 @@
       "g": "m",
       "st": "бога́ч",
       "tr": "boy odam",
+      "en": "rich man",
       "a1": [
         "Он стал богачом.",
         "U boy odamga aylandi."
@@ -2776,6 +2851,7 @@
       "g": "m",
       "st": "миллионе́р",
       "tr": "millioner",
+      "en": "millionaire",
       "a1": [
         "Мой сосед — миллионер.",
         "Mening qo'shnim millioner."
@@ -2809,6 +2885,7 @@
       "g": "f",
       "st": "пре́мия",
       "tr": "mukofot puli, premiya",
+      "en": "bonus",
       "a1": [
         "Я получил премию.",
         "Men mukofot puli oldim."
@@ -2842,6 +2919,7 @@
       "g": "m",
       "st": "ава́нс",
       "tr": "avans, bo'nak",
+      "en": "advance (payment)",
       "a1": [
         "Завтра нам дадут аванс.",
         "Ertaga bizga avans berishadi."
@@ -2875,6 +2953,7 @@
       "g": "n",
       "st": "посо́бие",
       "tr": "nafaqa",
+      "en": "allowance, benefit",
       "a1": [
         "Она получает пособие.",
         "U nafaqa oladi."
@@ -2908,6 +2987,7 @@
       "g": "m",
       "st": "термина́л",
       "tr": "terminal",
+      "en": "terminal",
       "a1": [
         "Платите картой через терминал.",
         "Karta bilan terminal orqali to'lang."
@@ -2941,6 +3021,7 @@
       "g": "f",
       "st": "сто́имость",
       "tr": "qiymat, narx",
+      "en": "cost, price",
       "a1": [
         "Какая стоимость услуги?",
         "Xizmat narxi qancha?"
@@ -2975,6 +3056,7 @@
       "p": "adjective",
       "st": "фина́нсовый",
       "tr": "moliyaviy",
+      "en": "financial",
       "a1": [
         "У него финансовые проблемы.",
         "Uning moliyaviy muammolari bor."
@@ -3007,6 +3089,7 @@
       "p": "adjective",
       "st": "безнали́чный",
       "tr": "naqd pulsiz",
+      "en": "cashless, non-cash",
       "a1": [
         "Я люблю безналичную оплату.",
         "Men naqd pulsiz to'lovni yoqtiraman."
@@ -3039,6 +3122,7 @@
       "p": "adjective",
       "st": "фальши́вый",
       "tr": "qalbaki, soxta",
+      "en": "counterfeit, fake",
       "a1": [
         "Это фальшивая купюра.",
         "Bu qalbaki kupyura."
@@ -3071,6 +3155,7 @@
       "p": "adjective",
       "st": "валю́тный",
       "tr": "valyuta ...i",
+      "en": "currency, foreign exchange",
       "a1": [
         "Я открыл валютный счёт.",
         "Men valyuta hisobi ochdim."
@@ -3103,6 +3188,7 @@
       "p": "adverb",
       "st": "беспла́тно",
       "tr": "bepul",
+      "en": "for free",
       "a1": [
         "Вход в музей бесплатно.",
         "Muzeyga kirish bepul."
@@ -3137,6 +3223,7 @@
       "p": "adverb",
       "st": "пла́тно",
       "tr": "pullik, pulga",
+      "en": "for a fee",
       "a1": [
         "Здесь всё платно.",
         "Bu yerda hamma narsa pullik."
@@ -3171,6 +3258,7 @@
       "p": "verb",
       "st": "разменя́ть",
       "tr": "maydalamoq (pulni)",
+      "en": "to change (money into smaller bills)",
       "a1": [
         "Я разменял тысячу рублей.",
         "Men ming rublni maydaladim."
@@ -3222,6 +3310,7 @@
       "p": "verb",
       "st": "пересчита́ть",
       "tr": "qayta sanamoq",
+      "en": "to recount, to count",
       "a1": [
         "Кассир пересчитал деньги.",
         "Kassir pulni qayta sanadi."
@@ -3273,6 +3362,7 @@
       "p": "verb",
       "st": "дорожа́ть",
       "tr": "qimmatlashmoq",
+      "en": "to go up in price",
       "a1": [
         "Продукты дорожают каждый год.",
         "Oziq-ovqat har yili qimmatlashyapti."
@@ -3326,6 +3416,7 @@
       "p": "verb",
       "st": "подорожа́ть",
       "tr": "qimmatlashmoq",
+      "en": "to go up in price",
       "a1": [
         "Бензин опять подорожал.",
         "Benzin yana qimmatlashdi."
@@ -3377,6 +3468,7 @@
       "p": "verb",
       "st": "попо́лнить",
       "tr": "to'ldirmoq (hisobni)",
+      "en": "to top up",
       "a1": [
         "Я пополнил баланс телефона.",
         "Men telefon balansini to'ldirdim."
@@ -3428,6 +3520,7 @@
       "p": "verb",
       "st": "пополня́ть",
       "tr": "to'ldirmoq (hisobni)",
+      "en": "to top up",
       "a1": [
         "Он пополняет карту в банкомате.",
         "U kartani bankomatda to'ldiryapti."
@@ -3479,6 +3572,7 @@
       "p": "verb",
       "st": "сэконо́мить",
       "tr": "tejamoq",
+      "en": "to economize, to save",
       "a1": [
         "Мы сэкономили много денег.",
         "Biz ko'p pul tejadik."
@@ -3532,6 +3626,7 @@
       "p": "verb",
       "st": "ода́лживать",
       "tr": "qarz bermoq",
+      "en": "to lend",
       "a1": [
         "Он часто одалживает деньги друзьям.",
         "U do'stlariga tez-tez qarz beradi."
@@ -3583,6 +3678,7 @@
       "p": "verb",
       "st": "опла́чивать",
       "tr": "to'lamoq",
+      "en": "to pay (for)",
       "a1": [
         "Я оплачиваю счёт картой.",
         "Men hisobni karta bilan to'layapman."
@@ -3634,6 +3730,7 @@
       "p": "verb",
       "st": "распла́чиваться",
       "tr": "hisob-kitob qilmoq, to'lamoq",
+      "en": "to pay, to settle up",
       "a1": [
         "Мы расплачиваемся наличными.",
         "Biz naqd pul bilan to'layapmiz."
@@ -3685,6 +3782,7 @@
       "p": "verb",
       "st": "расплати́ться",
       "tr": "hisob-kitob qilmoq, to'lamoq",
+      "en": "to pay, to settle up",
       "a1": [
         "Он расплатился картой.",
         "U karta bilan to'ladi."
@@ -3736,6 +3834,7 @@
       "p": "verb",
       "st": "погаси́ть",
       "tr": "to'lab yopmoq (qarzni)",
+      "en": "to pay off (a debt)",
       "a1": [
         "Я погасил кредит.",
         "Men kreditni to'lab yopdim."
@@ -3787,6 +3886,7 @@
       "p": "verb",
       "st": "откла́дывать",
       "tr": "yig'ib qo'ymoq (pul)",
+      "en": "to put aside",
       "a1": [
         "Я откладываю деньги на машину.",
         "Men mashina uchun pul yig'ib qo'yyapman."
@@ -3838,6 +3938,7 @@
       "p": "verb",
       "st": "отложи́ть",
       "tr": "yig'ib qo'ymoq (pul)",
+      "en": "to put aside",
       "a1": [
         "Она отложила немного денег.",
         "U biroz pul yig'ib qo'ydi."
@@ -3890,18 +3991,21 @@
       "p": "noun",
       "st": "банкно́та",
       "tr": "banknota",
+      "en": "banknote",
       "g": "f"
     },
     "расход": {
       "p": "noun",
       "st": "расхо́д",
       "tr": "xarajat",
+      "en": "expense, expenditure",
       "g": "m"
     },
     "дешеветь": {
       "p": "verb",
       "st": "дешеве́ть",
-      "tr": "arzonlashmoq"
+      "tr": "arzonlashmoq",
+      "en": "to become cheaper"
     }
   }
 }

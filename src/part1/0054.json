@@ -10,6 +10,7 @@
       "g": "n",
       "st": "пра́во",
       "tr": "huquq",
+      "en": "right",
       "a1": [
         "Каждый человек имеет право на образование.",
         "Har bir inson ta'lim olish huquqiga ega."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "судья́",
       "tr": "sudya",
+      "en": "judge",
       "a1": [
         "Судья читает документы.",
         "Sudya hujjatlarni o'qiyapti."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "адвока́т",
       "tr": "advokat",
+      "en": "lawyer, attorney",
       "a1": [
         "Мне нужен адвокат.",
         "Menga advokat kerak."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "прокуро́р",
       "tr": "prokuror",
+      "en": "prosecutor",
       "a1": [
         "Прокурор задал вопрос.",
         "Prokuror savol berdi."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "сле́дователь",
       "tr": "tergovchi",
+      "en": "investigator",
       "a1": [
         "Следователь ищет улики.",
         "Tergovchi dalillarni qidiryapti."
@@ -175,6 +180,7 @@
       "g": "n",
       "st": "преступле́ние",
       "tr": "jinoyat",
+      "en": "crime",
       "a1": [
         "Это серьёзное преступление.",
         "Bu jiddiy jinoyat."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "престу́пность",
       "tr": "jinoyatchilik",
+      "en": "crime (rate), criminality",
       "a1": [
         "В городе мало преступности.",
         "Shaharda jinoyatchilik kam."
@@ -241,6 +248,7 @@
       "g": "n",
       "st": "правонаруше́ние",
       "tr": "huquqbuzarlik",
+      "en": "offense, violation",
       "a1": [
         "Это небольшое правонарушение.",
         "Bu kichik huquqbuzarlik."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "наруши́тель",
       "tr": "qoidabuzar",
+      "en": "offender, violator",
       "a1": [
         "Нарушитель заплатил штраф.",
         "Qoidabuzar jarima to'ladi."
@@ -307,6 +316,7 @@
       "g": "n",
       "st": "наказа́ние",
       "tr": "jazo",
+      "en": "punishment",
       "a1": [
         "Наказание было строгим.",
         "Jazo qattiq edi."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "аре́ст",
       "tr": "hibs, qamoqqa olish",
+      "en": "arrest",
       "a1": [
         "Арест был утром.",
         "Hibs ertalab bo'ldi."
@@ -373,6 +384,7 @@
       "g": "n",
       "st": "обвине́ние",
       "tr": "ayblov",
+      "en": "accusation, charge",
       "a1": [
         "Это ложное обвинение.",
         "Bu yolg'on ayblov."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "обвиня́емый",
       "tr": "ayblanuvchi",
+      "en": "the accused",
       "a1": [
         "Обвиняемый молчит.",
         "Ayblanuvchi jim turibdi."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "подсуди́мый",
       "tr": "sudlanuvchi",
+      "en": "defendant",
       "a1": [
         "Подсудимый встал.",
         "Sudlanuvchi o'rnidan turdi."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "подозрева́емый",
       "tr": "gumondor",
+      "en": "suspect",
       "a1": [
         "Полиция нашла подозреваемого.",
         "Politsiya gumondorni topdi."
@@ -505,6 +520,7 @@
       "g": "n",
       "st": "подозре́ние",
       "tr": "shubha, gumon",
+      "en": "suspicion",
       "a1": [
         "У меня есть подозрение.",
         "Menda shubha bor."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "вина́",
       "tr": "ayb",
+      "en": "guilt, fault",
       "a1": [
         "Это не моя вина.",
         "Bu mening aybim emas."
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "пригово́р",
       "tr": "hukm",
+      "en": "sentence, verdict",
       "a1": [
         "Судья прочитал приговор.",
         "Sudya hukmni o'qidi."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "заключённый",
       "tr": "mahbus",
+      "en": "prisoner",
       "a1": [
         "Заключённый сидит в тюрьме.",
         "Mahbus qamoqxonada o'tiribdi."
@@ -637,6 +656,7 @@
       "g": "n",
       "st": "заключе́ние",
       "tr": "qamoq, ozodlikdan mahrum qilish",
+      "en": "imprisonment",
       "a1": [
         "Он получил пять лет заключения.",
         "U besh yil qamoq jazosi oldi."
@@ -670,6 +690,7 @@
       "g": "f",
       "st": "ули́ка",
       "tr": "ashyoviy dalil",
+      "en": "piece of evidence",
       "a1": [
         "Это главная улика.",
         "Bu asosiy ashyoviy dalil."
@@ -703,6 +724,7 @@
       "g": "n",
       "st": "а́либи",
       "tr": "alibi",
+      "en": "alibi",
       "a1": [
         "У него есть алиби.",
         "Uning alibisi bor."
@@ -736,6 +758,7 @@
       "g": "f",
       "st": "защи́та",
       "tr": "himoya",
+      "en": "defense",
       "a1": [
         "Адвокат — это защита.",
         "Advokat — bu himoya."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "защи́тник",
       "tr": "himoyachi",
+      "en": "defense lawyer",
       "a1": [
         "Защитник говорит с судьёй.",
         "Himoyachi sudya bilan gaplashyapti."
@@ -802,6 +826,7 @@
       "g": "pl",
       "st": "прися́жные",
       "tr": "sud maslahatchilari, prisyajniylar",
+      "en": "jury",
       "a1": [
         "Присяжные слушают свидетеля.",
         "Prisyajniylar guvohni tinglayapti."
@@ -835,6 +860,7 @@
       "g": "m",
       "st": "запре́т",
       "tr": "taqiq",
+      "en": "ban, prohibition",
       "a1": [
         "Это новый запрет.",
         "Bu yangi taqiq."
@@ -870,6 +896,7 @@
       "g": "n",
       "st": "уби́йство",
       "tr": "qotillik",
+      "en": "murder",
       "a1": [
         "Это было убийство.",
         "Bu qotillik edi."
@@ -903,6 +930,7 @@
       "g": "m",
       "st": "уби́йца",
       "tr": "qotil",
+      "en": "murderer, killer",
       "a1": [
         "Убийца в тюрьме.",
         "Qotil qamoqxonada."
@@ -936,6 +964,7 @@
       "g": "m",
       "st": "моше́нник",
       "tr": "firibgar",
+      "en": "fraudster, swindler",
       "a1": [
         "Он настоящий мошенник.",
         "U haqiqiy firibgar."
@@ -969,6 +998,7 @@
       "g": "n",
       "st": "моше́нничество",
       "tr": "firibgarlik",
+      "en": "fraud",
       "a1": [
         "Это мошенничество!",
         "Bu firibgarlik!"
@@ -1002,6 +1032,7 @@
       "g": "f",
       "st": "взя́тка",
       "tr": "pora",
+      "en": "bribe",
       "a1": [
         "Он не берёт взятки.",
         "U pora olmaydi."
@@ -1035,6 +1066,7 @@
       "g": "f",
       "st": "корру́пция",
       "tr": "korrupsiya",
+      "en": "corruption",
       "a1": [
         "Коррупция — большая проблема.",
         "Korrupsiya — katta muammo."
@@ -1068,6 +1100,7 @@
       "g": "pl",
       "st": "нарко́тики",
       "tr": "giyohvand moddalar",
+      "en": "drugs",
       "a1": [
         "Наркотики — это опасно.",
         "Giyohvand moddalar xavfli."
@@ -1101,6 +1134,7 @@
       "g": "pl",
       "st": "показа́ния",
       "tr": "ko'rsatmalar",
+      "en": "testimony",
       "a1": [
         "Свидетель дал показания.",
         "Guvoh ko'rsatma berdi."
@@ -1134,6 +1168,7 @@
       "g": "m",
       "st": "допро́с",
       "tr": "so'roq",
+      "en": "interrogation",
       "a1": [
         "Допрос был долгим.",
         "So'roq uzoq davom etdi."
@@ -1167,6 +1202,7 @@
       "g": "m",
       "st": "ко́декс",
       "tr": "kodeks",
+      "en": "code (of laws)",
       "a1": [
         "Это Уголовный кодекс.",
         "Bu Jinoyat kodeksi."
@@ -1200,6 +1236,7 @@
       "g": "m",
       "st": "потерпе́вший",
       "tr": "jabrlanuvchi",
+      "en": "victim",
       "a1": [
         "Потерпевший рассказал всё.",
         "Jabrlanuvchi hammasini aytib berdi."
@@ -1233,6 +1270,7 @@
       "g": "n",
       "st": "похище́ние",
       "tr": "o'g'irlab ketish",
+      "en": "kidnapping",
       "a1": [
         "Это похищение ребёнка.",
         "Bu bolani o'g'irlab ketish."
@@ -1266,6 +1304,7 @@
       "g": "n",
       "st": "наси́лие",
       "tr": "zo'ravonlik",
+      "en": "violence",
       "a1": [
         "Насилие — это преступление.",
         "Zo'ravonlik — bu jinoyat."
@@ -1299,6 +1338,7 @@
       "g": "f",
       "st": "со́бственность",
       "tr": "mulk",
+      "en": "property, ownership",
       "a1": [
         "Это частная собственность.",
         "Bu xususiy mulk."
@@ -1332,6 +1372,7 @@
       "g": "n",
       "st": "иму́щество",
       "tr": "mol-mulk",
+      "en": "belongings, assets",
       "a1": [
         "Это моё имущество.",
         "Bu mening mol-mulkim."
@@ -1365,6 +1406,7 @@
       "g": "n",
       "st": "насле́дство",
       "tr": "meros",
+      "en": "inheritance",
       "a1": [
         "Он получил наследство.",
         "U meros oldi."
@@ -1398,6 +1440,7 @@
       "g": "n",
       "st": "завеща́ние",
       "tr": "vasiyatnoma",
+      "en": "will, testament",
       "a1": [
         "Дед написал завещание.",
         "Bobom vasiyatnoma yozdi."
@@ -1431,6 +1474,7 @@
       "g": "f",
       "st": "лице́нзия",
       "tr": "litsenziya",
+      "en": "license",
       "a1": [
         "У фирмы есть лицензия.",
         "Firmaning litsenziyasi bor."
@@ -1464,6 +1508,7 @@
       "g": "f",
       "st": "апелля́ция",
       "tr": "apellyatsiya, shikoyat",
+      "en": "appeal",
       "a1": [
         "Адвокат подал апелляцию.",
         "Advokat apellyatsiya berdi."
@@ -1497,6 +1542,7 @@
       "g": "f",
       "st": "юсти́ция",
       "tr": "adliya",
+      "en": "justice (ministry)",
       "a1": [
         "Он работает в министерстве юстиции.",
         "U adliya vazirligida ishlaydi."
@@ -1530,6 +1576,7 @@
       "g": "n",
       "st": "правосу́дие",
       "tr": "odil sudlov",
+      "en": "justice",
       "a1": [
         "Мы верим в правосудие.",
         "Biz odil sudlovga ishonamiz."
@@ -1563,6 +1610,7 @@
       "g": "m",
       "st": "зало́г",
       "tr": "garov",
+      "en": "bail",
       "a1": [
         "Он заплатил залог.",
         "U garov puli to'ladi."
@@ -1596,6 +1644,7 @@
       "g": "n",
       "st": "законода́тельство",
       "tr": "qonunchilik",
+      "en": "legislation",
       "a1": [
         "Законодательство меняется.",
         "Qonunchilik o'zgaryapti."
@@ -1629,6 +1678,7 @@
       "g": "m",
       "st": "о́быск",
       "tr": "tintuv",
+      "en": "search (by police)",
       "a1": [
         "Полиция провела обыск.",
         "Politsiya tintuv o'tkazdi."
@@ -1662,6 +1712,7 @@
       "g": "n",
       "st": "призна́ние",
       "tr": "iqror, tan olish",
+      "en": "confession",
       "a1": [
         "Это его признание.",
         "Bu uning iqrori."
@@ -1694,6 +1745,7 @@
       "p": "adjective",
       "st": "пожи́зненный",
       "tr": "umrbod",
+      "en": "life (sentence), lifelong",
       "a1": [
         "Он получил пожизненный срок.",
         "U umrbod qamoq jazosi oldi."
@@ -1726,6 +1778,7 @@
       "p": "verb",
       "st": "оправда́ть",
       "tr": "oqlamoq",
+      "en": "to acquit",
       "a1": [
         "Суд оправдал её.",
         "Sud uni oqladi."
@@ -1777,6 +1830,7 @@
       "p": "phrase",
       "st": "зал суда́",
       "tr": "sud zali",
+      "en": "courtroom",
       "a1": [
         "Мы вошли в зал суда.",
         "Biz sud zaliga kirdik."
@@ -1809,6 +1863,7 @@
       "p": "phrase",
       "st": "уголо́вное де́ло",
       "tr": "jinoyat ishi",
+      "en": "criminal case",
       "a1": [
         "Открыли уголовное дело.",
         "Jinoyat ishi ochildi."
@@ -1841,6 +1896,7 @@
       "p": "phrase",
       "st": "права́ челове́ка",
       "tr": "inson huquqlari",
+      "en": "human rights",
       "a1": [
         "Мы защищаем права человека.",
         "Biz inson huquqlarini himoya qilamiz."
@@ -1873,6 +1929,7 @@
       "p": "phrase",
       "st": "суде́бный проце́сс",
       "tr": "sud jarayoni",
+      "en": "trial",
       "a1": [
         "Судебный процесс начался.",
         "Sud jarayoni boshlandi."
@@ -1905,6 +1962,7 @@
       "p": "phrase",
       "st": "отпеча́тки па́льцев",
       "tr": "barmoq izlari",
+      "en": "fingerprints",
       "a1": [
         "На столе отпечатки пальцев.",
         "Stolda barmoq izlari bor."
@@ -1937,6 +1995,7 @@
       "p": "adjective",
       "st": "зако́нный",
       "tr": "qonuniy",
+      "en": "legal, lawful",
       "a1": [
         "Это законный бизнес.",
         "Bu qonuniy biznes."
@@ -1971,6 +2030,7 @@
       "p": "adjective",
       "st": "незако́нный",
       "tr": "noqonuniy",
+      "en": "illegal",
       "a1": [
         "Это незаконная работа.",
         "Bu noqonuniy ish."
@@ -2005,6 +2065,7 @@
       "p": "adjective",
       "st": "вино́вный",
       "tr": "aybdor",
+      "en": "guilty",
       "a1": [
         "Виновный человек сидит в тюрьме.",
         "Aybdor odam qamoqda o'tiribdi."
@@ -2039,6 +2100,7 @@
       "p": "adjective",
       "st": "невино́вный",
       "tr": "aybsiz",
+      "en": "innocent",
       "a1": [
         "Невиновного человека отпустили.",
         "Aybsiz odamni qo'yib yuborishdi."
@@ -2073,6 +2135,7 @@
       "p": "adjective",
       "st": "суде́бный",
       "tr": "sud(ga oid)",
+      "en": "judicial, court",
       "a1": [
         "Это судебное решение.",
         "Bu sud qarori."
@@ -2105,6 +2168,7 @@
       "p": "adjective",
       "st": "юриди́ческий",
       "tr": "yuridik, huquqiy",
+      "en": "legal",
       "a1": [
         "Мне нужна юридическая помощь.",
         "Menga yuridik yordam kerak."
@@ -2137,6 +2201,7 @@
       "p": "adjective",
       "st": "уголо́вный",
       "tr": "jinoiy",
+      "en": "criminal",
       "a1": [
         "Это уголовное преступление.",
         "Bu jinoiy qilmish."
@@ -2169,6 +2234,7 @@
       "p": "adjective",
       "st": "запрещённый",
       "tr": "taqiqlangan",
+      "en": "forbidden, banned",
       "a1": [
         "Это запрещённый товар.",
         "Bu taqiqlangan tovar."
@@ -2201,6 +2267,7 @@
       "p": "adverb",
       "st": "запрещено́",
       "tr": "man etiladi, taqiqlangan",
+      "en": "forbidden, prohibited",
       "a1": [
         "Здесь курить запрещено.",
         "Bu yerda chekish man etiladi."
@@ -2235,6 +2302,7 @@
       "p": "adverb",
       "st": "разрешено́",
       "tr": "ruxsat etiladi",
+      "en": "allowed, permitted",
       "a1": [
         "Здесь купаться разрешено.",
         "Bu yerda cho'milishga ruxsat etilgan."
@@ -2269,6 +2337,7 @@
       "p": "verb",
       "st": "суди́ть",
       "tr": "sud qilmoq, hukm qilmoq",
+      "en": "to try (in court), to judge",
       "a1": [
         "Его судят завтра.",
         "Uni ertaga sud qilishadi."
@@ -2320,6 +2389,7 @@
       "p": "verb",
       "st": "осуди́ть",
       "tr": "hukm qilmoq, qoralamoq",
+      "en": "to convict, to condemn",
       "a1": [
         "Суд осудил вора.",
         "Sud o'g'rini hukm qildi."
@@ -2371,6 +2441,7 @@
       "p": "verb",
       "st": "арестова́ть",
       "tr": "hibsga olmoq",
+      "en": "to arrest",
       "a1": [
         "Полиция арестовала вора.",
         "Politsiya o'g'rini hibsga oldi."
@@ -2422,6 +2493,7 @@
       "p": "verb",
       "st": "обвиня́ть",
       "tr": "ayblamoq",
+      "en": "to accuse",
       "a1": [
         "Его обвиняют в краже.",
         "Uni o'g'irlikda ayblashyapti."
@@ -2473,6 +2545,7 @@
       "p": "verb",
       "st": "обвини́ть",
       "tr": "ayblamoq",
+      "en": "to accuse",
       "a1": [
         "Прокурор обвинил его.",
         "Prokuror uni aybladi."
@@ -2524,6 +2597,7 @@
       "p": "verb",
       "st": "запреща́ть",
       "tr": "taqiqlamoq",
+      "en": "to forbid, to ban",
       "a1": [
         "Закон запрещает это.",
         "Qonun buni taqiqlaydi."
@@ -2577,6 +2651,7 @@
       "p": "verb",
       "st": "запрети́ть",
       "tr": "taqiqlamoq",
+      "en": "to forbid, to ban",
       "a1": [
         "Город запретил шум ночью.",
         "Shahar kechasi shovqinni taqiqladi."
@@ -2630,6 +2705,7 @@
       "p": "verb",
       "st": "разреша́ть",
       "tr": "ruxsat bermoq",
+      "en": "to allow, to permit",
       "a1": [
         "Закон разрешает это.",
         "Qonun bunga ruxsat beradi."
@@ -2683,6 +2759,7 @@
       "p": "verb",
       "st": "разреши́ть",
       "tr": "ruxsat bermoq",
+      "en": "to allow, to permit",
       "a1": [
         "Суд разрешил ему уехать.",
         "Sud unga ketishga ruxsat berdi."
@@ -2736,6 +2813,7 @@
       "p": "verb",
       "st": "уби́ть",
       "tr": "o'ldirmoq",
+      "en": "to kill",
       "a1": [
         "Он никого не убил.",
         "U hech kimni o'ldirmadi."
@@ -2787,6 +2865,7 @@
       "p": "verb",
       "st": "штрафова́ть",
       "tr": "jarimaga tortmoq",
+      "en": "to fine",
       "a1": [
         "Здесь штрафуют за мусор.",
         "Bu yerda axlat uchun jarimaga tortishadi."
@@ -2838,6 +2917,7 @@
       "p": "verb",
       "st": "оштрафова́ть",
       "tr": "jarimaga tortmoq",
+      "en": "to fine",
       "a1": [
         "Меня оштрафовали вчера.",
         "Meni kecha jarimaga tortishdi."
@@ -2889,6 +2969,7 @@
       "p": "verb",
       "st": "освободи́ть",
       "tr": "ozod qilmoq",
+      "en": "to release, to set free",
       "a1": [
         "Суд освободил его.",
         "Sud uni ozod qildi."
@@ -2940,6 +3021,7 @@
       "p": "verb",
       "st": "соблюда́ть",
       "tr": "rioya qilmoq",
+      "en": "to observe, to obey",
       "a1": [
         "Мы соблюдаем закон.",
         "Biz qonunga rioya qilamiz."

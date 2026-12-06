@@ -10,6 +10,7 @@
       "g": "f",
       "st": "ме́бель",
       "tr": "mebel",
+      "en": "furniture",
       "a1": [
         "В комнате новая мебель.",
         "Xonada yangi mebel bor."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "интерье́р",
       "tr": "interyer, ichki bezak",
+      "en": "interior, interior design",
       "a1": [
         "Мне нравится этот интерьер.",
         "Menga bu interyer yoqadi."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "деко́р",
       "tr": "bezak, dekor",
+      "en": "decor",
       "a1": [
         "Декор комнаты простой.",
         "Xonaning bezagi oddiy."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "обстано́вка",
       "tr": "jihozlar, uy jihozi",
+      "en": "furnishings",
       "a1": [
         "Обстановка в доме скромная.",
         "Uydagi jihozlar kamtarona."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "перестано́вка",
       "tr": "mebellar joyini o'zgartirish",
+      "en": "rearrangement (of furniture)",
       "a1": [
         "Мама любит перестановку.",
         "Onam mebellar joyini o'zgartirishni yaxshi ko'radi."
@@ -175,6 +180,7 @@
       "g": "f",
       "st": "занаве́ска",
       "tr": "parda",
+      "en": "curtain",
       "a1": [
         "Занавеска белая.",
         "Parda oq."
@@ -210,6 +216,7 @@
       "g": "f",
       "st": "што́ра",
       "tr": "parda (qalin)",
+      "en": "drape, heavy curtain",
       "a1": [
         "Закрой шторы.",
         "Pardalarni yop."
@@ -245,6 +252,7 @@
       "g": "m",
       "st": "тюль",
       "tr": "tyul (yupqa parda)",
+      "en": "tulle, net curtain",
       "a1": [
         "На окне белый тюль.",
         "Derazada oq tyul bor."
@@ -278,6 +286,7 @@
       "g": "m",
       "st": "карни́з",
       "tr": "karniz, parda osgich",
+      "en": "curtain rod",
       "a1": [
         "Карниз висит криво.",
         "Karniz qiyshiq osilgan."
@@ -311,6 +320,7 @@
       "g": "pl",
       "st": "жалюзи́",
       "tr": "jalyuzi",
+      "en": "blinds",
       "a1": [
         "На окне жалюзи.",
         "Derazada jalyuzi bor."
@@ -344,6 +354,7 @@
       "g": "m",
       "st": "пала́с",
       "tr": "palos",
+      "en": "flat-weave rug",
       "a1": [
         "На полу лежит палас.",
         "Polda palos yotibdi."
@@ -377,6 +388,7 @@
       "g": "f",
       "st": "лю́стра",
       "tr": "qandil, lyustra",
+      "en": "chandelier",
       "a1": [
         "Люстра очень красивая.",
         "Qandil juda chiroyli."
@@ -410,6 +422,7 @@
       "g": "m",
       "st": "свети́льник",
       "tr": "chiroq",
+      "en": "lamp, light fixture",
       "a1": [
         "Над столом висит светильник.",
         "Stol ustida chiroq osilgan."
@@ -443,6 +456,7 @@
       "g": "n",
       "st": "бра",
       "tr": "devor chirog'i",
+      "en": "wall lamp, sconce",
       "a1": [
         "Бра висит над кроватью.",
         "Devor chirog'i karavot ustida osilgan."
@@ -476,6 +490,7 @@
       "g": "m",
       "st": "торше́р",
       "tr": "torsher (tik chiroq)",
+      "en": "floor lamp",
       "a1": [
         "Торшер стоит у дивана.",
         "Torsher divan yonida turibdi."
@@ -509,6 +524,7 @@
       "g": "m",
       "st": "ночни́к",
       "tr": "tungi chiroq",
+      "en": "night-light",
       "a1": [
         "Ребёнок спит с ночником.",
         "Bola tungi chiroq bilan uxlaydi."
@@ -542,6 +558,7 @@
       "g": "m",
       "st": "абажу́р",
       "tr": "abajur, chiroq qalpog'i",
+      "en": "lampshade",
       "a1": [
         "Абажур жёлтого цвета.",
         "Abajur sariq rangda."
@@ -575,6 +592,7 @@
       "g": "n",
       "st": "освеще́ние",
       "tr": "yoritish",
+      "en": "lighting",
       "a1": [
         "В комнате мягкое освещение.",
         "Xonada yumshoq yoritish."
@@ -608,6 +626,7 @@
       "g": "m",
       "st": "стелла́ж",
       "tr": "stellaj, ochiq javon",
+      "en": "shelving unit",
       "a1": [
         "В комнате большой стеллаж.",
         "Xonada katta stellaj bor."
@@ -641,6 +660,7 @@
       "g": "f",
       "st": "по́лочка",
       "tr": "kichik javon, tokcha",
+      "en": "small shelf",
       "a1": [
         "На стене висит полочка.",
         "Devorda kichik javon osilgan."
@@ -674,6 +694,7 @@
       "g": "f",
       "st": "этаже́рка",
       "tr": "etajerka, ko'p qavatli javon",
+      "en": "whatnot, tiered shelf",
       "a1": [
         "Книги стоят на этажерке.",
         "Kitoblar etajerkada turibdi."
@@ -707,6 +728,7 @@
       "g": "m",
       "st": "комо́д",
       "tr": "komod",
+      "en": "chest of drawers, dresser",
       "a1": [
         "Одежда лежит в комоде.",
         "Kiyimlar komodda yotibdi."
@@ -740,6 +762,7 @@
       "g": "f",
       "st": "ту́мбочка",
       "tr": "tumbochka",
+      "en": "nightstand, bedside table",
       "a1": [
         "Телефон лежит на тумбочке.",
         "Telefon tumbochkada yotibdi."
@@ -773,6 +796,7 @@
       "g": "m",
       "st": "серва́нт",
       "tr": "servant, idish shkafi",
+      "en": "china cabinet, sideboard",
       "a1": [
         "В серванте стоит посуда.",
         "Servantda idishlar turibdi."
@@ -806,6 +830,7 @@
       "g": "f",
       "st": "сте́нка",
       "tr": "mebel devori, stenka",
+      "en": "wall unit",
       "a1": [
         "В гостиной большая стенка.",
         "Mehmonxonada katta stenka bor."
@@ -839,6 +864,7 @@
       "g": "m",
       "st": "шкаф-купе́",
       "tr": "kupe shkaf",
+      "en": "sliding-door wardrobe",
       "a1": [
         "У нас большой шкаф-купе.",
         "Bizda katta kupe shkaf bor."
@@ -871,6 +897,7 @@
       "p": "phrase",
       "st": "навесно́й шкаф",
       "tr": "osma shkaf",
+      "en": "wall cabinet",
       "a1": [
         "На кухне навесной шкаф.",
         "Oshxonada osma shkaf bor."
@@ -904,6 +931,7 @@
       "g": "f",
       "st": "антресо́ль",
       "tr": "antresol (shift ostidagi javon)",
+      "en": "overhead storage shelf",
       "a1": [
         "Чемодан лежит на антресоли.",
         "Chamadon antresolda yotibdi."
@@ -937,6 +965,7 @@
       "g": "n",
       "st": "трюмо́",
       "tr": "tryumo, oynali stol",
+      "en": "dressing table with mirror",
       "a1": [
         "Мама сидит у трюмо.",
         "Onam tryumo oldida o'tiribdi."
@@ -970,6 +999,7 @@
       "g": "f",
       "st": "ра́мка",
       "tr": "ramka",
+      "en": "frame",
       "a1": [
         "Фото в красивой рамке.",
         "Surat chiroyli ramkada."
@@ -1003,6 +1033,7 @@
       "g": "f",
       "st": "ва́за",
       "tr": "vaza, guldon",
+      "en": "vase",
       "a1": [
         "Ваза стоит на столе.",
         "Guldon stol ustida turibdi."
@@ -1035,6 +1066,7 @@
       "p": "phrase",
       "st": "ко́мнатное расте́ние",
       "tr": "xona o'simligi",
+      "en": "houseplant",
       "a1": [
         "У нас много комнатных растений.",
         "Bizda xona o'simliklari ko'p."
@@ -1068,6 +1100,7 @@
       "g": "m",
       "st": "по́стер",
       "tr": "poster",
+      "en": "poster",
       "a1": [
         "На стене висит постер.",
         "Devorda poster osilgan."
@@ -1101,6 +1134,7 @@
       "g": "f",
       "st": "статуэ́тка",
       "tr": "haykalcha",
+      "en": "figurine",
       "a1": [
         "На полке стоит статуэтка.",
         "Javonda haykalcha turibdi."
@@ -1134,6 +1168,7 @@
       "g": "m",
       "st": "подсве́чник",
       "tr": "shamdon",
+      "en": "candlestick",
       "a1": [
         "На столе стоит подсвечник.",
         "Stolda shamdon turibdi."
@@ -1167,6 +1202,7 @@
       "g": "f",
       "st": "подста́вка",
       "tr": "taglik, tayanch",
+      "en": "stand",
       "a1": [
         "Цветы стоят на подставке.",
         "Gullar taglikda turibdi."
@@ -1200,6 +1236,7 @@
       "g": "m",
       "st": "сунду́к",
       "tr": "sandiq",
+      "en": "chest, trunk",
       "a1": [
         "Бабушкин сундук стоит в углу.",
         "Buvimning sandig'i burchakda turibdi."
@@ -1233,6 +1270,7 @@
       "g": "m",
       "st": "уголо́к",
       "tr": "burchak, go'sha",
+      "en": "corner, nook",
       "a1": [
         "Это мой любимый уголок.",
         "Bu mening sevimli go'sham."
@@ -1266,6 +1304,7 @@
       "g": "m",
       "st": "пуф",
       "tr": "puf (yumshoq o'rindiq)",
+      "en": "pouf, ottoman",
       "a1": [
         "Сядь на пуф.",
         "Pufga o'tir."
@@ -1299,6 +1338,7 @@
       "g": "f",
       "st": "банке́тка",
       "tr": "banketka (kichik yumshoq o'rindiq)",
+      "en": "upholstered bench",
       "a1": [
         "В прихожей стоит банкетка.",
         "Dahlizda banketka turibdi."
@@ -1332,6 +1372,7 @@
       "g": "f",
       "st": "табуре́тка",
       "tr": "taburetka, suyanchiqsiz stul",
+      "en": "stool",
       "a1": [
         "На кухне три табуретки.",
         "Oshxonada uchta taburetka bor."
@@ -1367,6 +1408,7 @@
       "g": "m",
       "st": "табуре́т",
       "tr": "taburet",
+      "en": "stool",
       "a1": [
         "Табурет стоит у окна.",
         "Taburet deraza yonida turibdi."
@@ -1401,6 +1443,7 @@
       "p": "phrase",
       "st": "ба́рный стул",
       "tr": "bar stuli",
+      "en": "bar stool",
       "a1": [
         "У стойки два барных стула.",
         "Peshtaxta yonida ikkita bar stuli bor."
@@ -1434,6 +1477,7 @@
       "g": "f",
       "st": "софа́",
       "tr": "sofa",
+      "en": "sofa",
       "a1": [
         "Мы купили новую софу.",
         "Biz yangi sofa sotib oldik."
@@ -1469,6 +1513,7 @@
       "g": "f",
       "st": "куше́тка",
       "tr": "kushetka",
+      "en": "couch, daybed",
       "a1": [
         "Кушетка стоит у стены.",
         "Kushetka devor yonida turibdi."
@@ -1502,6 +1547,7 @@
       "g": "m",
       "st": "матра́с",
       "tr": "matras",
+      "en": "mattress",
       "a1": [
         "Матрас очень мягкий.",
         "Matras juda yumshoq."
@@ -1534,6 +1580,7 @@
       "p": "phrase",
       "st": "двуспа́льная крова́ть",
       "tr": "ikki kishilik karavot",
+      "en": "double bed",
       "a1": [
         "В спальне двуспальная кровать.",
         "Yotoqxonada ikki kishilik karavot bor."
@@ -1568,6 +1615,7 @@
       "p": "phrase",
       "st": "односпа́льная крова́ть",
       "tr": "bir kishilik karavot",
+      "en": "single bed",
       "a1": [
         "В детской односпальная кровать.",
         "Bolalar xonasida bir kishilik karavot bor."
@@ -1602,6 +1650,7 @@
       "p": "phrase",
       "st": "пи́сьменный стол",
       "tr": "yozuv stoli",
+      "en": "desk",
       "a1": [
         "Я работаю за письменным столом.",
         "Men yozuv stolida ishlayman."
@@ -1634,6 +1683,7 @@
       "p": "phrase",
       "st": "журна́льный сто́лик",
       "tr": "jurnal stolchasi",
+      "en": "coffee table",
       "a1": [
         "Журнальный столик стоит у дивана.",
         "Jurnal stolchasi divan yonida turibdi."
@@ -1666,6 +1716,7 @@
       "p": "phrase",
       "st": "обе́денный стол",
       "tr": "ovqatlanish stoli",
+      "en": "dining table",
       "a1": [
         "Обеденный стол стоит на кухне.",
         "Ovqatlanish stoli oshxonada turibdi."
@@ -1698,6 +1749,7 @@
       "p": "phrase",
       "st": "кни́жный шкаф",
       "tr": "kitob javoni",
+      "en": "bookcase",
       "a1": [
         "В книжном шкафу много книг.",
         "Kitob javonida ko'p kitob bor."
@@ -1730,6 +1782,7 @@
       "p": "phrase",
       "st": "ку́хонный уголо́к",
       "tr": "oshxona burchak divani",
+      "en": "kitchen corner bench",
       "a1": [
         "На кухне удобный кухонный уголок.",
         "Oshxonada qulay burchak divan bor."
@@ -1763,6 +1816,7 @@
       "g": "m",
       "st": "гарниту́р",
       "tr": "mebel to'plami",
+      "en": "furniture set",
       "a1": [
         "Мы купили кухонный гарнитур.",
         "Biz oshxona mebel to'plamini sotib oldik."
@@ -1795,6 +1849,7 @@
       "p": "phrase",
       "st": "мя́гкая ме́бель",
       "tr": "yumshoq mebel",
+      "en": "upholstered furniture",
       "a1": [
         "В гостиной мягкая мебель.",
         "Mehmonxonada yumshoq mebel bor."
@@ -1827,6 +1882,7 @@
       "p": "phrase",
       "st": "дива́нная поду́шка",
       "tr": "divan yostig'i",
+      "en": "throw pillow, cushion",
       "a1": [
         "На диване две диванные подушки.",
         "Divanda ikkita divan yostig'i bor."
@@ -1860,6 +1916,7 @@
       "g": "n",
       "st": "покрыва́ло",
       "tr": "yopinchiq",
+      "en": "bedspread",
       "a1": [
         "Покрывало на кровати зелёное.",
         "Karavotdagi yopinchiq yashil."
@@ -1893,6 +1950,7 @@
       "g": "m",
       "st": "плед",
       "tr": "pled, yupqa adyol",
+      "en": "throw, blanket",
       "a1": [
         "Возьми плед, холодно.",
         "Pled ol, sovuq."
@@ -1926,6 +1984,7 @@
       "g": "f",
       "st": "но́жка",
       "tr": "oyoqcha (mebel oyog'i)",
+      "en": "leg (of furniture)",
       "a1": [
         "У стула сломалась ножка.",
         "Stulning oyog'i sindi."
@@ -1959,6 +2018,7 @@
       "g": "f",
       "st": "спи́нка",
       "tr": "suyanchiq",
+      "en": "back (of a chair)",
       "a1": [
         "У стула высокая спинка.",
         "Stulning suyanchig'i baland."
@@ -1992,6 +2052,7 @@
       "g": "m",
       "st": "подлоко́тник",
       "tr": "qo'l tirgagi",
+      "en": "armrest",
       "a1": [
         "У кресла широкие подлокотники.",
         "Kresloning qo'l tirgaklari keng."
@@ -2024,6 +2085,7 @@
       "p": "adjective",
       "st": "ме́бельный",
       "tr": "mebel",
+      "en": "furniture",
       "a1": [
         "Мы пошли в мебельный магазин.",
         "Biz mebel do'koniga bordik."
@@ -2056,6 +2118,7 @@
       "p": "adjective",
       "st": "антиква́рный",
       "tr": "antiqa",
+      "en": "antique",
       "a1": [
         "У бабушки антикварный комод.",
         "Buvimda antiqa komod bor."
@@ -2088,6 +2151,7 @@
       "p": "adjective",
       "st": "складно́й",
       "tr": "yig'ma",
+      "en": "folding",
       "a1": [
         "У нас складной стол.",
         "Bizda yig'ma stol bor."
@@ -2122,6 +2186,7 @@
       "p": "adjective",
       "st": "раскладно́й",
       "tr": "yoyiladigan",
+      "en": "fold-out",
       "a1": [
         "Это раскладной диван.",
         "Bu yoyiladigan divan."
@@ -2156,6 +2221,7 @@
       "p": "adjective",
       "st": "встро́енный",
       "tr": "o'rnatilgan, devorga qurilgan",
+      "en": "built-in",
       "a1": [
         "В спальне встроенный шкаф.",
         "Yotoqxonada o'rnatilgan shkaf bor."
@@ -2188,6 +2254,7 @@
       "p": "adjective",
       "st": "декорати́вный",
       "tr": "bezak, dekorativ",
+      "en": "decorative",
       "a1": [
         "Это декоративная подушка.",
         "Bu bezak yostiq."
@@ -2220,6 +2287,7 @@
       "p": "adjective",
       "st": "плетёный",
       "tr": "to'qilgan (savatsimon)",
+      "en": "wicker",
       "a1": [
         "На балконе плетёное кресло.",
         "Balkonda to'qilgan kreslo bor."
@@ -2252,6 +2320,7 @@
       "p": "adjective",
       "st": "резно́й",
       "tr": "o'ymakor, naqshinkor",
+      "en": "carved",
       "a1": [
         "У нас резной шкаф.",
         "Bizda o'ymakor shkaf bor."
@@ -2284,6 +2353,7 @@
       "p": "verb",
       "st": "передвига́ть",
       "tr": "joyini o'zgartirmoq, surmoq",
+      "en": "to move, to shift",
       "a1": [
         "Не передвигай кровать.",
         "Karavotning joyini o'zgartirma."
@@ -2335,6 +2405,7 @@
       "p": "verb",
       "st": "передви́нуть",
       "tr": "joyini o'zgartirmoq, surib qo'ymoq",
+      "en": "to move, to shift",
       "a1": [
         "Мама передвинула кресло.",
         "Onam kreslo joyini o'zgartirdi."
@@ -2386,6 +2457,7 @@
       "p": "verb",
       "st": "переставля́ть",
       "tr": "joyini almashtirmoq",
+      "en": "to rearrange",
       "a1": [
         "Я часто переставляю мебель.",
         "Men mebel joyini tez-tez almashtiraman."
@@ -2437,6 +2509,7 @@
       "p": "verb",
       "st": "переста́вить",
       "tr": "joyini almashtirmoq",
+      "en": "to rearrange",
       "a1": [
         "Мы переставили шкаф.",
         "Biz shkafning joyini almashtirdik."
@@ -2488,6 +2561,7 @@
       "p": "verb",
       "st": "обставля́ть",
       "tr": "jihozlamoq",
+      "en": "to furnish",
       "a1": [
         "Мы обставляем новую квартиру.",
         "Biz yangi kvartirani jihozlayapmiz."
@@ -2539,6 +2613,7 @@
       "p": "verb",
       "st": "обста́вить",
       "tr": "jihozlamoq",
+      "en": "to furnish",
       "a1": [
         "Они красиво обставили дом.",
         "Ular uyni chiroyli jihozlashdi."
@@ -2590,6 +2665,7 @@
       "p": "verb",
       "st": "расставля́ть",
       "tr": "joylashtirmoq, terib qo'ymoq",
+      "en": "to arrange, to set out",
       "a1": [
         "Мама расставляет вазы.",
         "Onam guldonlarni terib qo'yyapti."
@@ -2641,6 +2717,7 @@
       "p": "verb",
       "st": "расста́вить",
       "tr": "joylashtirmoq, terib qo'ymoq",
+      "en": "to arrange, to set out",
       "a1": [
         "Мы расставили мебель.",
         "Biz mebelni joylashtirdik."
@@ -2692,6 +2769,7 @@
       "p": "verb",
       "st": "задёргивать",
       "tr": "tortib yopmoq (pardani)",
+      "en": "to draw (curtains), to close",
       "a1": [
         "Вечером я задёргиваю шторы.",
         "Kechqurun men pardalarni tortib yopaman."
@@ -2745,6 +2823,7 @@
       "p": "verb",
       "st": "задёрнуть",
       "tr": "tortib yopmoq (pardani)",
+      "en": "to draw (curtains), to close",
       "a1": [
         "Задёрни шторы, пожалуйста.",
         "Iltimos, pardalarni tortib yop."
@@ -2798,6 +2877,7 @@
       "p": "verb",
       "st": "раздви́нуть",
       "tr": "surib ochmoq (pardani)",
+      "en": "to open (curtains), to draw apart",
       "a1": [
         "Утром я раздвинул шторы.",
         "Ertalab men pardalarni surib ochdim."
@@ -2851,6 +2931,7 @@
       "p": "phrase",
       "st": "спа́льный гарниту́р",
       "tr": "yotoqxona mebel to'plami",
+      "en": "bedroom set",
       "a1": [
         "Мы купили спальный гарнитур.",
         "Biz yotoqxona mebel to'plamini sotib oldik."
@@ -2883,6 +2964,7 @@
       "p": "phrase",
       "st": "де́тская ме́бель",
       "tr": "bolalar mebeli",
+      "en": "children's furniture",
       "a1": [
         "Детская мебель яркая.",
         "Bolalar mebeli yorqin."
@@ -2915,6 +2997,7 @@
       "p": "phrase",
       "st": "ку́хонная ме́бель",
       "tr": "oshxona mebeli",
+      "en": "kitchen furniture",
       "a1": [
         "Кухонная мебель белая.",
         "Oshxona mebeli oq."
@@ -2948,6 +3031,7 @@
       "g": "f",
       "st": "столе́шница",
       "tr": "stol usti (taxtasi)",
+      "en": "tabletop, countertop",
       "a1": [
         "Столешница из камня.",
         "Stol usti toshdan."
@@ -2981,6 +3065,7 @@
       "g": "f",
       "st": "оби́вка",
       "tr": "qoplama (mebel qoplamasi)",
+      "en": "upholstery",
       "a1": [
         "Обивка дивана старая.",
         "Divan qoplamasi eski."
@@ -3014,6 +3099,7 @@
       "g": "m",
       "st": "шка́фчик",
       "tr": "kichik shkaf",
+      "en": "small cabinet",
       "a1": [
         "Чашки стоят в шкафчике.",
         "Piyolalar kichik shkafda turibdi."
@@ -3047,6 +3133,7 @@
       "g": "f",
       "st": "ту́мба",
       "tr": "tumba",
+      "en": "cabinet, stand",
       "a1": [
         "Телевизор стоит на тумбе.",
         "Televizor tumbada turibdi."
@@ -3080,6 +3167,7 @@
       "g": "f",
       "st": "ши́рма",
       "tr": "to'siq parda, shirma",
+      "en": "folding screen",
       "a1": [
         "Ширма делит комнату.",
         "Shirma xonani bo'ladi."
@@ -3113,6 +3201,7 @@
       "g": "n",
       "st": "панно́",
       "tr": "panno, devor bezagi",
+      "en": "wall panel, decorative panel",
       "a1": [
         "На стене висит панно.",
         "Devorda panno osilgan."
@@ -3146,6 +3235,7 @@
       "g": "f",
       "st": "фотора́мка",
       "tr": "fotoramka",
+      "en": "photo frame",
       "a1": [
         "Я купил новую фоторамку.",
         "Men yangi fotoramka sotib oldim."
@@ -3180,6 +3270,7 @@
       "p": "phrase",
       "st": "насте́нные часы́",
       "tr": "devor soati",
+      "en": "wall clock",
       "a1": [
         "Настенные часы висят в зале.",
         "Devor soati zalda osilgan."
@@ -3212,6 +3303,7 @@
       "p": "phrase",
       "st": "ковро́вая доро́жка",
       "tr": "yo'lak gilam",
+      "en": "carpet runner",
       "a1": [
         "В коридоре ковровая дорожка.",
         "Yo'lakda yo'lak gilam bor."
@@ -3245,6 +3337,7 @@
       "g": "m",
       "st": "полови́к",
       "tr": "poyandoz, gilamcha",
+      "en": "floor mat, doormat",
       "a1": [
         "У двери лежит половик.",
         "Eshik oldida poyandoz yotibdi."
@@ -3278,6 +3371,7 @@
       "g": "f",
       "st": "гарди́на",
       "tr": "parda (yupqa)",
+      "en": "sheer curtain",
       "a1": [
         "Гардины висят на окне.",
         "Pardalar derazada osilgan."
@@ -3312,6 +3406,7 @@
       "p": "phrase",
       "st": "углово́й дива́н",
       "tr": "burchak divan",
+      "en": "corner sofa",
       "a1": [
         "В гостиной угловой диван.",
         "Mehmonxonada burchak divan bor."
@@ -3344,6 +3439,7 @@
       "p": "phrase",
       "st": "ме́бель на зака́з",
       "tr": "buyurtma mebel",
+      "en": "custom-made furniture",
       "a1": [
         "Мы делаем мебель на заказ.",
         "Biz buyurtma asosida mebel qilamiz."
@@ -3376,6 +3472,7 @@
       "p": "phrase",
       "st": "доста́вка ме́бели",
       "tr": "mebel yetkazib berish",
+      "en": "furniture delivery",
       "a1": [
         "Доставка мебели бесплатная.",
         "Mebel yetkazib berish bepul."
@@ -3408,6 +3505,7 @@
       "p": "adjective",
       "st": "насте́нный",
       "tr": "devorga osiladigan",
+      "en": "wall, wall-mounted",
       "a1": [
         "Это настенный светильник.",
         "Bu devor chirog'i."
@@ -3440,6 +3538,7 @@
       "p": "adjective",
       "st": "напо́льный",
       "tr": "polga qo'yiladigan",
+      "en": "floor, floor-standing",
       "a1": [
         "У окна напольная ваза.",
         "Deraza yonida polga qo'yiladigan vaza bor."
@@ -3472,6 +3571,7 @@
       "p": "adjective",
       "st": "подвесно́й",
       "tr": "osma",
+      "en": "hanging, pendant",
       "a1": [
         "Над столом подвесной светильник.",
         "Stol ustida osma chiroq bor."
@@ -3504,6 +3604,7 @@
       "p": "adjective",
       "st": "спа́льный",
       "tr": "uxlash uchun, yotoq",
+      "en": "sleeping, bedroom",
       "a1": [
         "Это спальное место.",
         "Bu uxlash joyi."
@@ -3536,6 +3637,7 @@
       "p": "adjective",
       "st": "зерка́льный",
       "tr": "oynali",
+      "en": "mirrored",
       "a1": [
         "У нас зеркальный шкаф.",
         "Bizda oynali shkaf bor."
@@ -3568,6 +3670,7 @@
       "p": "verb",
       "st": "обустра́ивать",
       "tr": "jihozlamoq, tartibga keltirmoq",
+      "en": "to furnish, to arrange",
       "a1": [
         "Мы обустраиваем детскую комнату.",
         "Biz bolalar xonasini jihozlayapmiz."
@@ -3619,6 +3722,7 @@
       "p": "verb",
       "st": "обустро́ить",
       "tr": "jihozlab qo'ymoq, tartibga keltirmoq",
+      "en": "to furnish, to arrange",
       "a1": [
         "Они обустроили новый дом.",
         "Ular yangi uyni jihozlab qo'yishdi."
@@ -3670,6 +3774,7 @@
       "p": "verb",
       "st": "разложи́ть",
       "tr": "yoymoq, yozib qo'ymoq",
+      "en": "to unfold, to pull out",
       "a1": [
         "Мы разложили диван для гостя.",
         "Biz mehmon uchun divanni yoydik."
@@ -3721,7 +3826,8 @@
     "раздвигать": {
       "p": "verb",
       "st": "раздвига́ть",
-      "tr": "surib ochmoq"
+      "tr": "surib ochmoq",
+      "en": "to open (curtains), to draw apart"
     }
   }
 }

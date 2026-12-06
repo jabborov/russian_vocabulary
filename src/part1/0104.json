@@ -10,6 +10,7 @@
       "g": "f",
       "st": "желе́зная доро́га",
       "tr": "temir yo'l",
+      "en": "railway, railroad",
       "a1": [
         "Железная дорога идёт через степь.",
         "Temir yo'l cho'l orqali o'tadi."
@@ -42,6 +43,7 @@
       "p": "adjective",
       "st": "железнодоро́жный",
       "tr": "temir yo'l, temir yo'lga oid",
+      "en": "railway, rail",
       "a1": [
         "Вот железнодорожный вокзал.",
         "Mana temir yo'l vokzali."
@@ -75,6 +77,7 @@
       "g": "m",
       "st": "железнодоро́жник",
       "tr": "temir yo'lchi",
+      "en": "railroad worker",
       "a1": [
         "Мой дед был железнодорожником.",
         "Bobom temir yo'lchi bo'lgan."
@@ -108,6 +111,7 @@
       "g": "m",
       "st": "по́езд да́льнего сле́дования",
       "tr": "uzoq qatnovli poyezd",
+      "en": "long-distance train",
       "a1": [
         "Это поезд дальнего следования.",
         "Bu uzoq qatnovli poyezd."
@@ -141,6 +145,7 @@
       "g": "m",
       "st": "авто́бус да́льнего сле́дования",
       "tr": "shaharlararo avtobus",
+      "en": "long-distance bus, coach",
       "a1": [
         "Автобус дальнего следования уходит вечером.",
         "Shaharlararo avtobus kechqurun jo'naydi."
@@ -174,6 +179,7 @@
       "g": "m",
       "st": "ре́йсовый авто́бус",
       "tr": "qatnov avtobusi",
+      "en": "scheduled bus",
       "a1": [
         "Рейсовый автобус идёт в Самарканд.",
         "Qatnov avtobusi Samarqandga boradi."
@@ -206,6 +212,7 @@
       "p": "adjective",
       "st": "междугоро́дный",
       "tr": "shaharlararo",
+      "en": "intercity",
       "a1": [
         "Это междугородный автобус.",
         "Bu shaharlararo avtobus."
@@ -238,6 +245,7 @@
       "p": "adjective",
       "st": "авто́бусный",
       "tr": "avtobus, avtobusga oid",
+      "en": "bus",
       "a1": [
         "Автобусный билет стоит недорого.",
         "Avtobus chiptasi arzon."
@@ -271,6 +279,7 @@
       "g": "f",
       "st": "электри́чка",
       "tr": "elektrichka, shahar atrofi poyezdi",
+      "en": "commuter train",
       "a1": [
         "Я еду на электричке.",
         "Men elektrichkada ketyapman."
@@ -304,6 +313,7 @@
       "g": "m",
       "st": "экспре́сс",
       "tr": "ekspress, tezyurar poyezd",
+      "en": "express train",
       "a1": [
         "Экспресс идёт без остановок.",
         "Ekspress to'xtovsiz yuradi."
@@ -336,6 +346,7 @@
       "p": "adjective",
       "st": "ско́рый",
       "tr": "tez (poyezd)",
+      "en": "fast (train)",
       "a1": [
         "Мы едем скорым поездом.",
         "Biz tez poyezdda ketyapmiz."
@@ -370,6 +381,7 @@
       "p": "adjective",
       "st": "скоростно́й",
       "tr": "tezyurar",
+      "en": "high-speed",
       "a1": [
         "Скоростной поезд идёт в Бухару.",
         "Tezyurar poyezd Buxoroga boradi."
@@ -404,6 +416,7 @@
       "p": "adjective",
       "st": "при́городный",
       "tr": "shahar atrofi",
+      "en": "suburban",
       "a1": [
         "Пригородный поезд часто опаздывает.",
         "Shahar atrofi poyezdi tez-tez kechikadi."
@@ -436,6 +449,7 @@
       "p": "adjective",
       "st": "това́рный",
       "tr": "yuk (tashiydigan)",
+      "en": "freight",
       "a1": [
         "Мимо идёт товарный поезд.",
         "Yonimizdan yuk poyezdi o'tyapti."
@@ -471,6 +485,7 @@
       "g": "m",
       "st": "ваго́н",
       "tr": "vagon",
+      "en": "railroad car, carriage",
       "a1": [
         "Наш вагон номер пять.",
         "Bizning vagonimiz beshinchi raqam."
@@ -504,6 +519,7 @@
       "g": "m",
       "st": "спа́льный ваго́н",
       "tr": "yotoqli vagon",
+      "en": "sleeping car",
       "a1": [
         "Мы едем в спальном вагоне.",
         "Biz yotoqli vagonda ketyapmiz."
@@ -537,6 +553,7 @@
       "g": "m",
       "st": "о́бщий ваго́н",
       "tr": "umumiy vagon",
+      "en": "general seating car",
       "a1": [
         "Общий вагон самый дешёвый.",
         "Umumiy vagon eng arzon."
@@ -570,6 +587,7 @@
       "g": "m",
       "st": "ваго́н-рестора́н",
       "tr": "vagon-restoran",
+      "en": "dining car",
       "a1": [
         "Пойдём в вагон-ресторан.",
         "Vagon-restoranga boramiz."
@@ -603,6 +621,7 @@
       "g": "n",
       "st": "купе́",
       "tr": "kupe",
+      "en": "compartment",
       "a1": [
         "Мы едем в купе.",
         "Biz kupeda ketyapmiz."
@@ -635,6 +654,7 @@
       "p": "adjective",
       "st": "купе́йный",
       "tr": "kupeli",
+      "en": "compartment",
       "a1": [
         "Купейный вагон стоит дороже.",
         "Kupeli vagon qimmatroq turadi."
@@ -668,6 +688,7 @@
       "g": "m",
       "st": "плацка́рт",
       "tr": "platskart (umumiy yotoqli vagon)",
+      "en": "open-plan sleeping car",
       "a1": [
         "Плацкарт дешевле, чем купе.",
         "Platskart kupedan arzonroq."
@@ -700,6 +721,7 @@
       "p": "adjective",
       "st": "плацка́ртный",
       "tr": "platskart",
+      "en": "open-plan sleeper",
       "a1": [
         "Я взял плацкартный билет.",
         "Men platskart chipta oldim."
@@ -733,6 +755,7 @@
       "g": "n",
       "st": "посте́льное бельё",
       "tr": "choyshab to'plami",
+      "en": "bed linen",
       "a1": [
         "Проводник дал постельное бельё.",
         "Provodnik choyshab to'plamini berdi."
@@ -766,6 +789,7 @@
       "g": "m",
       "st": "подстака́нник",
       "tr": "stakan tutqich",
+      "en": "glass holder",
       "a1": [
         "Чай в подстаканнике.",
         "Choy stakan tutqichida."
@@ -799,6 +823,7 @@
       "g": "m",
       "st": "та́мбур",
       "tr": "tambur",
+      "en": "vestibule (of a train car)",
       "a1": [
         "Он стоит в тамбуре.",
         "U tamburda turibdi."
@@ -832,6 +857,7 @@
       "g": "m",
       "st": "стоп-кра́н",
       "tr": "stop-kran",
+      "en": "emergency brake",
       "a1": [
         "Не трогай стоп-кран!",
         "Stop-kranga tegma!"
@@ -865,6 +891,7 @@
       "g": "m",
       "st": "локомоти́в",
       "tr": "lokomotiv",
+      "en": "locomotive",
       "a1": [
         "Локомотив тянет вагоны.",
         "Lokomotiv vagonlarni tortadi."
@@ -898,6 +925,7 @@
       "g": "m",
       "st": "парово́з",
       "tr": "parovoz",
+      "en": "steam locomotive",
       "a1": [
         "Это очень старый паровоз.",
         "Bu juda eski parovoz."
@@ -931,6 +959,7 @@
       "g": "m",
       "st": "теплово́з",
       "tr": "teplovoz",
+      "en": "diesel locomotive",
       "a1": [
         "Тепловоз громко гудит.",
         "Teplovoz qattiq gudok chalyapti."
@@ -964,6 +993,7 @@
       "g": "m",
       "st": "машини́ст",
       "tr": "mashinist",
+      "en": "train driver, engineer",
       "a1": [
         "Машинист ведёт поезд.",
         "Mashinist poyezdni boshqaryapti."
@@ -997,6 +1027,7 @@
       "g": "f",
       "st": "проводни́ца",
       "tr": "provodnitsa (ayol vagon xizmatchisi)",
+      "en": "train attendant (female)",
       "a1": [
         "Проводница открыла дверь вагона.",
         "Provodnitsa vagon eshigini ochdi."
@@ -1030,6 +1061,7 @@
       "g": "f",
       "st": "теле́жка",
       "tr": "aravacha",
+      "en": "luggage cart, trolley",
       "a1": [
         "Положи сумки на тележку.",
         "Sumkalarni aravachaga qo'y."
@@ -1063,6 +1095,7 @@
       "g": "f",
       "st": "пассажи́рка",
       "tr": "yo'lovchi (ayol)",
+      "en": "passenger (female)",
       "a1": [
         "Пассажирка ищет свой вагон.",
         "Yo'lovchi ayol o'z vagonini qidiryapti."
@@ -1096,6 +1129,7 @@
       "g": "m",
       "st": "провожа́ющий",
       "tr": "kuzatuvchi",
+      "en": "person seeing someone off",
       "a1": [
         "Провожающие, выйдите из вагона.",
         "Kuzatuvchilar, vagondan chiqing."
@@ -1129,6 +1163,7 @@
       "g": "m",
       "st": "перро́н",
       "tr": "perron",
+      "en": "platform",
       "a1": [
         "Мы ждём на перроне.",
         "Biz perronda kutyapmiz."
@@ -1164,6 +1199,7 @@
       "g": "pl",
       "st": "ре́льсы",
       "tr": "relslar",
+      "en": "rails",
       "a1": [
         "Не ходи по рельсам!",
         "Relslar ustida yurma!"
@@ -1197,6 +1233,7 @@
       "g": "f",
       "st": "шпа́ла",
       "tr": "shpala",
+      "en": "railroad tie, sleeper",
       "a1": [
         "Рабочие меняют старые шпалы.",
         "Ishchilar eski shpalalarni almashtiryapti."
@@ -1230,6 +1267,7 @@
       "g": "m",
       "st": "семафо́р",
       "tr": "semafor",
+      "en": "semaphore signal",
       "a1": [
         "Семафор горит красным.",
         "Semafor qizil yonyapti."
@@ -1263,6 +1301,7 @@
       "g": "m",
       "st": "шлагба́ум",
       "tr": "shlagbaum, to'siq",
+      "en": "barrier, boom gate",
       "a1": [
         "Шлагбаум закрыт.",
         "Shlagbaum yopiq."
@@ -1296,6 +1335,7 @@
       "g": "m",
       "st": "полуста́нок",
       "tr": "kichik bekat",
+      "en": "halt, whistle-stop",
       "a1": [
         "Поезд стоит на полустанке.",
         "Poyezd kichik bekatda turibdi."
@@ -1329,6 +1369,7 @@
       "g": "m",
       "st": "автовокза́л",
       "tr": "avtovokzal",
+      "en": "bus station",
       "a1": [
         "Автовокзал далеко от центра.",
         "Avtovokzal markazdan uzoqda."
@@ -1362,6 +1403,7 @@
       "g": "f",
       "st": "автоста́нция",
       "tr": "avtostansiya",
+      "en": "bus stop station, small bus station",
       "a1": [
         "Автобус ждёт на автостанции.",
         "Avtobus avtostansiyada kutyapti."
@@ -1394,6 +1436,7 @@
       "p": "adjective",
       "st": "вокза́льный",
       "tr": "vokzal, vokzalga oid",
+      "en": "station",
       "a1": [
         "Мы сидим в вокзальном кафе.",
         "Biz vokzal kafesida o'tiribmiz."
@@ -1427,6 +1470,7 @@
       "g": "n",
       "st": "бага́жное отделе́ние",
       "tr": "yuk bo'limi",
+      "en": "luggage compartment",
       "a1": [
         "Чемодан в багажном отделении.",
         "Chamadon yuk bo'limida."
@@ -1460,6 +1504,7 @@
       "g": "f",
       "st": "биле́тная ка́сса",
       "tr": "chipta kassasi",
+      "en": "ticket office",
       "a1": [
         "Билетная касса на первом этаже.",
         "Chipta kassasi birinchi qavatda."
@@ -1492,6 +1537,7 @@
       "p": "adjective",
       "st": "биле́тный",
       "tr": "chipta, chiptaga oid",
+      "en": "ticket",
       "a1": [
         "Билетный автомат не работает.",
         "Chipta avtomati ishlamayapti."
@@ -1524,6 +1570,7 @@
       "p": "adjective",
       "st": "льго́тный",
       "tr": "imtiyozli",
+      "en": "discounted, concession",
       "a1": [
         "У студента льготный билет.",
         "Talabaning chiptasi imtiyozli."
@@ -1556,6 +1603,7 @@
       "p": "adverb",
       "st": "туда́-обра́тно",
       "tr": "borib-kelish",
+      "en": "round trip, there and back",
       "a1": [
         "Дайте билет туда-обратно.",
         "Borib-kelish chiptasini bering."
@@ -1588,6 +1636,7 @@
       "p": "phrase",
       "st": "в одну́ сто́рону",
       "tr": "bir tomonga",
+      "en": "one-way",
       "a1": [
         "Билет в одну сторону, пожалуйста.",
         "Bir tomonga chipta, iltimos."
@@ -1621,6 +1670,7 @@
       "g": "n",
       "st": "опозда́ние",
       "tr": "kechikish",
+      "en": "delay, lateness",
       "a1": [
         "Извините за опоздание.",
         "Kechikkanim uchun uzr."
@@ -1656,6 +1706,7 @@
       "g": "f",
       "st": "вы́садка",
       "tr": "tushish (yo'lovchilarning)",
+      "en": "getting off, disembarkation",
       "a1": [
         "Высадка пассажиров здесь.",
         "Yo'lovchilar shu yerda tushadi."
@@ -1688,6 +1739,7 @@
       "p": "phrase",
       "st": "в пути́",
       "tr": "yo'lda",
+      "en": "on the way, en route",
       "a1": [
         "Мы в пути два дня.",
         "Biz ikki kundan beri yo'ldamiz."
@@ -1720,6 +1772,7 @@
       "p": "verb",
       "st": "тро́гаться",
       "tr": "qo'zg'almoq, yurib ketmoq",
+      "en": "to start moving, to pull away",
       "a1": [
         "Поезд медленно трогается.",
         "Poyezd sekin qo'zg'alyapti."
@@ -1771,6 +1824,7 @@
       "p": "verb",
       "st": "тро́нуться",
       "tr": "qo'zg'almoq, yurib ketmoq",
+      "en": "to start moving, to pull away",
       "a1": [
         "Наконец автобус тронулся.",
         "Nihoyat avtobus qo'zg'aldi."
@@ -1822,6 +1876,7 @@
       "p": "verb",
       "st": "пересе́сть",
       "tr": "boshqasiga o'tmoq (transportda)",
+      "en": "to change (to another vehicle), to transfer",
       "a1": [
         "В Ташкенте мы пересели на автобус.",
         "Toshkentda biz avtobusga o'tdik."
@@ -1873,6 +1928,7 @@
       "p": "verb",
       "st": "предъяви́ть",
       "tr": "ko'rsatmoq (hujjatni)",
+      "en": "to show, to present (a document)",
       "a1": [
         "Предъявите ваши билеты, пожалуйста.",
         "Iltimos, chiptalaringizni ko'rsating."
@@ -1925,6 +1981,7 @@
       "g": "f",
       "st": "ве́рхняя по́лка",
       "tr": "ustki tokcha (yotoq o'rni)",
+      "en": "upper berth",
       "a1": [
         "Я сплю на верхней полке.",
         "Men ustki tokchada uxlayman."
@@ -1960,6 +2017,7 @@
       "g": "f",
       "st": "ни́жняя по́лка",
       "tr": "pastki tokcha (yotoq o'rni)",
+      "en": "lower berth",
       "a1": [
         "У меня нижняя полка.",
         "Mening joyim pastki tokchada."
@@ -1995,6 +2053,7 @@
       "g": "n",
       "st": "боково́е ме́сто",
       "tr": "yon joy (vagonda)",
+      "en": "side berth",
       "a1": [
         "Моё место боковое.",
         "Mening joyim yon tomonda."
@@ -2028,6 +2087,7 @@
       "g": "n",
       "st": "спа́льное ме́сто",
       "tr": "yotoq o'rni",
+      "en": "sleeping berth",
       "a1": [
         "В купе четыре спальных места.",
         "Kupeda to'rtta yotoq o'rni bor."
@@ -2061,6 +2121,7 @@
       "g": "m",
       "st": "но́мер ме́ста",
       "tr": "joy raqami",
+      "en": "seat number",
       "a1": [
         "Номер места есть на билете.",
         "Joy raqami chiptada bor."
@@ -2094,6 +2155,7 @@
       "g": "m",
       "st": "но́мер ваго́на",
       "tr": "vagon raqami",
+      "en": "car number",
       "a1": [
         "Какой номер вагона?",
         "Vagon raqami qanaqa?"
@@ -2126,6 +2188,7 @@
       "p": "adjective",
       "st": "откидно́й",
       "tr": "yig'ma, ochib-yopiladigan",
+      "en": "folding",
       "a1": [
         "В купе есть откидной столик.",
         "Kupeda yig'ma stolcha bor."
@@ -2159,6 +2222,7 @@
       "g": "f",
       "st": "подно́жка",
       "tr": "vagon zinasi",
+      "en": "step (of a train car)",
       "a1": [
         "У вагона высокая подножка.",
         "Vagon zinasi baland."
@@ -2192,6 +2256,7 @@
       "g": "m",
       "st": "по́ручень",
       "tr": "tutqich",
+      "en": "handrail",
       "a1": [
         "Держись за поручень.",
         "Tutqichdan ushla."
@@ -2225,6 +2290,7 @@
       "g": "f",
       "st": "голова́ по́езда",
       "tr": "poyezd boshi",
+      "en": "front of the train",
       "a1": [
         "Наш вагон в голове поезда.",
         "Vagonimiz poyezd boshida."
@@ -2260,6 +2326,7 @@
       "g": "m",
       "st": "хвост по́езда",
       "tr": "poyezd oxiri",
+      "en": "rear of the train",
       "a1": [
         "Мы сидим в хвосте поезда.",
         "Biz poyezd oxirida o'tiribmiz."
@@ -2295,6 +2362,7 @@
       "g": "f",
       "st": "стоя́нка по́езда",
       "tr": "poyezdning to'xtab turishi",
+      "en": "train stop, stopover",
       "a1": [
         "Стоянка поезда десять минут.",
         "Poyezd o'n daqiqa to'xtab turadi."
@@ -2328,6 +2396,7 @@
       "g": "m",
       "st": "электропо́езд",
       "tr": "elektropoyezd",
+      "en": "electric train",
       "a1": [
         "Электропоезд идёт в пригород.",
         "Elektropoyezd shahar atrofiga boradi."
@@ -2363,6 +2432,7 @@
       "g": "f",
       "st": "прода́жа биле́тов",
       "tr": "chipta sotuvi",
+      "en": "ticket sales",
       "a1": [
         "Продажа билетов уже началась.",
         "Chipta sotuvi allaqachon boshlandi."
@@ -2396,6 +2466,7 @@
       "g": "m",
       "st": "электро́нный биле́т",
       "tr": "elektron chipta",
+      "en": "e-ticket",
       "a1": [
         "У меня электронный билет.",
         "Menda elektron chipta bor."
@@ -2428,6 +2499,7 @@
       "p": "phrase",
       "st": "купи́ть биле́т",
       "tr": "chipta sotib olmoq",
+      "en": "to buy a ticket",
       "a1": [
         "Я хочу купить билет.",
         "Men chipta sotib olmoqchiman."
@@ -2460,6 +2532,7 @@
       "p": "phrase",
       "st": "сдать биле́т",
       "tr": "chiptani qaytarib topshirmoq",
+      "en": "to return a ticket",
       "a1": [
         "Можно сдать билет?",
         "Chiptani qaytarib topshirsa bo'ladimi?"
@@ -2492,6 +2565,7 @@
       "p": "phrase",
       "st": "сесть на по́езд",
       "tr": "poyezdga chiqmoq",
+      "en": "to board a train",
       "a1": [
         "Мы сели на поезд вечером.",
         "Biz kechqurun poyezdga chiqdik."
@@ -2525,6 +2599,7 @@
       "g": "m",
       "st": "перево́зчик",
       "tr": "tashuvchi (kompaniya)",
+      "en": "carrier",
       "a1": [
         "Это хороший перевозчик.",
         "Bu yaxshi tashuvchi kompaniya."
@@ -2558,6 +2633,7 @@
       "g": "f",
       "st": "колея́",
       "tr": "temir yo'l izi",
+      "en": "track, gauge",
       "a1": [
         "Колея здесь широкая.",
         "Bu yerda temir yo'l izi keng."
@@ -2591,6 +2667,7 @@
       "g": "n",
       "st": "депо́",
       "tr": "depo",
+      "en": "depot",
       "a1": [
         "Поезд ушёл в депо.",
         "Poyezd depoga ketdi."
@@ -2624,6 +2701,7 @@
       "g": "f",
       "st": "спра́вочная",
       "tr": "ma'lumotxona",
+      "en": "information desk",
       "a1": [
         "Спросите в справочной.",
         "Ma'lumotxonadan so'rang."
@@ -2656,6 +2734,7 @@
       "p": "adjective",
       "st": "привокза́льный",
       "tr": "vokzal oldidagi",
+      "en": "station-front, near the station",
       "a1": [
         "Привокзальная площадь очень большая.",
         "Vokzal oldidagi maydon juda katta."
@@ -2689,6 +2768,7 @@
       "g": "m",
       "st": "ночно́й по́езд",
       "tr": "tungi poyezd",
+      "en": "night train",
       "a1": [
         "Ночной поезд приходит утром.",
         "Tungi poyezd ertalab keladi."
@@ -2722,6 +2802,7 @@
       "g": "m",
       "st": "биле́т на по́езд",
       "tr": "poyezd chiptasi",
+      "en": "train ticket",
       "a1": [
         "Я купил билет на поезд.",
         "Men poyezd chiptasini sotib oldim."
@@ -2755,6 +2836,7 @@
       "g": "m",
       "st": "контро́ль биле́тов",
       "tr": "chiptalar nazorati",
+      "en": "ticket inspection",
       "a1": [
         "В вагоне контроль билетов.",
         "Vagonda chiptalar nazorati."
@@ -2788,6 +2870,7 @@
       "g": "m",
       "st": "нача́льник по́езда",
       "tr": "poyezd boshlig'i",
+      "en": "train manager",
       "a1": [
         "Начальник поезда идёт по вагонам.",
         "Poyezd boshlig'i vagonlarni aylanyapti."
@@ -2821,6 +2904,7 @@
       "g": "n",
       "st": "ме́сто у прохо́да",
       "tr": "yo'lak yonidagi joy",
+      "en": "aisle seat",
       "a1": [
         "У меня место у прохода.",
         "Mening joyim yo'lak yonida."
@@ -2854,6 +2938,7 @@
       "g": "m",
       "st": "стук колёс",
       "tr": "g'ildiraklar taqillashi",
+      "en": "clatter of wheels",
       "a1": [
         "Я слышу стук колёс.",
         "Men g'ildiraklar taqillashini eshityapman."
@@ -2887,6 +2972,7 @@
       "g": "m",
       "st": "железнодоро́жный перее́зд",
       "tr": "temir yo'l kesishmasi",
+      "en": "railroad crossing",
       "a1": [
         "Машина стоит у железнодорожного переезда.",
         "Mashina temir yo'l kesishmasi oldida turibdi."
@@ -2920,6 +3006,7 @@
       "g": "f",
       "st": "ста́нция назначе́ния",
       "tr": "borish bekati",
+      "en": "destination station",
       "a1": [
         "Какая у вас станция назначения?",
         "Qaysi bekatga borasiz?"
@@ -2953,6 +3040,7 @@
       "g": "n",
       "st": "вре́мя в пути́",
       "tr": "yo'ldagi vaqt",
+      "en": "travel time",
       "a1": [
         "Время в пути пять часов.",
         "Yo'lda besh soat ketadi."
@@ -2986,6 +3074,7 @@
       "g": "m",
       "st": "води́тель авто́буса",
       "tr": "avtobus haydovchisi",
+      "en": "bus driver",
       "a1": [
         "Водитель автобуса проверяет билеты.",
         "Avtobus haydovchisi chiptalarni tekshiryapti."
@@ -3019,6 +3108,7 @@
       "g": "m",
       "st": "туристи́ческий авто́бус",
       "tr": "turistik avtobus",
+      "en": "tour bus",
       "a1": [
         "Туристический автобус едет в Хиву.",
         "Turistik avtobus Xivaga ketyapti."
@@ -3052,6 +3142,7 @@
       "g": "m",
       "st": "двухэта́жный авто́бус",
       "tr": "ikki qavatli avtobus",
+      "en": "double-decker bus",
       "a1": [
         "Мы едем на двухэтажном автобусе.",
         "Biz ikki qavatli avtobusda ketyapmiz."
@@ -3085,6 +3176,7 @@
       "g": "m",
       "st": "това́рный ваго́н",
       "tr": "yuk vagoni",
+      "en": "freight car",
       "a1": [
         "Товарный вагон полный угля.",
         "Yuk vagoni ko'mirga to'la."
@@ -3118,6 +3210,7 @@
       "g": "f",
       "st": "цисте́рна",
       "tr": "sisterna",
+      "en": "tank car",
       "a1": [
         "В цистерне везут нефть.",
         "Sisternada neft tashiladi."
@@ -3151,6 +3244,7 @@
       "g": "f",
       "st": "переса́дочная ста́нция",
       "tr": "o'tish bekati",
+      "en": "transfer station",
       "a1": [
         "Это пересадочная станция.",
         "Bu o'tish bekati."
@@ -3184,6 +3278,7 @@
       "g": "f",
       "st": "коне́чная ста́нция",
       "tr": "oxirgi bekat",
+      "en": "terminal station, last stop",
       "a1": [
         "Ташкент — конечная станция.",
         "Toshkent — oxirgi bekat."
@@ -3217,6 +3312,7 @@
       "g": "m",
       "st": "авто́бусный рейс",
       "tr": "avtobus reysi",
+      "en": "bus trip, bus service",
       "a1": [
         "Автобусный рейс отменили.",
         "Avtobus reysi bekor qilindi."
@@ -3250,6 +3346,7 @@
       "g": "m",
       "st": "биле́т на авто́бус",
       "tr": "avtobus chiptasi",
+      "en": "bus ticket",
       "a1": [
         "Билет на автобус стоит дёшево.",
         "Avtobus chiptasi arzon."
@@ -3283,6 +3380,7 @@
       "g": "f",
       "st": "доро́жная су́мка",
       "tr": "yo'l sumkasi",
+      "en": "travel bag",
       "a1": [
         "Моя дорожная сумка тяжёлая.",
         "Yo'l sumkam og'ir."
@@ -3315,6 +3413,7 @@
       "p": "phrase",
       "st": "е́хать по́ездом",
       "tr": "poyezdda bormoq",
+      "en": "to go by train",
       "a1": [
         "Мы едем поездом в Хиву.",
         "Biz Xivaga poyezdda ketyapmiz."
@@ -3347,6 +3446,7 @@
       "p": "phrase",
       "st": "сесть в авто́бус",
       "tr": "avtobusga chiqmoq",
+      "en": "to get on a bus",
       "a1": [
         "Мама села в автобус.",
         "Onam avtobusga chiqdi."
@@ -3379,6 +3479,7 @@
       "p": "phrase",
       "st": "опозда́ть на по́езд",
       "tr": "poyezdga kechikmoq",
+      "en": "to miss the train, to be late for the train",
       "a1": [
         "Не опоздай на поезд!",
         "Poyezdga kechikma!"
@@ -3411,6 +3512,7 @@
       "p": "phrase",
       "st": "отста́ть от по́езда",
       "tr": "poyezddan qolib ketmoq",
+      "en": "to be left behind by the train",
       "a1": [
         "Он отстал от поезда.",
         "U poyezddan qolib ketdi."
@@ -3443,6 +3545,7 @@
       "p": "phrase",
       "st": "заня́ть ме́сто",
       "tr": "joy egallamoq",
+      "en": "to take a seat, to save a seat",
       "a1": [
         "Займи мне место, пожалуйста.",
         "Iltimos, menga joy egallab qo'y."
@@ -3475,6 +3578,7 @@
       "p": "verb",
       "st": "выса́живать",
       "tr": "tushirib qo'ymoq",
+      "en": "to drop off",
       "a1": [
         "Автобус высаживает пассажиров здесь.",
         "Avtobus yo'lovchilarni shu yerda tushiradi."
@@ -3526,6 +3630,7 @@
       "p": "verb",
       "st": "вы́садить",
       "tr": "tushirib qo'ymoq",
+      "en": "to drop off",
       "a1": [
         "Водитель высадил нас у вокзала.",
         "Haydovchi bizni vokzal oldida tushirib qo'ydi."

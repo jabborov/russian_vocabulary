@@ -9,6 +9,7 @@
       "p": "preposition",
       "st": "в",
       "tr": "-da, -ga (ichida, ichiga)",
+      "en": "in, into, to",
       "a1": [
         "Я живу в Ташкенте.",
         "Men Toshkentda yashayman."
@@ -41,6 +42,7 @@
       "p": "preposition",
       "st": "на",
       "tr": "-da, -ga (ustida, ustiga)",
+      "en": "on, onto, at",
       "a1": [
         "Книга на столе.",
         "Kitob stol ustida."
@@ -73,6 +75,7 @@
       "p": "preposition",
       "st": "с",
       "tr": "bilan; -dan",
+      "en": "with, from",
       "a1": [
         "Я пью чай с сахаром.",
         "Men choyni shakar bilan ichaman."
@@ -107,6 +110,7 @@
       "p": "preposition",
       "st": "у",
       "tr": "yonida; -da (bor)",
+      "en": "at, near, by",
       "a1": [
         "У меня есть брат.",
         "Mening akam bor."
@@ -139,6 +143,7 @@
       "p": "preposition",
       "st": "к",
       "tr": "-ga, tomon",
+      "en": "to, toward",
       "a1": [
         "Я иду к врачу.",
         "Men shifokorga boryapman."
@@ -171,6 +176,7 @@
       "p": "preposition",
       "st": "о",
       "tr": "haqida",
+      "en": "about",
       "a1": [
         "Это книга о Москве.",
         "Bu Moskva haqida kitob."
@@ -205,6 +211,7 @@
       "p": "preposition",
       "st": "по",
       "tr": "bo'ylab; orqali",
+      "en": "along, around, by",
       "a1": [
         "Мы гуляем по парку.",
         "Biz bog' bo'ylab sayr qilyapmiz."
@@ -237,6 +244,7 @@
       "p": "preposition",
       "st": "из",
       "tr": "-dan (ichidan)",
+      "en": "from, out of",
       "a1": [
         "Я из Узбекистана.",
         "Men O'zbekistondanman."
@@ -269,6 +277,7 @@
       "p": "preposition",
       "st": "от",
       "tr": "-dan (kimdan, qayerdan)",
+      "en": "from",
       "a1": [
         "Это письмо от мамы.",
         "Bu oyimdan kelgan xat."
@@ -301,6 +310,7 @@
       "p": "preposition",
       "st": "до",
       "tr": "-gacha",
+      "en": "until, up to",
       "a1": [
         "Магазин работает до восьми.",
         "Do'kon soat sakkizgacha ishlaydi."
@@ -333,6 +343,7 @@
       "p": "preposition",
       "st": "для",
       "tr": "uchun",
+      "en": "for",
       "a1": [
         "Это подарок для тебя.",
         "Bu sen uchun sovg'a."
@@ -365,6 +376,7 @@
       "p": "preposition",
       "st": "без",
       "tr": "-siz",
+      "en": "without",
       "a1": [
         "Я пью чай без сахара.",
         "Men choyni shakarsiz ichaman."
@@ -399,6 +411,7 @@
       "p": "preposition",
       "st": "за",
       "tr": "orqasida; uchun",
+      "en": "behind, for",
       "a1": [
         "Машина стоит за домом.",
         "Mashina uyning orqasida turibdi."
@@ -433,6 +446,7 @@
       "p": "preposition",
       "st": "под",
       "tr": "ostida, tagida",
+      "en": "under",
       "a1": [
         "Кошка спит под столом.",
         "Mushuk stol ostida uxlayapti."
@@ -467,6 +481,7 @@
       "p": "preposition",
       "st": "над",
       "tr": "ustida, tepasida",
+      "en": "above, over",
       "a1": [
         "Лампа висит над столом.",
         "Chiroq stol tepasida osilib turibdi."
@@ -501,6 +516,7 @@
       "p": "preposition",
       "st": "пе́ред",
       "tr": "oldida",
+      "en": "in front of, before",
       "a1": [
         "Парк перед школой.",
         "Bog' maktab oldida."
@@ -533,6 +549,7 @@
       "p": "preposition",
       "st": "ме́жду",
       "tr": "orasida",
+      "en": "between",
       "a1": [
         "Банк между аптекой и магазином.",
         "Bank dorixona bilan do'kon orasida."
@@ -565,6 +582,7 @@
       "p": "preposition",
       "st": "о́коло",
       "tr": "yonida, atrofida",
+      "en": "near, around",
       "a1": [
         "Я живу около метро.",
         "Men metro yonida yashayman."
@@ -599,6 +617,7 @@
       "p": "preposition",
       "st": "че́рез",
       "tr": "orqali; -dan o'tib",
+      "en": "through, across",
       "a1": [
         "Мы идём через парк.",
         "Biz bog' orqali o'tyapmiz."
@@ -631,6 +650,7 @@
       "p": "preposition",
       "st": "про",
       "tr": "haqida",
+      "en": "about",
       "a1": [
         "Расскажи про свою семью.",
         "O'z oilang haqida gapirib ber."
@@ -665,6 +685,7 @@
       "p": "conjunction",
       "st": "и",
       "tr": "va",
+      "en": "and",
       "a1": [
         "Мама и папа дома.",
         "Oyim va dadam uyda."
@@ -697,6 +718,7 @@
       "p": "conjunction",
       "st": "а",
       "tr": "esa; lekin",
+      "en": "and, but (contrast)",
       "a1": [
         "Я врач, а он учитель.",
         "Men shifokorman, u esa o'qituvchi."
@@ -729,6 +751,7 @@
       "p": "conjunction",
       "st": "но",
       "tr": "lekin, ammo",
+      "en": "but",
       "a1": [
         "Я устал, но работаю.",
         "Men charchadim, lekin ishlayapman."
@@ -761,6 +784,7 @@
       "p": "conjunction",
       "st": "и́ли",
       "tr": "yoki",
+      "en": "or",
       "a1": [
         "Чай или кофе?",
         "Choymi yoki qahvami?"
@@ -793,6 +817,7 @@
       "p": "conjunction",
       "st": "е́сли",
       "tr": "agar",
+      "en": "if",
       "a1": [
         "Если хочешь, приходи.",
         "Agar xohlasang, kel."
@@ -825,6 +850,7 @@
       "p": "conjunction",
       "st": "потому́ что",
       "tr": "chunki",
+      "en": "because",
       "a1": [
         "Я дома, потому что болею.",
         "Men uydaman, chunki kasalman."
@@ -857,6 +883,7 @@
       "p": "conjunction",
       "st": "что́бы",
       "tr": "uchun, -ish uchun",
+      "en": "in order to, so that",
       "a1": [
         "Я учу русский, чтобы работать.",
         "Men ishlash uchun rus tilini o'rganyapman."
@@ -889,6 +916,7 @@
       "p": "adverb",
       "st": "поэ́тому",
       "tr": "shuning uchun",
+      "en": "so, therefore",
       "a1": [
         "Идёт дождь, поэтому я дома.",
         "Yomg'ir yog'yapti, shuning uchun men uydaman."
@@ -921,6 +949,7 @@
       "p": "particle",
       "st": "не",
       "tr": "emas; -ma- (inkor)",
+      "en": "not",
       "a1": [
         "Я не знаю.",
         "Men bilmayman."
@@ -953,6 +982,7 @@
       "p": "particle",
       "st": "да",
       "tr": "ha",
+      "en": "yes",
       "a1": [
         "Да, я студент.",
         "Ha, men talabaman."
@@ -987,6 +1017,7 @@
       "p": "particle",
       "st": "нет",
       "tr": "yo'q",
+      "en": "no",
       "a1": [
         "Нет, я не устал.",
         "Yo'q, men charchamadim."
@@ -1021,6 +1052,7 @@
       "p": "particle",
       "st": "то́лько",
       "tr": "faqat",
+      "en": "only",
       "a1": [
         "У меня только сто рублей.",
         "Menda faqat yuz rubl bor."
@@ -1053,6 +1085,7 @@
       "p": "particle",
       "st": "да́же",
       "tr": "hatto",
+      "en": "even",
       "a1": [
         "Он работает даже в субботу.",
         "U hatto shanba kuni ham ishlaydi."
@@ -1085,6 +1118,7 @@
       "p": "particle",
       "st": "вот",
       "tr": "mana",
+      "en": "here (is)",
       "a1": [
         "Вот мой дом.",
         "Mana mening uyim."
@@ -1117,6 +1151,7 @@
       "p": "particle",
       "st": "ли",
       "tr": "-mi (so'roq yuklamasi)",
+      "en": "whether, if",
       "a1": [
         "Не знаю, придёт ли он.",
         "U keladimi, yo'qmi, bilmayman."
@@ -1149,6 +1184,7 @@
       "p": "adverb",
       "st": "здесь",
       "tr": "shu yerda, bu yerda",
+      "en": "here",
       "a1": [
         "Я живу здесь.",
         "Men shu yerda yashayman."
@@ -1185,6 +1221,7 @@
       "p": "adverb",
       "st": "там",
       "tr": "u yerda, o'sha yerda",
+      "en": "there",
       "a1": [
         "Там мой дом.",
         "Mening uyim u yerda."
@@ -1219,6 +1256,7 @@
       "p": "adverb",
       "st": "тут",
       "tr": "bu yerda",
+      "en": "here (colloquial)",
       "a1": [
         "Тут очень красиво.",
         "Bu yer juda chiroyli."
@@ -1255,6 +1293,7 @@
       "p": "adverb",
       "st": "туда́",
       "tr": "u yerga",
+      "en": "there (direction)",
       "a1": [
         "Я иду туда.",
         "Men u yerga boryapman."
@@ -1289,6 +1328,7 @@
       "p": "adverb",
       "st": "сюда́",
       "tr": "bu yerga",
+      "en": "here (direction)",
       "a1": [
         "Иди сюда, пожалуйста!",
         "Bu yerga kel, iltimos!"
@@ -1323,6 +1363,7 @@
       "p": "adverb",
       "st": "везде́",
       "tr": "hamma joyda",
+      "en": "everywhere",
       "a1": [
         "Везде много людей.",
         "Hamma joyda odam ko'p."
@@ -1357,6 +1398,7 @@
       "p": "adverb",
       "st": "ря́дом",
       "tr": "yonida, yaqinida",
+      "en": "nearby, next to",
       "a1": [
         "Магазин рядом с домом.",
         "Do'kon uyning yonida."
@@ -1391,6 +1433,7 @@
       "p": "preposition",
       "st": "вме́сто",
       "tr": "o'rniga",
+      "en": "instead of",
       "a1": [
         "Я пью чай вместо кофе.",
         "Men qahva o'rniga choy ichaman."
@@ -1423,6 +1466,7 @@
       "p": "adverb",
       "st": "наверху́",
       "tr": "yuqorida, tepada",
+      "en": "upstairs, above",
       "a1": [
         "Спальня наверху.",
         "Yotoqxona yuqorida."
@@ -1457,6 +1501,7 @@
       "p": "adverb",
       "st": "внизу́",
       "tr": "pastda",
+      "en": "downstairs, below",
       "a1": [
         "Кухня внизу.",
         "Oshxona pastda."
@@ -1491,6 +1536,7 @@
       "p": "adverb",
       "st": "о́чень",
       "tr": "juda",
+      "en": "very",
       "a1": [
         "Я очень рад.",
         "Men juda xursandman."
@@ -1523,6 +1569,7 @@
       "p": "adverb",
       "st": "сли́шком",
       "tr": "haddan tashqari, juda ham",
+      "en": "too",
       "a1": [
         "Чай слишком горячий.",
         "Choy haddan tashqari issiq."
@@ -1555,6 +1602,7 @@
       "p": "adverb",
       "st": "совсе́м",
       "tr": "butunlay, umuman",
+      "en": "completely, at all",
       "a1": [
         "Я совсем не устал.",
         "Men umuman charchamadim."
@@ -1587,6 +1635,7 @@
       "p": "adverb",
       "st": "почти́",
       "tr": "deyarli",
+      "en": "almost",
       "a1": [
         "Я почти готов.",
         "Men deyarli tayyorman."
@@ -1619,6 +1668,7 @@
       "p": "adverb",
       "st": "так",
       "tr": "shunday, shunchalik",
+      "en": "so, like this",
       "a1": [
         "Ты так хорошо поёшь!",
         "Sen shunday yaxshi kuylaysan!"
@@ -1651,6 +1701,7 @@
       "p": "adverb",
       "st": "то́же",
       "tr": "ham",
+      "en": "too, also",
       "a1": [
         "Я тоже студент.",
         "Men ham talabaman."
@@ -1685,6 +1736,7 @@
       "p": "adverb",
       "st": "хорошо́",
       "tr": "yaxshi",
+      "en": "well",
       "a1": [
         "Он хорошо говорит по-русски.",
         "U ruschani yaxshi gapiradi."
@@ -1719,6 +1771,7 @@
       "p": "adverb",
       "st": "наприме́р",
       "tr": "masalan",
+      "en": "for example",
       "a1": [
         "Я люблю фрукты, например, яблоки.",
         "Men mevalarni yaxshi ko'raman, masalan, olmani."
@@ -1751,6 +1804,7 @@
       "p": "adverb",
       "st": "осо́бенно",
       "tr": "ayniqsa",
+      "en": "especially",
       "a1": [
         "Я особенно люблю чай.",
         "Men ayniqsa choyni yaxshi ko'raman."
@@ -1783,6 +1837,7 @@
       "p": "preposition",
       "st": "про́тив",
       "tr": "qarshi",
+      "en": "against",
       "a1": [
         "Я против этого плана.",
         "Men bu rejaga qarshiman."
@@ -1817,6 +1872,7 @@
       "p": "preposition",
       "st": "вдоль",
       "tr": "bo'ylab",
+      "en": "along",
       "a1": [
         "Мы гуляем вдоль реки.",
         "Biz daryo bo'ylab sayr qilyapmiz."
@@ -1849,6 +1905,7 @@
       "p": "preposition",
       "st": "среди́",
       "tr": "orasida, o'rtasida",
+      "en": "among",
       "a1": [
         "Среди друзей я счастлив.",
         "Do'stlar orasida men baxtliman."
@@ -1883,6 +1940,7 @@
       "p": "preposition",
       "st": "кро́ме",
       "tr": "...dan tashqari",
+      "en": "except, besides",
       "a1": [
         "Кроме меня, все пришли.",
         "Mendan tashqari hamma keldi."
@@ -1915,6 +1973,7 @@
       "p": "preposition",
       "st": "по́сле",
       "tr": "...dan keyin",
+      "en": "after",
       "a1": [
         "После работы я отдыхаю.",
         "Ishdan keyin dam olaman."
@@ -1950,6 +2009,7 @@
       "p": "preposition",
       "st": "благодаря́",
       "tr": "tufayli, sharofati bilan",
+      "en": "thanks to",
       "a1": [
         "Благодаря тебе я всё понял.",
         "Sen tufayli hammasini tushundim."
@@ -1982,6 +2042,7 @@
       "p": "preposition",
       "st": "ра́ди",
       "tr": "uchun, ... deb",
+      "en": "for the sake of",
       "a1": [
         "Я работаю ради семьи.",
         "Men oilam uchun ishlayman."
@@ -2016,6 +2077,7 @@
       "p": "preposition",
       "st": "насчёт",
       "tr": "haqida, to'g'risida",
+      "en": "about, concerning",
       "a1": [
         "Я позвоню насчёт работы.",
         "Ish haqida qo'ng'iroq qilaman."
@@ -2051,6 +2113,7 @@
       "p": "preposition",
       "st": "из-за́",
       "tr": "... sababli; ortidan",
+      "en": "because of, from behind",
       "a1": [
         "Из-за дождя мы дома.",
         "Yomg'ir sababli biz uydamiz."
@@ -2083,6 +2146,7 @@
       "p": "preposition",
       "st": "из-по́д",
       "tr": "ostidan",
+      "en": "from under",
       "a1": [
         "Кошка вышла из-под стола.",
         "Mushuk stol ostidan chiqdi."
@@ -2115,6 +2179,7 @@
       "p": "preposition",
       "st": "ми́мо",
       "tr": "yonidan (o'tib)",
+      "en": "past, by",
       "a1": [
         "Я прошёл мимо магазина.",
         "Men do'kon yonidan o'tdim."
@@ -2147,6 +2212,7 @@
       "p": "preposition",
       "st": "вокру́г",
       "tr": "atrofida",
+      "en": "around",
       "a1": [
         "Дети стоят вокруг ёлки.",
         "Bolalar archa atrofida turibdi."
@@ -2179,6 +2245,7 @@
       "p": "conjunction",
       "st": "кро́ме того́",
       "tr": "bundan tashqari",
+      "en": "besides, moreover",
       "a1": [
         "Кроме того, он очень умный.",
         "Bundan tashqari, u juda aqlli."
@@ -2211,6 +2278,7 @@
       "p": "conjunction",
       "st": "та́кже",
       "tr": "shuningdek, ham",
+      "en": "also, as well",
       "a1": [
         "Я также говорю по-английски.",
         "Men ingliz tilida ham gapiraman."
@@ -2245,6 +2313,7 @@
       "p": "conjunction",
       "st": "зато́",
       "tr": "lekin, buning o'rniga",
+      "en": "but then, on the other hand",
       "a1": [
         "Дом маленький, зато уютный.",
         "Uy kichik, lekin shinam."
@@ -2277,6 +2346,7 @@
       "p": "conjunction",
       "st": "одна́ко",
       "tr": "biroq, ammo",
+      "en": "however",
       "a1": [
         "Однако он не пришёл.",
         "Biroq u kelmadi."
@@ -2311,6 +2381,7 @@
       "p": "conjunction",
       "st": "хотя́",
       "tr": "garchi, ... bo'lsa ham",
+      "en": "although",
       "a1": [
         "Хотя холодно, мы гуляем.",
         "Sovuq bo'lsa ham, sayr qilyapmiz."
@@ -2343,6 +2414,7 @@
       "p": "conjunction",
       "st": "как бу́дто",
       "tr": "go'yo, xuddi",
+      "en": "as if",
       "a1": [
         "Он смотрит, как будто знает.",
         "U go'yo biladigandek qaraydi."
@@ -2375,6 +2447,7 @@
       "p": "conjunction",
       "st": "чем",
       "tr": "...dan (ko'ra)",
+      "en": "than",
       "a1": [
         "Чай лучше, чем кофе.",
         "Choy qahvadan yaxshiroq."
@@ -2407,6 +2480,7 @@
       "p": "conjunction",
       "st": "так как",
       "tr": "chunki, ... sababli",
+      "en": "since, as",
       "a1": [
         "Я дома, так как болею.",
         "Men uydaman, chunki kasalman."
@@ -2441,6 +2515,7 @@
       "p": "conjunction",
       "st": "то есть",
       "tr": "ya'ni",
+      "en": "that is",
       "a1": [
         "Завтра, то есть в среду.",
         "Ertaga, ya'ni chorshanba kuni."
@@ -2473,6 +2548,7 @@
       "p": "conjunction",
       "st": "ли́бо",
       "tr": "yoki, yo",
+      "en": "or, either",
       "a1": [
         "Либо чай, либо кофе.",
         "Yo choy, yo qahva."
@@ -2507,6 +2583,7 @@
       "p": "conjunction",
       "st": "так что",
       "tr": "shuning uchun, demak",
+      "en": "so",
       "a1": [
         "Я устал, так что иду спать.",
         "Charchadim, shuning uchun uxlagani boraman."
@@ -2541,6 +2618,7 @@
       "p": "particle",
       "st": "ведь",
       "tr": "axir",
+      "en": "after all",
       "a1": [
         "Ведь я тебе говорил!",
         "Axir men senga aytgandim!"
@@ -2573,6 +2651,7 @@
       "p": "particle",
       "st": "же",
       "tr": "-ku, axir; xuddi",
+      "en": "(emphatic particle), the same",
       "a1": [
         "Это же мой друг!",
         "Bu mening do'stim-ku!"
@@ -2605,6 +2684,7 @@
       "p": "particle",
       "st": "ну",
       "tr": "xo'sh, qani",
+      "en": "well",
       "a1": [
         "Ну, как дела?",
         "Xo'sh, ishlar qalay?"
@@ -2637,6 +2717,7 @@
       "p": "particle",
       "st": "ра́зве",
       "tr": "nahotki, ...mi",
+      "en": "really?, is it that",
       "a1": [
         "Разве ты не знаешь?",
         "Nahotki sen bilmasang?"
@@ -2669,6 +2750,7 @@
       "p": "particle",
       "st": "неуже́ли",
       "tr": "nahotki",
+      "en": "really?, is it possible",
       "a1": [
         "Неужели это правда?",
         "Nahotki bu rost?"
@@ -2701,6 +2783,7 @@
       "p": "particle",
       "st": "пусть",
       "tr": "mayli, qo'y; ...sin",
+      "en": "let",
       "a1": [
         "Пусть он придёт.",
         "U kelsin."
@@ -2733,6 +2816,7 @@
       "p": "particle",
       "st": "бы",
       "tr": "-ardi, -gan bo'lardi (shart mayli)",
+      "en": "would",
       "a1": [
         "Я бы хотел чаю.",
         "Men choy ichishni xohlardim."
@@ -2765,6 +2849,7 @@
       "p": "particle",
       "st": "и́менно",
       "tr": "aynan",
+      "en": "exactly, precisely",
       "a1": [
         "Именно это я хотел.",
         "Aynan shuni xohlardim."
@@ -2797,6 +2882,7 @@
       "p": "particle",
       "st": "лишь",
       "tr": "faqat",
+      "en": "only, just",
       "a1": [
         "Лишь он знает ответ.",
         "Faqat u javobni biladi."
@@ -2831,6 +2917,7 @@
       "p": "particle",
       "st": "ни",
       "tr": "ham (inkorda), hech",
+      "en": "not a (single), neither",
       "a1": [
         "У меня нет ни рубля.",
         "Menda bir rubl ham yo'q."
@@ -2863,6 +2950,7 @@
       "p": "adverb",
       "st": "вообще́",
       "tr": "umuman",
+      "en": "in general, at all",
       "a1": [
         "Я вообще не пью кофе.",
         "Men umuman qahva ichmayman."
@@ -2895,6 +2983,7 @@
       "p": "adverb",
       "st": "дово́льно",
       "tr": "ancha, yetarlicha",
+      "en": "fairly, quite",
       "a1": [
         "Сегодня довольно холодно.",
         "Bugun ancha sovuq."
@@ -2927,6 +3016,7 @@
       "p": "adverb",
       "st": "чуть",
       "tr": "sal, ozgina; sal bo'lmasa",
+      "en": "slightly, nearly",
       "a1": [
         "Я чуть не упал.",
         "Men sal bo'lmasa yiqilardim."
@@ -2959,6 +3049,7 @@
       "p": "adverb",
       "st": "соверше́нно",
       "tr": "butunlay, mutlaqo",
+      "en": "completely, absolutely",
       "a1": [
         "Это совершенно новый дом.",
         "Bu mutlaqo yangi uy."
@@ -2994,6 +3085,7 @@
       "p": "adverb",
       "st": "ина́че",
       "tr": "boshqacha; aks holda",
+      "en": "differently, otherwise",
       "a1": [
         "Я думаю иначе.",
         "Men boshqacha o'ylayman."
@@ -3028,6 +3120,7 @@
       "p": "adverb",
       "st": "по-друго́му",
       "tr": "boshqacha",
+      "en": "differently, in a different way",
       "a1": [
         "Давай сделаем по-другому.",
         "Keling, boshqacha qilaylik."
@@ -3062,6 +3155,7 @@
       "p": "adverb",
       "st": "бы́стро",
       "tr": "tez",
+      "en": "quickly, fast",
       "a1": [
         "Он быстро бегает.",
         "U tez yuguradi."
@@ -3096,6 +3190,7 @@
       "p": "adverb",
       "st": "ме́дленно",
       "tr": "sekin",
+      "en": "slowly",
       "a1": [
         "Говорите медленно, пожалуйста.",
         "Iltimos, sekin gapiring."
@@ -3130,6 +3225,7 @@
       "p": "adverb",
       "st": "про́сто",
       "tr": "shunchaki; oddiy",
+      "en": "just, simply",
       "a1": [
         "Я просто устал.",
         "Men shunchaki charchadim."
@@ -3162,6 +3258,7 @@
       "p": "adverb",
       "st": "вполне́",
       "tr": "to'la, butunlay; ancha",
+      "en": "quite, fully",
       "a1": [
         "Это вполне нормально.",
         "Bu butunlay normal."
@@ -3194,6 +3291,7 @@
       "p": "adverb",
       "st": "по́лностью",
       "tr": "to'liq, butunlay",
+      "en": "completely, fully",
       "a1": [
         "Я полностью согласен.",
         "Men to'liq roziman."
@@ -3228,6 +3326,7 @@
       "p": "adverb",
       "st": "случа́йно",
       "tr": "tasodifan",
+      "en": "by chance, accidentally",
       "a1": [
         "Я случайно его встретил.",
         "Men uni tasodifan uchratdim."
@@ -3262,6 +3361,7 @@
       "p": "adverb",
       "st": "специа́льно",
       "tr": "atayin, maxsus",
+      "en": "on purpose, specially",
       "a1": [
         "Я пришёл специально к тебе.",
         "Men atayin senga keldim."
@@ -3296,17 +3396,20 @@
     "также": {
       "p": "adverb",
       "st": "та́кже",
-      "tr": "shuningdek, ham"
+      "tr": "shuningdek, ham",
+      "en": "also, as well"
     },
     "нигде": {
       "p": "adverb",
       "st": "нигде́",
-      "tr": "hech qayerda"
+      "tr": "hech qayerda",
+      "en": "nowhere"
     },
     "плохо": {
       "p": "adverb",
       "st": "пло́хо",
-      "tr": "yomon"
+      "tr": "yomon",
+      "en": "badly"
     }
   }
 }

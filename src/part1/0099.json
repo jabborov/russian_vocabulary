@@ -10,6 +10,7 @@
       "g": "n",
       "st": "дома́шнее живо́тное",
       "tr": "uy hayvoni",
+      "en": "pet",
       "a1": [
         "У нас есть домашнее животное.",
         "Bizda uy hayvoni bor."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "хомя́к",
       "tr": "hamster",
+      "en": "hamster",
       "a1": [
         "Хомяк спит в клетке.",
         "Hamster qafasda uxlaydi."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "морска́я сви́нка",
       "tr": "dengiz cho'chqachasi",
+      "en": "guinea pig",
       "a1": [
         "Морская свинка ест морковь.",
         "Dengiz cho'chqachasi sabzi yeydi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "аква́риум",
       "tr": "akvarium",
+      "en": "aquarium",
       "a1": [
         "В аквариуме чистая вода.",
         "Akvariumda suv toza."
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "ры́бка",
       "tr": "baliqcha",
+      "en": "little fish",
       "a1": [
         "Рыбка плавает в аквариуме.",
         "Baliqcha akvariumda suzadi."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "поводо́к",
       "tr": "tasma, bog'ich (it uchun)",
+      "en": "leash",
       "a1": [
         "Собака гуляет на поводке.",
         "It tasmada sayr qiladi."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "оше́йник",
       "tr": "bo'yinbog' (hayvon uchun)",
+      "en": "collar",
       "a1": [
         "У собаки красный ошейник.",
         "Itning qizil bo'yinbog'i bor."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "намо́рдник",
       "tr": "tumshuqbog'",
+      "en": "muzzle",
       "a1": [
         "Большая собака в наморднике.",
         "Katta it tumshuqbog'da."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "шле́йка",
       "tr": "kamarcha (hayvon uchun)",
+      "en": "harness",
       "a1": [
         "Кот гуляет в шлейке.",
         "Mushuk kamarchada sayr qiladi."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "витами́н",
       "tr": "vitamin",
+      "en": "vitamin",
       "a1": [
         "Щенку нужны витамины.",
         "Kuchukchaga vitaminlar kerak."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "наполни́тель",
       "tr": "to'ldirgich (lotok uchun)",
+      "en": "cat litter",
       "a1": [
         "Мама купила наполнитель.",
         "Onam to'ldirgich sotib oldi."
@@ -373,6 +384,7 @@
       "g": "f",
       "st": "бу́дка",
       "tr": "it uychasi",
+      "en": "doghouse",
       "a1": [
         "Собака живёт в будке.",
         "It uychada yashaydi."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "волье́р",
       "tr": "volyer, to'rli qo'ra",
+      "en": "enclosure, pen",
       "a1": [
         "Собаки бегают в вольере.",
         "Itlar volyerda yuguradi."
@@ -439,6 +452,7 @@
       "g": "f",
       "st": "лежа́нка",
       "tr": "yotoqcha (hayvon uchun)",
+      "en": "pet bed",
       "a1": [
         "У кота мягкая лежанка.",
         "Mushukning yumshoq yotoqchasi bor."
@@ -472,6 +486,7 @@
       "g": "f",
       "st": "когтето́чка",
       "tr": "tirnoq qayragich",
+      "en": "scratching post",
       "a1": [
         "Кот любит когтеточку.",
         "Mushuk tirnoq qayragichni yaxshi ko'radi."
@@ -505,6 +520,7 @@
       "g": "f",
       "st": "перено́ска",
       "tr": "tashish qutisi (hayvon uchun)",
+      "en": "pet carrier",
       "a1": [
         "Кошка сидит в переноске.",
         "Mushuk tashish qutisida o'tiribdi."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "пои́лка",
       "tr": "suv idishi, sug'orgich",
+      "en": "water bowl",
       "a1": [
         "В поилке нет воды.",
         "Suv idishida suv yo'q."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "ветклини́ка",
       "tr": "veterinariya klinikasi",
+      "en": "vet clinic",
       "a1": [
         "Ветклиника работает до восьми.",
         "Veterinariya klinikasi soat sakkizgacha ishlaydi."
@@ -604,6 +622,7 @@
       "g": "f",
       "st": "царапи́на",
       "tr": "tirnalgan joy",
+      "en": "scratch",
       "a1": [
         "На руке царапина.",
         "Qo'limda tirnalgan joy bor."
@@ -637,6 +656,7 @@
       "g": "f",
       "st": "ли́нька",
       "tr": "tullash",
+      "en": "shedding, molting",
       "a1": [
         "Весной у собаки линька.",
         "Bahorda it tullaydi."
@@ -670,6 +690,7 @@
       "g": "f",
       "st": "кли́чка",
       "tr": "laqab (hayvon ismi)",
+      "en": "pet name, name (of an animal)",
       "a1": [
         "Какая кличка у собаки?",
         "Itning laqabi nima?"
@@ -703,6 +724,7 @@
       "g": "f",
       "st": "поро́да",
       "tr": "zot",
+      "en": "breed",
       "a1": [
         "Какой породы ваша собака?",
         "Itingiz qaysi zotdan?"
@@ -736,6 +758,7 @@
       "g": "f",
       "st": "дворня́га",
       "tr": "zotsiz it",
+      "en": "mongrel, mutt",
       "a1": [
         "Наша дворняга очень умная.",
         "Bizning zotsiz itimiz juda aqlli."
@@ -769,6 +792,7 @@
       "g": "m",
       "st": "прию́т",
       "tr": "boshpana (hayvonlar uchun)",
+      "en": "animal shelter",
       "a1": [
         "Мы взяли кошку из приюта.",
         "Biz mushukni boshpanadan oldik."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "зоомагази́н",
       "tr": "zoodo'kon, hayvonlar do'koni",
+      "en": "pet shop",
       "a1": [
         "Я купил рыбку в зоомагазине.",
         "Men baliqchani zoodo'kondan sotib oldim."
@@ -835,6 +860,7 @@
       "g": "f",
       "st": "дрессиро́вка",
       "tr": "o'rgatish, dressirovka",
+      "en": "training",
       "a1": [
         "Дрессировка идёт каждый день.",
         "O'rgatish har kuni bo'ladi."
@@ -868,6 +894,7 @@
       "g": "m",
       "st": "кино́лог",
       "tr": "kinolog, it mutaxassisi",
+      "en": "dog handler, dog expert",
       "a1": [
         "Кинолог учит собак.",
         "Kinolog itlarni o'rgatadi."
@@ -901,6 +928,7 @@
       "g": "m",
       "st": "заво́дчик",
       "tr": "zotli hayvon boquvchi",
+      "en": "breeder",
       "a1": [
         "Мы купили щенка у заводчика.",
         "Biz kuchukchani boquvchidan sotib oldik."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "пито́мник",
       "tr": "pitomnik, itxona",
+      "en": "kennel",
       "a1": [
         "В питомнике много щенков.",
         "Pitomnikda kuchukchalar ko'p."
@@ -967,6 +996,7 @@
       "g": "m",
       "st": "микрочи́п",
       "tr": "mikrochip",
+      "en": "microchip",
       "a1": [
         "У кота есть микрочип.",
         "Mushukda mikrochip bor."
@@ -1000,6 +1030,7 @@
       "g": "m",
       "st": "жето́н",
       "tr": "jeton, belgi",
+      "en": "tag",
       "a1": [
         "На ошейнике висит жетон.",
         "Bo'yinbog'da jeton osilib turibdi."
@@ -1033,6 +1064,7 @@
       "g": "m",
       "st": "терра́риум",
       "tr": "terrarium",
+      "en": "terrarium",
       "a1": [
         "Черепаха живёт в террариуме.",
         "Toshbaqa terrariumda yashaydi."
@@ -1066,6 +1098,7 @@
       "g": "f",
       "st": "канаре́йка",
       "tr": "kanareyka",
+      "en": "canary",
       "a1": [
         "Канарейка красиво поёт.",
         "Kanareyka chiroyli sayraydi."
@@ -1099,6 +1132,7 @@
       "g": "m",
       "st": "хорёк",
       "tr": "xorek, sassiqko'zan",
+      "en": "ferret",
       "a1": [
         "Хорёк очень любопытный.",
         "Xorek juda qiziquvchan."
@@ -1132,6 +1166,7 @@
       "g": "f",
       "st": "шинши́лла",
       "tr": "shinshilla",
+      "en": "chinchilla",
       "a1": [
         "Шиншилла спит днём.",
         "Shinshilla kunduzi uxlaydi."
@@ -1165,6 +1200,7 @@
       "g": "m",
       "st": "попуга́йчик",
       "tr": "to'tiqushcha",
+      "en": "budgie, little parrot",
       "a1": [
         "Попугайчик сидит на руке.",
         "To'tiqushcha qo'lda o'tiribdi."
@@ -1198,6 +1234,7 @@
       "g": "m",
       "st": "пёс",
       "tr": "it",
+      "en": "dog",
       "a1": [
         "Это мой верный пёс.",
         "Bu mening sodiq itim."
@@ -1233,6 +1270,7 @@
       "g": "f",
       "st": "соба́чка",
       "tr": "kuchukcha, itcha",
+      "en": "doggy, little dog",
       "a1": [
         "Собачка бежит к маме.",
         "Itcha onasi tomon yuguradi."
@@ -1266,6 +1304,7 @@
       "g": "m",
       "st": "ко́тик",
       "tr": "mushukcha",
+      "en": "kitty",
       "a1": [
         "Котик спит на диване.",
         "Mushukcha divanda uxlaydi."
@@ -1299,6 +1338,7 @@
       "g": "m",
       "st": "хво́стик",
       "tr": "dumcha",
+      "en": "little tail",
       "a1": [
         "Щенок виляет хвостиком.",
         "Kuchukcha dumchasini likillatadi."
@@ -1332,6 +1372,7 @@
       "g": "n",
       "st": "кормле́ние",
       "tr": "ovqatlantirish, yem berish",
+      "en": "feeding",
       "a1": [
         "Кормление в семь часов.",
         "Yem berish soat yettida."
@@ -1365,6 +1406,7 @@
       "g": "m",
       "st": "вы́гул",
       "tr": "sayr qildirish",
+      "en": "walk (of a dog)",
       "a1": [
         "Утром у нас выгул собаки.",
         "Ertalab itni sayr qildiramiz."
@@ -1398,6 +1440,7 @@
       "g": "f",
       "st": "стерилиза́ция",
       "tr": "sterilizatsiya",
+      "en": "spaying, neutering",
       "a1": [
         "Стерилизация кошки стоит дорого.",
         "Mushukni sterilizatsiya qilish qimmat."
@@ -1431,6 +1474,7 @@
       "g": "m",
       "st": "поводы́рь",
       "tr": "yo'lboshlovchi (it)",
+      "en": "guide dog",
       "a1": [
         "Собака-поводырь помогает слепому.",
         "Yo'lboshlovchi it ko'rga yordam beradi."
@@ -1463,6 +1507,7 @@
       "p": "verb",
       "st": "приюти́ть",
       "tr": "boshpana bermoq, uyiga olmoq",
+      "en": "to take in, to shelter",
       "a1": [
         "Мы приютили котёнка.",
         "Biz mushukchaga boshpana berdik."
@@ -1514,6 +1559,7 @@
       "p": "verb",
       "st": "выгу́ливать",
       "tr": "sayr qildirmoq (itni)",
+      "en": "to walk (a dog)",
       "a1": [
         "Папа выгуливает собаку.",
         "Dadam itni sayr qildiryapti."
@@ -1565,6 +1611,7 @@
       "p": "verb",
       "st": "вы́гулять",
       "tr": "sayr qildirib kelmoq",
+      "en": "to walk (a dog)",
       "a1": [
         "Я уже выгулял собаку.",
         "Men itni allaqachon sayr qildirdim."
@@ -1616,6 +1663,7 @@
       "p": "verb",
       "st": "дрессирова́ть",
       "tr": "o'rgatmoq (hayvonni)",
+      "en": "to train",
       "a1": [
         "Он дрессирует собак.",
         "U itlarni o'rgatadi."
@@ -1667,6 +1715,7 @@
       "p": "verb",
       "st": "приручи́ть",
       "tr": "qo'lga o'rgatmoq",
+      "en": "to tame",
       "a1": [
         "Мальчик приручил птицу.",
         "Bola qushni qo'lga o'rgatdi."
@@ -1718,6 +1767,7 @@
       "p": "verb",
       "st": "купа́ть",
       "tr": "cho'miltirmoq",
+      "en": "to bathe",
       "a1": [
         "Мы купаем собаку.",
         "Biz itni cho'miltiryapmiz."
@@ -1769,6 +1819,7 @@
       "p": "verb",
       "st": "искупа́ть",
       "tr": "cho'miltirib olmoq",
+      "en": "to bathe",
       "a1": [
         "Я искупал щенка.",
         "Men kuchukchani cho'miltirdim."
@@ -1820,6 +1871,7 @@
       "p": "verb",
       "st": "мурлы́кать",
       "tr": "xurillamoq (mushuk)",
+      "en": "to purr",
       "a1": [
         "Кошка тихо мурлычет.",
         "Mushuk sekin xurillayapti."
@@ -1871,6 +1923,7 @@
       "p": "verb",
       "st": "рыча́ть",
       "tr": "irillamoq",
+      "en": "to growl",
       "a1": [
         "Собака рычит на кота.",
         "It mushukka irillayapti."
@@ -1922,6 +1975,7 @@
       "p": "verb",
       "st": "шипе́ть",
       "tr": "pishillamoq",
+      "en": "to hiss",
       "a1": [
         "Кошка шипит на собаку.",
         "Mushuk itga pishillayapti."
@@ -1973,6 +2027,7 @@
       "p": "verb",
       "st": "куса́ться",
       "tr": "tishlamoq (odati bor)",
+      "en": "to bite",
       "a1": [
         "Наш кот не кусается.",
         "Mushugimiz tishlamaydi."
@@ -2024,6 +2079,7 @@
       "p": "verb",
       "st": "цара́паться",
       "tr": "tirnamoq (odati bor)",
+      "en": "to scratch",
       "a1": [
         "Котёнок царапается.",
         "Mushukcha tirnaydi."
@@ -2075,6 +2131,7 @@
       "p": "verb",
       "st": "виля́ть",
       "tr": "likillatmoq (dum)",
+      "en": "to wag",
       "a1": [
         "Собака виляет хвостом.",
         "It dumini likillatyapti."
@@ -2126,6 +2183,7 @@
       "p": "verb",
       "st": "лиза́ть",
       "tr": "yalamoq",
+      "en": "to lick",
       "a1": [
         "Щенок лижет мне руку.",
         "Kuchukcha qo'limni yalayapti."
@@ -2177,6 +2235,7 @@
       "p": "verb",
       "st": "линя́ть",
       "tr": "tullamoq",
+      "en": "to shed, to molt",
       "a1": [
         "Кошка сильно линяет.",
         "Mushuk qattiq tullayapti."
@@ -2228,6 +2287,7 @@
       "p": "verb",
       "st": "приви́ть",
       "tr": "emlamoq",
+      "en": "to vaccinate",
       "a1": [
         "Надо привить котёнка.",
         "Mushukchani emlash kerak."
@@ -2279,6 +2339,7 @@
       "p": "verb",
       "st": "га́вкать",
       "tr": "vovullamoq",
+      "en": "to bark",
       "a1": [
         "Щенок громко гавкает.",
         "Kuchukcha baland vovullayapti."
@@ -2332,6 +2393,7 @@
       "p": "adjective",
       "st": "игри́вый",
       "tr": "o'yinqaroq",
+      "en": "playful",
       "a1": [
         "Котёнок очень игривый.",
         "Mushukcha juda o'yinqaroq."
@@ -2364,6 +2426,7 @@
       "p": "adjective",
       "st": "бездо́мный",
       "tr": "uysiz, egasiz",
+      "en": "stray, homeless",
       "a1": [
         "На улице бездомная собака.",
         "Ko'chada egasiz it bor."
@@ -2396,6 +2459,7 @@
       "p": "adjective",
       "st": "поро́дистый",
       "tr": "zotli",
+      "en": "purebred",
       "a1": [
         "У соседа породистый кот.",
         "Qo'shnining zotli mushugi bor."
@@ -2428,6 +2492,7 @@
       "p": "adjective",
       "st": "дрессиро́ванный",
       "tr": "o'rgatilgan",
+      "en": "trained",
       "a1": [
         "Это дрессированная собака.",
         "Bu o'rgatilgan it."
@@ -2460,6 +2525,7 @@
       "p": "adjective",
       "st": "коша́чий",
       "tr": "mushuk(ning), mushukka oid",
+      "en": "cat, cat's",
       "a1": [
         "Это кошачий корм.",
         "Bu mushuk yemi."
@@ -2492,6 +2558,7 @@
       "p": "adjective",
       "st": "соба́чий",
       "tr": "it(ning), itga oid",
+      "en": "dog, dog's",
       "a1": [
         "Где собачий поводок?",
         "It tasmasi qayerda?"
@@ -2524,6 +2591,7 @@
       "p": "adjective",
       "st": "ветерина́рный",
       "tr": "veterinariya",
+      "en": "veterinary",
       "a1": [
         "Рядом ветеринарный кабинет.",
         "Yaqinda veterinariya xonasi bor."
@@ -2556,6 +2624,7 @@
       "p": "adjective",
       "st": "аквариу́мный",
       "tr": "akvarium",
+      "en": "aquarium",
       "a1": [
         "Я люблю аквариумных рыбок.",
         "Men akvarium baliqchalarini yaxshi ko'raman."
@@ -2588,6 +2657,7 @@
       "p": "adjective",
       "st": "длинношёрстный",
       "tr": "uzun junli",
+      "en": "long-haired",
       "a1": [
         "У меня длинношёрстная кошка.",
         "Mening uzun junli mushugim bor."
@@ -2622,6 +2692,7 @@
       "p": "adjective",
       "st": "короткошёрстный",
       "tr": "kalta junli",
+      "en": "short-haired",
       "a1": [
         "Это короткошёрстная собака.",
         "Bu kalta junli it."
@@ -2656,6 +2727,7 @@
       "p": "adjective",
       "st": "пятни́стый",
       "tr": "dog'li, xolli",
+      "en": "spotted",
       "a1": [
         "У нас пятнистая собака.",
         "Bizda dog'li it bor."
@@ -2688,6 +2760,7 @@
       "p": "adjective",
       "st": "сторожево́й",
       "tr": "qo'riqchi",
+      "en": "guard",
       "a1": [
         "Это сторожевая собака.",
         "Bu qo'riqchi it."
@@ -2720,6 +2793,7 @@
       "p": "adjective",
       "st": "охо́тничий",
       "tr": "ovchi, ovga oid",
+      "en": "hunting",
       "a1": [
         "У деда охотничья собака.",
         "Bobomning ov iti bor."
@@ -2752,6 +2826,7 @@
       "p": "adjective",
       "st": "волни́стый",
       "tr": "to'lqinsimon",
+      "en": "wavy (as in budgerigar)",
       "a1": [
         "Я купил волнистого попугая.",
         "Men to'lqinsimon to'tiqush sotib oldim."
@@ -2785,6 +2860,7 @@
       "g": "f",
       "st": "подсти́лка",
       "tr": "to'shama, poyandoz (hayvon uchun)",
+      "en": "bedding, mat",
       "a1": [
         "Кот спит на подстилке.",
         "Mushuk to'shamada uxlaydi."
@@ -2818,6 +2894,7 @@
       "g": "m",
       "st": "дрессиро́вщик",
       "tr": "hayvon o'rgatuvchi",
+      "en": "animal trainer",
       "a1": [
         "Дрессировщик хвалит собаку.",
         "O'rgatuvchi itni maqtayapti."
@@ -2851,6 +2928,7 @@
       "g": "f",
       "st": "переде́ржка",
       "tr": "vaqtincha boqish (hayvonni)",
+      "en": "pet sitting, temporary foster care",
       "a1": [
         "Кошка на передержке у друга.",
         "Mushuk do'stimda vaqtincha turibdi."
@@ -2884,6 +2962,7 @@
       "g": "m",
       "st": "ветерина́рный па́спорт",
       "tr": "veterinariya pasporti",
+      "en": "pet passport",
       "a1": [
         "Возьми ветеринарный паспорт собаки.",
         "Itning veterinariya pasportini ol."
@@ -2917,6 +2996,7 @@
       "g": "f",
       "st": "когтере́зка",
       "tr": "tirnoq qisqich (hayvon uchun)",
+      "en": "nail clipper (for pets)",
       "a1": [
         "Купи когтерезку для кота.",
         "Mushuk uchun tirnoq qisqich sotib ol."
@@ -2950,6 +3030,7 @@
       "g": "f",
       "st": "конура́",
       "tr": "it uychasi, it in",
+      "en": "kennel, doghouse",
       "a1": [
         "Собака спит в конуре.",
         "It uychasida uxlaydi."
@@ -2984,6 +3065,7 @@
       "p": "verb",
       "st": "мурча́ть",
       "tr": "xurillamoq (mushuk)",
+      "en": "to purr (colloquial)",
       "a1": [
         "Котик громко мурчит.",
         "Mushukcha baland xurillayapti."
@@ -3037,6 +3119,7 @@
       "p": "verb",
       "st": "ласка́ться",
       "tr": "erkalanmoq",
+      "en": "to snuggle up",
       "a1": [
         "Котёнок ласкается ко мне.",
         "Mushukcha menga erkalanyapti."
@@ -3088,6 +3171,7 @@
       "p": "verb",
       "st": "приуча́ть",
       "tr": "o'rgatmoq, odatlantirmoq",
+      "en": "to train, to accustom",
       "a1": [
         "Мы приучаем щенка к лотку.",
         "Biz kuchukchani lotokka o'rgatyapmiz."
@@ -3139,6 +3223,7 @@
       "p": "verb",
       "st": "приучи́ть",
       "tr": "o'rgatib qo'ymoq, odatlantirmoq",
+      "en": "to train, to accustom",
       "a1": [
         "Я приучил кота к лотку.",
         "Men mushukni lotokka o'rgatdim."
@@ -3190,6 +3275,7 @@
       "p": "verb",
       "st": "обню́хивать",
       "tr": "hidlab ko'rmoq",
+      "en": "to sniff",
       "a1": [
         "Собака обнюхивает гостя.",
         "It mehmonni hidlab ko'ryapti."
@@ -3241,6 +3327,7 @@
       "p": "verb",
       "st": "вычёсывать",
       "tr": "tarab junini olmoq",
+      "en": "to brush out, to groom",
       "a1": [
         "Я вычёсываю собаку.",
         "Men itning junini tarayapman."
@@ -3292,6 +3379,7 @@
       "p": "verb",
       "st": "вы́чесать",
       "tr": "tarab junini olmoq",
+      "en": "to brush out, to groom",
       "a1": [
         "Она вычесала кошку.",
         "U mushukni taradi."
@@ -3343,6 +3431,7 @@
       "p": "adjective",
       "st": "щеня́чий",
       "tr": "kuchukchaga oid",
+      "en": "puppy",
       "a1": [
         "Это щенячий корм.",
         "Bu kuchukcha yemi."
@@ -3375,6 +3464,7 @@
       "p": "adjective",
       "st": "хвоста́тый",
       "tr": "dumli",
+      "en": "tailed, furry",
       "a1": [
         "Мой хвостатый друг спит.",
         "Mening dumli do'stim uxlayapti."
@@ -3407,6 +3497,7 @@
       "p": "adjective",
       "st": "приви́тый",
       "tr": "emlangan",
+      "en": "vaccinated",
       "a1": [
         "Наш щенок уже привитый.",
         "Kuchukchamiz allaqachon emlangan."
@@ -3439,6 +3530,7 @@
       "p": "adjective",
       "st": "ка́рликовый",
       "tr": "pakana, mitti (zot)",
+      "en": "miniature, dwarf",
       "a1": [
         "Это карликовый пудель.",
         "Bu mitti pudel."
@@ -3471,6 +3563,7 @@
       "p": "adjective",
       "st": "гладкошёрстный",
       "tr": "silliq junli",
+      "en": "smooth-haired",
       "a1": [
         "У меня гладкошёрстная собака.",
         "Mening silliq junli itim bor."
@@ -3503,6 +3596,7 @@
       "p": "interjection",
       "st": "фу",
       "tr": "fu! mumkin emas!",
+      "en": "no!, leave it!",
       "a1": [
         "Фу! Нельзя!",
         "Fu! Mumkin emas!"
@@ -3535,6 +3629,7 @@
       "p": "phrase",
       "st": "ко мне",
       "tr": "yonimga kel!",
+      "en": "come!, here!",
       "a1": [
         "Рекс, ко мне!",
         "Reks, yonimga kel!"
@@ -3567,6 +3662,7 @@
       "p": "phrase",
       "st": "к ноге́",
       "tr": "yonimda yur!",
+      "en": "heel!",
       "a1": [
         "Собака идёт к ноге.",
         "It yonimda yuradi."
@@ -3599,6 +3695,7 @@
       "p": "phrase",
       "st": "дай ла́пу",
       "tr": "panjangni ber!",
+      "en": "give me your paw!",
       "a1": [
         "Шарик, дай лапу!",
         "Sharik, panjangni ber!"
@@ -3631,6 +3728,7 @@
       "p": "interjection",
       "st": "апо́рт",
       "tr": "olib kel!",
+      "en": "fetch!",
       "a1": [
         "Апорт! Неси мячик!",
         "Olib kel! Koptokchani keltir!"
@@ -3664,6 +3762,7 @@
       "g": "f",
       "st": "зоогости́ница",
       "tr": "hayvonlar mehmonxonasi",
+      "en": "pet hotel",
       "a1": [
         "Мы оставили кота в зоогостинице.",
         "Biz mushukni hayvonlar mehmonxonasida qoldirdik."
@@ -3697,6 +3796,7 @@
       "g": "m",
       "st": "собаково́д",
       "tr": "itboqar, it boquvchi",
+      "en": "dog breeder",
       "a1": [
         "Собаковод знает все породы.",
         "Itboqar barcha zotlarni biladi."
@@ -3730,6 +3830,7 @@
       "g": "m",
       "st": "люби́мец",
       "tr": "erka, sevimli (hayvon)",
+      "en": "favorite, pet",
       "a1": [
         "Кот — любимец всей семьи.",
         "Mushuk — butun oilaning erkasi."
@@ -3763,6 +3864,7 @@
       "g": "m",
       "st": "хомячо́к",
       "tr": "hamstercha",
+      "en": "little hamster",
       "a1": [
         "Хомячок ест семечки.",
         "Hamstercha pista yeydi."

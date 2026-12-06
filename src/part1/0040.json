@@ -10,6 +10,7 @@
       "g": "f",
       "st": "безопа́сность",
       "tr": "xavfsizlik",
+      "en": "safety, security",
       "a1": [
         "Безопасность очень важна.",
         "Xavfsizlik juda muhim."
@@ -45,6 +46,7 @@
       "g": "f",
       "st": "опа́сность",
       "tr": "xavf",
+      "en": "danger",
       "a1": [
         "Ребёнок не видит опасность.",
         "Bola xavfni ko'rmayapti."
@@ -79,6 +81,7 @@
       "p": "adjective",
       "st": "опа́сный",
       "tr": "xavfli",
+      "en": "dangerous",
       "a1": [
         "Эта дорога опасная.",
         "Bu yo'l xavfli."
@@ -113,6 +116,7 @@
       "p": "adjective",
       "st": "безопа́сный",
       "tr": "xavfsiz",
+      "en": "safe",
       "a1": [
         "Здесь безопасное место.",
         "Bu yer xavfsiz joy."
@@ -147,6 +151,7 @@
       "p": "adverb",
       "st": "опа́сно",
       "tr": "xavfli",
+      "en": "dangerously, it's dangerous",
       "a1": [
         "Здесь очень опасно.",
         "Bu yer juda xavfli."
@@ -181,6 +186,7 @@
       "p": "adverb",
       "st": "осторо́жно",
       "tr": "ehtiyotkorlik bilan; ehtiyot bo'ling!",
+      "en": "carefully, careful!",
       "a1": [
         "Осторожно, горячая вода!",
         "Ehtiyot bo'ling, issiq suv!"
@@ -213,6 +219,7 @@
       "p": "adjective",
       "st": "осторо́жный",
       "tr": "ehtiyotkor",
+      "en": "careful",
       "a1": [
         "Будь осторожным на дороге.",
         "Yo'lda ehtiyot bo'l."
@@ -246,6 +253,7 @@
       "g": "m",
       "st": "риск",
       "tr": "xavf, tavakkal",
+      "en": "risk",
       "a1": [
         "Это большой риск.",
         "Bu katta tavakkal."
@@ -281,6 +289,7 @@
       "g": "m",
       "st": "пожа́р",
       "tr": "yong'in",
+      "en": "fire (blaze)",
       "a1": [
         "В доме пожар!",
         "Uyda yong'in!"
@@ -314,6 +323,7 @@
       "g": "m",
       "st": "ого́нь",
       "tr": "olov, o't",
+      "en": "fire",
       "a1": [
         "Огонь очень горячий.",
         "Olov juda issiq."
@@ -347,6 +357,7 @@
       "g": "m",
       "st": "дым",
       "tr": "tutun",
+      "en": "smoke",
       "a1": [
         "Я вижу дым.",
         "Men tutunni ko'ryapman."
@@ -380,6 +391,7 @@
       "g": "m",
       "st": "взрыв",
       "tr": "portlash",
+      "en": "explosion",
       "a1": [
         "Мы слышали громкий взрыв.",
         "Biz kuchli portlashni eshitdik."
@@ -413,6 +425,7 @@
       "g": "m",
       "st": "огнетуши́тель",
       "tr": "o't o'chirgich",
+      "en": "fire extinguisher",
       "a1": [
         "Где здесь огнетушитель?",
         "Bu yerda o't o'chirgich qayerda?"
@@ -446,6 +459,7 @@
       "g": "f",
       "st": "пожа́рная маши́на",
       "tr": "o't o'chirish mashinasi",
+      "en": "fire truck",
       "a1": [
         "Едет пожарная машина.",
         "O't o'chirish mashinasi kelyapti."
@@ -479,6 +493,7 @@
       "g": "f",
       "st": "ава́рия",
       "tr": "avariya, halokat",
+      "en": "accident, crash",
       "a1": [
         "На улице была авария.",
         "Ko'chada avariya bo'ldi."
@@ -512,6 +527,7 @@
       "g": "n",
       "st": "происше́ствие",
       "tr": "hodisa, voqea",
+      "en": "incident",
       "a1": [
         "Это было страшное происшествие.",
         "Bu qo'rqinchli hodisa edi."
@@ -545,6 +561,7 @@
       "g": "m",
       "st": "несча́стный слу́чай",
       "tr": "baxtsiz hodisa",
+      "en": "accident (mishap)",
       "a1": [
         "Это несчастный случай.",
         "Bu baxtsiz hodisa."
@@ -578,6 +595,7 @@
       "g": "n",
       "st": "землетрясе́ние",
       "tr": "zilzila, yer silkinishi",
+      "en": "earthquake",
       "a1": [
         "Вчера было землетрясение.",
         "Kecha zilzila bo'ldi."
@@ -611,6 +629,7 @@
       "g": "n",
       "st": "наводне́ние",
       "tr": "suv toshqini",
+      "en": "flood",
       "a1": [
         "Весной было наводнение.",
         "Bahorda suv toshqini bo'ldi."
@@ -644,6 +663,7 @@
       "g": "f",
       "st": "ра́на",
       "tr": "jarohat, yara",
+      "en": "wound",
       "a1": [
         "У него рана на руке.",
         "Uning qo'lida jarohat bor."
@@ -677,6 +697,7 @@
       "g": "f",
       "st": "по́мощь",
       "tr": "yordam",
+      "en": "help",
       "a1": [
         "Мне нужна помощь!",
         "Menga yordam kerak!"
@@ -710,6 +731,7 @@
       "g": "f",
       "st": "ско́рая по́мощь",
       "tr": "tez yordam",
+      "en": "ambulance",
       "a1": [
         "Вызовите скорую помощь!",
         "Tez yordam chaqiring!"
@@ -743,6 +765,7 @@
       "g": "f",
       "st": "апте́чка",
       "tr": "dori qutichasi (birinchi yordam qutisi)",
+      "en": "first aid kit",
       "a1": [
         "В машине есть аптечка.",
         "Mashinada dori qutichasi bor."
@@ -776,6 +799,7 @@
       "g": "m",
       "st": "ре́мень безопа́сности",
       "tr": "xavfsizlik kamari",
+      "en": "seat belt",
       "a1": [
         "Пристегните ремень безопасности.",
         "Xavfsizlik kamarini taqing."
@@ -809,6 +833,7 @@
       "g": "f",
       "st": "сире́на",
       "tr": "sirena",
+      "en": "siren",
       "a1": [
         "Это сирена скорой помощи.",
         "Bu tez yordam sirenasi."
@@ -842,6 +867,7 @@
       "g": "f",
       "st": "поли́ция",
       "tr": "politsiya",
+      "en": "police",
       "a1": [
         "Позвоните в полицию!",
         "Politsiyaga qo'ng'iroq qiling!"
@@ -875,6 +901,7 @@
       "g": "m",
       "st": "спаса́тель",
       "tr": "qutqaruvchi",
+      "en": "rescuer",
       "a1": [
         "Спасатель помогает людям.",
         "Qutqaruvchi odamlarga yordam beryapti."
@@ -908,6 +935,7 @@
       "g": "f",
       "st": "охра́на",
       "tr": "qo'riqlash; qo'riqchilar",
+      "en": "security, guards",
       "a1": [
         "Охрана стоит у входа.",
         "Qo'riqchilar kirish oldida turibdi."
@@ -941,6 +969,7 @@
       "g": "f",
       "st": "сигнализа́ция",
       "tr": "signalizatsiya",
+      "en": "alarm system",
       "a1": [
         "В машине есть сигнализация.",
         "Mashinada signalizatsiya bor."
@@ -974,6 +1003,7 @@
       "g": "m",
       "st": "вор",
       "tr": "o'g'ri",
+      "en": "thief",
       "a1": [
         "Вор украл телефон.",
         "O'g'ri telefonni o'g'irladi."
@@ -1007,6 +1037,7 @@
       "g": "m",
       "st": "граби́тель",
       "tr": "talonchi",
+      "en": "robber",
       "a1": [
         "Грабитель быстро убежал.",
         "Talonchi tez qochib ketdi."
@@ -1040,6 +1071,7 @@
       "g": "f",
       "st": "кра́жа",
       "tr": "o'g'irlik",
+      "en": "theft",
       "a1": [
         "У нас была кража.",
         "Bizda o'g'irlik bo'ldi."
@@ -1073,6 +1105,7 @@
       "g": "m",
       "st": "престу́пник",
       "tr": "jinoyatchi",
+      "en": "criminal",
       "a1": [
         "Преступник сейчас в тюрьме.",
         "Jinoyatchi hozir qamoqxonada."
@@ -1106,6 +1139,7 @@
       "g": "m",
       "st": "свиде́тель",
       "tr": "guvoh",
+      "en": "witness",
       "a1": [
         "Он свидетель аварии.",
         "U avariyaning guvohi."
@@ -1139,6 +1173,7 @@
       "g": "f",
       "st": "дра́ка",
       "tr": "mushtlashuv, janjal",
+      "en": "fight",
       "a1": [
         "На улице была драка.",
         "Ko'chada mushtlashuv bo'ldi."
@@ -1172,6 +1207,7 @@
       "g": "n",
       "st": "ору́жие",
       "tr": "qurol",
+      "en": "weapon",
       "a1": [
         "У него нет оружия.",
         "Unda qurol yo'q."
@@ -1205,6 +1241,7 @@
       "g": "m",
       "st": "зако́н",
       "tr": "qonun",
+      "en": "law",
       "a1": [
         "Это против закона.",
         "Bu qonunga zid."
@@ -1238,6 +1275,7 @@
       "g": "f",
       "st": "тюрьма́",
       "tr": "qamoqxona",
+      "en": "prison",
       "a1": [
         "Вор сидит в тюрьме.",
         "O'g'ri qamoqxonada o'tiribdi."
@@ -1270,6 +1308,7 @@
       "p": "verb",
       "st": "спаса́ть",
       "tr": "qutqarmoq",
+      "en": "to rescue, to save",
       "a1": [
         "Пожарные спасают людей.",
         "O't o'chiruvchilar odamlarni qutqaryapti."
@@ -1321,6 +1360,7 @@
       "p": "verb",
       "st": "вызыва́ть",
       "tr": "chaqirmoq",
+      "en": "to call (for help)",
       "a1": [
         "Мы вызываем полицию.",
         "Biz politsiyani chaqiryapmiz."
@@ -1372,6 +1412,7 @@
       "p": "verb",
       "st": "горе́ть",
       "tr": "yonmoq",
+      "en": "to burn",
       "a1": [
         "Там горит дом!",
         "U yerda uy yonyapti!"
@@ -1423,6 +1464,7 @@
       "p": "verb",
       "st": "туши́ть",
       "tr": "o'chirmoq (olovni)",
+      "en": "to put out (a fire)",
       "a1": [
         "Пожарные тушат пожар.",
         "O't o'chiruvchilar yong'inni o'chiryapti."
@@ -1474,6 +1516,7 @@
       "p": "verb",
       "st": "красть",
       "tr": "o'g'irlamoq",
+      "en": "to steal",
       "a1": [
         "Вор крадёт сумку.",
         "O'g'ri sumkani o'g'irlayapti."
@@ -1525,6 +1568,7 @@
       "p": "verb",
       "st": "защища́ть",
       "tr": "himoya qilmoq",
+      "en": "to protect",
       "a1": [
         "Полиция защищает людей.",
         "Politsiya odamlarni himoya qiladi."
@@ -1578,6 +1622,7 @@
       "p": "verb",
       "st": "напада́ть",
       "tr": "hujum qilmoq",
+      "en": "to attack",
       "a1": [
         "Собака нападает на кошку.",
         "It mushukka hujum qilyapti."
@@ -1631,6 +1676,7 @@
       "p": "verb",
       "st": "случа́ться",
       "tr": "sodir bo'lmoq, bo'lmoq",
+      "en": "to happen",
       "a1": [
         "Такое часто случается.",
         "Bunday narsa tez-tez bo'lib turadi."
@@ -1684,6 +1730,7 @@
       "p": "verb",
       "st": "предупрежда́ть",
       "tr": "ogohlantirmoq",
+      "en": "to warn",
       "a1": [
         "Я предупреждаю тебя!",
         "Men seni ogohlantiryapman!"
@@ -1735,6 +1782,7 @@
       "p": "verb",
       "st": "пря́таться",
       "tr": "yashirinmoq, berkinmoq",
+      "en": "to hide",
       "a1": [
         "Кошка прячется под столом.",
         "Mushuk stol tagida yashirinyapti."
@@ -1786,6 +1834,7 @@
       "p": "verb",
       "st": "убега́ть",
       "tr": "qochmoq, qochib ketmoq",
+      "en": "to run away",
       "a1": [
         "Вор убегает от полиции.",
         "O'g'ri politsiyadan qochyapti."
@@ -1837,6 +1886,7 @@
       "p": "verb",
       "st": "тону́ть",
       "tr": "cho'kmoq",
+      "en": "to drown",
       "a1": [
         "Человек тонет в реке!",
         "Daryoda odam cho'kyapti!"
@@ -1888,6 +1938,7 @@
       "p": "verb",
       "st": "дра́ться",
       "tr": "mushtlashmoq, urishmoq",
+      "en": "to fight",
       "a1": [
         "Мальчики дерутся во дворе.",
         "Bolalar hovlida mushtlashyapti."
@@ -1940,6 +1991,7 @@
       "g": "m",
       "st": "патру́ль",
       "tr": "patrul",
+      "en": "patrol",
       "a1": [
         "Ночью по улице ходит патруль.",
         "Kechasi ko'chada patrul yuradi."
@@ -1973,6 +2025,7 @@
       "g": "n",
       "st": "спасе́ние",
       "tr": "qutqarish, najot",
+      "en": "rescue",
       "a1": [
         "Спасение заняло два часа.",
         "Qutqarish ikki soat davom etdi."
@@ -2006,6 +2059,7 @@
       "g": "f",
       "st": "же́ртва",
       "tr": "qurbon",
+      "en": "victim",
       "a1": [
         "В аварии нет жертв.",
         "Avariyada qurbonlar yo'q."
@@ -2039,6 +2093,7 @@
       "g": "m",
       "st": "пострада́вший",
       "tr": "jabrlanuvchi",
+      "en": "injured person, victim",
       "a1": [
         "Пострадавшего увезли в больницу.",
         "Jabrlanuvchini kasalxonaga olib ketishdi."
@@ -2072,6 +2127,7 @@
       "g": "m",
       "st": "ра́неный",
       "tr": "yarador",
+      "en": "wounded person",
       "a1": [
         "Врач помог раненому.",
         "Shifokor yaradorga yordam berdi."
@@ -2105,6 +2161,7 @@
       "g": "f",
       "st": "эвакуа́ция",
       "tr": "evakuatsiya",
+      "en": "evacuation",
       "a1": [
         "Эвакуация началась быстро.",
         "Evakuatsiya tez boshlandi."
@@ -2138,6 +2195,7 @@
       "g": "m",
       "st": "запасно́й вы́ход",
       "tr": "zaxira chiqish yo'li",
+      "en": "emergency exit",
       "a1": [
         "Где запасной выход?",
         "Zaxira chiqish yo'li qayerda?"
@@ -2170,6 +2228,7 @@
       "p": "phrase",
       "st": "на по́мощь",
       "tr": "yordam bering!",
+      "en": "help!",
       "a1": [
         "Помогите! На помощь!",
         "Yordam bering! Qutqaring!"
@@ -2203,6 +2262,7 @@
       "g": "f",
       "st": "угро́за",
       "tr": "tahdid, xavf",
+      "en": "threat",
       "a1": [
         "Это угроза для жизни.",
         "Bu hayot uchun xavf."
@@ -2235,6 +2295,7 @@
       "p": "verb",
       "st": "угрожа́ть",
       "tr": "tahdid qilmoq",
+      "en": "to threaten",
       "a1": [
         "Он угрожал мне ножом.",
         "U menga pichoq bilan tahdid qildi."
@@ -2287,6 +2348,7 @@
       "g": "m",
       "st": "хулига́н",
       "tr": "bezori",
+      "en": "hooligan",
       "a1": [
         "Хулиган разбил окно.",
         "Bezori derazani sindirdi."
@@ -2320,6 +2382,7 @@
       "g": "f",
       "st": "бо́мба",
       "tr": "bomba",
+      "en": "bomb",
       "a1": [
         "Полиция нашла бомбу.",
         "Politsiya bombani topdi."
@@ -2352,6 +2415,7 @@
       "p": "verb",
       "st": "стреля́ть",
       "tr": "o'q otmoq",
+      "en": "to shoot",
       "a1": [
         "Не стреляйте!",
         "O'q otmang!"
@@ -2404,6 +2468,7 @@
       "g": "m",
       "st": "пистоле́т",
       "tr": "to'pponcha",
+      "en": "pistol, gun",
       "a1": [
         "У полицейского есть пистолет.",
         "Politsiyachida to'pponcha bor."
@@ -2437,6 +2502,7 @@
       "g": "n",
       "st": "ограбле́ние",
       "tr": "talonchilik, o'g'irlik",
+      "en": "robbery",
       "a1": [
         "Вчера было ограбление банка.",
         "Kecha bankni talash bo'ldi."
@@ -2469,6 +2535,7 @@
       "p": "verb",
       "st": "укра́сть",
       "tr": "o'g'irlamoq",
+      "en": "to steal",
       "a1": [
         "У меня украли телефон.",
         "Mening telefonimni o'g'irlashdi."
@@ -2520,6 +2587,7 @@
       "p": "adjective",
       "st": "пропа́вший",
       "tr": "bedarak yo'qolgan",
+      "en": "missing",
       "a1": [
         "Полиция ищет пропавшего ребёнка.",
         "Politsiya yo'qolgan bolani qidiryapti."
@@ -2552,6 +2620,7 @@
       "p": "verb",
       "st": "задержа́ть",
       "tr": "qo'lga olmoq, ushlamoq",
+      "en": "to detain, to arrest",
       "a1": [
         "Полиция задержала вора.",
         "Politsiya o'g'rini qo'lga oldi."
@@ -2604,6 +2673,7 @@
       "g": "pl",
       "st": "нару́чники",
       "tr": "kishan",
+      "en": "handcuffs",
       "a1": [
         "Полицейский надел наручники.",
         "Politsiyachi kishan taqdi."
@@ -2637,6 +2707,7 @@
       "g": "m",
       "st": "шлем",
       "tr": "dubulg'a",
+      "en": "helmet",
       "a1": [
         "На велосипеде носи шлем.",
         "Velosipedda dubulg'a kiy."
@@ -2670,6 +2741,7 @@
       "g": "m",
       "st": "спаса́тельный жиле́т",
       "tr": "qutqaruv jileti",
+      "en": "life jacket",
       "a1": [
         "В лодке надень спасательный жилет.",
         "Qayiqda qutqaruv jiletini kiy."
@@ -2703,6 +2775,7 @@
       "g": "n",
       "st": "предупрежде́ние",
       "tr": "ogohlantirish",
+      "en": "warning",
       "a1": [
         "Это последнее предупреждение.",
         "Bu oxirgi ogohlantirish."
@@ -2736,6 +2809,7 @@
       "g": "f",
       "st": "осторо́жность",
       "tr": "ehtiyotkorlik",
+      "en": "caution",
       "a1": [
         "Осторожность никогда не мешает.",
         "Ehtiyotkorlik hech qachon zarar qilmaydi."
@@ -2769,6 +2843,7 @@
       "g": "f",
       "st": "уте́чка га́за",
       "tr": "gaz sizishi",
+      "en": "gas leak",
       "a1": [
         "На кухне утечка газа.",
         "Oshxonada gaz sizyapti."
@@ -2802,6 +2877,7 @@
       "g": "n",
       "st": "столкнове́ние",
       "tr": "to'qnashuv",
+      "en": "collision",
       "a1": [
         "На перекрёстке было столкновение.",
         "Chorrahada to'qnashuv bo'ldi."
@@ -2834,6 +2910,7 @@
       "p": "verb",
       "st": "столкну́ться",
       "tr": "to'qnashmoq",
+      "en": "to collide",
       "a1": [
         "Две машины столкнулись.",
         "Ikki mashina to'qnashdi."
@@ -2886,6 +2963,7 @@
       "g": "f",
       "st": "пе́рвая по́мощь",
       "tr": "birinchi yordam",
+      "en": "first aid",
       "a1": [
         "Я знаю первую помощь.",
         "Men birinchi yordamni bilaman."
@@ -2919,6 +2997,7 @@
       "g": "pl",
       "st": "носи́лки",
       "tr": "zambil",
+      "en": "stretcher",
       "a1": [
         "Раненого несут на носилках.",
         "Yaradorni zambilda olib ketishyapti."
@@ -2952,6 +3031,7 @@
       "g": "n",
       "st": "видеонаблюде́ние",
       "tr": "videokuzatuv",
+      "en": "video surveillance, CCTV",
       "a1": [
         "Здесь работает видеонаблюдение.",
         "Bu yerda videokuzatuv ishlaydi."
@@ -2984,6 +3064,7 @@
       "p": "adjective",
       "st": "э́кстренный",
       "tr": "favqulodda, shoshilinch",
+      "en": "emergency, urgent",
       "a1": [
         "Звоните по экстренному номеру.",
         "Favqulodda raqamga qo'ng'iroq qiling."
@@ -3019,6 +3100,7 @@
       "p": "adjective",
       "st": "подозри́тельный",
       "tr": "shubhali",
+      "en": "suspicious",
       "a1": [
         "Это подозрительный человек.",
         "Bu shubhali odam."
@@ -3051,6 +3133,7 @@
       "p": "interjection",
       "st": "береги́сь",
       "tr": "ehtiyot bo'l!",
+      "en": "look out!, watch out!",
       "a1": [
         "Берегись, машина!",
         "Ehtiyot bo'l, mashina!"
@@ -3083,6 +3166,7 @@
       "p": "verb",
       "st": "пострада́ть",
       "tr": "jabr ko'rmoq, shikastlanmoq",
+      "en": "to be injured, to suffer",
       "a1": [
         "В аварии никто не пострадал.",
         "Avariyada hech kim jabr ko'rmadi."
@@ -3134,6 +3218,7 @@
       "p": "verb",
       "st": "поги́бнуть",
       "tr": "halok bo'lmoq",
+      "en": "to die, to be killed",
       "a1": [
         "В пожаре никто не погиб.",
         "Yong'inda hech kim halok bo'lmadi."
@@ -3185,6 +3270,7 @@
       "p": "verb",
       "st": "вы́жить",
       "tr": "tirik qolmoq",
+      "en": "to survive",
       "a1": [
         "Все пассажиры выжили.",
         "Hamma yo'lovchilar tirik qoldi."
@@ -3238,6 +3324,7 @@
       "p": "verb",
       "st": "спасти́",
       "tr": "qutqarmoq",
+      "en": "to rescue, to save",
       "a1": [
         "Пожарный спас ребёнка.",
         "O't o'chiruvchi bolani qutqardi."
@@ -3289,6 +3376,7 @@
       "p": "verb",
       "st": "вы́звать",
       "tr": "chaqirmoq",
+      "en": "to call (for help)",
       "a1": [
         "Мы вызвали скорую помощь.",
         "Biz tez yordam chaqirdik."
@@ -3340,6 +3428,7 @@
       "p": "verb",
       "st": "загоре́ться",
       "tr": "yonib ketmoq, o't olmoq",
+      "en": "to catch fire",
       "a1": [
         "Дом загорелся ночью.",
         "Uy kechasi o't oldi."
@@ -3391,6 +3480,7 @@
       "p": "verb",
       "st": "сгоре́ть",
       "tr": "yonib ketmoq (butunlay)",
+      "en": "to burn down",
       "a1": [
         "Старый сарай сгорел.",
         "Eski shiypon yonib ketdi."
@@ -3442,6 +3532,7 @@
       "p": "verb",
       "st": "обже́чься",
       "tr": "kuyib qolmoq",
+      "en": "to burn oneself",
       "a1": [
         "Я обжёгся о плиту.",
         "Men plitaga kuyib qoldim."
@@ -3493,6 +3584,7 @@
       "p": "verb",
       "st": "порани́ться",
       "tr": "jarohatlanmoq",
+      "en": "to hurt oneself, to get injured",
       "a1": [
         "Мальчик поранился в парке.",
         "Bola bog'da jarohatlandi."
@@ -3544,6 +3636,7 @@
       "p": "verb",
       "st": "защити́ть",
       "tr": "himoya qilmoq",
+      "en": "to protect",
       "a1": [
         "Отец защитил сына.",
         "Ota o'g'lini himoya qildi."
@@ -3595,6 +3688,7 @@
       "p": "verb",
       "st": "предупреди́ть",
       "tr": "ogohlantirmoq",
+      "en": "to warn",
       "a1": [
         "Он предупредил нас об опасности.",
         "U bizni xavf haqida ogohlantirdi."
@@ -3646,6 +3740,7 @@
       "p": "verb",
       "st": "убежа́ть",
       "tr": "qochib ketmoq",
+      "en": "to run away",
       "a1": [
         "Вор быстро убежал.",
         "O'g'ri tez qochib ketdi."
@@ -3697,6 +3792,7 @@
       "p": "verb",
       "st": "утону́ть",
       "tr": "cho'kib ketmoq",
+      "en": "to drown",
       "a1": [
         "Он чуть не утонул.",
         "U cho'kib ketishiga oz qoldi."
@@ -3748,6 +3844,7 @@
       "p": "verb",
       "st": "эвакуи́ровать",
       "tr": "evakuatsiya qilmoq",
+      "en": "to evacuate",
       "a1": [
         "Людей эвакуировали из здания.",
         "Odamlarni binodan evakuatsiya qilishdi."
@@ -3799,6 +3896,7 @@
       "p": "verb",
       "st": "гра́бить",
       "tr": "talamoq",
+      "en": "to rob",
       "a1": [
         "Бандиты грабили магазины.",
         "Bosqinchilar do'konlarni talashardi."
@@ -3851,6 +3949,7 @@
       "g": "f",
       "st": "слу́жба спасе́ния",
       "tr": "qutqaruv xizmati",
+      "en": "rescue service",
       "a1": [
         "Позвоните в службу спасения.",
         "Qutqaruv xizmatiga qo'ng'iroq qiling."
@@ -3883,6 +3982,7 @@
       "p": "adjective",
       "st": "чрезвыча́йный",
       "tr": "favqulodda",
+      "en": "emergency, extraordinary",
       "a1": [
         "Это чрезвычайная ситуация.",
         "Bu favqulodda vaziyat."
@@ -3917,6 +4017,7 @@
       "p": "verb",
       "st": "спасти́сь",
       "tr": "qutulib qolmoq, najot topmoq",
+      "en": "to escape, to be saved",
       "a1": [
         "Все люди спаслись.",
         "Hamma odamlar qutulib qoldi."
@@ -3968,6 +4069,7 @@
       "p": "verb",
       "st": "разби́ться",
       "tr": "sinmoq; halokatga uchramoq",
+      "en": "to break; to crash",
       "a1": [
         "Самолёт разбился в горах.",
         "Samolyot tog'larda halokatga uchradi."
@@ -4020,6 +4122,7 @@
       "g": "f",
       "st": "пожа́рная трево́га",
       "tr": "yong'in xavfi signali",
+      "en": "fire alarm",
       "a1": [
         "Вчера была пожарная тревога.",
         "Kecha yong'in xavfi signali bo'ldi."
@@ -4052,12 +4155,14 @@
     "безопасно": {
       "p": "adverb",
       "st": "безопа́сно",
-      "tr": "xavfsiz"
+      "tr": "xavfsiz",
+      "en": "safely, it's safe"
     },
     "происходить": {
       "p": "verb",
       "st": "происходи́ть",
-      "tr": "sodir bo'lmoq"
+      "tr": "sodir bo'lmoq",
+      "en": "to happen, to occur"
     }
   }
 }

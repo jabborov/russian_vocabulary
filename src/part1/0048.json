@@ -10,6 +10,7 @@
       "g": "n",
       "st": "вещество́",
       "tr": "modda",
+      "en": "substance",
       "a1": [
         "Вода — это вещество.",
         "Suv — bu modda."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "древеси́на",
       "tr": "yog'och (material)",
+      "en": "wood (material), timber",
       "a1": [
         "Древесина хорошо горит.",
         "Yog'och yaxshi yonadi."
@@ -76,6 +78,7 @@
       "g": "n",
       "st": "желе́зо",
       "tr": "temir",
+      "en": "iron",
       "a1": [
         "Железо очень тяжёлое.",
         "Temir juda og'ir."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "сталь",
       "tr": "po'lat",
+      "en": "steel",
       "a1": [
         "Нож сделан из стали.",
         "Pichoq po'latdan yasalgan."
@@ -142,6 +146,7 @@
       "g": "n",
       "st": "зо́лото",
       "tr": "oltin",
+      "en": "gold",
       "a1": [
         "Золото очень дорогое.",
         "Oltin juda qimmat."
@@ -175,6 +180,7 @@
       "g": "n",
       "st": "серебро́",
       "tr": "kumush",
+      "en": "silver",
       "a1": [
         "Это кольцо из серебра.",
         "Bu uzuk kumushdan."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "медь",
       "tr": "mis",
+      "en": "copper",
       "a1": [
         "Провода делают из меди.",
         "Simlar misdan qilinadi."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "алюми́ний",
       "tr": "alyuminiy",
+      "en": "aluminum",
       "a1": [
         "Алюминий — лёгкий металл.",
         "Alyuminiy — yengil metall."
@@ -274,6 +282,7 @@
       "g": "n",
       "st": "о́лово",
       "tr": "qalay",
+      "en": "tin",
       "a1": [
         "Олово быстро плавится.",
         "Qalay tez eriydi."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "свине́ц",
       "tr": "qo'rg'oshin",
+      "en": "lead (metal)",
       "a1": [
         "Свинец очень тяжёлый.",
         "Qo'rg'oshin juda og'ir."
@@ -340,6 +350,7 @@
       "g": "f",
       "st": "бро́нза",
       "tr": "bronza",
+      "en": "bronze",
       "a1": [
         "Памятник сделан из бронзы.",
         "Haykal bronzadan yasalgan."
@@ -373,6 +384,7 @@
       "g": "f",
       "st": "лату́нь",
       "tr": "jez",
+      "en": "brass",
       "a1": [
         "Ручка двери из латуни.",
         "Eshik dastasi jezdan."
@@ -406,6 +418,7 @@
       "g": "f",
       "st": "пла́тина",
       "tr": "platina",
+      "en": "platinum",
       "a1": [
         "Платина дороже золота.",
         "Platina oltindan qimmatroq."
@@ -439,6 +452,7 @@
       "g": "f",
       "st": "ртуть",
       "tr": "simob",
+      "en": "mercury (metal)",
       "a1": [
         "В градуснике есть ртуть.",
         "Termometrda simob bor."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "сплав",
       "tr": "qotishma",
+      "en": "alloy",
       "a1": [
         "Бронза — это сплав.",
         "Bronza — bu qotishma."
@@ -505,6 +520,7 @@
       "g": "f",
       "st": "руда́",
       "tr": "ruda",
+      "en": "ore",
       "a1": [
         "Здесь добывают железную руду.",
         "Bu yerda temir rudasi qazib olinadi."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "пластма́сса",
       "tr": "plastmassa",
+      "en": "plastic",
       "a1": [
         "Игрушка сделана из пластмассы.",
         "O'yinchoq plastmassadan yasalgan."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "бума́га",
       "tr": "qog'oz",
+      "en": "paper",
       "a1": [
         "Дай мне лист бумаги.",
         "Menga bir varaq qog'oz ber."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "карто́н",
       "tr": "karton",
+      "en": "cardboard",
       "a1": [
         "Коробка сделана из картона.",
         "Quti kartondan yasalgan."
@@ -637,6 +656,7 @@
       "g": "f",
       "st": "фане́ра",
       "tr": "fanera",
+      "en": "plywood",
       "a1": [
         "Полка из фанеры.",
         "Javon faneradan."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "мра́мор",
       "tr": "marmar",
+      "en": "marble",
       "a1": [
         "Пол из белого мрамора.",
         "Pol oq marmardan."
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "грани́т",
       "tr": "granit",
+      "en": "granite",
       "a1": [
         "Гранит — очень твёрдый камень.",
         "Granit — juda qattiq tosh."
@@ -736,6 +758,7 @@
       "g": "f",
       "st": "гли́на",
       "tr": "loy, gil",
+      "en": "clay",
       "a1": [
         "Горшок сделан из глины.",
         "Tuvak loydan yasalgan."
@@ -769,6 +792,7 @@
       "g": "f",
       "st": "рези́на",
       "tr": "rezina",
+      "en": "rubber",
       "a1": [
         "Шины делают из резины.",
         "Shinalar rezinadan qilinadi."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "фарфо́р",
       "tr": "chinni",
+      "en": "porcelain",
       "a1": [
         "Чашки из фарфора.",
         "Piyolalar chinnidan."
@@ -835,6 +860,7 @@
       "g": "f",
       "st": "кера́мика",
       "tr": "keramika, sopol",
+      "en": "ceramics, pottery",
       "a1": [
         "Я люблю узбекскую керамику.",
         "Men o'zbek sopolini yaxshi ko'raman."
@@ -868,6 +894,7 @@
       "g": "m",
       "st": "хруста́ль",
       "tr": "billur",
+      "en": "crystal (glass)",
       "a1": [
         "Ваза из хрусталя.",
         "Vaza billurdan."
@@ -901,6 +928,7 @@
       "g": "m",
       "st": "янта́рь",
       "tr": "qahrabo",
+      "en": "amber",
       "a1": [
         "Янтарь бывает жёлтым.",
         "Qahrabo sariq bo'ladi."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "алма́з",
       "tr": "olmos",
+      "en": "diamond",
       "a1": [
         "Алмаз — самый твёрдый камень.",
         "Olmos — eng qattiq tosh."
@@ -967,6 +996,7 @@
       "g": "m",
       "st": "криста́лл",
       "tr": "kristall",
+      "en": "crystal",
       "a1": [
         "Соль состоит из кристаллов.",
         "Tuz kristallardan iborat."
@@ -1000,6 +1030,7 @@
       "g": "f",
       "st": "жи́дкость",
       "tr": "suyuqlik",
+      "en": "liquid",
       "a1": [
         "Молоко — это жидкость.",
         "Sut — bu suyuqlik."
@@ -1033,6 +1064,7 @@
       "g": "m",
       "st": "пар",
       "tr": "bug'",
+      "en": "steam",
       "a1": [
         "Из чайника идёт пар.",
         "Choynakdan bug' chiqyapti."
@@ -1066,6 +1098,7 @@
       "g": "m",
       "st": "кислоро́д",
       "tr": "kislorod",
+      "en": "oxygen",
       "a1": [
         "Нам нужен кислород.",
         "Bizga kislorod kerak."
@@ -1099,6 +1132,7 @@
       "g": "m",
       "st": "воск",
       "tr": "mum",
+      "en": "wax",
       "a1": [
         "Свеча сделана из воска.",
         "Sham mumdan yasalgan."
@@ -1132,6 +1166,7 @@
       "g": "f",
       "st": "смола́",
       "tr": "smola, qatron",
+      "en": "resin, tar",
       "a1": [
         "На дереве есть смола.",
         "Daraxtda smola bor."
@@ -1165,6 +1200,7 @@
       "g": "m",
       "st": "порошо́к",
       "tr": "kukun, poroshok",
+      "en": "powder",
       "a1": [
         "Это белый порошок.",
         "Bu oq kukun."
@@ -1198,6 +1234,7 @@
       "g": "f",
       "st": "смесь",
       "tr": "aralashma",
+      "en": "mixture",
       "a1": [
         "Это смесь песка и воды.",
         "Bu qum va suv aralashmasi."
@@ -1231,6 +1268,7 @@
       "g": "m",
       "st": "пузы́рь",
       "tr": "pufak, pufakcha",
+      "en": "bubble",
       "a1": [
         "В воде есть пузыри.",
         "Suvda pufakchalar bor."
@@ -1264,6 +1302,7 @@
       "g": "m",
       "st": "пенопла́ст",
       "tr": "penoplast",
+      "en": "styrofoam",
       "a1": [
         "Пенопласт очень лёгкий.",
         "Penoplast juda yengil."
@@ -1297,6 +1336,7 @@
       "g": "f",
       "st": "про́волока",
       "tr": "sim (metall sim)",
+      "en": "wire",
       "a1": [
         "Это медная проволока.",
         "Bu mis sim."
@@ -1330,6 +1370,7 @@
       "g": "pl",
       "st": "опи́лки",
       "tr": "qipiq",
+      "en": "sawdust",
       "a1": [
         "На полу лежат опилки.",
         "Polda qipiq yotibdi."
@@ -1363,6 +1404,7 @@
       "g": "f",
       "st": "стру́жка",
       "tr": "qirindi",
+      "en": "shavings",
       "a1": [
         "Это стружка от дерева.",
         "Bu yog'och qirindisi."
@@ -1396,6 +1438,7 @@
       "g": "n",
       "st": "сырьё",
       "tr": "xomashyo",
+      "en": "raw material",
       "a1": [
         "Нефть — важное сырьё.",
         "Neft — muhim xomashyo."
@@ -1429,6 +1472,7 @@
       "g": "f",
       "st": "ржа́вчина",
       "tr": "zang",
+      "en": "rust",
       "a1": [
         "На машине есть ржавчина.",
         "Mashinada zang bor."
@@ -1462,6 +1506,7 @@
       "g": "n",
       "st": "сво́йство",
       "tr": "xususiyat",
+      "en": "property, quality",
       "a1": [
         "Какие свойства у металла?",
         "Metallning qanday xususiyatlari bor?"
@@ -1495,6 +1540,7 @@
       "g": "m",
       "st": "соста́в",
       "tr": "tarkib",
+      "en": "composition, ingredients",
       "a1": [
         "Прочитай состав на упаковке.",
         "Qadoqdagi tarkibni o'qi."
@@ -1528,6 +1574,7 @@
       "g": "f",
       "st": "твёрдость",
       "tr": "qattiqlik",
+      "en": "hardness",
       "a1": [
         "Алмаз известен своей твёрдостью.",
         "Olmos qattiqligi bilan mashhur."
@@ -1561,6 +1608,7 @@
       "g": "f",
       "st": "про́чность",
       "tr": "mustahkamlik",
+      "en": "strength, durability",
       "a1": [
         "Мы проверяем прочность стекла.",
         "Biz oynaning mustahkamligini tekshiryapmiz."
@@ -1594,6 +1642,7 @@
       "g": "f",
       "st": "пло́тность",
       "tr": "zichlik",
+      "en": "density",
       "a1": [
         "Плотность камня большая.",
         "Toshning zichligi katta."
@@ -1627,6 +1676,7 @@
       "g": "f",
       "st": "кислота́",
       "tr": "kislota",
+      "en": "acid",
       "a1": [
         "Кислота опасна для рук.",
         "Kislota qo'llar uchun xavfli."
@@ -1659,6 +1709,7 @@
       "p": "adjective",
       "st": "прозра́чный",
       "tr": "tiniq, shaffof",
+      "en": "transparent, clear",
       "a1": [
         "Стекло прозрачное.",
         "Oyna shaffof."
@@ -1693,6 +1744,7 @@
       "p": "adjective",
       "st": "непрозра́чный",
       "tr": "xira, shaffof bo'lmagan",
+      "en": "opaque",
       "a1": [
         "Эта бутылка непрозрачная.",
         "Bu shisha shaffof emas."
@@ -1727,6 +1779,7 @@
       "p": "adjective",
       "st": "гла́дкий",
       "tr": "silliq",
+      "en": "smooth",
       "a1": [
         "Камень очень гладкий.",
         "Tosh juda silliq."
@@ -1761,6 +1814,7 @@
       "p": "adjective",
       "st": "шерша́вый",
       "tr": "g'adir-budur",
+      "en": "rough",
       "a1": [
         "Эта доска шершавая.",
         "Bu taxta g'adir-budur."
@@ -1795,6 +1849,7 @@
       "p": "adjective",
       "st": "жи́дкий",
       "tr": "suyuq",
+      "en": "liquid",
       "a1": [
         "Ртуть — жидкий металл.",
         "Simob — suyuq metall."
@@ -1829,6 +1884,7 @@
       "p": "adjective",
       "st": "газообра́зный",
       "tr": "gazsimon",
+      "en": "gaseous",
       "a1": [
         "Пар — газообразная вода.",
         "Bug' — gazsimon suv."
@@ -1861,6 +1917,7 @@
       "p": "adjective",
       "st": "ги́бкий",
       "tr": "egiluvchan",
+      "en": "flexible",
       "a1": [
         "Резина — гибкий материал.",
         "Rezina — egiluvchan material."
@@ -1893,6 +1950,7 @@
       "p": "adjective",
       "st": "упру́гий",
       "tr": "qayishqoq, elastik",
+      "en": "elastic, springy",
       "a1": [
         "Мяч упругий.",
         "To'p qayishqoq."
@@ -1925,6 +1983,7 @@
       "p": "adjective",
       "st": "пло́тный",
       "tr": "zich, qalin",
+      "en": "dense, thick",
       "a1": [
         "Это плотный картон.",
         "Bu qalin karton."
@@ -1957,6 +2016,7 @@
       "p": "adjective",
       "st": "ли́пкий",
       "tr": "yopishqoq",
+      "en": "sticky",
       "a1": [
         "Смола очень липкая.",
         "Smola juda yopishqoq."
@@ -1989,6 +2049,7 @@
       "p": "adjective",
       "st": "ржа́вый",
       "tr": "zanglagan",
+      "en": "rusty",
       "a1": [
         "Этот гвоздь ржавый.",
         "Bu mix zanglagan."
@@ -2021,6 +2082,7 @@
       "p": "adjective",
       "st": "приро́дный",
       "tr": "tabiiy",
+      "en": "natural",
       "a1": [
         "Это природный камень.",
         "Bu tabiiy tosh."
@@ -2057,6 +2119,7 @@
       "p": "adjective",
       "st": "синтети́ческий",
       "tr": "sintetik",
+      "en": "synthetic",
       "a1": [
         "Это синтетический материал.",
         "Bu sintetik material."
@@ -2089,6 +2152,7 @@
       "p": "adjective",
       "st": "горю́чий",
       "tr": "yonuvchi",
+      "en": "flammable",
       "a1": [
         "Бензин — горючая жидкость.",
         "Benzin — yonuvchi suyuqlik."
@@ -2121,6 +2185,7 @@
       "p": "adjective",
       "st": "желе́зный",
       "tr": "temir",
+      "en": "iron",
       "a1": [
         "У нас железная дверь.",
         "Bizda temir eshik bor."
@@ -2153,6 +2218,7 @@
       "p": "adjective",
       "st": "стально́й",
       "tr": "po'lat",
+      "en": "steel",
       "a1": [
         "Это стальной нож.",
         "Bu po'lat pichoq."
@@ -2185,6 +2251,7 @@
       "p": "adjective",
       "st": "ме́дный",
       "tr": "mis",
+      "en": "copper",
       "a1": [
         "Бабушка купила медный чайник.",
         "Buvim mis choynak sotib oldi."
@@ -2217,6 +2284,7 @@
       "p": "adjective",
       "st": "алюми́ниевый",
       "tr": "alyuminiy",
+      "en": "aluminum",
       "a1": [
         "Это алюминиевая ложка.",
         "Bu alyuminiy qoshiq."
@@ -2249,6 +2317,7 @@
       "p": "adjective",
       "st": "рези́новый",
       "tr": "rezina",
+      "en": "rubber",
       "a1": [
         "У меня резиновые сапоги.",
         "Menda rezina etik bor."
@@ -2281,6 +2350,7 @@
       "p": "adjective",
       "st": "гли́няный",
       "tr": "loydan yasalgan, sopol",
+      "en": "clay, earthenware",
       "a1": [
         "Это глиняный кувшин.",
         "Bu sopol ko'za."
@@ -2313,6 +2383,7 @@
       "p": "adjective",
       "st": "драгоце́нный",
       "tr": "qimmatbaho",
+      "en": "precious",
       "a1": [
         "Алмаз — драгоценный камень.",
         "Olmos — qimmatbaho tosh."
@@ -2345,6 +2416,7 @@
       "p": "adjective",
       "st": "хими́ческий",
       "tr": "kimyoviy",
+      "en": "chemical",
       "a1": [
         "Это химическое вещество.",
         "Bu kimyoviy modda."
@@ -2377,6 +2449,7 @@
       "p": "verb",
       "st": "раствори́ть",
       "tr": "eritmoq",
+      "en": "to dissolve",
       "a1": [
         "Я растворил сахар в чае.",
         "Men shakarni choyda eritdim."
@@ -2428,6 +2501,7 @@
       "p": "verb",
       "st": "растворя́ться",
       "tr": "erimoq",
+      "en": "to dissolve",
       "a1": [
         "Соль растворяется в воде.",
         "Tuz suvda eriydi."
@@ -2479,6 +2553,7 @@
       "p": "verb",
       "st": "пла́виться",
       "tr": "erimoq (qizib)",
+      "en": "to melt",
       "a1": [
         "Пластик плавится на огне.",
         "Plastik olovda eriydi."
@@ -2530,6 +2605,7 @@
       "p": "verb",
       "st": "распла́вить",
       "tr": "eritmoq (qizdirib)",
+      "en": "to melt",
       "a1": [
         "Он расплавил воск.",
         "U mumni eritdi."
@@ -2581,6 +2657,7 @@
       "p": "verb",
       "st": "ржа́веть",
       "tr": "zanglamoq",
+      "en": "to rust",
       "a1": [
         "Железо ржавеет от воды.",
         "Temir suvdan zanglaydi."
@@ -2632,6 +2709,7 @@
       "p": "verb",
       "st": "заржа́веть",
       "tr": "zanglab qolmoq",
+      "en": "to rust",
       "a1": [
         "Замок заржавел.",
         "Qulf zanglab qoldi."
@@ -2683,6 +2761,7 @@
       "p": "verb",
       "st": "гнуть",
       "tr": "egmoq, bukmoq",
+      "en": "to bend",
       "a1": [
         "Он гнёт проволоку.",
         "U simni egyapti."
@@ -2734,6 +2813,7 @@
       "p": "verb",
       "st": "согну́ть",
       "tr": "egmoq, bukmoq",
+      "en": "to bend",
       "a1": [
         "Я согнул ложку.",
         "Men qoshiqni egdim."
@@ -2785,6 +2865,7 @@
       "p": "verb",
       "st": "тре́снуть",
       "tr": "yorilmoq, darz ketmoq",
+      "en": "to crack",
       "a1": [
         "Стакан треснул.",
         "Stakan yorildi."
@@ -2836,6 +2917,7 @@
       "p": "verb",
       "st": "блесте́ть",
       "tr": "yaltiramoq",
+      "en": "to shine, to glitter",
       "a1": [
         "Золото блестит.",
         "Oltin yaltiraydi."
@@ -2887,6 +2969,7 @@
       "p": "verb",
       "st": "испаря́ться",
       "tr": "bug'lanmoq",
+      "en": "to evaporate",
       "a1": [
         "Вода испаряется на солнце.",
         "Suv quyoshda bug'lanadi."
@@ -2938,6 +3021,7 @@
       "p": "verb",
       "st": "испари́ться",
       "tr": "bug'lanib ketmoq",
+      "en": "to evaporate",
       "a1": [
         "Вся вода испарилась.",
         "Hamma suv bug'lanib ketdi."
@@ -2989,6 +3073,7 @@
       "p": "verb",
       "st": "сме́шивать",
       "tr": "aralashtirmoq",
+      "en": "to mix",
       "a1": [
         "Мы смешиваем песок и воду.",
         "Biz qum va suvni aralashtiryapmiz."
@@ -3040,6 +3125,7 @@
       "p": "verb",
       "st": "нагрева́ть",
       "tr": "qizdirmoq, isitmoq",
+      "en": "to heat",
       "a1": [
         "Солнце нагревает камни.",
         "Quyosh toshlarni qizdiryapti."
@@ -3093,6 +3179,7 @@
       "p": "verb",
       "st": "нагре́ть",
       "tr": "qizdirmoq, isitmoq",
+      "en": "to heat",
       "a1": [
         "Нагрей воду, пожалуйста.",
         "Suvni isit, iltimos."
@@ -3146,6 +3233,7 @@
       "p": "verb",
       "st": "охлажда́ть",
       "tr": "sovutmoq",
+      "en": "to cool",
       "a1": [
         "Вода охлаждает металл.",
         "Suv metallni sovutadi."
@@ -3199,6 +3287,7 @@
       "p": "verb",
       "st": "охлади́ть",
       "tr": "sovutmoq",
+      "en": "to cool",
       "a1": [
         "Я охладил сок.",
         "Men sharbatni sovutdim."
@@ -3252,6 +3341,7 @@
       "p": "verb",
       "st": "состоя́ть",
       "tr": "iborat bo'lmoq",
+      "en": "to consist (of)",
       "a1": [
         "Вода состоит из водорода и кислорода.",
         "Suv vodorod va kisloroddan iborat."
@@ -3329,6 +3419,7 @@
       "p": "verb",
       "st": "впи́тывать",
       "tr": "shimmoq, shimib olmoq",
+      "en": "to absorb, to soak up",
       "a1": [
         "Бумага впитывает воду.",
         "Qog'oz suvni shimadi."

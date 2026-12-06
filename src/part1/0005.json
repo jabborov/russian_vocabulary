@@ -10,6 +10,7 @@
       "g": "m",
       "st": "го́род",
       "tr": "shahar",
+      "en": "city, town",
       "a1": [
         "Я люблю этот город.",
         "Men bu shaharni yaxshi ko'raman."
@@ -45,6 +46,7 @@
       "g": "f",
       "st": "у́лица",
       "tr": "ko'cha",
+      "en": "street",
       "a1": [
         "Я живу на этой улице.",
         "Men shu ko'chada yashayman."
@@ -78,6 +80,7 @@
       "g": "f",
       "st": "остано́вка",
       "tr": "bekat",
+      "en": "stop (bus)",
       "a1": [
         "Где остановка автобуса?",
         "Avtobus bekati qayerda?"
@@ -111,6 +114,7 @@
       "g": "m",
       "st": "авто́бус",
       "tr": "avtobus",
+      "en": "bus",
       "a1": [
         "Вот наш автобус!",
         "Mana bizning avtobusimiz!"
@@ -144,6 +148,7 @@
       "g": "n",
       "st": "метро́",
       "tr": "metro",
+      "en": "subway, metro",
       "a1": [
         "Я еду на метро.",
         "Men metroda ketyapman."
@@ -177,6 +182,7 @@
       "g": "f",
       "st": "маши́на",
       "tr": "mashina",
+      "en": "car",
       "a1": [
         "У папы новая машина.",
         "Dadamning yangi mashinasi bor."
@@ -212,6 +218,7 @@
       "g": "m",
       "st": "по́езд",
       "tr": "poyezd",
+      "en": "train",
       "a1": [
         "Поезд идёт в Ташкент.",
         "Poyezd Toshkentga ketyapti."
@@ -245,6 +252,7 @@
       "g": "m",
       "st": "вокза́л",
       "tr": "vokzal",
+      "en": "railway station",
       "a1": [
         "Как пройти на вокзал?",
         "Vokzalga qanday borsa bo'ladi?"
@@ -278,6 +286,7 @@
       "g": "n",
       "st": "такси́",
       "tr": "taksi",
+      "en": "taxi",
       "a1": [
         "Я вызову такси.",
         "Men taksi chaqiraman."
@@ -311,6 +320,7 @@
       "g": "m",
       "st": "биле́т",
       "tr": "chipta",
+      "en": "ticket",
       "a1": [
         "У тебя есть билет?",
         "Sening chiptang bormi?"
@@ -343,6 +353,7 @@
       "p": "verb",
       "st": "идти́",
       "tr": "bormoq (piyoda), yurmoq",
+      "en": "to go (on foot), to walk",
       "a1": [
         "Я иду домой.",
         "Men uyga ketyapman."
@@ -394,6 +405,7 @@
       "p": "verb",
       "st": "е́хать",
       "tr": "bormoq (transportda)",
+      "en": "to go (by transport), to ride",
       "a1": [
         "Куда ты едешь?",
         "Qayerga ketyapsan?"
@@ -445,6 +457,7 @@
       "p": "verb",
       "st": "ждать",
       "tr": "kutmoq",
+      "en": "to wait",
       "a1": [
         "Я жду автобус.",
         "Men avtobus kutyapman."
@@ -496,6 +509,7 @@
       "p": "verb",
       "st": "сади́ться",
       "tr": "o'tirmoq; (transportga) chiqmoq",
+      "en": "to sit down, to get on",
       "a1": [
         "Садись в машину!",
         "Mashinaga o'tir!"
@@ -549,6 +563,7 @@
       "p": "verb",
       "st": "выходи́ть",
       "tr": "chiqmoq; (transportdan) tushmoq",
+      "en": "to go out, to get off",
       "a1": [
         "Вы выходите здесь?",
         "Shu yerda tushasizmi?"
@@ -602,6 +617,7 @@
       "p": "adjective",
       "st": "широ́кий",
       "tr": "keng",
+      "en": "wide",
       "a1": [
         "Это широкая улица.",
         "Bu keng ko'cha."
@@ -636,6 +652,7 @@
       "p": "adjective",
       "st": "шу́мный",
       "tr": "shovqinli",
+      "en": "noisy",
       "a1": [
         "Эта улица очень шумная.",
         "Bu ko'cha juda shovqinli."
@@ -670,6 +687,7 @@
       "p": "adjective",
       "st": "бы́стрый",
       "tr": "tez",
+      "en": "fast, quick",
       "a1": [
         "Это очень быстрый поезд.",
         "Bu juda tez poyezd."
@@ -704,6 +722,7 @@
       "p": "adverb",
       "st": "напра́во",
       "tr": "o'ngga",
+      "en": "to the right",
       "a1": [
         "Поверните направо, пожалуйста.",
         "Iltimos, o'ngga buriling."
@@ -738,6 +757,7 @@
       "p": "adverb",
       "st": "далеко́",
       "tr": "uzoq, uzoqda",
+      "en": "far, far away",
       "a1": [
         "Вокзал далеко отсюда?",
         "Vokzal bu yerdan uzoqmi?"
@@ -773,6 +793,7 @@
       "g": "f",
       "st": "доро́га",
       "tr": "yo'l",
+      "en": "road",
       "a1": [
         "Эта дорога идёт в город.",
         "Bu yo'l shaharga boradi."
@@ -806,6 +827,7 @@
       "g": "m",
       "st": "мост",
       "tr": "ko'prik",
+      "en": "bridge",
       "a1": [
         "Мы идём через мост.",
         "Biz ko'prikdan o'tyapmiz."
@@ -839,6 +861,7 @@
       "g": "m",
       "st": "перекрёсток",
       "tr": "chorraha",
+      "en": "intersection, crossroads",
       "a1": [
         "Машина стоит на перекрёстке.",
         "Mashina chorrahada turibdi."
@@ -872,6 +895,7 @@
       "g": "m",
       "st": "светофо́р",
       "tr": "svetofor",
+      "en": "traffic light",
       "a1": [
         "Светофор сейчас красный.",
         "Svetofor hozir qizil."
@@ -905,6 +929,7 @@
       "g": "f",
       "st": "пло́щадь",
       "tr": "maydon",
+      "en": "square",
       "a1": [
         "Это большая площадь.",
         "Bu katta maydon."
@@ -938,6 +963,7 @@
       "g": "m",
       "st": "проспе́кт",
       "tr": "shoh ko'cha, prospekt",
+      "en": "avenue",
       "a1": [
         "Мы живём на проспекте.",
         "Biz shoh ko'chada yashaymiz."
@@ -971,6 +997,7 @@
       "g": "m",
       "st": "трамва́й",
       "tr": "tramvay",
+      "en": "streetcar, tram",
       "a1": [
         "Я еду на трамвае.",
         "Men tramvayda ketyapman."
@@ -1004,6 +1031,7 @@
       "g": "m",
       "st": "тролле́йбус",
       "tr": "trolleybus",
+      "en": "trolleybus",
       "a1": [
         "Троллейбус идёт медленно.",
         "Trolleybus sekin yuryapti."
@@ -1037,6 +1065,7 @@
       "g": "m",
       "st": "велосипе́д",
       "tr": "velosiped",
+      "en": "bicycle, bike",
       "a1": [
         "У меня новый велосипед.",
         "Mening yangi velosipedim bor."
@@ -1070,6 +1099,7 @@
       "g": "m",
       "st": "пассажи́р",
       "tr": "yo'lovchi",
+      "en": "passenger",
       "a1": [
         "В автобусе много пассажиров.",
         "Avtobusda yo'lovchilar ko'p."
@@ -1103,6 +1133,7 @@
       "g": "m",
       "st": "тротуа́р",
       "tr": "trotuar, piyodalar yo'lagi",
+      "en": "sidewalk",
       "a1": [
         "Дети идут по тротуару.",
         "Bolalar trotuardan ketishyapti."
@@ -1136,6 +1167,7 @@
       "g": "f",
       "st": "про́бка",
       "tr": "tirbandlik (yo'lda)",
+      "en": "traffic jam",
       "a1": [
         "Сегодня большая пробка.",
         "Bugun katta tirbandlik."
@@ -1169,6 +1201,7 @@
       "g": "m",
       "st": "центр",
       "tr": "markaz",
+      "en": "center, downtown",
       "a1": [
         "Я еду в центр.",
         "Men markazga ketyapman."
@@ -1202,6 +1235,7 @@
       "g": "m",
       "st": "тра́нспорт",
       "tr": "transport",
+      "en": "transportation, transport",
       "a1": [
         "Здесь хороший транспорт.",
         "Bu yerda transport yaxshi."
@@ -1235,6 +1269,7 @@
       "g": "m",
       "st": "перехо́д",
       "tr": "o'tish joyi",
+      "en": "crossing",
       "a1": [
         "Где подземный переход?",
         "Yer osti o'tish joyi qayerda?"
@@ -1268,6 +1303,7 @@
       "g": "f",
       "st": "ста́нция",
       "tr": "bekat, stansiya",
+      "en": "station",
       "a1": [
         "Это станция метро?",
         "Bu metro bekatimi?"
@@ -1301,6 +1337,7 @@
       "g": "f",
       "st": "маршру́тка",
       "tr": "marshrutka (yo'nalishli taksi)",
+      "en": "minibus (shared taxi)",
       "a1": [
         "Маршрутка едет быстро.",
         "Marshrutka tez ketyapti."
@@ -1333,6 +1370,7 @@
       "p": "verb",
       "st": "е́здить",
       "tr": "(transportda) qatnamoq, borib kelmoq",
+      "en": "to go (by transport), to travel",
       "a1": [
         "Я езжу на работу на автобусе.",
         "Men ishga avtobusda qatnayman."
@@ -1384,6 +1422,7 @@
       "p": "verb",
       "st": "повора́чивать",
       "tr": "burilmoq",
+      "en": "to turn",
       "a1": [
         "Машина поворачивает направо.",
         "Mashina o'ngga burilyapti."
@@ -1435,6 +1474,7 @@
       "p": "verb",
       "st": "переходи́ть",
       "tr": "(ko'chani) kesib o'tmoq",
+      "en": "to cross",
       "a1": [
         "Мы переходим улицу.",
         "Biz ko'chani kesib o'tyapmiz."
@@ -1486,6 +1526,7 @@
       "p": "verb",
       "st": "остана́вливаться",
       "tr": "to'xtamoq",
+      "en": "to stop",
       "a1": [
         "Автобус останавливается здесь.",
         "Avtobus shu yerda to'xtaydi."
@@ -1537,6 +1578,7 @@
       "p": "verb",
       "st": "води́ть",
       "tr": "(mashina) haydamoq",
+      "en": "to drive",
       "a1": [
         "Папа водит машину.",
         "Dadam mashina haydaydi."
@@ -1588,6 +1630,7 @@
       "p": "verb",
       "st": "переса́живаться",
       "tr": "(boshqa transportga) o'tmoq",
+      "en": "to change (transport), to transfer",
       "a1": [
         "Здесь я пересаживаюсь на метро.",
         "Men shu yerda metroga o'taman."
@@ -1639,6 +1682,7 @@
       "p": "adjective",
       "st": "у́зкий",
       "tr": "tor",
+      "en": "narrow",
       "a1": [
         "Эта улица очень узкая.",
         "Bu ko'cha juda tor."
@@ -1673,6 +1717,7 @@
       "p": "adjective",
       "st": "ме́дленный",
       "tr": "sekin",
+      "en": "slow",
       "a1": [
         "Это медленный поезд.",
         "Bu sekin poyezd."
@@ -1707,6 +1752,7 @@
       "p": "adjective",
       "st": "городско́й",
       "tr": "shahar (sifat), shaharga oid",
+      "en": "city, urban",
       "a1": [
         "Я жду городской автобус.",
         "Men shahar avtobusini kutyapman."
@@ -1739,6 +1785,7 @@
       "p": "adverb",
       "st": "пря́мо",
       "tr": "to'g'ri, to'g'riga",
+      "en": "straight ahead",
       "a1": [
         "Идите прямо, потом направо.",
         "To'g'ri yuring, keyin o'ngga."
@@ -1771,6 +1818,7 @@
       "p": "adverb",
       "st": "нале́во",
       "tr": "chapga, chap tomonda",
+      "en": "to the left",
       "a1": [
         "Потом поверните налево.",
         "Keyin chapga buriling."
@@ -1805,6 +1853,7 @@
       "p": "adverb",
       "st": "бли́зко",
       "tr": "yaqin",
+      "en": "close, near",
       "a1": [
         "Остановка очень близко.",
         "Bekat juda yaqin."
@@ -1839,6 +1888,7 @@
       "p": "adverb",
       "st": "пешко́м",
       "tr": "piyoda",
+      "en": "on foot",
       "a1": [
         "Я хожу домой пешком.",
         "Men uyga piyoda boraman."
@@ -1872,6 +1922,7 @@
       "g": "m",
       "st": "переу́лок",
       "tr": "tor ko'cha",
+      "en": "side street, lane",
       "a1": [
         "Мы живём в тихом переулке.",
         "Biz tinch tor ko'chada yashaymiz."
@@ -1905,6 +1956,7 @@
       "g": "m",
       "st": "бульва́р",
       "tr": "bulvar, xiyobon",
+      "en": "boulevard",
       "a1": [
         "Мы гуляем по бульвару.",
         "Biz bulvar bo'ylab sayr qilamiz."
@@ -1938,6 +1990,7 @@
       "g": "m",
       "st": "прое́зд",
       "tr": "yo'l haqi; o'tish joyi",
+      "en": "fare, passage",
       "a1": [
         "Проезд стоит сорок рублей.",
         "Yo'l haqi qirq rubl turadi."
@@ -1971,6 +2024,7 @@
       "g": "m",
       "st": "конду́ктор",
       "tr": "konduktor",
+      "en": "conductor",
       "a1": [
         "Кондуктор продаёт билеты.",
         "Konduktor chipta sotadi."
@@ -2004,6 +2058,7 @@
       "g": "m",
       "st": "контролёр",
       "tr": "nazoratchi (chiptani tekshiruvchi)",
+      "en": "ticket inspector",
       "a1": [
         "Контролёр проверил мой билет.",
         "Nazoratchi chiptamni tekshirdi."
@@ -2037,6 +2092,7 @@
       "g": "m",
       "st": "проездно́й",
       "tr": "yo'l chiptasi (abonement)",
+      "en": "travel pass",
       "a1": [
         "У меня есть проездной.",
         "Menda yo'l chiptasi bor."
@@ -2070,6 +2126,7 @@
       "g": "f",
       "st": "схе́ма",
       "tr": "sxema",
+      "en": "map, diagram",
       "a1": [
         "Вот схема метро.",
         "Mana metro sxemasi."
@@ -2103,6 +2160,7 @@
       "g": "f",
       "st": "переса́дка",
       "tr": "boshqa transportga o'tish",
+      "en": "transfer, change",
       "a1": [
         "Здесь у нас пересадка.",
         "Bu yerda biz boshqa transportga o'tamiz."
@@ -2136,6 +2194,7 @@
       "g": "m",
       "st": "эскала́тор",
       "tr": "eskalator",
+      "en": "escalator",
       "a1": [
         "Мы поднимаемся на эскалаторе.",
         "Biz eskalatorda ko'tarilamiz."
@@ -2169,6 +2228,7 @@
       "g": "m",
       "st": "турнике́т",
       "tr": "turniket",
+      "en": "turnstile",
       "a1": [
         "Проходите через турникет.",
         "Turniketdan o'ting."
@@ -2202,6 +2262,7 @@
       "g": "m",
       "st": "путь",
       "tr": "yo'l",
+      "en": "way, route",
       "a1": [
         "Это короткий путь.",
         "Bu qisqa yo'l."
@@ -2237,6 +2298,7 @@
       "g": "m",
       "st": "пешехо́д",
       "tr": "piyoda (yo'lovchi)",
+      "en": "pedestrian",
       "a1": [
         "Пешеход переходит улицу.",
         "Piyoda ko'chani kesib o'tyapti."
@@ -2270,6 +2332,7 @@
       "g": "f",
       "st": "зе́бра",
       "tr": "piyodalar o'tish yo'lagi, \"zebra\"",
+      "en": "crosswalk",
       "a1": [
         "Переходи улицу по зебре.",
         "Ko'chani \"zebra\"dan kesib o't."
@@ -2303,6 +2366,7 @@
       "g": "m",
       "st": "указа́тель",
       "tr": "ko'rsatkich",
+      "en": "sign, signpost",
       "a1": [
         "Смотри на указатель.",
         "Ko'rsatkichga qara."
@@ -2336,6 +2400,7 @@
       "g": "f",
       "st": "окра́ина",
       "tr": "chekka, shahar chekkasi",
+      "en": "outskirts",
       "a1": [
         "Он живёт на окраине.",
         "U shahar chekkasida yashaydi."
@@ -2371,6 +2436,7 @@
       "g": "m",
       "st": "при́город",
       "tr": "shahar atrofi",
+      "en": "suburb",
       "a1": [
         "Мой дом в пригороде.",
         "Mening uyim shahar atrofida."
@@ -2404,6 +2470,7 @@
       "g": "m",
       "st": "жи́тель",
       "tr": "aholi, yashovchi",
+      "en": "resident, inhabitant",
       "a1": [
         "Он житель Ташкента.",
         "U Toshkent aholisi."
@@ -2437,6 +2504,7 @@
       "g": "m",
       "st": "горожа́нин",
       "tr": "shaharlik",
+      "en": "city dweller",
       "a1": [
         "Горожане любят этот парк.",
         "Shaharliklar bu bog'ni yaxshi ko'radi."
@@ -2470,6 +2538,7 @@
       "g": "m",
       "st": "мегапо́лис",
       "tr": "megapolis, katta shahar",
+      "en": "megalopolis, big city",
       "a1": [
         "Москва — большой мегаполис.",
         "Moskva — katta megapolis."
@@ -2503,6 +2572,7 @@
       "g": "m",
       "st": "самока́т",
       "tr": "samokat",
+      "en": "scooter",
       "a1": [
         "Он едет на самокате.",
         "U samokatda ketyapti."
@@ -2536,6 +2606,7 @@
       "g": "m",
       "st": "час пи́к",
       "tr": "tig'iz payt, \"chas pik\"",
+      "en": "rush hour",
       "a1": [
         "В час пик много людей.",
         "Tig'iz paytda odam ko'p."
@@ -2569,6 +2640,7 @@
       "g": "f",
       "st": "толпа́",
       "tr": "olomon, to'da",
+      "en": "crowd",
       "a1": [
         "В метро большая толпа.",
         "Metroda katta olomon."
@@ -2601,6 +2673,7 @@
       "p": "verb",
       "st": "дое́хать",
       "tr": "(transportda) yetib bormoq",
+      "en": "to get to (by transport)",
       "a1": [
         "Как доехать до центра?",
         "Markazga qanday yetib boriladi?"
@@ -2652,6 +2725,7 @@
       "p": "verb",
       "st": "доезжа́ть",
       "tr": "(transportda) yetib bormoq",
+      "en": "to get to (by transport)",
       "a1": [
         "Я доезжаю за час.",
         "Men bir soatda yetib boraman."
@@ -2703,6 +2777,7 @@
       "p": "verb",
       "st": "добра́ться",
       "tr": "yetib olmoq",
+      "en": "to get to, to reach",
       "a1": [
         "Мы быстро добрались домой.",
         "Biz uyga tez yetib oldik."
@@ -2754,6 +2829,7 @@
       "p": "verb",
       "st": "добира́ться",
       "tr": "yetib olmoq",
+      "en": "to get to, to reach",
       "a1": [
         "Я добираюсь на метро.",
         "Men metroda yetib olaman."
@@ -2805,6 +2881,7 @@
       "p": "verb",
       "st": "заблуди́ться",
       "tr": "adashib qolmoq",
+      "en": "to get lost",
       "a1": [
         "Я заблудился в городе.",
         "Men shaharda adashib qoldim."
@@ -2856,6 +2933,7 @@
       "p": "verb",
       "st": "прое́хать",
       "tr": "o'tib ketmoq (transportda)",
+      "en": "to pass, to miss (a stop)",
       "a1": [
         "Я проехал свою остановку.",
         "Men bekatimdan o'tib ketdim."
@@ -2907,6 +2985,7 @@
       "p": "verb",
       "st": "поверну́ть",
       "tr": "burilmoq",
+      "en": "to turn",
       "a1": [
         "Поверните налево у банка.",
         "Bank oldida chapga buriling."
@@ -2958,6 +3037,7 @@
       "p": "verb",
       "st": "перейти́",
       "tr": "kesib o'tmoq",
+      "en": "to cross",
       "a1": [
         "Мы перешли улицу.",
         "Biz ko'chani kesib o'tdik."
@@ -3009,6 +3089,7 @@
       "p": "verb",
       "st": "останови́ться",
       "tr": "to'xtamoq",
+      "en": "to stop",
       "a1": [
         "Автобус остановился у парка.",
         "Avtobus bog' oldida to'xtadi."
@@ -3060,6 +3141,7 @@
       "p": "verb",
       "st": "подъе́хать",
       "tr": "yetib kelmoq (transportda)",
+      "en": "to drive up, to arrive",
       "a1": [
         "Такси уже подъехало.",
         "Taksi allaqachon yetib keldi."
@@ -3111,6 +3193,7 @@
       "p": "verb",
       "st": "уступа́ть",
       "tr": "bo'shatib bermoq (joy)",
+      "en": "to give up (a seat)",
       "a1": [
         "Он всегда уступает место.",
         "U doim joyini bo'shatib beradi."
@@ -3162,6 +3245,7 @@
       "p": "verb",
       "st": "уступи́ть",
       "tr": "bo'shatib bermoq (joy)",
+      "en": "to give up (a seat)",
       "a1": [
         "Я уступил место бабушке.",
         "Men buvijonga joyimni bo'shatib berdim."
@@ -3213,6 +3297,7 @@
       "p": "verb",
       "st": "пое́хать",
       "tr": "jo'nab ketmoq (transportda)",
+      "en": "to set off, to go (by transport)",
       "a1": [
         "Мы поехали на метро.",
         "Biz metroda jo'nab ketdik."
@@ -3264,6 +3349,7 @@
       "p": "verb",
       "st": "сойти́",
       "tr": "tushmoq (transportdan)",
+      "en": "to get off",
       "a1": [
         "Я сойду на следующей остановке.",
         "Men keyingi bekatda tushaman."
@@ -3315,6 +3401,7 @@
       "p": "verb",
       "st": "пройти́",
       "tr": "o'tmoq, bosib o'tmoq",
+      "en": "to get to, to go through",
       "a1": [
         "Как пройти к музею?",
         "Muzeyga qanday o'tiladi?"
@@ -3366,6 +3453,7 @@
       "p": "verb",
       "st": "подвезти́",
       "tr": "(mashinada) eltib qo'ymoq",
+      "en": "to give a ride",
       "a1": [
         "Друг подвёз меня домой.",
         "Do'stim meni uyga eltib qo'ydi."
@@ -3417,6 +3505,7 @@
       "p": "adjective",
       "st": "обще́ственный",
       "tr": "jamoat, ijtimoiy",
+      "en": "public",
       "a1": [
         "Я езжу на общественном транспорте.",
         "Men jamoat transportida yuraman."
@@ -3449,6 +3538,7 @@
       "p": "adjective",
       "st": "подзе́мный",
       "tr": "yer osti",
+      "en": "underground",
       "a1": [
         "Здесь есть подземный переход.",
         "Bu yerda yer osti o'tish joyi bor."
@@ -3481,6 +3571,7 @@
       "p": "adjective",
       "st": "пешехо́дный",
       "tr": "piyodalar uchun",
+      "en": "pedestrian",
       "a1": [
         "Это пешеходная улица.",
         "Bu piyodalar ko'chasi."
@@ -3513,6 +3604,7 @@
       "p": "adjective",
       "st": "ближа́йший",
       "tr": "eng yaqin",
+      "en": "nearest",
       "a1": [
         "Где ближайшая остановка?",
         "Eng yaqin bekat qayerda?"
@@ -3545,6 +3637,7 @@
       "p": "adjective",
       "st": "многолю́дный",
       "tr": "gavjum, odam ko'p",
+      "en": "crowded",
       "a1": [
         "Это многолюдная площадь.",
         "Bu gavjum maydon."
@@ -3579,6 +3672,7 @@
       "p": "adjective",
       "st": "оживлённый",
       "tr": "serqatnov, gavjum",
+      "en": "busy, lively",
       "a1": [
         "Это оживлённая улица.",
         "Bu serqatnov ko'cha."
@@ -3615,6 +3709,7 @@
       "p": "adjective",
       "st": "за́нятый",
       "tr": "band",
+      "en": "occupied, taken",
       "a1": [
         "Это место занято.",
         "Bu joy band."
@@ -3650,6 +3745,7 @@
       "g": "n",
       "st": "ме́сто",
       "tr": "joy, o'rindiq",
+      "en": "seat, place",
       "a1": [
         "В автобусе нет мест.",
         "Avtobusda joy yo'q."
@@ -3683,6 +3779,7 @@
       "g": "m",
       "st": "велосипеди́ст",
       "tr": "velosipedchi",
+      "en": "cyclist",
       "a1": [
         "Велосипедист едет быстро.",
         "Velosipedchi tez ketyapti."
@@ -3716,6 +3813,7 @@
       "g": "f",
       "st": "велодоро́жка",
       "tr": "velosiped yo'lagi",
+      "en": "bike lane",
       "a1": [
         "Здесь новая велодорожка.",
         "Bu yerda yangi velosiped yo'lagi."
@@ -3749,6 +3847,7 @@
       "g": "f",
       "st": "коне́чная",
       "tr": "oxirgi bekat",
+      "en": "last stop, terminus",
       "a1": [
         "Это конечная, выходите.",
         "Bu oxirgi bekat, tushing."
@@ -3782,6 +3881,7 @@
       "g": "m",
       "st": "такси́ст",
       "tr": "taksi haydovchisi",
+      "en": "taxi driver",
       "a1": [
         "Таксист знает дорогу.",
         "Taksi haydovchisi yo'lni biladi."
@@ -3815,6 +3915,7 @@
       "g": "m",
       "st": "фона́рь",
       "tr": "fonar, ko'cha chirog'i",
+      "en": "streetlight",
       "a1": [
         "На улице горят фонари.",
         "Ko'chada fonarlar yonyapti."
@@ -3848,6 +3949,7 @@
       "g": "f",
       "st": "у́рна",
       "tr": "axlat qutisi (ko'chada)",
+      "en": "trash can",
       "a1": [
         "Брось мусор в урну.",
         "Axlatni axlat qutisiga tashla."
@@ -3881,6 +3983,7 @@
       "g": "m",
       "st": "тупи́к",
       "tr": "berk ko'cha",
+      "en": "dead end",
       "a1": [
         "Эта улица — тупик.",
         "Bu ko'cha — berk ko'cha."
@@ -3914,6 +4017,7 @@
       "g": "f",
       "st": "сторона́",
       "tr": "tomon",
+      "en": "side",
       "a1": [
         "Банк на той стороне.",
         "Bank u tomonda."
@@ -3946,6 +4050,7 @@
       "p": "adjective",
       "st": "тра́нспортный",
       "tr": "transport",
+      "en": "transport, transit",
       "a1": [
         "У меня транспортная карта.",
         "Menda transport kartasi bor."
@@ -3978,6 +4083,7 @@
       "p": "phrase",
       "st": "за угло́м",
       "tr": "burchakdan keyin, muyulishda",
+      "en": "around the corner",
       "a1": [
         "Аптека за углом.",
         "Dorixona muyulishda."
@@ -4011,48 +4117,57 @@
       "p": "noun",
       "st": "дере́вня",
       "tr": "qishloq",
+      "en": "village",
       "g": "f"
     },
     "автомобиль": {
       "p": "noun",
       "st": "автомоби́ль",
       "tr": "avtomobil",
+      "en": "automobile, car",
       "g": "m"
     },
     "вставать": {
       "p": "verb",
       "st": "встава́ть",
-      "tr": "turmoq, o'rnidan turmoq"
+      "tr": "turmoq, o'rnidan turmoq",
+      "en": "to get up, to stand up"
     },
     "входить": {
       "p": "verb",
       "st": "входи́ть",
-      "tr": "kirmoq"
+      "tr": "kirmoq",
+      "en": "to enter, to come in"
     },
     "тихий": {
       "p": "adjective",
       "st": "ти́хий",
-      "tr": "tinch, jim"
+      "tr": "tinch, jim",
+      "en": "quiet"
     },
     "медленный": {
       "p": "adjective",
       "st": "ме́дленный",
-      "tr": "sekin"
+      "tr": "sekin",
+      "en": "slow"
     },
     "налево": {
       "p": "adverb",
       "st": "нале́во",
-      "tr": "chapga"
+      "tr": "chapga",
+      "en": "to the left"
     },
     "близко": {
       "p": "adverb",
       "st": "бли́зко",
-      "tr": "yaqin, yaqinda"
+      "tr": "yaqin, yaqinda",
+      "en": "close, near"
     },
     "узкий": {
       "p": "adjective",
       "st": "у́зкий",
-      "tr": "tor"
+      "tr": "tor",
+      "en": "narrow"
     }
   }
 }

@@ -10,6 +10,7 @@
       "g": "f",
       "st": "эконо́мика",
       "tr": "iqtisodiyot",
+      "en": "economy",
       "a1": [
         "Экономика страны растёт.",
         "Mamlakat iqtisodiyoti o'syapti."
@@ -42,6 +43,7 @@
       "p": "adjective",
       "st": "экономи́ческий",
       "tr": "iqtisodiy",
+      "en": "economic",
       "a1": [
         "Это экономический вопрос.",
         "Bu iqtisodiy masala."
@@ -75,6 +77,7 @@
       "g": "m",
       "st": "экономи́ст",
       "tr": "iqtisodchi",
+      "en": "economist",
       "a1": [
         "Мой брат — экономист.",
         "Akam iqtisodchi."
@@ -108,6 +111,7 @@
       "g": "f",
       "st": "эконо́мия",
       "tr": "tejamkorlik, tejash",
+      "en": "saving, economy (thrift)",
       "a1": [
         "Экономия денег — это важно.",
         "Pulni tejash muhim."
@@ -141,6 +145,7 @@
       "g": "m",
       "st": "би́знес",
       "tr": "biznes",
+      "en": "business",
       "a1": [
         "У отца свой бизнес.",
         "Otamning o'z biznesi bor."
@@ -173,6 +178,7 @@
       "p": "phrase",
       "st": "ма́лый би́знес",
       "tr": "kichik biznes",
+      "en": "small business",
       "a1": [
         "Малый бизнес даёт работу.",
         "Kichik biznes ish beradi."
@@ -205,6 +211,7 @@
       "p": "phrase",
       "st": "вести́ би́знес",
       "tr": "biznes yuritmoq",
+      "en": "to do business, to run a business",
       "a1": [
         "Он умеет вести бизнес.",
         "U biznes yuritishni biladi."
@@ -238,6 +245,7 @@
       "g": "m",
       "st": "би́знес-план",
       "tr": "biznes-reja",
+      "en": "business plan",
       "a1": [
         "Мы пишем бизнес-план.",
         "Biz biznes-reja yozyapmiz."
@@ -271,6 +279,7 @@
       "g": "m",
       "st": "предпринима́тель",
       "tr": "tadbirkor",
+      "en": "entrepreneur",
       "a1": [
         "Мой дядя — предприниматель.",
         "Amakim tadbirkor."
@@ -306,6 +315,7 @@
       "g": "n",
       "st": "предпринима́тельство",
       "tr": "tadbirkorlik",
+      "en": "entrepreneurship",
       "a1": [
         "Предпринимательство — трудное дело.",
         "Tadbirkorlik — qiyin ish."
@@ -339,6 +349,7 @@
       "g": "m",
       "st": "коммерса́нт",
       "tr": "tijoratchi, savdogar",
+      "en": "businessman, merchant",
       "a1": [
         "Коммерсант купил новый склад.",
         "Tijoratchi yangi ombor sotib oldi."
@@ -374,6 +385,7 @@
       "g": "f",
       "st": "торго́вля",
       "tr": "savdo",
+      "en": "trade",
       "a1": [
         "Торговля идёт хорошо.",
         "Savdo yaxshi ketyapti."
@@ -406,6 +418,7 @@
       "p": "verb",
       "st": "торгова́ть",
       "tr": "savdo qilmoq",
+      "en": "to trade, to sell",
       "a1": [
         "Он торгует фруктами.",
         "U meva savdosi bilan shug'ullanadi."
@@ -457,6 +470,7 @@
       "p": "adjective",
       "st": "торго́вый",
       "tr": "savdo (sifat), savdoga oid",
+      "en": "trade, trading",
       "a1": [
         "Это большая торговая компания.",
         "Bu katta savdo kompaniyasi."
@@ -490,6 +504,7 @@
       "g": "m",
       "st": "торго́вец",
       "tr": "savdogar",
+      "en": "trader, seller",
       "a1": [
         "Торговец продаёт ковры.",
         "Savdogar gilam sotyapti."
@@ -524,6 +539,7 @@
       "p": "phrase",
       "st": "торго́вая ма́рка",
       "tr": "savdo belgisi",
+      "en": "trademark",
       "a1": [
         "Это известная торговая марка.",
         "Bu mashhur savdo belgisi."
@@ -559,6 +575,7 @@
       "g": "m",
       "st": "бренд",
       "tr": "brend",
+      "en": "brand",
       "a1": [
         "Этот бренд очень популярен.",
         "Bu brend juda mashhur."
@@ -594,6 +611,7 @@
       "g": "f",
       "st": "комме́рция",
       "tr": "tijorat",
+      "en": "commerce",
       "a1": [
         "Он работает в коммерции.",
         "U tijoratda ishlaydi."
@@ -628,6 +646,7 @@
       "p": "adjective",
       "st": "комме́рческий",
       "tr": "tijorat (sifat), tijoriy",
+      "en": "commercial",
       "a1": [
         "Это коммерческий банк.",
         "Bu tijorat banki."
@@ -661,6 +680,7 @@
       "g": "f",
       "st": "при́быль",
       "tr": "foyda",
+      "en": "profit",
       "a1": [
         "Прибыль выросла в этом году.",
         "Bu yil foyda o'sdi."
@@ -697,6 +717,7 @@
       "p": "phrase",
       "st": "приноси́ть при́быль",
       "tr": "foyda keltirmoq",
+      "en": "to make a profit, to be profitable",
       "a1": [
         "Магазин приносит хорошую прибыль.",
         "Do'kon yaxshi foyda keltiryapti."
@@ -729,6 +750,7 @@
       "p": "adjective",
       "st": "при́быльный",
       "tr": "foydali, daromadli",
+      "en": "profitable",
       "a1": [
         "Это прибыльный бизнес.",
         "Bu daromadli biznes."
@@ -766,6 +788,7 @@
       "p": "adjective",
       "st": "дохо́дный",
       "tr": "daromadli",
+      "en": "lucrative, income-generating",
       "a1": [
         "Кафе — доходное дело.",
         "Kafe — daromadli ish."
@@ -803,6 +826,7 @@
       "g": "m",
       "st": "убы́ток",
       "tr": "zarar",
+      "en": "loss",
       "a1": [
         "У фирмы большой убыток.",
         "Firmaning zarari katta."
@@ -837,6 +861,7 @@
       "p": "adjective",
       "st": "убы́точный",
       "tr": "zarar keltiradigan",
+      "en": "loss-making, unprofitable",
       "a1": [
         "Этот магазин убыточный.",
         "Bu do'kon zarar keltiryapti."
@@ -872,6 +897,7 @@
       "g": "f",
       "st": "вы́года",
       "tr": "foyda, naf",
+      "en": "benefit, advantage",
       "a1": [
         "Какая тут выгода?",
         "Bunda qanday foyda bor?"
@@ -906,6 +932,7 @@
       "p": "adjective",
       "st": "вы́годный",
       "tr": "foydali, qulay (narx)",
+      "en": "advantageous, good (deal)",
       "a1": [
         "Это выгодная цена.",
         "Bu qulay narx."
@@ -940,6 +967,7 @@
       "p": "adjective",
       "st": "невы́годный",
       "tr": "foydasiz, noqulay",
+      "en": "unprofitable, disadvantageous",
       "a1": [
         "Это невыгодный контракт.",
         "Bu foydasiz shartnoma."
@@ -974,6 +1002,7 @@
       "p": "adverb",
       "st": "вы́годно",
       "tr": "foydali, qulay",
+      "en": "profitable, worthwhile",
       "a1": [
         "Покупать оптом выгодно.",
         "Ulgurji sotib olish foydali."
@@ -1007,6 +1036,7 @@
       "g": "m",
       "st": "контра́кт",
       "tr": "shartnoma, kontrakt",
+      "en": "contract",
       "a1": [
         "Мы подписали контракт.",
         "Biz shartnoma imzoladik."
@@ -1042,6 +1072,7 @@
       "g": "f",
       "st": "сде́лка",
       "tr": "bitim",
+      "en": "deal",
       "a1": [
         "Это хорошая сделка.",
         "Bu yaxshi bitim."
@@ -1074,6 +1105,7 @@
       "p": "verb",
       "st": "заключа́ть",
       "tr": "tuzmoq (shartnoma)",
+      "en": "to conclude (a deal), to sign",
       "a1": [
         "Мы часто заключаем сделки.",
         "Biz tez-tez bitim tuzamiz."
@@ -1125,6 +1157,7 @@
       "p": "verb",
       "st": "заключи́ть",
       "tr": "tuzmoq (shartnoma)",
+      "en": "to conclude (a deal), to sign",
       "a1": [
         "Фирма заключила договор.",
         "Firma shartnoma tuzdi."
@@ -1177,6 +1210,7 @@
       "g": "n",
       "st": "усло́вие",
       "tr": "shart",
+      "en": "condition, term",
       "a1": [
         "Какие условия контракта?",
         "Shartnomaning shartlari qanday?"
@@ -1210,6 +1244,7 @@
       "g": "m",
       "st": "шеф",
       "tr": "boshliq, xo'jayin",
+      "en": "chief, boss",
       "a1": [
         "Шеф сегодня в офисе.",
         "Boshliq bugun ofisda."
@@ -1246,6 +1281,7 @@
       "g": "m",
       "st": "босс",
       "tr": "xo'jayin, boshliq",
+      "en": "boss",
       "a1": [
         "Мой босс — молодой человек.",
         "Xo'jayinim yosh yigit."
@@ -1282,6 +1318,7 @@
       "g": "m",
       "st": "владе́лец",
       "tr": "egasi",
+      "en": "owner",
       "a1": [
         "Владелец магазина — мой сосед.",
         "Do'kon egasi — qo'shnim."
@@ -1318,6 +1355,7 @@
       "g": "f",
       "st": "владе́лица",
       "tr": "egasi (ayol)",
+      "en": "owner (female)",
       "a1": [
         "Владелица кафе очень добрая.",
         "Kafe egasi juda mehribon."
@@ -1351,6 +1389,7 @@
       "g": "m",
       "st": "со́бственник",
       "tr": "mulkdor, egasi",
+      "en": "proprietor, owner",
       "a1": [
         "Кто собственник этой фирмы?",
         "Bu firmaning egasi kim?"
@@ -1386,6 +1425,7 @@
       "g": "m",
       "st": "компаньо́н",
       "tr": "sherik, hamkor",
+      "en": "business partner",
       "a1": [
         "Мой компаньон живёт в Ташкенте.",
         "Sherigim Toshkentda yashaydi."
@@ -1419,6 +1459,7 @@
       "g": "n",
       "st": "партнёрство",
       "tr": "sheriklik, hamkorlik",
+      "en": "partnership",
       "a1": [
         "Наше партнёрство длится пять лет.",
         "Bizning hamkorligimiz besh yildan beri davom etyapti."
@@ -1453,6 +1494,7 @@
       "p": "adjective",
       "st": "делово́й",
       "tr": "ishbilarmon, ishga oid",
+      "en": "business, businesslike",
       "a1": [
         "У меня деловая встреча.",
         "Mening ish uchrashuvim bor."
@@ -1486,6 +1528,7 @@
       "g": "n",
       "st": "сотру́дничество",
       "tr": "hamkorlik",
+      "en": "cooperation",
       "a1": [
         "Спасибо за сотрудничество!",
         "Hamkorlik uchun rahmat!"
@@ -1520,6 +1563,7 @@
       "p": "verb",
       "st": "сотру́дничать",
       "tr": "hamkorlik qilmoq",
+      "en": "to cooperate",
       "a1": [
         "Мы сотрудничаем с Китаем.",
         "Biz Xitoy bilan hamkorlik qilamiz."
@@ -1572,6 +1616,7 @@
       "g": "m",
       "st": "спрос",
       "tr": "talab",
+      "en": "demand",
       "a1": [
         "Спрос на хлеб большой.",
         "Nonga talab katta."
@@ -1607,6 +1652,7 @@
       "g": "n",
       "st": "предложе́ние",
       "tr": "taklif",
+      "en": "supply, offer",
       "a1": [
         "Спрос больше, чем предложение.",
         "Talab taklifdan ko'p."
@@ -1642,6 +1688,7 @@
       "g": "f",
       "st": "конкуре́нция",
       "tr": "raqobat",
+      "en": "competition",
       "a1": [
         "На рынке большая конкуренция.",
         "Bozorda raqobat katta."
@@ -1675,6 +1722,7 @@
       "g": "m",
       "st": "конкуре́нт",
       "tr": "raqib, raqobatchi",
+      "en": "competitor",
       "a1": [
         "Наш конкурент снизил цены.",
         "Raqibimiz narxlarni tushirdi."
@@ -1707,6 +1755,7 @@
       "p": "verb",
       "st": "конкури́ровать",
       "tr": "raqobatlashmoq",
+      "en": "to compete",
       "a1": [
         "Эти фирмы конкурируют.",
         "Bu firmalar raqobatlashadi."
@@ -1759,6 +1808,7 @@
       "g": "f",
       "st": "монопо́лия",
       "tr": "monopoliya",
+      "en": "monopoly",
       "a1": [
         "Эта фирма — монополия.",
         "Bu firma monopoliya."
@@ -1792,6 +1842,7 @@
       "g": "f",
       "st": "инвести́ция",
       "tr": "investitsiya, sarmoya",
+      "en": "investment",
       "a1": [
         "Стране нужны инвестиции.",
         "Mamlakatga investitsiyalar kerak."
@@ -1825,6 +1876,7 @@
       "g": "m",
       "st": "инве́стор",
       "tr": "investor, sarmoyador",
+      "en": "investor",
       "a1": [
         "Инвестор дал деньги.",
         "Investor pul berdi."
@@ -1857,6 +1909,7 @@
       "p": "verb",
       "st": "вкла́дывать",
       "tr": "sarmoya kiritmoq, qo'ymoq",
+      "en": "to invest",
       "a1": [
         "Он вкладывает деньги в бизнес.",
         "U biznesga pul kiritadi."
@@ -1908,6 +1961,7 @@
       "p": "verb",
       "st": "вложи́ть",
       "tr": "sarmoya kiritmoq, qo'ymoq",
+      "en": "to invest",
       "a1": [
         "Мы вложили деньги в кафе.",
         "Biz kafega pul kiritdik."
@@ -1960,6 +2014,7 @@
       "g": "m",
       "st": "капита́л",
       "tr": "kapital, sarmoya",
+      "en": "capital",
       "a1": [
         "Для бизнеса нужен капитал.",
         "Biznes uchun kapital kerak."
@@ -1993,6 +2048,7 @@
       "g": "f",
       "st": "а́кция",
       "tr": "aksiya (qimmatli qog'oz)",
+      "en": "share, stock",
       "a1": [
         "Я купил акции компании.",
         "Men kompaniya aksiyalarini sotib oldim."
@@ -2026,6 +2082,7 @@
       "g": "m",
       "st": "акционе́р",
       "tr": "aksiyador",
+      "en": "shareholder",
       "a1": [
         "Он главный акционер.",
         "U asosiy aksiyador."
@@ -2059,6 +2116,7 @@
       "g": "f",
       "st": "би́ржа",
       "tr": "birja",
+      "en": "stock exchange",
       "a1": [
         "Цены на бирже упали.",
         "Birjada narxlar tushdi."
@@ -2092,6 +2150,7 @@
       "g": "m",
       "st": "спад",
       "tr": "pasayish, tanazzul",
+      "en": "recession, downturn",
       "a1": [
         "В экономике спад.",
         "Iqtisodiyotda pasayish bor."
@@ -2127,6 +2186,7 @@
       "g": "n",
       "st": "разви́тие",
       "tr": "rivojlanish",
+      "en": "development",
       "a1": [
         "Развитие бизнеса идёт быстро.",
         "Biznes tez rivojlanyapti."
@@ -2159,6 +2219,7 @@
       "p": "phrase",
       "st": "экономи́ческий рост",
       "tr": "iqtisodiy o'sish",
+      "en": "economic growth",
       "a1": [
         "Экономический рост — это хорошо.",
         "Iqtisodiy o'sish — bu yaxshi."
@@ -2192,6 +2253,7 @@
       "g": "m",
       "st": "э́кспорт",
       "tr": "eksport",
+      "en": "export",
       "a1": [
         "Экспорт хлопка вырос.",
         "Paxta eksporti o'sdi."
@@ -2227,6 +2289,7 @@
       "g": "m",
       "st": "и́мпорт",
       "tr": "import",
+      "en": "import",
       "a1": [
         "Импорт машин стал дороже.",
         "Mashinalar importi qimmatlashdi."
@@ -2262,6 +2325,7 @@
       "g": "f",
       "st": "по́шлина",
       "tr": "bojxona to'lovi, boj",
+      "en": "customs duty",
       "a1": [
         "Пошлина на машины высокая.",
         "Mashinalarga boj yuqori."
@@ -2295,6 +2359,7 @@
       "g": "m",
       "st": "поставщи́к",
       "tr": "yetkazib beruvchi",
+      "en": "supplier",
       "a1": [
         "Поставщик привёз товар.",
         "Yetkazib beruvchi tovar olib keldi."
@@ -2328,6 +2393,7 @@
       "g": "f",
       "st": "поста́вка",
       "tr": "yetkazib berish",
+      "en": "delivery, supply",
       "a1": [
         "Поставка будет в среду.",
         "Yetkazib berish chorshanba kuni bo'ladi."
@@ -2360,6 +2426,7 @@
       "p": "verb",
       "st": "поставля́ть",
       "tr": "yetkazib bermoq",
+      "en": "to supply",
       "a1": [
         "Фирма поставляет мебель.",
         "Firma mebel yetkazib beradi."
@@ -2412,6 +2479,7 @@
       "g": "m",
       "st": "зака́зчик",
       "tr": "buyurtmachi",
+      "en": "client, customer",
       "a1": [
         "Заказчик доволен работой.",
         "Buyurtmachi ishdan mamnun."
@@ -2447,6 +2515,7 @@
       "g": "m",
       "st": "потреби́тель",
       "tr": "iste'molchi",
+      "en": "consumer",
       "a1": [
         "Потребитель хочет низкие цены.",
         "Iste'molchi past narxlarni xohlaydi."
@@ -2481,6 +2550,7 @@
       "p": "adjective",
       "st": "ры́ночный",
       "tr": "bozor (sifat)",
+      "en": "market",
       "a1": [
         "У нас рыночная экономика.",
         "Bizda bozor iqtisodiyoti."
@@ -2513,6 +2583,7 @@
       "p": "phrase",
       "st": "ры́нок труда́",
       "tr": "mehnat bozori",
+      "en": "labor market",
       "a1": [
         "Рынок труда быстро меняется.",
         "Mehnat bozori tez o'zgaryapti."
@@ -2546,6 +2617,7 @@
       "g": "f",
       "st": "безрабо́тица",
       "tr": "ishsizlik",
+      "en": "unemployment",
       "a1": [
         "Безработица в городе упала.",
         "Shahardagi ishsizlik kamaydi."
@@ -2579,6 +2651,7 @@
       "g": "f",
       "st": "инфля́ция",
       "tr": "inflyatsiya",
+      "en": "inflation",
       "a1": [
         "Инфляция в этом году высокая.",
         "Bu yil inflyatsiya yuqori."
@@ -2611,6 +2684,7 @@
       "p": "verb",
       "st": "дешеве́ть",
       "tr": "arzonlashmoq",
+      "en": "to get cheaper",
       "a1": [
         "Телефоны дешевеют каждый год.",
         "Telefonlar har yili arzonlashyapti."
@@ -2664,6 +2738,7 @@
       "p": "verb",
       "st": "подешеве́ть",
       "tr": "arzonlashmoq",
+      "en": "to get cheaper",
       "a1": [
         "Фрукты летом подешевели.",
         "Yozda mevalar arzonlashdi."
@@ -2718,6 +2793,7 @@
       "g": "f",
       "st": "вы́ручка",
       "tr": "tushum",
+      "en": "revenue, takings",
       "a1": [
         "Выручка сегодня хорошая.",
         "Bugungi tushum yaxshi."
@@ -2751,6 +2827,7 @@
       "g": "f",
       "st": "прода́жа",
       "tr": "sotuv, sotish",
+      "en": "sale, sales",
       "a1": [
         "Продажи выросли летом.",
         "Yozda sotuvlar o'sdi."
@@ -2785,6 +2862,7 @@
       "p": "adjective",
       "st": "опто́вый",
       "tr": "ulgurji",
+      "en": "wholesale",
       "a1": [
         "Это оптовый склад.",
         "Bu ulgurji ombor."
@@ -2819,6 +2897,7 @@
       "p": "adjective",
       "st": "ро́зничный",
       "tr": "chakana",
+      "en": "retail",
       "a1": [
         "Розничная цена выше.",
         "Chakana narx balandroq."
@@ -2853,6 +2932,7 @@
       "p": "adverb",
       "st": "о́птом",
       "tr": "ulgurji (holda)",
+      "en": "wholesale, in bulk",
       "a1": [
         "Мы покупаем товар оптом.",
         "Biz tovarni ulgurji sotib olamiz."
@@ -2886,6 +2966,7 @@
       "g": "m",
       "st": "прайс-лист",
       "tr": "narxlar ro'yxati",
+      "en": "price list",
       "a1": [
         "Пришлите, пожалуйста, прайс-лист.",
         "Iltimos, narxlar ro'yxatini yuboring."
@@ -2919,6 +3000,7 @@
       "g": "m",
       "st": "ассортиме́нт",
       "tr": "assortiment, tovar turlari",
+      "en": "range (of goods), assortment",
       "a1": [
         "В магазине большой ассортимент.",
         "Do'konda tovar turlari ko'p."
@@ -2952,6 +3034,7 @@
       "g": "m",
       "st": "персона́л",
       "tr": "xodimlar, shtat",
+      "en": "staff, personnel",
       "a1": [
         "Персонал фирмы — тридцать человек.",
         "Firma xodimlari o'ttiz kishi."
@@ -2985,6 +3068,7 @@
       "g": "m",
       "st": "ста́ртап",
       "tr": "startap",
+      "en": "startup",
       "a1": [
         "Мой друг открыл стартап.",
         "Do'stim startap ochdi."
@@ -3018,6 +3102,7 @@
       "g": "m",
       "st": "ма́ркетинг",
       "tr": "marketing",
+      "en": "marketing",
       "a1": [
         "Я изучаю маркетинг.",
         "Men marketingni o'rganyapman."
@@ -3051,6 +3136,7 @@
       "g": "m",
       "st": "филиа́л",
       "tr": "filial",
+      "en": "branch (office)",
       "a1": [
         "У банка есть филиал здесь.",
         "Bankning bu yerda filiali bor."
@@ -3084,6 +3170,7 @@
       "g": "f",
       "st": "корпора́ция",
       "tr": "korporatsiya",
+      "en": "corporation",
       "a1": [
         "Это большая корпорация.",
         "Bu katta korporatsiya."
@@ -3117,6 +3204,7 @@
       "g": "f",
       "st": "бухгалте́рия",
       "tr": "buxgalteriya",
+      "en": "accounting department",
       "a1": [
         "Бухгалтерия на втором этаже.",
         "Buxgalteriya ikkinchi qavatda."
@@ -3150,6 +3238,7 @@
       "g": "f",
       "st": "страте́гия",
       "tr": "strategiya",
+      "en": "strategy",
       "a1": [
         "У нас новая стратегия.",
         "Bizda yangi strategiya bor."
@@ -3183,6 +3272,7 @@
       "g": "m",
       "st": "банкро́т",
       "tr": "bankrot",
+      "en": "bankrupt",
       "a1": [
         "Фирма стала банкротом.",
         "Firma bankrot bo'ldi."
@@ -3216,6 +3306,7 @@
       "g": "n",
       "st": "банкро́тство",
       "tr": "bankrotlik",
+      "en": "bankruptcy",
       "a1": [
         "Банкротство — это большая беда.",
         "Bankrotlik — katta kulfat."
@@ -3248,6 +3339,7 @@
       "p": "verb",
       "st": "разори́ться",
       "tr": "bankrot bo'lmoq, xonavayron bo'lmoq",
+      "en": "to go bankrupt, to be ruined",
       "a1": [
         "Его магазин разорился.",
         "Uning do'koni bankrot bo'ldi."
@@ -3300,6 +3392,7 @@
       "g": "m",
       "st": "экспортёр",
       "tr": "eksportchi",
+      "en": "exporter",
       "a1": [
         "Узбекистан — крупный экспортёр хлопка.",
         "O'zbekiston — yirik paxta eksportchisi."
@@ -3335,6 +3428,7 @@
       "g": "m",
       "st": "импортёр",
       "tr": "importchi",
+      "en": "importer",
       "a1": [
         "Эта фирма — импортёр машин.",
         "Bu firma mashina importchisi."
@@ -3370,6 +3464,7 @@
       "g": "f",
       "st": "заку́пка",
       "tr": "xarid (ulgurji), sotib olish",
+      "en": "purchase, purchasing (wholesale)",
       "a1": [
         "Закупка товара — в понедельник.",
         "Tovar xaridi dushanba kuni."
@@ -3402,6 +3497,7 @@
       "p": "verb",
       "st": "закупа́ть",
       "tr": "xarid qilmoq (ulgurji)",
+      "en": "to buy (in bulk), to purchase",
       "a1": [
         "Мы закупаем товар в Китае.",
         "Biz tovarni Xitoydan xarid qilamiz."
@@ -3453,29 +3549,34 @@
     "потратить": {
       "p": "verb",
       "st": "потра́тить",
-      "tr": "sarflamoq"
+      "tr": "sarflamoq",
+      "en": "to spend"
     },
     "доход": {
       "p": "noun",
       "g": "m",
       "st": "дохо́д",
-      "tr": "daromad"
+      "tr": "daromad",
+      "en": "income"
     },
     "государственный": {
       "p": "adjective",
       "st": "госуда́рственный",
-      "tr": "davlat (sifat)"
+      "tr": "davlat (sifat)",
+      "en": "state, government"
     },
     "купить": {
       "p": "verb",
       "st": "купи́ть",
-      "tr": "sotib olmoq"
+      "tr": "sotib olmoq",
+      "en": "to buy"
     },
     "хозяин": {
       "p": "noun",
       "g": "m",
       "st": "хозя́ин",
-      "tr": "xo'jayin, egasi"
+      "tr": "xo'jayin, egasi",
+      "en": "owner, master"
     }
   }
 }

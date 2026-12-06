@@ -10,6 +10,7 @@
       "g": "m",
       "st": "хлеб",
       "tr": "non",
+      "en": "bread",
       "a1": [
         "Это свежий хлеб.",
         "Bu yangi non."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "вода́",
       "tr": "suv",
+      "en": "water",
       "a1": [
         "Я пью воду.",
         "Men suv ichaman."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "чай",
       "tr": "choy",
+      "en": "tea",
       "a1": [
         "Чай очень горячий.",
         "Choy juda issiq."
@@ -109,6 +112,7 @@
       "g": "n",
       "st": "молоко́",
       "tr": "sut",
+      "en": "milk",
       "a1": [
         "Ребёнок пьёт молоко.",
         "Bola sut ichadi."
@@ -142,6 +146,7 @@
       "g": "n",
       "st": "мя́со",
       "tr": "go'sht",
+      "en": "meat",
       "a1": [
         "Мама готовит мясо.",
         "Onam go'sht pishiryapti."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "суп",
       "tr": "sho'rva",
+      "en": "soup",
       "a1": [
         "Суп очень вкусный.",
         "Sho'rva juda mazali."
@@ -208,6 +214,7 @@
       "g": "n",
       "st": "я́блоко",
       "tr": "olma",
+      "en": "apple",
       "a1": [
         "Это красное яблоко.",
         "Bu qizil olma."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "за́втрак",
       "tr": "nonushta",
+      "en": "breakfast",
       "a1": [
         "Завтрак уже готов.",
         "Nonushta allaqachon tayyor."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "обе́д",
       "tr": "tushlik",
+      "en": "lunch",
       "a1": [
         "Обед в час.",
         "Tushlik soat birda."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "у́жин",
       "tr": "kechki ovqat",
+      "en": "dinner, supper",
       "a1": [
         "Ужин в семь часов.",
         "Kechki ovqat soat yettida."
@@ -339,6 +349,7 @@
       "p": "verb",
       "st": "есть",
       "tr": "yemoq",
+      "en": "to eat",
       "a1": [
         "Я ем суп.",
         "Men sho'rva yeyapman."
@@ -392,6 +403,7 @@
       "p": "verb",
       "st": "пить",
       "tr": "ichmoq",
+      "en": "to drink",
       "a1": [
         "Ты пьёшь кофе?",
         "Sen qahva ichasanmi?"
@@ -443,6 +455,7 @@
       "p": "verb",
       "st": "гото́вить",
       "tr": "ovqat pishirmoq, tayyorlamoq",
+      "en": "to cook, to prepare",
       "a1": [
         "Папа хорошо готовит.",
         "Dadam yaxshi ovqat pishiradi."
@@ -496,6 +509,7 @@
       "p": "verb",
       "st": "за́втракать",
       "tr": "nonushta qilmoq",
+      "en": "to have breakfast",
       "a1": [
         "Я завтракаю дома.",
         "Men uyda nonushta qilaman."
@@ -547,6 +561,7 @@
       "p": "verb",
       "st": "обе́дать",
       "tr": "tushlik qilmoq",
+      "en": "to have lunch",
       "a1": [
         "Где ты обедаешь?",
         "Sen qayerda tushlik qilasan?"
@@ -598,6 +613,7 @@
       "p": "adjective",
       "st": "вку́сный",
       "tr": "mazali",
+      "en": "tasty, delicious",
       "a1": [
         "Это вкусный торт.",
         "Bu mazali tort."
@@ -632,6 +648,7 @@
       "p": "adjective",
       "st": "горя́чий",
       "tr": "issiq (qaynoq)",
+      "en": "hot",
       "a1": [
         "Осторожно, суп горячий!",
         "Ehtiyot bo'ling, sho'rva issiq!"
@@ -666,6 +683,7 @@
       "p": "adjective",
       "st": "голо́дный",
       "tr": "och (qorni och)",
+      "en": "hungry",
       "a1": [
         "Я очень голодный.",
         "Men juda ochman."
@@ -700,6 +718,7 @@
       "p": "adjective",
       "st": "сла́дкий",
       "tr": "shirin",
+      "en": "sweet",
       "a1": [
         "Этот арбуз сладкий.",
         "Bu tarvuz shirin."
@@ -734,6 +753,7 @@
       "p": "adverb",
       "st": "вку́сно",
       "tr": "mazali (qilib)",
+      "en": "tasty, delicious",
       "a1": [
         "Очень вкусно, спасибо!",
         "Juda mazali, rahmat!"
@@ -769,6 +789,7 @@
       "g": "f",
       "st": "еда́",
       "tr": "ovqat, taom",
+      "en": "food",
       "a1": [
         "Еда очень вкусная.",
         "Ovqat juda mazali."
@@ -804,6 +825,7 @@
       "g": "m",
       "st": "напи́ток",
       "tr": "ichimlik",
+      "en": "drink, beverage",
       "a1": [
         "Чай — мой любимый напиток.",
         "Choy — mening sevimli ichimligim."
@@ -837,6 +859,7 @@
       "g": "m",
       "st": "ко́фе",
       "tr": "qahva",
+      "en": "coffee",
       "a1": [
         "Я пью кофе утром.",
         "Men ertalab qahva ichaman."
@@ -870,6 +893,7 @@
       "g": "m",
       "st": "сок",
       "tr": "sharbat",
+      "en": "juice",
       "a1": [
         "Дети пьют сок.",
         "Bolalar sharbat ichishyapti."
@@ -903,6 +927,7 @@
       "g": "m",
       "st": "са́хар",
       "tr": "shakar",
+      "en": "sugar",
       "a1": [
         "Чай без сахара, пожалуйста.",
         "Choy shakarsiz bo'lsin, iltimos."
@@ -936,6 +961,7 @@
       "g": "f",
       "st": "соль",
       "tr": "tuz",
+      "en": "salt",
       "a1": [
         "Дай мне соль, пожалуйста.",
         "Iltimos, menga tuzni ber."
@@ -969,6 +995,7 @@
       "g": "n",
       "st": "ма́сло",
       "tr": "sariyog'; yog'",
+      "en": "butter, oil",
       "a1": [
         "Хлеб с маслом очень вкусный.",
         "Sariyog'li non juda mazali."
@@ -1002,6 +1029,7 @@
       "g": "m",
       "st": "сыр",
       "tr": "pishloq",
+      "en": "cheese",
       "a1": [
         "Я люблю сыр.",
         "Men pishloqni yaxshi ko'raman."
@@ -1035,6 +1063,7 @@
       "g": "n",
       "st": "яйцо́",
       "tr": "tuxum",
+      "en": "egg",
       "a1": [
         "На завтрак я ем яйцо.",
         "Nonushtada men tuxum yeyman."
@@ -1068,6 +1097,7 @@
       "g": "m",
       "st": "рис",
       "tr": "guruch",
+      "en": "rice",
       "a1": [
         "Я люблю рис с мясом.",
         "Men guruchni go'sht bilan yaxshi ko'raman."
@@ -1101,6 +1131,7 @@
       "g": "f",
       "st": "ка́ша",
       "tr": "bo'tqa",
+      "en": "porridge",
       "a1": [
         "Утром я ем кашу.",
         "Ertalab men bo'tqa yeyman."
@@ -1134,6 +1165,7 @@
       "g": "f",
       "st": "соси́ска",
       "tr": "sosiska",
+      "en": "sausage, hot dog",
       "a1": [
         "Ребёнок ест сосиску.",
         "Bola sosiska yeyapti."
@@ -1167,6 +1199,7 @@
       "g": "m",
       "st": "кефи́р",
       "tr": "kefir",
+      "en": "kefir",
       "a1": [
         "Вечером я пью кефир.",
         "Kechqurun men kefir ichaman."
@@ -1200,6 +1233,7 @@
       "g": "f",
       "st": "колбаса́",
       "tr": "kolbasa",
+      "en": "sausage (cured)",
       "a1": [
         "Папа любит колбасу.",
         "Dadam kolbasani yaxshi ko'radi."
@@ -1233,6 +1267,7 @@
       "g": "m",
       "st": "торт",
       "tr": "tort",
+      "en": "cake",
       "a1": [
         "Мама купила торт.",
         "Oyim tort sotib oldi."
@@ -1266,6 +1301,7 @@
       "g": "f",
       "st": "конфе́та",
       "tr": "konfet",
+      "en": "candy",
       "a1": [
         "Ребёнок ест конфету.",
         "Bola konfet yeyapti."
@@ -1299,6 +1335,7 @@
       "g": "n",
       "st": "моро́женое",
       "tr": "muzqaymoq",
+      "en": "ice cream",
       "a1": [
         "Летом я ем мороженое.",
         "Yozda men muzqaymoq yeyman."
@@ -1332,6 +1369,7 @@
       "g": "m",
       "st": "шокола́д",
       "tr": "shokolad",
+      "en": "chocolate",
       "a1": [
         "Дети любят шоколад.",
         "Bolalar shokoladni yaxshi ko'radi."
@@ -1365,6 +1403,7 @@
       "g": "n",
       "st": "пече́нье",
       "tr": "pechenye",
+      "en": "cookies",
       "a1": [
         "Я пью чай с печеньем.",
         "Men pechenye bilan choy ichaman."
@@ -1398,6 +1437,7 @@
       "g": "m",
       "st": "мёд",
       "tr": "asal",
+      "en": "honey",
       "a1": [
         "Чай с мёдом очень вкусный.",
         "Asalli choy juda mazali."
@@ -1431,6 +1471,7 @@
       "g": "pl",
       "st": "проду́кты",
       "tr": "oziq-ovqat mahsulotlari",
+      "en": "groceries",
       "a1": [
         "Мама покупает продукты.",
         "Oyim oziq-ovqat sotib olyapti."
@@ -1463,6 +1504,7 @@
       "p": "verb",
       "st": "у́жинать",
       "tr": "kechki ovqat qilmoq",
+      "en": "to have dinner",
       "a1": [
         "Мы ужинаем в семь часов.",
         "Biz soat yettida kechki ovqat qilamiz."
@@ -1514,6 +1556,7 @@
       "p": "verb",
       "st": "про́бовать",
       "tr": "tatib ko'rmoq",
+      "en": "to taste, to try",
       "a1": [
         "Я пробую новый сыр.",
         "Men yangi pishloqni tatib ko'ryapman."
@@ -1565,6 +1608,7 @@
       "p": "verb",
       "st": "переку́сывать",
       "tr": "tamaddi qilmoq",
+      "en": "to have a snack",
       "a1": [
         "Днём я часто перекусываю.",
         "Kunduzi men tez-tez tamaddi qilaman."
@@ -1616,6 +1660,7 @@
       "p": "verb",
       "st": "угоща́ть",
       "tr": "siylamoq, mehmon qilmoq",
+      "en": "to treat (to food)",
       "a1": [
         "Бабушка угощает нас пирогом.",
         "Buvim bizni pirog bilan siylayapti."
@@ -1667,6 +1712,7 @@
       "p": "adjective",
       "st": "солёный",
       "tr": "sho'r",
+      "en": "salty",
       "a1": [
         "Суп очень солёный.",
         "Sho'rva juda sho'r."
@@ -1699,6 +1745,7 @@
       "p": "adjective",
       "st": "ки́слый",
       "tr": "nordon",
+      "en": "sour",
       "a1": [
         "Этот сок кислый.",
         "Bu sharbat nordon."
@@ -1733,6 +1780,7 @@
       "p": "adjective",
       "st": "о́стрый",
       "tr": "achchiq (qalampirli)",
+      "en": "spicy, hot",
       "a1": [
         "Я не люблю острую еду.",
         "Men achchiq ovqatni yoqtirmayman."
@@ -1765,6 +1813,7 @@
       "p": "adjective",
       "st": "све́жий",
       "tr": "yangi, sarxil",
+      "en": "fresh",
       "a1": [
         "Это свежее молоко.",
         "Bu yangi sut."
@@ -1797,6 +1846,7 @@
       "p": "adjective",
       "st": "сы́тый",
       "tr": "to'q (qorni to'q)",
+      "en": "full (not hungry)",
       "a1": [
         "Спасибо, я сыт.",
         "Rahmat, qornim to'q."
@@ -1832,6 +1882,7 @@
       "g": "f",
       "st": "пи́ща",
       "tr": "ovqat, taom",
+      "en": "food, nourishment",
       "a1": [
         "Это здоровая пища.",
         "Bu sog'lom ovqat."
@@ -1867,6 +1918,7 @@
       "g": "m",
       "st": "вкус",
       "tr": "ta'm, maza",
+      "en": "taste, flavor",
       "a1": [
         "Это вкус лимона.",
         "Bu limonning ta'mi."
@@ -1900,6 +1952,7 @@
       "g": "m",
       "st": "го́лод",
       "tr": "ochlik",
+      "en": "hunger",
       "a1": [
         "Я чувствую голод.",
         "Men ochlik his qilyapman."
@@ -1933,6 +1986,7 @@
       "g": "f",
       "st": "жа́жда",
       "tr": "chanqoq, tashnalik",
+      "en": "thirst",
       "a1": [
         "Вода утоляет жажду.",
         "Suv chanqoqni qondiradi."
@@ -1966,6 +2020,7 @@
       "g": "m",
       "st": "глото́к",
       "tr": "qultum, ho'plam",
+      "en": "sip, gulp",
       "a1": [
         "Дай мне глоток воды.",
         "Menga bir qultum suv ber."
@@ -1999,6 +2054,7 @@
       "g": "m",
       "st": "кусо́чек",
       "tr": "bo'lakcha, kichik bo'lak",
+      "en": "small piece, bit",
       "a1": [
         "Хочешь кусочек сыра?",
         "Bir bo'lak pishloq xohlaysanmi?"
@@ -2032,6 +2088,7 @@
       "g": "m",
       "st": "ло́мтик",
       "tr": "tilim, bo'lakcha",
+      "en": "slice",
       "a1": [
         "Дай мне ломтик хлеба.",
         "Menga bir tilim non ber."
@@ -2065,6 +2122,7 @@
       "g": "m",
       "st": "по́лдник",
       "tr": "peshinlik yengil ovqat",
+      "en": "afternoon snack",
       "a1": [
         "На полдник у нас кефир.",
         "Peshinlik ovqatga bizda kefir bor."
@@ -2098,6 +2156,7 @@
       "g": "m",
       "st": "переку́с",
       "tr": "tamaddi, yengil ovqat",
+      "en": "snack",
       "a1": [
         "Яблоко — хороший перекус.",
         "Olma — yaxshi tamaddi."
@@ -2131,6 +2190,7 @@
       "g": "f",
       "st": "кро́шка",
       "tr": "ushoq",
+      "en": "crumb",
       "a1": [
         "На столе крошки.",
         "Stolda ushoqlar bor."
@@ -2164,6 +2224,7 @@
       "g": "m",
       "st": "арома́т",
       "tr": "xushbo'y hid, ifor",
+      "en": "aroma",
       "a1": [
         "У кофе приятный аромат.",
         "Qahvaning hidi yoqimli."
@@ -2197,6 +2258,7 @@
       "g": "m",
       "st": "лимона́д",
       "tr": "limonad",
+      "en": "lemonade",
       "a1": [
         "Дети пьют лимонад.",
         "Bolalar limonad ichyapti."
@@ -2230,6 +2292,7 @@
       "g": "m",
       "st": "компо́т",
       "tr": "kompot",
+      "en": "compote (fruit drink)",
       "a1": [
         "Бабушка варит компот.",
         "Buvim kompot qaynatyapti."
@@ -2263,6 +2326,7 @@
       "g": "f",
       "st": "газиро́вка",
       "tr": "gazli ichimlik",
+      "en": "soda",
       "a1": [
         "Я не пью газировку.",
         "Men gazli ichimlik ichmayman."
@@ -2296,6 +2360,7 @@
       "g": "n",
       "st": "кака́о",
       "tr": "kakao",
+      "en": "cocoa",
       "a1": [
         "Утром я пью какао.",
         "Ertalab men kakao ichaman."
@@ -2329,6 +2394,7 @@
       "g": "m",
       "st": "квас",
       "tr": "kvas",
+      "en": "kvass",
       "a1": [
         "Летом квас очень вкусный.",
         "Yozda kvas juda mazali."
@@ -2362,6 +2428,7 @@
       "g": "f",
       "st": "минера́льная вода́",
       "tr": "mineral suv",
+      "en": "mineral water",
       "a1": [
         "Дайте минеральную воду, пожалуйста.",
         "Mineral suv bering, iltimos."
@@ -2395,6 +2462,7 @@
       "g": "m",
       "st": "зелёный чай",
       "tr": "ko'k choy",
+      "en": "green tea",
       "a1": [
         "Я люблю зелёный чай.",
         "Men ko'k choyni yaxshi ko'raman."
@@ -2428,6 +2496,7 @@
       "g": "m",
       "st": "чёрный чай",
       "tr": "qora choy",
+      "en": "black tea",
       "a1": [
         "Вы пьёте чёрный чай?",
         "Siz qora choy ichasizmi?"
@@ -2461,6 +2530,7 @@
       "g": "f",
       "st": "спе́ция",
       "tr": "ziravor",
+      "en": "spice",
       "a1": [
         "Я добавляю специи в суп.",
         "Men sho'rvaga ziravor qo'shaman."
@@ -2496,6 +2566,7 @@
       "g": "f",
       "st": "припра́ва",
       "tr": "ziravor, qayla",
+      "en": "seasoning, condiment",
       "a1": [
         "Эта приправа очень острая.",
         "Bu ziravor juda achchiq."
@@ -2531,6 +2602,7 @@
       "g": "m",
       "st": "у́ксус",
       "tr": "sirka",
+      "en": "vinegar",
       "a1": [
         "Добавь немного уксуса.",
         "Ozgina sirka qo'sh."
@@ -2564,6 +2636,7 @@
       "g": "f",
       "st": "горчи́ца",
       "tr": "xantal",
+      "en": "mustard",
       "a1": [
         "Папа любит горчицу.",
         "Dadam xantalni yaxshi ko'radi."
@@ -2597,6 +2670,7 @@
       "g": "m",
       "st": "ке́тчуп",
       "tr": "ketchup",
+      "en": "ketchup",
       "a1": [
         "Дай мне кетчуп.",
         "Menga ketchup ber."
@@ -2630,6 +2704,7 @@
       "g": "m",
       "st": "майоне́з",
       "tr": "mayonez",
+      "en": "mayonnaise",
       "a1": [
         "В салате много майонеза.",
         "Salatda mayonez ko'p."
@@ -2662,6 +2737,7 @@
       "p": "adjective",
       "st": "го́рький",
       "tr": "achchiq, taxir",
+      "en": "bitter",
       "a1": [
         "Кофе очень горький.",
         "Qahva juda taxir."
@@ -2696,6 +2772,7 @@
       "p": "adjective",
       "st": "пре́сный",
       "tr": "tuzsiz, bemaza",
+      "en": "bland, unsalted",
       "a1": [
         "Суп пресный, дай соль.",
         "Sho'rva tuzsiz, tuz ber."
@@ -2730,6 +2807,7 @@
       "p": "adjective",
       "st": "невку́сный",
       "tr": "bemaza, mazasiz",
+      "en": "tasteless, not tasty",
       "a1": [
         "Этот суп невкусный.",
         "Bu sho'rva bemaza."
@@ -2764,6 +2842,7 @@
       "p": "adjective",
       "st": "жи́рный",
       "tr": "yog'li",
+      "en": "fatty, greasy",
       "a1": [
         "Это мясо очень жирное.",
         "Bu go'sht juda yog'li."
@@ -2796,6 +2875,7 @@
       "p": "adjective",
       "st": "сы́тный",
       "tr": "to'yimli",
+      "en": "filling, hearty",
       "a1": [
         "Плов — сытное блюдо.",
         "Palov — to'yimli taom."
@@ -2828,6 +2908,7 @@
       "p": "adjective",
       "st": "газиро́ванный",
       "tr": "gazli",
+      "en": "carbonated, sparkling",
       "a1": [
         "Я пью газированную воду.",
         "Men gazli suv ichaman."
@@ -2860,6 +2941,7 @@
       "p": "verb",
       "st": "накорми́ть",
       "tr": "to'ydirmoq, ovqatlantirmoq",
+      "en": "to feed",
       "a1": [
         "Мама накормила детей.",
         "Onam bolalarni to'ydirdi."
@@ -2911,6 +2993,7 @@
       "p": "verb",
       "st": "глота́ть",
       "tr": "yutmoq",
+      "en": "to swallow",
       "a1": [
         "Он быстро глотает воду.",
         "U suvni tez yutyapti."
@@ -2962,6 +3045,7 @@
       "p": "verb",
       "st": "проглоти́ть",
       "tr": "yutib yubormoq",
+      "en": "to swallow",
       "a1": [
         "Ребёнок проглотил конфету.",
         "Bola konfetni yutib yubordi."
@@ -3013,6 +3097,7 @@
       "p": "verb",
       "st": "жева́ть",
       "tr": "chaynamoq",
+      "en": "to chew",
       "a1": [
         "Жуй медленно!",
         "Sekin chayna!"
@@ -3064,6 +3149,7 @@
       "p": "verb",
       "st": "откуси́ть",
       "tr": "tishlab olmoq",
+      "en": "to bite off",
       "a1": [
         "Он откусил кусок яблока.",
         "U olmadan bir bo'lak tishlab oldi."
@@ -3115,6 +3201,7 @@
       "p": "verb",
       "st": "нае́сться",
       "tr": "to'ymoq",
+      "en": "to eat one's fill",
       "a1": [
         "Спасибо, я наелся.",
         "Rahmat, men to'ydim."
@@ -3166,6 +3253,7 @@
       "p": "verb",
       "st": "проголода́ться",
       "tr": "qorni ochmoq",
+      "en": "to get hungry",
       "a1": [
         "Я очень проголодался.",
         "Qornim juda ochdi."
@@ -3217,6 +3305,7 @@
       "p": "verb",
       "st": "пое́сть",
       "tr": "ovqatlanmoq, ovqat yemoq",
+      "en": "to eat, to have a meal",
       "a1": [
         "Давай поедим.",
         "Kel, ovqatlanaylik."
@@ -3268,6 +3357,7 @@
       "p": "verb",
       "st": "ку́шать",
       "tr": "yemoq, ovqatlanmoq",
+      "en": "to eat",
       "a1": [
         "Дети кушают кашу.",
         "Bolalar bo'tqa yeyishyapti."
@@ -3321,6 +3411,7 @@
       "p": "verb",
       "st": "допи́ть",
       "tr": "ichib bo'lmoq",
+      "en": "to finish drinking",
       "a1": [
         "Я допил чай.",
         "Men choyni ichib bo'ldim."
@@ -3372,6 +3463,7 @@
       "p": "verb",
       "st": "дое́сть",
       "tr": "yeb bo'lmoq",
+      "en": "to finish eating",
       "a1": [
         "Доешь свой суп!",
         "Sho'rvangni oxirigacha ye!"
@@ -3423,6 +3515,7 @@
       "p": "verb",
       "st": "съесть",
       "tr": "yemoq, yeb qo'ymoq",
+      "en": "to eat (up)",
       "a1": [
         "Я съел яблоко.",
         "Men olmani yedim."
@@ -3474,6 +3567,7 @@
       "p": "verb",
       "st": "вы́пить",
       "tr": "ichmoq, ichib qo'ymoq",
+      "en": "to drink (up)",
       "a1": [
         "Он выпил стакан сока.",
         "U bir stakan sharbat ichdi."
@@ -3525,6 +3619,7 @@
       "p": "verb",
       "st": "попро́бовать",
       "tr": "tatib ko'rmoq",
+      "en": "to taste, to try",
       "a1": [
         "Попробуй этот суп!",
         "Bu sho'rvani tatib ko'r!"
@@ -3576,6 +3671,7 @@
       "p": "verb",
       "st": "пригото́вить",
       "tr": "tayyorlamoq, pishirmoq",
+      "en": "to cook, to prepare",
       "a1": [
         "Мама приготовила ужин.",
         "Onam kechki ovqat tayyorladi."
@@ -3627,6 +3723,7 @@
       "p": "verb",
       "st": "поза́втракать",
       "tr": "nonushta qilmoq",
+      "en": "to have breakfast",
       "a1": [
         "Я уже позавтракал.",
         "Men allaqachon nonushta qildim."
@@ -3678,6 +3775,7 @@
       "p": "verb",
       "st": "пообе́дать",
       "tr": "tushlik qilmoq",
+      "en": "to have lunch",
       "a1": [
         "Мы пообедали в кафе.",
         "Biz kafeda tushlik qildik."
@@ -3729,6 +3827,7 @@
       "p": "verb",
       "st": "поу́жинать",
       "tr": "kechki ovqatni yemoq",
+      "en": "to have dinner",
       "a1": [
         "Давай поужинаем вместе.",
         "Kel, birga kechki ovqatni yeylik."
@@ -3780,6 +3879,7 @@
       "p": "verb",
       "st": "перекуси́ть",
       "tr": "tamaddi qilmoq",
+      "en": "to have a snack",
       "a1": [
         "Давай быстро перекусим.",
         "Kel, tezda tamaddi qilaylik."
@@ -3831,6 +3931,7 @@
       "p": "verb",
       "st": "угости́ть",
       "tr": "mehmon qilmoq, siylamoq",
+      "en": "to treat (to food)",
       "a1": [
         "Она угостила нас чаем.",
         "U bizni choy bilan mehmon qildi."
@@ -3882,43 +3983,51 @@
     "кушать": {
       "p": "verb",
       "st": "ку́шать",
-      "tr": "yemoq"
+      "tr": "yemoq",
+      "en": "to eat"
     },
     "варить": {
       "p": "verb",
       "st": "вари́ть",
-      "tr": "qaynatib pishirmoq"
+      "tr": "qaynatib pishirmoq",
+      "en": "to boil, to cook"
     },
     "невкусный": {
       "p": "adjective",
       "st": "невку́сный",
-      "tr": "bemaza"
+      "tr": "bemaza",
+      "en": "tasteless, not tasty"
     },
     "холодный": {
       "p": "adjective",
       "st": "холо́дный",
-      "tr": "sovuq"
+      "tr": "sovuq",
+      "en": "cold"
     },
     "сытый": {
       "p": "adjective",
       "st": "сы́тый",
-      "tr": "to'q (qorni to'q)"
+      "tr": "to'q (qorni to'q)",
+      "en": "full (not hungry)"
     },
     "горький": {
       "p": "adjective",
       "st": "го́рький",
-      "tr": "achchiq"
+      "tr": "achchiq",
+      "en": "bitter"
     },
     "невкусно": {
       "p": "adverb",
       "st": "невку́сно",
-      "tr": "bemaza"
+      "tr": "bemaza",
+      "en": "not tasty"
     },
     "пища": {
       "p": "noun",
       "g": "f",
       "st": "пи́ща",
-      "tr": "oziq, ovqat"
+      "tr": "oziq, ovqat",
+      "en": "food, nourishment"
     }
   }
 }

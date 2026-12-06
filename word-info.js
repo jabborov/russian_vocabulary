@@ -57,7 +57,7 @@
     (index[norm(w)] || []).forEach(e => {
       const it = e.item;
       const key = [it.p, it.tr].join('\u0001');
-      if(!seen[key]){ seen[key] = { w: it.w, p: it.p, g: it.g, st: it.st, tr: it.tr, item: it, sources: [] }; out.push(seen[key]); }
+      if(!seen[key]){ seen[key] = { w: it.w, p: it.p, g: it.g, st: it.st, en: it.en, tr: it.tr, item: it, sources: [] }; out.push(seen[key]); }
       seen[key].sources.push(e);
     });
     return out;
@@ -113,6 +113,7 @@
   .wi-row{ display:flex; gap:8px; margin-top:3px; font-size:14.5px; }
   .wi-lbl{ flex:0 0 auto; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted);
     border:1px solid var(--line); border-radius:4px; padding:0 5px; height:17px; line-height:17px; margin-top:2px; }
+  .wi-en{ color:var(--en, #fff); font-weight:500; }
   .wi-tr{ color:var(--accent); }
   .wi-src{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted); margin-top:4px; }
   .wi-src a{ color:var(--muted); }
@@ -186,6 +187,7 @@
         const href = `topic.html?topic=${s.topicKey}&part=${s.part}&word=${encodeURIComponent(s.item.w)}`;
         return `<div class="wi-m">
           <div class="wi-mtop"><span class="wi-pos">${esc(m.p)}</span>${gram(m)}</div>
+          ${m.en ? `<div class="wi-row"><span class="wi-lbl">EN</span><span class="wi-en" lang="en">${esc(m.en)}</span></div>` : ''}
           <div class="wi-row"><span class="wi-lbl">UZ</span><span class="wi-tr">${esc(m.tr)}</span></div>
           ${examplesHTML(s)}
           <div class="wi-src"><a href="${href}">Part ${s.part} · ${s.topicKey} · ${esc(s.title)} ↗</a>${more > 0 ? ` <span>+${more} more topic${more === 1 ? '' : 's'}</span>` : ''}</div>
@@ -200,6 +202,7 @@
       <div class="wi-w" lang="ru">${esc(e ? (e.st || w) : w)}</div>
       ${e ? `<div class="wi-m">
           <div class="wi-mtop"><span class="wi-pos">${esc(e.p)}</span>${gram(e)}</div>
+          ${e.en ? `<div class="wi-row"><span class="wi-lbl">EN</span><span class="wi-en" lang="en">${esc(e.en)}</span></div>` : ''}
           <div class="wi-row"><span class="wi-lbl">UZ</span><span class="wi-tr">${esc(e.tr)}</span></div>
           <div class="wi-src">Synonym dictionary · not in a topic</div>
         </div>` : `<div class="wi-loading">Loading…</div>`}

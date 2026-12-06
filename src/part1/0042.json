@@ -10,6 +10,7 @@
       "g": "n",
       "st": "строи́тельство",
       "tr": "qurilish",
+      "en": "construction",
       "a1": [
         "Строительство идёт быстро.",
         "Qurilish tez ketyapti."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "постро́йка",
       "tr": "bino, imorat",
+      "en": "building, structure",
       "a1": [
         "Это старая постройка.",
         "Bu eski imorat."
@@ -76,6 +78,7 @@
       "g": "pl",
       "st": "стройматериа́лы",
       "tr": "qurilish materiallari",
+      "en": "building materials",
       "a1": [
         "Мы купили стройматериалы.",
         "Biz qurilish materiallarini sotib oldik."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "кирпи́ч",
       "tr": "g'isht",
+      "en": "brick",
       "a1": [
         "Дом из красного кирпича.",
         "Uy qizil g'ishtdan."
@@ -141,6 +145,7 @@
       "p": "adjective",
       "st": "цеме́нтный",
       "tr": "sementli, sementdan qilingan",
+      "en": "cement",
       "a1": [
         "Это цементный пол.",
         "Bu sement pol."
@@ -174,6 +179,7 @@
       "g": "m",
       "st": "цеме́нт",
       "tr": "sement",
+      "en": "cement",
       "a1": [
         "Нам нужен цемент.",
         "Bizga sement kerak."
@@ -207,6 +213,7 @@
       "g": "m",
       "st": "бето́н",
       "tr": "beton",
+      "en": "concrete",
       "a1": [
         "Бетон быстро сохнет.",
         "Beton tez quriydi."
@@ -240,6 +247,7 @@
       "g": "m",
       "st": "раство́р",
       "tr": "qorishma",
+      "en": "mortar",
       "a1": [
         "Рабочий мешает раствор.",
         "Ishchi qorishmani aralashtiryapti."
@@ -273,6 +281,7 @@
       "g": "m",
       "st": "фунда́мент",
       "tr": "poydevor",
+      "en": "foundation",
       "a1": [
         "Фундамент очень прочный.",
         "Poydevor juda mustahkam."
@@ -306,6 +315,7 @@
       "g": "f",
       "st": "кро́вля",
       "tr": "tom yopqichi",
+      "en": "roofing",
       "a1": [
         "Новая кровля не течёт.",
         "Yangi tom yopqichi suv o'tkazmaydi."
@@ -339,6 +349,7 @@
       "g": "f",
       "st": "черепи́ца",
       "tr": "cherepitsa, tom koshini",
+      "en": "roof tiles",
       "a1": [
         "На крыше красная черепица.",
         "Tomda qizil cherepitsa bor."
@@ -372,6 +383,7 @@
       "g": "m",
       "st": "ши́фер",
       "tr": "shifer",
+      "en": "slate (roofing)",
       "a1": [
         "Крыша покрыта шифером.",
         "Tom shifer bilan yopilgan."
@@ -405,6 +417,7 @@
       "g": "f",
       "st": "ба́лка",
       "tr": "to'sin",
+      "en": "beam",
       "a1": [
         "Балка держит потолок.",
         "To'sin shiftni ushlab turadi."
@@ -438,6 +451,7 @@
       "g": "m",
       "st": "карка́с",
       "tr": "karkas, sinch",
+      "en": "frame",
       "a1": [
         "Каркас дома из дерева.",
         "Uyning karkasi yog'ochdan."
@@ -471,6 +485,7 @@
       "g": "f",
       "st": "армату́ра",
       "tr": "armatura",
+      "en": "rebar, reinforcement",
       "a1": [
         "Рабочие кладут арматуру.",
         "Ishchilar armatura yotqizishyapti."
@@ -504,6 +519,7 @@
       "g": "m",
       "st": "брус",
       "tr": "brus, yog'och to'sin",
+      "en": "timber beam",
       "a1": [
         "Мы купили брус для дома.",
         "Biz uy uchun brus sotib oldik."
@@ -537,6 +553,7 @@
       "g": "m",
       "st": "ще́бень",
       "tr": "shag'al",
+      "en": "crushed stone, gravel",
       "a1": [
         "Привезли машину щебня.",
         "Bir mashina shag'al olib kelishdi."
@@ -570,6 +587,7 @@
       "g": "m",
       "st": "гипс",
       "tr": "gips",
+      "en": "gypsum, plaster",
       "a1": [
         "Гипс быстро застывает.",
         "Gips tez qotadi."
@@ -603,6 +621,7 @@
       "g": "f",
       "st": "и́звесть",
       "tr": "ohak",
+      "en": "lime",
       "a1": [
         "Стены белят известью.",
         "Devorlar ohak bilan oqlanadi."
@@ -636,6 +655,7 @@
       "g": "f",
       "st": "штукату́рка",
       "tr": "suvoq",
+      "en": "plaster",
       "a1": [
         "Штукатурка ещё мокрая.",
         "Suvoq hali ho'l."
@@ -669,6 +689,7 @@
       "g": "f",
       "st": "шпаклёвка",
       "tr": "shpatlyovka",
+      "en": "putty, filler",
       "a1": [
         "Шпаклёвка уже высохла.",
         "Shpatlyovka allaqachon qurib qoldi."
@@ -702,6 +723,7 @@
       "g": "f",
       "st": "грунто́вка",
       "tr": "gruntovka",
+      "en": "primer",
       "a1": [
         "Сначала нужна грунтовка.",
         "Avval gruntovka kerak."
@@ -735,6 +757,7 @@
       "g": "pl",
       "st": "обо́и",
       "tr": "gulqog'oz",
+      "en": "wallpaper",
       "a1": [
         "Мы выбрали новые обои.",
         "Biz yangi gulqog'oz tanladik."
@@ -768,6 +791,7 @@
       "g": "f",
       "st": "пли́тка",
       "tr": "kafel, plitka",
+      "en": "tile",
       "a1": [
         "В ванной новая плитка.",
         "Hammomda yangi kafel."
@@ -803,6 +827,7 @@
       "g": "m",
       "st": "ка́фель",
       "tr": "kafel",
+      "en": "ceramic tile",
       "a1": [
         "Кафель на кухне белый.",
         "Oshxonadagi kafel oq."
@@ -838,6 +863,7 @@
       "g": "m",
       "st": "ламина́т",
       "tr": "laminat",
+      "en": "laminate flooring",
       "a1": [
         "В комнате лежит ламинат.",
         "Xonaga laminat yotqizilgan."
@@ -871,6 +897,7 @@
       "g": "m",
       "st": "парке́т",
       "tr": "parket",
+      "en": "parquet",
       "a1": [
         "Паркет очень красивый.",
         "Parket juda chiroyli."
@@ -904,6 +931,7 @@
       "g": "m",
       "st": "лино́леум",
       "tr": "linoleum",
+      "en": "linoleum",
       "a1": [
         "На полу старый линолеум.",
         "Polda eski linoleum."
@@ -937,6 +965,7 @@
       "g": "m",
       "st": "пли́нтус",
       "tr": "plintus",
+      "en": "baseboard",
       "a1": [
         "Плинтус белого цвета.",
         "Plintus oq rangda."
@@ -970,6 +999,7 @@
       "g": "m",
       "st": "лак",
       "tr": "lak",
+      "en": "varnish",
       "a1": [
         "Пол покрыли лаком.",
         "Polni lak bilan qoplashdi."
@@ -1003,6 +1033,7 @@
       "g": "f",
       "st": "перегоро́дка",
       "tr": "to'siq devor",
+      "en": "partition wall",
       "a1": [
         "Мы сделали перегородку.",
         "Biz to'siq devor qildik."
@@ -1036,6 +1067,7 @@
       "g": "m",
       "st": "проём",
       "tr": "o'rin, o'yiq (eshik, deraza o'rni)",
+      "en": "opening (door or window)",
       "a1": [
         "Дверной проём очень узкий.",
         "Eshik o'rni juda tor."
@@ -1069,6 +1101,7 @@
       "g": "m",
       "st": "уча́сток",
       "tr": "yer uchastkasi",
+      "en": "plot of land",
       "a1": [
         "Мы купили участок земли.",
         "Biz yer uchastkasi sotib oldik."
@@ -1102,6 +1135,7 @@
       "g": "m",
       "st": "котлова́н",
       "tr": "kotlovan, poydevor chuquri",
+      "en": "foundation pit",
       "a1": [
         "Экскаватор роет котлован.",
         "Ekskavator kotlovan qazyapti."
@@ -1135,6 +1169,7 @@
       "g": "m",
       "st": "чертёж",
       "tr": "chizma",
+      "en": "drawing, blueprint",
       "a1": [
         "Инженер смотрит чертёж.",
         "Muhandis chizmaga qarayapti."
@@ -1168,6 +1203,7 @@
       "g": "f",
       "st": "планиро́вка",
       "tr": "xonalar joylashuvi, reja",
+      "en": "layout, floor plan",
       "a1": [
         "Мне нравится планировка квартиры.",
         "Menga kvartiraning rejasi yoqadi."
@@ -1201,6 +1237,7 @@
       "g": "f",
       "st": "сме́та",
       "tr": "smeta, xarajatlar hisobi",
+      "en": "cost estimate",
       "a1": [
         "Прораб написал смету.",
         "Prorab smeta yozdi."
@@ -1234,6 +1271,7 @@
       "g": "f",
       "st": "стройплоща́дка",
       "tr": "qurilish maydoni",
+      "en": "construction site",
       "a1": [
         "На стройплощадке опасно.",
         "Qurilish maydonida xavfli."
@@ -1267,6 +1305,7 @@
       "g": "f",
       "st": "брига́да",
       "tr": "brigada",
+      "en": "crew, team",
       "a1": [
         "Бригада работает с утра.",
         "Brigada ertalabdan beri ishlayapti."
@@ -1300,6 +1339,7 @@
       "g": "m",
       "st": "бригади́р",
       "tr": "brigadir",
+      "en": "foreman",
       "a1": [
         "Бригадир даёт задание.",
         "Brigadir topshiriq beradi."
@@ -1333,6 +1373,7 @@
       "g": "m",
       "st": "прора́б",
       "tr": "prorab, ish boshqaruvchi",
+      "en": "site manager",
       "a1": [
         "Прораб проверяет работу.",
         "Prorab ishni tekshiryapti."
@@ -1366,6 +1407,7 @@
       "g": "m",
       "st": "ка́менщик",
       "tr": "g'isht teruvchi usta",
+      "en": "bricklayer",
       "a1": [
         "Каменщик кладёт кирпич.",
         "Usta g'isht teryapti."
@@ -1399,6 +1441,7 @@
       "g": "m",
       "st": "маля́р",
       "tr": "bo'yoqchi usta",
+      "en": "painter (house)",
       "a1": [
         "Маляр красит стены.",
         "Bo'yoqchi devorlarni bo'yayapti."
@@ -1432,6 +1475,7 @@
       "g": "m",
       "st": "пли́точник",
       "tr": "kafelchi usta",
+      "en": "tiler",
       "a1": [
         "Плиточник кладёт плитку.",
         "Kafelchi usta kafel yotqizyapti."
@@ -1465,6 +1509,7 @@
       "g": "m",
       "st": "кро́вельщик",
       "tr": "tom yopuvchi usta",
+      "en": "roofer",
       "a1": [
         "Кровельщик работает на крыше.",
         "Tom yopuvchi usta tomda ishlayapti."
@@ -1498,6 +1543,7 @@
       "g": "m",
       "st": "отде́лочник",
       "tr": "pardozchi usta",
+      "en": "finisher (decorator)",
       "a1": [
         "Отделочник красит потолок.",
         "Pardozchi usta shiftni bo'yayapti."
@@ -1531,6 +1577,7 @@
       "g": "f",
       "st": "санте́хника",
       "tr": "santexnika jihozlari",
+      "en": "plumbing fixtures",
       "a1": [
         "Мы купили новую сантехнику.",
         "Biz yangi santexnika jihozlarini sotib oldik."
@@ -1564,6 +1611,7 @@
       "g": "f",
       "st": "труба́",
       "tr": "quvur",
+      "en": "pipe",
       "a1": [
         "Эта труба течёт.",
         "Bu quvurdan suv oqyapti."
@@ -1597,6 +1645,7 @@
       "g": "n",
       "st": "отопле́ние",
       "tr": "isitish tizimi",
+      "en": "heating",
       "a1": [
         "В доме есть отопление.",
         "Uyda isitish tizimi bor."
@@ -1630,6 +1679,7 @@
       "g": "m",
       "st": "водопрово́д",
       "tr": "suv quvuri tizimi",
+      "en": "water supply, plumbing",
       "a1": [
         "В доме новый водопровод.",
         "Uyda yangi suv quvuri tizimi bor."
@@ -1663,6 +1713,7 @@
       "g": "f",
       "st": "канализа́ция",
       "tr": "kanalizatsiya",
+      "en": "sewer system",
       "a1": [
         "Канализация не работает.",
         "Kanalizatsiya ishlamayapti."
@@ -1696,6 +1747,7 @@
       "g": "f",
       "st": "вентиля́ция",
       "tr": "ventilyatsiya, shamollatish",
+      "en": "ventilation",
       "a1": [
         "В ванной плохая вентиляция.",
         "Hammomda shamollatish yomon."
@@ -1729,6 +1781,7 @@
       "g": "m",
       "st": "утепли́тель",
       "tr": "issiqlik izolyatsiyasi materiali",
+      "en": "insulation",
       "a1": [
         "Утеплитель лежит на чердаке.",
         "Issiqlik izolyatsiyasi materiali chordoqda yotibdi."
@@ -1762,6 +1815,7 @@
       "g": "f",
       "st": "тре́щина",
       "tr": "yoriq, darz",
+      "en": "crack",
       "a1": [
         "На стене трещина.",
         "Devorda yoriq bor."
@@ -1795,6 +1849,7 @@
       "g": "f",
       "st": "сва́я",
       "tr": "qoziq, svaya",
+      "en": "pile (foundation)",
       "a1": [
         "Дом стоит на сваях.",
         "Uy qoziqlar ustida turibdi."
@@ -1828,6 +1883,7 @@
       "g": "f",
       "st": "кла́дка",
       "tr": "terim (g'isht terish)",
+      "en": "brickwork, masonry",
       "a1": [
         "Кирпичная кладка очень ровная.",
         "G'isht terimi juda tekis."
@@ -1861,6 +1917,7 @@
       "g": "f",
       "st": "отде́лка",
       "tr": "pardozlash ishlari",
+      "en": "finishing work",
       "a1": [
         "Отделка квартиры почти готова.",
         "Kvartiraning pardozlash ishlari deyarli tayyor."
@@ -1894,6 +1951,7 @@
       "g": "m",
       "st": "евроремо́нт",
       "tr": "yevroremont, zamonaviy ta'mir",
+      "en": "modern renovation",
       "a1": [
         "В квартире сделали евроремонт.",
         "Kvartirada yevroremont qilishdi."
@@ -1927,6 +1985,7 @@
       "g": "f",
       "st": "побе́лка",
       "tr": "oqlash",
+      "en": "whitewashing",
       "a1": [
         "Побелка потолка не трудная.",
         "Shiftni oqlash qiyin emas."
@@ -1960,6 +2019,7 @@
       "g": "m",
       "st": "мешо́к",
       "tr": "qop",
+      "en": "sack, bag",
       "a1": [
         "Он несёт мешок цемента.",
         "U bir qop sement ko'taryapti."
@@ -1993,6 +2053,7 @@
       "g": "f",
       "st": "та́чка",
       "tr": "qo'l aravacha, zambilg'altak",
+      "en": "wheelbarrow",
       "a1": [
         "Рабочий везёт тачку с песком.",
         "Ishchi qumli aravachani itaryapti."
@@ -2026,6 +2087,7 @@
       "g": "f",
       "st": "бетономеша́лка",
       "tr": "beton aralashtirgich",
+      "en": "concrete mixer",
       "a1": [
         "Бетономешалка громко работает.",
         "Beton aralashtirgich baland ovozda ishlayapti."
@@ -2059,6 +2121,7 @@
       "g": "m",
       "st": "экскава́тор",
       "tr": "ekskavator",
+      "en": "excavator",
       "a1": [
         "Экскаватор копает яму.",
         "Ekskavator chuqur qazyapti."
@@ -2091,6 +2154,7 @@
       "p": "phrase",
       "st": "капита́льный ремо́нт",
       "tr": "kapital ta'mir",
+      "en": "major renovation, overhaul",
       "a1": [
         "Дому нужен капитальный ремонт.",
         "Uyga kapital ta'mir kerak."
@@ -2123,6 +2187,7 @@
       "p": "phrase",
       "st": "де́лать ремо́нт",
       "tr": "ta'mir qilmoq",
+      "en": "to renovate, to do repairs",
       "a1": [
         "Мы делаем ремонт.",
         "Biz ta'mir qilyapmiz."
@@ -2155,6 +2220,7 @@
       "p": "adjective",
       "st": "строи́тельный",
       "tr": "qurilish (oid)",
+      "en": "construction, building",
       "a1": [
         "Это строительный магазин.",
         "Bu qurilish mollari do'koni."
@@ -2187,6 +2253,7 @@
       "p": "adjective",
       "st": "бето́нный",
       "tr": "betonli, betondan qilingan",
+      "en": "concrete",
       "a1": [
         "Это бетонная стена.",
         "Bu beton devor."
@@ -2219,6 +2286,7 @@
       "p": "adjective",
       "st": "про́чный",
       "tr": "mustahkam, pishiq",
+      "en": "strong, solid",
       "a1": [
         "Это прочный фундамент.",
         "Bu mustahkam poydevor."
@@ -2253,6 +2321,7 @@
       "p": "adjective",
       "st": "недостро́енный",
       "tr": "chala qurilgan",
+      "en": "unfinished (building)",
       "a1": [
         "Это недостроенный дом.",
         "Bu chala qurilgan uy."
@@ -2286,6 +2355,7 @@
       "g": "f",
       "st": "пристро́йка",
       "tr": "qo'shimcha imorat",
+      "en": "extension, annex",
       "a1": [
         "Мы сделали пристройку к дому.",
         "Biz uyga qo'shimcha imorat qurdik."
@@ -2319,6 +2389,7 @@
       "g": "f",
       "st": "покра́ска",
       "tr": "bo'yash",
+      "en": "painting",
       "a1": [
         "Покраска стен заняла день.",
         "Devorlarni bo'yash bir kun oldi."
@@ -2352,6 +2423,7 @@
       "g": "m",
       "st": "ремо́нтник",
       "tr": "ta'mirchi usta",
+      "en": "repairman",
       "a1": [
         "Ремонтники пришли утром.",
         "Ta'mirchilar ertalab kelishdi."
@@ -2385,6 +2457,7 @@
       "g": "f",
       "st": "манса́рда",
       "tr": "mansarda, tom osti xonasi",
+      "en": "attic room, loft",
       "a1": [
         "Наверху у нас мансарда.",
         "Tepada bizning mansardamiz bor."
@@ -2418,6 +2491,7 @@
       "g": "f",
       "st": "гидроизоля́ция",
       "tr": "gidroizolyatsiya, suvdan himoya",
+      "en": "waterproofing",
       "a1": [
         "Подвалу нужна гидроизоляция.",
         "Yerto'laga gidroizolyatsiya kerak."
@@ -2451,6 +2525,7 @@
       "g": "n",
       "st": "перекры́тие",
       "tr": "qavatlararo yopma",
+      "en": "floor slab",
       "a1": [
         "Перекрытие сделали из бетона.",
         "Qavatlararo yopmani betondan qilishdi."
@@ -2483,6 +2558,7 @@
       "p": "verb",
       "st": "возводи́ть",
       "tr": "barpo etmoq, qurmoq",
+      "en": "to erect, to build",
       "a1": [
         "Здесь возводят новый дом.",
         "Bu yerda yangi uy barpo etilyapti."
@@ -2534,6 +2610,7 @@
       "p": "verb",
       "st": "возвести́",
       "tr": "barpo etmoq",
+      "en": "to erect, to build",
       "a1": [
         "Дом возвели за год.",
         "Uyni bir yilda barpo etishdi."
@@ -2585,6 +2662,7 @@
       "p": "verb",
       "st": "постро́ить",
       "tr": "qurmoq",
+      "en": "to build",
       "a1": [
         "Мы построили дом.",
         "Biz uy qurdik."
@@ -2636,6 +2714,7 @@
       "p": "verb",
       "st": "отремонти́ровать",
       "tr": "ta'mirlamoq",
+      "en": "to repair, to renovate",
       "a1": [
         "Мы отремонтировали кухню.",
         "Biz oshxonani ta'mirladik."
@@ -2687,6 +2766,7 @@
       "p": "verb",
       "st": "покра́сить",
       "tr": "bo'yamoq",
+      "en": "to paint",
       "a1": [
         "Папа покрасил стены.",
         "Dadam devorlarni bo'yadi."
@@ -2738,6 +2818,7 @@
       "p": "verb",
       "st": "штукату́рить",
       "tr": "suvamoq",
+      "en": "to plaster",
       "a1": [
         "Рабочие штукатурят стены.",
         "Ishchilar devorlarni suvayapti."
@@ -2789,6 +2870,7 @@
       "p": "verb",
       "st": "оштукату́рить",
       "tr": "suvab chiqmoq",
+      "en": "to plaster",
       "a1": [
         "Мы оштукатурили стену.",
         "Biz devorni suvab chiqdik."
@@ -2840,6 +2922,7 @@
       "p": "verb",
       "st": "покле́ить",
       "tr": "yopishtirmoq (gulqog'oz)",
+      "en": "to hang (wallpaper)",
       "a1": [
         "Мы поклеили новые обои.",
         "Biz yangi gulqog'oz yopishtirdik."
@@ -2891,6 +2974,7 @@
       "p": "verb",
       "st": "бели́ть",
       "tr": "oqlamoq",
+      "en": "to whitewash",
       "a1": [
         "Мама белит потолок.",
         "Onam shiftni oqlayapti."
@@ -2942,6 +3026,7 @@
       "p": "verb",
       "st": "побели́ть",
       "tr": "oqlab chiqmoq",
+      "en": "to whitewash",
       "a1": [
         "Мы побелили потолок.",
         "Biz shiftni oqlab chiqdik."
@@ -2993,6 +3078,7 @@
       "p": "verb",
       "st": "сноси́ть",
       "tr": "buzmoq (binoni)",
+      "en": "to demolish",
       "a1": [
         "Здесь сносят старые дома.",
         "Bu yerda eski uylarni buzishyapti."
@@ -3044,6 +3130,7 @@
       "p": "verb",
       "st": "лома́ть",
       "tr": "sindirmoq, buzmoq",
+      "en": "to break",
       "a1": [
         "Рабочие ломают старую стену.",
         "Ishchilar eski devorni buzishyapti."
@@ -3095,6 +3182,7 @@
       "p": "verb",
       "st": "слома́ть",
       "tr": "sindirmoq, buzib tashlamoq",
+      "en": "to break, to knock down",
       "a1": [
         "Он сломал перегородку.",
         "U to'siq devorni buzib tashladi."
@@ -3146,6 +3234,7 @@
       "p": "verb",
       "st": "разруша́ть",
       "tr": "vayron qilmoq, buzmoq",
+      "en": "to destroy",
       "a1": [
         "Вода разрушает стены.",
         "Suv devorlarni yemiryapti."
@@ -3197,6 +3286,7 @@
       "p": "verb",
       "st": "разру́шить",
       "tr": "vayron qilmoq",
+      "en": "to destroy",
       "a1": [
         "Землетрясение разрушило дом.",
         "Zilzila uyni vayron qildi."
@@ -3250,6 +3340,7 @@
       "p": "verb",
       "st": "утепля́ть",
       "tr": "isitish uchun izolyatsiya qilmoq",
+      "en": "to insulate",
       "a1": [
         "Мы утепляем дом.",
         "Biz uyni izolyatsiya qilyapmiz."
@@ -3301,6 +3392,7 @@
       "p": "verb",
       "st": "утепли́ть",
       "tr": "izolyatsiya qilib chiqmoq",
+      "en": "to insulate",
       "a1": [
         "Мы утеплили стены.",
         "Biz devorlarni izolyatsiya qildik."
@@ -3352,6 +3444,7 @@
       "p": "verb",
       "st": "залива́ть",
       "tr": "quymoq (beton)",
+      "en": "to pour (concrete)",
       "a1": [
         "Рабочие заливают фундамент.",
         "Ishchilar poydevor quyishyapti."
@@ -3403,6 +3496,7 @@
       "p": "verb",
       "st": "зали́ть",
       "tr": "quyib qo'ymoq",
+      "en": "to pour (concrete)",
       "a1": [
         "Вчера мы залили бетон.",
         "Kecha biz beton quydik."
@@ -3454,6 +3548,7 @@
       "p": "verb",
       "st": "выра́внивать",
       "tr": "tekislamoq",
+      "en": "to level",
       "a1": [
         "Он выравнивает стену.",
         "U devorni tekislayapti."
@@ -3505,6 +3600,7 @@
       "p": "verb",
       "st": "вы́ровнять",
       "tr": "tekislab chiqmoq",
+      "en": "to level",
       "a1": [
         "Мастер выровнял пол.",
         "Usta polni tekislab chiqdi."
@@ -3556,6 +3652,7 @@
       "p": "verb",
       "st": "переде́лывать",
       "tr": "qayta qilmoq",
+      "en": "to redo, to remodel",
       "a1": [
         "Мы переделываем ванную.",
         "Biz hammomni qayta qilyapmiz."
@@ -3607,6 +3704,7 @@
       "p": "verb",
       "st": "достро́ить",
       "tr": "qurib bitirmoq",
+      "en": "to finish building",
       "a1": [
         "Они достроили дом.",
         "Ular uyni qurib bitirishdi."
@@ -3658,6 +3756,7 @@
       "p": "verb",
       "st": "переде́лать",
       "tr": "qayta qilmoq",
+      "en": "to redo, to remodel",
       "a1": [
         "Надо переделать эту стену.",
         "Bu devorni qayta qilish kerak."
@@ -3709,6 +3808,7 @@
       "p": "verb",
       "st": "шпаклева́ть",
       "tr": "shpatlyovka qilmoq",
+      "en": "to fill (with putty)",
       "a1": [
         "Он шпаклюет стену.",
         "U devorga shpatlyovka qilyapti."

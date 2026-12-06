@@ -10,6 +10,7 @@
       "g": "m",
       "st": "воробе́й",
       "tr": "chumchuq",
+      "en": "sparrow",
       "a1": [
         "Воробей сидит на крыше.",
         "Chumchuq tomda o'tiribdi."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "воро́на",
       "tr": "qarg'a",
+      "en": "crow",
       "a1": [
         "Ворона громко кричит.",
         "Qarg'a baland ovozda qichqiryapti."
@@ -76,6 +78,7 @@
       "g": "f",
       "st": "ла́сточка",
       "tr": "qaldirg'och",
+      "en": "swallow",
       "a1": [
         "Ласточка летает низко.",
         "Qaldirg'och past uchyapti."
@@ -109,6 +112,7 @@
       "g": "f",
       "st": "сова́",
       "tr": "boyqush",
+      "en": "owl",
       "a1": [
         "Сова не спит ночью.",
         "Boyqush kechasi uxlamaydi."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "а́ист",
       "tr": "laylak",
+      "en": "stork",
       "a1": [
         "Аист стоит на одной ноге.",
         "Laylak bir oyog'ida turibdi."
@@ -175,6 +180,7 @@
       "g": "m",
       "st": "ле́бедь",
       "tr": "oqqush",
+      "en": "swan",
       "a1": [
         "Белый лебедь плавает в озере.",
         "Oq oqqush ko'lda suzyapti."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "гусь",
       "tr": "g'oz",
+      "en": "goose",
       "a1": [
         "Гусь идёт к воде.",
         "G'oz suvga ketyapti."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "индю́к",
       "tr": "kurka (erkagi)",
+      "en": "turkey (male)",
       "a1": [
         "У бабушки есть индюк.",
         "Buvimning kurkasi bor."
@@ -274,6 +282,7 @@
       "g": "m",
       "st": "павли́н",
       "tr": "tovus",
+      "en": "peacock",
       "a1": [
         "У павлина красивый хвост.",
         "Tovusning dumi chiroyli."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "солове́й",
       "tr": "bulbul",
+      "en": "nightingale",
       "a1": [
         "Соловей поёт в саду.",
         "Bulbul bog'da sayrayapti."
@@ -340,6 +350,7 @@
       "g": "f",
       "st": "куку́шка",
       "tr": "kakku",
+      "en": "cuckoo",
       "a1": [
         "В лесу кричит кукушка.",
         "O'rmonda kakku kukulayapti."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "дя́тел",
       "tr": "qizilishton",
+      "en": "woodpecker",
       "a1": [
         "Дятел стучит по дереву.",
         "Qizilishton daraxtni taqillatyapti."
@@ -406,6 +418,7 @@
       "g": "f",
       "st": "сини́ца",
       "tr": "chittak",
+      "en": "titmouse, tit",
       "a1": [
         "Синица ест семечки.",
         "Chittak pista yeyapti."
@@ -439,6 +452,7 @@
       "g": "f",
       "st": "ча́йка",
       "tr": "chayka, baliqchi qush",
+      "en": "seagull",
       "a1": [
         "Чайка летает над морем.",
         "Chayka dengiz ustida uchyapti."
@@ -472,6 +486,7 @@
       "g": "m",
       "st": "жура́вль",
       "tr": "turna",
+      "en": "crane",
       "a1": [
         "Журавль — очень высокая птица.",
         "Turna — juda baland qush."
@@ -505,6 +520,7 @@
       "g": "f",
       "st": "ца́пля",
       "tr": "qarqara",
+      "en": "heron",
       "a1": [
         "Цапля ловит рыбу.",
         "Qarqara baliq tutyapti."
@@ -538,6 +554,7 @@
       "g": "m",
       "st": "фаза́н",
       "tr": "qirg'ovul",
+      "en": "pheasant",
       "a1": [
         "Фазан живёт в поле.",
         "Qirg'ovul dalada yashaydi."
@@ -571,6 +588,7 @@
       "g": "f",
       "st": "перепёлка",
       "tr": "bedana",
+      "en": "quail",
       "a1": [
         "Перепёлка — маленькая птица.",
         "Bedana — kichkina qush."
@@ -604,6 +622,7 @@
       "g": "m",
       "st": "со́кол",
       "tr": "lochin",
+      "en": "falcon",
       "a1": [
         "Сокол летает очень быстро.",
         "Lochin juda tez uchadi."
@@ -637,6 +656,7 @@
       "g": "m",
       "st": "я́стреб",
       "tr": "qirg'iy",
+      "en": "hawk",
       "a1": [
         "Ястреб видит мышь.",
         "Qirg'iy sichqonni ko'ryapti."
@@ -670,6 +690,7 @@
       "g": "m",
       "st": "стра́ус",
       "tr": "tuyaqush",
+      "en": "ostrich",
       "a1": [
         "Страус не умеет летать.",
         "Tuyaqush ucha olmaydi."
@@ -703,6 +724,7 @@
       "g": "m",
       "st": "пингви́н",
       "tr": "pingvin",
+      "en": "penguin",
       "a1": [
         "Пингвин живёт на льду.",
         "Pingvin muz ustida yashaydi."
@@ -736,6 +758,7 @@
       "g": "m",
       "st": "флами́нго",
       "tr": "flamingo",
+      "en": "flamingo",
       "a1": [
         "Фламинго розового цвета.",
         "Flamingo pushti rangda."
@@ -769,6 +792,7 @@
       "g": "f",
       "st": "соро́ка",
       "tr": "zag'izg'on",
+      "en": "magpie",
       "a1": [
         "Сорока любит блестящие вещи.",
         "Zag'izg'on yaltiroq narsalarni yaxshi ko'radi."
@@ -802,6 +826,7 @@
       "g": "m",
       "st": "скворе́ц",
       "tr": "chug'urchuq",
+      "en": "starling",
       "a1": [
         "Скворец прилетел весной.",
         "Chug'urchuq bahorda uchib keldi."
@@ -835,6 +860,7 @@
       "g": "m",
       "st": "коли́бри",
       "tr": "kolibri",
+      "en": "hummingbird",
       "a1": [
         "Колибри — очень маленькая птица.",
         "Kolibri — juda kichkina qush."
@@ -868,6 +894,7 @@
       "g": "m",
       "st": "фи́лин",
       "tr": "ukki, katta boyqush",
+      "en": "eagle owl",
       "a1": [
         "Филин спит днём.",
         "Ukki kunduzi uxlaydi."
@@ -901,6 +928,7 @@
       "g": "m",
       "st": "снеги́рь",
       "tr": "qizilto'sh",
+      "en": "bullfinch",
       "a1": [
         "Снегирь сидит на ветке.",
         "Qizilto'sh shoxda o'tiribdi."
@@ -934,6 +962,7 @@
       "g": "m",
       "st": "утёнок",
       "tr": "o'rdakcha, o'rdak bolasi",
+      "en": "duckling",
       "a1": [
         "Утёнок плывёт за мамой.",
         "O'rdakcha onasining ortidan suzyapti."
@@ -967,6 +996,7 @@
       "g": "m",
       "st": "цыплёнок",
       "tr": "jo'ja",
+      "en": "chick",
       "a1": [
         "Цыплёнок жёлтый и маленький.",
         "Jo'ja sariq va kichkina."
@@ -1000,6 +1030,7 @@
       "g": "m",
       "st": "птене́ц",
       "tr": "polapon, qush bolasi",
+      "en": "nestling, baby bird",
       "a1": [
         "Птенец сидит в гнезде.",
         "Polapon inda o'tiribdi."
@@ -1033,6 +1064,7 @@
       "g": "n",
       "st": "перо́",
       "tr": "pat",
+      "en": "feather",
       "a1": [
         "Я нашёл белое перо.",
         "Men oq pat topdim."
@@ -1066,6 +1098,7 @@
       "g": "m",
       "st": "клюв",
       "tr": "tumshuq",
+      "en": "beak",
       "a1": [
         "У дятла крепкий клюв.",
         "Qizilishtonning tumshug'i mustahkam."
@@ -1099,6 +1132,7 @@
       "g": "m",
       "st": "пух",
       "tr": "par, mayin pat",
+      "en": "down, fluff",
       "a1": [
         "Подушка из гусиного пуха.",
         "Yostiq g'oz paridan."
@@ -1132,6 +1166,7 @@
       "g": "m",
       "st": "скворе́чник",
       "tr": "qushxona, qush uychasi",
+      "en": "birdhouse",
       "a1": [
         "Папа повесил скворечник.",
         "Dadam qushxona osdi."
@@ -1165,6 +1200,7 @@
       "g": "m",
       "st": "орнито́лог",
       "tr": "ornitolog, qushshunos",
+      "en": "ornithologist",
       "a1": [
         "Мой дядя — орнитолог.",
         "Amakim — ornitolog."
@@ -1198,6 +1234,7 @@
       "g": "f",
       "st": "мигра́ция",
       "tr": "migratsiya, ko'chish",
+      "en": "migration",
       "a1": [
         "Осенью начинается миграция птиц.",
         "Kuzda qushlarning ko'chishi boshlanadi."
@@ -1231,6 +1268,7 @@
       "g": "n",
       "st": "насеко́мое",
       "tr": "hasharot",
+      "en": "insect",
       "a1": [
         "Муравей — это насекомое.",
         "Chumoli — bu hasharot."
@@ -1264,6 +1302,7 @@
       "g": "m",
       "st": "жук",
       "tr": "qo'ng'iz",
+      "en": "beetle, bug",
       "a1": [
         "На листе сидит жук.",
         "Barg ustida qo'ng'iz o'tiribdi."
@@ -1297,6 +1336,7 @@
       "g": "f",
       "st": "бо́жья коро́вка",
       "tr": "xonqizi",
+      "en": "ladybug",
       "a1": [
         "Божья коровка красная.",
         "Xonqizi qizil rangda."
@@ -1330,6 +1370,7 @@
       "g": "f",
       "st": "стрекоза́",
       "tr": "ninachi",
+      "en": "dragonfly",
       "a1": [
         "Стрекоза летает над рекой.",
         "Ninachi daryo ustida uchyapti."
@@ -1363,6 +1404,7 @@
       "g": "m",
       "st": "кузне́чик",
       "tr": "chigirtka",
+      "en": "grasshopper",
       "a1": [
         "Кузнечик прыгает в траве.",
         "Chigirtka o'tda sakrayapti."
@@ -1396,6 +1438,7 @@
       "g": "m",
       "st": "тарака́н",
       "tr": "suvarak",
+      "en": "cockroach",
       "a1": [
         "На кухне был таракан.",
         "Oshxonada suvarak bor edi."
@@ -1429,6 +1472,7 @@
       "g": "m",
       "st": "пау́к",
       "tr": "o'rgimchak",
+      "en": "spider",
       "a1": [
         "Я боюсь пауков.",
         "Men o'rgimchaklardan qo'rqaman."
@@ -1462,6 +1506,7 @@
       "g": "f",
       "st": "оса́",
       "tr": "qovoq ari",
+      "en": "wasp",
       "a1": [
         "Оса летает над вареньем.",
         "Qovoq ari murabbo ustida uchyapti."
@@ -1495,6 +1540,7 @@
       "g": "m",
       "st": "шмель",
       "tr": "tukli ari",
+      "en": "bumblebee",
       "a1": [
         "Шмель большой и пушистый.",
         "Tukli ari katta va mayin."
@@ -1528,6 +1574,7 @@
       "g": "m",
       "st": "мотылёк",
       "tr": "tungi kapalak",
+      "en": "moth",
       "a1": [
         "Мотылёк летит к лампе.",
         "Tungi kapalak chiroqqa uchyapti."
@@ -1561,6 +1608,7 @@
       "g": "f",
       "st": "моль",
       "tr": "kuya",
+      "en": "clothes moth",
       "a1": [
         "Моль съела мой свитер.",
         "Kuya sviterimni yeb qo'ydi."
@@ -1594,6 +1642,7 @@
       "g": "f",
       "st": "блоха́",
       "tr": "burga",
+      "en": "flea",
       "a1": [
         "У собаки блохи.",
         "Itda burga bor."
@@ -1627,6 +1676,7 @@
       "g": "m",
       "st": "клоп",
       "tr": "qandala",
+      "en": "bedbug",
       "a1": [
         "В старой кровати жили клопы.",
         "Eski karavotda qandalalar yashardi."
@@ -1660,6 +1710,7 @@
       "g": "f",
       "st": "вошь",
       "tr": "bit",
+      "en": "louse",
       "a1": [
         "Вошь — маленькое насекомое.",
         "Bit — kichkina hasharot."
@@ -1693,6 +1744,7 @@
       "g": "f",
       "st": "гу́сеница",
       "tr": "qurt, kapalak qurti",
+      "en": "caterpillar",
       "a1": [
         "Гусеница ест листья.",
         "Qurt barglarni yeyapti."
@@ -1726,6 +1778,7 @@
       "g": "m",
       "st": "червя́к",
       "tr": "chuvalchang",
+      "en": "worm",
       "a1": [
         "После дождя много червяков.",
         "Yomg'irdan keyin chuvalchang ko'p."
@@ -1759,6 +1812,7 @@
       "g": "f",
       "st": "ули́тка",
       "tr": "shilliqqurt",
+      "en": "snail",
       "a1": [
         "Улитка живёт в домике.",
         "Shilliqqurt uychasida yashaydi."
@@ -1792,6 +1846,7 @@
       "g": "m",
       "st": "светлячо́к",
       "tr": "yaltiroq qo'ng'iz",
+      "en": "firefly",
       "a1": [
         "Ночью светится светлячок.",
         "Kechasi yaltiroq qo'ng'iz yonib turibdi."
@@ -1825,6 +1880,7 @@
       "g": "f",
       "st": "личи́нка",
       "tr": "lichinka, qurtcha",
+      "en": "larva",
       "a1": [
         "Из яйца вышла личинка.",
         "Tuxumdan lichinka chiqdi."
@@ -1858,6 +1914,7 @@
       "g": "m",
       "st": "ко́кон",
       "tr": "pilla, g'umbak",
+      "en": "cocoon",
       "a1": [
         "Шёлк делают из кокона.",
         "Ipak pilladan qilinadi."
@@ -1891,6 +1948,7 @@
       "g": "m",
       "st": "у́лей",
       "tr": "ari uyasi, ari qutisi",
+      "en": "beehive",
       "a1": [
         "В саду стоит улей.",
         "Bog'da ari qutisi turibdi."
@@ -1924,6 +1982,7 @@
       "g": "m",
       "st": "рой",
       "tr": "to'da, gala (ari)",
+      "en": "swarm",
       "a1": [
         "Над ульем летает рой пчёл.",
         "Ari qutisi ustida arilar to'dasi uchyapti."
@@ -1957,6 +2016,7 @@
       "g": "pl",
       "st": "у́сики",
       "tr": "mo'ylovchalar (hasharotda)",
+      "en": "antennae",
       "a1": [
         "У жука длинные усики.",
         "Qo'ng'izning mo'ylovchalari uzun."
@@ -1990,6 +2050,7 @@
       "g": "n",
       "st": "жа́ло",
       "tr": "nish",
+      "en": "sting, stinger",
       "a1": [
         "У пчелы есть жало.",
         "Arining nishi bor."
@@ -2023,6 +2084,7 @@
       "g": "m",
       "st": "уку́с",
       "tr": "chaqish, tishlash izi",
+      "en": "bite, sting",
       "a1": [
         "Укус комара чешется.",
         "Chivin chaqqan joy qichiyapti."
@@ -2056,6 +2118,7 @@
       "g": "m",
       "st": "сверчо́к",
       "tr": "chirildoq",
+      "en": "cricket",
       "a1": [
         "Ночью поёт сверчок.",
         "Kechasi chirildoq sayrayapti."
@@ -2089,6 +2152,7 @@
       "g": "f",
       "st": "сороконо́жка",
       "tr": "qirqoyoq",
+      "en": "centipede",
       "a1": [
         "Сороконожка бежит по стене.",
         "Qirqoyoq devor bo'ylab yuguryapti."
@@ -2122,6 +2186,7 @@
       "g": "m",
       "st": "скорпио́н",
       "tr": "chayon",
+      "en": "scorpion",
       "a1": [
         "Скорпион живёт в пустыне.",
         "Chayon cho'lda yashaydi."
@@ -2155,6 +2220,7 @@
       "g": "f",
       "st": "мо́шка",
       "tr": "mayda pashsha, mosh pashsha",
+      "en": "midge, gnat",
       "a1": [
         "Мошка попала в глаз.",
         "Ko'zimga mayda pashsha tushdi."
@@ -2188,6 +2254,7 @@
       "g": "m",
       "st": "сачо́к",
       "tr": "to'rcha (kapalak tutadigan)",
+      "en": "butterfly net",
       "a1": [
         "Мальчик ловит бабочек сачком.",
         "Bola to'rcha bilan kapalak tutyapti."
@@ -2221,6 +2288,7 @@
       "g": "m",
       "st": "некта́р",
       "tr": "nektar, gul shirasi",
+      "en": "nectar",
       "a1": [
         "Пчела пьёт нектар.",
         "Ari nektar ichyapti."
@@ -2254,6 +2322,7 @@
       "g": "n",
       "st": "сре́дство от комаро́в",
       "tr": "chivinga qarshi vosita",
+      "en": "mosquito repellent",
       "a1": [
         "Купи средство от комаров.",
         "Chivinga qarshi vosita sotib ol."
@@ -2287,6 +2356,7 @@
       "g": "f",
       "st": "моски́тная се́тка",
       "tr": "chivin to'ri",
+      "en": "mosquito net",
       "a1": [
         "На окне есть москитная сетка.",
         "Derazada chivin to'ri bor."
@@ -2320,6 +2390,7 @@
       "g": "m",
       "st": "грач",
       "tr": "qora qarg'a, grach",
+      "en": "rook",
       "a1": [
         "Весной прилетели грачи.",
         "Bahorda qora qarg'alar uchib keldi."
@@ -2353,6 +2424,7 @@
       "g": "m",
       "st": "дрозд",
       "tr": "qoraqush, drozd",
+      "en": "thrush",
       "a1": [
         "Дрозд поёт в лесу.",
         "Qoraqush o'rmonda sayrayapti."
@@ -2386,6 +2458,7 @@
       "g": "m",
       "st": "жа́воронок",
       "tr": "to'rg'ay",
+      "en": "lark",
       "a1": [
         "Жаворонок поёт высоко в небе.",
         "To'rg'ay osmonda baland sayrayapti."
@@ -2419,6 +2492,7 @@
       "g": "m",
       "st": "удо́д",
       "tr": "popishak",
+      "en": "hoopoe",
       "a1": [
         "На дереве сидит удод.",
         "Daraxtda popishak o'tiribdi."
@@ -2452,6 +2526,7 @@
       "g": "m",
       "st": "бе́ркут",
       "tr": "burkut",
+      "en": "golden eagle",
       "a1": [
         "Беркут — сильная птица.",
         "Burkut — kuchli qush."
@@ -2485,6 +2560,7 @@
       "g": "m",
       "st": "во́рон",
       "tr": "quzg'un",
+      "en": "raven",
       "a1": [
         "Чёрный ворон сидит на ветке.",
         "Qora quzg'un shoxda o'tiribdi."
@@ -2518,6 +2594,7 @@
       "g": "f",
       "st": "куропа́тка",
       "tr": "kaklik",
+      "en": "partridge",
       "a1": [
         "Куропатка живёт в горах.",
         "Kaklik tog'da yashaydi."
@@ -2551,6 +2628,7 @@
       "g": "m",
       "st": "пелика́н",
       "tr": "saqoqush, pelikan",
+      "en": "pelican",
       "a1": [
         "У пеликана большой клюв.",
         "Saqoqushning tumshug'i katta."
@@ -2584,6 +2662,7 @@
       "g": "m",
       "st": "гусёнок",
       "tr": "g'ozcha, g'oz bolasi",
+      "en": "gosling",
       "a1": [
         "Гусёнок идёт за мамой.",
         "G'ozcha onasining ortidan ketyapti."
@@ -2617,6 +2696,7 @@
       "g": "m",
       "st": "хохоло́к",
       "tr": "kokil (qushda)",
+      "en": "crest, tuft",
       "a1": [
         "У удода красивый хохолок.",
         "Popishakning kokili chiroyli."
@@ -2650,6 +2730,7 @@
       "g": "n",
       "st": "опере́ние",
       "tr": "qush patlari",
+      "en": "plumage",
       "a1": [
         "У павлина яркое оперение.",
         "Tovusning patlari yorqin."
@@ -2683,6 +2764,7 @@
       "g": "m",
       "st": "вреди́тель",
       "tr": "zararkunanda",
+      "en": "pest",
       "a1": [
         "Тля — опасный вредитель.",
         "Shira — xavfli zararkunanda."
@@ -2716,6 +2798,7 @@
       "g": "m",
       "st": "ма́йский жук",
       "tr": "may qo'ng'izi",
+      "en": "cockchafer, May beetle",
       "a1": [
         "Майский жук летит к дереву.",
         "May qo'ng'izi daraxtga uchyapti."
@@ -2749,6 +2832,7 @@
       "g": "m",
       "st": "богомо́л",
       "tr": "beshiktervatar",
+      "en": "praying mantis",
       "a1": [
         "Богомол сидит на траве.",
         "Beshiktervatar o'tda o'tiribdi."
@@ -2782,6 +2866,7 @@
       "g": "f",
       "st": "тля",
       "tr": "shira (o'simlik zararkunandasi)",
+      "en": "aphid",
       "a1": [
         "На розе много тли.",
         "Atirgulda shira ko'p."
@@ -2815,6 +2900,7 @@
       "g": "m",
       "st": "ше́ршень",
       "tr": "yirik qovoq ari",
+      "en": "hornet",
       "a1": [
         "Шершень больше осы.",
         "Yirik qovoq ari oddiy aridan katta."
@@ -2848,6 +2934,7 @@
       "g": "m",
       "st": "о́вод",
       "tr": "so'na",
+      "en": "gadfly, horsefly",
       "a1": [
         "Овод кусает корову.",
         "So'na sigirni chaqyapti."
@@ -2881,6 +2968,7 @@
       "g": "m",
       "st": "перелёт",
       "tr": "(qushlarning) uchib o'tishi",
+      "en": "migration flight",
       "a1": [
         "Перелёт птиц начинается осенью.",
         "Qushlarning uchib ketishi kuzda boshlanadi."
@@ -2913,6 +3001,7 @@
       "p": "verb",
       "st": "свить",
       "tr": "(in) qurmoq",
+      "en": "to build (a nest)",
       "a1": [
         "Ласточка свила гнездо.",
         "Qaldirg'och in qurdi."
@@ -2964,6 +3053,7 @@
       "p": "verb",
       "st": "клю́нуть",
       "tr": "cho'qib olmoq; (baliq) ilinmoq",
+      "en": "to peck, to bite (fish)",
       "a1": [
         "Петух клюнул меня.",
         "Xo'roz meni cho'qib oldi."
@@ -3015,6 +3105,7 @@
       "p": "verb",
       "st": "вить",
       "tr": "(in) qurmoq, eshmoq",
+      "en": "to build (a nest), to weave",
       "a1": [
         "Птицы вьют гнездо.",
         "Qushlar in quryapti."
@@ -3066,6 +3157,7 @@
       "p": "verb",
       "st": "клева́ть",
       "tr": "cho'qimoq; (baliq) ilinmoq",
+      "en": "to peck, to bite (fish)",
       "a1": [
         "Курица клюёт зерно.",
         "Tovuq don cho'qiyapti."
@@ -3117,6 +3209,7 @@
       "p": "verb",
       "st": "выси́живать",
       "tr": "(tuxum) bosib yotmoq",
+      "en": "to hatch, to sit on eggs",
       "a1": [
         "Утка высиживает яйца.",
         "O'rdak tuxum bosib yotibdi."
@@ -3168,6 +3261,7 @@
       "p": "verb",
       "st": "вы́лупиться",
       "tr": "tuxumdan chiqmoq",
+      "en": "to hatch",
       "a1": [
         "Птенцы вылупились утром.",
         "Polaponlar ertalab tuxumdan chiqdi."
@@ -3219,6 +3313,7 @@
       "p": "verb",
       "st": "порха́ть",
       "tr": "pirpirab uchmoq",
+      "en": "to flutter",
       "a1": [
         "Бабочка порхает над цветком.",
         "Kapalak gul ustida pirpirab uchyapti."
@@ -3270,6 +3365,7 @@
       "p": "verb",
       "st": "кружи́ть",
       "tr": "aylanib uchmoq, aylanmoq",
+      "en": "to circle",
       "a1": [
         "Орёл кружит над полем.",
         "Burgut dala ustida aylanib uchyapti."
@@ -3321,6 +3417,7 @@
       "p": "verb",
       "st": "взлете́ть",
       "tr": "uchib ko'tarilmoq",
+      "en": "to take off, to fly up",
       "a1": [
         "Птица взлетела на дерево.",
         "Qush daraxtga uchib chiqdi."
@@ -3372,6 +3469,7 @@
       "p": "verb",
       "st": "взлета́ть",
       "tr": "uchib ko'tarilmoq",
+      "en": "to take off, to fly up",
       "a1": [
         "Утки взлетают с воды.",
         "O'rdaklar suvdan uchib ko'tarilyapti."
@@ -3423,6 +3521,7 @@
       "p": "verb",
       "st": "жа́лить",
       "tr": "chaqmoq (ari, chayon)",
+      "en": "to sting",
       "a1": [
         "Оса жалит больно.",
         "Qovoq ari qattiq chaqadi."
@@ -3474,6 +3573,7 @@
       "p": "verb",
       "st": "ужа́лить",
       "tr": "chaqib olmoq",
+      "en": "to sting",
       "a1": [
         "Меня ужалила пчела.",
         "Meni ari chaqib oldi."
@@ -3525,6 +3625,7 @@
       "p": "verb",
       "st": "пари́ть",
       "tr": "havoda suzib uchmoq, parvoz qilmoq",
+      "en": "to soar, to glide",
       "a1": [
         "Орёл парит в небе.",
         "Burgut osmonda parvoz qilyapti."
@@ -3576,6 +3677,7 @@
       "p": "verb",
       "st": "зимова́ть",
       "tr": "qishlamoq",
+      "en": "to winter, to overwinter",
       "a1": [
         "Воробьи зимуют в городе.",
         "Chumchuqlar shaharda qishlaydi."
@@ -3627,6 +3729,7 @@
       "p": "adjective",
       "st": "перелётный",
       "tr": "ko'chmanchi, uchib ketadigan (qush)",
+      "en": "migratory",
       "a1": [
         "Аист — перелётная птица.",
         "Laylak — ko'chmanchi qush."
@@ -3659,6 +3762,7 @@
       "p": "adjective",
       "st": "пе́вчий",
       "tr": "sayroqi",
+      "en": "songbird, singing",
       "a1": [
         "Соловей — певчая птица.",
         "Bulbul — sayroqi qush."
@@ -3691,6 +3795,7 @@
       "p": "adjective",
       "st": "крыла́тый",
       "tr": "qanotli",
+      "en": "winged",
       "a1": [
         "Это крылатое насекомое.",
         "Bu qanotli hasharot."
@@ -3723,6 +3828,7 @@
       "p": "adjective",
       "st": "пти́чий",
       "tr": "qush (-ning), qushlarga oid",
+      "en": "bird, bird's",
       "a1": [
         "Я слышу птичий голос.",
         "Men qush ovozini eshityapman."
@@ -3755,6 +3861,7 @@
       "p": "adjective",
       "st": "пчели́ный",
       "tr": "ari (-ning), arilarga oid",
+      "en": "bee, bee's",
       "a1": [
         "Пчелиный мёд очень полезный.",
         "Ari asali juda foydali."

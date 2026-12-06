@@ -10,6 +10,7 @@
       "g": "f",
       "st": "вне́шность",
       "tr": "tashqi ko'rinish",
+      "en": "appearance, looks",
       "a1": [
         "У неё приятная внешность.",
         "Uning tashqi ko'rinishi yoqimli."
@@ -43,6 +44,7 @@
       "g": "m",
       "st": "хара́ктер",
       "tr": "xarakter, fe'l",
+      "en": "character, personality",
       "a1": [
         "У брата хороший характер.",
         "Akamning fe'li yaxshi."
@@ -76,6 +78,7 @@
       "g": "pl",
       "st": "во́лосы",
       "tr": "soch",
+      "en": "hair",
       "a1": [
         "У Мадины длинные волосы.",
         "Madinaning sochi uzun."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "рост",
       "tr": "bo'y",
+      "en": "height",
       "a1": [
         "Какой у тебя рост?",
         "Bo'ying qancha?"
@@ -142,6 +146,7 @@
       "g": "f",
       "st": "борода́",
       "tr": "soqol",
+      "en": "beard",
       "a1": [
         "У дедушки белая борода.",
         "Buvamning soqoli oq."
@@ -175,6 +180,7 @@
       "g": "pl",
       "st": "усы́",
       "tr": "mo'ylov",
+      "en": "mustache",
       "a1": [
         "У папы чёрные усы.",
         "Dadamning mo'ylovi qora."
@@ -208,6 +214,7 @@
       "g": "f",
       "st": "причёска",
       "tr": "soch turmagi",
+      "en": "hairstyle, haircut",
       "a1": [
         "У тебя новая причёска!",
         "Soch turmaging yangi ekan!"
@@ -241,6 +248,7 @@
       "g": "f",
       "st": "фигу́ра",
       "tr": "qomat",
+      "en": "figure",
       "a1": [
         "У сестры хорошая фигура.",
         "Opamning qomati kelishgan."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "красота́",
       "tr": "go'zallik",
+      "en": "beauty",
       "a1": [
         "Это настоящая красота!",
         "Bu haqiqiy go'zallik!"
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "блонди́н",
       "tr": "sariq sochli odam",
+      "en": "blond (man)",
       "a1": [
         "Её муж блондин.",
         "Uning eri sariq sochli."
@@ -339,6 +349,7 @@
       "p": "adjective",
       "st": "краси́вый",
       "tr": "chiroyli",
+      "en": "beautiful, handsome",
       "a1": [
         "Моя мама очень красивая.",
         "Onam juda chiroyli."
@@ -375,6 +386,7 @@
       "p": "adjective",
       "st": "симпати́чный",
       "tr": "yoqimtoy, ko'rkam",
+      "en": "good-looking, cute",
       "a1": [
         "Он симпатичный парень.",
         "U yoqimtoy yigit."
@@ -409,6 +421,7 @@
       "p": "adjective",
       "st": "высо́кий",
       "tr": "baland bo'yli",
+      "en": "tall",
       "a1": [
         "Мой брат высокий.",
         "Akam baland bo'yli."
@@ -443,6 +456,7 @@
       "p": "adjective",
       "st": "ни́зкий",
       "tr": "past bo'yli",
+      "en": "short",
       "a1": [
         "Бабушка низкого роста.",
         "Buvim past bo'yli."
@@ -477,6 +491,7 @@
       "p": "adjective",
       "st": "то́лстый",
       "tr": "semiz",
+      "en": "fat",
       "a1": [
         "Мой дядя немного толстый.",
         "Amakim biroz semiz."
@@ -513,6 +528,7 @@
       "p": "adjective",
       "st": "худо́й",
       "tr": "ozg'in",
+      "en": "thin, skinny",
       "a1": [
         "Он очень худой.",
         "U juda ozg'in."
@@ -547,6 +563,7 @@
       "p": "adjective",
       "st": "стро́йный",
       "tr": "xipcha, kelishgan",
+      "en": "slim, slender",
       "a1": [
         "Девушка высокая и стройная.",
         "Qiz baland bo'yli va xipcha."
@@ -579,6 +596,7 @@
       "p": "adjective",
       "st": "молодо́й",
       "tr": "yosh",
+      "en": "young",
       "a1": [
         "Наш учитель молодой.",
         "Ustozimiz yosh."
@@ -614,6 +632,7 @@
       "p": "adjective",
       "st": "пожило́й",
       "tr": "keksa, yoshi ulug'",
+      "en": "elderly",
       "a1": [
         "Это пожилой человек.",
         "Bu keksa odam."
@@ -650,6 +669,7 @@
       "p": "adjective",
       "st": "кудря́вый",
       "tr": "jingalak sochli",
+      "en": "curly, curly-haired",
       "a1": [
         "У сына кудрявые волосы.",
         "O'g'limning sochi jingalak."
@@ -682,6 +702,7 @@
       "p": "adjective",
       "st": "лы́сый",
       "tr": "kal",
+      "en": "bald",
       "a1": [
         "Мой дедушка лысый.",
         "Buvam kal."
@@ -714,6 +735,7 @@
       "p": "adjective",
       "st": "седо́й",
       "tr": "oq sochli",
+      "en": "gray-haired",
       "a1": [
         "Дедушка уже седой.",
         "Buvamning sochi allaqachon oqargan."
@@ -746,6 +768,7 @@
       "p": "adjective",
       "st": "до́брый",
       "tr": "mehribon",
+      "en": "kind",
       "a1": [
         "Бабушка очень добрая.",
         "Buvim juda mehribon."
@@ -780,6 +803,7 @@
       "p": "adjective",
       "st": "злой",
       "tr": "yovuz, jahldor",
+      "en": "mean, angry",
       "a1": [
         "Сосед очень злой.",
         "Qo'shnimiz juda jahldor."
@@ -814,6 +838,7 @@
       "p": "adjective",
       "st": "у́мный",
       "tr": "aqlli",
+      "en": "smart, clever",
       "a1": [
         "Мой друг очень умный.",
         "Do'stim juda aqlli."
@@ -848,6 +873,7 @@
       "p": "adjective",
       "st": "глу́пый",
       "tr": "aqlsiz, ahmoq",
+      "en": "stupid, silly",
       "a1": [
         "Это глупый вопрос.",
         "Bu ahmoqona savol."
@@ -882,6 +908,7 @@
       "p": "adjective",
       "st": "че́стный",
       "tr": "halol",
+      "en": "honest",
       "a1": [
         "Он честный человек.",
         "U halol odam."
@@ -916,6 +943,7 @@
       "p": "adjective",
       "st": "лени́вый",
       "tr": "dangasa",
+      "en": "lazy",
       "a1": [
         "Мой кот очень ленивый.",
         "Mushugim juda dangasa."
@@ -950,6 +978,7 @@
       "p": "adjective",
       "st": "трудолюби́вый",
       "tr": "mehnatkash",
+      "en": "hardworking",
       "a1": [
         "Папа очень трудолюбивый.",
         "Dadam juda mehnatkash."
@@ -984,6 +1013,7 @@
       "p": "adjective",
       "st": "сме́лый",
       "tr": "jasur",
+      "en": "brave, bold",
       "a1": [
         "Мой брат смелый.",
         "Akam jasur."
@@ -1020,6 +1050,7 @@
       "p": "adjective",
       "st": "жа́дный",
       "tr": "ziqna",
+      "en": "greedy, stingy",
       "a1": [
         "Не будь жадным!",
         "Ziqna bo'lma!"
@@ -1054,6 +1085,7 @@
       "p": "adjective",
       "st": "ще́дрый",
       "tr": "saxiy",
+      "en": "generous",
       "a1": [
         "Дядя очень щедрый.",
         "Amakim juda saxiy."
@@ -1088,6 +1120,7 @@
       "p": "adjective",
       "st": "гру́бый",
       "tr": "qo'pol",
+      "en": "rude",
       "a1": [
         "Не будь грубым.",
         "Qo'pol bo'lma."
@@ -1122,6 +1155,7 @@
       "p": "adjective",
       "st": "скро́мный",
       "tr": "kamtar",
+      "en": "modest",
       "a1": [
         "Она скромная девушка.",
         "U kamtar qiz."
@@ -1154,6 +1188,7 @@
       "p": "adjective",
       "st": "серьёзный",
       "tr": "jiddiy",
+      "en": "serious",
       "a1": [
         "Наш директор очень серьёзный.",
         "Direktorimiz juda jiddiy."
@@ -1186,6 +1221,7 @@
       "p": "adjective",
       "st": "общи́тельный",
       "tr": "kirishimli",
+      "en": "sociable, outgoing",
       "a1": [
         "Мой сын очень общительный.",
         "O'g'lim juda kirishimli."
@@ -1220,6 +1256,7 @@
       "p": "adjective",
       "st": "засте́нчивый",
       "tr": "uyatchan",
+      "en": "shy",
       "a1": [
         "Маленькая Аня застенчивая.",
         "Kichkina Anya uyatchan."
@@ -1256,6 +1293,7 @@
       "p": "adjective",
       "st": "терпели́вый",
       "tr": "sabrli",
+      "en": "patient",
       "a1": [
         "Учитель очень терпеливый.",
         "O'qituvchi juda sabrli."
@@ -1290,6 +1328,7 @@
       "p": "adjective",
       "st": "упря́мый",
       "tr": "o'jar",
+      "en": "stubborn",
       "a1": [
         "Мой младший брат упрямый.",
         "Ukam o'jar."
@@ -1322,6 +1361,7 @@
       "p": "adjective",
       "st": "аккура́тный",
       "tr": "ozoda, tartibli",
+      "en": "neat, tidy",
       "a1": [
         "Она очень аккуратная.",
         "U juda ozoda."
@@ -1356,6 +1396,7 @@
       "p": "adjective",
       "st": "стро́гий",
       "tr": "qattiqqo'l",
+      "en": "strict",
       "a1": [
         "Наш учитель строгий.",
         "Ustozimiz qattiqqo'l."
@@ -1388,6 +1429,7 @@
       "p": "verb",
       "st": "вы́глядеть",
       "tr": "ko'rinmoq",
+      "en": "to look",
       "a1": [
         "Ты хорошо выглядишь!",
         "Ko'rinishing yaxshi!"
@@ -1449,6 +1491,7 @@
       "p": "verb",
       "st": "худе́ть",
       "tr": "ozmoq",
+      "en": "to lose weight",
       "a1": [
         "Сестра худеет.",
         "Opam ozyapti."
@@ -1502,6 +1545,7 @@
       "p": "verb",
       "st": "толсте́ть",
       "tr": "semirmoq",
+      "en": "to get fat",
       "a1": [
         "Наш кот толстеет.",
         "Mushugimiz semiryapti."
@@ -1555,6 +1599,7 @@
       "p": "verb",
       "st": "старе́ть",
       "tr": "qarimoq",
+      "en": "to grow old, to age",
       "a1": [
         "Родители стареют.",
         "Ota-onam qarib qolyapti."
@@ -1606,6 +1651,7 @@
       "p": "adjective",
       "st": "внима́тельный",
       "tr": "e'tiborli, diqqatli",
+      "en": "attentive",
       "a1": [
         "Мой врач очень внимательный.",
         "Shifokorim juda e'tiborli."
@@ -1640,6 +1686,7 @@
       "p": "adjective",
       "st": "отве́тственный",
       "tr": "mas'uliyatli",
+      "en": "responsible",
       "a1": [
         "Он очень ответственный человек.",
         "U juda mas'uliyatli odam."
@@ -1674,6 +1721,7 @@
       "p": "adjective",
       "st": "хи́трый",
       "tr": "ayyor",
+      "en": "cunning, sly",
       "a1": [
         "Этот мальчик очень хитрый.",
         "Bu bola juda ayyor."
@@ -1706,6 +1754,7 @@
       "p": "adjective",
       "st": "любопы́тный",
       "tr": "qiziquvchan",
+      "en": "curious",
       "a1": [
         "Дети очень любопытные.",
         "Bolalar juda qiziquvchan."
@@ -1739,6 +1788,7 @@
       "g": "pl",
       "st": "весну́шки",
       "tr": "sepkil, dog'lar (yuzdagi)",
+      "en": "freckles",
       "a1": [
         "У девочки рыжие веснушки.",
         "Qizchaning sariq sepkillari bor."
@@ -1772,6 +1822,7 @@
       "g": "f",
       "st": "морщи́на",
       "tr": "ajin",
+      "en": "wrinkle",
       "a1": [
         "У бабушки много морщин.",
         "Buvimning ajinlari ko'p."
@@ -1805,6 +1856,7 @@
       "g": "f",
       "st": "ро́динка",
       "tr": "xol",
+      "en": "mole, beauty mark",
       "a1": [
         "У неё родинка на щеке.",
         "Uning yuzida xol bor."
@@ -1838,6 +1890,7 @@
       "g": "m",
       "st": "шрам",
       "tr": "chandiq",
+      "en": "scar",
       "a1": [
         "У него шрам на руке.",
         "Uning qo'lida chandiq bor."
@@ -1871,6 +1924,7 @@
       "g": "pl",
       "st": "ку́дри",
       "tr": "jingalak soch",
+      "en": "curls",
       "a1": [
         "У сына светлые кудри.",
         "O'g'limning sochi och rangli jingalak."
@@ -1903,6 +1957,7 @@
       "p": "adjective",
       "st": "сму́глый",
       "tr": "qoramag'iz, bug'doyrang",
+      "en": "dark-skinned, swarthy",
       "a1": [
         "У него смуглое лицо.",
         "Uning yuzi qoramag'iz."
@@ -1937,6 +1992,7 @@
       "p": "adjective",
       "st": "карегла́зый",
       "tr": "qo'ng'ir ko'zli",
+      "en": "brown-eyed",
       "a1": [
         "У него кареглазая дочка.",
         "Uning qo'ng'ir ko'zli qizi bor."
@@ -1969,6 +2025,7 @@
       "p": "adjective",
       "st": "загоре́лый",
       "tr": "oftobda qoraygan",
+      "en": "tanned",
       "a1": [
         "Он вернулся загорелый.",
         "U oftobda qorayib qaytdi."
@@ -2001,6 +2058,7 @@
       "p": "adjective",
       "st": "ры́жий",
       "tr": "malla, sarg'ish-qizil (soch)",
+      "en": "red-haired, ginger",
       "a1": [
         "У неё рыжие волосы.",
         "Uning sochi malla."
@@ -2034,6 +2092,7 @@
       "g": "m",
       "st": "брюне́т",
       "tr": "qora sochli erkak",
+      "en": "dark-haired man",
       "a1": [
         "Мой брат — брюнет.",
         "Akam qora sochli."
@@ -2069,6 +2128,7 @@
       "g": "f",
       "st": "блонди́нка",
       "tr": "sariq sochli ayol",
+      "en": "blonde (woman)",
       "a1": [
         "Её сестра — блондинка.",
         "Uning singlisi sariq sochli."
@@ -2101,6 +2161,7 @@
       "p": "adjective",
       "st": "по́лный",
       "tr": "to'la, semizroq",
+      "en": "plump, stout",
       "a1": [
         "Мой дядя немного полный.",
         "Amakim biroz to'la."
@@ -2137,6 +2198,7 @@
       "p": "adjective",
       "st": "мускули́стый",
       "tr": "muskulli, baquvvat",
+      "en": "muscular",
       "a1": [
         "Спортсмен очень мускулистый.",
         "Sportchi juda muskulli."
@@ -2169,6 +2231,7 @@
       "p": "adjective",
       "st": "широкопле́чий",
       "tr": "keng yelkali",
+      "en": "broad-shouldered",
       "a1": [
         "Папа высокий и широкоплечий.",
         "Dadam baland bo'yli va keng yelkali."
@@ -2201,6 +2264,7 @@
       "p": "adjective",
       "st": "голубогла́зый",
       "tr": "ko'k ko'zli",
+      "en": "blue-eyed",
       "a1": [
         "Это голубоглазый мальчик.",
         "Bu ko'k ko'zli bola."
@@ -2233,6 +2297,7 @@
       "p": "adjective",
       "st": "светловоло́сый",
       "tr": "och rang sochli",
+      "en": "fair-haired",
       "a1": [
         "Девочка светловолосая.",
         "Qizchaning sochi och rangli."
@@ -2265,6 +2330,7 @@
       "p": "adjective",
       "st": "невысо́кий",
       "tr": "pastroq bo'yli, uncha baland emas",
+      "en": "short, not tall",
       "a1": [
         "Мама невысокая.",
         "Onam pastroq bo'yli."
@@ -2301,6 +2367,7 @@
       "p": "phrase",
       "st": "сре́днего ро́ста",
       "tr": "o'rta bo'yli",
+      "en": "of medium height",
       "a1": [
         "Он среднего роста.",
         "U o'rta bo'yli."
@@ -2334,6 +2401,7 @@
       "g": "f",
       "st": "краса́вица",
       "tr": "go'zal qiz, sohibjamol",
+      "en": "beauty, beautiful girl",
       "a1": [
         "Твоя дочь — красавица!",
         "Qizing — go'zal!"
@@ -2367,6 +2435,7 @@
       "g": "m",
       "st": "краса́вец",
       "tr": "kelishgan yigit",
+      "en": "handsome man",
       "a1": [
         "Ваш сын — красавец!",
         "O'g'lingiz juda kelishgan!"
@@ -2399,6 +2468,7 @@
       "p": "adjective",
       "st": "некраси́вый",
       "tr": "xunuk, chiroysiz",
+      "en": "ugly, unattractive",
       "a1": [
         "Это некрасивое платье.",
         "Bu xunuk ko'ylak."
@@ -2433,6 +2503,7 @@
       "p": "adjective",
       "st": "привлека́тельный",
       "tr": "jozibali",
+      "en": "attractive",
       "a1": [
         "Она очень привлекательная.",
         "U juda jozibali."
@@ -2467,6 +2538,7 @@
       "p": "adjective",
       "st": "обая́тельный",
       "tr": "maftunkor, yoqimtoy",
+      "en": "charming",
       "a1": [
         "У него обаятельная улыбка.",
         "Uning tabassumi maftunkor."
@@ -2499,6 +2571,7 @@
       "p": "adjective",
       "st": "опря́тный",
       "tr": "ozoda, saranjom",
+      "en": "neat, well-groomed",
       "a1": [
         "Он всегда опрятный.",
         "U doim ozoda."
@@ -2535,6 +2608,7 @@
       "p": "adjective",
       "st": "неря́шливый",
       "tr": "shalvarang, ifloskash",
+      "en": "sloppy, untidy",
       "a1": [
         "Он неряшливый человек.",
         "U shalvarang odam."
@@ -2569,6 +2643,7 @@
       "p": "phrase",
       "st": "черта́ хара́ктера",
       "tr": "xarakter xususiyati",
+      "en": "character trait",
       "a1": [
         "Доброта — хорошая черта характера.",
         "Mehribonlik — yaxshi xarakter xususiyati."
@@ -2601,6 +2676,7 @@
       "p": "adjective",
       "st": "ла́сковый",
       "tr": "mehribon, erkalovchi",
+      "en": "affectionate, gentle",
       "a1": [
         "Бабушка очень ласковая.",
         "Buvim juda mehribon."
@@ -2635,6 +2711,7 @@
       "p": "adjective",
       "st": "отзы́вчивый",
       "tr": "ko'ngilchan, hamdard",
+      "en": "responsive, sympathetic",
       "a1": [
         "Мой сосед — отзывчивый человек.",
         "Qo'shnim ko'ngilchan odam."
@@ -2667,6 +2744,7 @@
       "p": "adjective",
       "st": "забо́тливый",
       "tr": "g'amxo'r",
+      "en": "caring",
       "a1": [
         "У меня заботливая мама.",
         "Mening onam g'amxo'r."
@@ -2700,6 +2778,7 @@
       "g": "m",
       "st": "эгои́ст",
       "tr": "xudbin, egoist",
+      "en": "egoist, selfish person",
       "a1": [
         "Он думает только о себе. Эгоист!",
         "U faqat o'zini o'ylaydi. Xudbin!"
@@ -2732,6 +2811,7 @@
       "p": "adjective",
       "st": "го́рдый",
       "tr": "mag'rur, g'ururli",
+      "en": "proud",
       "a1": [
         "Он гордый человек.",
         "U mag'rur odam."
@@ -2766,6 +2846,7 @@
       "p": "adjective",
       "st": "высокоме́рный",
       "tr": "kibrli, takabbur",
+      "en": "arrogant",
       "a1": [
         "Она очень высокомерная.",
         "U juda takabbur."
@@ -2800,6 +2881,7 @@
       "p": "adjective",
       "st": "капри́зный",
       "tr": "injiq, erka",
+      "en": "capricious, fussy",
       "a1": [
         "Ребёнок сегодня капризный.",
         "Bola bugun injiq."
@@ -2832,6 +2914,7 @@
       "p": "adjective",
       "st": "вспы́льчивый",
       "tr": "tez achchiqlanadigan, jizzaki",
+      "en": "hot-tempered",
       "a1": [
         "Мой брат очень вспыльчивый.",
         "Akam juda jizzaki."
@@ -2866,6 +2949,7 @@
       "p": "adjective",
       "st": "реши́тельный",
       "tr": "qat'iyatli",
+      "en": "determined, decisive",
       "a1": [
         "Она решительная девушка.",
         "U qat'iyatli qiz."
@@ -2898,6 +2982,7 @@
       "p": "adjective",
       "st": "хра́брый",
       "tr": "jasur, botir",
+      "en": "courageous",
       "a1": [
         "Это храбрый солдат.",
         "Bu jasur askar."
@@ -2934,6 +3019,7 @@
       "p": "adjective",
       "st": "трусли́вый",
       "tr": "qo'rqoq",
+      "en": "cowardly",
       "a1": [
         "Мой кот трусливый.",
         "Mushugim qo'rqoq."
@@ -2969,6 +3055,7 @@
       "p": "adjective",
       "st": "тала́нтливый",
       "tr": "iqtidorli, talantli",
+      "en": "talented",
       "a1": [
         "Он талантливый художник.",
         "U iqtidorli rassom."
@@ -3001,6 +3088,7 @@
       "p": "adjective",
       "st": "му́дрый",
       "tr": "dono, oqil",
+      "en": "wise",
       "a1": [
         "Дедушка — мудрый человек.",
         "Bobom — dono odam."
@@ -3035,6 +3123,7 @@
       "p": "adjective",
       "st": "надёжный",
       "tr": "ishonchli",
+      "en": "reliable",
       "a1": [
         "Он надёжный друг.",
         "U ishonchli do'st."
@@ -3067,6 +3156,7 @@
       "p": "adjective",
       "st": "болтли́вый",
       "tr": "ezma, sergap",
+      "en": "talkative, chatty",
       "a1": [
         "Мой сосед очень болтливый.",
         "Qo'shnim juda ezma."
@@ -3101,6 +3191,7 @@
       "p": "adjective",
       "st": "за́мкнутый",
       "tr": "odamovi, ichimdan pishgan",
+      "en": "reserved, withdrawn",
       "a1": [
         "Он тихий и замкнутый.",
         "U jim va odamovi."
@@ -3136,6 +3227,7 @@
       "g": "m",
       "st": "оптими́ст",
       "tr": "optimist, nekbin",
+      "en": "optimist",
       "a1": [
         "Мой папа — оптимист.",
         "Dadam — optimist."
@@ -3168,6 +3260,7 @@
       "p": "adjective",
       "st": "рассе́янный",
       "tr": "parishonxotir",
+      "en": "absent-minded",
       "a1": [
         "Он рассеянный и всё забывает.",
         "U parishonxotir, hamma narsani unutadi."
@@ -3202,6 +3295,7 @@
       "p": "adjective",
       "st": "самостоя́тельный",
       "tr": "mustaqil",
+      "en": "independent",
       "a1": [
         "Сын уже самостоятельный.",
         "O'g'lim allaqachon mustaqil."
@@ -3234,6 +3328,7 @@
       "p": "adjective",
       "st": "послу́шный",
       "tr": "itoatkor, gapga kiradigan",
+      "en": "obedient",
       "a1": [
         "У них послушные дети.",
         "Ularning bolalari gapga kiradi."
@@ -3268,6 +3363,7 @@
       "p": "adjective",
       "st": "непослу́шный",
       "tr": "gapga kirmaydigan, sho'x",
+      "en": "disobedient, naughty",
       "a1": [
         "Это непослушный мальчик.",
         "Bu gapga kirmaydigan bola."
@@ -3302,6 +3398,7 @@
       "p": "adjective",
       "st": "жесто́кий",
       "tr": "shafqatsiz, berahm",
+      "en": "cruel",
       "a1": [
         "Это жестокий человек.",
         "Bu shafqatsiz odam."
@@ -3336,6 +3433,7 @@
       "p": "adjective",
       "st": "и́скренний",
       "tr": "samimiy",
+      "en": "sincere",
       "a1": [
         "У неё искренняя улыбка.",
         "Uning tabassumi samimiy."
@@ -3368,6 +3466,7 @@
       "p": "adjective",
       "st": "жизнера́достный",
       "tr": "hayotsevar, quvnoq",
+      "en": "cheerful",
       "a1": [
         "Дочка — жизнерадостная девочка.",
         "Qizim — quvnoq qizcha."
@@ -3400,6 +3499,7 @@
       "p": "verb",
       "st": "хва́статься",
       "tr": "maqtanmoq",
+      "en": "to boast, to brag",
       "a1": [
         "Он всегда хвастается.",
         "U doim maqtanadi."
@@ -3451,6 +3551,7 @@
       "p": "verb",
       "st": "похуде́ть",
       "tr": "ozmoq, vazn yo'qotmoq",
+      "en": "to lose weight",
       "a1": [
         "Я похудел на пять килограммов.",
         "Men besh kilogramm ozdim."
@@ -3504,6 +3605,7 @@
       "p": "verb",
       "st": "полне́ть",
       "tr": "to'lishmoq, semirmoq",
+      "en": "to put on weight",
       "a1": [
         "Зимой я полнею.",
         "Qishda men to'lishaman."
@@ -3559,57 +3661,68 @@
     "некрасивый": {
       "p": "adjective",
       "st": "некраси́вый",
-      "tr": "xunuk"
+      "tr": "xunuk",
+      "en": "ugly, unattractive"
     },
     "полный": {
       "p": "adjective",
       "st": "по́лный",
-      "tr": "to'la, semiz"
+      "tr": "to'la, semiz",
+      "en": "plump, stout"
     },
     "старый": {
       "p": "adjective",
       "st": "ста́рый",
-      "tr": "qari, eski"
+      "tr": "qari, eski",
+      "en": "old"
     },
     "нечестный": {
       "p": "adjective",
       "st": "нече́стный",
-      "tr": "nohalol"
+      "tr": "nohalol",
+      "en": "dishonest"
     },
     "храбрый": {
       "p": "adjective",
       "st": "хра́брый",
-      "tr": "botir, jasur"
+      "tr": "botir, jasur",
+      "en": "courageous"
     },
     "трусливый": {
       "p": "adjective",
       "st": "трусли́вый",
-      "tr": "qo'rqoq"
+      "tr": "qo'rqoq",
+      "en": "cowardly"
     },
     "нетерпеливый": {
       "p": "adjective",
       "st": "нетерпели́вый",
-      "tr": "sabrsiz"
+      "tr": "sabrsiz",
+      "en": "impatient"
     },
     "неаккуратный": {
       "p": "adjective",
       "st": "неаккура́тный",
-      "tr": "shalpang, tartibsiz"
+      "tr": "shalpang, tartibsiz",
+      "en": "untidy, careless"
     },
     "невнимательный": {
       "p": "adjective",
       "st": "невнима́тельный",
-      "tr": "e'tiborsiz"
+      "tr": "e'tiborsiz",
+      "en": "inattentive"
     },
     "безответственный": {
       "p": "adjective",
       "st": "безотве́тственный",
-      "tr": "mas'uliyatsiz"
+      "tr": "mas'uliyatsiz",
+      "en": "irresponsible"
     },
     "поправиться": {
       "p": "verb",
       "st": "попра́виться",
-      "tr": "semirmoq, tuzalmoq"
+      "tr": "semirmoq, tuzalmoq",
+      "en": "to gain weight, to recover"
     }
   }
 }

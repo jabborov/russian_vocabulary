@@ -10,6 +10,7 @@
       "g": "m",
       "st": "ма́стер",
       "tr": "usta",
+      "en": "craftsman, repairman",
       "a1": [
         "Мастер быстро починил кран.",
         "Usta jo'mrakni tez tuzatdi."
@@ -43,6 +44,7 @@
       "g": "f",
       "st": "сва́рка",
       "tr": "payvandlash",
+      "en": "welding",
       "a1": [
         "Сварка — опасная работа.",
         "Payvandlash — xavfli ish."
@@ -76,6 +78,7 @@
       "g": "m",
       "st": "реза́к",
       "tr": "kesgich",
+      "en": "cutter",
       "a1": [
         "Резак режет толстый картон.",
         "Kesgich qalin kartonni kesadi."
@@ -109,6 +112,7 @@
       "g": "m",
       "st": "стеклоре́з",
       "tr": "shisha kesgich",
+      "en": "glass cutter",
       "a1": [
         "Стеклорез нужен для окна.",
         "Deraza uchun shisha kesgich kerak."
@@ -142,6 +146,7 @@
       "g": "m",
       "st": "верста́к",
       "tr": "verstak, ish stoli",
+      "en": "workbench",
       "a1": [
         "Инструменты лежат на верстаке.",
         "Asboblar verstakda yotibdi."
@@ -175,6 +180,7 @@
       "g": "pl",
       "st": "ти́ски",
       "tr": "qisqich (tiski)",
+      "en": "vise",
       "a1": [
         "Зажми доску в тисках.",
         "Taxtani qisqichga qisib qo'y."
@@ -208,6 +214,7 @@
       "g": "m",
       "st": "зажи́м",
       "tr": "qisqich",
+      "en": "clamp",
       "a1": [
         "Возьми маленький зажим.",
         "Kichkina qisqichni ol."
@@ -241,6 +248,7 @@
       "g": "m",
       "st": "молото́к",
       "tr": "bolg'a",
+      "en": "hammer",
       "a1": [
         "Дай мне молоток.",
         "Menga bolg'ani ber."
@@ -274,6 +282,7 @@
       "g": "f",
       "st": "кува́лда",
       "tr": "katta bolg'a, kuvalda",
+      "en": "sledgehammer",
       "a1": [
         "Кувалда очень тяжёлая.",
         "Katta bolg'a juda og'ir."
@@ -307,6 +316,7 @@
       "g": "m",
       "st": "гвоздь",
       "tr": "mix",
+      "en": "nail",
       "a1": [
         "Этот гвоздь слишком длинный.",
         "Bu mix juda uzun."
@@ -340,6 +350,7 @@
       "g": "m",
       "st": "шуру́п",
       "tr": "shurup, burama mix",
+      "en": "wood screw",
       "a1": [
         "Нужен ещё один шуруп.",
         "Yana bitta shurup kerak."
@@ -373,6 +384,7 @@
       "g": "m",
       "st": "саморе́з",
       "tr": "samorez, o'zi kiradigan burama mix",
+      "en": "self-tapping screw",
       "a1": [
         "Купи коробку саморезов.",
         "Bir quti samorez sotib ol."
@@ -406,6 +418,7 @@
       "g": "m",
       "st": "винт",
       "tr": "vint",
+      "en": "screw",
       "a1": [
         "Винт упал на пол.",
         "Vint polga tushib ketdi."
@@ -439,6 +452,7 @@
       "g": "m",
       "st": "болт",
       "tr": "bolt",
+      "en": "bolt",
       "a1": [
         "Этот болт очень старый.",
         "Bu bolt juda eski."
@@ -472,6 +486,7 @@
       "g": "f",
       "st": "га́йка",
       "tr": "gayka",
+      "en": "nut (for a bolt)",
       "a1": [
         "Гайка не крутится.",
         "Gayka burilmayapti."
@@ -505,6 +520,7 @@
       "g": "m",
       "st": "дю́бель",
       "tr": "dyubel",
+      "en": "wall plug, anchor",
       "a1": [
         "Вставь дюбель в стену.",
         "Devorga dyubel kirit."
@@ -538,6 +554,7 @@
       "g": "f",
       "st": "отвёртка",
       "tr": "otvyortka, burag'ich",
+      "en": "screwdriver",
       "a1": [
         "Где моя отвёртка?",
         "Mening otvyortkam qayerda?"
@@ -571,6 +588,7 @@
       "g": "m",
       "st": "га́ечный ключ",
       "tr": "gayka kaliti",
+      "en": "wrench",
       "a1": [
         "Дай гаечный ключ, пожалуйста.",
         "Iltimos, gayka kalitini ber."
@@ -604,6 +622,7 @@
       "g": "pl",
       "st": "плоскогу́бцы",
       "tr": "ombir, passatij",
+      "en": "pliers",
       "a1": [
         "Плоскогубцы лежат в ящике.",
         "Ombir qutida yotibdi."
@@ -639,6 +658,7 @@
       "g": "pl",
       "st": "пассати́жи",
       "tr": "passatij, ombir",
+      "en": "combination pliers",
       "a1": [
         "Возьми пассатижи и провод.",
         "Passatij va simni ol."
@@ -674,6 +694,7 @@
       "g": "pl",
       "st": "куса́чки",
       "tr": "kusachka, sim kesgich",
+      "en": "wire cutters",
       "a1": [
         "Кусачки режут провод.",
         "Kusachka simni kesadi."
@@ -707,6 +728,7 @@
       "g": "pl",
       "st": "кле́щи",
       "tr": "ombir (mix sug'uradigan)",
+      "en": "pincers",
       "a1": [
         "Вытащи гвоздь клещами.",
         "Mixni ombir bilan sug'urib ol."
@@ -740,6 +762,7 @@
       "g": "f",
       "st": "пила́",
       "tr": "arra",
+      "en": "saw",
       "a1": [
         "У папы новая пила.",
         "Dadamning yangi arrasi bor."
@@ -773,6 +796,7 @@
       "g": "f",
       "st": "ножо́вка",
       "tr": "qo'l arra",
+      "en": "handsaw",
       "a1": [
         "Ножовка режет доску.",
         "Qo'l arra taxtani kesyapti."
@@ -806,6 +830,7 @@
       "g": "m",
       "st": "топо́р",
       "tr": "bolta",
+      "en": "ax",
       "a1": [
         "Топор очень острый.",
         "Bolta juda o'tkir."
@@ -839,6 +864,7 @@
       "g": "m",
       "st": "ло́бзик",
       "tr": "lobzik, kichik arra",
+      "en": "jigsaw",
       "a1": [
         "Лобзиком режут фанеру.",
         "Lobzik bilan fanera kesiladi."
@@ -872,6 +898,7 @@
       "g": "f",
       "st": "дрель",
       "tr": "drel, parma",
+      "en": "drill",
       "a1": [
         "Дрель громко работает.",
         "Drel baland ovozda ishlayapti."
@@ -905,6 +932,7 @@
       "g": "n",
       "st": "сверло́",
       "tr": "parma uchi",
+      "en": "drill bit",
       "a1": [
         "Сверло сломалось.",
         "Parma uchi sinib qoldi."
@@ -938,6 +966,7 @@
       "g": "m",
       "st": "шуруповёрт",
       "tr": "shurupburagich",
+      "en": "cordless screwdriver",
       "a1": [
         "Шуруповёрт уже заряжен.",
         "Shurupburagich allaqachon zaryadlangan."
@@ -971,6 +1000,7 @@
       "g": "f",
       "st": "болга́рка",
       "tr": "bolgarka, burchak silliqlagich",
+      "en": "angle grinder",
       "a1": [
         "Болгарка режет металл.",
         "Bolgarka metallni kesadi."
@@ -1004,6 +1034,7 @@
       "g": "m",
       "st": "электроинструме́нт",
       "tr": "elektr asbob",
+      "en": "power tool",
       "a1": [
         "Это дорогой электроинструмент.",
         "Bu qimmat elektr asbob."
@@ -1037,6 +1068,7 @@
       "g": "m",
       "st": "руба́нок",
       "tr": "randa",
+      "en": "plane (tool)",
       "a1": [
         "Он работает рубанком.",
         "U randa bilan ishlayapti."
@@ -1070,6 +1102,7 @@
       "g": "f",
       "st": "стаме́ска",
       "tr": "iskana",
+      "en": "chisel",
       "a1": [
         "Стамеска нужна для дерева.",
         "Iskana yog'och uchun kerak."
@@ -1103,6 +1136,7 @@
       "g": "n",
       "st": "долото́",
       "tr": "o'yg'ich iskana",
+      "en": "mortise chisel",
       "a1": [
         "Долото лежит на верстаке.",
         "O'yg'ich iskana verstakda yotibdi."
@@ -1136,6 +1170,7 @@
       "g": "n",
       "st": "зуби́ло",
       "tr": "zubilo, temir iskana",
+      "en": "cold chisel",
       "a1": [
         "Возьми зубило и молоток.",
         "Zubilo va bolg'ani ol."
@@ -1169,6 +1204,7 @@
       "g": "m",
       "st": "напи́льник",
       "tr": "egov",
+      "en": "file (tool)",
       "a1": [
         "Напильник делает край гладким.",
         "Egov chetini silliq qiladi."
@@ -1202,6 +1238,7 @@
       "g": "f",
       "st": "нажда́чка",
       "tr": "jilvir qog'oz",
+      "en": "sandpaper",
       "a1": [
         "Потри доску наждачкой.",
         "Taxtani jilvir qog'oz bilan ishqala."
@@ -1235,6 +1272,7 @@
       "g": "m",
       "st": "лом",
       "tr": "lom",
+      "en": "crowbar",
       "a1": [
         "Лом очень тяжёлый.",
         "Lom juda og'ir."
@@ -1268,6 +1306,7 @@
       "g": "m",
       "st": "у́ровень",
       "tr": "sath o'lchagich (shayton)",
+      "en": "spirit level",
       "a1": [
         "Проверь полку уровнем.",
         "Tokchani sath o'lchagich bilan tekshir."
@@ -1301,6 +1340,7 @@
       "g": "m",
       "st": "уго́льник",
       "tr": "burchak chizg'ich",
+      "en": "try square",
       "a1": [
         "Угольник показывает прямой угол.",
         "Burchak chizg'ich to'g'ri burchakni ko'rsatadi."
@@ -1334,6 +1374,7 @@
       "g": "f",
       "st": "кия́нка",
       "tr": "yog'och bolg'a",
+      "en": "mallet",
       "a1": [
         "Стучи киянкой осторожно.",
         "Yog'och bolg'a bilan ehtiyotlab ur."
@@ -1367,6 +1408,7 @@
       "g": "m",
       "st": "гвоздодёр",
       "tr": "mix sug'urgich",
+      "en": "nail puller",
       "a1": [
         "Гвоздодёр вытащил старый гвоздь.",
         "Mix sug'urgich eski mixni sug'urib oldi."
@@ -1400,6 +1442,7 @@
       "g": "m",
       "st": "краскопу́льт",
       "tr": "bo'yoq purkagich",
+      "en": "paint sprayer",
       "a1": [
         "Краскопульт красит быстро.",
         "Bo'yoq purkagich tez bo'yaydi."
@@ -1433,6 +1476,7 @@
       "g": "f",
       "st": "накова́льня",
       "tr": "sandon",
+      "en": "anvil",
       "a1": [
         "Молот бьёт по наковальне.",
         "Bolg'a sandonga uryapti."
@@ -1466,6 +1510,7 @@
       "g": "m",
       "st": "мастеро́к",
       "tr": "mastrok, kelma",
+      "en": "trowel",
       "a1": [
         "Каменщик держит мастерок.",
         "G'isht teruvchi mastrok ushlab turibdi."
@@ -1499,6 +1544,7 @@
       "g": "m",
       "st": "ва́лик",
       "tr": "valik (bo'yoq uchun)",
+      "en": "paint roller",
       "a1": [
         "Красить валиком быстрее.",
         "Valik bilan bo'yash tezroq."
@@ -1532,6 +1578,7 @@
       "g": "m",
       "st": "шпа́тель",
       "tr": "shpatel, kurakcha",
+      "en": "putty knife, spatula",
       "a1": [
         "Возьми широкий шпатель.",
         "Keng shpatelni ol."
@@ -1565,6 +1612,7 @@
       "g": "m",
       "st": "пая́льник",
       "tr": "kavsharlagich",
+      "en": "soldering iron",
       "a1": [
         "Паяльник очень горячий.",
         "Kavsharlagich juda issiq."
@@ -1598,6 +1646,7 @@
       "g": "f",
       "st": "стремя́нка",
       "tr": "yig'iladigan narvon",
+      "en": "stepladder",
       "a1": [
         "Поставь стремянку здесь.",
         "Narvonni shu yerga qo'y."
@@ -1631,6 +1680,7 @@
       "g": "n",
       "st": "ведро́",
       "tr": "chelak",
+      "en": "bucket",
       "a1": [
         "В ведре белая краска.",
         "Chelakda oq bo'yoq bor."
@@ -1664,6 +1714,7 @@
       "g": "m",
       "st": "я́щик",
       "tr": "quti, yashik",
+      "en": "box",
       "a1": [
         "Инструменты лежат в ящике.",
         "Asboblar qutida yotibdi."
@@ -1697,6 +1748,7 @@
       "g": "m",
       "st": "набо́р",
       "tr": "to'plam",
+      "en": "set, kit",
       "a1": [
         "Мне подарили набор инструментов.",
         "Menga asboblar to'plami sovg'a qilishdi."
@@ -1730,6 +1782,7 @@
       "g": "f",
       "st": "изоле́нта",
       "tr": "izolenta",
+      "en": "electrical tape",
       "a1": [
         "Замотай провод изолентой.",
         "Simni izolenta bilan o'ra."
@@ -1763,6 +1816,7 @@
       "g": "m",
       "st": "шнур",
       "tr": "shnur, ip",
+      "en": "cord",
       "a1": [
         "Шнур слишком короткий.",
         "Shnur juda kalta."
@@ -1796,6 +1850,7 @@
       "g": "f",
       "st": "цепь",
       "tr": "zanjir",
+      "en": "chain",
       "a1": [
         "Цепь очень крепкая.",
         "Zanjir juda mustahkam."
@@ -1829,6 +1884,7 @@
       "g": "m",
       "st": "крючо́к",
       "tr": "ilgak",
+      "en": "hook",
       "a1": [
         "Повесь куртку на крючок.",
         "Kurtkani ilgakka il."
@@ -1862,6 +1918,7 @@
       "g": "f",
       "st": "петля́",
       "tr": "oshiq-moshiq (eshik)",
+      "en": "hinge",
       "a1": [
         "Петля двери скрипит.",
         "Eshikning oshiq-moshig'i g'ichirlaydi."
@@ -1895,6 +1952,7 @@
       "g": "f",
       "st": "защёлка",
       "tr": "zulfin",
+      "en": "latch",
       "a1": [
         "Защёлка плохо закрывается.",
         "Zulfin yaxshi yopilmayapti."
@@ -1928,6 +1986,7 @@
       "g": "f",
       "st": "пружи́на",
       "tr": "prujina",
+      "en": "spring (coil)",
       "a1": [
         "В замке сломалась пружина.",
         "Qulfdagi prujina sindi."
@@ -1961,6 +2020,7 @@
       "g": "m",
       "st": "рыча́г",
       "tr": "richag, dasta",
+      "en": "lever",
       "a1": [
         "Нажми на рычаг.",
         "Richagni bos."
@@ -1994,6 +2054,7 @@
       "g": "f",
       "st": "сма́зка",
       "tr": "moylash moyi, surkov",
+      "en": "lubricant, grease",
       "a1": [
         "Замку нужна смазка.",
         "Qulfga moy kerak."
@@ -2027,6 +2088,7 @@
       "g": "n",
       "st": "ле́звие",
       "tr": "tig'",
+      "en": "blade",
       "a1": [
         "Лезвие очень острое.",
         "Tig' juda o'tkir."
@@ -2060,6 +2122,7 @@
       "g": "f",
       "st": "рукоя́тка",
       "tr": "dasta, tutqich",
+      "en": "handle",
       "a1": [
         "Рукоятка у молотка деревянная.",
         "Bolg'aning dastasi yog'och."
@@ -2093,6 +2156,7 @@
       "g": "f",
       "st": "поло́мка",
       "tr": "buzilish, nosozlik",
+      "en": "breakdown",
       "a1": [
         "Мастер нашёл поломку.",
         "Usta nosozlikni topdi."
@@ -2128,6 +2192,7 @@
       "g": "f",
       "st": "неиспра́вность",
       "tr": "nosozlik",
+      "en": "fault, malfunction",
       "a1": [
         "В машине есть неисправность.",
         "Mashinada nosozlik bor."
@@ -2162,6 +2227,7 @@
       "p": "adjective",
       "st": "ручно́й",
       "tr": "qo'l (bilan ishlaydigan)",
+      "en": "hand, manual",
       "a1": [
         "Это ручная пила.",
         "Bu qo'l arra."
@@ -2194,6 +2260,7 @@
       "p": "adjective",
       "st": "испра́вный",
       "tr": "soz, ishlaydigan",
+      "en": "in working order",
       "a1": [
         "Дрель совсем исправная.",
         "Drel butunlay soz."
@@ -2228,6 +2295,7 @@
       "p": "adjective",
       "st": "неиспра́вный",
       "tr": "nosoz, buzuq",
+      "en": "faulty, broken",
       "a1": [
         "Этот утюг неисправный.",
         "Bu dazmol nosoz."
@@ -2262,6 +2330,7 @@
       "p": "adjective",
       "st": "самоде́льный",
       "tr": "qo'lda yasalgan",
+      "en": "homemade",
       "a1": [
         "Это самодельная полка.",
         "Bu qo'lda yasalgan tokcha."
@@ -2294,6 +2363,7 @@
       "p": "verb",
       "st": "почини́ть",
       "tr": "tuzatmoq",
+      "en": "to fix, to repair",
       "a1": [
         "Папа починил стул.",
         "Dadam stulni tuzatdi."
@@ -2347,6 +2417,7 @@
       "p": "verb",
       "st": "мастери́ть",
       "tr": "yasamoq",
+      "en": "to make (by hand)",
       "a1": [
         "Дедушка мастерит скворечник.",
         "Bobom qushxona yasayapti."
@@ -2398,6 +2469,7 @@
       "p": "verb",
       "st": "смастери́ть",
       "tr": "yasab qo'ymoq",
+      "en": "to make (by hand)",
       "a1": [
         "Сын смастерил полку.",
         "O'g'lim tokcha yasadi."
@@ -2449,6 +2521,7 @@
       "p": "verb",
       "st": "заби́ть",
       "tr": "qoqmoq (mix)",
+      "en": "to hammer in",
       "a1": [
         "Он забил гвоздь.",
         "U mix qoqdi."
@@ -2500,6 +2573,7 @@
       "p": "verb",
       "st": "вбить",
       "tr": "qoqib kiritmoq",
+      "en": "to drive in",
       "a1": [
         "Я вбил гвоздь в стену.",
         "Men devorga mix qoqdim."
@@ -2551,6 +2625,7 @@
       "p": "verb",
       "st": "приби́ть",
       "tr": "mixlab qo'ymoq",
+      "en": "to nail (up)",
       "a1": [
         "Я прибил полку.",
         "Men tokchani mixlab qo'ydim."
@@ -2602,6 +2677,7 @@
       "p": "verb",
       "st": "пили́ть",
       "tr": "arralamoq",
+      "en": "to saw",
       "a1": [
         "Папа пилит доски.",
         "Dadam taxtalarni arralayapti."
@@ -2653,6 +2729,7 @@
       "p": "verb",
       "st": "распили́ть",
       "tr": "arralab bo'lmoq",
+      "en": "to saw up",
       "a1": [
         "Он распилил бревно.",
         "U yog'ochni arralab bo'ldi."
@@ -2704,6 +2781,7 @@
       "p": "verb",
       "st": "руби́ть",
       "tr": "chopmoq",
+      "en": "to chop",
       "a1": [
         "Дедушка рубит дрова.",
         "Bobom o'tin chopyapti."
@@ -2755,6 +2833,7 @@
       "p": "verb",
       "st": "сверли́ть",
       "tr": "parmalamoq",
+      "en": "to drill",
       "a1": [
         "Сосед сверлит стену.",
         "Qo'shni devorni parmalayapti."
@@ -2806,6 +2885,7 @@
       "p": "verb",
       "st": "просверли́ть",
       "tr": "teshib qo'ymoq (parma bilan)",
+      "en": "to drill (through)",
       "a1": [
         "Я просверлил дырку.",
         "Men teshik ochdim."
@@ -2857,6 +2937,7 @@
       "p": "verb",
       "st": "прикле́ить",
       "tr": "yopishtirmoq",
+      "en": "to glue (on)",
       "a1": [
         "Я приклеил ручку к чашке.",
         "Men piyolaga dastani yopishtirdim."
@@ -2908,6 +2989,7 @@
       "p": "verb",
       "st": "скле́ить",
       "tr": "yelimlab ulamoq",
+      "en": "to glue together",
       "a1": [
         "Мы склеили разбитую вазу.",
         "Biz singan guldonni yelimlab uladik."
@@ -2959,6 +3041,7 @@
       "p": "verb",
       "st": "отре́зать",
       "tr": "kesib olmoq",
+      "en": "to cut off",
       "a1": [
         "Отрежь кусок провода.",
         "Simdan bir bo'lak kesib ol."
@@ -3010,6 +3093,7 @@
       "p": "verb",
       "st": "изме́рить",
       "tr": "o'lchamoq",
+      "en": "to measure",
       "a1": [
         "Я измерил длину стены.",
         "Men devorning uzunligini o'lchadim."
@@ -3061,6 +3145,7 @@
       "p": "verb",
       "st": "отвинти́ть",
       "tr": "burab bo'shatmoq",
+      "en": "to unscrew, to loosen",
       "a1": [
         "Он отвинтил крышку.",
         "U qopqoqni burab ochdi."
@@ -3112,6 +3197,7 @@
       "p": "verb",
       "st": "закру́чивать",
       "tr": "burab mahkamlamoq",
+      "en": "to screw in, to fasten",
       "a1": [
         "Он закручивает шурупы.",
         "U shuruplarni burab mahkamlayapti."
@@ -3163,6 +3249,7 @@
       "p": "verb",
       "st": "закрути́ть",
       "tr": "burab mahkamlamoq",
+      "en": "to screw in, to fasten",
       "a1": [
         "Он закрутил болт.",
         "U boltni burab mahkamladi."
@@ -3216,6 +3303,7 @@
       "p": "verb",
       "st": "открути́ть",
       "tr": "burab chiqarmoq",
+      "en": "to unscrew, to screw off",
       "a1": [
         "Открути старую гайку.",
         "Eski gaykani burab chiqar."
@@ -3269,6 +3357,7 @@
       "p": "verb",
       "st": "вкрути́ть",
       "tr": "burab kiritmoq",
+      "en": "to screw in",
       "a1": [
         "Я вкрутил шуруп.",
         "Men shurupni burab kiritdim."
@@ -3320,6 +3409,7 @@
       "p": "verb",
       "st": "затяну́ть",
       "tr": "tortib mahkamlamoq",
+      "en": "to tighten",
       "a1": [
         "Затяни болт сильнее.",
         "Boltni qattiqroq tortib mahkamla."
@@ -3371,6 +3461,7 @@
       "p": "verb",
       "st": "точи́ть",
       "tr": "charxlamoq",
+      "en": "to sharpen",
       "a1": [
         "Дедушка точит топор.",
         "Bobom boltani charxlayapti."
@@ -3422,6 +3513,7 @@
       "p": "verb",
       "st": "наточи́ть",
       "tr": "charxlab qo'ymoq",
+      "en": "to sharpen",
       "a1": [
         "Папа наточил ножи.",
         "Dadam pichoqlarni charxladi."
@@ -3473,6 +3565,7 @@
       "p": "verb",
       "st": "пая́ть",
       "tr": "kavsharlamoq",
+      "en": "to solder",
       "a1": [
         "Брат паяет провода.",
         "Akam simlarni kavsharlayapti."
@@ -3524,6 +3617,7 @@
       "p": "verb",
       "st": "шлифова́ть",
       "tr": "silliqlamoq",
+      "en": "to sand, to polish",
       "a1": [
         "Мастер шлифует стол.",
         "Duradgor stolni silliqlayapti."
@@ -3575,6 +3669,7 @@
       "p": "verb",
       "st": "строга́ть",
       "tr": "randalamoq",
+      "en": "to plane",
       "a1": [
         "Мастер строгает доску.",
         "Duradgor taxtani randalayapti."
@@ -3626,6 +3721,7 @@
       "p": "verb",
       "st": "сма́зать",
       "tr": "moylamoq",
+      "en": "to lubricate, to oil",
       "a1": [
         "Я смазал замок.",
         "Men qulfni moyladim."
@@ -3677,6 +3773,7 @@
       "p": "verb",
       "st": "разобра́ть",
       "tr": "qismlarga ajratmoq",
+      "en": "to take apart",
       "a1": [
         "Он разобрал старый мотор.",
         "U eski motorni qismlarga ajratdi."
@@ -3730,6 +3827,7 @@
       "p": "verb",
       "st": "собра́ть",
       "tr": "yig'moq (qismlardan)",
+      "en": "to assemble",
       "a1": [
         "Папа собрал новый шкаф.",
         "Dadam yangi shkafni yig'di."
